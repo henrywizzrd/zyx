@@ -767,7 +767,7 @@ export function EditHome({ onClose, bare }: { onClose?: () => void; bare?: boole
   };
   const toggle = (s: HomeSection, on: boolean) => setHome({ hidden: on ? hidden.filter((h) => h !== s) : [...hidden, s] });
   return (
-    <View style={[styles.editBox, { backgroundColor: bare ? 'transparent' : surface }, bare && { padding: 0, marginBottom: 8 }]}>
+    <View style={[styles.editBox, { backgroundColor: bare ? 'transparent' : surface }, bare && { paddingHorizontal: 20, paddingTop: 4, marginBottom: 8 } /* the custom sheet body has no padding of its own */]}>
       {!bare && (
       <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 6 }}>
         <Text style={{ flex: 1, color: text, fontSize: 17, fontWeight: '800' }}>{t('home.edit.title')}</Text>
