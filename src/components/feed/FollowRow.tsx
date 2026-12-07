@@ -57,7 +57,7 @@ export function FollowRow() {
           <View style={[styles.me, { backgroundColor: me.avatarColor }]}>
             {me.avatar ? <Image source={{ uri: me.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{me.name.slice(0, 1).toUpperCase()}</Text>}
           </View>
-          <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 14, fontWeight: '600' }}>{t('social.whatsNew')}</Text>
+          <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 14, fontWeight: '600' }}>{t('feed.whatsNew')}</Text>
           <View style={[styles.postPill, light ? { backgroundColor: '#FFFFFF', boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}>
             <Text style={{ color: text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
           </View>
@@ -65,12 +65,15 @@ export function FollowRow() {
       )}
       <Text style={pop ? { color: textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 10, marginHorizontal: 2 } : { color: text, fontSize: 18, fontWeight: '700', marginBottom: 10, marginHorizontal: 2 }}>{t('feed.newFromFollowing')}</Text>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12 }}>
+        {/* Pop keeps the New post tile; Default posts from the field above (07/12) */}
+        {pop && (
         <Tap kind="card" radius={20} onPress={() => openComposer()} style={{ width: W, alignItems: 'center', gap: 6 }}>
-          <View style={[styles.tile, { backgroundColor: surface, alignItems: 'center', justifyContent: 'center' }, pop && { borderWidth: 2.5, borderColor: ink, borderStyle: 'dashed' }]}>
-            <Ionicons name="add" size={28} color={text} />
-          </View>
-          <Text style={{ color: text, fontSize: 11.5, fontWeight: '600' }}>{t('feed.newPost')}</Text>
-        </Tap>
+            <View style={[styles.tile, { backgroundColor: surface, alignItems: 'center', justifyContent: 'center' }, pop && { borderWidth: 2.5, borderColor: ink, borderStyle: 'dashed' }]}>
+              <Ionicons name="add" size={28} color={text} />
+            </View>
+            <Text style={{ color: text, fontSize: 11.5, fontWeight: '600' }}>{t('feed.newPost')}</Text>
+          </Tap>
+          )}
         {(people ?? []).map((p) => {
           const fresh = p.posts.some((x) => !seen.includes(x.id));
           return (
