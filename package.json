@@ -34,6 +34,7 @@
     "expo-web-browser": "~58.0.7",
     "matter-js": "0.20.0",
     "react": "19.3.0",
+    "react-airplay": "2.0.1",
     "react-dom": "19.3.0",
     "react-native": "0.88.1",
     "react-native-audio-api": "^1.0.0",

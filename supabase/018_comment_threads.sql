@@ -9,7 +9,7 @@ alter table public.post_comments add column if not exists parent_id uuid referen
 create index if not exists post_comments_parent on public.post_comments (parent_id);
 -- the reply must belong to the same post as the comment it answers
 create or replace function public.post_comments_same_post() returns trigger
-language plpgsql as $$
+language plpgsql set search_path = public as $$
 begin
   if new.parent_id is not null and not exists (
     select 1 from public.post_comments c where c.id = new.parent_id and c.post_id = new.post_id

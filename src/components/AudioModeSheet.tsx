@@ -7,7 +7,7 @@
 // Opening, the pieces rise one after another. Dragging the stack down, each piece follows the finger a little more
 // than the one above it; let go past 180 pt (or flick) and it closes. The Log tile moved to Settings → Audio log.
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
-import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Modal, Platform, Pressable, StyleSheet, Text, TurboModuleRegistry, View } from 'react-native';
 import Animated, { Easing, SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
@@ -166,6 +166,7 @@ function Stack() {
                 <Text style={{ color: text, fontSize: 16, fontWeight: '700' }}>{t('fx.title')}</Text>
                 <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12 }}>{summary}</Text>
               </View>
+              <OutputChip fg={text} />
             </View>
           </Piece>
           </View>
@@ -295,6 +296,7 @@ const styles = StyleSheet.create({
   knob: { width: 26, height: 26, borderRadius: 13 },
   sleepPill: { height: 32, paddingLeft: 12, paddingRight: 10, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
   sleepMenu: { position: 'absolute', right: 10, bottom: 120, width: 170, padding: 6, borderRadius: 20 },
+  outChip: { height: 38, paddingLeft: 10, paddingRight: 12, borderRadius: 19, flexDirection: 'row', alignItems: 'center', gap: 6 },
   sleepRow: { height: 38, paddingHorizontal: 12, borderRadius: 13, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
 });
 
@@ -305,5 +307,46 @@ function DarkGlass({ radius }: { radius: number }) {
       <BlurView intensity={40} tint="dark" style={StyleSheet.absoluteFill} />
       <View style={[StyleSheet.absoluteFill, { borderRadius: radius, backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.28)' }]} />
     </View>
+  );
+}
+
+// Where the sound goes (iPhone only, react-airplay 2.0.1, MIT): the chip names the current output ("AirPods",
+// "Living room") and opens the phone's own picker. An app can't send sound to two Bluetooth devices itself; the
+// picker offers iOS's Share Audio and several AirPlay speakers. Hidden on Android and on builds made before the
+// library was added (its native part is missing there).
+const hasAirplay = Platform.OS === 'ios' && !!TurboModuleRegistry.get('NativeAirplay');
+type Airplay = typeof import('react-airplay');
+type Route = ReturnType<Airplay['getAvAudioSessionRoutes']>[number];
+const airplay = (): Airplay | null => {
+  if (!hasAirplay) return null;
+  try {
+    return require('react-airplay') as Airplay;
+  } catch {
+    return null;
+  }
+};
+
+function OutputChip({ fg }: { fg: string }) {
+  const t = useT();
+  const ap = airplay();
+  const [routes, setRoutes] = useState<Route[]>(() => (ap ? ap.getAvAudioSessionRoutes() : []));
+  useEffect(() => (ap ? ap.onAvAudioSessionRoutesChanged(setRoutes) : undefined), []); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!ap) return null;
+  const phone = (r: Route) => /BuiltIn/i.test(String(r.portType));
+  const names = Array.from(new Set(routes.map((r) => (phone(r) ? t('am.phone') : r.portName)))).filter(Boolean);
+  const name = names.join(' + ') || t('am.phone');
+  const pop = popMode.on;
+  return (
+    <Tap
+      kind="button"
+      radius={19}
+      haptic="select"
+      onPress={() => ap.showRoutePicker({ prioritizesVideoDevices: false })}
+      accessibilityLabel={`${t('am.output')}: ${name}`}
+      style={[styles.outChip, pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: popMode.ink } : { backgroundColor: 'rgba(255,255,255,0.14)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.3)' }]}
+    >
+      <Ionicons name="tv-outline" size={15} color={fg} />
+      <Text numberOfLines={1} style={{ color: fg, fontSize: 12.5, fontWeight: '700', maxWidth: 110 }}>{name}</Text>
+    </Tap>
   );
 }

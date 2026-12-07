@@ -8,7 +8,7 @@ create or replace function public.mutual_count(p_user uuid)
 returns int
 language sql
 stable
-security definer
+security invoker -- follows is readable by everyone, no extra rights needed
 set search_path = public
 as $$
   select case when auth.uid() is null then 0 else (
