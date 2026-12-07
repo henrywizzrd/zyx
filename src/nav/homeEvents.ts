@@ -9,3 +9,16 @@ export function onHomeReselect(f: () => void) {
     subs.delete(f);
   };
 }
+
+// A screen asks Root to switch the dock tab (e.g. Library's avatar menu → Settings)
+export type RequestableTab = 'home' | 'search' | 'library' | 'settings';
+const tabSubs = new Set<(t: RequestableTab) => void>();
+export function requestTab(t: RequestableTab) {
+  tabSubs.forEach((f) => f(t));
+}
+export function onTabRequest(f: (t: RequestableTab) => void) {
+  tabSubs.add(f);
+  return () => {
+    tabSubs.delete(f);
+  };
+}

@@ -1,0 +1,132 @@
+// Library controls (07/12, from Tyson's references):
+//  - SegmentSwitch: one rounded track with two options, the chosen one sits on a lighter pill that slides across
+//    (replaces the four Profile / Playlists / Albums / Artists buttons)
+//  - LibraryCornerPill: top right of Library in Playlists — a filter button (three lines) and the user's avatar in one
+//    glass capsule. Three lines open the filter menu, the avatar opens the account menu
+import React, { useEffect, useState } from 'react';
+import { Image, StyleSheet, Text, View } from 'react-native';
+import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import { Ionicons } from '@expo/vector-icons';
+import { Tap } from '../Tap';
+import { GlassFill } from '../Glass';
+import { useTheme } from '../../theme/ThemeProvider';
+import { POP_ACCENTS, popMode } from '../../theme/pop';
+
+const EASE_OUT = Easing.bezier(0.23, 1, 0.32, 1);
+const TRACK_H = 52;
+const INSET = 5;
+
+// "#RRGGBB" + alpha
+const alpha = (hex: string, a: number) => hex.slice(0, 7) + Math.round(a * 255).toString(16).padStart(2, '0');
+
+export function SegmentSwitch({ options, index, onChange }: { options: string[]; index: number; onChange: (i: number) => void }) {
+  const { theme } = useTheme();
+  const pop = popMode.on;
+  const { text, textSecondary } = theme.colors;
+  const [w, setW] = useState(0);
+  const segW = w > 0 ? (w - INSET * 2) / options.length : 0;
+  const x = useSharedValue(0);
+  useEffect(() => {
+    if (segW > 0) x.set(withTiming(index * segW, { duration: 200, easing: EASE_OUT }));
+  }, [index, segW, x]);
+  const thumbStyle = useAnimatedStyle(() => ({ transform: [{ translateX: x.get() }] }));
+
+  return (
+    <View
+      onLayout={(e) => {
+        const nw = e.nativeEvent.layout.width;
+        if (nw !== w) {
+          setW(nw);
+          x.set(index * ((nw - INSET * 2) / options.length)); // first layout: no slide
+        }
+      }}
+      style={[
+        styles.track,
+        { backgroundColor: alpha(text, 0.07), borderColor: alpha(text, 0.06) },
+        pop && { borderWidth: popMode.line, borderColor: popMode.ink },
+      ]}
+    >
+      {segW > 0 && (
+        <Animated.View
+          pointerEvents="none"
+          style={[
+            styles.thumb,
+            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : alpha(text, 0.13), borderColor: pop ? popMode.ink : alpha(text, 0.08) },
+            pop && { borderWidth: popMode.line },
+            thumbStyle,
+          ]}
+        />
+      )}
+      {options.map((label, i) => {
+        const on = i === index;
+        return (
+          <Tap
+            key={label}
+            kind="row"
+            radius={TRACK_H / 2}
+            haptic="select"
+            onPress={() => on || onChange(i)}
+            accessibilityRole="tab"
+            accessibilityState={{ selected: on }}
+            accessibilityLabel={label}
+            style={styles.seg}
+          >
+            <Text numberOfLines={1} style={[styles.segText, { color: on ? (pop ? '#111111' : text) : textSecondary }]}>
+              {label.toUpperCase()}
+            </Text>
+          </Tap>
+        );
+      })}
+    </View>
+  );
+}
+
+export function LibraryCornerPill({
+  avatar, avatarColor, initial, filtered, dot, onFilter, onAvatar, filterLabel, avatarLabel,
+}: {
+  avatar?: string;
+  avatarColor: string;
+  initial: string;
+  filtered: boolean; // a filter other than All is on: the lines take the accent colour
+  dot?: boolean; // unread notifications (blue dot on the avatar) — not used until notifications exist
+  onFilter: () => void;
+  onAvatar: () => void;
+  filterLabel: string;
+  avatarLabel: string;
+}) {
+  const { theme } = useTheme();
+  const { text } = theme.colors;
+  return (
+    <View style={styles.pill}>
+      <GlassFill radius={PILL_H / 2} solid={0.4} />
+      <Tap kind="button" radius={20} haptic="select" onPress={onFilter} hitSlop={6} accessibilityLabel={filterLabel} style={styles.filterBtn}>
+        <Ionicons name="filter" size={22} color={filtered ? theme.colors.accentText : text} />
+      </Tap>
+      <Tap kind="button" radius={AV / 2} onPress={onAvatar} hitSlop={6} accessibilityLabel={avatarLabel} style={styles.avWrap}>
+        <View style={[styles.av, { backgroundColor: avatarColor }]}>
+          {avatar ? (
+            <Image source={{ uri: avatar }} style={StyleSheet.absoluteFill} />
+          ) : (
+            <Text style={{ color: '#FFFFFF', fontWeight: '800', fontSize: 15 }}>{initial}</Text>
+          )}
+        </View>
+        {dot && <View style={[styles.dot, { borderColor: theme.colors.bg }]} />}
+      </Tap>
+    </View>
+  );
+}
+
+const PILL_H = 46;
+const AV = 36;
+
+const styles = StyleSheet.create({
+  track: { height: TRACK_H, borderRadius: TRACK_H / 2, borderCurve: 'continuous', borderWidth: 1, flexDirection: 'row', padding: INSET, overflow: 'hidden' },
+  thumb: { position: 'absolute', top: INSET, left: INSET, bottom: INSET, borderRadius: (TRACK_H - INSET * 2) / 2, borderWidth: 1 },
+  seg: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  segText: { fontSize: 14.5, fontWeight: '800', letterSpacing: 0.6 },
+  pill: { height: PILL_H, borderRadius: PILL_H / 2, flexDirection: 'row', alignItems: 'center', paddingLeft: 8, paddingRight: 5, gap: 4, overflow: 'visible' },
+  filterBtn: { width: 40, height: 36, alignItems: 'center', justifyContent: 'center' },
+  avWrap: { width: AV, height: AV },
+  av: { width: AV, height: AV, borderRadius: AV / 2, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  dot: { position: 'absolute', top: -2, right: -2, width: 12, height: 12, borderRadius: 6, borderWidth: 2, backgroundColor: '#3B82F6' },
+});

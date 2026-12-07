@@ -8,7 +8,7 @@ import { useMyPosts } from '../data/social';
 import { getPlaylists, useDbVersion } from '../data/db';
 import { useNav } from '../nav/Nav';
 import { PlaylistRows } from './PlaylistRows';
-import { PostCard } from './PostCard';
+import { LoopPost } from './feed/LoopPost';
 import { currentAccount } from '../data/auth';
 import { applyPatch, fetchPosts, onPostPatch } from '../data/community';
 import type { Post } from '../data/social';
@@ -130,7 +130,7 @@ export function ProfileFeed() {
           </Tap>
           {posts.length === 0
             ? empty('chatbubbles-outline', t('social.noPosts'))
-            : posts.map((p, i) => <PostCard key={p.id} post={p} showDivider={i < posts.length - 1} />)}
+            : posts.map((p) => <LoopPost key={p.id} post={p} />)}
         </View>
       )}
 
@@ -141,7 +141,7 @@ export function ProfileFeed() {
             ? <ActivityIndicator color={theme.colors.accentText} style={{ marginTop: 24 }} />
             : reposts.length === 0
               ? empty('repeat', t('community.noReposts'))
-              : reposts.map((p, i) => <PostCard key={p.id} post={{ ...p, repostedBy: undefined }} showDivider={i < reposts.length - 1} />))}
+              : reposts.map((p) => <LoopPost key={p.id} post={{ ...p, repostedBy: undefined }} />))}
 
       {tab === 'share' &&
         (!accId ? (

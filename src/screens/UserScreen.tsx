@@ -9,7 +9,7 @@ import { UserPage, useNav } from '../nav/Nav';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
 import { useActionSheet } from '../components/ActionSheet';
-import { PostCard } from '../components/PostCard';
+import { LoopPost } from '../components/feed/LoopPost';
 import { applyPatch, fetchPosts, fetchSharedPlaylists, getProfileCard, NeedAccount, onPostPatch, ProfileCard, setFollow, SharedPlaylist } from '../data/community';
 import { PlaylistRows } from '../components/PlaylistRows';
 import { currentAccount } from '../data/auth';
@@ -209,7 +209,7 @@ export function UserScreen({ page }: { page: UserPage }) {
     ) : reposts.length === 0 ? (
       <Text style={{ color: textSecondary, marginTop: 24 }}>{t('community.noReposts')}</Text>
     ) : (
-      reposts.map((p, i) => <PostCard key={p.id} post={{ ...p, repostedBy: undefined }} showDivider={i < reposts.length - 1} />)
+      reposts.map((p) => <LoopPost key={p.id} post={{ ...p, repostedBy: undefined }} />)
     );
   const playlistList =
     lists === null ? (
@@ -234,7 +234,7 @@ export function UserScreen({ page }: { page: UserPage }) {
     ) : posts.length === 0 ? (
       <Text style={{ color: textSecondary, marginTop: 24 }}>{t('community.noUserPosts')}</Text>
     ) : (
-      posts.map((p, i) => <PostCard key={p.id} post={p} showDivider={i < posts.length - 1} />)
+      posts.map((p) => <LoopPost key={p.id} post={p} />)
     );
   const postList = (
     <>

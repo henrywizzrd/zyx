@@ -49,7 +49,7 @@ import { useSession } from './src/data/auth';
 import { PlayerTransition } from './src/components/PlayerTransition';
 import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
-import { emitHomeReselect } from './src/nav/homeEvents';
+import { emitHomeReselect, onTabRequest } from './src/nav/homeEvents';
 import { CollectionScreen } from './src/screens/CollectionScreen';
 import { ArtistScreen } from './src/screens/ArtistScreen';
 import { FadeLayer, SwipeBack } from './src/nav/SwipeBack';
@@ -323,6 +323,10 @@ function Root() {
     }
     setTab(t);
   };
+  // Screens can ask for a dock tab (Library's avatar menu → Settings); the ref keeps the latest go()
+  const goRef = useRef(go);
+  goRef.current = go;
+  useEffect(() => onTabRequest((t) => goRef.current(t)), []);
   // Android back button, one step at a time: close the player, then the top page, then go back to Home; on Home the
   // system default runs (leave the app). It used to handle only open pages, so Back on the player or on a tab left
   // the app (user report 30/11). The single handler lives here because the player and the tabs are state of Root.

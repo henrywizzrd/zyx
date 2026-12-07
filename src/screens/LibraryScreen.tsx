@@ -47,6 +47,8 @@ import { userLink } from '../data/shareLink';
 import { getHoursThisMonth, useDbVersion } from '../data/db';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { Share } from 'react-native';
+import { LibraryCornerPill, SegmentSwitch } from '../components/kit/LibrarySwitch';
+import { requestTab } from '../nav/homeEvents';
 
 const H_PAD = 16;
 const COVER_H = 520; // chiều cao vùng ảnh bìa: phủ phần đầu trang rồi mờ dần xuống tận danh sách
@@ -284,7 +286,43 @@ export function LibraryScreen() {
     setLibraryOrder(full.map((id) => (shown.has(id) ? ids[k++] : id)));
   };
   const toggleFilter = (f: Exclude<Filter, 'all'>) => setFilter((cur) => (cur === f ? 'all' : f));
+  // Profile / Playlists switch (07/12): Playlists comes back to the filter that was on before (All, Albums...)
+  const lastListFilter = useRef<Exclude<Filter, 'profile'>>('playlist');
+  if (filter !== 'profile') lastListFilter.current = filter;
+  const showSection = (i: number) => setFilter(i === 0 ? 'profile' : lastListFilter.current);
+  // Three lines in the corner pill: what the list shows
+  const openFilterMenu = () =>
+    actions.openActions({ title: t('lib.filter') }, (
+      [
+        ['all', t('lib.all'), 'apps-outline'],
+        ['playlist', t('lib.playlists'), 'list-outline'],
+        ['album', t('lib.albums'), 'disc-outline'],
+        ['artist', t('lib.artists'), 'mic-outline'],
+      ] as const
+    ).map(([f, label, icon]) => ({ label, icon, on: filter === f, run: () => setFilter(f) })));
+  // Avatar in the corner pill: account things (what the old ··· menu held, plus Museum and Settings)
+  const openAvatarMenu = () =>
+    actions.openActions({ title: profile.name, subtitle: profile.tag ? `#${profile.tag}` : undefined, thumb: profile.avatar, round: true }, [
+      { label: t('museum.rowTitle'), icon: 'calendar-outline', run: () => push({ type: 'stats' }) },
+      { label: t('tab.settings'), icon: 'settings-outline', run: () => requestTab('settings') },
+      { label: t('import.title'), icon: 'add-circle-outline', run: () => push({ type: 'import' }) },
+      { label: t('profile.myQr'), icon: 'qr-code-outline', run: () => void setTimeout(openMyQr, 250) },
+      { label: t('profile.share'), icon: 'share-outline', run: () => void setTimeout(shareMine, 250) },
+    ]);
+  const cornerPill = (
+    <LibraryCornerPill
+      avatar={profile.avatar}
+      avatarColor={profile.avatarColor}
+      initial={profile.name.slice(0, 1).toUpperCase()}
+      filtered={filter !== 'all' && filter !== 'playlist'}
+      onFilter={openFilterMenu}
+      onAvatar={openAvatarMenu}
+      filterLabel={t('lib.filter')}
+      avatarLabel={t('lib.account')}
+    />
+  );
 
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const filterBtn = (label: string, on: boolean, onPress: () => void) => (
     <View key={label} style={{ flex: 1, minWidth: 0 }}>
       <PopButton height={44} fill={on ? (pop ? POP_ACCENTS.yellow : accent) : undefined} accessibilityLabel={label} onPress={onPress} style={{ width: '100%', paddingHorizontal: 4 }}>
@@ -596,6 +634,8 @@ export function LibraryScreen() {
   );
 
   void popHero;
+  void filterBtn; // the old four buttons, kept until the switch has been tried on phones
+  void toggleFilter;
   void underCover;
   void heroShadow;
   // ================= Màn hình ngang =================
@@ -606,8 +646,6 @@ export function LibraryScreen() {
     const menu: { id: Exclude<Filter, 'all'>; label: string; icon: React.ComponentProps<typeof Ionicons>['name'] }[] = [
       { id: 'profile', label: t('lib.profile'), icon: 'person-circle-outline' },
       { id: 'playlist', label: t('lib.playlists'), icon: 'list-outline' },
-      { id: 'album', label: t('lib.albums'), icon: 'disc-outline' },
-      { id: 'artist', label: t('lib.artists'), icon: 'mic-outline' },
     ];
     const lightText = '#FFFFFF'; // thẻ luôn có lớp tối phủ lên nên chữ trắng
     return (
@@ -653,9 +691,9 @@ export function LibraryScreen() {
           </View>
           <View style={{ marginTop: 14, gap: 4 }}>
             {menu.map((m) => {
-              const on = filter === m.id;
+              const on = m.id === 'profile' ? filter === 'profile' : filter !== 'profile';
               return (
-                <PopCard key={m.id} radius={14} onPress={() => toggleFilter(m.id)} fill={on ? (pop ? POP_ACCENTS.yellow : theme.colors.accent) : undefined} style={{ marginBottom: 6 }} innerStyle={styles.menuRow} accessibilityLabel={m.label}>
+                <PopCard key={m.id} radius={14} onPress={() => showSection(m.id === 'profile' ? 0 : 1)} fill={on ? (pop ? POP_ACCENTS.yellow : theme.colors.accent) : undefined} style={{ marginBottom: 6 }} innerStyle={styles.menuRow} accessibilityLabel={m.label}>
                   <Ionicons name={m.icon} size={22} color={on && pop ? '#111111' : text} />
                   <Text style={{ flex: 1, color: on && pop ? '#111111' : text, fontSize: 16, fontWeight: '700' }}>{m.label}</Text>
                   <Ionicons name="chevron-forward" size={18} color={on && pop ? '#111111' : textSecondary} />
@@ -673,6 +711,7 @@ export function LibraryScreen() {
               </View>
             ) : (
               <>
+                <View style={{ paddingHorizontal: H_PAD, alignItems: 'flex-end', marginBottom: 6 }}>{cornerPill}</View>
                 {listControls}
                 <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>{renderItems()}</View>
               </>
@@ -694,14 +733,18 @@ export function LibraryScreen() {
         <View style={{ paddingTop: pad.top + 10, paddingHorizontal: H_PAD }}>
           <View style={styles.libHead}>
             <Text style={[{ color: theme.colors.text, fontSize: 30, fontWeight: '800', letterSpacing: -0.6 }, df]}>{t('tab.library')}</Text>
-            <Tap kind="button" radius={21} shadow="fill" onPress={openLibMore} accessibilityLabel={t('profile.more')} style={styles.libMore}>
-              {(p) => (
-                <>
-                  <GlassFill radius={21} solid={0.4} slab press={p} />
-                  <Ionicons name="ellipsis-horizontal" size={18} color={theme.colors.text} />
-                </>
-              )}
-            </Tap>
+            {filter === 'profile' ? (
+              <Tap kind="button" radius={21} shadow="fill" onPress={openLibMore} accessibilityLabel={t('profile.more')} style={styles.libMore}>
+                {(p) => (
+                  <>
+                    <GlassFill radius={21} solid={0.4} slab press={p} />
+                    <Ionicons name="ellipsis-horizontal" size={18} color={theme.colors.text} />
+                  </>
+                )}
+              </Tap>
+            ) : (
+              cornerPill
+            )}
           </View>
           <View style={{ marginTop: 14 }}>
             <ProfileHeroCard
@@ -729,12 +772,9 @@ export function LibraryScreen() {
           </View>
         </View>
 
-        {/* Filter chips as 4 equal Pop buttons (04/12): selected = yellow, labels shrink instead of overflowing */}
-        <View style={{ paddingHorizontal: H_PAD, marginTop: 28, flexDirection: 'row', gap: 10 }}>
-          {filterBtn(t('lib.profile'), filter === 'profile', () => toggleFilter('profile'))}
-          {filterBtn(t('lib.playlists'), filter === 'playlist', () => toggleFilter('playlist'))}
-          {filterBtn(t('lib.albums'), filter === 'album', () => toggleFilter('album'))}
-          {filterBtn(t('lib.artists'), filter === 'artist', () => toggleFilter('artist'))}
+        {/* Profile / Playlists switch (07/12); Albums and Artists moved into the filter menu of the corner pill */}
+        <View style={{ paddingHorizontal: H_PAD, marginTop: 28 }}>
+          <SegmentSwitch options={[t('lib.profile'), t('lib.playlists')]} index={filter === 'profile' ? 0 : 1} onChange={showSection} />
         </View>
 
         {/* Mục Profile: bài đăng / đăng lại / share thay cho danh sách thư viện */}
