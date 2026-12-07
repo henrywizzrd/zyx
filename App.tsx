@@ -4,6 +4,7 @@ import { reportPreviousRun } from './src/data/blackbox';
 import { beginMotion, endMotion, JankMonitor, setPerfInfo, useRenderProbe, heapMB } from './src/components/JankMonitor';
 import { updateCoverTint } from './src/theme/coverTint';
 import { LogScreen } from './src/screens/LogScreen';
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 import { StatsScreen } from './src/screens/StatsScreen';
 import { HomeEditScreen } from './src/screens/HomeEditScreen';
 import { AppleDock } from './src/components/AppleDock';
@@ -28,8 +29,10 @@ import { ActionSheetProvider } from './src/components/ActionSheet';
 import { Freeze } from './src/components/Freeze';
 import { GenreScreen } from './src/screens/GenreScreen';
 import { SectionScreen } from './src/screens/SectionScreen';
+import { MuseumScreen } from './src/screens/MuseumScreen';
 import { AudioModeHost } from './src/components/AudioModeSheet';
 import { QrSheetHost } from './src/components/QrSheet';
+import { QrScannerHost } from './src/components/QrScanner';
 import { PresenceReporter } from './src/components/PresenceReporter';
 import { TabId } from './src/theme/types';
 import { DropPreview } from './src/components/DropPreview';
@@ -435,6 +438,7 @@ function Root() {
       <UpdateNotice />
       <AudioModeHost />
       <QrSheetHost />
+      <QrScannerHost />
       <PresenceReporter />
       <View style={{ flex: 1 }}>
         <ContentArea>
@@ -471,7 +475,8 @@ function Root() {
                 ) : pg.type === 'log' ? (
                   <LogScreen day={pg.day} />
                 ) : pg.type === 'stats' ? (
-                  <StatsScreen />
+                  // Your Museum replaces the listening stats page (redesign 07/12); StatsScreen stays in the repo
+                  <MuseumScreen />
                 ) : pg.type === 'homeEdit' ? (
                   <HomeEditScreen />
                 ) : pg.type === 'dock' ? (

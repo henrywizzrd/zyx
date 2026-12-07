@@ -44,6 +44,8 @@ type Props = {
   closeLabel: string;
   loadingLabel?: string;
   lazy?: { more: boolean; loading: boolean; onNeedMore: () => void };
+  footer?: React.ReactNode; // extra buttons under the deck (Museum: Use my photo, Caption)
+  onFront?: (index: number) => void; // the card now in front (after a swipe or a tap on a side card)
 };
 
 const CARD_GAP = 16;
@@ -63,7 +65,7 @@ export function CardDeck(p: Props) {
   );
 }
 
-function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLabel, closeLabel, loadingLabel, lazy }: Props) {
+function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLabel, closeLabel, loadingLabel, lazy, footer, onFront }: Props) {
   const { theme } = useTheme();
   const pop = popMode.on;
   const n = items.length;
@@ -83,6 +85,7 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
   const settle = (target: number) => {
     swipedAt.current = Date.now();
     setIdx(target);
+    if (n) onFront?.(loop ? mod(target, n) : target);
     if (lazy && lazy.more && !lazy.loading && target >= n - 3) lazy.onNeedMore();
   };
   // the gesture calls this through a ref, so it always sees the current list length and lazy state
@@ -185,6 +188,7 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
         )}
         {!lazy && n > 12 && <Text style={[styles.hint, { color: fg }]}>{`${front + 1} / ${n}`}</Text>}
         {!!hint && <Text style={[styles.hint, { color: fg }]}>{hint}</Text>}
+        {footer}
         {lazy?.loading && (
           <View style={styles.loading}>
             <ActivityIndicator size="small" color={fg} />

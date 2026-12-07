@@ -266,6 +266,14 @@
         }
       ],
       [
+        "expo-camera",
+        {
+          "cameraPermission": "ZYX cần dùng camera để quét mã QR kết bạn và chụp ảnh cho profile.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      [
         "@sentry/react-native/expo",
         {
           "url": "https://de.sentry.io/",
