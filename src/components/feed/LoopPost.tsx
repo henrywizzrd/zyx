@@ -12,6 +12,7 @@ import { useTheme } from '../../theme/ThemeProvider';
 import { popMode } from '../../theme/pop';
 import { useNav } from '../../nav/Nav';
 import { currentAccount } from '../../data/auth';
+import { useProfile } from '../../data/profile';
 import { emitPostPatch, NeedAccount, setLike, setRepost, sharedPlaylistCover } from '../../data/community';
 import { getPlaylist } from '../../data/db';
 import { Post, timeAgo } from '../../data/social';
@@ -41,8 +42,10 @@ export function LoopPost({ post }: { post: Post }) {
   const pop = popMode.on;
   const a = post.attach;
   const cover = useAttachCover(a);
-  const author = post.author;
-  const mine = !author || author.id === currentAccount()?.id;
+  // A post saved on this phone has no author (= me): show my own name and photo, not "?"
+  const me = useProfile();
+  const author = post.author ?? { id: currentAccount()?.id, name: me.name, tag: me.tag, color: me.avatarColor, avatar: me.avatar };
+  const mine = !post.author || post.author.id === currentAccount()?.id;
   const openUser = (id?: string) => id && push({ type: 'user', id });
 
   const like = () => {
