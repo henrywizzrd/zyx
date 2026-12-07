@@ -1,3 +1,4 @@
+import { isLightBg } from '../theme/accents';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ActivityIndicator, Animated as RNAnimated, Image, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Share,
@@ -411,7 +412,8 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
 
   const sheetView = content ? (
         <View style={[StyleSheet.absoluteFill, { zIndex: 300 }]} pointerEvents={shown ? 'auto' : 'none'}>
-          <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.45)' }, backdropStyle]}>
+          {/* dim behind the sheet: 45% black turned light themes a muddy grey (07/12) — light themes get a soft dim */}
+          <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: !dark && isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.16)' : 'rgba(0,0,0,0.4)' }, backdropStyle]}>
             <Pressable style={{ flex: 1 }} onPress={close} />
           </Animated.View>
           <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={styles.kav} pointerEvents="box-none">
