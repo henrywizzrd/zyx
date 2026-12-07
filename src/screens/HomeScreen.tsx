@@ -24,6 +24,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, LayoutChangeEvent, Modal, PixelRatio, Pressable, RefreshControl, ScrollView, StyleSheet, Switch, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import Animated, { Easing, FadeIn, FadeOut, SharedValue, useAnimatedReaction, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { setDockCollapsed, useDockCollapse } from '../components/dockCollapse';
+import { Prof } from '../components/JankMonitor';
 import { onHomeReselect } from '../nav/homeEvents';
 import { log } from '../data/applog';
 import { Ionicons } from '@expo/vector-icons';
@@ -1096,9 +1097,11 @@ export function HomeScreen() {
   return (
     <View style={{ flex: 1 }}>
       <GlassScroll y={homeY}>
-        <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} rowEnter={rowEnter} />
+        <Prof id="Home.list">
+          <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} rowEnter={rowEnter} />
+        </Prof>
       </GlassScroll>
-      {pill}
+      <Prof id="Home.bar">{pill}</Prof>
       <TopCluster top={rowTop + (SWITCH_H - CLUSTER_H) / 2} onFilter={openHomeFilter} filtered={homeFiltered} filterLabel={t('home.edit.title')} />
     </View>
   );
@@ -1165,9 +1168,14 @@ function HomeList({
 }) {
   const { theme } = useTheme();
   const pad = useContentInsets();
-  const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, community);
+  // 07/12: once Feed has been opened its posts and follow row stay built and are only hidden on Song / Live, so
+  // switching back does not build them again (that was most of the lag between the bar and the page)
+  const feedBuilt = useRef(false);
+  if (community) feedBuilt.current = true;
+  const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, feedBuilt.current);
   const { accent, accentText } = theme.colors;
-  const rows = community ? (posts ?? []) : [];
+  const rows = feedBuilt.current ? (posts ?? []) : [];
+  const hide = { display: community ? ('flex' as const) : ('none' as const) };
   return (
     <Animated.FlatList
       ref={listRef}
@@ -1187,17 +1195,25 @@ function HomeList({
       contentContainerStyle={{ paddingTop: pad.top + 16, paddingBottom: pad.bottom + pad.endPadding, paddingLeft: pad.left + PAD, paddingRight: pad.right + PAD }}
       ListHeaderComponent={
         <>
-          {header}
-          {body}
-          {community && <FollowRow />}
+          <Prof id="Home.header">{header}</Prof>
+          <Prof id="Home.song+live">{body}</Prof>
+          {feedBuilt.current && (
+            <View style={hide}>
+              <Prof id="Home.followRow">
+                <FollowRow />
+              </Prof>
+            </View>
+          )}
         </>
       }
       ListEmptyComponent={community ? <CommunityEmpty posts={posts} error={error} refresh={() => refresh()} /> : undefined}
       ListFooterComponent={community && posts?.length && more ? <ActivityIndicator color={accentText} style={{ marginVertical: 16 }} /> : undefined}
       renderItem={({ item, index }) => (
         // only the first rows, and only right after the tab changed, slide in with the tab (never while scrolling)
-        <Animated.View entering={rowEnter(index)}>
-          <LoopPost post={item} />
+        <Animated.View entering={community ? rowEnter(index) : undefined} style={hide}>
+          <Prof id="Home.post">
+            <LoopPost post={item} />
+          </Prof>
         </Animated.View>
       )}
     />

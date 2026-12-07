@@ -50,6 +50,7 @@ import { PlayerTransition } from './src/components/PlayerTransition';
 import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
 import { emitHomeReselect, onTabRequest } from './src/nav/homeEvents';
+import { Prof } from './src/components/JankMonitor';
 import { CreateRoomScreen } from './src/screens/CreateRoomScreen';
 import { getActiveRoom } from './src/data/rooms';
 import { CollectionScreen } from './src/screens/CollectionScreen';
@@ -219,7 +220,7 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
         if (!el) return null;
         return (
           <TabPane key={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id}>
-            {el}
+            <Prof id={`tab ${id}`}>{el}</Prof>
           </TabPane>
         );
       })}

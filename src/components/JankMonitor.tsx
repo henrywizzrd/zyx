@@ -260,3 +260,19 @@ export function JankMonitor() {
   });
   return null;
 }
+
+// ---------------- Which part of a screen is slow (07/12) ----------------
+// Wrap a part in <Prof id="Home.header">: when it renders, the time from the start of its render to the end of its
+// commit (its children included, they finish first) is logged if it is 12 ms or more, so a slow "vẽ lại Home" can be
+// traced to the part that costs it. Works in release builds (React's own Profiler only reports in dev).
+export function Prof({ id, children }: { id: string; children: React.ReactNode }) {
+  const t0 = performance.now();
+  const n = useRef(0);
+  n.current++;
+  useLayoutEffect(() => {
+    const dt = performance.now() - t0;
+    if (dt < 12 || dt > 1000 || justResumed()) return;
+    log('jank', `đo ${id}: ${Math.round(dt)}ms (${n.current === 1 ? 'dựng mới' : 'vẽ lại'})`);
+  });
+  return <>{children}</>;
+}
