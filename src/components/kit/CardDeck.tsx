@@ -8,7 +8,7 @@
 // The swipe runs on the UI thread (shared value `pos` = which card is in front, as a float). React only re-renders
 // when a swipe settles. Tap the front card to pick it, tap a side card to bring it to the front.
 import React, { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Modal, PixelRatio, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Modal, PixelRatio, Pressable, StyleSheet, Text, View } from 'react-native';
 import Animated, { SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
@@ -152,7 +152,9 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
           <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(8,8,12,0.45)' }]} />
         </>
       )}
-      <View style={styles.wrap}>
+      {/* 07/12: no × button — a tap anywhere outside the cards and buttons closes the deck (the cards and buttons
+          take their own taps first; empty space, titles and the stage around the cards fall through to this) */}
+      <Pressable style={styles.wrap} onPress={() => Date.now() - swipedAt.current > 300 && onClose()} accessibilityRole="button" accessibilityLabel={closeLabel}>
         <Text style={[styles.title, { color: fg }]}>{title}</Text>
         {!!meta && <Text style={[styles.meta, { color: fg }]}>{meta}</Text>}
         <GestureDetector gesture={pan}>
@@ -195,17 +197,7 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
             {!!loadingLabel && <Text style={{ color: fg, fontSize: 12, opacity: 0.7 }}>{loadingLabel}</Text>}
           </View>
         )}
-      </View>
-      <Tap
-        kind="button"
-        radius={20}
-        onPress={onClose}
-        hitSlop={10}
-        accessibilityLabel={closeLabel}
-        style={[styles.close, pop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.12)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.35)' }]}
-      >
-        <Ionicons name="close" size={20} color={fg} />
-      </Tap>
+      </Pressable>
     </GestureHandlerRootView>
   );
 }
