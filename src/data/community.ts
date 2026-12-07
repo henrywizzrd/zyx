@@ -280,3 +280,82 @@ export async function getMyFollowers(limit = 3): Promise<FollowerPeek | null> {
       .map((p: any) => ({ id: p.id, name: nameOf(p), avatar: p.avatar_url ?? undefined, color: p.avatar_color || COLOR })),
   };
 }
+
+// ---------------- Feed redesign (07/12): comment threads, comment likes, people I follow ----------------
+// Threads and comment likes need supabase/018_comment_threads.sql. Until it runs, comments come back flat and
+// without likes (`threads: false`), and replies are sent as plain comments.
+export interface ThreadComment extends Comment {
+  parentId: string | null;
+  likes: number;
+  liked: boolean;
+}
+export async function fetchCommentTree(postId: string): Promise<{ list: ThreadComment[]; threads: boolean }> {
+  const base = await fetchComments(postId);
+  const ids = base.map((c) => c.id);
+  let parents = new Map<string, string | null>();
+  let threads = true;
+  if (ids.length) {
+    const p = await sb().from('post_comments').select('id, parent_id').in('id', ids);
+    if (p.error) threads = false;
+    else parents = new Map((p.data ?? []).map((r: any) => [r.id as string, (r.parent_id as string | null) ?? null]));
+  }
+  const likeCount = new Map<string, number>();
+  const mine = new Set<string>();
+  const me = currentAccount()?.id;
+  if (threads && ids.length) {
+    const l = await sb().from('comment_likes').select('comment_id, user_id').in('comment_id', ids);
+    if (!l.error)
+      for (const r of (l.data ?? []) as any[]) {
+        likeCount.set(r.comment_id, (likeCount.get(r.comment_id) ?? 0) + 1);
+        if (r.user_id === me) mine.add(r.comment_id);
+      }
+  }
+  return { threads, list: base.map((c) => ({ ...c, parentId: parents.get(c.id) ?? null, likes: likeCount.get(c.id) ?? 0, liked: mine.has(c.id) })) };
+}
+
+export async function addReply(postId: string, text: string, parentId: string | null) {
+  requireAccount();
+  const body = text.trim().slice(0, 500);
+  if (parentId) {
+    const { error } = await sb().from('post_comments').insert({ post_id: postId, body, parent_id: parentId });
+    if (!error) return;
+    // the server has no threads yet: send it as a plain comment
+    if (!/parent_id|column/i.test(error.message)) throw error;
+  }
+  const { error } = await sb().from('post_comments').insert({ post_id: postId, body });
+  if (error) throw error;
+}
+
+export async function setCommentLike(commentId: string, like: boolean) {
+  const acc = requireAccount();
+  if (like) {
+    const { error } = await sb().from('comment_likes').insert({ comment_id: commentId });
+    if (error && error.code !== '23505') throw error;
+  } else {
+    const { error } = await sb().from('comment_likes').delete().eq('comment_id', commentId).eq('user_id', acc.id);
+    if (error) throw error;
+  }
+}
+
+// People I follow, newest follow first
+export async function getFollowingIds(limit = 30): Promise<string[]> {
+  const acc = currentAccount();
+  if (!acc) return [];
+  const { data, error } = await sb().from('follows').select('followee').eq('follower', acc.id).order('created_at', { ascending: false }).limit(limit);
+  if (error) throw error;
+  return (data ?? []).map((r: any) => r.followee as string);
+}
+
+// "New from people you follow": each followed person who posted in the last 24 hours, with those posts (own posts
+// only, not reposts), newest person first
+export async function fetchFollowing24h(): Promise<{ user: Post['author'] & { id: string }; posts: Post[] }[]> {
+  const ids = await getFollowingIds(30);
+  const since = Date.now() - 24 * 3600_000;
+  const out = await Promise.all(
+    ids.map(async (id) => {
+      const posts = (await fetchPosts(id, undefined, undefined, 8).catch(() => [] as Post[])).filter((p) => !p.repostedBy && p.createdAt >= since);
+      return posts.length && posts[0].author ? { user: { ...posts[0].author, id }, posts } : null;
+    })
+  );
+  return out.filter((x): x is NonNullable<typeof x> => !!x).sort((a, b) => b.posts[0].createdAt - a.posts[0].createdAt);
+}

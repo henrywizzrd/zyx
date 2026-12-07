@@ -6,7 +6,8 @@ import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
-import { PostCard } from '../components/PostCard';
+import { LoopPost } from '../components/feed/LoopPost';
+import { FollowRow } from '../components/feed/FollowRow';
 import { feedKey, useFeed } from '../components/FeedList';
 import { squareRadius } from '../components/Glass';
 import { Tap } from '../components/Tap';
@@ -34,12 +35,15 @@ export function FeedScreen() {
         refreshControl={<RefreshControl refreshing={refreshing} onRefresh={() => refresh(true)} tintColor={accent} colors={[accent]} />}
         contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}
         ListHeaderComponent={
+          <>
           <View style={styles.head}>
             <Tap kind="button" radius={BACK_R} onPress={goBack} hitSlop={10} style={[styles.back, { borderRadius: BACK_R, backgroundColor: surface }]}>
               <Ionicons name="chevron-back" size={22} color={text} />
             </Tap>
             <Text style={{ color: text, fontSize: 28, fontWeight: '800' }}>{t('community.feed')}</Text>
           </View>
+          <FollowRow />
+          </>
         }
         ListEmptyComponent={
           posts === null && !error ? (
@@ -53,7 +57,7 @@ export function FeedScreen() {
           )
         }
         ListFooterComponent={posts?.length && more ? <ActivityIndicator color={accentText} style={{ marginVertical: 16 }} /> : undefined}
-        renderItem={({ item, index }) => <PostCard post={item} showDivider={index < (posts?.length ?? 0) - 1} />}
+        renderItem={({ item }) => <LoopPost post={item} />}
       />
     </View>
   );

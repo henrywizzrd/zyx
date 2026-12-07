@@ -4,7 +4,8 @@ import { SplitPane } from '../components/SplitPane';
 import { GlassFill, glassShadow, solidShadow, squareRadius } from '../components/Glass';
 import { Tap } from '../components/Tap';
 import { artistRefKey, ArtistRef, explore, findArtist, homeFeed, loadTrending, once, useRemote } from '../data/homeData';
-import { PostCard } from '../components/PostCard';
+import { LoopPost } from '../components/feed/LoopPost';
+import { FollowRow } from '../components/feed/FollowRow';
 import { RoomsPanel } from '../components/RoomsPanel';
 import { HOME_TAB_ORDER, HomeBento } from '../components/HomeBento';
 import { HomeSwitcher } from '../components/HomeSwitcher';
@@ -87,8 +88,9 @@ function CommunityInline() {
   if (!posts?.length) return <CommunityEmpty posts={posts} error={error} refresh={() => refresh()} />;
   return (
     <>
-      {posts.map((p, i) => (
-        <PostCard key={feedKey(p)} post={p} showDivider={i < posts.length - 1} />
+      <FollowRow />
+      {posts.map((p) => (
+        <LoopPost key={feedKey(p)} post={p} />
       ))}
       {more && (
         <Tap kind="button" radius={12} onPress={loadMore} style={{ alignSelf: 'center', paddingVertical: 16 }}>
@@ -1091,6 +1093,7 @@ function HomeList({
         <>
           {header}
           {body}
+          {community && <FollowRow />}
         </>
       }
       ListEmptyComponent={community ? <CommunityEmpty posts={posts} error={error} refresh={() => refresh()} /> : undefined}
@@ -1098,7 +1101,7 @@ function HomeList({
       renderItem={({ item, index }) => (
         // only the first rows, and only right after the tab changed, slide in with the tab (never while scrolling)
         <Animated.View entering={rowEnter(index)}>
-          <PostCard post={item} showDivider={index < rows.length - 1} />
+          <LoopPost post={item} />
         </Animated.View>
       )}
     />

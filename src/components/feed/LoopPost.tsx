@@ -1,0 +1,182 @@
+// A post in the Feed, Loop layout (redesign 07/12): the music cover fills a tall rounded image; on it the author
+// (avatar, name, the song), the "n liked" pill at the bottom right; at the bottom left a notch is cut out of the
+// image (page colour, with rounded inner corners drawn in SVG) holding like / comment / repost / share. Under the
+// image: the text, then the comments (InlineComments). A post without a cover is a glass card with the same parts.
+import React, { useRef } from 'react';
+import { Image, PixelRatio, Share, StyleSheet, Text, View } from 'react-native';
+import Svg, { Path } from 'react-native-svg';
+import { LinearGradient } from 'expo-linear-gradient';
+import { Ionicons } from '@expo/vector-icons';
+import { useT } from '../../i18n';
+import { useTheme } from '../../theme/ThemeProvider';
+import { popMode } from '../../theme/pop';
+import { useNav } from '../../nav/Nav';
+import { currentAccount } from '../../data/auth';
+import { emitPostPatch, NeedAccount, setLike, setRepost } from '../../data/community';
+import { Post, timeAgo } from '../../data/social';
+import { useActionSheet } from '../ActionSheet';
+import { SmartImage } from '../Cover';
+import { GlassFill } from '../Glass';
+import { Tap } from '../Tap';
+import { useOpenAttachment } from '../PostCard';
+import { onImagePill, onImageText } from '../kit/pill';
+import { InlineComments, InlineHandle } from './InlineComments';
+
+const IMG_H = 380;
+const CUT_W = 176;
+const CUT_H = 52;
+const R = 22; // the notch's inner corner radius
+// the page-coloured corner outside a circle centred at the box's top-right (fills the corner of the notch)
+const CORNER = `M0 0 L0 ${R} L${R} ${R} A${R} ${R} 0 0 1 0 0 Z`;
+
+export function LoopPost({ post }: { post: Post }) {
+  const t = useT();
+  const { theme } = useTheme();
+  const sheet = useActionSheet();
+  const { push } = useNav();
+  const openAttach = useOpenAttachment();
+  const comments = useRef<InlineHandle | null>(null);
+  const { text, textSecondary, bg } = theme.colors;
+  const pop = popMode.on;
+  const a = post.attach;
+  const cover = a?.thumb && /^https?:/i.test(a.thumb) ? a.thumb : undefined;
+  const author = post.author;
+  const mine = !author || author.id === currentAccount()?.id;
+  const openUser = (id?: string) => id && push({ type: 'user', id });
+
+  const like = () => {
+    if (!post.remote) return;
+    const liked = !post.liked;
+    emitPostPatch({ id: post.id, liked, likes: Math.max(0, post.likes + (liked ? 1 : -1)) });
+    setLike(post.id, liked).catch((e) => {
+      emitPostPatch({ id: post.id, liked: post.liked, likes: post.likes });
+      sheet.toast(t(e instanceof NeedAccount ? 'community.needAccount' : 'community.failed'));
+    });
+  };
+  const repost = () => {
+    if (!post.remote || mine) return;
+    const reposted = !post.reposted;
+    emitPostPatch({ id: post.id, reposted, reposts: Math.max(0, (post.reposts ?? 0) + (reposted ? 1 : -1)) });
+    sheet.toast(t(reposted ? 'community.reposted' : 'community.unreposted'));
+    setRepost(post.id, reposted).catch((e) => {
+      emitPostPatch({ id: post.id, reposted: post.reposted, reposts: post.reposts });
+      sheet.toast(t(e instanceof NeedAccount ? 'community.needAccount' : 'community.failed'));
+    });
+  };
+  const share = () => Share.share({ message: [post.text, a ? `♪ ${a.title}${a.subtitle ? ' — ' + a.subtitle : ''}` : ''].filter(Boolean).join('\n') }).catch(() => {});
+
+  const ink = popMode.ink;
+  const iconC = pop ? ink : text;
+  const actions = (
+    <>
+      <Tap kind="button" radius={16} haptic="light" onPress={like} hitSlop={6} accessibilityLabel={t('cm.like')}>
+        <Ionicons name={post.liked ? 'heart' : 'heart-outline'} size={23} color={post.liked ? '#E5484D' : iconC} />
+      </Tap>
+      <Tap kind="button" radius={16} onPress={() => { comments.current?.showAll(); comments.current?.focus(); }} hitSlop={6} accessibilityLabel={t('community.comments')}>
+        <Ionicons name="chatbubble-outline" size={21} color={iconC} />
+      </Tap>
+      <Tap kind="button" radius={16} onPress={repost} disabled={mine} hitSlop={6} accessibilityLabel={t('community.reposted')} style={{ opacity: mine ? 0.35 : 1 }}>
+        <Ionicons name="repeat" size={23} color={post.reposted ? theme.colors.accentText : iconC} />
+      </Tap>
+      <Tap kind="button" radius={16} onPress={share} hitSlop={6} accessibilityLabel={t('sheet.share')}>
+        <Ionicons name="paper-plane-outline" size={21} color={iconC} />
+      </Tap>
+    </>
+  );
+  const face = (size: number) => (
+    <View style={[styles.face, { width: size, height: size, borderRadius: size / 2, backgroundColor: author?.color ?? theme.colors.surface }]}>
+      {author?.avatar ? <Image source={{ uri: author.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#fff', fontWeight: '800', fontSize: size * 0.4 }}>{(author?.name ?? '?').slice(0, 1).toUpperCase()}</Text>}
+    </View>
+  );
+  const head = (
+    <Text numberOfLines={1} style={{ color: text, fontSize: 14, fontWeight: '700' }} onPress={() => openUser(author?.id)}>
+      {author?.name ?? ''}
+      <Text style={{ color: textSecondary, fontWeight: '500', fontSize: 12 }}>{` · ${timeAgo(post.createdAt, theme.language)}`}</Text>
+    </Text>
+  );
+
+  return (
+    <View style={styles.post}>
+      {post.repostedBy && (
+        <Text numberOfLines={1} style={[styles.repost, { color: textSecondary }]}>
+          <Ionicons name="repeat" size={13} color={textSecondary} /> {t('community.xReposted', { name: post.repostedBy.name })}
+        </Text>
+      )}
+      {cover ? (
+        <View style={[styles.img, pop && { borderWidth: 2.5, borderColor: ink }]}>
+          <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
+            <Tap kind="card" radius={26} onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityLabel={a?.title}>
+              <SmartImage url={cover} size={Math.round(420 * PixelRatio.get())} style={StyleSheet.absoluteFill} />
+              <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.25)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
+            </Tap>
+            <View style={styles.top}>
+              <Tap kind="button" radius={20} onPress={() => openUser(author?.id)} style={[styles.ring, { backgroundColor: theme.colors.accent }]}>
+                <View style={styles.ringIn}>{face(32)}</View>
+              </Tap>
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text numberOfLines={1} style={styles.topName} onPress={() => openUser(author?.id)}>{author?.name ?? ''}</Text>
+                <Text numberOfLines={1} style={styles.topSong}>{`♪ ${a?.title ?? ''}${a?.subtitle ? ' — ' + a.subtitle : ''}`}</Text>
+              </View>
+            </View>
+            {post.likes > 0 && (
+              <View style={[styles.liked, onImagePill()]}>
+                <Ionicons name="heart" size={12} color={onImageText()} />
+                <Text style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Text>
+              </View>
+            )}
+            {/* the notch: cut from the image in the page colour */}
+            <View style={[styles.cut, { backgroundColor: bg }]}>{actions}</View>
+            <Svg width={R} height={R} style={{ position: 'absolute', left: 0, bottom: CUT_H }}>
+              <Path d={CORNER} fill={bg} />
+            </Svg>
+            <Svg width={R} height={R} style={{ position: 'absolute', left: CUT_W, bottom: 0 }}>
+              <Path d={CORNER} fill={bg} />
+            </Svg>
+          </View>
+        </View>
+      ) : (
+        <View style={styles.textCard}>
+          {!pop && <GlassFill radius={22} solid={0.45} slab />}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+            <Tap kind="button" radius={17} onPress={() => openUser(author?.id)}>{face(34)}</Tap>
+            <View style={{ flex: 1 }}>{head}</View>
+          </View>
+          {!!post.text && <Text style={{ color: text, fontSize: 17, lineHeight: 24, marginTop: 10 }}>{post.text}</Text>}
+          {a && (
+            <Tap kind="row" radius={12} onPress={() => openAttach(a)} style={{ marginTop: 8 }}>
+              <Text numberOfLines={1} style={{ color: theme.colors.accentText, fontSize: 13, fontWeight: '700' }}>{`♪ ${a.title}`}</Text>
+            </Tap>
+          )}
+          <View style={[styles.actionsRow, { marginTop: 12 }]}>{actions}</View>
+        </View>
+      )}
+      {cover && (
+        <View style={{ paddingHorizontal: 4, marginTop: 10 }}>
+          {head}
+          {!!post.text && <Text style={{ color: text, fontSize: 14.5, lineHeight: 20, marginTop: 3, opacity: 0.9 }}>{post.text}</Text>}
+        </View>
+      )}
+      {post.remote && (
+        <View style={{ paddingHorizontal: 4 }}>
+          <InlineComments post={post} onOpenUser={(id) => openUser(id)} handle={comments} />
+        </View>
+      )}
+    </View>
+  );
+}
+
+const styles = StyleSheet.create({
+  post: { marginBottom: 28 },
+  repost: { fontSize: 12.5, fontWeight: '600', marginBottom: 6, paddingLeft: 4 },
+  img: { height: IMG_H, borderRadius: 26, borderCurve: 'continuous' },
+  top: { position: 'absolute', top: 12, left: 12, right: 12, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  ring: { width: 40, height: 40, borderRadius: 20, padding: 2, alignItems: 'center', justifyContent: 'center' },
+  ringIn: { borderRadius: 18, borderWidth: 2, borderColor: '#FFFFFF', overflow: 'hidden' },
+  face: { overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  topName: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
+  topSong: { color: '#FFFFFF', fontSize: 11, opacity: 0.9, textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
+  liked: { position: 'absolute', right: 12, bottom: 10, height: 32, paddingHorizontal: 12, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
+  cut: { position: 'absolute', left: 0, bottom: 0, width: CUT_W, height: CUT_H, borderTopRightRadius: R, flexDirection: 'row', alignItems: 'center', gap: 16, paddingTop: 6, paddingLeft: 4 },
+  textCard: { padding: 16, borderRadius: 22, borderCurve: 'continuous' },
+  actionsRow: { flexDirection: 'row', alignItems: 'center', gap: 16 },
+});

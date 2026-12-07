@@ -2,6 +2,14 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { applyPatch, fetchPosts, onPostPatch } from '../data/community';
 import type { Post } from '../data/social';
 
+// Feed order (redesign 07/12): posts with more engagement first, not friends first. Each page the server sends is
+// ordered by likes + comments + reposts, softened by age, so a new post with a little engagement still rises
+const score = (p: Post) => {
+  const hours = Math.max(0, (Date.now() - (p.itemTime ?? p.createdAt)) / 3600_000);
+  return (1 + p.likes + 2 * (p.comments ?? 0) + 1.5 * (p.reposts ?? 0)) / Math.pow(hours + 2, 1.2);
+};
+export const rankPage = (l: Post[]) => [...l].sort((a, b) => score(b) - score(a));
+
 // Một bài có thể xuất hiện nhiều lần trên bảng tin (bài gốc + mỗi lượt đăng lại)
 export const feedKey = (p: Post) => `${p.id}:${p.repostedBy?.id ?? ''}`;
 
@@ -23,7 +31,7 @@ export function useFeed(limit: number, enabled = true) {
     setError(null);
     fetchPosts(null, undefined, undefined, limit)
       .then((l) => {
-        setPosts(l);
+        setPosts(rankPage(l));
         setMore(l.length >= limit);
       })
       .catch((e) => setError(String(e?.message ?? e)))
@@ -37,10 +45,11 @@ export function useFeed(limit: number, enabled = true) {
     const cur = postsRef.current;
     if (busy.current || !more || !cur?.length) return;
     busy.current = true;
-    const last = cur[cur.length - 1];
-    fetchPosts(null, last.itemTime ?? last.createdAt, undefined, limit)
+    // the list is ranked, so the oldest item is not necessarily the last one
+    const oldest = cur.reduce((m, p) => Math.min(m, p.itemTime ?? p.createdAt), Number.MAX_SAFE_INTEGER);
+    fetchPosts(null, oldest, undefined, limit)
       .then((l) => {
-        setPosts((c) => (c ? [...c, ...l.filter((p) => !c.some((x) => feedKey(x) === feedKey(p)))] : l));
+        setPosts((c) => (c ? [...c, ...rankPage(l.filter((p) => !c.some((x) => feedKey(x) === feedKey(p))))] : rankPage(l)));
         setMore(l.length >= limit);
       })
       .catch(() => {})
