@@ -79,28 +79,19 @@ function LiveGlyph({ size, color }: { size: number; color: string }) {
     }
   }, [!!active, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
   const ringStyle = useAnimatedStyle(() => ({ transform: [{ rotate: `${spin.get()}deg` }] }));
-  const h = Math.round(size * 1.05);
-  const w = Math.round(h * 2.55);
-  const ink = active ? '#FFFFFF' : color;
-  const body = (
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: Math.round(h * 0.16) }}>
-      <RoomIcon size={Math.round(h * 0.62)} color={ink} />
-      <Text style={{ color: ink, fontSize: Math.round(h * 0.42), fontWeight: '900', letterSpacing: 0.4 }}>LIVE</Text>
-    </View>
-  );
+  // 07/12: icon only (no LIVE word). Live: the icon sits in a dark red disc with the red gradient running round its rim
+  const d = Math.round(size * 1.35);
+  if (!active) return <RoomIcon size={Math.round(size * 0.95)} color={color} />;
   return (
     <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center', overflow: 'visible' }}>
-      {active ? (
-        <View style={{ position: 'absolute', width: w, height: h, borderRadius: h / 2, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
-          {/* a big gradient square turning behind the tag; only its edge shows around the dark red inside */}
-          <Animated.View style={[{ position: 'absolute', width: w * 1.3, height: w * 1.3 }, ringStyle]}>
-            <LinearGradient colors={['#FF3B3F', '#FF9A5C', '#7A0A1E', '#FF3B3F']} locations={[0, 0.35, 0.7, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ flex: 1 }} />
-          </Animated.View>
-          <View style={{ position: 'absolute', left: 2, right: 2, top: 2, bottom: 2, borderRadius: h / 2 - 2, backgroundColor: '#3A0B10', alignItems: 'center', justifyContent: 'center' }}>{body}</View>
+      <View style={{ position: 'absolute', width: d, height: d, borderRadius: d / 2, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
+        <Animated.View style={[{ position: 'absolute', width: d * 1.5, height: d * 1.5 }, ringStyle]}>
+          <LinearGradient colors={['#FF3B3F', '#FF9A5C', '#7A0A1E', '#FF3B3F']} locations={[0, 0.35, 0.7, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ flex: 1 }} />
+        </Animated.View>
+        <View style={{ position: 'absolute', left: 2.5, right: 2.5, top: 2.5, bottom: 2.5, borderRadius: d / 2, backgroundColor: '#3A0B10', alignItems: 'center', justifyContent: 'center' }}>
+          <RoomIcon size={Math.round(size * 0.78)} color="#FF5A5F" />
         </View>
-      ) : (
-        <View style={{ position: 'absolute', width: w, height: h, borderRadius: h / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(127,127,127,0.18)' }}>{body}</View>
-      )}
+      </View>
     </View>
   );
 }
