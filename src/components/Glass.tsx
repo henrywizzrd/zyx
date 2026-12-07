@@ -264,7 +264,7 @@ export function GlassFill({
   return (
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, overflow: 'hidden' }]}>
       {img && Lens ? (
-        <Lens image={img} scale={backdrop.scale} radius={radius} look={look} />
+        <Lens image={img} scale={backdrop.scale} radius={radius} look={look} floating={dock || chrome} />
       ) : (
         // 07/12: refraction switched off on Android (weak-phone mode) = clear glass with no live blur either (Android's
         // blur re-renders every frame); iOS keeps its blur, which the system draws cheaply

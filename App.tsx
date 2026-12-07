@@ -48,6 +48,9 @@ import { ArtistScreen } from './src/screens/ArtistScreen';
 import { FadeLayer, SwipeBack } from './src/nav/SwipeBack';
 import RAnimated, { cancelAnimation, Easing as REasing, makeMutable, SharedValue, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { GlassInside } from './src/components/Glass';
+// one refraction canvas per tab / page (native only: the web build has no Skia lens)
+const GlassLayer: React.ComponentType<{ children: React.ReactNode }> =
+  Platform.OS === 'web' ? ({ children }) => <>{children}</> : require('./src/components/glass/GlassLayer').GlassLayer;
 import { bumpLiquid } from './src/components/glass/liquidEpoch';
 // Skia only on iOS / Android
 const GlassBackdropProvider: typeof import('./src/components/glass/backdrop').GlassBackdropProvider =
@@ -128,7 +131,9 @@ function TabPane({ o, x, visible, active, pre, children }: { o: SharedValue<numb
       {/* pre: đang được dựng sẵn lúc rảnh → cho vẽ một lần (vẫn ẩn), xong thì đóng băng như tab ẩn khác */}
       {/* Kính trong tab dùng kính tự vẽ (xem GlassInside trong Glass.tsx) */}
       <GlassInside>
-        <Freeze freeze={!visible && !pre}>{children}</Freeze>
+        <GlassLayer>
+          <Freeze freeze={!visible && !pre}>{children}</Freeze>
+        </GlassLayer>
       </GlassInside>
     </RAnimated.View>
   );
@@ -136,7 +141,11 @@ function TabPane({ o, x, visible, active, pre, children }: { o: SharedValue<numb
 
 // Trang mở chồng (playlist, album...): kính bên trong dùng kính tự vẽ như trong tab (xem GlassInside trong Glass.tsx)
 function PageGlass({ children }: { children: React.ReactNode }) {
-  return <GlassInside>{children}</GlassInside>;
+  return (
+    <GlassInside>
+      <GlassLayer>{children}</GlassLayer>
+    </GlassInside>
+  );
 }
 
 function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab) => React.ReactNode; pre?: PageTab | null }) {

@@ -1,7 +1,8 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import { Canvas, FilterMode, MipmapMode, Picture, Skia, TileMode, type SkImage, type SkPicture } from '@shopify/react-native-skia';
-import Animated, { measure, useAnimatedRef, useDerivedValue, useFrameCallback, useSharedValue } from 'react-native-reanimated';
+import Animated, { measure, useAnimatedReaction, useAnimatedRef, useDerivedValue, useFrameCallback, useSharedValue } from 'react-native-reanimated';
+import { useGlassLayer } from './GlassLayer';
 import { lensPeak, type LensLook } from './materials';
 import { useGlassScroll } from './scrollContext';
 
@@ -75,11 +76,20 @@ const getEffect = () => {
   return effect;
 };
 const PEAK = lensPeak(1);
+export const getLensEffect = getEffect;
+export const LENS_PEAK = PEAK;
 // false when the shader did not compile on this device: GlassFill then draws plain blur instead of an empty lens
 export const lensAvailable = () => !!getEffect();
 
-export function Lens({ image, scale, radius, look }: { image: SkImage; scale: number; radius: number; look: LensLook }) {
+// floating: glass that floats over other content (dock, mini player, top buttons) draws its own canvas; any other glass
+// inside a tab or page hands its place to that page's GlassLayer, which draws all of them in one canvas
+export function Lens({ image, scale, radius, look, floating = false }: { image: SkImage; scale: number; radius: number; look: LensLook; floating?: boolean }) {
   const fx = getEffect();
+  const layerCtx = useGlassLayer();
+  const slotRef = useRef<number | null>(null);
+  if (slotRef.current === null) slotRef.current = !floating && layerCtx ? layerCtx.take() : -1;
+  const slot = slotRef.current;
+  const layer = slot >= 0 ? layerCtx : null;
   const ref = useAnimatedRef<Animated.View>();
   // where this glass is on screen, read every frame on the UI thread (it moves while its page scrolls)
   const box = useSharedValue([0, 0, 0, 0]);
@@ -148,8 +158,30 @@ export function Lens({ image, scale, radius, look }: { image: SkImage; scale: nu
   });
   const child = useMemo(() => image.makeShaderOptions(TileMode.Clamp, TileMode.Clamp, FilterMode.Linear, MipmapMode.None), [image]);
   const { strength, bezel, chroma, mag } = look;
+  // layer mode: tell the layer how to draw this glass, and hand it every new place
+  useEffect(() => {
+    layer?.setSlot(slot, { child, r: radius, strength, bezel, chroma, mag, scale });
+  }, [layer, slot, child, radius, strength, bezel, chroma, mag, scale]);
+  useEffect(() => () => layer?.give(slot), [layer, slot]);
+  const lpos = layer?.pos;
+  const ldirty = layer?.dirty;
+  useAnimatedReaction(
+    () => box.value,
+    (b) => {
+      if (!lpos || !ldirty) return;
+      lpos.modify((a) => {
+        'worklet';
+        a[slot * 4] = b[0];
+        a[slot * 4 + 1] = b[1];
+        a[slot * 4 + 2] = b[2];
+        a[slot * 4 + 3] = b[3];
+        return a;
+      }, false);
+      ldirty.value = 1;
+    }
+  );
   const picture = useDerivedValue<SkPicture>(() => {
-    const [x, y, w, h] = box.value;
+    const [x, y, w, h] = layer ? [0, 0, 0, 0] : box.value;
     const rec = Skia.PictureRecorder();
     const cv = rec.beginRecording(Skia.XYWHRect(0, 0, Math.max(w, 1), Math.max(h, 1)));
     if (fx && w >= 1 && h >= 1) {
@@ -163,6 +195,7 @@ export function Lens({ image, scale, radius, look }: { image: SkImage; scale: nu
     return rec.finishRecordingAsPicture();
   });
   if (!fx) return null;
+  if (layer) return <Animated.View ref={ref} pointerEvents="none" style={StyleSheet.absoluteFill} collapsable={false} />;
   return (
     <Animated.View ref={ref} pointerEvents="none" style={StyleSheet.absoluteFill} collapsable={false}>
       <Canvas style={StyleSheet.absoluteFill}>
