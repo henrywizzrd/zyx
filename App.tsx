@@ -32,6 +32,7 @@ import { SectionScreen } from './src/screens/SectionScreen';
 import { MuseumScreen } from './src/screens/MuseumScreen';
 import { AudioModeHost } from './src/components/AudioModeSheet';
 import { QrSheetHost } from './src/components/QrSheet';
+import { AccountDrawer } from './src/components/AccountDrawer';
 import { QrScannerHost } from './src/components/QrScanner';
 import { PresenceReporter } from './src/components/PresenceReporter';
 import { TabId } from './src/theme/types';
@@ -459,6 +460,7 @@ function Root() {
       <UpdateNotice />
       <AudioModeHost />
       <QrSheetHost />
+      <AccountDrawer />
       <QrScannerHost />
       <PresenceReporter />
       <View style={{ flex: 1 }}>
