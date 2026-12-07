@@ -23,7 +23,7 @@ const POSITIONS: Position[] = [
 ];
 const EDGES: Edge[] = ['top', 'bottom', 'left', 'right'];
 const TABS: TabId[] = ['home', 'search', 'library', 'settings'];
-const SECTIONS: HomeSection[] = ['myPlaylists', 'recent', 'trending', 'recommended', 'playlistPicks']; // saved 'feed' is dropped: it is Home's Community tab now
+const SECTIONS: HomeSection[] = ['myPlaylists', 'recent', 'trending', 'topArtists', 'recommended', 'playlistPicks']; // saved 'feed' is dropped: it is Home's Community tab now
 const RANGES: TrendingRange[] = ['week', 'month', 'year'];
 const LANGS = ['vi', 'en'] as const;
 const BG_TYPES = ['preset', 'image', 'video'] as const;
@@ -120,7 +120,15 @@ function sanitize(t: Theme): Theme {
   const items = t.dock.items.filter((i) => TABS.includes(i));
   // Giữ thứ tự đã lưu, bỏ khối lạ (bản cũ), thêm khối mới chưa có vào cuối
   const kept = t.home.sections.filter((s, i, a) => SECTIONS.includes(s) && a.indexOf(s) === i);
-  const sections = kept.length ? [...kept, ...SECTIONS.filter((s) => !kept.includes(s))] : d.home.sections;
+  // A block added in a later version goes in right after the block it follows in SECTIONS (Top artists after Trending),
+  // not at the very end
+  const sections = kept.length
+    ? SECTIONS.filter((s) => !kept.includes(s)).reduce((list, s) => {
+        const before = SECTIONS.slice(0, SECTIONS.indexOf(s)).reverse().find((b) => list.includes(b));
+        const at = before ? list.indexOf(before) + 1 : 0;
+        return [...list.slice(0, at), s, ...list.slice(at)];
+      }, kept)
+    : d.home.sections;
   return derive({
     ...t,
     background: {

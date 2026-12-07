@@ -10,7 +10,7 @@ export interface MiniAnchor { edge: Edge; t: number }
 export type TabId = 'home' | 'search' | 'library' | 'settings' | 'player';
 // Các khối của Home (thứ tự trong home.sections = thứ tự hiển thị)
 // 'feed' left Home's sections on 27/11: it is now Home's Community tab
-export type HomeSection = 'myPlaylists' | 'recent' | 'trending' | 'recommended' | 'playlistPicks';
+export type HomeSection = 'myPlaylists' | 'recent' | 'trending' | 'topArtists' | 'recommended' | 'playlistPicks';
 export type TrendingRange = 'week' | 'month' | 'year';
 export type TrendingRegion = 'ZZ' | 'VN' | 'KR' | 'US'; // ZZ = toàn cầu (mã YouTube Music)
 export type LibraryLayout = 'list' | 'columns' | 'covers2' | 'covers3';

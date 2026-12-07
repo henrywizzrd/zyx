@@ -3,12 +3,16 @@ import { GlassScroll } from '../components/glass/scrollContext';
 import { SplitPane } from '../components/SplitPane';
 import { GlassFill, glassShadow, solidShadow, squareRadius } from '../components/Glass';
 import { Tap } from '../components/Tap';
-import { Stagger } from '../components/Stagger';
 import { loadTrendingSummed, trendingId } from '../data/trending';
 import { PostCard } from '../components/PostCard';
 import { RoomsPanel } from '../components/RoomsPanel';
 import { HOME_TAB_ORDER, HomeBento } from '../components/HomeBento';
 import { HomeSwitcher } from '../components/HomeSwitcher';
+import { MediaCard } from '../components/kit/MediaCard';
+import { RecentCard } from '../components/kit/RecentCard';
+import { ArtistCard } from '../components/kit/ArtistCard';
+import { HeroPager } from '../components/kit/HeroPager';
+import { PickCard } from '../components/kit/PickCard';
 
 const SWITCH_H = 52; // HomeSwitcher's height
 import { feedKey, useFeed } from '../components/FeedList';
@@ -31,10 +35,10 @@ import type { Track } from '../data/mock';
 import { useT } from '../i18n';
 import { SmartImage } from '../components/Cover';
 import { checkNetwork, useOffline } from '../data/net';
-import { cacheGet, cacheSet, createPlaylist, getDownloadedTracks, getPlaylists, getRecent, getTopArtists, RecentItem, useDbVersion } from '../data/db';
+import { cacheGet, cacheSet, createPlaylist, getDownloadedTracks, getPlaylists, getRecent, getTopArtists, isSaved, RecentItem, setSaved, useDbVersion } from '../data/db';
 import { useDisplayFont } from '../theme/fonts';
 import { scheduleOnRN } from 'react-native-worklets';
-import { popEdge, popInner, popMode, popRow, popThumb } from '../theme/pop';
+import { popEdge, popMode, popThumb } from '../theme/pop';
 
 const PAD = 16;
 type ScrollViewRef = React.ComponentRef<typeof ScrollView>;
@@ -197,43 +201,6 @@ function SectionTitle({ title, right }: { title: string; right?: React.ReactNode
   );
 }
 
-function CoverCard({ title, subtitle, thumb, round, onPress, onLongPress, icon }: {
-  title: string; subtitle?: string; thumb?: string; round?: boolean; icon?: keyof typeof Ionicons.glyphMap;
-  onPress: () => void; onLongPress?: () => void;
-}) {
-  const { theme } = useTheme();
-  // Pop: a card around the cover + title (outline + shadow); round (artist) items stay as they are
-  const card = popMode.on && !round;
-  const S = card ? CARD - 16 : CARD;
-  const r = round ? CARD / 2 : card ? 10 : 8;
-  return (
-    <Tap kind="card" radius={card ? 16 : r} shadow={card ? 'fill' : 'none'} onPress={onPress} onLongPress={onLongPress} style={[{ width: CARD }, card && { padding: 8, borderRadius: 16 }, card && glassShadow(1)]}>
-      {(p) => (
-      <>
-      {card && <GlassFill radius={16} solid={0.5} slab press={p} />}
-      {thumb ? (
-        // Xin ảnh đúng cỡ hiển thị thật trên màn hình (CARD × mật độ điểm ảnh, iPhone là ×3).
-        // Ảnh bài hát lưu từ kết quả tìm kiếm chỉ có 120px nên phóng lên 148pt sẽ bị mờ
-        <SmartImage
-          url={thumb}
-          size={Math.round(CARD * PixelRatio.get())}
-          style={[{ width: S, height: S, borderRadius: r, backgroundColor: theme.colors.surface }, card && popThumb(r)]}
-        />
-      ) : (
-        <View style={[{ width: S, height: S, borderRadius: r, backgroundColor: theme.colors.surface, alignItems: 'center', justifyContent: 'center' }, card && popThumb(r)]}>
-          <Ionicons name={icon ?? 'musical-notes'} size={40} color={theme.colors.textSecondary} />
-        </View>
-      )}
-      <Text numberOfLines={1} style={[styles.cardTitle, { color: theme.colors.text, textAlign: round ? 'center' : 'left' }]}>{title}</Text>
-      {!!subtitle && (
-        <Text numberOfLines={2} style={{ color: theme.colors.textSecondary, fontSize: 12, textAlign: round ? 'center' : 'left' }}>{subtitle}</Text>
-      )}
-      </>
-      )}
-    </Tap>
-  );
-}
-
 function HRow({ children, scrollRef }: { children: React.ReactNode; scrollRef?: React.RefObject<ScrollViewRef | null> }) {
   return (
     <ScrollView ref={scrollRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[{ gap: 14, paddingHorizontal: PAD }, popMode.on && { paddingBottom: 10, paddingTop: 2 }]} style={{ marginHorizontal: -PAD }}>
@@ -311,14 +278,14 @@ function Downloaded() {
 // ---------------------------------------------------------------------------
 // Các khối
 // ---------------------------------------------------------------------------
-function MyPlaylists() {
+function MyPlaylists({ row }: { row?: boolean }) {
   const { theme } = useTheme();
   const t = useT();
   const { push } = useNav();
   const dbv = useDbVersion();
   const lists = useMemo(() => getPlaylists().slice(0, 7), [dbv]);
   const chip = (key: string, title: string, onPress: () => void, cover: React.ReactNode) => (
-    <Tap key={key} kind="card" radius={CHIP_R} shadow="fill" onPress={onPress} style={[styles.chip, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
+    <Tap key={key} kind="card" radius={CHIP_R} shadow="fill" onPress={onPress} style={[styles.chip, row && styles.chipRow, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
       {(p) => (
         <>
           <GlassFill radius={CHIP_R} solid={0.5} slab press={p} />
@@ -333,8 +300,9 @@ function MyPlaylists() {
       <Ionicons name={name} size={22} color={fg} />
     </View>
   );
-  return (
-    <View style={styles.grid}>
+  // Portrait (Home redesign 07/12): one sideways row of small glass tiles. Landscape keeps the two-column grid
+  const items = (
+    <>
       {chip('liked', t('home.liked'), () => push({ type: 'collection', source: 'liked', kind: 'playlist', id: 'liked', title: t('home.liked') }), iconCover('heart', '#5B3CC4'))}
       {lists.map((p) =>
         chip(
@@ -355,8 +323,9 @@ function MyPlaylists() {
           },
           iconCover('add', theme.colors.accent, theme.colors.onAccent)
         )}
-    </View>
+    </>
   );
+  return row ? <HRow>{items}</HRow> : <View style={styles.grid}>{items}</View>;
 }
 
 // Bấm một mục "vừa nghe" / gợi ý: mở trang hoặc phát ngay
@@ -494,12 +463,15 @@ function Recent({ list }: { list?: boolean }) {
     {head}
     <HRow scrollRef={rowRef}>
       {items.map((r) => (
-        <CoverCard
+        // Home redesign 07/12: small cover card, the kind sits in a pill on the cover, the artist under a song's title
+        <RecentCard
           key={`${r.kind}:${r.id}`}
           title={r.kind === 'liked' ? t('home.liked') : r.title}
-          subtitle={r.kind === 'search' ? `${label[r.kind]} • ${r.track?.artist ?? ''}` : label[r.kind]}
-          thumb={r.thumb}
+          subtitle={r.kind === 'search' ? r.track?.artist : undefined}
+          pill={label[r.kind]}
+          thumb={r.kind === 'liked' ? undefined : r.thumb}
           icon={r.kind === 'liked' ? 'heart' : 'musical-notes'}
+          iconBg={r.kind === 'liked' ? '#5B3CC4' : undefined}
           onPress={() => open(r)}
         />
       ))}
@@ -677,18 +649,7 @@ function Trending() {
         }}
         onClose={() => setPickerOpen(false)}
       />
-      {r.status === 'loading' &&
-        // Khung chờ đúng hình dạng danh sách, đỡ trống trơn
-        [0, 1, 2, 3, 4].map((i) => (
-          <View key={i} style={styles.rankRow}>
-            <View style={{ width: 26 }} />
-            <View style={[styles.rankThumb, { backgroundColor: surface }]} />
-            <View style={{ flex: 1, gap: 6 }}>
-              <View style={{ height: 12, width: '65%', borderRadius: 6, backgroundColor: surface }} />
-              <View style={{ height: 10, width: '40%', borderRadius: 5, backgroundColor: surface }} />
-            </View>
-          </View>
-        ))}
+      {r.status === 'loading' && <Skeleton />}
       {r.status === 'error' && <Failed onRetry={r.retry} />}
       {r.status === 'done' && !data && (
         <Text style={{ color: textSecondary, fontSize: 14 }}>
@@ -703,54 +664,22 @@ function Trending() {
               : t('home.trendingSummed', { title: chartTitle, region: regionName(region) })}
             {data.gathering ? ` • ${t('home.trendingGathering', { have: data.gathering.have, need: data.gathering.need })}` : ''}
           </Text>
-          {data.songs.slice(0, 10).map((s, i) => (
-            <Stagger key={`${s.id}:${i}:${region}:${range}`} i={i}>
-            {popMode.on ? (
-              // Pop: three separate boxes in a row — rank, song, menu (Tyson 27/11). Playing song = accent song box
-              <View style={{ flexDirection: 'row', alignItems: 'stretch', gap: 8, marginVertical: 4 }}>
-                <View style={[styles.popBox, popInner(), { width: 44, borderRadius: squareRadius(44) }, i < 3 && { backgroundColor: accent }]}>
-                  <Text style={{ color: i < 3 ? theme.colors.onAccent : text, fontSize: 17, fontWeight: '900' }}>{i + 1}</Text>
-                </View>
-                <Tap
-                  kind="row"
-                  radius={14}
-                  testID={`trending-${i}`}
-                  onPress={() => playTrack(s, data.songs, ctx!)}
-                  onLongPress={() => songMenu(s)}
-                  style={[styles.rankRow, popRow(s.id === track.id, accent), { flex: 1, marginVertical: 0 }]}
-                >
-                  {s.thumb ? <Image source={{ uri: s.thumb }} style={[styles.rankThumb, popThumb()]} /> : <View style={[styles.rankThumb, { backgroundColor: surface }, popThumb()]} />}
-                  <View style={{ flex: 1 }}>
-                    <Text numberOfLines={1} style={{ color: s.id === track.id ? theme.colors.onAccent : text, fontSize: 15, fontWeight: '800' }}>{s.title}</Text>
-                    <Text numberOfLines={1} style={{ color: s.id === track.id ? theme.colors.onAccent : textSecondary, fontSize: 13 }}>{s.artist}</Text>
-                  </View>
-                </Tap>
-                <Tap kind="button" radius={squareRadius(44)} onPress={() => songMenu(s)} hitSlop={6} style={[styles.popBox, popInner(), { width: 44, borderRadius: squareRadius(44) }]}>
-                  <Ionicons name="ellipsis-horizontal" size={20} color={text} />
-                </Tap>
-              </View>
-            ) : (
-            <Tap
-              kind="row"
-              radius={12}
-              testID={`trending-${i}`}
-              onPress={() => playTrack(s, data.songs, ctx!)}
-              onLongPress={() => songMenu(s)}
-              style={styles.rankRow}
-            >
-              <Text style={{ width: 26, color: i < 3 ? accentText : textSecondary, fontSize: 16, fontWeight: '800', textAlign: 'center' }}>{i + 1}</Text>
-              {s.thumb ? <Image source={{ uri: s.thumb }} style={styles.rankThumb} /> : <View style={[styles.rankThumb, { backgroundColor: surface }]} />}
-              <View style={{ flex: 1 }}>
-                <Text numberOfLines={1} style={{ color: s.id === track.id ? accentText : text, fontSize: 15, fontWeight: '600' }}>{s.title}</Text>
-                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 13 }}>{s.artist}</Text>
-              </View>
-              <Tap kind="button" radius={12} onPress={() => songMenu(s)} hitSlop={12} style={{ paddingLeft: 6 }}>
-                <Ionicons name="ellipsis-horizontal" size={20} color={textSecondary} />
-              </Tap>
-            </Tap>
-            )}
-            </Stagger>
-          ))}
+          {/* Home redesign 07/12: the top 10 as tall cover cards (rank above the title, artist in the pill) */}
+          <HRow>
+            {data.songs.slice(0, 10).map((s, i) => (
+              <MediaCard
+                key={`${s.id}:${i}:${region}:${range}`}
+                testID={`trending-${i}`}
+                title={s.title}
+                top={s.artist}
+                topSub={s.id === track.id ? t('queue.nowPlaying') : undefined}
+                count={`#${i + 1}`}
+                thumb={s.thumb}
+                onPress={() => playTrack(s, data.songs, ctx!)}
+                onLongPress={() => songMenu(s)}
+              />
+            ))}
+          </HRow>
           {data.playlistId && (
             <Tap
               kind="button"
@@ -780,18 +709,16 @@ function Recommended() {
   const fallback = useRemote('home', homeFeed, tops.length === 0, 3 * 60 * 60 * 1000);
 
   if (tops.length) {
+    // Home redesign 07/12: one big card per mix, swiped sideways (the featured card of the Serene reference)
     return (
-      <HRow>
-        {tops.map((a) => (
-          <CoverCard
-            key={a.artist}
-            title={t('home.mixTitle', { artist: a.artist.split(',')[0] })}
-            subtitle={t('home.mixBecause', { artist: a.artist.split(',')[0] })}
-            thumb={a.seed.thumb}
-            onPress={() => startMix(a.seed, t('home.mixTitle', { artist: a.artist.split(',')[0] }))}
-          />
-        ))}
-      </HRow>
+      <HeroPager
+        playLabel={t('home.play')}
+        pad={PAD}
+        pages={tops.map((a) => {
+          const name = a.artist.split(',')[0];
+          return { key: a.artist, title: t('home.mixTitle', { artist: name }), line: t('home.mixBecause', { artist: name }), thumb: a.seed.thumb, onPress: () => startMix(a.seed, t('home.mixTitle', { artist: name })) };
+        })}
+      />
     );
   }
   if (fallback.status === 'loading') return <Skeleton />;
@@ -802,9 +729,97 @@ function Recommended() {
   return (
     <HRow>
       {songs.map((c, i) => (
-        <CoverCard key={`${c.id}:${i}`} title={c.title} subtitle={c.subtitle} thumb={c.thumb} onPress={() => playTrack(list[i], list)} />
+        <PickCard key={`${c.id}:${i}`} title={c.title} subtitle={c.subtitle} pill={t('kind.song')} thumb={c.thumb} onPress={() => playTrack(list[i], list)} />
       ))}
     </HRow>
+  );
+}
+
+// Top artists (Home redesign 07/12): the artists you played most in the last 30 days, from the play history on this
+// phone (getTopArtists), so it also works offline. The history keeps only the artist's name: the YouTube Music page
+// (id + photo) is looked up by name once, a few seconds after Home opens, then kept in the cache. Until then the card
+// shows the cover of the artist's most played song.
+type ArtistRef = { id: string; thumb?: string };
+const artistRefKey = (name: string) => `home:artistRef:${name.toLowerCase()}`;
+async function findArtist(name: string): Promise<ArtistRef | null> {
+  const hit = cacheGet<ArtistRef>(artistRefKey(name));
+  if (hit) return hit.value;
+  if (!musicSupported) return null;
+  const res = await ytmusic().searchMusic(name, 'artist');
+  const a = res.artists[0];
+  if (!a) return null;
+  const ref = { id: a.id, thumb: a.thumb };
+  cacheSet(artistRefKey(name), ref);
+  return ref;
+}
+
+function TopArtists() {
+  const t = useT();
+  const dbv = useDbVersion();
+  const { push } = useNav();
+  const { startMix } = useOpenContext();
+  const tops = useMemo(() => getTopArtists(30, 8), [dbv]);
+  const [refs, setRefs] = useState<Record<string, ArtistRef>>(() => {
+    const out: Record<string, ArtistRef> = {};
+    for (const a of getTopArtists(30, 8)) {
+      const hit = cacheGet<ArtistRef>(artistRefKey(a.artist.split(',')[0]));
+      if (hit) out[a.artist] = hit.value;
+    }
+    return out;
+  });
+  const missing = tops.filter((a) => !refs[a.artist]).map((a) => a.artist).join('|');
+  useEffect(() => {
+    if (!missing) return;
+    let dead = false;
+    // one lookup at a time, 4 s after Home opens, so the first seconds stay free for the dock and the list
+    const timer = setTimeout(async () => {
+      for (const full of missing.split('|')) {
+        if (dead) return;
+        try {
+          const ref = await findArtist(full.split(',')[0]);
+          if (ref && !dead) setRefs((m) => ({ ...m, [full]: ref }));
+        } catch (e) {
+          console.warn('[home:topArtists]', e);
+        }
+      }
+    }, 4000);
+    return () => {
+      dead = true;
+      clearTimeout(timer);
+    };
+  }, [missing]);
+  if (!tops.length) return null;
+  const withRef = async (full: string, run: (ref: ArtistRef) => void) => {
+    const ref = refs[full] ?? (await findArtist(full.split(',')[0]).catch(() => null));
+    if (!ref) return;
+    if (!refs[full]) setRefs((m) => ({ ...m, [full]: ref }));
+    run(ref);
+  };
+  return (
+    <>
+      <SectionTitle title={t('home.section.topArtists')} />
+      <HRow>
+        {tops.map((a) => {
+          const name = a.artist.split(',')[0];
+          const ref = refs[a.artist];
+          const following = !!ref && isSaved('artist', ref.id);
+          return (
+            <ArtistCard
+              key={a.artist}
+              name={name}
+              sub={t('home.artistPlays', { n: a.plays })}
+              thumb={ref?.thumb ?? a.seed.thumb}
+              following={following}
+              followLabel={t('artist.follow')}
+              followingLabel={t('artist.following')}
+              onPress={() => withRef(a.artist, (r) => push({ type: 'artist', id: r.id, name, thumb: r.thumb }))}
+              onFollow={() => withRef(a.artist, (r) => setSaved({ kind: 'artist', id: r.id, title: name, subtitle: '', thumb: r.thumb }, !isSaved('artist', r.id)))}
+              onPlay={() => startMix(a.seed, t('home.mixTitle', { artist: name }))}
+            />
+          );
+        })}
+      </HRow>
+    </>
   );
 }
 
@@ -829,10 +844,11 @@ function PlaylistPicks() {
       </Text>
       <HRow>
         {cards.map((c) => (
-          <CoverCard
+          <PickCard
             key={c.id}
             title={c.title}
             subtitle={c.subtitle}
+            pill={t(c.kind === 'album' ? 'kind.album' : 'kind.playlist')}
             thumb={c.thumb}
             onPress={() => push({ type: 'collection', source: 'yt', kind: c.kind === 'album' ? 'album' : 'playlist', id: c.id, title: c.title, thumb: c.thumb })}
           />
@@ -983,11 +999,13 @@ export function HomeScreen() {
   const render = (s: HomeSection) => {
     switch (s) {
       case 'myPlaylists':
-        return <MyPlaylists />;
+        return <MyPlaylists row={!landscape} />;
       case 'recent':
         return <Recent list={landscape} />;
       case 'trending':
         return <Trending />;
+      case 'topArtists':
+        return <TopArtists />;
       case 'recommended':
         return (
           <>
@@ -1129,10 +1147,10 @@ const styles = StyleSheet.create({
   bigItem: { width: '48.4%', marginBottom: 14 },
   bigCover: { width: '100%', aspectRatio: 1, borderRadius: 8 },
   // Ô playlist = tấm kính nhỏ (giống dock): ảnh bìa nằm lọt bên trong, cách mép kính 6px
+  chipRow: { width: 160, marginVertical: 2 },
   chip: { width: '48.8%', height: 62, borderRadius: CHIP_R, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', padding: 6 },
   chipCover: { width: 50, height: 50, borderRadius: CHIP_R - 6, borderCurve: 'continuous', overflow: 'hidden' },
   chipTitle: { flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '700' },
-  cardTitle: { marginTop: 8, fontSize: 14, fontWeight: '700' },
   pill: { paddingHorizontal: 10, paddingVertical: 5, borderRadius: 14 },
   staleDot: { position: 'absolute', top: 6, right: 6, width: 7, height: 7, borderRadius: 4 },
   regionBox: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12, paddingVertical: 7, borderRadius: 16, borderWidth: StyleSheet.hairlineWidth },
