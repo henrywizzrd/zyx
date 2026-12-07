@@ -510,6 +510,8 @@ function Root() {
                   <SupportScreen />
                 ) : pg.type === 'notifications' ? (
                   <NotificationsScreen />
+                ) : pg.type === 'settings' ? (
+                  <SettingsScreen asPage />
                 ) : pg.type === 'room' ? (
                   <RoomScreen id={pg.id} />
                 ) : pg.type === 'import' ? (

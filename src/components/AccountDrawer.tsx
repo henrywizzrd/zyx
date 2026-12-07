@@ -113,7 +113,7 @@ export function AccountDrawer() {
     { icon: 'qr-code-outline', label: t('profile.myQr'), run: () => setTimeout(openMyQr, 100) },
     { icon: 'share-outline', label: t('profile.share'), run: shareMine },
     { icon: 'download-outline', label: t('import.title'), run: () => push({ type: 'import' }) },
-    { icon: 'settings-outline', label: t('tab.settings'), run: () => requestTab('settings'), line: true },
+    { icon: 'settings-outline', label: t('tab.settings'), run: () => push({ type: 'settings' }), line: true },
     { icon: 'heart', label: t('settings.support'), run: () => push({ type: 'support' }), tint: '#E5484D' },
   ];
 

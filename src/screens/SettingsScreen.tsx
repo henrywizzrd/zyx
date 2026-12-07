@@ -17,7 +17,7 @@ import { setCrashReports, useCrashReports } from '../data/crashReports';
 import { GlassFill, glassShadow, solidShadow } from '../components/Glass';
 import { useRenderProbe } from '../components/JankMonitor';
 import { useDisplayFont } from '../theme/fonts';
-import { Chevron, Group, GROUP_COLORS, Row, Seg, Toggle } from '../components/SettingsUI';
+import { Chevron, Group, GROUP_COLORS, PageHeader, Row, Seg, Toggle } from '../components/SettingsUI';
 import { POP_THEME_NAMES } from '../theme/pop';
 import { useIsAdmin } from './AdminScreen';
 import { deviceInfo } from '../data/logShare';
@@ -107,7 +107,9 @@ function useVersionText(): string {
 
 // Settings, grouped like the approved 27/11 mockup: Appearance / Playback / Account / Help.
 // Dock options moved to their own page (DockSettingsScreen); Glass vs Pop is chosen in Theme Studio.
-export function SettingsScreen() {
+// asPage (08/12): opened from the account drawer as a page — it slides in, has a back button, and a swipe from the
+// left edge goes back (like every page)
+export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const df = useDisplayFont();
   const { theme, landscape, resetTheme, setLanguage, setPlayerLook } = useTheme();
   const t = useT();
@@ -292,7 +294,12 @@ export function SettingsScreen() {
     </Tap>
   );
 
-  const title = (
+  const title = asPage ? (
+    <>
+      <PageHeader title={t('settings.title')} />
+      <View style={{ height: 14 }} />
+    </>
+  ) : (
     <>
       <Text style={[styles.title, { color: text }, df]}>{t('settings.title')}</Text>
       <View style={{ height: 14 }} />
