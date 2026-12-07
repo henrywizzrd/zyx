@@ -1,7 +1,7 @@
-import React, { createContext, useContext, useMemo, useRef } from 'react';
+import React, { createContext, useContext, useEffect, useMemo, useRef } from 'react';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import { Canvas, Picture, Skia, type SkPicture, type SkShader } from '@shopify/react-native-skia';
-import Animated, { measure, useAnimatedRef, useDerivedValue, useFrameCallback, useSharedValue, type SharedValue } from 'react-native-reanimated';
+import Animated, { measure, useAnimatedRef, useAnimatedStyle, useDerivedValue, useFrameCallback, useSharedValue, type SharedValue } from 'react-native-reanimated';
 import { getLensEffect, LENS_PEAK } from './Lens';
 
 // ONE canvas per tab / page that draws the refraction of every card glass in it (07/12). Before, every card had its
@@ -34,7 +34,20 @@ type LayerCtx = {
 const Ctx = createContext<LayerCtx | null>(null);
 export const useGlassLayer = () => useContext(Ctx);
 
-export function GlassLayer({ children }: { children: React.ReactNode }) {
+// fade / shift / awake (tabs): the tab hides its content with display: none, and a Skia canvas that comes back from
+// display: none shows nothing for a frame or two (the Home ⇄ Library glitch, 07/12). So for a tab the canvas lives
+// OUTSIDE the hidden view, always on screen, following the tab's own fade and slide; `awake` tells it the tab is shown.
+export function GlassLayer({
+  children,
+  fade,
+  shift,
+  awake = true,
+}: {
+  children: React.ReactNode;
+  fade?: SharedValue<number>;
+  shift?: SharedValue<number>;
+  awake?: boolean;
+}) {
   const fx = getLensEffect();
   const { width: SW, height: SH } = useWindowDimensions();
   const ref = useAnimatedRef<Animated.View>();
@@ -139,10 +152,19 @@ export function GlassLayer({ children }: { children: React.ReactNode }) {
     return rec.finishRecordingAsPicture();
   });
 
+  useEffect(() => {
+    if (!awake) return;
+    wake.value = wake.value + 1;
+    dirty.value = 1;
+  }, [awake]); // eslint-disable-line react-hooks/exhaustive-deps
+  const follow = useAnimatedStyle(() =>
+    fade || shift ? { opacity: fade ? fade.value : 1, transform: [{ translateX: shift ? shift.value : 0 }] } : {}
+  );
+
   if (!fx) return <>{children}</>;
   return (
     <Ctx.Provider value={ctx}>
-      <Animated.View ref={ref} pointerEvents="none" style={StyleSheet.absoluteFill} collapsable={false}>
+      <Animated.View ref={ref} pointerEvents="none" style={[StyleSheet.absoluteFill, follow]} collapsable={false}>
         <Canvas style={StyleSheet.absoluteFill}>
           <Picture picture={picture} />
         </Canvas>

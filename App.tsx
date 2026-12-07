@@ -49,7 +49,7 @@ import { FadeLayer, SwipeBack } from './src/nav/SwipeBack';
 import RAnimated, { cancelAnimation, Easing as REasing, makeMutable, SharedValue, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { GlassInside } from './src/components/Glass';
 // one refraction canvas per tab / page (native only: the web build has no Skia lens)
-const GlassLayer: React.ComponentType<{ children: React.ReactNode }> =
+const GlassLayer: React.ComponentType<{ children: React.ReactNode; fade?: SharedValue<number>; shift?: SharedValue<number>; awake?: boolean }> =
   Platform.OS === 'web' ? ({ children }) => <>{children}</> : require('./src/components/glass/GlassLayer').GlassLayer;
 import { bumpLiquid } from './src/components/glass/liquidEpoch';
 // Skia only on iOS / Android
@@ -126,16 +126,17 @@ const TAB_OUT = { duration: 140, easing: REasing.out(REasing.quad) };
 function TabPane({ o, x, visible, active, pre, children }: { o: SharedValue<number>; x: SharedValue<number>; visible: boolean; active: boolean; pre?: boolean; children: React.ReactNode }) {
   const style = useAnimatedStyle(() => ({ opacity: o.value, transform: [{ translateX: x.value }] }));
   return (
-    <RAnimated.View pointerEvents={active ? 'auto' : 'none'} style={[StyleSheet.absoluteFill, { display: visible ? 'flex' : 'none' }, style]}>
-      {/* Tab đang ẩn: đóng băng, không vẽ lại cho tới khi quay lại tab đó */}
-      {/* pre: đang được dựng sẵn lúc rảnh → cho vẽ một lần (vẫn ẩn), xong thì đóng băng như tab ẩn khác */}
-      {/* Kính trong tab dùng kính tự vẽ (xem GlassInside trong Glass.tsx) */}
-      <GlassInside>
-        <GlassLayer>
+    // the refraction canvas sits outside the hidden view (see GlassLayer: fade / shift / awake)
+    <GlassLayer fade={o} shift={x} awake={visible || !!pre}>
+      <RAnimated.View pointerEvents={active ? 'auto' : 'none'} style={[StyleSheet.absoluteFill, { display: visible ? 'flex' : 'none' }, style]}>
+        {/* Tab đang ẩn: đóng băng, không vẽ lại cho tới khi quay lại tab đó */}
+        {/* pre: đang được dựng sẵn lúc rảnh → cho vẽ một lần (vẫn ẩn), xong thì đóng băng như tab ẩn khác */}
+        {/* Kính trong tab dùng kính tự vẽ (xem GlassInside trong Glass.tsx) */}
+        <GlassInside>
           <Freeze freeze={!visible && !pre}>{children}</Freeze>
-        </GlassLayer>
-      </GlassInside>
-    </RAnimated.View>
+        </GlassInside>
+      </RAnimated.View>
+    </GlassLayer>
   );
 }
 
