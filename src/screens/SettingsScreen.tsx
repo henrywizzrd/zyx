@@ -205,7 +205,7 @@ export function SettingsScreen() {
 
   const appearance = (
     <Group label={t('settings.group.appearance')} color={GROUP_COLORS.yellow}>
-      <Row first left={<IconTile name="color-palette" color={TILE.theme} />} title={t('settings.theme')} right={<Chevron value={themeValue} />} onPress={() => push({ type: 'themeStudio' })} />
+      <Row first left={<IconTile name="color-palette" color={TILE.theme} />} title={t('settings.theme')} hint={themeValue} right={<Chevron />} onPress={() => push({ type: 'themeStudio' })} />
       <Row
         left={<IconTile name="disc" color={TILE.player} />}
         title={t('settings.playerLook')}

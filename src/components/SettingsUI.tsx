@@ -57,7 +57,9 @@ export function Row({
       {left}
       {/* the title keeps at least ~45% of the row: a wide control (a 4-option Seg) moves to its own line, right-aligned,
           instead of squeezing the title into one letter per line (Theme Studio, 05/12) */}
-      <View style={{ flex: 1, minWidth: '45%' }}>
+      {/* with an icon square on the left (Settings, 07/12) the title only keeps ~76 pt, so a 2-option switch still fits
+          beside it; without one it keeps 45% as before */}
+      <View style={{ flex: 1, minWidth: left ? 76 : '45%' }}>
         <Text style={{ color: danger ? '#E5484D' : theme.colors.text, fontSize: 15.5, fontWeight: '700' }}>{title}</Text>
         {!!hint && <Text style={{ color: theme.colors.textSecondary, fontSize: 13, marginTop: 2, lineHeight: 17 }}>{hint}</Text>}
       </View>
