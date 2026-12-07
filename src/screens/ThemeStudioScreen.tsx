@@ -287,7 +287,8 @@ export function ThemeStudioScreen() {
               )}
             </>
           )}
-          {theme.glass.material !== 'neon' && !(theme.glass.material === 'liquid' && hasLiquidGlass) && (
+          {/* 07/12: shown in Liquid (iOS) too (it is the cards' refraction there); Neon has no refraction */}
+          {theme.glass.material !== 'neon' && (
             <Row title={t('studio.lens')} hint={t('studio.lens.hint')} right={<Toggle value={theme.glass.lens !== false} onChange={setGlassLens} />} />
           )}
           <Row

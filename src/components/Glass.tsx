@@ -266,7 +266,9 @@ export function GlassFill({
       {img && Lens ? (
         <Lens image={img} scale={backdrop.scale} radius={radius} look={look} />
       ) : (
-        real && <BlurView intensity={Math.round(Math.min(100, (ios ? 10 : 6) + frost * 7))} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
+        // 07/12: refraction switched off on Android (weak-phone mode) = clear glass with no live blur either (Android's
+        // blur re-renders every frame); iOS keeps its blur, which the system draws cheaply
+        real && !(theme.glass.lens === false && !ios) && <BlurView intensity={Math.round(Math.min(100, (ios ? 10 : 6) + frost * 7))} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
       )}
       <View style={[StyleSheet.absoluteFill, { backgroundColor: real ? (dark ? look.tintDark : look.tintLight) : theme.colors.surface }]} />
       {/* solid: things that must stay readable over anything (dock, mini player, popups) get a little more of the theme colour */}

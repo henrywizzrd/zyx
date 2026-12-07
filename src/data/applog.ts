@@ -205,6 +205,11 @@ export function log(tag: LogTag, msg: string) {
   notify();
   // black box: warning signs send a log snapshot right away (see blackbox.ts)
   // Not while the app is in the background or just switching: the OS pauses the app there, which only looks like a freeze
+  if (tag === 'jank') {
+    try {
+      (require('../components/glass/autoLens') as typeof import('../components/glass/autoLens')).noteJank(msg, !!line.bg || line.t - lastStateChange <= 3000);
+    } catch {}
+  }
   if (tag === 'jank' && !line.bg && line.t - lastStateChange > 3000) {
     const ms = Number(/(\d+)ms/.exec(msg)?.[1] ?? 0);
     if (ms >= 2000) blackBox()?.blackBoxSnapshot('freeze', msg);

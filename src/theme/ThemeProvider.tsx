@@ -11,6 +11,7 @@ import { CoverTint, useCoverTint } from './coverTint';
 import { smokePalette, SMOKE_TONES, type SmokeTone } from './smokeTones';
 import { POP_LINES, POP_PATTERNS, POP_SHADOW_COLORS, POP_SHADOWS, POP_THEME_ORDER, POP_THEMES, popSystemTheme, setPopMode, shapeMode, type PopSettings } from './pop';
 import { log as appLog } from '../data/applog';
+import { setAutoLensHandler, setAutoLensState } from '../components/glass/autoLens';
 import { Edge, HomeSection, LibraryLayout, MiniAnchor, Position, TabId, Theme, TrendingRange } from './types';
 import { deviceCountry, deviceTrendingRegion } from './deviceRegion';
 
@@ -314,6 +315,20 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   // every preset except "cover"), so the whole app re-rendered on each song (~77 ms app frame + every mounted tab,
   // logs 27-30/11). Only pass the tint on when the theme actually uses it.
   const rawTint = useCoverTint();
+  // weak-phone guard (autoLens.ts): refraction on + Android stuttering → turn it off once and say where to turn it back on
+  useEffect(() => {
+    setAutoLensState(theme.glass.lens !== false && theme.glass.material !== 'neon');
+  }, [theme.glass.lens, theme.glass.material]);
+  useEffect(() => {
+    setAutoLensHandler(() => {
+      appLog('ui', 'khúc xạ: tự tắt vì máy giật nhiều (20 lần khựng ≥250ms trong 1 phút)');
+      setThemeState((t) => ({ ...t, glass: { ...t.glass, lens: false } }));
+      try {
+        (require('../components/toastBridge') as typeof import('../components/toastBridge')).showToast('studio.lensAutoOff');
+      } catch {}
+    });
+    return () => setAutoLensHandler(null);
+  }, []);
   const coverTint = themeUsesCover(theme) ? rawTint : null;
   const value = useMemo<ThemeContextValue>(() => {
     const patchMini = (patch: Partial<Theme['miniPlayer']>) =>
