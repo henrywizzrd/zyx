@@ -10,18 +10,18 @@ import { type SheetColors, useActionSheet } from './ActionSheet';
 import { DetentSlider } from './DetentSlider';
 import { liveSleepTimer, sleepLeftMinutes, useSleepTimerSheet } from './sleepTimerSheet';
 import { Tap } from './Tap';
+import { openAudioMode } from './AudioModeSheet';
 
 // Slowed + reverb is hidden from the slider (not removed): a saved one still plays, and shows at the first stop
 const STOPS: FxSpeed[] = ['slowed', 'normal', 'spedUp', 'nightcore'];
 
+// Since the redesign (07/12) the headset button opens Audio mode as tiles (AudioModeSheet.tsx). The old sheet body
+// below stays for now, unused, until the new one has been tried on phones.
 export function useSoundSheet() {
-  const { openCustom } = useActionSheet();
-  const t = useT();
-  return useCallback(
-    () => openCustom({ title: t('fx.title'), subtitle: t('fx.hint'), icon: 'headset-outline' }, (o) => <SoundSheetBody {...o} />),
-    [openCustom, t]
-  );
+  return useCallback(() => openAudioMode(), []);
 }
+void SoundSheetBody;
+void useActionSheet;
 
 function Label({ icon, text, colors }: { icon: React.ComponentProps<typeof Ionicons>['name']; text: string; colors: SheetColors }) {
   return (

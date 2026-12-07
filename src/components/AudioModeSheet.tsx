@@ -1,0 +1,293 @@
+// Audio mode as tiles (Homely layout, approved 07/12; replaces the old sound sheet). Opened by the headset button of
+// the player. A floating stack at the bottom of the screen:
+//  - grab handle
+//  - the Audio mode pill: names only what is changed from the normal sound (8D, speed), never "Normal · Original"
+//  - 8D tile with a switch, Sleep timer tile with a corner pill ("Off ▼") that opens a small list of times
+//  - Speed tile: the app's stepped slider (4 stops, labels under them)
+// Opening, the pieces rise one after another. Dragging the stack down, each piece follows the finger a little more
+// than the one above it; let go past 180 pt (or flick) and it closes. The Log tile moved to Settings → Audio log.
+import React, { useEffect, useState, useSyncExternalStore } from 'react';
+import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import Animated, { Easing, SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
+import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
+import { scheduleOnRN } from 'react-native-worklets';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { Ionicons } from '@expo/vector-icons';
+import { useT } from '../i18n';
+import { useTheme } from '../theme/ThemeProvider';
+import { popMode } from '../theme/pop';
+import { FxSpeed, setFxMode, setFxSpeed, useFxMode, useFxSpeed } from '../player/fxEngine';
+import { cancelSleepTimer, sleepAtEndOfTrack, sleepMinutes, useSleepTimer } from '../player/sleepTimer';
+import { useActionSheet } from './ActionSheet';
+import { DetentSlider } from './DetentSlider';
+import { GlassFill } from './Glass';
+import { liveSleepTimer, sleepLeftMinutes } from './sleepTimerSheet';
+import { Tap } from './Tap';
+
+const STOPS: FxSpeed[] = ['slowed', 'normal', 'spedUp', 'nightcore'];
+const PRESETS = [15, 30, 45, 60];
+const EASE = Easing.bezier(0.23, 1, 0.32, 1);
+
+// open / close from anywhere (the player's headset button)
+let shown = false;
+const subs = new Set<() => void>();
+const setShown = (v: boolean) => {
+  shown = v;
+  subs.forEach((f) => f());
+};
+export const openAudioMode = () => setShown(true);
+const useShown = () => useSyncExternalStore((f) => (subs.add(f), () => subs.delete(f)), () => shown);
+
+export function AudioModeHost() {
+  const open = useShown();
+  return (
+    <Modal visible={open} transparent animationType="none" statusBarTranslucent onRequestClose={() => setShown(false)} supportedOrientations={['portrait', 'landscape-left', 'landscape-right']}>
+      {open && <Stack />}
+    </Modal>
+  );
+}
+
+function Stack() {
+  const t = useT();
+  const { theme } = useTheme();
+  const insets = useSafeAreaInsets();
+  const reduced = useReducedMotion();
+  const { openInput, toast } = useActionSheet();
+  const drag = useSharedValue(0);
+  const out = useSharedValue(0); // 0 → 1 while closing
+  const scrim = useSharedValue(0);
+  const [sleepOpen, setSleepOpen] = useState(false);
+  const mode = useFxMode();
+  const speed = useFxSpeed();
+  const sleep = liveSleepTimer(useSleepTimer());
+  const [, tick] = useState(0);
+  useEffect(() => {
+    scrim.value = withTiming(1, { duration: 220 });
+    if (sleep.kind !== 'at') return;
+    const id = setInterval(() => tick((n) => n + 1), 30_000); // keep "23 min left" about right
+    return () => clearInterval(id);
+  }, [sleep.kind]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const finish = () => setShown(false);
+  const close = () => {
+    setSleepOpen(false);
+    scrim.value = withTiming(0, { duration: 260 });
+    out.value = withTiming(1, { duration: reduced ? 120 : 420, easing: EASE }, (done) => {
+      if (done) scheduleOnRN(finish);
+    });
+  };
+
+  const pan = usePanGesture({
+    activeOffsetY: 8,
+    failOffsetX: [-20, 20],
+    onUpdate: (e) => {
+      'worklet';
+      drag.value = e.translationY > 0 ? e.translationY : e.translationY * 0.2; // pulled up: resists
+    },
+    onDeactivate: (e) => {
+      'worklet';
+      if (e.translationY > 180 || e.velocityY > 900) {
+        scheduleOnRN(close);
+      } else drag.value = withSpring(0, { duration: 400, dampingRatio: 0.8, velocity: e.velocityY });
+    },
+  });
+  const scrimStyle = useAnimatedStyle(() => ({ opacity: scrim.value * Math.max(0, 1 - drag.value / 500) }));
+
+  const pop = popMode.on;
+  const eight = mode === '8d';
+  const index = Math.max(0, STOPS.indexOf(speed));
+  const stopLabel = (i: number) => t(`fx.speed.${STOPS[i]}` as const);
+  const summary = [eight ? t('am.8dOn') : '', speed !== 'normal' ? (speed === 'slowedReverb' ? t('fx.speed.slowedReverb') : stopLabel(index)) : ''].filter(Boolean).join(' · ') || t('am.normal');
+  const { text, textSecondary, accent, onAccent } = theme.colors;
+  const sleepShort = sleep.kind === 'off' ? t('am.off') : sleep.kind === 'endOfTrack' ? t('sleep.chipEnd') : sleep.minutes === 60 ? t('am.hour') : t('sleep.chipMin', { n: sleep.minutes });
+  const sleepSub = sleep.kind === 'off' ? t('am.off') : sleep.kind === 'endOfTrack' ? t('am.stopsEnd') : t('sleep.tileLeft', { n: sleepLeftMinutes(sleep) });
+  const pickSleep = (v: number | 'end' | 'off' | 'custom') => {
+    setSleepOpen(false);
+    if (v === 'off') return cancelSleepTimer();
+    if (v === 'end') return sleepAtEndOfTrack();
+    if (v === 'custom') {
+      close();
+      setTimeout(
+        () =>
+          openInput({
+            title: t('sleep.customTitle'),
+            placeholder: t('sleep.customHint'),
+            numeric: true,
+            onSubmit: (s) => {
+              const n = Number(s.trim().replace(',', '.'));
+              if (!Number.isInteger(n) || n < 1 || n > 600) return;
+              sleepMinutes(n);
+              toast(t('sleep.toastMin', { n }));
+            },
+          }),
+        450
+      );
+      return;
+    }
+    sleepMinutes(v);
+  };
+  const sleepOpts: { label: string; v: number | 'end' | 'off' | 'custom'; on: boolean }[] = [
+    { label: t('am.off'), v: 'off', on: sleep.kind === 'off' },
+    ...PRESETS.map((n) => ({ label: n === 60 ? t('am.hour') : t('sleep.chipMin', { n }), v: n, on: sleep.kind === 'at' && sleep.minutes === n })),
+    { label: t('sleep.chipEnd'), v: 'end', on: sleep.kind === 'endOfTrack' },
+    { label: t('am.custom'), v: 'custom', on: sleep.kind === 'at' && !PRESETS.includes(sleep.minutes) },
+  ];
+  const sleepOn = sleep.kind !== 'off';
+
+  const ink = popMode.ink;
+  const onSkin = pop ? { backgroundColor: accent, borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: accent };
+  const icBase = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.92)' };
+  const menuSkin = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: theme.colors.surface, boxShadow: '0px 16px 40px rgba(0,0,0,0.45)' };
+
+  return (
+    <GestureHandlerRootView style={{ flex: 1 }}>
+      <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.35)' }, scrimStyle]}>
+        <Pressable style={StyleSheet.absoluteFill} onPress={close} accessibilityLabel={t('common.close')} />
+      </Animated.View>
+      <GestureDetector gesture={pan}>
+        <View style={[styles.stack, { bottom: insets.bottom + 16 }]}>
+          <Piece i={0} drag={drag} out={out} reduced={reduced}>
+            <View style={styles.handleZone}>
+              <View style={[styles.handle, { backgroundColor: pop ? ink : 'rgba(255,255,255,0.7)' }]} />
+            </View>
+          </Piece>
+          <Piece i={1} drag={drag} out={out} reduced={reduced}>
+            <View style={[styles.pill, pop && styles.popEdge]}>
+              {!pop && <GlassFill radius={33} solid={0.55} slab />}
+              <View style={[styles.icon, { width: 50, height: 50, borderRadius: 25 }, icBase]}>
+                <Ionicons name="headset-outline" size={22} color="#1B1B1B" />
+              </View>
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text style={{ color: text, fontSize: 16, fontWeight: '700' }}>{t('fx.title')}</Text>
+                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12 }}>{summary}</Text>
+              </View>
+            </View>
+          </Piece>
+          <View style={[styles.row, { zIndex: sleepOpen ? 5 : 1 }]}>
+            <Piece i={2} drag={drag} out={out} reduced={reduced} style={{ flex: 1 }}>
+              <Tap kind="card" radius={28} haptic="select" onPress={() => setFxMode(eight ? 'off' : '8d')} accessibilityLabel={t('am.8d')} accessibilityState={{ checked: eight }} style={[styles.tile, eight ? onSkin : pop && styles.popEdge]}>
+                {!eight && !pop && <GlassFill radius={28} solid={0.55} slab />}
+                <View style={styles.tileTop}>
+                  <View style={[styles.icon, eight && !pop ? { backgroundColor: 'rgba(27,27,27,0.12)' } : icBase]}>
+                    <Ionicons name="radio-outline" size={20} color="#1B1B1B" />
+                  </View>
+                  <View style={[styles.sw, eight ? { backgroundColor: pop ? ink : '#1B1B1B' } : { backgroundColor: pop ? '#FFFFFF' : 'rgba(255,255,255,0.9)' }, pop && { borderWidth: 2, borderColor: ink }]}>
+                    <View style={[styles.knob, { transform: [{ translateX: eight ? 26 : 0 }], backgroundColor: eight ? (pop ? accent : '#FFFFFF') : pop ? ink : '#1B1B1B' }]} />
+                  </View>
+                </View>
+                <View>
+                  <Text style={{ color: eight ? onAccent : text, fontSize: 17, fontWeight: '700' }}>{t('am.8d')}</Text>
+                  <Text style={{ color: eight ? onAccent : textSecondary, fontSize: 13, marginTop: 2, opacity: eight ? 0.75 : 1 }}>{eight ? t('am.8dSub') : t('am.off')}</Text>
+                </View>
+              </Tap>
+            </Piece>
+            <Piece i={3} drag={drag} out={out} reduced={reduced} style={{ flex: 1 }}>
+              <Tap kind="card" radius={28} onPress={() => setSleepOpen((o) => !o)} accessibilityLabel={t('sleep.tile')} style={[styles.tile, sleepOn ? onSkin : pop && styles.popEdge]}>
+                {!sleepOn && !pop && <GlassFill radius={28} solid={0.55} slab />}
+                <View style={styles.tileTop}>
+                  <View style={[styles.icon, sleepOn && !pop ? { backgroundColor: 'rgba(27,27,27,0.12)' } : icBase]}>
+                    <Ionicons name={sleepOn ? 'moon' : 'moon-outline'} size={19} color="#1B1B1B" />
+                  </View>
+                  <View style={[styles.sleepPill, sleepOn ? { backgroundColor: pop ? '#FFFFFF' : '#1B1B1B' } : { backgroundColor: pop ? '#FFFFFF' : 'rgba(255,255,255,0.9)' }, pop && { borderWidth: 2, borderColor: ink }]}>
+                    <Text numberOfLines={1} style={{ color: sleepOn && !pop ? '#FFFFFF' : '#1B1B1B', fontSize: 12.5, fontWeight: '700', maxWidth: 70 }}>{sleepShort}</Text>
+                    <Ionicons name={sleepOpen ? 'chevron-up' : 'chevron-down'} size={10} color={sleepOn && !pop ? '#FFFFFF' : '#1B1B1B'} />
+                  </View>
+                </View>
+                <View>
+                  <Text style={{ color: sleepOn ? onAccent : text, fontSize: 17, fontWeight: '700' }}>{t('sleep.tile')}</Text>
+                  <Text numberOfLines={1} style={{ color: sleepOn ? onAccent : textSecondary, fontSize: 13, marginTop: 2, opacity: sleepOn ? 0.75 : 1 }}>{sleepSub}</Text>
+                </View>
+              </Tap>
+              {sleepOpen && (
+                <Animated.View style={[styles.sleepMenu, menuSkin]}>
+                  {sleepOpts.map((o) => (
+                    <Tap key={String(o.v)} kind="row" radius={13} haptic="select" onPress={() => pickSleep(o.v)} style={[styles.sleepRow, o.on && { backgroundColor: pop ? '#FFE45C' : 'rgba(255,255,255,0.12)' }]}>
+                      <Text style={{ color: pop ? ink : text, fontSize: 14, fontWeight: '600' }}>{o.label}</Text>
+                      {o.on && <Ionicons name="checkmark" size={16} color={pop ? ink : text} />}
+                    </Tap>
+                  ))}
+                </Animated.View>
+              )}
+            </Piece>
+          </View>
+          <Piece i={4} drag={drag} out={out} reduced={reduced}>
+            <View style={[styles.tile, styles.speedTile, pop && styles.popEdge]}>
+              {!pop && <GlassFill radius={28} solid={0.55} slab />}
+              <View style={[styles.tileTop, { alignItems: 'center' }]}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+                  <View style={[styles.icon, icBase]}>
+                    <Ionicons name="speedometer-outline" size={20} color="#1B1B1B" />
+                  </View>
+                  <View>
+                    <Text style={{ color: text, fontSize: 17, fontWeight: '700' }}>{t('am.speed')}</Text>
+                    <Text style={{ color: textSecondary, fontSize: 13 }}>{speed === 'slowedReverb' ? t('fx.speed.slowedReverb') : stopLabel(index)}</Text>
+                  </View>
+                </View>
+              </View>
+              <View>
+                <DetentSlider
+                  count={STOPS.length}
+                  index={index}
+                  labels={STOPS.map((_, i) => stopLabel(i))}
+                  onSelect={(i) => {
+                    if (STOPS[i] !== speed) setFxSpeed(STOPS[i]);
+                  }}
+                  fill={pop ? ink : accent}
+                  thumb="#FFFFFF"
+                  track={pop ? 'rgba(27,27,27,0.25)' : 'rgba(255,255,255,0.3)'}
+                  dot={pop ? 'rgba(27,27,27,0.4)' : 'rgba(255,255,255,0.6)'}
+                />
+                <View style={{ marginHorizontal: 12, height: 16 }}>
+                  {STOPS.map((_, i) => {
+                    const last = STOPS.length - 1;
+                    const edge = i === 0 ? { left: -12, textAlign: 'left' as const } : i === last ? { right: -12, textAlign: 'right' as const } : { left: `${(i / last) * 100}%` as const, marginLeft: -32, textAlign: 'center' as const };
+                    return (
+                      <Text key={STOPS[i]} numberOfLines={1} style={[{ position: 'absolute', top: 0, width: 64, fontSize: 12, fontWeight: '600', color: text, opacity: i === index ? 1 : 0.6 }, edge]}>
+                        {stopLabel(i)}
+                      </Text>
+                    );
+                  })}
+                </View>
+              </View>
+            </View>
+          </Piece>
+        </View>
+      </GestureDetector>
+    </GestureHandlerRootView>
+  );
+}
+
+// One piece of the stack: rises in on open (staggered), follows a downward drag with a lag that grows down the stack,
+// falls away on close
+function Piece({ i, drag, out, reduced, style, children }: { i: number; drag: SharedValue<number>; out: SharedValue<number>; reduced: boolean; style?: object; children: React.ReactNode }) {
+  const enter = useSharedValue(reduced ? 1 : 0);
+  useEffect(() => {
+    if (!reduced) enter.value = withDelay(i * 40, withTiming(1, { duration: 420, easing: EASE }));
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  const a = useAnimatedStyle(() => {
+    const leave = Math.min(1, Math.max(0, out.value * 1.6 - i * 0.12));
+    return {
+      opacity: enter.value * (1 - leave),
+      transform: [{ translateY: (1 - enter.value) * 60 + drag.value * (1 + i * 0.12) + leave * 520 }],
+    };
+  });
+  return <Animated.View style={[style, a]}>{children}</Animated.View>;
+}
+
+const styles = StyleSheet.create({
+  stack: { position: 'absolute', left: 12, right: 12, gap: 10 },
+  handleZone: { height: 30, alignItems: 'center', justifyContent: 'center' },
+  handle: { width: 44, height: 5, borderRadius: 3 },
+  pill: { height: 66, borderRadius: 33, flexDirection: 'row', alignItems: 'center', gap: 12, paddingLeft: 8, paddingRight: 16 },
+  popEdge: { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: '#111111' },
+  row: { flexDirection: 'row', gap: 10 },
+  tile: { height: 170, borderRadius: 28, padding: 14, justifyContent: 'space-between', borderCurve: 'continuous' },
+  speedTile: { height: 166 },
+  tileTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'flex-start' },
+  icon: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
+  sw: { width: 58, height: 32, borderRadius: 16, padding: 3 },
+  knob: { width: 26, height: 26, borderRadius: 13 },
+  sleepPill: { height: 32, paddingLeft: 12, paddingRight: 10, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
+  sleepMenu: { position: 'absolute', right: 10, bottom: 120, width: 170, padding: 6, borderRadius: 20 },
+  sleepRow: { height: 38, paddingHorizontal: 12, borderRadius: 13, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+});

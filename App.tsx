@@ -28,6 +28,7 @@ import { ActionSheetProvider } from './src/components/ActionSheet';
 import { Freeze } from './src/components/Freeze';
 import { GenreScreen } from './src/screens/GenreScreen';
 import { SectionScreen } from './src/screens/SectionScreen';
+import { AudioModeHost } from './src/components/AudioModeSheet';
 import { TabId } from './src/theme/types';
 import { DropPreview } from './src/components/DropPreview';
 import { LibraryScreen } from './src/screens/LibraryScreen';
@@ -430,6 +431,7 @@ function Root() {
       <CoverTintSync />
       <RoomSync />
       <UpdateNotice />
+      <AudioModeHost />
       <View style={{ flex: 1 }}>
         <ContentArea>
         {/* Tab hiện tại. Có trang mở chồng thì tab mờ dần đi theo vị trí trang (vuốt quay lại thì hiện lại dần),

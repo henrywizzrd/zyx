@@ -285,8 +285,9 @@ export function SearchScreen() {
   const onSuggestItem = (it: SuggestItem) => {
     Keyboard.dismiss();
     if (it.song) {
-      const playable = (suggest?.items ?? []).filter((x) => x.song).map((x) => toTrack(x.song!));
-      playTrack(toTrack(it.song), playable);
+      // Only this song goes in the queue (Tyson 07/12: playing "love me not" queued every search result); Autoplay
+      // then adds songs that fit after it
+      playTrack(toTrack(it.song), [toTrack(it.song)]);
       return;
     }
     // Album / playlist: mở trang danh sách bài. Nghệ sĩ: mở trang nghệ sĩ
@@ -349,7 +350,7 @@ export function SearchScreen() {
                     <Tap
                       kind="card"
                       radius={10}
-                      onPress={() => (top.song ? playTrack(toTrack(top.song), [toTrack(top.song), ...playable]) : openCard(top))}
+                      onPress={() => (top.song ? playTrack(toTrack(top.song), [toTrack(top.song)]) : openCard(top))}
                       onLongPress={top.song ? () => songMenu(toTrack(top.song!)) : undefined}
                       style={[styles.topCard, { backgroundColor: theme.colors.surface }]}
                     >
@@ -611,7 +612,7 @@ export function SearchScreen() {
               if (!vids.length) return <Text style={{ color: textSecondary }}>{tr('search.nothing', { q: query.trim() })}</Text>;
               return vids.map((t, i) => (
                 <Stagger key={`ytv-${t.id}`} i={i}>
-                  <Tap kind="row" radius={12} onPress={() => playTrack(t, vids)} onLongPress={() => songMenu(t)} style={styles.row}>
+                  <Tap kind="row" radius={12} onPress={() => playTrack(t, [t])} onLongPress={() => songMenu(t)} style={styles.row}>
                     <Image source={{ uri: t.thumb }} style={[styles.ytThumb, { backgroundColor: theme.colors.surface }]} />
                     <View style={{ flex: 1 }}>
                       <Text numberOfLines={2} style={{ color: t.id === track.id ? accentText : text, fontSize: 15, fontWeight: '600' }}>{t.title}</Text>
@@ -648,7 +649,7 @@ export function SearchScreen() {
               // Tiêu đề nhóm: ở Tất cả thì nhóm nào cũng có; ở Bài hát chỉ cần tiêu đề "Video" để tách khỏi bài hát
               const head = (label: string, force = false) => (all || force) && <Text style={[styles.sectionHead, { color: text }]}>{label}</Text>;
               const songRow = (t: Track, label: string) => (
-                <Tap kind="row" radius={12} key={`yt-${t.id}`} onPress={() => playTrack(t, playable)} onLongPress={() => songMenu(t)} style={styles.row}>
+                <Tap kind="row" radius={12} key={`yt-${t.id}`} onPress={() => playTrack(t, [t])} onLongPress={() => songMenu(t)} style={styles.row}>
                   <Image source={{ uri: t.thumb }} style={[styles.cover, { backgroundColor: theme.colors.surface, borderRadius: 4 }]} />
                   <View style={{ flex: 1 }}>
                     <Text numberOfLines={1} style={{ color: t.id === track.id ? accentText : text, fontSize: 16, fontWeight: '600' }}>

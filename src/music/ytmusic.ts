@@ -318,6 +318,12 @@ export async function getUpNext(videoId: string): Promise<Song[]> {
   for (const raw of (panel?.contents ?? []) as any[]) {
     const v = raw?.type === 'PlaylistPanelVideoWrapper' ? raw.primary : raw;
     if (!v || v.type !== 'PlaylistPanelVideo' || !v.video_id) continue;
+    // Music only (report 07/12: after a song, Autoplay went on to a podcast / a film review). A song on YouTube Music
+    // has artists or an album; a talk video has only a channel name. Anything over 15 minutes without an album
+    // (podcast episodes, long reviews, hour-long compilations) is skipped too
+    const secs = v.duration?.seconds ?? 0;
+    const music = !!v.artists?.length || !!v.album;
+    if ((!music && secs > 8 * 60) || (!v.album && secs > 15 * 60)) continue;
     const thumbs = v.thumbnail ?? [];
     out.push({
       id: v.video_id,
