@@ -4,7 +4,7 @@
 //  - It is ONE floating bar: it sits under the greeting and, once scrolled up to the top of the screen, stays there.
 //    Scrolling down shrinks it to a pill with only the chosen tab; scrolling up (or tapping the pill) opens it again.
 //    Being a single bar, there is never a second copy of it on screen (the old sticky pill + header tiles could overlap).
-import React, { startTransition, useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, useAnimatedReaction, useAnimatedStyle, useDerivedValue, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -133,8 +133,8 @@ export function HomeSwitcher({
       // frames to start moving (it runs on the UI thread after that) and the page change is a low-priority update
       sendTimer.current = setTimeout(() => {
         sendTimer.current = null;
-        startTransition(() => onChange(id));
-      }, 32);
+        onChange(id); // plain update: a transition could be held back while the list renders, which felt like lag
+      }, 16);
     }
   };
   const expand = () => {

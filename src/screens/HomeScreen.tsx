@@ -831,6 +831,7 @@ export function HomeScreen() {
   const pad = useContentInsets();
   const { push } = useNav();
   const [tab, setTabState] = useState<HomeTab>(lastHomeTab);
+  const builtTabs = useRef(new Set<string>()); // Home tabs already built: kept and only hidden when another is open (07/12)
   const tabChanged = useRef(false); // false until the first tab change, so opening the app does not slide
   const tabDir = useRef<1 | -1>(1); // which way the last tab change went, so the new content slides in from that side
   const switchedAt = useRef(0); // when the tab last changed: only rows that mount right then slide in
@@ -1019,12 +1020,9 @@ export function HomeScreen() {
   // changes (05/12: Community used its own list, so the header was built again and slid in with it — the buttons glitched).
   // For You and Rooms sit under the header; Community's posts are the list's rows
   const rowEnter = (index: number) => (index < 6 && Date.now() - switchedAt.current < 400 ? switchEnter() : undefined);
-  const body = community ? null : rooms ? (
-    <Animated.View key="rooms" entering={switchEnter()}>
-      <RoomsPanel />
-    </Animated.View>
-  ) : (
-    <Animated.View key="forYou" entering={switchEnter()}>
+  const forYouShown = !community && !rooms;
+  const forYouBodyEl = (
+    <View style={{ display: forYouShown ? 'flex' : 'none' }}>
       {offline && (
         <View style={{ marginBottom: 30 }}>
           <Downloaded />
@@ -1036,7 +1034,21 @@ export function HomeScreen() {
         </Animated.View>
       ))}
       {visible.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
-    </Animated.View>
+    </View>
+  );
+  // 07/12: Song and Live stay built once opened and are only hidden, so switching back is instant (rebuilding Song's
+  // sections took ~80 ms of React plus ~130 ms of native mounting on every switch, the "delay" Tyson felt)
+  if (rooms) builtTabs.current.add('rooms');
+  if (forYouShown) builtTabs.current.add('forYou');
+  const body = (
+    <>
+      {builtTabs.current.has('rooms') && (
+        <View style={{ display: rooms ? 'flex' : 'none' }}>
+          <RoomsPanel />
+        </View>
+      )}
+      {builtTabs.current.has('forYou') && forYouBodyEl}
+    </>
   );
   return (
     <View style={{ flex: 1 }}>

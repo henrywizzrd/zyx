@@ -134,13 +134,15 @@ const TAB_SHIFT = 0;
 const TAB_IN = { duration: 180, easing: REasing.out(REasing.cubic) };
 const TAB_OUT = { duration: 140, easing: REasing.out(REasing.quad) };
 
-function TabPane({ o, x, visible, active, pre, children }: { o: SharedValue<number>; x: SharedValue<number>; visible: boolean; active: boolean; pre?: boolean; children: React.ReactNode }) {
+function TabPane({ o, x, visible, active, pre, keepLayout, children }: { o: SharedValue<number>; x: SharedValue<number>; visible: boolean; active: boolean; pre?: boolean; keepLayout?: boolean; children: React.ReactNode }) {
   const style = useAnimatedStyle(() => ({ opacity: o.value, transform: [{ translateX: x.value }] }));
   return (
     // the refraction canvas sits outside the hidden view (see GlassLayer: fade / shift / awake)
     <GlassLayer fade={o} shift={x} awake={visible || !!pre}>
-      <RAnimated.View pointerEvents={active ? 'auto' : 'none'} style={[StyleSheet.absoluteFill, { display: visible ? 'flex' : 'none' }, style]}>
+      <RAnimated.View pointerEvents={active ? 'auto' : 'none'} style={[StyleSheet.absoluteFill, { display: visible || keepLayout ? 'flex' : 'none' }, style]}>
         {/* Tab đang ẩn: đóng băng, không vẽ lại cho tới khi quay lại tab đó */}
+        {/* Home keeps its layout while hidden (opacity 0, frozen): putting its big tree back from display none stalled the
+            screen ~110 ms on every return to Home (log 07/12 20:10) */}
         {/* pre: đang được dựng sẵn lúc rảnh → cho vẽ một lần (vẫn ẩn), xong thì đóng băng như tab ẩn khác */}
         {/* Kính trong tab dùng kính tự vẽ (xem GlassInside trong Glass.tsx) */}
         <GlassInside>
@@ -216,7 +218,7 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
         const el = render(id);
         if (!el) return null;
         return (
-          <TabPane key={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id}>
+          <TabPane key={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id} keepLayout={id === 'home'}>
             {el}
           </TabPane>
         );
