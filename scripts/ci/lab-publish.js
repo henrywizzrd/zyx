@@ -43,12 +43,16 @@ async function put(objectPath, body, contentType, upsert) {
   }
 }
 
+// Stored under the SHA-256 of the bytes themselves (07/12 fix): the file names expo export gives are not a hash of the
+// final bytes — the Hermes bundle kept its name between two builds while its bytes changed, so the old file was kept
+// ("already there"), the manifest carried the new hash, and the phone refused the download ("Failed to load all assets").
 async function asset(rel, contentType, ext) {
   const buf = fs.readFileSync(path.join('dist', rel));
-  const objectPath = `${runtime}/files/${rel}`;
+  const hash = b64url(crypto.createHash('sha256').update(buf).digest());
+  const objectPath = `${runtime}/files/${hash}${ext}`;
   await put(objectPath, buf, contentType, false);
   return {
-    hash: b64url(crypto.createHash('sha256').update(buf).digest()),
+    hash,
     key: crypto.createHash('md5').update(buf).digest('hex'),
     contentType,
     fileExtension: ext,
