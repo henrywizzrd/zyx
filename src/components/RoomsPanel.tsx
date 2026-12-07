@@ -2,7 +2,7 @@
 // a + tile to start your own), the live rooms as tall cards (now-playing cover, host + Follow, room name, LIVE · time ·
 // listeners), then the most-listened rooms as small tilted cards. Joining with a 4-digit code stays at the bottom.
 import React, { useCallback, useEffect, useState } from 'react';
-import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
@@ -19,6 +19,7 @@ import { Avatar, PopButton, PopCard, PopInput } from './PopKit';
 import { CreateRoomPopup } from './CreateRoomPopup';
 import { Tap } from './Tap';
 import { requestTab } from '../nav/homeEvents';
+import { isLightBg } from '../theme/accents';
 import { SmartImage } from './Cover';
 
 export const LIVE_RED = '#E5484D'; // Live's own colour (Tyson 07/12: red by default, not the button colour)
@@ -117,6 +118,7 @@ export function RoomsPanel() {
   const pop = popMode.on;
   const { text, textSecondary } = theme.colors;
   const active = useActiveRoom();
+  const flatFill = isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
   const [code, setCode] = useState('');
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -164,8 +166,8 @@ export function RoomsPanel() {
   const friends = list.filter((r) => following.has(r.hostId));
   const popular = [...list].sort((a, b) => b.listenerCount - a.listenerCount).slice(0, 6);
   const section = (a: string, b: string) => (
-    <Text style={{ color: text, fontSize: 15, fontWeight: '800', marginBottom: 10 }}>
-      {a} <Text style={{ color: textSecondary, fontWeight: '600' }}>{b}</Text>
+    <Text style={{ color: text, fontSize: pop ? 15 : 18, fontWeight: pop ? '800' : '700', marginBottom: 10 }}>
+      {a} <Text style={{ color: textSecondary, fontWeight: pop ? '600' : '500' }}>{b}</Text>
     </Text>
   );
 
@@ -244,7 +246,8 @@ export function RoomsPanel() {
         </View>
       )}
 
-      {/* Have a room code? (private rooms) */}
+      {/* Have a room code? (private rooms). Default: a flat field and a red Join (direction A); Pop keeps its card */}
+      {pop ? (
       <PopCard radius={22} solid={0.55} innerStyle={{ padding: 12, gap: 10 }}>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
           <PopInput
@@ -271,6 +274,38 @@ export function RoomsPanel() {
           </Animated.View>
         )}
       </PopCard>
+      ) : (
+        <View style={{ gap: 8 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <View style={[styles.codeField, { backgroundColor: flatFill }]}>
+              <Ionicons name="key-outline" size={17} color={textSecondary} />
+              <TextInput
+                value={code}
+                onChangeText={(v) => {
+                  setCode(v.replace(/\D/g, '').slice(0, 4));
+                  if (err) setErr(null);
+                }}
+                keyboardType="number-pad"
+                maxLength={4}
+                placeholder={t('room.joinPlaceholder')}
+                placeholderTextColor={textSecondary}
+                returnKeyType="go"
+                onSubmitEditing={() => code.length === 4 && open(code)}
+                style={{ flex: 1, color: text, fontSize: 15, paddingVertical: 0 }}
+              />
+            </View>
+            <Tap kind="button" radius={21} disabled={code.length !== 4 || busy} onPress={() => open(code)} accessibilityLabel={t('room.join')} style={[styles.join, { opacity: code.length === 4 && !busy ? 1 : 0.45 }]}>
+              {busy ? <ActivityIndicator color="#FFFFFF" /> : <Text style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '700' }}>{t('room.join')}</Text>}
+            </Tap>
+          </View>
+          {!!err && (
+            <Animated.View entering={FadeIn.duration(reduced ? 80 : 160)} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginHorizontal: 4 }}>
+              <Ionicons name="alert-circle" size={16} color={LIVE_RED} />
+              <Text style={{ flex: 1, color: LIVE_RED, fontSize: 13, fontWeight: '700' }}>{err}</Text>
+            </Animated.View>
+          )}
+        </View>
+      )}
       {creating && <CreateRoomPopup onClose={() => setCreating(false)} />}
     </View>
   );
@@ -285,5 +320,7 @@ const styles = StyleSheet.create({
   face: { width: 60, height: 60, borderRadius: 18, borderCurve: 'continuous' },
   dot: { position: 'absolute', right: -3, bottom: -3, width: 16, height: 16, borderRadius: 8, borderWidth: 3, backgroundColor: '#3BD16F' },
   popCard: { width: POP_W, height: 128, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden' },
+  codeField: { flex: 1, height: 42, borderRadius: 21, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 },
+  join: { height: 42, paddingHorizontal: 20, borderRadius: 21, backgroundColor: LIVE_RED, alignItems: 'center', justifyContent: 'center' },
   tag: { position: 'absolute', top: -10, left: 8, flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: '#3D7BE0', paddingHorizontal: 9, paddingVertical: 3, borderRadius: 99 },
 });

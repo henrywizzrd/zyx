@@ -17,6 +17,8 @@ import { kvGet, kvSet } from '../../data/db';
 import { applyPatch, fetchFollowing24h, onPostPatch } from '../../data/community';
 import type { Post } from '../../data/social';
 import { openComposer } from '../PostComposer';
+import { useProfile } from '../../data/profile';
+import { isLightBg } from '../../theme/accents';
 import { Tap } from '../Tap';
 import { LoopPost } from './LoopPost';
 
@@ -44,9 +46,24 @@ export function FollowRow() {
   const pop = popMode.on;
   const ink = popMode.ink;
   const { text, textSecondary, accent, surface } = theme.colors;
+  const me = useProfile();
+  const light = isLightBg(theme.colors.bg);
+  const flat = light ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
   return (
     <View style={{ marginBottom: 18 }}>
-      <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 10, marginHorizontal: 2 }}>{t('feed.newFromFollowing')}</Text>
+      {/* direction A (07/12): post from the top of the Feed — a flat "What's new?" field with a Post pill */}
+      {!pop && (
+        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={[styles.compose, { backgroundColor: flat }]}>
+          <View style={[styles.me, { backgroundColor: me.avatarColor }]}>
+            {me.avatar ? <Image source={{ uri: me.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{me.name.slice(0, 1).toUpperCase()}</Text>}
+          </View>
+          <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 14, fontWeight: '600' }}>{t('social.whatsNew')}</Text>
+          <View style={[styles.postPill, light ? { backgroundColor: '#FFFFFF', boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}>
+            <Text style={{ color: text, fontSize: 13, fontWeight: '700' }}>{t('social.publish')}</Text>
+          </View>
+        </Tap>
+      )}
+      <Text style={pop ? { color: textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 10, marginHorizontal: 2 } : { color: text, fontSize: 18, fontWeight: '700', marginBottom: 10, marginHorizontal: 2 }}>{t('feed.newFromFollowing')}</Text>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12 }}>
         <Tap kind="card" radius={20} onPress={() => openComposer()} style={{ width: W, alignItems: 'center', gap: 6 }}>
           <View style={[styles.tile, { backgroundColor: surface, alignItems: 'center', justifyContent: 'center' }, pop && { borderWidth: 2.5, borderColor: ink, borderStyle: 'dashed' }]}>
@@ -67,7 +84,7 @@ export function FollowRow() {
               }}
               style={{ width: W, alignItems: 'center', gap: 6 }}
             >
-              <View style={[styles.tile, { padding: 3, backgroundColor: fresh ? accent : 'transparent' }, !fresh && { borderWidth: 1, borderColor: theme.colors.border }]}>
+              <View style={[styles.tile, { padding: 3, backgroundColor: fresh ? (pop ? accent : '#E5484D') : 'transparent' }, !fresh && { borderWidth: 1, borderColor: theme.colors.border }]}>
                 <View style={[styles.inner, { backgroundColor: p.user.color }]}>
                   {p.user.avatar ? <Image source={{ uri: p.user.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#fff', fontSize: 22, fontWeight: '800' }}>{p.user.name.slice(0, 1).toUpperCase()}</Text>}
                 </View>
@@ -137,6 +154,9 @@ function PersonPopup({ person, onClose }: { person: Person | null; onClose: () =
 
 const styles = StyleSheet.create({
   tile: { width: W, height: H, borderRadius: 20 },
+  compose: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 7, paddingLeft: 7, borderRadius: 24, marginBottom: 20 },
+  me: { width: 34, height: 34, borderRadius: 17, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  postPill: { height: 32, paddingHorizontal: 14, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   inner: { flex: 1, borderRadius: 17, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   card: { position: 'absolute', left: 12, right: 12, borderRadius: 32, borderCurve: 'continuous' },
   headFade: { position: 'absolute', left: 0, right: 0, top: 0, height: 96 },
