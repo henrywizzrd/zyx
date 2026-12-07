@@ -47,6 +47,19 @@ function notchPath(w: number, h: number) {
   ].join(' ');
 }
 
+// Repost: two arrows chasing round a square with all four corners rounded (Tyson 07/12, instead of Ionicons "repeat").
+// Top arrow: up the left side, across the top, down the right side to an arrowhead; the bottom one mirrors it.
+const REPOST_D =
+  'M4 11V8.5A3.5 3.5 0 0 1 7.5 5H16.5A3.5 3.5 0 0 1 20 8.5V11M17.5 8.5L20 11L22.5 8.5' +
+  'M20 13V15.5A3.5 3.5 0 0 1 16.5 19H7.5A3.5 3.5 0 0 1 4 15.5V13M1.5 15.5L4 13L6.5 15.5';
+function RepostIcon({ size, color }: { size: number; color: string }) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d={REPOST_D} stroke={color} strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+    </Svg>
+  );
+}
+
 export function LoopPost({ post }: { post: Post }) {
   const t = useT();
   const { theme } = useTheme();
@@ -97,7 +110,7 @@ export function LoopPost({ post }: { post: Post }) {
         <Ionicons name="chatbubble-outline" size={21} color={iconC} />
       </Tap>
       <Tap kind="button" radius={16} onPress={repost} disabled={mine} hitSlop={6} accessibilityLabel={t('community.reposted')} style={{ opacity: mine ? 0.35 : 1 }}>
-        <Ionicons name="repeat" size={23} color={post.reposted ? theme.colors.accentText : iconC} />
+        <RepostIcon size={23} color={post.reposted ? theme.colors.accentText : iconC} />
       </Tap>
       <Tap kind="button" radius={16} onPress={share} hitSlop={6} accessibilityLabel={t('sheet.share')}>
         <Ionicons name="paper-plane-outline" size={21} color={iconC} />
@@ -254,7 +267,7 @@ const styles = StyleSheet.create({
   topName: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
   topSong: { color: '#FFFFFF', fontSize: 11, opacity: 0.9, textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
   liked: { position: 'absolute', right: 12, bottom: 10, height: 32, paddingHorizontal: 12, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
-  cut: { position: 'absolute', left: 0, bottom: 0, width: CUT_W, height: CUT_H, borderTopRightRadius: R, flexDirection: 'row', alignItems: 'center', gap: 16, paddingTop: 6, paddingLeft: 4 },
+  cut: { position: 'absolute', left: 0, bottom: 0, width: CUT_W, height: CUT_H, borderTopRightRadius: R, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 18 },
   textCard: { padding: 16, borderRadius: 22, borderCurve: 'continuous' },
   actionsRow: { flexDirection: 'row', alignItems: 'center', gap: 16 },
 });
