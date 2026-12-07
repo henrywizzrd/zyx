@@ -1,6 +1,6 @@
 import { SplitPane } from '../components/SplitPane';
 import { useRotateEnter } from '../components/rotateEnter';
-import { onSearchFocusRequest } from './searchFocus';
+import { onSearchFocusRequest, takePeopleRequest } from './searchFocus';
 import { useRenderProbe } from '../components/JankMonitor';
 import { Tap } from '../components/Tap';
 import { Stagger } from '../components/Stagger';
@@ -132,7 +132,14 @@ export function SearchScreen() {
   const df = useDisplayFont();
   // dock ZYX: chạm thanh "Search" → sang đây và bật bàn phím
   const inputRef = useRef<React.ComponentRef<typeof TextInput>>(null);
-  useEffect(() => onSearchFocusRequest(() => inputRef.current?.focus()), []);
+  useEffect(
+    () =>
+      onSearchFocusRequest(() => {
+        if (takePeopleRequest()) setUserMode(true); // Find friends: pressing Search looks for people
+        inputRef.current?.focus();
+      }),
+    []
+  );
   // dock Apple Music: cuộn xuống thì thu dock, cuộn lên thì mở lại
   const searchY = useRShared(0);
   const dockScroll = useAnimatedScrollHandler((e) => {

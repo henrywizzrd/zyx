@@ -1,9 +1,11 @@
-// Notifications (08/12, Tyson's approved mockup): opened from the avatar menu. Filters All / Live / Following /
+// Notifications (08/12, Tyson's approved mockup; redesigned the same night: glass circle buttons, the Library switch
+// for the filters, Today / This week / Earlier in glass cards, a type badge and an unread dot on each avatar,
+// an empty state with Share profile and Find friends): opened from the avatar menu. Filters All / Live / Following /
 // Posts, then Today and Earlier. Unread rows have a dot on the left; everything is marked read a moment after the
 // page opens (so the dots are still seen). Row actions: Join (red) on a live room that is still on, Follow back on a
 // new follower you don't follow yet. Tapping a row opens the person, the room, or Support ZYX for a milestone.
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, FlatList, Image, RefreshControl, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Image, RefreshControl, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { FadeIn, useReducedMotion } from 'react-native-reanimated';
@@ -11,8 +13,13 @@ import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useContentInsets } from '../components/FloatingDock';
-import { PageHeader } from '../components/SettingsUI';
-import { GlassFill } from '../components/Glass';
+import { GlassFill, glassShadow } from '../components/Glass';
+import { SegmentSwitch } from '../components/kit/LibrarySwitch';
+import { useAnimatedBack } from '../nav/SwipeBack';
+import { useProfile } from '../data/profile';
+import { userLink } from '../data/shareLink';
+import { requestTab } from '../nav/homeEvents';
+import { requestPeopleSearch } from './searchFocus';
 import { Tap } from '../components/Tap';
 import { useActionSheet } from '../components/ActionSheet';
 import { popMode } from '../theme/pop';
@@ -32,7 +39,9 @@ const inFilter = (n: Noti, f: Filter) =>
 export function NotificationsScreen() {
   const { theme } = useTheme();
   const t = useT();
-  const { push } = useNav();
+  const { push, pop: popPage } = useNav();
+  const goBack = useAnimatedBack() ?? popPage;
+  const profile = useProfile();
   const sheet = useActionSheet();
   const pad = useContentInsets();
   const reduced = useReducedMotion();
@@ -60,18 +69,19 @@ export function NotificationsScreen() {
   }, [load]);
 
   const shown = useMemo(() => (list ?? []).filter((n) => inFilter(n, filter)), [list, filter]);
-  const today = new Date().toDateString();
-  const rows = useMemo(() => {
-    const out: ({ head: string } | Noti)[] = [];
-    let last = '';
-    for (const n of shown) {
-      const h = new Date(n.at).toDateString() === today ? t('noti.today') : t('noti.earlier');
-      if (h !== last) out.push({ head: h });
-      last = h;
-      out.push(n);
-    }
-    return out;
-  }, [shown, today, t]);
+  // Today / This week / Earlier, each in its own glass card
+  const groups = useMemo(() => {
+    const today = new Date().toDateString();
+    const week = Date.now() - 7 * 864e5;
+    const g: { key: string; label: string; items: Noti[] }[] = [
+      { key: 'today', label: t('noti.today'), items: [] },
+      { key: 'week', label: t('noti.thisWeek'), items: [] },
+      { key: 'older', label: t('noti.earlier'), items: [] },
+    ];
+    for (const n of shown) (new Date(n.at).toDateString() === today ? g[0] : n.at >= week ? g[1] : g[2]).items.push(n);
+    return g.filter((x) => x.items.length);
+  }, [shown, t]);
+  const newToday = (list ?? []).filter((n) => !n.read && new Date(n.at).toDateString() === new Date().toDateString()).length;
 
   const sentence = (n: Noti) => {
     const who = n.actor?.name ?? 'ZYX';
@@ -81,7 +91,7 @@ export function NotificationsScreen() {
       case 'repost':
         return t('noti.repost', { name: who });
       case 'comment':
-        return t('noti.comment', { name: who });
+        return n.body ? t('noti.commentSaid', { name: who, text: n.body }) : t('noti.comment', { name: who });
       case 'live':
         return t('noti.live', { name: who, room: n.body ?? '' });
       default:
@@ -118,49 +128,78 @@ export function NotificationsScreen() {
     if (n.kind === 'live' && n.roomLive) return join(n);
     if (n.actor) push({ type: 'user', id: n.actor.id });
   };
+  const readAll = () => {
+    Haptics.selectionAsync().catch(() => {});
+    markAllRead();
+    setList((l) => l?.map((n) => ({ ...n, read: true })) ?? l);
+  };
+  const shareMine = () => {
+    const acc = currentAccount();
+    if (!acc?.id) return sheet.toast(t('community.needAccount'));
+    Share.share({ message: t('profile.shareText', { name: profile.name, link: userLink(acc.id) }) }).catch(() => {});
+  };
+  // leave this page, go to Search on the People tab with the field ready
+  const findFriends = () => {
+    popPage();
+    setTimeout(() => {
+      requestTab('search');
+      requestPeopleSearch();
+    }, 60);
+  };
 
   const pill = (label: string, bg: string, fg: string, onPress: () => void) => (
-    <Tap kind="button" radius={16} haptic="light" onPress={onPress} accessibilityLabel={label} style={[styles.pill, { backgroundColor: bg }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
+    <Tap kind="button" radius={15} haptic="light" onPress={onPress} accessibilityLabel={label} style={[styles.pill, { backgroundColor: bg }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
       <Text style={{ color: fg, fontSize: 12.5, fontWeight: '700' }}>{label}</Text>
     </Tap>
   );
+  const BADGE: Record<Noti['kind'], { icon: React.ComponentProps<typeof Ionicons>['name']; color: string }> = {
+    live: { icon: 'radio', color: LIVE_RED },
+    follow: { icon: 'person-add', color: '#8B5CF6' },
+    comment: { icon: 'chatbubble', color: '#2E9E4E' },
+    repost: { icon: 'repeat', color: '#1E9BB0' },
+    milestone: { icon: 'heart', color: '#8B5CF6' },
+  };
+  const ringBg = theme.colors.glassTint === 'dark' ? '#2A2C31' : '#E9EAEE';
 
-  const renderRow = ({ item, index }: { item: { head: string } | Noti; index: number }) => {
-    if ('head' in item) return <Text style={[styles.head, { color: text }]}>{item.head}</Text>;
-    const n = item;
-    const ring = n.kind === 'live' && n.roomLive;
-    const right =
-      n.kind === 'live' && n.roomLive
-        ? pill(t('noti.join'), LIVE_RED, '#FFFFFF', () => join(n))
-        : n.kind === 'follow' && n.actor && !n.iFollowBack && !followed.has(n.actor.id)
-          ? pill(t('noti.followBack'), theme.colors.accent, theme.colors.onAccent, () => followBack(n))
+  const row = (n: Noti, i: number, first: boolean) => {
+    const live = n.kind === 'live' && n.roomLive;
+    const right = live
+      ? pill(t('noti.join'), LIVE_RED, '#FFFFFF', () => join(n))
+      : n.kind === 'follow' && n.actor && !n.iFollowBack && !followed.has(n.actor.id)
+        ? pill(t('noti.followBack'), theme.colors.accent, theme.colors.onAccent, () => followBack(n))
+        : n.kind === 'milestone'
+          ? <Ionicons name="chevron-forward" size={18} color={textSecondary} />
           : null;
-    const sub =
-      n.kind === 'live'
-        ? `${timeAgo(n.at, lang)}${n.roomLive ? ` · ${t('noti.listening', { n: n.listeners ?? 0 })}` : ` · ${t('noti.ended')}`}`
-        : n.kind === 'comment' && n.body
-          ? `“${n.body}” · ${timeAgo(n.at, lang)}`
-          : timeAgo(n.at, lang);
+    const sub = n.kind === 'live' ? `${timeAgo(n.at, lang)}${n.roomLive ? ` · ${t('noti.listening', { n: n.listeners ?? 0 })}` : ` · ${t('noti.ended')}`}` : timeAgo(n.at, lang);
+    const b = BADGE[n.kind];
     return (
-      <Animated.View entering={reduced || index > 10 ? undefined : FadeIn.duration(200).delay(index * 30)}>
-        <Tap kind="row" radius={16} onPress={() => open(n)} accessibilityLabel={sentence(n)} style={styles.row}>
-          {!n.read && <View style={[styles.unread, { backgroundColor: theme.colors.accent }]} />}
-          <View style={[styles.avRing, ring && { borderColor: LIVE_RED }]}>
+      <Animated.View key={n.id} entering={reduced || i > 10 ? undefined : FadeIn.duration(200).delay(i * 30)}>
+        {!first && <View style={[styles.sep, { backgroundColor: theme.colors.glassTint === 'dark' ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.08)' }]} />}
+        <Tap kind="row" radius={14} onPress={() => open(n)} accessibilityLabel={sentence(n)} style={styles.row}>
+          <View style={styles.avWrap}>
             {n.kind === 'milestone' ? (
               <View style={[styles.av, { backgroundColor: '#8B5CF6', alignItems: 'center', justifyContent: 'center' }]}>
                 <Ionicons name="heart" size={20} color="#FFFFFF" />
               </View>
             ) : n.actor?.avatar ? (
-              <Image source={{ uri: n.actor.avatar }} style={styles.av} />
+              <Image source={{ uri: n.actor.avatar }} style={[styles.av, live && { borderWidth: 2, borderColor: LIVE_RED }]} />
             ) : (
-              <View style={[styles.av, { backgroundColor: n.actor?.color ?? '#8E6CF0', alignItems: 'center', justifyContent: 'center' }]}>
+              <View style={[styles.av, { backgroundColor: n.actor?.color ?? '#8E6CF0', alignItems: 'center', justifyContent: 'center' }, live && { borderWidth: 2, borderColor: LIVE_RED }]}>
                 <Text style={{ color: '#FFFFFF', fontWeight: '700' }}>{(n.actor?.name ?? '?').slice(0, 1).toUpperCase()}</Text>
               </View>
             )}
+            {/* what kind of notification: a small coloured badge on the bottom right */}
+            {n.kind !== 'milestone' && (
+              <View style={[styles.badge, { backgroundColor: b.color, borderColor: ringBg }]}>
+                <Ionicons name={b.icon} size={10} color="#FFFFFF" />
+              </View>
+            )}
+            {/* unread: a dot on the avatar's top left, a little over its edge, with a black outline (Tyson 08/12) */}
+            {!n.read && <View style={[styles.unread, { backgroundColor: theme.colors.accent }]} />}
           </View>
           <View style={{ flex: 1, minWidth: 0 }}>
-            <Text numberOfLines={2} style={{ color: text, fontSize: 14.5, lineHeight: 20 }}>{sentence(n)}</Text>
-            <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12.5, marginTop: 2 }}>{sub}</Text>
+            <Text numberOfLines={2} style={{ color: text, fontSize: 14, lineHeight: 19 }}>{sentence(n)}</Text>
+            <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, marginTop: 2 }}>{sub}</Text>
           </View>
           {right}
         </Tap>
@@ -169,63 +208,90 @@ export function NotificationsScreen() {
   };
 
   const signedIn = !!currentAccount();
+  const glassCircle = (icon: React.ComponentProps<typeof Ionicons>['name'], label: string, onPress: () => void) => (
+    <Tap kind="button" radius={21} onPress={onPress} hitSlop={8} accessibilityLabel={label} style={[styles.circle, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+      <GlassFill radius={21} solid={0.5} slab dock />
+      <Ionicons name={icon} size={21} color={text} />
+    </Tap>
+  );
+  let idx = 0;
   return (
-    <View style={{ flex: 1 }}>
-      <FlatList
-        data={rows}
-        keyExtractor={(r, i) => ('head' in r ? `h${r.head}` : r.id) + i}
-        renderItem={renderRow}
-        initialNumToRender={12}
-        refreshControl={<RefreshControl refreshing={refreshing} onRefresh={async () => (setRefreshing(true), await load(), setRefreshing(false))} tintColor={text} />}
-        contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16, width: '100%', maxWidth: 560, alignSelf: 'center' }}
-        ListHeaderComponent={
-          <View>
-            <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-              <View style={{ flex: 1 }}>
-                <PageHeader title={t('noti.title')} />
-              </View>
-              {signedIn && (
-                <Tap kind="button" radius={14} onPress={() => (markAllRead(), setList((l) => l?.map((n) => ({ ...n, read: true })) ?? l))} hitSlop={8} accessibilityLabel={t('noti.readAll')}>
-                  <Text style={{ color: theme.colors.accentText, fontSize: 14, fontWeight: '700' }}>{t('noti.readAll')}</Text>
-                </Tap>
-              )}
+    <ScrollView
+      showsVerticalScrollIndicator={false}
+      refreshControl={<RefreshControl refreshing={refreshing} onRefresh={async () => (setRefreshing(true), await load(), setRefreshing(false))} tintColor={text} />}
+      contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16, width: '100%', maxWidth: 560, alignSelf: 'center' }}
+    >
+      <View style={styles.head}>
+        {glassCircle('chevron-back', 'back', goBack)}
+        <Text numberOfLines={1} style={[styles.title, { color: text }]}>{t('noti.title')}</Text>
+        {signedIn && (list ?? []).some((n) => !n.read) && glassCircle('checkmark-done', t('noti.readAll'), readAll)}
+      </View>
+      <View style={{ marginTop: 14 }}>
+        <SegmentSwitch options={FILTERS.map((f) => t(`noti.f.${f}` as StringKey))} index={FILTERS.indexOf(filter)} onChange={(i) => setFilter(FILTERS[i])} />
+      </View>
+
+      {list === null && !failed ? (
+        <ActivityIndicator color={text} style={{ marginTop: 40 }} />
+      ) : groups.length === 0 ? (
+        <Animated.View entering={reduced ? undefined : FadeIn.duration(240)} style={styles.empty}>
+          <View style={[styles.bell, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+            <GlassFill radius={42} solid={0.5} slab />
+            <Ionicons name={failed ? 'cloud-offline-outline' : 'notifications-outline'} size={36} color={text} />
+          </View>
+          <Text style={{ color: text, fontSize: 18, fontWeight: '700', marginTop: 16 }}>{t(failed ? 'noti.failed' : signedIn ? 'noti.empty' : 'community.needAccount')}</Text>
+          {!failed && signedIn && <Text style={{ color: textSecondary, fontSize: 13.5, textAlign: 'center', marginTop: 6, lineHeight: 19, paddingHorizontal: 20 }}>{t('noti.emptyHint')}</Text>}
+          {!failed && signedIn && (
+            <View style={{ flexDirection: 'row', gap: 10, marginTop: 18 }}>
+              <Tap kind="button" radius={20} haptic="light" onPress={shareMine} accessibilityLabel={t('profile.share')} style={[styles.bigPill, { backgroundColor: theme.colors.accent }]}>
+                <Ionicons name="share-outline" size={16} color={theme.colors.onAccent} />
+                <Text style={{ color: theme.colors.onAccent, fontSize: 14, fontWeight: '700' }}>{t('profile.share')}</Text>
+              </Tap>
+              <Tap kind="button" radius={20} haptic="light" onPress={findFriends} accessibilityLabel={t('noti.findFriends')} style={styles.bigPill}>
+                <GlassFill radius={20} solid={0.45} />
+                <Ionicons name="person-add-outline" size={16} color={text} />
+                <Text style={{ color: text, fontSize: 14, fontWeight: '700' }}>{t('noti.findFriends')}</Text>
+              </Tap>
             </View>
-            <View style={styles.chips}>
-              {FILTERS.map((f) => {
-                const on = f === filter;
-                return (
-                  <Tap key={f} kind="button" radius={16} haptic="select" onPress={() => setFilter(f)} accessibilityState={{ selected: on }} accessibilityLabel={t(`noti.f.${f}` as StringKey)} style={[styles.chip, on && { backgroundColor: text }]}>
-                    {!on && !pop && <GlassFill radius={16} solid={0.4} />}
-                    <Text style={{ color: on ? theme.colors.bg : text, fontSize: 13, fontWeight: '700' }}>{t(`noti.f.${f}` as StringKey)}</Text>
-                  </Tap>
-                );
-              })}
+          )}
+          {failed && (
+            <Tap kind="button" radius={20} onPress={load} accessibilityLabel={t('donate.retry')} style={[styles.bigPill, { marginTop: 16 }]}>
+              <GlassFill radius={20} solid={0.45} />
+              <Text style={{ color: text, fontSize: 14, fontWeight: '700' }}>{t('noti.retry')}</Text>
+            </Tap>
+          )}
+        </Animated.View>
+      ) : (
+        groups.map((g) => (
+          <View key={g.key}>
+            <View style={styles.label}>
+              <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '600' }}>{g.label}</Text>
+              {g.key === 'today' && newToday > 0 && <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '600' }}>{t('noti.newCount', { n: newToday })}</Text>}
+            </View>
+            <View style={[styles.card, pop ? { backgroundColor: popMode.fill, borderWidth: popMode.line, borderColor: popMode.ink } : glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+              {!pop && <GlassFill radius={22} solid={0.5} slab />}
+              {g.items.map((n, i) => row(n, idx++, i === 0))}
             </View>
           </View>
-        }
-        ListEmptyComponent={
-          list === null && !failed ? (
-            <ActivityIndicator color={text} style={{ marginTop: 40 }} />
-          ) : (
-            <View style={{ alignItems: 'center', paddingTop: 48, gap: 8 }}>
-              <Ionicons name={failed ? 'cloud-offline-outline' : 'notifications-outline'} size={34} color={textSecondary} />
-              <Text style={{ color: text, fontSize: 16, fontWeight: '700' }}>{t(failed ? 'noti.failed' : signedIn ? 'noti.empty' : 'community.needAccount')}</Text>
-              {!failed && signedIn && <Text style={{ color: textSecondary, fontSize: 13, textAlign: 'center' }}>{t('noti.emptyHint')}</Text>}
-            </View>
-          )
-        }
-      />
-    </View>
+        ))
+      )}
+    </ScrollView>
   );
 }
 
 const styles = StyleSheet.create({
-  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14, marginBottom: 4 },
-  chip: { height: 32, paddingHorizontal: 13, borderRadius: 16, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
-  head: { fontSize: 17, fontWeight: '700', marginTop: 18, marginBottom: 4 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 9, paddingLeft: 10 },
-  unread: { position: 'absolute', left: 0, top: '50%', width: 6, height: 6, marginTop: -3, borderRadius: 3 },
-  avRing: { width: 48, height: 48, borderRadius: 24, borderWidth: 2, borderColor: 'transparent', alignItems: 'center', justifyContent: 'center' },
-  av: { width: 40, height: 40, borderRadius: 20 },
-  pill: { height: 32, paddingHorizontal: 13, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
+  head: { flexDirection: 'row', alignItems: 'center', gap: 12 },
+  title: { flex: 1, fontSize: 28, fontWeight: '700', letterSpacing: -0.5 },
+  circle: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
+  label: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 20, marginBottom: 8, marginHorizontal: 4 },
+  card: { borderRadius: 22, borderCurve: 'continuous', paddingHorizontal: 12, paddingVertical: 2 },
+  sep: { height: StyleSheet.hairlineWidth, marginLeft: 56 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10 },
+  avWrap: { width: 44, height: 44 },
+  av: { width: 44, height: 44, borderRadius: 22, overflow: 'hidden' },
+  badge: { position: 'absolute', right: -3, bottom: -3, width: 20, height: 20, borderRadius: 10, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
+  unread: { position: 'absolute', left: -2, top: -2, width: 13, height: 13, borderRadius: 7, borderWidth: 2, borderColor: '#000000' },
+  pill: { height: 30, paddingHorizontal: 12, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
+  empty: { alignItems: 'center', marginTop: 90 },
+  bell: { width: 84, height: 84, borderRadius: 42, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
+  bigPill: { height: 40, paddingHorizontal: 16, borderRadius: 20, flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' },
 });

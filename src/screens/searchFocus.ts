@@ -29,3 +29,15 @@ export function onSearchFocusRequest(fn: Fn) {
     if (listener === fn) listener = null;
   };
 }
+
+// "Find friends" (Notifications, 08/12): open Search on the People tab with the field focused
+let peopleWanted = false;
+export function requestPeopleSearch() {
+  peopleWanted = true;
+  requestSearchFocus();
+}
+export function takePeopleRequest() {
+  const w = peopleWanted;
+  peopleWanted = false;
+  return w;
+}
