@@ -1,3 +1,4 @@
+import { ACCENTS, isAccentId, isLightBg, type AccentId } from './accents';
 import React, { createContext, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import { isLens as isLensLook, migrateMaterial, type GlassMaterial, type LensMaterial } from '../components/glass/materials';
 import { noteOrientation } from '../components/rotateEnter';
@@ -44,7 +45,10 @@ function derive(t: Theme): Theme {
     return { ...t, preset, colors: pop, background: { ...t.background, color: pop.bg } };
   }
   const media = t.background.type !== 'preset' && !!t.background.uri;
-  const colors = { ...(media ? { ...palette, surface: palette.card } : palette), accentText: palette.accent };
+  // Button colour picked in Appearance (not for the cover themes: their accent comes from the cover)
+  const pick = isAccentId(t.accent) && preset !== 'cover' && !(preset === 'smoke' && tone === 'cover') ? ACCENTS[t.accent][isLightBg(palette.bg) ? 'light' : 'dark'] : null;
+  const base = pick ? { ...palette, ...pick } : palette;
+  const colors = { ...(media ? { ...base, surface: base.card } : base), accentText: base.accent };
   return { ...t, preset, colors, background: { ...t.background, color: palette.bg } };
 }
 // Bộ "Theo ảnh bìa": phủ màu lấy từ ảnh bìa bài đang phát lên bảng màu gốc
@@ -69,6 +73,12 @@ const LIBRARY_LAYOUTS: LibraryLayout[] = ['list', 'columns', 'covers2', 'covers3
 function migrate(saved: unknown): unknown {
   // Bản lưu từ trước khi có tuỳ chọn "Theo hệ thống": giữ nguyên bộ màu người dùng đã chọn
   if (isPlainObject(saved) && !('followSystem' in saved)) saved = { ...saved, followSystem: false };
+  // Saves from before the button colour (07/12): a coloured theme (Ocean, Sakura...) keeps its own accent; Dark / Light
+  // were green anyway
+  if (isPlainObject(saved) && !('accent' in saved)) {
+    const p = saved.preset;
+    saved = { ...saved, accent: saved.followSystem || p === 'dark' || p === 'light' ? 'green' : '' };
+  }
   if (!isPlainObject(saved) || !isPlainObject(saved.miniPlayer)) return saved;
   const mp = saved.miniPlayer;
   if (mp.anchor || typeof mp.position !== 'string') return saved;
@@ -228,6 +238,7 @@ interface ThemeContextValue {
   setMeteorLevel: (level: number) => void;
   setSmokeTone: (tone: SmokeTone) => void;
   setSmokeSpeed: (speed: number) => void;
+  setAccent: (id: AccentId) => void;
 }
 
 const ThemeContext = createContext<ThemeContextValue | null>(null);
@@ -394,6 +405,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       setMeteorLevel: (level) => setThemeState((t) => ({ ...t, effects: { ...t.effects, meteorLevel: Math.max(0, Math.min(3, Math.round(level))) } })),
       // derive(): đổi dải màu thì bảng màu giao diện (nền, màu nhấn, kính) cũng đổi theo
       setSmokeTone: (smokeTone) => setThemeState((t) => derive({ ...t, effects: { ...t.effects, smokeTone } })),
+      setAccent: (id) => setThemeState((t) => derive({ ...t, accent: id })),
       setSmokeSpeed: (speed) => setThemeState((t) => ({ ...t, effects: { ...t.effects, smokeSpeed: Math.max(0.3, Math.min(2, Math.round(speed * 100) / 100)) } })),
     };
   }, [theme, landscape, coverTint]);

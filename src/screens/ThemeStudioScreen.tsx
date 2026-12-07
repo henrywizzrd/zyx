@@ -3,7 +3,8 @@ import { hasLiquidGlass } from '../components/Glass';
 import { GLASS_MATERIALS, GLASS_TYPES, type LensMaterial } from '../components/glass/materials';
 import { ActivityIndicator, Alert, GestureResponderEvent, ScrollView, StyleSheet, Text, useColorScheme, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { systemPreset, useTheme } from '../theme/ThemeProvider';
+import { systemPreset, themeUsesCover, useTheme } from '../theme/ThemeProvider';
+import { ACCENT_IDS, ACCENTS, isLightBg } from '../theme/accents';
 import { useThemeTransition } from '../theme/ThemeTransition';
 import { AMBIENT_PRESETS, AmbientPresetId, Palette, PRESET_ORDER, PRESETS, ThemePresetId } from '../theme/presets';
 import type { BackgroundType } from '../theme/types';
@@ -49,7 +50,7 @@ function GlassTile({ id, selected, size, onPress }: { id: ThemePresetId | 'syste
   const t = useT();
   const face = (p: Palette) => (
     <>
-      <View style={{ position: 'absolute', right: '12%', top: '12%', width: '26%', aspectRatio: 1, borderRadius: 99, backgroundColor: p.accent }} />
+      {/* 07/12: no accent dot any more — the button colour is picked below the tiles */}
       <View style={{ position: 'absolute', left: '18%', right: '18%', bottom: '16%', height: '24%', borderRadius: 99, backgroundColor: p.glass, borderWidth: 1, borderColor: p.border }} />
     </>
   );
@@ -73,11 +74,6 @@ function GlassTile({ id, selected, size, onPress }: { id: ThemePresetId | 'syste
           </>
         ) : id === 'cover' ? (
           <View style={{ flex: 1, backgroundColor: PRESETS.cover.bg }}>
-            <View style={{ position: 'absolute', left: '14%', top: '16%', flexDirection: 'row', gap: 3 }}>
-              {['#E2574C', '#F2B134', '#3E8EDE'].map((c) => (
-                <View key={c} style={{ width: size * 0.14, height: size * 0.14, borderRadius: 99, backgroundColor: c }} />
-              ))}
-            </View>
             {face(PRESETS.cover)}
           </View>
         ) : (
@@ -94,7 +90,7 @@ function GlassTile({ id, selected, size, onPress }: { id: ThemePresetId | 'syste
 const NEON_COLORS = ['', '#7EF0FF', '#FF5FD2', '#B78CFF', '#6CFF9E', '#FFD15C', '#FF8A3D', '#FF4D6D'];
 
 export function ThemeStudioScreen() {
-  const { theme, setBackground, setGlassBlur, setGlassMaterial, setGlassLens, setGlassRim, setGlassCards, setGlassCardLook, setButtonShape, setGlassNeon, setAmbient, setMeteorLevel, setSmokeTone, setSmokeSpeed } = useTheme();
+  const { theme, setAccent, setBackground, setGlassBlur, setGlassMaterial, setGlassLens, setGlassRim, setGlassCards, setGlassCardLook, setButtonShape, setGlassNeon, setAmbient, setMeteorLevel, setSmokeTone, setSmokeSpeed } = useTheme();
   const { changePreset } = useThemeTransition();
   const scheme = useColorScheme();
   const t = useT();
@@ -181,6 +177,34 @@ export function ThemeStudioScreen() {
           ))}
         </View>
         {theme.preset === 'cover' && <Text style={{ color: textSecondary, fontSize: 12, marginTop: 10 }}>{t('studio.coverHint')}</Text>}
+
+        {/* Button colour (07/12): one row of dots under the themes; green until the user picks another */}
+        {!themeUsesCover(theme) && (
+          <>
+            <Text style={[styles.section, { color: text, marginTop: 28 }]}>{t('studio.accent')}</Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12, marginTop: 10 }}>
+              {ACCENT_IDS.map((id) => {
+                const on = theme.accent === id;
+                const c = ACCENTS[id][isLightBg(theme.colors.bg) ? 'light' : 'dark'].accent;
+                return (
+                  <Tap
+                    key={id}
+                    kind="button"
+                    radius={22}
+                    haptic="select"
+                    onPress={() => setAccent(id)}
+                    accessibilityRole="radio"
+                    accessibilityState={{ selected: on }}
+                    accessibilityLabel={t(`studio.accent.${id}`)}
+                    style={[styles.accentDot, { borderColor: on ? text : 'transparent' }]}
+                  >
+                    <View style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: c, borderWidth: StyleSheet.hairlineWidth, borderColor: border }} />
+                  </Tap>
+                );
+              })}
+            </View>
+          </>
+        )}
 
         {/* Look: background effect, glass type, glass blur — rows like the Pop side */}
         <Group label={t('studio.popLook')} color={GROUP_COLORS.yellow} style={{ marginTop: 34 }}>
@@ -383,6 +407,7 @@ const styles = StyleSheet.create({
   circle: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 20, fontWeight: '800' },
   section: { fontSize: 18, fontWeight: '800', marginTop: 26, marginBottom: 6 },
+  accentDot: { width: 42, height: 42, borderRadius: 21, borderWidth: 2.5, alignItems: 'center', justifyContent: 'center' },
   systemBadge: {
     position: 'absolute', left: '50%', top: '42%', marginLeft: -14, width: 28, height: 28, borderRadius: 14,
     borderWidth: StyleSheet.hairlineWidth, alignItems: 'center', justifyContent: 'center',

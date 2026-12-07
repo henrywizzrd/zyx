@@ -51,6 +51,7 @@ import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
 import { emitHomeReselect, onTabRequest } from './src/nav/homeEvents';
 import { CreateRoomPopup } from './src/components/CreateRoomPopup';
+import { getActiveRoom } from './src/data/rooms';
 import { CollectionScreen } from './src/screens/CollectionScreen';
 import { ArtistScreen } from './src/screens/ArtistScreen';
 import { FadeLayer, SwipeBack } from './src/nav/SwipeBack';
@@ -318,7 +319,10 @@ function Root() {
   const [liveOpen, setLiveOpen] = useState(false); // dock + (Live): the "start a live room" popup
   const go = (t: TabId) => {
     if (t === 'live') {
-      setLiveOpen(true);
+      // already in a live room (one per person): the dock's red button goes back to it; otherwise start one
+      const room = getActiveRoom();
+      if (room) nav.push({ type: 'room', id: room.id });
+      else setLiveOpen(true);
       return;
     }
     // Home pressed while Home is already showing (no page open on top): Home scrolls itself to the top
