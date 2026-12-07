@@ -4,7 +4,7 @@
 //  - It is ONE floating bar: it sits under the greeting and, once scrolled up to the top of the screen, stays there.
 //    Scrolling down shrinks it to a pill with only the chosen tab; scrolling up (or tapping the pill) opens it again.
 //    Being a single bar, there is never a second copy of it on screen (the old sticky pill + header tiles could overlap).
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, useAnimatedReaction, useAnimatedStyle, useDerivedValue, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -59,7 +59,16 @@ export function HomeSwitcher({
   const iconW = slot ? 46 : ICON_W;
   const segPad = slot ? 12 : 14;
   const selW = (id: HomeTabId) => (slot ? 12 + 22 + 6 + labelW[id] + 12 : 14 + 22 + 8 + labelW[id] + 16);
-  const sel = ORDER.indexOf(value);
+  // The bar moves first, the page follows (07/12 log: each switch redrew Home for ~80 ms and then the screen stalled
+  // ~130 ms while the new content mounted — right in the middle of the bar's own animation). The bar keeps its own
+  // choice, animates at once, and tells Home after the animation (240 ms); rapid taps only send the last one
+  const [local, setLocal] = useState(value);
+  useEffect(() => setLocal(value), [value]);
+  const sendTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => {
+    if (sendTimer.current) clearTimeout(sendTimer.current);
+  }, []);
+  const sel = ORDER.indexOf(local);
 
   // segment widths, animated when the choice changes (chosen = icon + label, others = icon)
   const w0 = useSharedValue(sel === 0 ? selW('rooms') : iconW);
@@ -116,9 +125,14 @@ export function HomeSwitcher({
   // drag across the bar to switch (like the dock)
   const pick = (i: number) => {
     const id = ORDER[i];
-    if (id && id !== value) {
+    if (id && id !== local) {
       Haptics.selectionAsync().catch(() => {});
-      onChange(id);
+      setLocal(id);
+      if (sendTimer.current) clearTimeout(sendTimer.current);
+      sendTimer.current = setTimeout(() => {
+        sendTimer.current = null;
+        onChange(id);
+      }, 250);
     }
   };
   const expand = () => {

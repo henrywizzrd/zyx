@@ -1102,6 +1102,10 @@ function HomeList({
       keyboardShouldPersistTaps="handled"
       onEndReached={community ? loadMore : undefined}
       onEndReachedThreshold={0.6}
+      // feed posts are heavy (big cover, comments): mount a few at a time so switching to Feed doesn't stall (07/12 log)
+      initialNumToRender={3}
+      maxToRenderPerBatch={3}
+      windowSize={7}
       refreshControl={community ? <RefreshControl refreshing={refreshing} onRefresh={() => refresh(true)} tintColor={accent} colors={[accent]} /> : undefined}
       contentContainerStyle={{ paddingTop: pad.top + 16, paddingBottom: pad.bottom + pad.endPadding, paddingLeft: pad.left + PAD, paddingRight: pad.right + PAD }}
       ListHeaderComponent={

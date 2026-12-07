@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { GlassScroll } from '../components/glass/scrollContext';
-import { useActionSheet } from '../components/ActionSheet';
+import { useActionSheet, type SheetAction } from '../components/ActionSheet';
 import { useOffline } from '../data/net';
 import { isDownloaded, setOnlyDownloaded, useDownloads, useOnlyDownloaded } from '../data/downloads';
 import { getLikedTracks, getPlaylistTracks } from '../data/db';
@@ -310,8 +310,28 @@ export function LibraryScreen() {
             ['album', t('lib.albums'), 'disc-outline'],
             ['artist', t('lib.artists'), 'mic-outline'],
           ] as const
-        ).map(([f, label, icon]) => ({ label, icon, on: filter === f, run: () => setFilter(f) })));
-  const filtered = filter === 'profile' ? profileTab !== 'home' : filter !== 'all' && filter !== 'playlist';
+        ).map(([f, label, icon]) => ({ label, icon, on: filter === f, run: () => setFilter(f) } as SheetAction)).concat([
+          {
+            label: t('lib.sort'),
+            icon: 'swap-vertical',
+            run: () => {},
+            chips: [
+              { label: t('lib.customOrder'), on: sort === 'recents', run: () => setSort('recents') },
+              { label: t('lib.az'), on: sort === 'alpha', run: () => setSort('alpha') },
+            ],
+          },
+        ]));
+  const filtered = filter === 'profile' ? profileTab !== 'home' : (filter !== 'all' && filter !== 'playlist') || sort !== 'recents';
+  const openAddMenu = () =>
+    actions.openActions({ title: t('lib.addTitle'), icon: 'add' }, [
+      { label: t('lib.create'), icon: 'add-circle-outline', run: newPlaylist },
+      { label: t('import.title'), icon: 'download-outline', run: () => push({ type: 'import' }) },
+    ]);
+  const addRow = (
+    <View style={{ paddingHorizontal: H_PAD, marginTop: 14 }}>
+      <PopButton height={52} style={{ width: '100%' }} accessibilityLabel={t('lib.addTitle')} onPress={openAddMenu} icon={<Ionicons name="add" size={24} color={text} />} label={t('lib.create')} />
+    </View>
+  );
 
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const filterBtn = (label: string, on: boolean, onPress: () => void) => (
@@ -445,7 +465,7 @@ export function LibraryScreen() {
             Cells are sized with flex, never fixed widths, so nothing runs past the right edge at any phone width */}
         <View style={{ paddingHorizontal: H_PAD, marginTop: 16, gap: 12 }}>
           <View style={{ flexDirection: 'row', gap: 12 }}>
-            <View style={{ flex: 3, minWidth: 0, justifyContent: 'center' }}>
+            <View style={{ flex: 1, minWidth: 0, justifyContent: 'center' }}>
               <PopInput
                 value={query}
                 onChangeText={setQuery}
@@ -465,62 +485,17 @@ export function LibraryScreen() {
                 </View>
               )}
             </View>
-            {/* + : new playlist or import one from Spotify (28/11) */}
-            <View style={{ flex: 1, minWidth: 0 }}>
-              <PopButton
-                height={48}
-                style={{ width: '100%' }}
-                accessibilityLabel={t('lib.addTitle')}
-                onPress={() =>
-                  actions.openActions({ title: t('lib.addTitle'), icon: 'add' }, [
-                    { label: t('lib.create'), icon: 'add-circle-outline', run: newPlaylist },
-                    { label: t('import.title'), icon: 'download-outline', run: () => push({ type: 'import' }) },
-                  ])
-                }
-                icon={<Ionicons name="add" size={26} color={text} />}
-              />
-            </View>
-          </View>
-          <View style={{ flexDirection: 'row', gap: 12 }}>
-            {/* Live (06/12): start a music room — where "Custom order" was, whiter than the icons, with the red live dot.
-                Online and signed in only; it replaces the big "Create music room" button */}
-            {!offlineNow && !!currentAccount() && (
-              <View style={{ flex: 2, minWidth: 0 }}>
-                <PopButton
-                  height={48}
-                  veil="white"
-                  style={{ width: '100%' }}
-                  onPress={() => setRoomOpen(true)}
-                  accessibilityLabel={t('room.createBtn')}
-                  icon={<View style={{ width: 10, height: 10, borderRadius: 5, backgroundColor: '#E5484D', borderWidth: popMode.on ? 1.5 : 0, borderColor: '#111111' }} />}
-                  label="Live"
-                />
-              </View>
-            )}
-            {/* sort: custom order ⇄ A–Z, icon only like its neighbours (06/12) */}
-            <View style={{ flex: 1, minWidth: 0 }}>
-              <PopButton
-                height={48}
-                style={{ width: '100%' }}
-                accessibilityLabel={t(sort === 'recents' ? 'lib.customOrder' : 'lib.az')}
-                onPress={() => setSort((s) => (s === 'recents' ? 'alpha' : 'recents'))}
-                icon={<Ionicons name={sort === 'recents' ? 'swap-vertical' : 'text'} size={20} color={text} />}
-              />
-            </View>
-            {/* Only downloaded songs */}
-            <View style={{ flex: 1, minWidth: 0 }}>
-              <PopButton
-                height={48}
-                style={{ width: '100%' }}
-                fill={onlyDl ? POP_ACCENTS.lime : undefined}
-                accessibilityLabel={t('lib.onlyDownloaded')}
-                onPress={() => setOnlyDownloaded(!onlyDl)}
-                icon={<Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={23} color={onlyDl && popMode.on ? '#111111' : text} />}
-              />
-            </View>
-            <View style={{ flex: 1, minWidth: 0 }}>
-              <PopButton height={48} style={{ width: '100%' }} onPress={cycleLayout} accessibilityLabel="layout" icon={<Ionicons name={LAYOUT_ICON[layout]} size={21} color={text} />} />
-            </View>
+            {/* 07/12: search + "downloaded only" + layout on one row. Live left (it is on the dock), sort moved into the
+                filter menu of the top-right capsule, "+" moved under the list */}
+            <PopButton
+              height={48}
+              square
+              fill={onlyDl ? POP_ACCENTS.lime : undefined}
+              accessibilityLabel={t('lib.onlyDownloaded')}
+              onPress={() => setOnlyDownloaded(!onlyDl)}
+              icon={<Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={23} color={onlyDl && popMode.on ? '#111111' : text} />}
+            />
+            <PopButton height={48} square onPress={cycleLayout} accessibilityLabel="layout" icon={<Ionicons name={LAYOUT_ICON[layout]} size={21} color={text} />} />
           </View>
         </View>
         {/* One-time note: playlists became public by default (04/12) */}
@@ -705,6 +680,7 @@ export function LibraryScreen() {
               <>
                 {listControls}
                 <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>{renderItems()}</View>
+                {addRow}
               </>
             )}
           </ReorderableScrollView>
@@ -772,6 +748,7 @@ export function LibraryScreen() {
         <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>
           {renderItems()}
         </View>
+        {addRow}
         </>
         )}
       </Animated.View>
