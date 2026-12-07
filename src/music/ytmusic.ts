@@ -587,7 +587,18 @@ function songsFrom(items: any[] | undefined): Song[] {
 export async function getCollection(kind: 'playlist' | 'album', id: string, maxSongs = 200): Promise<Collection> {
   const yt = await getBrowseSession();
   if (kind === 'album') {
-    const a: any = await yt.music.getAlbum(id);
+    let a: any;
+    try {
+      a = await yt.music.getAlbum(id);
+    } catch (e) {
+      // Some albums come back in a layout youtubei.js can't read ("No contents found in the response", log 07/12:
+      // GREY D's "ÁNH SÁNG • MÀN ĐÊM"). Every album also has an audio playlist (OLAK5uy_…): find it in the raw
+      // album page and open the album as that playlist
+      const raw: any = await yt.actions.execute('/browse', { browseId: id, client: 'YTMUSIC' }).catch(() => null);
+      const m = raw ? JSON.stringify(raw.data ?? raw).match(/"playlistId":"(OLAK5uy_[A-Za-z0-9_-]+)"/) : null;
+      if (!m) throw e;
+      return getCollection('playlist', m[1], maxSongs);
+    }
     const h = a.header;
     const thumb = lastThumb(h?.thumbnail);
     // Bài trong album thường không có ảnh riêng: dùng ảnh album
