@@ -94,7 +94,7 @@ export function LibraryCornerPill({
   avatarColor: string;
   initial: string;
   filtered: boolean; // a filter other than All is on: the lines take the accent colour
-  dot?: boolean; // unread notifications (blue dot on the avatar) — not used until notifications exist
+  dot?: boolean; // unread notifications: a red dot on the avatar (08/12)
   onFilter: () => void;
   onAvatar: () => void;
   filterLabel: string;
@@ -135,5 +135,5 @@ const styles = StyleSheet.create({
   filterBtn: { width: 40, height: 36, alignItems: 'center', justifyContent: 'center' },
   avWrap: { width: AV, height: AV },
   av: { width: AV, height: AV, borderRadius: AV / 2, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
-  dot: { position: 'absolute', top: -2, right: -2, width: 12, height: 12, borderRadius: 6, borderWidth: 2, backgroundColor: '#3B82F6' },
+  dot: { position: 'absolute', top: -2, right: -2, width: 12, height: 12, borderRadius: 6, borderWidth: 2, backgroundColor: '#E5484D' },
 });

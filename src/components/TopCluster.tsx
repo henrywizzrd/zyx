@@ -1,6 +1,7 @@
 // The filter + avatar capsule that floats at the top right of Library and Home (07/12). It stays where it is while the
 // page scrolls under it. The three lines do what the screen gives them (Library: what the list shows; Home: which
 // sections show). The avatar opens the account menu, the same on both screens.
+import { startNotificationWatch, useUnreadCount } from '../data/notifications';
 import React from 'react';
 import { Share, StyleSheet, View } from 'react-native';
 import { useT } from '../i18n';
@@ -17,6 +18,7 @@ export const CLUSTER_W = 94; // filter 40 + gap 4 + avatar 36 + padding 8 + 5 (r
 export const CLUSTER_H = 46;
 
 export function useAccountMenu() {
+  const unread = useUnreadCount();
   const t = useT();
   const { push } = useNav();
   const actions = useActionSheet();
@@ -29,6 +31,8 @@ export function useAccountMenu() {
   return () =>
     actions.openActions({ title: profile.name, subtitle: profile.tag ? `#${profile.tag}` : undefined, thumb: profile.avatar, round: true }, [
       // History = the Museum: listening by day (Wrapped will be built on it later)
+      // Notifications (08/12): first, with the unread count
+      { label: unread > 0 ? `${t('noti.title')} (${unread > 99 ? '99+' : unread})` : t('noti.title'), icon: unread > 0 ? 'notifications' : 'notifications-outline', run: () => push({ type: 'notifications' }) },
       { label: t('lib.history'), icon: 'calendar-outline', run: () => push({ type: 'stats' }) },
       { label: t('tab.settings'), icon: 'settings-outline', run: () => requestTab('settings') },
       { label: t('import.title'), icon: 'add-circle-outline', run: () => push({ type: 'import' }) },
@@ -41,6 +45,8 @@ export function TopCluster({ top, right = 16, onFilter, filtered, filterLabel }:
   const t = useT();
   const profile = useProfile();
   const openAccount = useAccountMenu();
+  const unread = useUnreadCount();
+  React.useEffect(() => startNotificationWatch(), []);
   return (
     <View pointerEvents="box-none" style={[styles.wrap, { top, right }]}>
       <LibraryCornerPill
@@ -52,6 +58,7 @@ export function TopCluster({ top, right = 16, onFilter, filtered, filterLabel }:
         onAvatar={openAccount}
         filterLabel={filterLabel}
         avatarLabel={t('lib.account')}
+        dot={unread > 0}
       />
     </View>
   );

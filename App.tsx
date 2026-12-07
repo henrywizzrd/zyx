@@ -79,6 +79,7 @@ import { DockSettingsScreen } from './src/screens/DockSettingsScreen';
 import { AppIconScreen } from './src/screens/AppIconScreen';
 import { AdminDeviceScreen, AdminScreen } from './src/screens/AdminScreen';
 import { SupportScreen } from './src/screens/SupportScreen';
+import { NotificationsScreen } from './src/screens/NotificationsScreen';
 import { RoomScreen } from './src/screens/RoomScreen';
 import { RoomSync } from './src/components/RoomSync';
 import { ImportScreen } from './src/screens/ImportScreen';
@@ -505,6 +506,8 @@ function Root() {
                   <AppIconScreen />
                 ) : pg.type === 'support' ? (
                   <SupportScreen />
+                ) : pg.type === 'notifications' ? (
+                  <NotificationsScreen />
                 ) : pg.type === 'room' ? (
                   <RoomScreen id={pg.id} />
                 ) : pg.type === 'import' ? (

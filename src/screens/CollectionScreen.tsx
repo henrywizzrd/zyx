@@ -373,12 +373,12 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             styles.playBtn,
             popMode.on
               ? { backgroundColor: accent, borderWidth: Math.min(popMode.line, 2.5), borderColor: popMode.ink, borderCurve: 'circular' }
-              : { backgroundColor: text },
+              : { backgroundColor: accent }, // the button colour picked in Appearance (08/12)
             { opacity: rows.length ? 1 : 0.4 },
           ]}
         >
-          <Ionicons name="play" size={22} color={popMode.on ? popMode.ink : bg} />
-          <Text style={{ color: popMode.on ? popMode.ink : bg, fontSize: 18, fontWeight: '800' }}>{t('col.play')}</Text>
+          <Ionicons name="play" size={22} color={popMode.on ? popMode.ink : theme.colors.onAccent} />
+          <Text style={{ color: popMode.on ? popMode.ink : theme.colors.onAccent, fontSize: 18, fontWeight: popMode.on ? '800' : '700' }}>{t('col.play')}</Text>
         </Tap>
         <View style={styles.actionGroup}>
         <Tap
@@ -395,7 +395,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           {(p) => (
             <>
               {roundGlass(p)}
-              <Text style={{ color: az ? accentText : text, fontSize: 14, fontWeight: '800', letterSpacing: -0.3 }}>A–Z</Text>
+              <Text style={{ color: az ? accentText : text, fontSize: 14, fontWeight: popMode.on ? '800' : '700', letterSpacing: -0.3 }}>A–Z</Text>
             </>
           )}
         </Tap>
@@ -415,7 +415,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           {batch ? (
             <>
               <ActivityIndicator size="small" color={accentText} style={StyleSheet.absoluteFill} />
-              <Text style={{ color: text, fontSize: 11, fontWeight: '800' }}>{`${batch.done + batch.failed}/${batch.total}`}</Text>
+              <Text style={{ color: text, fontSize: 11, fontWeight: '700' }}>{`${batch.done + batch.failed}/${batch.total}`}</Text>
             </>
           ) : (
             <Ionicons name={allDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={26} color={allDl ? DL_GREEN : text} />
@@ -565,7 +565,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
               )}
             </Tap>
           </View>
-          <View style={{ alignSelf: 'center', width: art, height: art, borderRadius: 12, overflow: 'hidden', marginTop: -8, backgroundColor: surface }}>
+          <View style={{ alignSelf: 'center', width: art, height: art, borderRadius: 16, borderCurve: 'continuous', overflow: 'hidden', marginTop: -8, backgroundColor: surface }}>
             {info.thumb ? (
               <SmartImage url={info.thumb} size={Math.round(art * PixelRatio.get())} style={StyleSheet.absoluteFill} />
             ) : page.source === 'liked' ? (
@@ -754,7 +754,7 @@ const styles = StyleSheet.create({
   glassBtn: {
     width: 42, height: 42, alignItems: 'center', justifyContent: 'center',
   },
-  title: { fontSize: 28, fontWeight: '900', textAlign: 'center' },
+  title: { fontSize: 28, fontWeight: '700', textAlign: 'center' },
   owner: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 8 },
   ownerThumb: { width: 26, height: 26, borderRadius: 13 },
   actions: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 16, marginTop: 20, marginBottom: 14 },
@@ -762,7 +762,7 @@ const styles = StyleSheet.create({
   roundBtn: { width: 48, height: 48, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
   playBtn: { flex: 1, maxWidth: 180, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, height: 52, borderRadius: 26 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12 },
-  thumb: { width: 48, height: 48, borderRadius: 4 },
+  thumb: { width: 48, height: 48, borderRadius: 10 },
   more: { width: 32, alignItems: 'flex-end' },
   heart: { width: 32, height: 44, alignItems: 'center', justifyContent: 'center' },
   popSide: { width: 46, borderCurve: 'circular', alignItems: 'center', justifyContent: 'center' },
