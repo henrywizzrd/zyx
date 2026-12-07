@@ -9,14 +9,14 @@ import { coverEdge, onImagePill, onImageText } from './pill';
 export const PICK_W = 170;
 const R = 24;
 
-export function PickCard({ title, subtitle, pill, thumb, onPress }: { title: string; subtitle?: string; pill: string; thumb?: string; onPress: () => void }) {
+export function PickCard({ title, subtitle, pill, thumb, onPress, width = PICK_W }: { title: string; subtitle?: string; pill: string; thumb?: string; onPress: () => void; width?: number }) {
   const { theme } = useTheme();
   const edge = coverEdge(R);
   return (
-    <Tap kind="card" radius={R} onPress={onPress} style={{ width: PICK_W }}>
-      <View style={[styles.art, edge]}>
+    <Tap kind="card" radius={R} onPress={onPress} style={{ width }}>
+      <View style={[styles.art, { width, height: width }, edge]}>
         <View style={[StyleSheet.absoluteFill, { borderRadius: R - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
-          {thumb ? <SmartImage url={thumb} size={Math.round(PICK_W * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
+          {thumb ? <SmartImage url={thumb} size={Math.round(width * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
           <View style={[styles.pill, onImagePill()]}>
             <Text numberOfLines={1} style={[styles.pillText, { color: onImageText() }]}>{pill}</Text>
           </View>

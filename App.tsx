@@ -27,6 +27,7 @@ import { NowPlayingScreen } from './src/screens/NowPlayingScreen';
 import { ActionSheetProvider } from './src/components/ActionSheet';
 import { Freeze } from './src/components/Freeze';
 import { GenreScreen } from './src/screens/GenreScreen';
+import { SectionScreen } from './src/screens/SectionScreen';
 import { TabId } from './src/theme/types';
 import { DropPreview } from './src/components/DropPreview';
 import { LibraryScreen } from './src/screens/LibraryScreen';
@@ -107,6 +108,7 @@ function pageKey(pg: Page, i: number) {
   if (pg.type === 'artist') return `${i}:artist:${pg.id}`;
   if (pg.type === 'genre') return `${i}:genre:${pg.params}`;
   if (pg.type === 'user') return `${i}:user:${pg.id}`;
+  if (pg.type === 'section') return `${i}:section:${pg.section}`;
   return `${i}:${pg.type}`;
 }
 
@@ -454,6 +456,8 @@ function Root() {
                   <ArtistScreen page={pg} />
                 ) : pg.type === 'genre' ? (
                   <GenreScreen page={pg} />
+                ) : pg.type === 'section' ? (
+                  <SectionScreen page={pg} />
                 ) : pg.type === 'user' ? (
                   <UserScreen page={pg} />
                 ) : pg.type === 'feed' ? (
