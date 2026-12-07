@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { StyleSheet } from 'react-native';
+import { StyleSheet, useWindowDimensions } from 'react-native';
 import { Canvas, FilterMode, MipmapMode, Picture, Skia, TileMode, type SkImage, type SkPicture } from '@shopify/react-native-skia';
 import Animated, { measure, useAnimatedRef, useDerivedValue, useFrameCallback, useSharedValue } from 'react-native-reanimated';
 import { lensPeak, type LensLook } from './materials';
@@ -41,6 +41,13 @@ half4 main(float2 xy) {
   float2 c = size * 0.5;
   float2 p = xy - c;
   float d = sdr(p, c, radius);
+  float2 at = origin + xy;
+  // 07/12 speed-up: most of a card is its flat middle, where the edge bend is zero — one texture read, no edge maths
+  // (the middle only gets the slight centre zoom, if the look has one)
+  if (-d >= bezel) {
+    float2 o = mag > 1.0 ? -(p / max(c.x, c.y)) * (1.0 - 1.0 / mag) * 0.6 * strength : float2(0.0);
+    return image.eval((at + o) * K);
+  }
   float e = 0.75;
   float2 g = float2(sdr(p + float2(e, 0.0), c, radius) - sdr(p - float2(e, 0.0), c, radius),
                     sdr(p + float2(0.0, e), c, radius) - sdr(p - float2(0.0, e), c, radius));
@@ -50,7 +57,6 @@ half4 main(float2 xy) {
   float v = s >= 1.0 ? 0.0 : prof(s);
   float2 off = -n * v * strength;
   if (mag > 1.0) { off += -(p / max(c.x, c.y)) * (1.0 - 1.0 / mag) * 0.6 * strength; }
-  float2 at = origin + xy;
   if (chroma > 0.0) {
     half r = image.eval((at + off * (1.0 - 0.15 * chroma)) * K).r;
     half4 m = image.eval((at + off) * K);
@@ -87,6 +93,17 @@ export function Lens({ image, scale, radius, look }: { image: SkImage; scale: nu
   const still = useSharedValue(0); // frames the list offset has not changed
   const lastS = useSharedValue(0);
   const baseY = useSharedValue(Number.NaN); // glass top in list coordinates = pageY + offset at the last good measure
+  const { width: SW, height: SH } = useWindowDimensions();
+  const last = useSharedValue([0, 0, 0, 0]);
+  const miss = useSharedValue(0); // frames measure found nothing (glass on a hidden tab): back off
+  // 07/12 speed-up (lag on a 16 Pro Max with many cards):
+  //  - a glass that has not moved checks its position every 8th frame (was 4th)
+  //  - a glass on a hidden tab (measure finds nothing) checked every frame forever; now it backs off to every 30th
+  //  - a glass outside the screen does not update its picture, so scrolling a long list only redraws the visible cards
+  const show = (x: number, y: number, w: number, h: number) => {
+    'worklet';
+    return y + h > -40 && y < SH + 40 && x + w > -40 && x < SW + 40;
+  };
   useFrameCallback(() => {
     'worklet';
     const b = box.value;
@@ -96,7 +113,9 @@ export function Lens({ image, scale, radius, look }: { image: SkImage; scale: nu
         lastS.value = s;
         still.value = 0;
         if (!Number.isNaN(baseY.value) && b[2] > 0) {
-          box.value = [b[0], baseY.value - s, b[2], b[3]];
+          const y = baseY.value - s;
+          // off screen: leave the picture alone (no redraw), but keep it up to date once it comes back
+          if (show(b[0], y, b[2], b[3]) || show(b[0], b[1], b[2], b[3])) box.value = [b[0], y, b[2], b[3]];
           idle.value = 0;
         }
         return;
@@ -106,14 +125,25 @@ export function Lens({ image, scale, radius, look }: { image: SkImage; scale: nu
         return; // let the layout settle before trusting measure again
       }
     }
-    tick.value = (tick.value + 1) % 4;
-    if (idle.value > 20 && tick.value !== 0) return;
+    tick.value = (tick.value + 1) % 240;
+    if (miss.value > 10 && tick.value % 30 !== 0) return;
+    if (idle.value > 20 && tick.value % 8 !== 0) return;
     const m = measure(ref);
-    if (!m) return;
+    if (!m || m.width === 0) {
+      if (miss.value <= 10) miss.value += 1;
+      return;
+    }
+    miss.value = 0;
     if (scroll) baseY.value = m.pageY + scroll.value;
-    if (Math.abs(m.pageX - b[0]) > 0.25 || Math.abs(m.pageY - b[1]) > 0.25 || m.width !== b[2] || m.height !== b[3]) {
-      box.value = [m.pageX, m.pageY, m.width, m.height];
+    const l = last.value; // last measured place (box only follows it while the glass is on screen)
+    if (Math.abs(m.pageX - l[0]) > 0.25 || Math.abs(m.pageY - l[1]) > 0.25 || m.width !== l[2] || m.height !== l[3]) {
+      last.value = [m.pageX, m.pageY, m.width, m.height];
+      if (show(m.pageX, m.pageY, m.width, m.height) || b[2] === 0) box.value = [m.pageX, m.pageY, m.width, m.height];
       idle.value = 0;
+    } else if (b[0] !== l[0] || b[1] !== l[1] || b[2] !== l[2] || b[3] !== l[3]) {
+      // scrolled back on screen after the picture was left behind
+      if (show(l[0], l[1], l[2], l[3])) box.value = [l[0], l[1], l[2], l[3]];
+      if (idle.value <= 20) idle.value += 1;
     } else if (idle.value <= 20) idle.value += 1;
   });
   const child = useMemo(() => image.makeShaderOptions(TileMode.Clamp, TileMode.Clamp, FilterMode.Linear, MipmapMode.None), [image]);
