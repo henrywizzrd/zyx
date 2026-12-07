@@ -2,7 +2,7 @@
 // frosted glass panel in from the right edge, a little over half the screen wide, full height, rounded on its left
 // corners. Behind it the page blurs and dims. Inside: my avatar, name, #tag and followers (tap = my profile), then
 // Notifications (unread count), History, My QR, Share profile, Import playlists, a line, Settings and Support ZYX.
-// Close: tap the blurred page, the ✕, or swipe the panel to the right (it follows the finger and keeps its speed).
+// Close: tap the blurred page or swipe the panel to the right (no ✕ since 08/12; a small handle on the left edge hints it) (it follows the finger and keeps its speed).
 // Motion: the panel slides in on a no-bounce spring (~300 ms); the rows fade in one after another; Reduce Motion
 // turns it into a plain fade.
 import React, { useEffect, useState } from 'react';
@@ -107,14 +107,21 @@ export function AccountDrawer() {
     Share.share({ message: t('profile.shareText', { name: profile.name, link: userLink(acc.id) }) }).catch(() => {});
   };
 
-  const rows: { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; run: () => void; badge?: number; tint?: string; line?: boolean }[] = [
-    { icon: 'notifications-outline', label: t('noti.title'), run: () => push({ type: 'notifications' }), badge: unread },
-    { icon: 'calendar-outline', label: t('lib.history'), run: () => push({ type: 'stats' }) },
-    { icon: 'qr-code-outline', label: t('profile.myQr'), run: () => setTimeout(openMyQr, 100) },
-    { icon: 'share-outline', label: t('profile.share'), run: shareMine },
-    { icon: 'download-outline', label: t('import.title'), run: () => push({ type: 'import' }) },
-    { icon: 'settings-outline', label: t('tab.settings'), run: () => push({ type: 'settings' }), line: true },
-    { icon: 'heart', label: t('settings.support'), run: () => push({ type: 'support' }), tint: '#E5484D' },
+  // two groups, each in its own frosted card; coloured icon squares like iOS Settings (UI UX Pro Max: one clear
+  // hierarchy, grouped actions, 44 pt+ rows)
+  type Row = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; run: () => void; color: string; badge?: number };
+  const groups: Row[][] = [
+    [
+      { icon: 'notifications', label: t('noti.title'), run: () => push({ type: 'notifications' }), color: '#FF3B30', badge: unread },
+      { icon: 'calendar', label: t('lib.history'), run: () => push({ type: 'stats' }), color: '#FF9500' },
+      { icon: 'qr-code', label: t('profile.myQr'), run: () => setTimeout(openMyQr, 100), color: '#5856D6' },
+      { icon: 'share-social', label: t('profile.share'), run: shareMine, color: '#007AFF' },
+      { icon: 'download', label: t('import.title'), run: () => push({ type: 'import' }), color: '#34C759' },
+    ],
+    [
+      { icon: 'settings', label: t('tab.settings'), run: () => push({ type: 'settings' }), color: '#8E8E93' },
+      { icon: 'heart', label: t('settings.support'), run: () => push({ type: 'support' }), color: '#FF2D55' },
+    ],
   ];
 
   if (!open) return null;
@@ -132,33 +139,41 @@ export function AccountDrawer() {
           <Animated.View style={[styles.panel, { width: W, borderColor: dark ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.1)' }, panelStyle]}>
             <BlurView intensity={70} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
             <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
-            <View style={{ paddingTop: insets.top + 14, paddingLeft: 18, paddingRight: 14, flex: 1 }}>
-              <Tap kind="button" radius={17} onPress={() => close()} hitSlop={10} accessibilityLabel={t('common.cancel')} style={[styles.x, { backgroundColor: dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)' }]}>
-                <Ionicons name="close" size={18} color={text} />
-              </Tap>
-              <Tap kind="card" radius={18} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name} style={{ alignSelf: 'flex-start', marginTop: 8 }}>
+            {/* a small handle on the left edge: the panel closes with a swipe to the right (no ✕, 08/12) */}
+            <View style={[styles.handle, { backgroundColor: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.2)' }]} />
+            {/* everything sits in the middle of the panel's height (08/12: it was stuck near the top) */}
+            <View style={{ flex: 1, justifyContent: 'center', paddingTop: insets.top, paddingBottom: insets.bottom, paddingHorizontal: 16 }}>
+              <Tap kind="card" radius={22} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name} style={styles.me}>
                 <View style={[styles.av, { backgroundColor: profile.avatarColor }]}>
-                  {profile.avatar ? <Image source={{ uri: profile.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '700' }}>{profile.name.slice(0, 1).toUpperCase()}</Text>}
+                  {profile.avatar ? <Image source={{ uri: profile.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 24, fontWeight: '700' }}>{profile.name.slice(0, 1).toUpperCase()}</Text>}
+                </View>
+                <Text numberOfLines={1} style={{ color: text, fontSize: 19, fontWeight: '700', marginTop: 12 }}>{profile.name}</Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: 3 }}>
+                  <Text numberOfLines={1} style={{ color: soft, fontSize: 13 }}>{profile.tag ? `#${profile.tag} · ` : ''}{t('drawer.viewProfile')}</Text>
+                  <Ionicons name="chevron-forward" size={13} color={soft} />
                 </View>
               </Tap>
-              <Text numberOfLines={1} style={{ color: text, fontSize: 18, fontWeight: '700', marginTop: 10 }}>{profile.name}</Text>
-              {!!profile.tag && <Text numberOfLines={1} style={{ color: soft, fontSize: 12.5, marginTop: 2 }}>#{profile.tag}</Text>}
-              <View style={{ height: 18 }} />
-              {rows.map((r, i) => (
-                <Animated.View key={r.label} entering={reduced ? undefined : FadeIn.duration(220).delay(90 + i * 35)}>
-                  {r.line && <View style={[styles.sep, { backgroundColor: dark ? 'rgba(255,255,255,0.14)' : 'rgba(0,0,0,0.08)' }]} />}
-                  <Tap kind="row" radius={14} onPress={go(r.run)} accessibilityLabel={r.label} style={styles.row}>
-                    <View style={[styles.ic, { backgroundColor: r.tint ? 'rgba(229,72,77,0.2)' : dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)' }]}>
-                      <Ionicons name={r.icon} size={18} color={r.tint ?? text} />
-                    </View>
-                    <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 15, fontWeight: '600' }}>{r.label}</Text>
-                    {!!r.badge && (
-                      <View style={styles.badge}>
-                        <Text style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '700' }}>{r.badge > 99 ? '99+' : r.badge}</Text>
-                      </View>
-                    )}
-                  </Tap>
-                </Animated.View>
+              {groups.map((g, gi) => (
+                <View key={gi} style={[styles.group, { backgroundColor: dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.55)', borderColor: dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)' }]}>
+                  {g.map((r, i) => (
+                    <Animated.View key={r.label} entering={reduced ? undefined : FadeIn.duration(220).delay(90 + (gi * 5 + i) * 35)}>
+                      {i > 0 && <View style={[styles.sep, { backgroundColor: dark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.07)' }]} />}
+                      <Tap kind="row" radius={14} onPress={go(r.run)} accessibilityLabel={r.label} style={styles.row}>
+                        <View style={[styles.ic, { backgroundColor: r.color }]}>
+                          <Ionicons name={r.icon} size={16} color="#FFFFFF" />
+                        </View>
+                        <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 15, fontWeight: '600' }}>{r.label}</Text>
+                        {r.badge ? (
+                          <View style={styles.badge}>
+                            <Text style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '700' }}>{r.badge > 99 ? '99+' : r.badge}</Text>
+                          </View>
+                        ) : (
+                          <Ionicons name="chevron-forward" size={15} color={soft} />
+                        )}
+                      </Tap>
+                    </Animated.View>
+                  ))}
+                </View>
               ))}
             </View>
           </Animated.View>
@@ -170,10 +185,12 @@ export function AccountDrawer() {
 
 const styles = StyleSheet.create({
   panel: { position: 'absolute', top: 0, bottom: 0, right: 0, borderTopLeftRadius: 34, borderBottomLeftRadius: 34, borderCurve: 'continuous', borderLeftWidth: StyleSheet.hairlineWidth, overflow: 'hidden' },
-  x: { position: 'absolute', right: 14, top: 0, width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', zIndex: 2 },
-  av: { width: 58, height: 58, borderRadius: 18, borderCurve: 'continuous', overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, height: 48 },
-  ic: { width: 34, height: 34, borderRadius: 11, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
-  sep: { height: StyleSheet.hairlineWidth, marginVertical: 8 },
+  handle: { position: 'absolute', left: 7, top: '50%', marginTop: -22, width: 4, height: 44, borderRadius: 2 },
+  me: { alignItems: 'flex-start', paddingHorizontal: 4, marginBottom: 18 },
+  av: { width: 64, height: 64, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  group: { borderRadius: 20, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, paddingHorizontal: 10, marginBottom: 12 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 11, height: 48 },
+  ic: { width: 30, height: 30, borderRadius: 9, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
+  sep: { height: StyleSheet.hairlineWidth, marginLeft: 41 },
   badge: { minWidth: 20, height: 20, borderRadius: 10, backgroundColor: '#E5484D', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 5 },
 });
