@@ -32,8 +32,9 @@ export function HeroPager({ pages, playLabel, pad = 16 }: { pages: HeroPage[]; p
         horizontal
         pagingEnabled
         showsHorizontalScrollIndicator={false}
-        style={{ marginHorizontal: -pad }}
-        contentContainerStyle={{ paddingBottom: pop ? 8 : 4 }}
+        // room above and below for the card's shadow, which a sideways list would otherwise cut in a straight line
+        style={{ marginHorizontal: -pad, marginTop: -10, marginBottom: -28 }}
+        contentContainerStyle={{ paddingTop: 10, paddingBottom: 28 }}
         onMomentumScrollEnd={(e) => setAt(Math.round(e.nativeEvent.contentOffset.x / PW))}
         snapToInterval={PW}
         decelerationRate="fast"

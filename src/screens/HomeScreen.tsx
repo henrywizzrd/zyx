@@ -43,6 +43,9 @@ import { popEdge, popMode, popThumb } from '../theme/pop';
 const PAD = 16;
 type ScrollViewRef = React.ComponentRef<typeof ScrollView>;
 const CARD = 148;
+// room around a sideways row for the cards' shadows (see HRow)
+const ROW_BLEED_TOP = 10;
+const ROW_BLEED_BOTTOM = 28;
 
 
 // ---------------------------------------------------------------------------
@@ -203,7 +206,16 @@ function SectionTitle({ title, right }: { title: string; right?: React.ReactNode
 
 function HRow({ children, scrollRef }: { children: React.ReactNode; scrollRef?: React.RefObject<ScrollViewRef | null> }) {
   return (
-    <ScrollView ref={scrollRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[{ gap: 14, paddingHorizontal: PAD }, popMode.on && { paddingBottom: 10, paddingTop: 2 }]} style={{ marginHorizontal: -PAD }}>
+    // A sideways ScrollView clips what it draws to its own box, so a card's soft shadow was cut off in a straight line
+    // just under the cards (Tyson 07/12: "a border at the bottom left"). The row now has room above and below for the
+    // shadow, and the same amount is taken back with negative margins so the layout does not move.
+    <ScrollView
+      ref={scrollRef}
+      horizontal
+      showsHorizontalScrollIndicator={false}
+      contentContainerStyle={{ gap: 14, paddingHorizontal: PAD, paddingTop: ROW_BLEED_TOP, paddingBottom: ROW_BLEED_BOTTOM }}
+      style={{ marginHorizontal: -PAD, marginTop: -ROW_BLEED_TOP, marginBottom: -ROW_BLEED_BOTTOM }}
+    >
       {children}
     </ScrollView>
   );

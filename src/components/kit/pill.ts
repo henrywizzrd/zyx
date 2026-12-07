@@ -20,5 +20,5 @@ export function coverEdge(radius: number) {
     const o = popMode.offset;
     return { borderWidth: Math.min(popMode.line, 2.5), borderColor: popMode.ink, borderRadius: radius, ...(o ? { boxShadow: `${o}px ${o}px 0px ${popMode.shadow}` } : null) };
   }
-  return { borderWidth: 0, borderRadius: radius, boxShadow: '0px 8px 22px rgba(0,0,0,0.32)' };
+  return { borderWidth: 0, borderRadius: radius, boxShadow: '0px 6px 16px rgba(0,0,0,0.28)' };
 }
