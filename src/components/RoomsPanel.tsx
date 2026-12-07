@@ -18,11 +18,28 @@ import { useActionSheet } from './ActionSheet';
 import { Avatar, PopButton, PopCard, PopInput } from './PopKit';
 import { CreateRoomPopup } from './CreateRoomPopup';
 import { Tap } from './Tap';
+import { SmartImage } from './Cover';
 
 export const LIVE_RED = '#E5484D'; // Live's own colour (Tyson 07/12: red by default, not the button colour)
 const CARD_W = 236;
 const CARD_H = 300;
 const POP_W = 112;
+
+// Live background (07/12): the cover at full resolution, never cropped. Where it doesn't fill the space (a wide YouTube
+// video frame, a square cover on a tall card) a heavily blurred copy of the same picture spreads its colours to the edges.
+export function LiveArt({ uri, color }: { uri?: string; color?: string }) {
+  return (
+    <View style={[StyleSheet.absoluteFill, { backgroundColor: color ?? '#2A2A33' }]}>
+      {!!uri && (
+        <>
+          <SmartImage url={uri} size={120} blurRadius={40} style={[StyleSheet.absoluteFill, { transform: [{ scale: 1.25 }] }]} />
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.12)' }]} />
+          <SmartImage url={uri} size={900} fit="contain" style={StyleSheet.absoluteFill} />
+        </>
+      )}
+    </View>
+  );
+}
 
 const roomCover = (r: Room) => r.nowPlaying?.track.thumb ?? r.playlists.find((p) => p.thumb)?.thumb;
 export function liveFor(createdAt: number, now = Date.now()) {
@@ -70,7 +87,7 @@ function RoomCard({ room, following, onFollowed, onOpen }: { room: Room; followi
   const np = room.nowPlaying;
   return (
     <Tap kind="card" radius={26} onPress={onOpen} accessibilityLabel={room.name} style={[styles.card, { backgroundColor: np?.track.color ?? '#2A2A33' }]}>
-      {!!cover && <Image source={{ uri: cover }} style={StyleSheet.absoluteFill} resizeMode="cover" />}
+      <LiveArt uri={cover} color={np?.track.color} />
       <LinearGradient colors={['rgba(0,0,0,0.25)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.78)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
       <View style={{ padding: 10 }}>
         <HostChip room={room} following={following} onFollowed={onFollowed} />
@@ -211,7 +228,7 @@ export function RoomsPanel() {
               return (
                 <Tap key={r.id} kind="card" radius={20} onPress={() => openRoom(r)} accessibilityLabel={r.name} style={{ transform: [{ rotate: `${i % 3 === 0 ? -4 : i % 3 === 2 ? 4 : 0}deg` }] }}>
                   <View style={[styles.popCard, { backgroundColor: r.nowPlaying?.track.color ?? '#2A2A33' }]}>
-                    {!!cover && <Image source={{ uri: cover }} style={StyleSheet.absoluteFill} resizeMode="cover" />}
+                    <LiveArt uri={cover} color={r.nowPlaying?.track.color} />
                     <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.7)']} locations={[0.45, 1]} style={StyleSheet.absoluteFill} />
                     <Text numberOfLines={2} style={{ position: 'absolute', left: 8, right: 8, bottom: 8, color: '#FFFFFF', fontSize: 12.5, fontWeight: '800' }}>{r.name}</Text>
                   </View>

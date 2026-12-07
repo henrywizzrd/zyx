@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Image, KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import { HostChip, LIVE_RED } from '../components/RoomsPanel';
+import { HostChip, LIVE_RED, LiveArt } from '../components/RoomsPanel';
 import { getFollowingIds } from '../data/community';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
@@ -323,8 +323,9 @@ export function RoomScreen({ id }: { id: string }) {
   const glassBtn = { backgroundColor: 'rgba(0,0,0,0.32)' };
   const portrait = (
     <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-      <View style={[StyleSheet.absoluteFill, { backgroundColor: np?.track.color ?? '#1C1C24' }]}>
-        {!!np?.track.thumb && <Image source={{ uri: np.track.thumb }} blurRadius={28} resizeMode="cover" style={StyleSheet.absoluteFill} />}
+      <View style={StyleSheet.absoluteFill}>
+        {/* the album cover sharp and whole; a blurred copy fills what it doesn't cover (07/12) */}
+        <LiveArt uri={np?.track.thumb} color={np?.track.color ?? '#1C1C24'} />
         <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.7)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
       </View>
       <View style={[{ flex: 1, paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding }, padH]}>
