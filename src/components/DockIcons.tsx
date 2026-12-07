@@ -2,8 +2,9 @@
 // cut-out sliders for Settings, thick-stroke magnifier for Search.
 // Tất cả vẽ trong khung 24×24 rồi CÂN THỊ GIÁC: hình đặc / nét dày trông "nặng" và to hơn hình nét mảnh cùng kích thước,
 // nên mỗi icon có hệ số thu nhỏ riêng (scale) để đứng cạnh nhau trông đều nhau; icon thu nhỏ vẫn nằm giữa khung.
-import React from 'react';
-import { Platform, View } from 'react-native';
+import React, { useEffect } from 'react';
+import { Platform, Text, View } from 'react-native';
+import Animated, { cancelAnimation, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 import { Ionicons } from '@expo/vector-icons';
 import { VectorIcon, type VectorOp } from './VectorIcon';
 import type { TabId } from '../theme/types';
@@ -62,25 +63,26 @@ const ICONS: Record<Id, { scale: number; ops: VectorOp[] }> = {
 const FALLBACK: Record<Id, keyof typeof Ionicons.glyphMap> = { home: 'home', library: 'library', settings: 'options', search: 'search', live: 'add' };
 
 // size: khung chung cho mọi icon; icon "nặng" tự nhỏ lại bên trong khung
-// Live on the dock: a plus to start a room; while you are in a live room (yours or one you joined) it turns into a red
-// "on air" button that takes you back to it. One room per person, so there is no plus while you are live.
+// Live on the dock (07/12): a small "● LIVE" tag instead of a plus. Not live: the dot is dim. While you are in a live
+// room (one per person) the dot turns red and blinks; tapping goes back to that room.
 function LiveGlyph({ size, color }: { size: number; color: string }) {
   const active = useActiveRoom();
-  if (!active) {
-    const ic = ICONS.live;
-    const s = Math.round(size * ic.scale);
-    if (Platform.OS === 'web') return <Ionicons name="add" size={s} color={color} />;
-    return (
-      <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center' }}>
-        <VectorIcon ops={ic.ops} box={24} size={s} color={color} fallback={<Ionicons name="add" size={s} color={color} />} />
-      </View>
-    );
-  }
-  const d = Math.round(size * 1.05);
+  const reduced = useReducedMotion();
+  const blink = useSharedValue(1);
+  useEffect(() => {
+    if (active && !reduced) blink.set(withRepeat(withSequence(withTiming(0.25, { duration: 550 }), withTiming(1, { duration: 550 })), -1));
+    else {
+      cancelAnimation(blink);
+      blink.set(1);
+    }
+  }, [!!active, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
+  const dotStyle = useAnimatedStyle(() => ({ opacity: blink.get() }));
+  const h = Math.round(size * 0.95);
   return (
-    <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center' }}>
-      <View style={{ width: d, height: d, borderRadius: d / 2, backgroundColor: '#E5484D', alignItems: 'center', justifyContent: 'center' }}>
-        <Ionicons name="radio" size={Math.round(d * 0.62)} color="#FFFFFF" />
+    <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center', overflow: 'visible' }}>
+      <View style={{ position: 'absolute', height: h, paddingHorizontal: Math.round(h * 0.42), borderRadius: h / 2, flexDirection: 'row', alignItems: 'center', gap: Math.round(h * 0.25), backgroundColor: active ? 'rgba(229,72,77,0.18)' : 'rgba(127,127,127,0.22)' }}>
+        <Animated.View style={[{ width: Math.round(h * 0.34), height: Math.round(h * 0.34), borderRadius: 99, backgroundColor: active ? '#FF3B3F' : 'rgba(229,72,77,0.45)' }, dotStyle]} />
+        <Text style={{ color, fontSize: Math.round(h * 0.5), fontWeight: '900', letterSpacing: 0.5 }}>LIVE</Text>
       </View>
     </View>
   );
