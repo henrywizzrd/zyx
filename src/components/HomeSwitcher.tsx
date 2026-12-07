@@ -4,7 +4,7 @@
 //  - It is ONE floating bar: it sits under the greeting and, once scrolled up to the top of the screen, stays there.
 //    Scrolling down shrinks it to a pill with only the chosen tab; scrolling up (or tapping the pill) opens it again.
 //    Being a single bar, there is never a second copy of it on screen (the old sticky pill + header tiles could overlap).
-import React, { useEffect, useRef, useState } from 'react';
+import React, { startTransition, useEffect, useRef, useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, useAnimatedReaction, useAnimatedStyle, useDerivedValue, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -129,10 +129,12 @@ export function HomeSwitcher({
       Haptics.selectionAsync().catch(() => {});
       setLocal(id);
       if (sendTimer.current) clearTimeout(sendTimer.current);
+      // 07/12 video: waiting the whole 250 ms animation made the page lag ~0.5 s behind the bar. Now the bar gets two
+      // frames to start moving (it runs on the UI thread after that) and the page change is a low-priority update
       sendTimer.current = setTimeout(() => {
         sendTimer.current = null;
-        onChange(id);
-      }, 250);
+        startTransition(() => onChange(id));
+      }, 32);
     }
   };
   const expand = () => {
