@@ -4,6 +4,7 @@
 //   zyx://s/<id>              someone's public playlist on the ZYX server (shared_playlists.id)
 //   zyx://yt/playlist/<id>    a YouTube Music playlist
 //   zyx://yt/album/<id>       a YouTube Music album
+//   zyx://u/<id>              a user's profile (profile card Share button and the profile QR code, 07/12)
 import type { Page } from '../nav/Nav';
 import { currentAccount } from './auth';
 import { findSharedPlaylist } from './community';
@@ -12,6 +13,7 @@ import { syncSharedPlaylists } from './sharedSync';
 
 export const sharedLink = (serverId: string) => `zyx://s/${serverId}`;
 export const ytLink = (kind: 'playlist' | 'album', id: string) => `zyx://yt/${kind}/${id}`;
+export const userLink = (userId: string) => `zyx://u/${userId}`;
 
 // A local playlist of mine: make it public if needed, push it to the server, then return its link.
 // null + reason when it can't be shared (not signed in, upload failed)
@@ -36,6 +38,7 @@ export function pageForLink(url: string): Page | null {
   const m = url.match(/^zyx:\/\/([^?#]*)/i);
   if (!m) return null;
   const parts = m[1].split('/').filter(Boolean).map(decodeURIComponent);
+  if (parts[0] === 'u' && parts[1] && /^[0-9a-f-]{36}$/i.test(parts[1])) return { type: 'user', id: parts[1] };
   if (parts[0] === 's' && parts[1]) return { type: 'collection', source: 'shared', kind: 'playlist', id: parts[1], title: '' };
   if (parts[0] === 'yt' && (parts[1] === 'playlist' || parts[1] === 'album') && parts[2])
     return { type: 'collection', source: 'yt', kind: parts[1], id: parts[2], title: '' };

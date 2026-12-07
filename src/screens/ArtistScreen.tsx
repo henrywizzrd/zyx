@@ -14,9 +14,16 @@ import { useAnimatedBack, useEntered } from '../nav/SwipeBack';
 import { useT } from '../i18n';
 import { musicSupported, toTrack, ytmusic } from '../music/lazy';
 import type { ArtistPage, Card } from '../music/ytmusic';
-import { isSaved, PlayContext, setSaved, useDbVersion } from '../data/db';
+import { getArtistListening, isSaved, PlayContext, setSaved, useDbVersion } from '../data/db';
 import { useScreenSize } from '../components/ScreenSize';
-import Animated from 'react-native-reanimated';
+import Animated, { interpolate, useAnimatedStyle } from 'react-native-reanimated';
+import { BlurView } from 'expo-blur';
+import RNMaskedView from '@react-native-masked-view/masked-view';
+import { GlassFill } from '../components/Glass';
+import { popMode } from '../theme/pop';
+import { MediaCard } from '../components/kit/MediaCard';
+import { RecentCard } from '../components/kit/RecentCard';
+import { coverEdge, onImagePill, onImageText } from '../components/kit/pill';
 import { StretchyBg, useStretchScroll } from '../components/Stretchy';
 import { useActionSheet } from '../components/ActionSheet';
 import { openComposer } from '../components/PostComposer';
@@ -24,11 +31,12 @@ import { squareRadius } from '../components/Glass';
 import { Tap } from '../components/Tap';
 
 const PAD = 16;
-const HERO_H = 340;
+const HERO_H = 520;
 const CARD = 140;
 
 // Trang nghệ sĩ đã tải: mở lại trong cùng phiên thì hiện ngay
 const pageCache = new Map<string, ArtistPage>();
+const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
 
 // Trang nghệ sĩ: ảnh lớn + tên, nút Theo dõi (lưu vào Thư viện), phát / trộn bài,
 // bài hát nổi bật, rồi các kệ Album, Đĩa đơn, Video, Nghệ sĩ tương tự lấy từ YouTube Music
@@ -112,52 +120,95 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
     else if (c.song) playTrack(toTrack(c.song), [toTrack(c.song)]);
   };
 
-  // Cuối ảnh lớn mờ dần vào màu nền (nền ảnh/video thì mờ hẳn để lộ nền chung)
+  // Artist page redesign (07/12): the photo fills the top, its lower part blurs and fades into the page, the name,
+  // what you played and the buttons sit on it. Scrolled past the photo, a top bar with the name fades in (glass:
+  // blurred, its lower edge fading out so there is no hard line; Pop: a flat bar)
   const imgSize = Math.round(Math.max(width, HERO_H) * PixelRatio.get());
+  const mine = useMemo(() => getArtistListening(name), [name, dbv]);
+  const isPop = popMode.on;
+  const shelfKind = (title: string, cards: Card[]): 'albums' | 'singles' | 'videos' | 'artists' | 'other' => {
+    if (cards.some((c) => c.kind === 'artist')) return 'artists';
+    if (cards.some((c) => c.kind === 'video')) return 'videos';
+    if (/single|đĩa đơn|ep\b/i.test(title)) return 'singles';
+    if (cards.some((c) => c.kind === 'album')) return 'albums';
+    return 'other';
+  };
+  const barStyle = useAnimatedStyle(() => ({ opacity: interpolate(scrollY.value, [HERO_H - 160, HERO_H - 80], [0, 1], 'clamp') }));
+  const lastDay = (at: number) => new Date(at).toLocaleDateString(undefined, { weekday: 'long' });
+  const ink = popMode.ink;
 
   return (
     <View style={StyleSheet.absoluteFill}>
       <GlassScroll y={scrollY}>
       <Animated.ScrollView showsVerticalScrollIndicator={false} onScroll={onScroll} scrollEventThrottle={16} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
-        {/* Ảnh lớn của nghệ sĩ, tên đè lên phần dưới ảnh */}
         <View style={{ height: HERO_H }}>
-          {/* Ảnh + lớp mờ: giãn ra khi kéo quá đầu trang */}
           <StretchyBg scrollY={scrollY} height={HERO_H}>
-            <FadeBottom from={0.5}>
-            {thumb ? (
-              <SmartImage url={thumb} size={imgSize} style={StyleSheet.absoluteFill} />
-            ) : (
-              <View style={[StyleSheet.absoluteFill, { backgroundColor: surface, alignItems: 'center', justifyContent: 'center' }]}>
-                <Ionicons name="person" size={96} color={textSecondary} />
-              </View>
-            )}
-            <LinearGradient colors={['rgba(0,0,0,0.25)', 'rgba(0,0,0,0)']} locations={[0, 0.45]} style={StyleSheet.absoluteFill} />
+            <FadeBottom from={0.62}>
+              {thumb ? (
+                <SmartImage url={thumb} size={imgSize} style={StyleSheet.absoluteFill} />
+              ) : (
+                <View style={[StyleSheet.absoluteFill, { backgroundColor: surface, alignItems: 'center', justifyContent: 'center' }]}>
+                  <Ionicons name="person" size={96} color={textSecondary} />
+                </View>
+              )}
+              {!isPop && (
+                <MaskedView style={[StyleSheet.absoluteFill, { top: HERO_H * 0.54 }]} maskElement={<LinearGradient colors={['transparent', '#000']} locations={[0, 0.55]} style={{ flex: 1 }} />}>
+                  <BlurView intensity={30} tint="dark" style={StyleSheet.absoluteFill} />
+                </MaskedView>
+              )}
+              <LinearGradient colors={['rgba(0,0,0,0.3)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.45)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
             </FadeBottom>
           </StretchyBg>
-          <Tap kind="button" radius={BACK_R} onPress={goBack} hitSlop={10} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, left: PAD }]}>
-            <Ionicons name="chevron-back" size={24} color="#FFFFFF" />
-          </Tap>
-          {/* Tuỳ chọn nghệ sĩ: đăng lên hồ sơ, chia sẻ link */}
-          <Tap kind="button" radius={BACK_R} onPress={openMore} hitSlop={10} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, right: PAD }]}>
-            <Ionicons name="ellipsis-horizontal" size={20} color="#FFFFFF" />
-          </Tap>
-          <Text numberOfLines={2} style={[styles.name, { color: text }]}>{name}</Text>
+          <View style={styles.heroBottom}>
+            <Text numberOfLines={2} style={[styles.name, { color: isPop ? text : '#FFFFFF' }]}>{name}</Text>
+            <Text numberOfLines={1} style={[styles.heroSub, { color: isPop ? textSecondary : '#FFFFFF' }]}>
+              {mine.plays ? t('artist.playedTimes', { n: mine.plays }) : t('kind.artist')}
+            </Text>
+            <View style={styles.actions}>
+              <Tap
+                kind="button"
+                radius={25}
+                haptic="light"
+                onPress={toggleFollow}
+                style={[styles.follow, following ? (isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' }) : isPop ? { backgroundColor: accent, borderWidth: 2.5, borderColor: ink } : { backgroundColor: '#FFFFFF' }]}
+              >
+                <Text style={{ color: following ? (isPop ? ink : '#FFFFFF') : isPop ? onAccent : '#111111', fontWeight: '700', fontSize: 16 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
+              </Tap>
+              <Tap kind="button" radius={25} shadow="fill" haptic="select" onPress={() => playAll(true)} disabled={!songs.length} accessibilityLabel={t('artist.shuffle')} style={styles.roundBtn}>
+                {(p) => (
+                  <>
+                    <GlassFill radius={25} solid={0.35} slab press={p} />
+                    <Ionicons name="shuffle" size={21} color={shuffle ? accentText : isPop ? text : '#FFFFFF'} />
+                  </>
+                )}
+              </Tap>
+              <Tap kind="button" radius={25} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} accessibilityLabel={t('home.play')} style={[styles.roundBtn, { backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
+                <Ionicons name="play" size={20} color={onAccent} style={{ marginLeft: 2 }} />
+              </Tap>
+            </View>
+          </View>
         </View>
 
-        <View style={{ paddingHorizontal: PAD }}>
-          {/* Theo dõi, trộn bài, phát */}
-          <View style={styles.actions}>
-            <Tap kind="button" radius={16} haptic="light" onPress={toggleFollow} style={[styles.follow, { borderColor: following ? accent : border, backgroundColor: following ? accent + '22' : 'transparent' }]}>
-              <Text style={{ color: following ? accentText : text, fontWeight: '700', fontSize: 13 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
+        <View style={{ paddingHorizontal: PAD, paddingTop: 8 }}>
+          {/* Your most played: the song of this artist played most on this phone */}
+          {mine.top && (
+            <Tap kind="row" radius={20} shadow="fill" onPress={() => playTrack(mine.top!.track, [mine.top!.track], ctx)} style={styles.mineRow}>
+              {(p) => (
+                <>
+                  <GlassFill radius={20} solid={0.45} slab press={p} />
+                  <SmartImage url={mine.top!.track.thumb ?? ''} size={150} style={[styles.mineThumb, { backgroundColor: surface }, isPop && { borderWidth: 2, borderColor: ink }]} />
+                  <View style={{ flex: 1, minWidth: 0 }}>
+                    <Text style={{ color: textSecondary, fontSize: 11, fontWeight: '600' }}>{t('artist.yourMost')}</Text>
+                    <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700', marginTop: 2 }}>{mine.top!.track.title}</Text>
+                    <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12 }}>{t('artist.mostLine', { n: mine.top!.plays, day: lastDay(mine.top!.lastAt) })}</Text>
+                  </View>
+                  <View style={[styles.minePlay, { backgroundColor: accent }, isPop && { borderWidth: 2, borderColor: ink }]}>
+                    <Ionicons name="play" size={14} color={onAccent} style={{ marginLeft: 2 }} />
+                  </View>
+                </>
+              )}
             </Tap>
-            <View style={{ flex: 1 }} />
-            <Tap kind="button" radius={16} haptic="select" onPress={() => playAll(true)} hitSlop={8} disabled={!songs.length}>
-              <Ionicons name="shuffle" size={28} color={shuffle ? accentText : textSecondary} />
-            </Tap>
-            <Tap kind="button" radius={PLAY_R} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} style={[styles.play, { borderRadius: PLAY_R, backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }]}>
-              <Ionicons name="play" size={28} color={onAccent} style={{ marginLeft: 3 }} />
-            </Tap>
-          </View>
+          )}
 
           {status === 'loading' && <ActivityIndicator color={accentText} style={{ marginTop: 24 }} />}
           {status === 'error' && (
@@ -166,19 +217,18 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
             </Tap>
           )}
 
-          {/* Bài hát nổi bật */}
           {songs.length > 0 && <Text style={[styles.section, { color: text }]}>{t('artist.topSongs')}</Text>}
           {songs.map((s, i) => (
-            <Tap kind="row" radius={12} key={s.id} onPress={() => playTrack(s, songs, ctx)} onLongPress={() => songMenu(s)} style={styles.row}>
-              <Text style={{ width: 22, color: textSecondary, fontSize: 15, textAlign: 'center' }}>{i + 1}</Text>
+            <Tap kind="row" radius={16} key={s.id} onPress={() => playTrack(s, songs, ctx)} onLongPress={() => songMenu(s)} style={styles.row}>
+              <Text style={{ width: 20, color: text, fontSize: 15, fontWeight: '800', textAlign: 'center', opacity: s.id === track.id ? 1 : 0.5 }}>{i + 1}</Text>
               {s.thumb ? (
-                <SmartImage url={s.thumb} size={156} style={[styles.thumb, { backgroundColor: surface }]} />
+                <SmartImage url={s.thumb} size={150} style={[styles.thumb, { backgroundColor: surface }, isPop && { borderWidth: 2, borderColor: ink }]} />
               ) : (
                 <View style={[styles.thumb, { backgroundColor: surface }]} />
               )}
               <View style={{ flex: 1 }}>
-                <Text numberOfLines={1} style={{ color: s.id === track.id ? accentText : text, fontSize: 16, fontWeight: '600' }}>{s.title}</Text>
-                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 13, marginTop: 2 }}>{s.album || s.artist}</Text>
+                <Text numberOfLines={1} style={{ color: s.id === track.id ? accentText : text, fontSize: 15, fontWeight: '700' }}>{s.title}</Text>
+                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, marginTop: 1 }}>{s.album || s.artist}</Text>
               </View>
               <Tap kind="button" radius={12} onPress={() => songMenu(s)} hitSlop={10}>
                 <Ionicons name="ellipsis-horizontal" size={20} color={textSecondary} />
@@ -187,46 +237,113 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
           ))}
         </View>
 
-        {/* Album, Đĩa đơn, Video, Nghệ sĩ tương tự... */}
-        {(entered ? data?.shelves ?? [] : []).map((shelf, si) => (
-          <View key={`${si}:${shelf.title}`}>
-            <Text style={[styles.section, { color: text, paddingHorizontal: PAD }]}>{shelf.title}</Text>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 14, paddingHorizontal: PAD }}>
-              {shelf.cards.map((c) => {
-                const round = c.kind === 'artist';
-                return (
-                  <Tap kind="card" radius={8} key={`${c.kind}:${c.id}`} onPress={() => openCard(c)} style={{ width: CARD }}>
-                    {c.thumb ? (
-                      <SmartImage url={c.thumb} size={Math.round(CARD * PixelRatio.get())} style={{ width: CARD, height: CARD, borderRadius: round ? CARD / 2 : 8, backgroundColor: surface }} />
-                    ) : (
-                      <View style={{ width: CARD, height: CARD, borderRadius: round ? CARD / 2 : 8, backgroundColor: surface }} />
-                    )}
-                    <Text numberOfLines={1} style={{ color: text, fontSize: 14, fontWeight: '700', marginTop: 8, textAlign: round ? 'center' : 'left' }}>{c.title}</Text>
-                    {!!c.subtitle && (
-                      <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, marginTop: 2, textAlign: round ? 'center' : 'left' }}>{c.subtitle}</Text>
-                    )}
-                  </Tap>
-                );
-              })}
-            </ScrollView>
-          </View>
-        ))}
+        {/* Albums (tall cover cards), Singles (small cards), Videos (wide), Fans also like (tall artist cards) */}
+        {(entered ? data?.shelves ?? [] : []).map((shelf, si) => {
+          const kind = shelfKind(shelf.title, shelf.cards);
+          return (
+            <View key={`${si}:${shelf.title}`}>
+              <Text style={[styles.section, { color: text, paddingHorizontal: PAD }]}>{shelf.title}</Text>
+              <ScrollView
+                horizontal
+                showsHorizontalScrollIndicator={false}
+                // room for the cards' shadows (a sideways list clips them)
+                style={{ marginTop: -10, marginBottom: -28 }}
+                contentContainerStyle={{ gap: 14, paddingHorizontal: PAD, paddingTop: 10, paddingBottom: 28 }}
+              >
+                {shelf.cards.map((c) =>
+                  kind === 'albums' ? (
+                    <MediaCard key={`${c.kind}:${c.id}`} title={c.title} top={c.subtitle || t('kind.album')} count={t('kind.album')} thumb={c.thumb} onPress={() => openCard(c)} />
+                  ) : kind === 'singles' || kind === 'other' ? (
+                    <RecentCard key={`${c.kind}:${c.id}`} title={c.title} subtitle={c.subtitle} pill={t('home.play')} thumb={c.thumb} onPress={() => openCard(c)} />
+                  ) : kind === 'videos' ? (
+                    <VideoCard key={`${c.kind}:${c.id}`} card={c} onPress={() => openCard(c)} />
+                  ) : (
+                    <FanCard key={`${c.kind}:${c.id}`} card={c} sub={t('kind.artist')} onPress={() => openCard(c)} />
+                  )
+                )}
+              </ScrollView>
+            </View>
+          );
+        })}
       </Animated.ScrollView>
       </GlassScroll>
+
+      {/* Top bar: fades in once the photo has scrolled away */}
+      <Animated.View pointerEvents="none" style={[styles.bar, { height: pad.top + 64 }, barStyle]}>
+        {isPop ? (
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg, borderBottomWidth: 2.5, borderColor: ink }]} />
+        ) : (
+          <MaskedView style={StyleSheet.absoluteFill} maskElement={<LinearGradient colors={['#000', '#000', 'transparent']} locations={[0, 0.6, 1]} style={{ flex: 1 }} />}>
+            <BlurView intensity={40} tint={theme.colors.glassTint === 'dark' ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
+            <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg + '66' }]} />
+          </MaskedView>
+        )}
+        <Text numberOfLines={1} style={[styles.barName, { top: pad.top + 18, color: text }]}>{name}</Text>
+      </Animated.View>
+      <Tap kind="button" radius={BACK_R} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, left: PAD }]}>
+        <Ionicons name="chevron-back" size={22} color="#FFFFFF" />
+      </Tap>
+      <Tap kind="button" radius={BACK_R} onPress={openMore} hitSlop={10} accessibilityLabel={t('home.more')} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, right: PAD }]}>
+        <Ionicons name="ellipsis-horizontal" size={20} color="#FFFFFF" />
+      </Tap>
     </View>
+  );
+}
+
+function VideoCard({ card, onPress }: { card: Card; onPress: () => void }) {
+  const { theme } = useTheme();
+  const edge = coverEdge(20);
+  return (
+    <Tap kind="card" radius={20} onPress={onPress} style={{ width: 260 }}>
+      <View style={[{ width: 260, height: 146 }, edge]}>
+        <View style={[StyleSheet.absoluteFill, { borderRadius: 20 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
+          {card.thumb ? <SmartImage url={card.thumb} size={Math.round(260 * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
+          <View style={[styles.videoPlay, onImagePill()]}>
+            <Ionicons name="play" size={16} color={onImageText()} style={{ marginLeft: 2 }} />
+          </View>
+        </View>
+      </View>
+      <Text numberOfLines={1} style={{ color: theme.colors.text, fontSize: 14, fontWeight: '700', marginTop: 8, paddingHorizontal: 4 }}>{card.title}</Text>
+      {!!card.subtitle && <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 12, paddingHorizontal: 4 }}>{card.subtitle}</Text>}
+    </Tap>
+  );
+}
+
+function FanCard({ card, sub, onPress }: { card: Card; sub: string; onPress: () => void }) {
+  const { theme } = useTheme();
+  const edge = coverEdge(24);
+  return (
+    <Tap kind="card" radius={24} onPress={onPress} accessibilityLabel={card.title} style={[{ width: 150, height: 200 }, edge]}>
+      <View style={[StyleSheet.absoluteFill, { borderRadius: 24 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
+        {card.thumb ? <SmartImage url={card.thumb} size={Math.round(200 * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
+        <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.7)']} style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: '55%' }} />
+        <View style={{ position: 'absolute', left: 12, right: 12, bottom: 12, alignItems: 'center' }}>
+          <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 15, fontWeight: '700' }}>{card.title}</Text>
+          <Text style={{ color: '#FFFFFF', fontSize: 11, opacity: 0.7 }}>{sub}</Text>
+        </View>
+      </View>
+    </Tap>
   );
 }
 
 const styles = StyleSheet.create({
   back: {
-    position: 'absolute', zIndex: 2, width: 38, height: 38,
-    backgroundColor: 'rgba(0,0,0,0.4)', alignItems: 'center', justifyContent: 'center',
+    position: 'absolute', zIndex: 3, width: 42, height: 42,
+    backgroundColor: 'rgba(0,0,0,0.35)', alignItems: 'center', justifyContent: 'center',
   },
-  name: { position: 'absolute', left: PAD, right: PAD, bottom: 12, fontSize: 38, fontWeight: '900' },
-  actions: { flexDirection: 'row', alignItems: 'center', gap: 22, marginTop: 8, marginBottom: 4 },
-  follow: { paddingHorizontal: 16, paddingVertical: 8, borderRadius: 18, borderWidth: 1 },
-  play: { width: 56, height: 56, alignItems: 'center', justifyContent: 'center' },
+  heroBottom: { position: 'absolute', left: PAD, right: PAD, bottom: 18, alignItems: 'center' },
+  name: { fontSize: 40, fontWeight: '800', letterSpacing: -1.2, lineHeight: 42, textAlign: 'center' },
+  heroSub: { fontSize: 14, marginTop: 6, opacity: 0.75 },
+  actions: { flexDirection: 'row', gap: 10, alignSelf: 'stretch', marginTop: 18 },
+  follow: { flex: 1, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center' },
+  roundBtn: { width: 50, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center' },
+  mineRow: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 12, borderRadius: 20, marginTop: 6 },
+  mineThumb: { width: 52, height: 52, borderRadius: 14 },
+  minePlay: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   section: { fontSize: 20, fontWeight: '800', marginTop: 22, marginBottom: 10 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
-  thumb: { width: 52, height: 52, borderRadius: 4 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 5 },
+  thumb: { width: 48, height: 48, borderRadius: 10 },
+  bar: { position: 'absolute', left: 0, right: 0, top: 0, zIndex: 2 },
+  barName: { position: 'absolute', left: 70, right: 70, textAlign: 'center', fontSize: 17, fontWeight: '700' },
+  videoPlay: { position: 'absolute', left: '50%', top: '50%', width: 44, height: 44, marginLeft: -22, marginTop: -22, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
 });

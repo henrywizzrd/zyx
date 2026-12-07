@@ -20,7 +20,7 @@ import { FxSpeed, setFxMode, setFxSpeed, useFxMode, useFxSpeed } from '../player
 import { cancelSleepTimer, sleepAtEndOfTrack, sleepMinutes, useSleepTimer } from '../player/sleepTimer';
 import { useActionSheet } from './ActionSheet';
 import { DetentSlider } from './DetentSlider';
-import { GlassFill } from './Glass';
+import { BlurView } from 'expo-blur';
 import { liveSleepTimer, sleepLeftMinutes } from './sleepTimerSheet';
 import { Tap } from './Tap';
 
@@ -98,7 +98,11 @@ function Stack() {
   const index = Math.max(0, STOPS.indexOf(speed));
   const stopLabel = (i: number) => t(`fx.speed.${STOPS[i]}` as const);
   const summary = [eight ? t('am.8dOn') : '', speed !== 'normal' ? (speed === 'slowedReverb' ? t('fx.speed.slowedReverb') : stopLabel(index)) : ''].filter(Boolean).join(' · ') || t('am.normal');
-  const { text, textSecondary, accent, onAccent } = theme.colors;
+  const { accent, onAccent } = theme.colors;
+  // Glass looks: dark see-through tiles with white text whatever the app's light / dark mode (Tyson 07/12: white
+  // tiles over the player looked wrong in light mode). Pop: white tiles with ink, as before
+  const text = popMode.on ? popMode.ink : '#FFFFFF';
+  const textSecondary = popMode.on ? 'rgba(17,17,17,0.6)' : 'rgba(255,255,255,0.65)';
   const sleepShort = sleep.kind === 'off' ? t('am.off') : sleep.kind === 'endOfTrack' ? t('sleep.chipEnd') : sleep.minutes === 60 ? t('am.hour') : t('sleep.chipMin', { n: sleep.minutes });
   const sleepSub = sleep.kind === 'off' ? t('am.off') : sleep.kind === 'endOfTrack' ? t('am.stopsEnd') : t('sleep.tileLeft', { n: sleepLeftMinutes(sleep) });
   const pickSleep = (v: number | 'end' | 'off' | 'custom') => {
@@ -137,15 +141,16 @@ function Stack() {
   const ink = popMode.ink;
   const onSkin = pop ? { backgroundColor: accent, borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: accent };
   const icBase = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.92)' };
-  const menuSkin = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: theme.colors.surface, boxShadow: '0px 16px 40px rgba(0,0,0,0.45)' };
+  const menuSkin = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: 'rgba(38,38,44,0.97)', boxShadow: '0px 16px 40px rgba(0,0,0,0.45)' };
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
       <Animated.View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.35)' }, scrimStyle]}>
         <Pressable style={StyleSheet.absoluteFill} onPress={close} accessibilityLabel={t('common.close')} />
       </Animated.View>
-      <GestureDetector gesture={pan}>
-        <View style={[styles.stack, { bottom: insets.bottom + 16 }]}>
+      <View style={[styles.stack, { bottom: insets.bottom + 16 }]}>
+          <GestureDetector gesture={pan}>
+          <View collapsable={false} style={{ gap: 10 }}>
           <Piece i={0} drag={drag} out={out} reduced={reduced}>
             <View style={styles.handleZone}>
               <View style={[styles.handle, { backgroundColor: pop ? ink : 'rgba(255,255,255,0.7)' }]} />
@@ -153,7 +158,7 @@ function Stack() {
           </Piece>
           <Piece i={1} drag={drag} out={out} reduced={reduced}>
             <View style={[styles.pill, pop && styles.popEdge]}>
-              {!pop && <GlassFill radius={33} solid={0.55} slab />}
+              {!pop && <DarkGlass radius={33} />}
               <View style={[styles.icon, { width: 50, height: 50, borderRadius: 25 }, icBase]}>
                 <Ionicons name="headset-outline" size={22} color="#1B1B1B" />
               </View>
@@ -163,10 +168,12 @@ function Stack() {
               </View>
             </View>
           </Piece>
+          </View>
+          </GestureDetector>
           <View style={[styles.row, { zIndex: sleepOpen ? 5 : 1 }]}>
             <Piece i={2} drag={drag} out={out} reduced={reduced} style={{ flex: 1 }}>
               <Tap kind="card" radius={28} haptic="select" onPress={() => setFxMode(eight ? 'off' : '8d')} accessibilityLabel={t('am.8d')} accessibilityState={{ checked: eight }} style={[styles.tile, eight ? onSkin : pop && styles.popEdge]}>
-                {!eight && !pop && <GlassFill radius={28} solid={0.55} slab />}
+                {!eight && !pop && <DarkGlass radius={28} />}
                 <View style={styles.tileTop}>
                   <View style={[styles.icon, eight && !pop ? { backgroundColor: 'rgba(27,27,27,0.12)' } : icBase]}>
                     <Ionicons name="radio-outline" size={20} color="#1B1B1B" />
@@ -183,7 +190,7 @@ function Stack() {
             </Piece>
             <Piece i={3} drag={drag} out={out} reduced={reduced} style={{ flex: 1 }}>
               <Tap kind="card" radius={28} onPress={() => setSleepOpen((o) => !o)} accessibilityLabel={t('sleep.tile')} style={[styles.tile, sleepOn ? onSkin : pop && styles.popEdge]}>
-                {!sleepOn && !pop && <GlassFill radius={28} solid={0.55} slab />}
+                {!sleepOn && !pop && <DarkGlass radius={28} />}
                 <View style={styles.tileTop}>
                   <View style={[styles.icon, sleepOn && !pop ? { backgroundColor: 'rgba(27,27,27,0.12)' } : icBase]}>
                     <Ionicons name={sleepOn ? 'moon' : 'moon-outline'} size={19} color="#1B1B1B" />
@@ -212,7 +219,7 @@ function Stack() {
           </View>
           <Piece i={4} drag={drag} out={out} reduced={reduced}>
             <View style={[styles.tile, styles.speedTile, pop && styles.popEdge]}>
-              {!pop && <GlassFill radius={28} solid={0.55} slab />}
+              {!pop && <DarkGlass radius={28} />}
               <View style={[styles.tileTop, { alignItems: 'center' }]}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
                   <View style={[styles.icon, icBase]}>
@@ -251,8 +258,7 @@ function Stack() {
               </View>
             </View>
           </Piece>
-        </View>
-      </GestureDetector>
+      </View>
     </GestureHandlerRootView>
   );
 }
@@ -291,3 +297,13 @@ const styles = StyleSheet.create({
   sleepMenu: { position: 'absolute', right: 10, bottom: 120, width: 170, padding: 6, borderRadius: 20 },
   sleepRow: { height: 38, paddingHorizontal: 12, borderRadius: 13, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
 });
+
+// Dark see-through glass for the tiles: one static blur per tile (never animated) plus a light edge
+function DarkGlass({ radius }: { radius: number }) {
+  return (
+    <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: radius, overflow: 'hidden' }]}>
+      <BlurView intensity={40} tint="dark" style={StyleSheet.absoluteFill} />
+      <View style={[StyleSheet.absoluteFill, { borderRadius: radius, backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.28)' }]} />
+    </View>
+  );
+}

@@ -29,6 +29,8 @@ import { Freeze } from './src/components/Freeze';
 import { GenreScreen } from './src/screens/GenreScreen';
 import { SectionScreen } from './src/screens/SectionScreen';
 import { AudioModeHost } from './src/components/AudioModeSheet';
+import { QrSheetHost } from './src/components/QrSheet';
+import { PresenceReporter } from './src/components/PresenceReporter';
 import { TabId } from './src/theme/types';
 import { DropPreview } from './src/components/DropPreview';
 import { LibraryScreen } from './src/screens/LibraryScreen';
@@ -432,6 +434,8 @@ function Root() {
       <RoomSync />
       <UpdateNotice />
       <AudioModeHost />
+      <QrSheetHost />
+      <PresenceReporter />
       <View style={{ flex: 1 }}>
         <ContentArea>
         {/* Tab hiện tại. Có trang mở chồng thì tab mờ dần đi theo vị trí trang (vuốt quay lại thì hiện lại dần),

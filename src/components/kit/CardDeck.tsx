@@ -1,5 +1,5 @@
-// The card deck (Home redesign 07/12): a full-screen sheet over a blurred backdrop, the cards fanned out sideways
-// like a hand of cards. Opened by the "···" box of Your playlists, the "···" of Recently played and the "···" tile of
+// The card deck (Home redesign 07/12): a full-screen sheet over a blurred backdrop, the cards in a straight row
+// with a gap between them (the fanned look was dropped the same day), the side cards a little smaller and dimmer. Opened by the "···" box of Your playlists, the "···" of Recently played and the "···" tile of
 // a section page; the Museum day deck will use it too.
 //  - 3 or more cards (and not lazy): the deck loops, swipe either way forever.
 //  - 1 or 2 cards: a straight row, the first card in the middle.
@@ -46,7 +46,8 @@ type Props = {
   lazy?: { more: boolean; loading: boolean; onNeedMore: () => void };
 };
 
-const STEP = 92; // sideways distance between two cards
+const CARD_GAP = 16;
+const STEP = 236 + CARD_GAP; // a straight row (Tyson 07/12: no fan), the cards side by side with a gap
 const CARD_W = 236;
 const ART = 204;
 const SPRING = { duration: 320, dampingRatio: 0.85 };
@@ -220,8 +221,8 @@ function DeckCard({ slot, pos, z, item, playing, playingLabel, onPress }: {
     const k = slot - pos.value;
     const a = Math.abs(k);
     return {
-      opacity: a <= 1 ? 1 : a <= 2 ? 1 - (a - 1) * 0.45 : Math.max(0, 0.55 - (a - 2) * 1.1),
-      transform: [{ translateX: k * STEP }, { translateY: a * 14 }, { rotate: `${k * 6}deg` }, { scale: 1 - Math.min(a, 2.5) * 0.14 }],
+      opacity: a <= 1 ? 1 - a * 0.35 : Math.max(0, 0.65 - (a - 1) * 0.65),
+      transform: [{ translateX: k * STEP }, { scale: 1 - Math.min(a, 1) * 0.08 }],
     };
   });
   const dim = useAnimatedStyle(() => ({ opacity: Math.min(1, Math.abs(slot - pos.value)) * (pop ? 0.08 : 0.4) }));

@@ -224,6 +224,38 @@ export function getTopArtists(days = 30, limit = 4): { artist: string; plays: nu
   });
 }
 
+// Artist page (redesign 07/12): how much this phone played an artist in the last 90 days, and the artist's song
+// played most here. An artist is matched by the first name in a track's artist line ("A, B" counts for A)
+export function getArtistListening(name: string): { plays: number; top?: { track: Track; plays: number; lastAt: number } } {
+  return safe<{ plays: number; top?: { track: Track; plays: number; lastAt: number } }>({ plays: 0 }, (d) => {
+    const since = Date.now() - 90 * 86400000;
+    const n = name.trim().toLowerCase();
+    const match = `(lower(t.artist) = ? OR lower(t.artist) LIKE ? || ',%')`;
+    const total = d.getFirstSync<{ c: number }>(
+      `SELECT COUNT(*) AS c FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ? AND ${match}`,
+      [since, n, n]
+    );
+    const best = d.getFirstSync<{ id: string; c: number; last: number }>(
+      `SELECT h.track_id AS id, COUNT(*) AS c, MAX(h.played_at) AS last FROM play_history h JOIN tracks t ON t.id = h.track_id
+       WHERE h.played_at >= ? AND ${match} GROUP BY h.track_id ORDER BY c DESC LIMIT 1`,
+      [since, n, n]
+    );
+    const row = best ? d.getFirstSync<TrackRow>('SELECT * FROM tracks WHERE id = ?', [best.id]) : null;
+    return { plays: total?.c ?? 0, top: row && best ? { track: rowToTrack(row), plays: best.c, lastAt: best.last } : undefined };
+  });
+}
+
+// Profile card: hours played this calendar month on this phone (plays × song length, so a skipped song counts in
+// full; close enough for a profile number)
+export function getHoursThisMonth(): number {
+  return safe(0, (d) => {
+    const now = new Date();
+    const since = new Date(now.getFullYear(), now.getMonth(), 1).getTime();
+    const r = d.getFirstSync<{ s: number | null }>('SELECT SUM(t.duration) AS s FROM play_history h JOIN tracks t ON t.id = h.track_id WHERE h.played_at >= ?', [since]);
+    return Math.round(((r?.s ?? 0) / 3600) * 10) / 10;
+  });
+}
+
 // Listening taste for queue suggestions (src/music/recommend.ts), from the last 30 days of play_history:
 //  artists: how much each artist was really listened to (seconds; first artist of the track, lower-case)
 //  lastPlayed: when each track was last played (to avoid songs heard very recently)

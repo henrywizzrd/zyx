@@ -39,6 +39,14 @@ import { POP_ACCENTS, popEdge, popMode, popRow, popThumb } from '../theme/pop';
 import { PopButton, PopCard, PopInput } from '../components/PopKit';
 import { CreateRoomPopup } from '../components/CreateRoomPopup';
 import { currentAccount } from '../data/auth';
+import { ProfileHeroCard } from '../components/kit/ProfileHeroCard';
+import { openMyQr } from '../components/QrSheet';
+import { getMyFollowingCount, useShowListening } from '../data/presence';
+import { getMyFollowers } from '../data/community';
+import { userLink } from '../data/shareLink';
+import { getHoursThisMonth, useDbVersion } from '../data/db';
+import { usePlayerPick } from '../player/PlayerProvider';
+import { Share } from 'react-native';
 
 const H_PAD = 16;
 const COVER_H = 520; // chiều cao vùng ảnh bìa: phủ phần đầu trang rồi mờ dần xuống tận danh sách
@@ -141,6 +149,30 @@ export function LibraryScreen() {
   const library = useLibrary();
   const { push } = useNav();
   const actions = useActionSheet();
+  // Profile card numbers (redesign 07/12): followers / following from the server, hours this month from this phone
+  const [myFollowers, setMyFollowers] = useState<number | null>(null);
+  const [myFollowing, setMyFollowing] = useState<number | null>(null);
+  const libDbv = useDbVersion();
+  const hoursMonth = useMemo(() => getHoursThisMonth(), [libDbv]);
+  useEffect(() => {
+    getMyFollowers(1).then((r) => setMyFollowers(r?.total ?? null)).catch(() => {});
+    getMyFollowingCount().then(setMyFollowing).catch(() => {});
+  }, []);
+  const { track: nowTrack, isPlaying: nowPlaying } = usePlayerPick('track', 'isPlaying');
+  const showListening = useShowListening();
+  const myListening = showListening && nowPlaying && nowTrack.id !== 'none' ? nowTrack : null;
+  // ··· next to the Library title: what used to be the small buttons around the old header
+  const openLibMore = () =>
+    actions.openActions({ title: t('tab.library') }, [
+      { label: t('import.title'), icon: 'add-circle-outline', run: () => push({ type: 'import' }) },
+      { label: t('profile.myQr'), icon: 'qr-code-outline', run: () => void setTimeout(openMyQr, 250) },
+      { label: t('profile.share'), icon: 'share-outline', run: () => void setTimeout(shareMine, 250) },
+    ]);
+  const shareMine = () => {
+    const acc = currentAccount();
+    if (!acc) return actions.toast(t('community.needAccount'));
+    Share.share({ message: t('profile.shareText', { name: profile.name, link: userLink(acc.id!) }) }).catch(() => {});
+  };
   const [roomOpen, setRoomOpen] = useState(false);
   const [publicNote, setPublicNote] = useState(() => publicSwitchNotice());
   const [query, setQuery] = useState('');
@@ -563,6 +595,9 @@ export function LibraryScreen() {
     </View>
   );
 
+  void popHero;
+  void underCover;
+  void heroShadow;
   // ================= Màn hình ngang =================
   // Trái: thẻ hồ sơ (ảnh bìa làm nền, phủ kính mờ) với avatar, tên, #tag, người theo dõi; bên dưới là các mục
   // (Hồ sơ, Playlist, Album, Nghệ sĩ) xếp dọc. Phải: nội dung của mục đang chọn. Mỗi bên cuộn riêng
@@ -654,89 +689,45 @@ export function LibraryScreen() {
     <ReorderableScrollView bounces scrollYOut={scrollY} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
       {/* vừa xoay về dọc: trượt từ dưới lên vào chỗ (rotateEnter.ts) */}
       <Animated.View entering={enter(0, 'up')} style={{ width: '100%' }}>
-        {pop ? popHero : (
-        <>
-        {/* Ảnh bìa (wall) của profile: ảnh người dùng chọn, mờ dần xuống màu nền. Chưa có ảnh thì là dải màu như cũ */}
-        {profile.cover ? (
-          <View style={{ position: 'absolute', top: 0, left: 0, right: 0, height: COVER_H }}>
-            <StretchyBg scrollY={scrollY} height={COVER_H}>
-            {/* Ảnh bìa: rõ ở trên, nhoè dần xuống dưới, rồi TAN hẳn (mặt nạ làm trong suốt dần) vào nền phía sau.
-                Trước đây phủ một dải màu nền lên đáy ảnh: nền có hoạ tiết (trời sao, ảnh, video) thì lộ thành một đường viền */}
-            <MaskedView
-              style={StyleSheet.absoluteFill}
-              maskElement={<LinearGradient colors={['#000', '#000', 'transparent']} locations={[0, 0.55, 1]} style={{ flex: 1 }} />}
-            >
-              <Image source={{ uri: profile.cover }} resizeMode="cover" style={StyleSheet.absoluteFill} />
-              <MaskedView style={StyleSheet.absoluteFill} maskElement={<LinearGradient colors={['transparent', '#000']} locations={[0.3, 0.75]} style={{ flex: 1 }} />}>
-                <Image source={{ uri: profile.cover }} resizeMode="cover" blurRadius={22} style={StyleSheet.absoluteFill} />
-              </MaskedView>
-              <LinearGradient
-                // Phủ nhẹ màu tối/sáng của theme (ngược với màu chữ) cho chữ nổi
-                colors={[withAlpha(underCover, 0.12), withAlpha(underCover, 0.3), withAlpha(underCover, 0.35)]}
-                locations={[0, 0.4, 1]}
-                style={StyleSheet.absoluteFill}
-              />
-            </MaskedView>
-            </StretchyBg>
+        {/* Profile card (redesign 07/12): the cover fills the card; Edit profile, my QR code, Share profile. The old
+            glass / Pop headers above stay in the file, unused, until the card has been tried on phones */}
+        <View style={{ paddingTop: pad.top + 10, paddingHorizontal: H_PAD }}>
+          <View style={styles.libHead}>
+            <Text style={[{ color: theme.colors.text, fontSize: 30, fontWeight: '800', letterSpacing: -0.6 }, df]}>{t('tab.library')}</Text>
+            <Tap kind="button" radius={21} shadow="fill" onPress={openLibMore} accessibilityLabel={t('profile.more')} style={styles.libMore}>
+              {(p) => (
+                <>
+                  <GlassFill radius={21} solid={0.4} slab press={p} />
+                  <Ionicons name="ellipsis-horizontal" size={18} color={theme.colors.text} />
+                </>
+              )}
+            </Tap>
           </View>
-        ) : (
-          <View style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 320 }}>
-            <StretchyBg scrollY={scrollY} height={320}>
-              <LinearGradient
-                colors={[theme.colors.glassTint === 'dark' ? profile.wallColor : profile.wallColor + '55', withAlpha(profile.wallColor, 0)]}
-                style={StyleSheet.absoluteFill}
-              />
-            </StretchyBg>
-          </View>
-        )}
-        {/* Nút đổi ảnh bìa */}
-        <Tap
-          kind="button"
-          radius={SMALL_R}
-          onPress={() => editImage('cover')}
-          hitSlop={8}
-          style={[styles.coverBtn, { borderRadius: SMALL_R, top: pad.top + 10, right: pad.right + H_PAD }]}
-        >
-          <Ionicons name="camera-outline" size={18} color="#FFFFFF" />
-        </Tap>
-
-        {/* Header profile: cả cụm (avatar, tên, các tab, danh sách) nằm thấp xuống khoảng 1/3 màn hình,
-            phần trên để trống cho ảnh bìa hiện rõ. Ảnh bìa vẫn giữ nguyên vị trí và chiều cao */}
-        <View style={{ paddingTop: Math.max(pad.top + 28, Math.round(Math.min(height * 0.3, COVER_H * 0.56))), paddingHorizontal: H_PAD, flexDirection: 'row', gap: 16, alignItems: 'flex-end' }}>
-          <Tap kind="button" radius={14} onPress={() => editImage('avatar')} style={[styles.avatar, { backgroundColor: profile.avatarColor }]}>
-            {profile.avatar ? (
-              <Image source={{ uri: profile.avatar }} resizeMode="cover" style={StyleSheet.absoluteFill} />
-            ) : (
-              <Ionicons name="person" size={52} color="rgba(255,255,255,0.85)" />
-            )}
-            {/* Biểu tượng nhỏ cho biết bấm vào để đổi ảnh */}
-            <View style={[styles.avatarEdit, { borderRadius: squareRadius(26) }]}>
-              <Ionicons name="camera" size={14} color="#FFFFFF" />
-            </View>
-          </Tap>
-          <View style={{ flex: 1 }}>
-            <Text numberOfLines={1} style={[{ color: hero.text, fontSize: 30, fontWeight: '800', marginTop: 2 }, heroShadow, df]}>
-              {profile.name}
-              <Text style={{ color: hero.sub, fontWeight: '600' }}> #{profile.tag}</Text>
-            </Text>
-            <View style={styles.followersRow}>
-              {/* + : import a playlist from Spotify */}
-              <Tap kind="button" radius={PLUS_R} onPress={() => push({ type: 'import' })} hitSlop={6} accessibilityLabel={t('import.title')} style={[styles.plusBtn, { borderRadius: PLUS_R, borderColor: hero.sub }]}>
-                <Ionicons name="add" size={18} color={hero.text} />
-              </Tap>
-              <View style={{ marginLeft: 10 }}>
-                <FollowerStack ring={theme.background.color} />
-              </View>
-              {/* Nút bút (cùng cỡ với nút đổi ảnh bìa): mở popup sửa tên và hashtag */}
-              <Tap kind="button" radius={SMALL_R} onPress={() => setEditOpen(true)} hitSlop={8} style={[styles.penBtn, { borderRadius: SMALL_R, marginLeft: 10 }]}>
-                <Ionicons name="pencil-outline" size={18} color="#FFFFFF" />
-              </Tap>
-            </View>
+          <View style={{ marginTop: 14 }}>
+            <ProfileHeroCard
+              cover={profile.cover}
+              wall={profile.wallColor}
+              avatar={profile.avatar}
+              avatarColor={profile.avatarColor}
+              name={profile.name}
+              tag={profile.tag}
+              status={myListening ? t('profile.listeningNow', { title: myListening.title, artist: myListening.artist }) : undefined}
+              online={!!myListening}
+              stats={[
+                { value: myFollowers == null ? '–' : String(myFollowers), label: t('community.followers') },
+                { value: myFollowing == null ? '–' : String(myFollowing), label: t('community.followingCount') },
+                { value: String(hoursMonth), label: t('profile.hoursMonth') },
+              ]}
+              main={{ label: t('profile.editProfile'), icon: 'pencil-outline', onPress: () => setEditOpen(true) }}
+              rounds={[
+                { icon: 'qr-code-outline', label: t('profile.myQr'), onPress: () => openMyQr() },
+                { icon: 'share-outline', label: t('profile.share'), onPress: shareMine },
+              ]}
+              onAvatar={() => editImage('avatar')}
+              onCover={() => editImage('cover')}
+            />
           </View>
         </View>
-
-        </>
-        )}
 
         {/* Filter chips as 4 equal Pop buttons (04/12): selected = yellow, labels shrink instead of overflowing */}
         <View style={{ paddingHorizontal: H_PAD, marginTop: 28, flexDirection: 'row', gap: 10 }}>
@@ -768,6 +759,8 @@ export function LibraryScreen() {
 }
 
 const styles = StyleSheet.create({
+  libHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', height: 44 },
+  libMore: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center' },
   popCover: { height: 180, borderRadius: 18, borderCurve: 'continuous' },
   popBtn: { width: 36, height: 36, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
   avatar: { width: 112, height: 112, borderRadius: 14, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },

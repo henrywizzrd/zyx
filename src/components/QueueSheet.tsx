@@ -20,6 +20,7 @@ let SOFT = 'rgba(255,255,255,0.6)';
 let FG = '#FFFFFF';
 let POP = false;
 const PAD = 16;
+const SHOW_WHY = false;
 const ROW_H = 60;
 const PAGE = 40; // số bài chờ dựng mỗi lần // mỗi bài trong hàng đợi cao đúng chừng này (ảnh 48 + đệm 6 trên dưới)
 
@@ -175,7 +176,8 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
   const [limit, setLimit] = useState(PAGE);
   const allNext = queue.length - index - 1;
   const upNext = useMemo(() => queue.slice(index + 1, index + 1 + limit).map((q) => ({ id: q.qid, item: q })), [queue, index, limit]);
-  const listW = Math.max(0, Math.min(box.width, 520) - PAD * 2);
+  // sheet width minus the list's side padding (10) and the Next up tile's padding (8): the × no longer runs off the edge
+  const listW = Math.max(0, Math.min(box.width - 16, 520) - 10 * 2 - 8 * 2);
 
   // Queue redesign 07/12 (same logic, new look): the song playing sits in its own tile, the songs after it in one
   // tile under it; rounder covers, the "why" of a suggested song as a pill, × as a small round button
@@ -200,7 +202,8 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
         </Text>
       </View>
       {/* Suggested songs: why this one (an artist you listen to a lot, or similar to what's playing) */}
-      {q.auto && q.why && !current && (
+      {/* hidden (Tyson 07/12): the reason stays on the queue item, not on screen */}
+      {SHOW_WHY && q.auto && q.why && !current && (
         <View style={[styles.why, POP ? { backgroundColor: '#D4F25A', borderWidth: 1.5, borderColor: theme.colors.border } : { backgroundColor: accent }]}>
           <Text style={{ color: POP ? '#111111' : theme.colors.onAccent, fontSize: 11, fontWeight: '700' }}>{t(q.why === 'artist' ? 'queue.why.artist' : q.why === 'genre' ? 'queue.why.genre' : 'queue.why.similar')}</Text>
         </View>

@@ -16,9 +16,14 @@ import { currentAccount } from '../data/auth';
 import type { Post } from '../data/social';
 import { squareRadius } from '../components/Glass';
 import { Tap } from '../components/Tap';
+import { ProfileHeroCard } from '../components/kit/ProfileHeroCard';
+import { getMutuals, useListening } from '../data/presence';
+import { userLink } from '../data/shareLink';
+import { usePlayerPick } from '../player/PlayerProvider';
+import { Share } from 'react-native';
 
 const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
-const COVER_H = 230;
+// (the old cover + identity block below is kept unused until the new card has been tried on phones)
 
 // Hồ sơ của một người dùng khác: ảnh bìa, avatar, Tên#tag, số bài / người theo dõi / đang theo dõi,
 // nút Theo dõi, và các bài đăng của họ (thích, bình luận được)
@@ -80,6 +85,45 @@ export function UserScreen({ page }: { page: UserPage }) {
   };
 
   const c = card && card !== 'missing' ? card : null;
+  // Profile card (redesign 07/12): Listening now + green dot, Followers / Following / Mutuals, Follow + Listen together + Share
+  const listening = useListening(c?.id);
+  const [mutuals, setMutuals] = useState<number | null>(null);
+  useEffect(() => {
+    if (!isMe) getMutuals(page.id).then(setMutuals).catch(() => {});
+  }, [page.id, isMe]);
+  const { playTrack } = usePlayerPick('playTrack');
+  const shareProfile = () => c && Share.share({ message: t('profile.shareText', { name: c.name, link: userLink(c.id) }) }).catch(() => {});
+  const listenTogether = () => {
+    if (!listening) return sheet.toast(t('profile.notListening'));
+    const tr = { id: listening.trackId, title: listening.title, artist: listening.artist, thumb: listening.thumb, color: '#2A2A2A', duration: 0 };
+    playTrack(tr, [tr]);
+  };
+  const heroCard = c && (
+    <ProfileHeroCard
+      cover={c.cover}
+      wall={c.wall}
+      avatar={c.avatar}
+      avatarColor={c.color}
+      name={c.name}
+      tag={c.tag}
+      status={listening ? t('profile.listeningNow', { title: listening.title, artist: listening.artist }) : undefined}
+      online={!!listening?.online}
+      stats={[
+        { value: String(c.followers), label: t('community.followers') },
+        { value: String(c.following), label: t('community.followingCount') },
+        isMe || mutuals === null ? { value: String(c.posts), label: t('community.postsCount') } : { value: String(mutuals), label: t('profile.mutuals') },
+      ]}
+      main={
+        isMe
+          ? { label: t('profile.share'), icon: 'share-outline', onPress: shareProfile }
+          : { label: t(c.isFollowing ? 'community.following' : 'community.follow'), icon: c.isFollowing ? 'checkmark' : 'person-add-outline', on: c.isFollowing, onPress: toggleFollow }
+      }
+      rounds={isMe ? [] : [
+        { icon: 'headset-outline', label: t('profile.listenTogether'), onPress: listenTogether },
+        { icon: 'share-outline', label: t('profile.share'), onPress: shareProfile },
+      ]}
+    />
+  );
 
   const backBtn = (
     <Tap kind="button" radius={BTN_R} onPress={goBack} hitSlop={10} style={[styles.roundBtn, { borderRadius: BTN_R }]}>
@@ -142,6 +186,8 @@ export function UserScreen({ page }: { page: UserPage }) {
     </>
   );
 
+  void cover;
+  void identity;
   const tabBtn = (k: typeof tab, label: string) => {
     const on = tab === k;
     return (
@@ -213,11 +259,8 @@ export function UserScreen({ page }: { page: UserPage }) {
     return (
       <View style={[StyleSheet.absoluteFill, { flexDirection: 'row' }]}>
         <ScrollView style={{ flex: 0.42 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}>
-          <View style={styles.landCard}>
-            {cover('100%')}
-            <View style={{ position: 'absolute', top: 10, left: 10 }}>{backBtn}</View>
-          </View>
-          <View style={{ marginTop: -50, paddingHorizontal: 10 }}>{identity}</View>
+          {backBtn}
+          <View style={{ marginTop: 12 }}>{heroCard}</View>
           {status}
         </ScrollView>
         <ScrollView style={{ flex: 0.58 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}>
@@ -229,10 +272,9 @@ export function UserScreen({ page }: { page: UserPage }) {
 
   return (
     <ScrollView style={StyleSheet.absoluteFill} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
-      {cover(COVER_H + pad.top)}
-      <View style={{ position: 'absolute', top: pad.top + 6, left: 14 }}>{backBtn}</View>
-      <View style={{ marginTop: -50, paddingHorizontal: 18 }}>
-        {identity}
+      <View style={{ paddingTop: pad.top + 6, paddingHorizontal: 16 }}>
+        {backBtn}
+        <View style={{ marginTop: 12 }}>{heroCard}</View>
         {status}
         <View style={{ marginTop: 18 }}>{c && postList}</View>
       </View>
