@@ -1,0 +1,29 @@
+# ZYX Lab (Tyson's private test app): every push to the `lab` branch publishes the new JS as a Lab update on ZYX's own
+# update server (Supabase), so the installed Lab app picks it up on its next launch — about 2–3 minutes, no Expo quota.
+# The Lab app itself is built once (and again only after native changes) by build-test-apps.yml: push a commit with
+# [build] to `lab`. Needs the SUPABASE_SECRET_KEY secret.
+name: ZYX Lab update
+
+on:
+  push:
+    branches: [lab]
+
+jobs:
+  publish:
+    if: ${{ !contains(github.event.head_commit.message, '[build]') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/ci/lab-variant.js
+      - run: npx expo export --platform ios --platform android --output-dir dist
+      - run: npx expo config --json --type public > dist/expo-config.json
+      - name: Publish the Lab update
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node scripts/ci/lab-publish.js

@@ -49,6 +49,9 @@ jobs:
       - name: ZYX Beta variant
         if: github.ref_name == 'beta'
         run: node scripts/ci/beta-variant.js
+      - name: ZYX Lab variant
+        if: github.ref_name == 'lab'
+        run: node scripts/ci/lab-variant.js
       - name: Build number
         run: node scripts/ci/build-number.js
       - run: npx expo prebuild --platform android --no-install
@@ -102,6 +105,9 @@ jobs:
       - name: ZYX Beta variant
         if: github.ref_name == 'beta'
         run: node scripts/ci/beta-variant.js
+      - name: ZYX Lab variant
+        if: github.ref_name == 'lab'
+        run: node scripts/ci/lab-variant.js
       - name: Build number
         run: node scripts/ci/build-number.js
       - run: npx expo prebuild --platform ios
@@ -138,7 +144,7 @@ jobs:
   # Gom 2 file vào một bản Release (trang chính repo -> Releases ở cột phải): tải thẳng, không bị nén zip
   release:
     needs: [android, ios]
-    if: github.ref_name != 'beta'
+    if: github.ref_name != 'beta' && github.ref_name != 'lab'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -206,10 +212,36 @@ jobs:
           - Old 32-bit Android phones (ZYX-Beta.apk will not install): \`ZYX-Beta-32bit.apk\`.
           - iPhone: download \`ZYX-Beta-unsigned.ipa\` and sign it with ESign / Sideloadly / AltStore."
 
+  # ZYX Lab: one rolling pre-release (tag lab-latest), replaced by every [build] on the lab branch. Its updates come
+  # from lab.yml, not from Expo
+  lab-release:
+    needs: [android, ios]
+    if: github.ref_name == 'lab'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: out
+          merge-multiple: true
+      - name: Replace the "ZYX Lab" pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mv out/Zyx.apk out/ZYX-Lab.apk
+          mv out/Zyx-32bit.apk out/ZYX-Lab-32bit.apk
+          mv out/Zyx-unsigned.ipa out/ZYX-Lab-unsigned.ipa
+          gh release delete lab-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+          gh release create lab-latest out/ZYX-Lab.apk out/ZYX-Lab-32bit.apk out/ZYX-Lab-unsigned.ipa \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "ZYX Lab (internal test build ${{ github.run_number }})" \
+            --notes "Internal test app for the developer. Not meant for users: use ZYX or ZYX Beta instead."
+
   # Cập nhật qua mạng (EAS Update): app đã cài tự tải bản mới, không cần cài lại.
   # Chỉ dùng được cho thay đổi JS / ảnh. Thêm thư viện native, đổi icon, tên app, quyền... thì phải [build] lại
   update:
-    if: github.event_name == 'push' && (contains(github.event.head_commit.message, '[update]') || contains(github.event.head_commit.message, '[release]') || contains(github.event.head_commit.message, '[hotfix]') || contains(github.event.head_commit.message, '[stable]'))
+    if: github.event_name == 'push' && github.ref_name != 'lab' && (contains(github.event.head_commit.message, '[update]') || contains(github.event.head_commit.message, '[release]') || contains(github.event.head_commit.message, '[hotfix]') || contains(github.event.head_commit.message, '[stable]'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
