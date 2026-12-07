@@ -19,6 +19,7 @@ import { Avatar, PopButton, PopCard, PopInput } from './PopKit';
 import { CreateRoomPopup } from './CreateRoomPopup';
 import { Tap } from './Tap';
 import { requestTab } from '../nav/homeEvents';
+import { RoomIcon } from './ZyxIcons';
 import { isLightBg } from '../theme/accents';
 import { SmartImage } from './Cover';
 
@@ -59,7 +60,7 @@ export function LiveBadge({ small }: { small?: boolean }) {
 }
 
 // Host + Follow on a dark glass chip (cards and the room page). Follow hides once followed or when it is you
-export function HostChip({ room, following, onFollowed, dark = true }: { room: Room; following: boolean; onFollowed: () => void; dark?: boolean }) {
+export function HostChip({ room, following, onFollowed, dark = true, sub }: { room: Room; following: boolean; onFollowed: () => void; dark?: boolean; sub?: string }) {
   const t = useT();
   const sheet = useActionSheet();
   const { push } = useNav();
@@ -73,7 +74,10 @@ export function HostChip({ room, following, onFollowed, dark = true }: { room: R
     <View style={[styles.chip, { backgroundColor: dark ? 'rgba(0,0,0,0.38)' : 'rgba(255,255,255,0.18)' }]}>
       <Tap kind="button" radius={16} onPress={() => push({ type: 'user', id: room.hostId })} accessibilityLabel={room.hostName} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, flexShrink: 1 }}>
         <Avatar name={room.hostName} uri={room.hostAvatar} size={30} />
-        <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '800', flexShrink: 1 }}>{room.hostName}</Text>
+        <View style={{ flexShrink: 1 }}>
+          <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '700' }}>{room.hostName}</Text>
+          {!!sub && <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.7)', fontSize: 10.5, fontWeight: '600' }}>{sub}</Text>}
+        </View>
       </Tap>
       {!mine && !following && (
         <Tap kind="button" radius={14} haptic="light" onPress={follow} accessibilityLabel={t('community.follow')} style={styles.follow}>
@@ -85,25 +89,33 @@ export function HostChip({ room, following, onFollowed, dark = true }: { room: R
 }
 
 function RoomCard({ room, following, onFollowed, onOpen }: { room: Room; following: boolean; onFollowed: () => void; onOpen: () => void }) {
+  const t = useT();
   const cover = roomCover(room);
   const np = room.nowPlaying;
   return (
     <Tap kind="card" radius={26} onPress={onOpen} accessibilityLabel={room.name} style={[styles.card, { backgroundColor: np?.track.color ?? '#2A2A33' }]}>
       <LiveArt uri={cover} color={np?.track.color} />
       <LinearGradient colors={['rgba(0,0,0,0.25)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.78)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
-      <View style={{ padding: 10 }}>
-        <HostChip room={room} following={following} onFollowed={onFollowed} />
+      {/* who is live, first thing you see (Tyson's reference 07/12): host, how long, Follow; a lock for private rooms */}
+      <View style={{ padding: 10, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <HostChip room={room} following={following} onFollowed={onFollowed} sub={t('room.liveFor', { t: liveFor(room.createdAt) })} />
+        </View>
+        {room.privacy === 'private' && (
+          <View style={styles.lock}>
+            <Ionicons name="lock-closed" size={13} color="#FFFFFF" />
+          </View>
+        )}
       </View>
       <View style={{ position: 'absolute', left: 14, right: 14, bottom: 14, gap: 6 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }}>
+          <Ionicons name="headset" size={14} color="#FFFFFF" />
+          <Text style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '700' }}>{fmtCount(room.listenerCount)}</Text>
+        </View>
         <Text numberOfLines={2} style={styles.cardTitle}>{room.name}</Text>
         {!!np && <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.85)', fontSize: 12, fontWeight: '600' }}>♪ {np.track.title} · {np.track.artist}</Text>}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 2 }}>
           <LiveBadge />
-          <Text style={styles.meta}>• {liveFor(room.createdAt)}</Text>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 3 }}>
-            <Ionicons name="headset" size={13} color="rgba(255,255,255,0.85)" />
-            <Text style={styles.meta}>{fmtCount(room.listenerCount)}</Text>
-          </View>
         </View>
       </View>
     </Tap>
@@ -171,13 +183,35 @@ export function RoomsPanel() {
     </Text>
   );
 
+  const empty = rooms !== null && list.length === 0;
+  // approved mockup 07/12: with no room on air, an aurora block invites you to go live instead of an empty box
+  const hero = (
+    <Animated.View entering={reduced ? undefined : FadeIn.duration(220)} style={styles.hero}>
+      <LinearGradient colors={['#5A1420', '#1A0E1E', '#2E1A5A']} locations={[0, 0.5, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+        <LiveBadge small />
+        <Text style={{ flex: 1, color: 'rgba(255,255,255,0.8)', fontSize: 12.5, fontWeight: '600' }}>{t('room.emptyTitle')}</Text>
+        <Tap kind="button" radius={14} onPress={load} disabled={loading} hitSlop={8} accessibilityLabel={t('room.refresh')}>
+          {loading ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name="refresh" size={18} color="rgba(255,255,255,0.8)" />}
+        </Tap>
+      </View>
+      <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '700', lineHeight: 27, marginTop: 10 }}>{t('room.emptyLine')}</Text>
+      <Tap kind="button" radius={22} onPress={() => (active ? push({ type: 'room', id: active.id }) : requestTab('live'))} accessibilityLabel={t('room.goLive')} style={styles.heroBtn}>
+        <RoomIcon size={18} color="#FFFFFF" />
+        <Text style={{ color: '#FFFFFF', fontSize: 14.5, fontWeight: '700' }}>{active ? t('room.openRoom') : t('room.goLive')}</Text>
+      </Tap>
+    </Animated.View>
+  );
+  const codeInput = React.useRef<React.ComponentRef<typeof TextInput>>(null);
+
   return (
     <View style={{ gap: 22 }}>
+      {!pop && empty && hero}
       {/* Friends live now + start your own */}
       <View>
         {section(t('room.friends'), t('room.liveNow'))}
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingRight: 8 }} style={{ marginHorizontal: -4, paddingHorizontal: 4 }}>
-          {!active && (
+          {pop && !active && (
             <Tap kind="button" radius={18} onPress={() => requestTab('live')} accessibilityLabel={t('room.createBtn')} style={[styles.face, { backgroundColor: 'rgba(127,127,127,0.2)', alignItems: 'center', justifyContent: 'center' }]}>
               <Ionicons name="add" size={28} color={text} />
             </Tap>
@@ -191,10 +225,11 @@ export function RoomsPanel() {
             </Tap>
           ))}
         </ScrollView>
-        {friends.length === 0 && rooms !== null && <Text style={{ color: textSecondary, fontSize: 12.5, marginTop: 8 }}>{t('room.noFriendsLive')}</Text>}
+        {friends.length === 0 && rooms !== null && <Text style={{ color: textSecondary, fontSize: 12.5, marginTop: pop ? 8 : 0 }}>{t(pop ? 'room.noFriendsLive' : 'room.followHint')}</Text>}
       </View>
 
-      {/* Rooms on live */}
+      {/* Rooms on live (Default: only when there are some; the hero block covers the empty case) */}
+      {(pop || !empty) && (
       <View>
         <View style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between' }}>
           {section(t('room.rooms'), t('room.onLive'))}
@@ -220,6 +255,7 @@ export function RoomsPanel() {
           </ScrollView>
         )}
       </View>
+      )}
 
       {/* Popular rooms: most listeners first, small tilted cards with the listener count on a tag */}
       {popular.length > 1 && (
@@ -276,10 +312,17 @@ export function RoomsPanel() {
       </PopCard>
       ) : (
         <View style={{ gap: 8 }}>
+          {section(t('room.haveCode'), '')}
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <View style={[styles.codeField, { backgroundColor: flatFill }]}>
-              <Ionicons name="key-outline" size={17} color={textSecondary} />
+            {/* 4 digit boxes over one hidden field (tap anywhere on them to type) */}
+            <Tap kind="button" radius={14} onPress={() => codeInput.current?.focus()} accessibilityLabel={t('room.joinPlaceholder')} style={{ flex: 1, flexDirection: 'row', gap: 6 }}>
+              {[0, 1, 2, 3].map((k) => (
+                <View key={k} style={[styles.digit, { backgroundColor: flatFill }, code.length === k && { borderWidth: 1.5, borderColor: LIVE_RED }]}>
+                  <Text style={{ color: text, fontSize: 20, fontWeight: '700' }}>{code[k] ?? ''}</Text>
+                </View>
+              ))}
               <TextInput
+                ref={codeInput}
                 value={code}
                 onChangeText={(v) => {
                   setCode(v.replace(/\D/g, '').slice(0, 4));
@@ -287,17 +330,17 @@ export function RoomsPanel() {
                 }}
                 keyboardType="number-pad"
                 maxLength={4}
-                placeholder={t('room.joinPlaceholder')}
-                placeholderTextColor={textSecondary}
                 returnKeyType="go"
                 onSubmitEditing={() => code.length === 4 && open(code)}
-                style={{ flex: 1, color: text, fontSize: 15, paddingVertical: 0 }}
+                caretHidden
+                style={styles.hiddenInput}
               />
-            </View>
+            </Tap>
             <Tap kind="button" radius={21} disabled={code.length !== 4 || busy} onPress={() => open(code)} accessibilityLabel={t('room.join')} style={[styles.join, { opacity: code.length === 4 && !busy ? 1 : 0.45 }]}>
               {busy ? <ActivityIndicator color="#FFFFFF" /> : <Text style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '700' }}>{t('room.join')}</Text>}
             </Tap>
           </View>
+          {!err && <Text style={{ color: textSecondary, fontSize: 12, marginHorizontal: 2 }}>{t('room.privateCodeHint')}</Text>}
           {!!err && (
             <Animated.View entering={FadeIn.duration(reduced ? 80 : 160)} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, marginHorizontal: 4 }}>
               <Ionicons name="alert-circle" size={16} color={LIVE_RED} />
@@ -321,6 +364,11 @@ const styles = StyleSheet.create({
   dot: { position: 'absolute', right: -3, bottom: -3, width: 16, height: 16, borderRadius: 8, borderWidth: 3, backgroundColor: '#3BD16F' },
   popCard: { width: POP_W, height: 128, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden' },
   codeField: { flex: 1, height: 42, borderRadius: 21, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 },
-  join: { height: 42, paddingHorizontal: 20, borderRadius: 21, backgroundColor: LIVE_RED, alignItems: 'center', justifyContent: 'center' },
+  lock: { width: 30, height: 30, borderRadius: 15, backgroundColor: 'rgba(0,0,0,0.38)', alignItems: 'center', justifyContent: 'center' },
+  digit: { flex: 1, height: 48, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
+  hiddenInput: { position: 'absolute', width: 1, height: 1, opacity: 0 },
+  hero: { borderRadius: 26, borderCurve: 'continuous', overflow: 'hidden', padding: 18 },
+  heroBtn: { marginTop: 14, height: 46, borderRadius: 23, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
+  join: { height: 48, paddingHorizontal: 20, borderRadius: 21, backgroundColor: LIVE_RED, alignItems: 'center', justifyContent: 'center' },
   tag: { position: 'absolute', top: -10, left: 8, flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: '#3D7BE0', paddingHorizontal: 9, paddingVertical: 3, borderRadius: 99 },
 });

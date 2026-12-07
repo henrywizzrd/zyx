@@ -146,49 +146,33 @@ export function CreateRoomScreen() {
       <SegmentSwitch options={[t('room.public'), t('room.private')]} index={privacy === 'public' ? 0 : 1} onChange={(i) => setPrivacy(i === 0 ? 'public' : 'private')} />
       <Text style={{ color: textSecondary, fontSize: 12.5, lineHeight: 17, marginTop: 6, marginHorizontal: 4 }}>{t(privacy === 'public' ? 'room.hint.public' : 'room.hint.private')}</Text>
 
-      {label(t('room.code'))}
-      <View style={{ flexDirection: 'row', gap: 8 }}>
-        {[0, 1, 2, 3].map((i) => (
-          <View key={i} style={[styles.digit, { backgroundColor: fill }]}>
-            {code ? (
-              <Text style={{ color: text, fontSize: 24, fontWeight: '700' }}>{code[i]}</Text>
-            ) : i === 0 && !codeFailed ? (
-              <ActivityIndicator color={textSecondary} />
-            ) : (
-              <Text style={{ color: textSecondary, fontSize: 20, fontWeight: '700' }}>·</Text>
-            )}
-          </View>
-        ))}
-        <Tap kind="button" radius={16} disabled={!code || !canCopy()} onPress={copyCode} accessibilityLabel={t('room.copy')} style={[styles.digit, { flex: 0, width: 52, backgroundColor: fill, opacity: code && canCopy() ? 1 : 0.4 }]}>
-          <Ionicons name="copy-outline" size={18} color={text} />
-        </Tap>
-      </View>
-
       {label(t('room.playlistsToPlay'), t('room.selected', { n: picked.length }))}
       {list.length === 0 ? (
         <Text style={{ color: textSecondary, fontSize: 13 }}>{t('room.noPlaylists')}</Text>
       ) : (
-        <View style={styles.grid}>
+        <View style={{ gap: 6 }}>
           {list.map((p) => {
             const on = picked.includes(p.id);
             return (
-              <Tap key={p.id} kind="card" radius={18} onPress={() => toggle(p.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={p.title} style={[styles.pl, { backgroundColor: fill }, on && { borderColor: LIVE_RED }]}>
-                <View style={styles.plCover}>
+              <Tap key={p.id} kind="row" radius={16} onPress={() => toggle(p.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={p.title} style={[styles.plRow, { backgroundColor: fill }, on && { borderColor: LIVE_RED }]}>
+                <View style={styles.plThumb}>
                   {p.id === 'liked' ? (
                     <View style={[StyleSheet.absoluteFill, { backgroundColor: '#5B3FD0', alignItems: 'center', justifyContent: 'center' }]}>
-                      <Ionicons name="heart" size={30} color="#FFFFFF" />
+                      <Ionicons name="heart" size={20} color="#FFFFFF" />
                     </View>
                   ) : p.thumb ? (
-                    <SmartImage url={p.thumb} size={300} style={StyleSheet.absoluteFill} />
+                    <SmartImage url={p.thumb} size={150} style={StyleSheet.absoluteFill} />
                   ) : (
-                    <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center', backgroundColor: fill }]}>
-                      <Ionicons name="musical-notes" size={26} color={textSecondary} />
+                    <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
+                      <Ionicons name="musical-notes" size={20} color={textSecondary} />
                     </View>
                   )}
                 </View>
-                <Text numberOfLines={1} style={{ color: text, fontSize: 13.5, fontWeight: '700', marginTop: 8 }}>{p.id === 'liked' ? t('lib.liked') : p.title}</Text>
-                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, fontWeight: '600' }}>{t('col.songs', { n: p.count })}</Text>
-                <View style={[styles.check, on ? { backgroundColor: LIVE_RED, borderColor: LIVE_RED } : { borderColor: 'rgba(255,255,255,0.85)', backgroundColor: 'rgba(0,0,0,0.25)' }]}>
+                <View style={{ flex: 1, minWidth: 0 }}>
+                  <Text numberOfLines={1} style={{ color: text, fontSize: 14.5, fontWeight: '700' }}>{p.id === 'liked' ? t('lib.liked') : p.title}</Text>
+                  <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, fontWeight: '600', marginTop: 1 }}>{t('col.songs', { n: p.count })}</Text>
+                </View>
+                <View style={[styles.checkRow, on ? { backgroundColor: LIVE_RED, borderColor: LIVE_RED } : { borderColor: textSecondary }]}>
                   {on && <Ionicons name="checkmark" size={14} color="#FFFFFF" />}
                 </View>
               </Tap>
@@ -196,6 +180,23 @@ export function CreateRoomScreen() {
           })}
         </View>
       )}
+
+      {/* the room code on one line, copy next to it */}
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 18, marginHorizontal: 4 }}>
+        <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '600' }}>{t('room.code')}</Text>
+        {code ? (
+          <Text style={{ color: text, fontSize: 17, fontWeight: '700', letterSpacing: 3 }}>{code}</Text>
+        ) : codeFailed ? (
+          <Text style={{ color: textSecondary, fontSize: 13 }}>—</Text>
+        ) : (
+          <ActivityIndicator color={textSecondary} />
+        )}
+        {!!code && canCopy() && (
+          <Tap kind="button" radius={14} onPress={copyCode} hitSlop={8} accessibilityLabel={t('room.copy')}>
+            <Ionicons name="copy-outline" size={17} color={textSecondary} />
+          </Tap>
+        )}
+      </View>
 
       <Tap kind="button" radius={28} disabled={!ready} onPress={goLive} accessibilityLabel={t('room.goLive')} style={[styles.goLive, { opacity: ready ? 1 : 0.45 }]}>
         {busy ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name="radio" size={20} color="#FFFFFF" />}
@@ -214,6 +215,9 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   pl: { flexBasis: '47%', flexGrow: 1, borderRadius: 18, borderCurve: 'continuous', padding: 8, borderWidth: 2, borderColor: 'transparent' },
   plCover: { aspectRatio: 1, borderRadius: 12, overflow: 'hidden' },
+  plRow: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 6, paddingRight: 14, borderRadius: 16, borderCurve: 'continuous', borderWidth: 2, borderColor: 'transparent' },
+  plThumb: { width: 46, height: 46, borderRadius: 11, overflow: 'hidden' },
+  checkRow: { width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   check: { position: 'absolute', top: 14, right: 14, width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   goLive: { marginTop: 24, height: 56, borderRadius: 28, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   goLiveText: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
