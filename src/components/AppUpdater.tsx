@@ -20,11 +20,14 @@ export function AppUpdater() {
     const Updates = require('expo-updates') as typeof import('expo-updates');
     if (!Updates.isEnabled) return;
 
+    // ZYX Lab (Tyson's test app, runtime "lab-…"): check every time the app comes back, and run a new update at once
+    const lab = String(Updates.runtimeVersion ?? '').startsWith('lab');
+    const every = lab ? 0 : CHECK_EVERY;
     let last = 0;
     let busy = false;
     let asked = false;
     const check = async () => {
-      if (busy || asked || Date.now() - last < CHECK_EVERY) return;
+      if (busy || asked || Date.now() - last < every) return;
       busy = true;
       last = Date.now();
       try {
@@ -32,6 +35,12 @@ export function AppUpdater() {
         if (!r.isAvailable) return;
         const f = await Updates.fetchUpdateAsync();
         if (!f.isNew) return;
+        if (lab) {
+          log('ui', 'Lab: new update downloaded → restarting into it');
+          flushLog();
+          await Updates.reloadAsync();
+          return;
+        }
         asked = true;
         // Normal updates: downloaded now, used the next time the app is opened (no popup, no restart mid-song).
         // Only updates published as critical ([hotfix]) ask to restart right away.

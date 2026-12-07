@@ -13,7 +13,14 @@ jobs:
     if: ${{ !contains(github.event.head_commit.message, '[build]') }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
     steps:
+      # Lab is private (07/12): make sure no old "lab-latest" release is left on the public Releases page
+      - name: Remove the public Lab release, if any
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release delete lab-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with:

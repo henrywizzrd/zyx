@@ -212,31 +212,8 @@ jobs:
           - Old 32-bit Android phones (ZYX-Beta.apk will not install): \`ZYX-Beta-32bit.apk\`.
           - iPhone: download \`ZYX-Beta-unsigned.ipa\` and sign it with ESign / Sideloadly / AltStore."
 
-  # ZYX Lab: one rolling pre-release (tag lab-latest), replaced by every [build] on the lab branch. Its updates come
-  # from lab.yml, not from Expo
-  lab-release:
-    needs: [android, ios]
-    if: github.ref_name == 'lab'
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v5
-        with:
-          path: out
-          merge-multiple: true
-      - name: Replace the "ZYX Lab" pre-release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          mv out/Zyx.apk out/ZYX-Lab.apk
-          mv out/Zyx-32bit.apk out/ZYX-Lab-32bit.apk
-          mv out/Zyx-unsigned.ipa out/ZYX-Lab-unsigned.ipa
-          gh release delete lab-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
-          gh release create lab-latest out/ZYX-Lab.apk out/ZYX-Lab-32bit.apk out/ZYX-Lab-unsigned.ipa \
-            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
-            --title "ZYX Lab (internal test build ${{ github.run_number }})" \
-            --notes "Internal test app for the developer. Not meant for users: use ZYX or ZYX Beta instead."
+  # ZYX Lab builds are NOT published as a Release (07/12: Tyson wants Lab hidden from the public Releases page).
+  # Download them from the run's Artifacts (Zyx-android / Zyx-ios), signed in to GitHub.
 
   # Cập nhật qua mạng (EAS Update): app đã cài tự tải bản mới, không cần cài lại.
   # Chỉ dùng được cho thay đổi JS / ảnh. Thêm thư viện native, đổi icon, tên app, quyền... thì phải [build] lại
