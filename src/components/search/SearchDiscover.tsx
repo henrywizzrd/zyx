@@ -4,6 +4,7 @@
 //          the middle one are a little smaller and dimmer), each with why it's there, title, artist and Play
 //   below: a glass panel with a large rounded corner, listing the rest of the tab
 // For you = songs picked from the radios of the artists you play most (the same picker as Autoplay, music/recommend);
+// (the list below has no panel behind it since 08/12)
 // Hot = this week's chart of your region (Home's trending source); Recent = what you played lately.
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Image, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
@@ -14,7 +15,6 @@ import { useTheme } from '../../theme/ThemeProvider';
 import { useT } from '../../i18n';
 import { usePlayerPick } from '../../player/PlayerProvider';
 import { useSongMenu } from '../useSongMenu';
-import { GlassFill } from '../Glass';
 import { Tap } from '../Tap';
 import { SmartImage } from '../Cover';
 import { SearchRail, RAIL_W } from './SearchRail';
@@ -153,8 +153,6 @@ export function SearchDiscover() {
 
       {rest.length > 0 && (
         <Animated.View key={`rest-${tab}`} entering={reduced ? undefined : FadeIn.duration(220)} style={styles.panel}>
-          <GlassFill radius={0} solid={0.55} slab />
-          <View pointerEvents="none" style={[StyleSheet.absoluteFill, styles.panelShape]} />
           <View style={{ flexDirection: 'row' }}>
             <View style={{ width: RAIL_W, alignItems: 'center' }}>
               <Text numberOfLines={1} style={[styles.panelLabel, { color: text }]}>{t(tab === 'recent' ? 'search.panel.recent' : tab === 'hot' ? 'search.panel.hot' : 'search.panel.taste')}</Text>
@@ -216,8 +214,8 @@ const styles = StyleSheet.create({
   cardText: { position: 'absolute', left: 16, right: 16, bottom: 16 },
   tag: { alignSelf: 'flex-start', backgroundColor: 'rgba(0,0,0,0.38)', borderRadius: 10, paddingHorizontal: 8, paddingVertical: 3, marginBottom: 8, maxWidth: '100%' },
   play: { width: 44, height: 44, borderRadius: 22, borderWidth: 2, borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginTop: 12 },
-  panel: { marginTop: 22, marginHorizontal: -16, paddingTop: 26, paddingBottom: 18, paddingHorizontal: 16, borderTopLeftRadius: 110, overflow: 'hidden' },
-  panelShape: { borderTopLeftRadius: 110 },
+  // no glass behind the list (08/12): it sits straight on the page like the YouTube results
+  panel: { marginTop: 22, paddingBottom: 18 },
   panelLabel: { width: 160, textAlign: 'center', fontSize: 13.5, fontWeight: '700', transform: [{ rotate: '-90deg' }], marginTop: 70 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 7 },
   rowCover: { width: 56, height: 56, borderRadius: 14, borderCurve: 'continuous', overflow: 'hidden' },

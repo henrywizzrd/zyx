@@ -713,9 +713,9 @@ export function SearchScreen() {
               return (
                 <>
                   {!landscape && top && renderTop(top, playable)}
-                  {/* 08/12: the rest sits on a glass panel with a large rounded top-right corner */}
-                  <View style={[styles.panel, landscape && { marginRight: 0 }]}>
-                  <GlassFill radius={0} solid={0.5} slab />
+                  {/* the rest sits straight on the page, like the YouTube tab (08/12: the curved glass panel drew hard
+                      edges over the background) */}
+                  <View>
                   {artists.length > 0 && head(tr('search.filter.artist'))}
                   {artists.map(cardRow)}
                   {songs.length > 0 && head(tr('search.filter.song'))}
@@ -952,7 +952,6 @@ const styles = StyleSheet.create({
   topCard: { minHeight: 176, padding: 16, borderRadius: 28, borderCurve: 'continuous', overflow: 'hidden', marginBottom: 14 },
   topArt: { position: 'absolute', right: -18, top: -18, width: 150, height: 150 },
   topBtn: { height: 38, paddingHorizontal: 14, borderRadius: 19, flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' },
-  panel: { marginRight: -16, paddingRight: 16, paddingLeft: 12, paddingTop: 10, paddingBottom: 14, borderTopRightRadius: 90, borderBottomLeftRadius: 24, overflow: 'hidden' },
   topPlay: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
   cover: { width: 56, height: 56, alignItems: 'center', justifyContent: 'center' },
