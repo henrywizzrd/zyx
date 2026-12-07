@@ -5,6 +5,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, PixelRatio, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
+import RNMaskedView from '@react-native-masked-view/masked-view';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../../i18n';
@@ -30,6 +31,21 @@ const CUT_H = 52;
 const R = 22; // the notch's inner corner radius
 // the page-coloured corner outside a circle centred at the box's top-right (fills the corner of the notch)
 const CORNER = `M0 0 L0 ${R} L${R} ${R} A${R} ${R} 0 0 1 0 0 Z`;
+const RO = 26; // the image's outer corner radius
+// The image's outline with the notch really cut out (07/12: the notch used to be painted in the theme colour, which
+// showed as a black block over a photo / colour background). Clockwise: convex corners sweep 1, the notch's inner
+// corner sweeps 0. Used as a mask, so whatever is behind the post shows through the notch.
+const MaskView = RNMaskedView as unknown as React.ComponentType<{ style?: object; maskElement: React.ReactElement; children?: React.ReactNode }>;
+function notchPath(w: number, h: number) {
+  return [
+    `M0 ${RO} A${RO} ${RO} 0 0 1 ${RO} 0`,
+    `H${w - RO} A${RO} ${RO} 0 0 1 ${w} ${RO}`,
+    `V${h - RO} A${RO} ${RO} 0 0 1 ${w - RO} ${h}`,
+    `H${CUT_W + R} A${R} ${R} 0 0 1 ${CUT_W} ${h - R}`,
+    `V${h - CUT_H + R} A${R} ${R} 0 0 0 ${CUT_W - R} ${h - CUT_H}`,
+    `H${R} A${R} ${R} 0 0 1 0 ${h - CUT_H - R} Z`,
+  ].join(' ');
+}
 
 export function LoopPost({ post }: { post: Post }) {
   const t = useT();
@@ -47,6 +63,7 @@ export function LoopPost({ post }: { post: Post }) {
   const author = post.author ?? { id: currentAccount()?.id, name: me.name, tag: me.tag, color: me.avatarColor, avatar: me.avatar };
   const mine = !post.author || post.author.id === currentAccount()?.id;
   const openUser = (id?: string) => id && push({ type: 'user', id });
+  const [box, setBox] = useState({ w: 0, h: 0 });
 
   const like = () => {
     if (!post.remote) return;
@@ -107,7 +124,8 @@ export function LoopPost({ post }: { post: Post }) {
         </Text>
       )}
       {cover ? (
-        <View style={[styles.img, pop && { borderWidth: 2.5, borderColor: ink }]}>
+        pop ? (
+        <View style={[styles.img, { borderWidth: 2.5, borderColor: ink }]}>
           <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
             {/* no shrink on press: only this layer would shrink and show the card's edge behind it (Tyson 07/12) */}
             <Pressable onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
@@ -139,6 +157,38 @@ export function LoopPost({ post }: { post: Post }) {
             </Svg>
           </View>
         </View>
+        ) : (
+        <View style={styles.img} onLayout={(e) => { const { width, height } = e.nativeEvent.layout; if (width !== box.w || height !== box.h) setBox({ w: width, h: height }); }}>
+          {box.w > 0 ? (
+            <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h)} fill="#000" /></Svg>}>
+            <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
+              {/* no shrink on press: only this layer would shrink and show the card's edge behind it (Tyson 07/12) */}
+              <Pressable onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
+                <SmartImage url={cover} size={Math.round(420 * PixelRatio.get())} style={StyleSheet.absoluteFill} />
+                <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.25)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
+              </Pressable>
+              <View style={styles.top}>
+                <Tap kind="button" radius={20} onPress={() => openUser(author?.id)} style={[styles.ring, { backgroundColor: theme.colors.accent }]}>
+                  <View style={styles.ringIn}>{face(32)}</View>
+                </Tap>
+                <View style={{ flex: 1, minWidth: 0 }}>
+                  <Text numberOfLines={1} style={styles.topName} onPress={() => openUser(author?.id)}>{author?.name ?? ''}</Text>
+                  <Text numberOfLines={1} style={styles.topSong}>{`♪ ${a?.title ?? ''}${a?.subtitle ? ' — ' + a.subtitle : ''}`}</Text>
+                </View>
+              </View>
+              {post.likes > 0 && (
+                <View style={[styles.liked, onImagePill()]}>
+                  <Ionicons name="heart" size={12} color={onImageText()} />
+                  <Text style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Text>
+                </View>
+              )}
+            </View>
+            </MaskView>
+          ) : null}
+          {/* the notch is a real hole now: the actions sit on whatever is behind the post */}
+          <View style={styles.cut}>{actions}</View>
+        </View>
+        )
       ) : (
         <View style={styles.textCard}>
           {!pop && <GlassFill radius={22} solid={0.45} slab />}
