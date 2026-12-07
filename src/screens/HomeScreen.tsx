@@ -824,6 +824,52 @@ function greetingKey() {
   return 'home.greet.evening' as const;
 }
 
+// The Song sections as one memoised block (07/12 log: each Live / Song / Feed switch or return to Home re-rendered
+// Home, and every section with it, 60–110 ms plus a ~110 ms native stall). With stable props it is skipped entirely
+// when only the tab changes; each section still updates on its own data.
+const SongSections = React.memo(function SongSections({ sections, landscape }: { sections: HomeSection[]; landscape: boolean }) {
+  const t = useT();
+  const { push } = useNav();
+  const { theme } = useTheme();
+  const one = (s: HomeSection) => {
+    switch (s) {
+      case 'myPlaylists':
+        return <MyPlaylists row={!landscape} />;
+      case 'recent':
+        return <Recent list={landscape} />;
+      case 'trending':
+        return <Trending />;
+      case 'topArtists':
+        return <TopArtists />;
+      case 'recommended':
+        return (
+          <>
+            <SectionTitle title={t('home.section.recommended')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'forYou' })} />} />
+            <Recommended />
+          </>
+        );
+      case 'playlistPicks':
+        return (
+          <>
+            <SectionTitle title={t('home.section.playlistPicks')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'picks' })} />} />
+            <PlaylistPicks side={!landscape} />
+          </>
+        );
+    }
+  };
+  return (
+    <>
+      {sections.map((s, i) => (
+        <View key={s} style={{ marginTop: i === 0 ? 0 : 30 }}>
+          {one(s)}
+        </View>
+      ))}
+      {sections.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
+    </>
+  );
+});
+const RoomsPanelMemo = React.memo(RoomsPanel);
+
 export function HomeScreen() {
   const df = useDisplayFont();
   const { theme, landscape } = useTheme();
@@ -919,6 +965,8 @@ export function HomeScreen() {
   };
   // Offline: chỉ giữ các mục đọc được từ máy (playlist của mình, nghe gần đây), thêm "Nhạc đã tải" lên đầu
   const visible = theme.home.sections.filter((s) => !theme.home.hidden.includes(s) && (!offline || s === 'myPlaylists' || s === 'recent'));
+  const visibleKey = visible.join(',');
+  const visibleStable = useMemo(() => visible, [visibleKey]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const render = (s: HomeSection) => {
     switch (s) {
@@ -1028,12 +1076,7 @@ export function HomeScreen() {
           <Downloaded />
         </View>
       )}
-      {visible.map((s, i) => (
-        <Animated.View key={s} entering={enter(i + 1, 'up')} style={{ marginTop: i === 0 ? 0 : 30 }}>
-          {render(s)}
-        </Animated.View>
-      ))}
-      {visible.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
+      <SongSections sections={visibleStable} landscape={landscape} />
     </View>
   );
   // 07/12: Song and Live stay built once opened and are only hidden, so switching back is instant (rebuilding Song's
@@ -1044,7 +1087,7 @@ export function HomeScreen() {
     <>
       {builtTabs.current.has('rooms') && (
         <View style={{ display: rooms ? 'flex' : 'none' }}>
-          <RoomsPanel />
+          <RoomsPanelMemo />
         </View>
       )}
       {builtTabs.current.has('forYou') && forYouBodyEl}

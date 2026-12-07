@@ -218,7 +218,7 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
         const el = render(id);
         if (!el) return null;
         return (
-          <TabPane key={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id} keepLayout={id === 'home'}>
+          <TabPane key={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id}>
             {el}
           </TabPane>
         );
