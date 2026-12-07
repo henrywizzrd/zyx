@@ -29,14 +29,14 @@ const POP_W = 112;
 
 // Live background (07/12): the cover at full resolution, never cropped. Where it doesn't fill the space (a wide YouTube
 // video frame, a square cover on a tall card) a heavily blurred copy of the same picture spreads its colours to the edges.
-export function LiveArt({ uri, color }: { uri?: string; color?: string }) {
+export function LiveArt({ uri, color, blurOnly }: { uri?: string; color?: string; blurOnly?: boolean /* the room page: colours only, the cover sits in its glass card */ }) {
   return (
     <View style={[StyleSheet.absoluteFill, { backgroundColor: color ?? '#2A2A33' }]}>
       {!!uri && (
         <>
           <SmartImage url={uri} size={120} blurRadius={40} style={[StyleSheet.absoluteFill, { transform: [{ scale: 1.25 }] }]} />
           <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.12)' }]} />
-          <SmartImage url={uri} size={900} fit="contain" style={StyleSheet.absoluteFill} />
+          {!blurOnly && <SmartImage url={uri} size={900} fit="contain" style={StyleSheet.absoluteFill} />}
         </>
       )}
     </View>

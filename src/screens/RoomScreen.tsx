@@ -4,6 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Image, KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { HostChip, LIVE_RED, LiveArt } from '../components/RoomsPanel';
+import { SmartImage } from '../components/Cover';
 import { getFollowingIds } from '../data/community';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
@@ -317,7 +318,10 @@ export function RoomScreen({ id }: { id: string }) {
     const m = Math.floor((now - at) / 60000);
     return m < 1 ? t('room.now') : m < 60 ? `${m}m` : `${Math.floor(m / 60)}h`;
   };
-  const recent = messages.filter((m) => m.kind === 'text' || m.kind === 'join').slice(-6);
+  const recent = messages.filter((m) => m.kind === 'text' || m.kind === 'join').slice(-4);
+  const cardW = Math.min(260, width - 96);
+  // the room's song length, or this phone's player when the room didn't send one (it showed 0:00 / 0:00)
+  const durMs = dur || (playerDuration ? playerDuration * 1000 : 0);
   const W = '#FFFFFF';
   const SOFT = 'rgba(255,255,255,0.72)';
   const glassBtn = { backgroundColor: 'rgba(0,0,0,0.32)' };
@@ -325,7 +329,7 @@ export function RoomScreen({ id }: { id: string }) {
     <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
       <View style={StyleSheet.absoluteFill}>
         {/* the album cover sharp and whole; a blurred copy fills what it doesn't cover (07/12) */}
-        <LiveArt uri={np?.track.thumb} color={np?.track.color ?? '#1C1C24'} />
+        <LiveArt uri={np?.track.thumb} color={np?.track.color ?? '#1C1C24'} blurOnly />
         <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.7)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
       </View>
       <View style={[{ flex: 1, paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding }, padH]}>
@@ -355,25 +359,46 @@ export function RoomScreen({ id }: { id: string }) {
               <Text style={{ color: SOFT, fontSize: 14, fontWeight: '800' }}>#{room.code}</Text>
             </Tap>
           </View>
-          <Tap kind="button" radius={22} onPress={() => setPopup('queue')} accessibilityLabel={t('room.queueShort')} style={[styles.np, glassBtn]}>
-            <CoverBox uri={np?.track.thumb} size={36} color={np?.track.color} icon="musical-notes" />
-            <View style={{ flexShrink: 1, minWidth: 0 }}>
-              <Text numberOfLines={1} style={{ color: W, fontSize: 13.5, fontWeight: '800' }}>{np?.track.title ?? t('room.hostOnly')}</Text>
-              <Text numberOfLines={1} style={{ color: SOFT, fontSize: 11.5, fontWeight: '600' }}>
-                {np ? `${np.track.artist} · ${fmtTime(pos)} / ${fmtTime(dur)}` : ''}
-              </Text>
+          {/* the cover in a glass card, like the Recently played deck (Tyson 07/12); tap it for the room's queue */}
+          <Animated.View entering={reduced ? undefined : FadeInDown.duration(280)} style={{ alignItems: 'center', marginTop: 6 }}>
+            <Tap kind="card" radius={34} onPress={() => setPopup('queue')} accessibilityLabel={t('room.queueShort')} style={[styles.glassCard, { width: cardW }]}>
+              <View style={[styles.cardArt, { width: cardW - 28, height: cardW - 28 }]}>
+                {np?.track.thumb ? (
+                  <SmartImage url={np.track.thumb} size={Math.round((cardW - 28) * 3)} style={StyleSheet.absoluteFill} />
+                ) : (
+                  <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.08)' }]}>
+                    <Ionicons name="musical-notes" size={40} color={SOFT} />
+                  </View>
+                )}
+              </View>
+              <Text numberOfLines={1} style={{ color: W, fontSize: 19, fontWeight: '700', marginTop: 12 }}>{np?.track.title ?? room.name}</Text>
+              <Text numberOfLines={1} style={{ color: SOFT, fontSize: 13.5, fontWeight: '600', marginTop: 2 }}>{np?.track.artist ?? room.hostName}</Text>
+              {np && durMs > 0 && (
+                <View style={{ marginTop: 10 }}>
+                  <View style={styles.track}>
+                    <View style={[styles.trackFill, { width: `${Math.min(1, pos / durMs) * 100}%` }]} />
+                  </View>
+                  <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 4 }}>
+                    <Text style={styles.time}>{fmtTime(pos)}</Text>
+                    <Text style={styles.time}>{fmtTime(durMs)}</Text>
+                  </View>
+                </View>
+              )}
+            </Tap>
+          </Animated.View>
+          {isHost && !ended && (
+            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 26, marginTop: 10 }}>
+              <Tap kind="button" radius={20} onPress={() => control('prev')} hitSlop={8} accessibilityLabel="prev">
+                <Ionicons name="play-skip-back" size={22} color={W} />
+              </Tap>
+              <Tap kind="button" radius={26} onPress={() => control(np?.paused ? 'play' : 'pause')} accessibilityLabel={np?.paused ? 'play' : 'pause'} style={styles.bigPlay}>
+                <Ionicons name={np?.paused ? 'play' : 'pause'} size={24} color="#111111" />
+              </Tap>
+              <Tap kind="button" radius={20} onPress={() => control('next')} hitSlop={8} accessibilityLabel="next">
+                <Ionicons name="play-skip-forward" size={22} color={W} />
+              </Tap>
             </View>
-            {isHost && !ended && (
-              <>
-                <Tap kind="button" radius={16} onPress={() => control(np?.paused ? 'play' : 'pause')} hitSlop={6} accessibilityLabel={np?.paused ? 'play' : 'pause'}>
-                  <Ionicons name={np?.paused ? 'play' : 'pause'} size={20} color={W} />
-                </Tap>
-                <Tap kind="button" radius={16} onPress={() => control('next')} hitSlop={6} accessibilityLabel="next">
-                  <Ionicons name="play-skip-forward" size={18} color={W} />
-                </Tap>
-              </>
-            )}
-          </Tap>
+          )}
           {endedCard}
         </View>
 
@@ -495,6 +520,12 @@ const styles = StyleSheet.create({
   round: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center' },
   round46: { width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center' },
   pillBtn: { height: 34, paddingHorizontal: 11, borderRadius: 17, flexDirection: 'row', alignItems: 'center', gap: 5 },
+  glassCard: { padding: 14, paddingBottom: 16, borderRadius: 34, borderCurve: 'continuous', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.3)', boxShadow: '0px 20px 40px rgba(0,0,0,0.45)' },
+  cardArt: { borderRadius: 24, borderCurve: 'continuous', overflow: 'hidden' },
+  track: { height: 4, borderRadius: 2, backgroundColor: 'rgba(255,255,255,0.22)', overflow: 'hidden' },
+  trackFill: { height: 4, borderRadius: 2, backgroundColor: '#FFFFFF' },
+  time: { color: 'rgba(255,255,255,0.7)', fontSize: 10.5, fontWeight: '600' },
+  bigPlay: { width: 52, height: 52, borderRadius: 26, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center' },
   np: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 6, paddingRight: 14, borderRadius: 24, alignSelf: 'flex-start', maxWidth: '100%' },
   joined: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', paddingVertical: 4, paddingLeft: 4, paddingRight: 12, borderRadius: 16, backgroundColor: 'rgba(255,255,255,0.18)' },
   input: { flex: 1, height: 46, borderRadius: 23, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, gap: 10 },
