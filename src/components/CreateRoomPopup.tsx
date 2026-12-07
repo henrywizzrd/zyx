@@ -17,7 +17,7 @@ import { canCopy, copyText, FloatPopup, PopButton, PopCard, PopInput, PopupHeade
 import { squareRadius } from './Glass';
 
 // Liked Songs first, then the playlists made on this phone
-function myPlaylists(): RoomPlaylist[] {
+export function myPlaylists(): RoomPlaylist[] {
   const out: RoomPlaylist[] = [];
   try {
     const liked = getLikedTracks();

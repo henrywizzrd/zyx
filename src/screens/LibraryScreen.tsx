@@ -44,7 +44,7 @@ import { openMyQr } from '../components/QrSheet';
 import { getMyFollowingCount, useShowListening } from '../data/presence';
 import { getMyFollowers } from '../data/community';
 import { userLink } from '../data/shareLink';
-import { getHoursThisMonth, kvGet, kvSet, useDbVersion } from '../data/db';
+import { getHoursThisMonth, useDbVersion } from '../data/db';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { Share } from 'react-native';
 import { isLightBg } from '../theme/accents';
@@ -184,13 +184,6 @@ export function LibraryScreen() {
   const [query, setQuery] = useState('');
 
   const layout = theme.library.layout;
-  // Direction A (07/12): the big-cover grid becomes the Library's look; switch everyone once, after that the layout
-  // button keeps whatever they pick
-  useEffect(() => {
-    if (kvGet<boolean>('lib:dirA')) return;
-    kvSet('lib:dirA', true);
-    if (layout === 'list' || layout === 'columns') setLibraryLayout('covers2');
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const innerW = (landscape ? width * 0.6 : width) - H_PAD * 2; // ngang: danh sách nằm ở cột phải 
   const { text, textSecondary, accent, accentText, surface } = theme.colors;
 
@@ -358,8 +351,8 @@ export function LibraryScreen() {
   // ----- Các kiểu hiển thị -----
   const reducedMotion = useReducedMotion();
   // the New playlist tile ends the cover grids (direction A); list layouts keep the button under the list
-  const coverGrid = !pop && (layout === 'covers2' || layout === 'covers3');
-  const withNewTile = coverGrid && !query.trim() && !onlyDl;
+  // every Default layout ends with the New playlist cell (07/12: the full-width button under the list didn't fit A)
+  const withNewTile = !pop && !query.trim() && !onlyDl;
   const flatFill = isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
   const shortSubOf = (i: Item) =>
     i.kind === 'liked' || i.kind === 'local' ? t('col.songs', { n: Number(i.subtitle) || 0 }) : i.kind === 'artist' ? t('kind.artist') : subtitleOf(i);
@@ -378,10 +371,23 @@ export function LibraryScreen() {
     let grid: { columns: number; cellWidth: number; gapX: number; gapY: number };
     let renderItem: (it: Item) => React.ReactNode;
 
+    const dashed = { borderWidth: 1.5, borderStyle: 'dashed' as const, borderColor: theme.colors.textSecondary + '66', alignItems: 'center' as const, justifyContent: 'center' as const };
     if (layout === 'list') {
       grid = { columns: 1, cellWidth: innerW, gapX: 0, gapY: 4 };
       renderItem = (it) =>
-        tap(
+        it.id === NEW_ID ? (
+          <Tap kind="row" radius={12} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
+            <View style={styles.listRow}>
+              <View style={[{ width: 56, height: 56, borderRadius: 10 }, dashed]}>
+                <Ionicons name="add" size={24} color={text} />
+              </View>
+              <View style={{ flex: 1 }}>
+                <Text numberOfLines={1} style={{ color: text, fontSize: 16, fontWeight: '600' }}>{t('lib.newPlaylist')}</Text>
+                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 13, marginTop: 2 }}>{t('lib.newPlaylistSub')}</Text>
+              </View>
+            </View>
+          </Tap>
+        ) : tap(
           it,
           <View style={[styles.listRow, popRow()]}>
             <CoverBox item={it} size={pop ? 50 : 56} radius={pop ? 9 : 4} />
@@ -396,11 +402,21 @@ export function LibraryScreen() {
       const cols = Math.max(2, Math.floor(innerW / 220));
       const w = (innerW - 8 * (cols - 1)) / cols;
       grid = { columns: cols, cellWidth: w, gapX: 8, gapY: 8 };
+      // Default: flat cells, no glass or shadow (direction A); Pop keeps its glass chips
       renderItem = (it) =>
-        tap(
+        it.id === NEW_ID ? (
+          <Tap kind="card" radius={14} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
+            <View style={[styles.chipRow, { backgroundColor: flatFill }]}>
+              <View style={[{ width: 48, height: 48, borderRadius: 9 }, dashed]}>
+                <Ionicons name="add" size={22} color={text} />
+              </View>
+              <Text numberOfLines={2} style={{ color: text, flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '700' }}>{t('lib.newPlaylist')}</Text>
+            </View>
+          </Tap>
+        ) : tap(
           it,
-          <View style={[styles.chipRow, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-            <GlassFill radius={14} solid={0.5} slab />
+          <View style={[styles.chipRow, pop ? glassShadow(0.6, theme.colors.glassTint !== 'dark') : { backgroundColor: flatFill }]}>
+            {pop && <GlassFill radius={14} solid={0.5} slab />}
             <CoverBox item={it} size={48} radius={9} />
             <Text numberOfLines={2} style={{ color: text, flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '600' }}>
               {titleOf(it)}

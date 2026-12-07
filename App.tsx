@@ -50,7 +50,7 @@ import { PlayerTransition } from './src/components/PlayerTransition';
 import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
 import { emitHomeReselect, onTabRequest } from './src/nav/homeEvents';
-import { CreateRoomPopup } from './src/components/CreateRoomPopup';
+import { CreateRoomScreen } from './src/screens/CreateRoomScreen';
 import { getActiveRoom } from './src/data/rooms';
 import { CollectionScreen } from './src/screens/CollectionScreen';
 import { ArtistScreen } from './src/screens/ArtistScreen';
@@ -96,6 +96,7 @@ const NowPlayingMemo = React.memo(NowPlayingScreen);
 const SearchTab = React.memo(SearchScreen);
 const LibraryTab = React.memo(LibraryScreen);
 const SettingsTab = React.memo(SettingsScreen);
+const LiveTab = React.memo(CreateRoomScreen); // 07/12: Live is a tab of its own (start a room), not a popup
 
 // Xoay theo điện thoại: dọc, ngang trái, ngang phải (không lộn ngược)
 ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.DEFAULT).catch(() => {});
@@ -126,8 +127,8 @@ function pageKey(pg: Page, i: number) {
 //  - nhảy xa (Home → Settings): đi thẳng, chỉ thấy 2 tab, các tab ở giữa vẫn đóng băng
 //  - bấm liên tục: mỗi tab có độ mờ / vị trí riêng, mỗi lần bấm là chạy tiếp từ đúng chỗ đang dở (không giật, không chạy lại từ đầu)
 // Tất cả chạy trên UI thread. Tab ẩn hẳn (mờ xong) thì đóng băng lại như trước.
-type PageTab = Exclude<TabId, 'player' | 'live'>;
-const TAB_ORDER: PageTab[] = ['home', 'search', 'library', 'settings'];
+type PageTab = Exclude<TabId, 'player'>;
+const TAB_ORDER: PageTab[] = ['home', 'search', 'library', 'live', 'settings'];
 // Feel pass 05/12: tabs are peers, so no slide any more (TAB_SHIFT 0), only a short cross-fade
 const TAB_SHIFT = 0;
 const TAB_IN = { duration: 180, easing: REasing.out(REasing.cubic) };
@@ -165,6 +166,7 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
     search: { o: useSharedValue(shown === 'search' ? 1 : 0), x: useSharedValue(0) },
     library: { o: useSharedValue(shown === 'library' ? 1 : 0), x: useSharedValue(0) },
     settings: { o: useSharedValue(shown === 'settings' ? 1 : 0), x: useSharedValue(0) },
+    live: { o: useSharedValue(shown === 'live' ? 1 : 0), x: useSharedValue(0) },
   };
   // Các tab đang hiện trên màn hình (tab đích + các tab đang mờ dần)
   const [visible, setVisible] = useState<Set<PageTab>>(() => new Set([shown]));
@@ -316,14 +318,15 @@ function Root() {
       tabFade.value = 1;
     }
   }, [depth, tabFade]);
-  const [liveOpen, setLiveOpen] = useState(false); // dock + (Live): the "start a live room" popup
   const go = (t: TabId) => {
     if (t === 'live') {
       // already in a live room (one per person): the dock's red button goes back to it; otherwise start one
+      // already in a live room (one per person): the dock's live button goes back to it; otherwise the Live tab
       const room = getActiveRoom();
-      if (room) nav.push({ type: 'room', id: room.id });
-      else setLiveOpen(true);
-      return;
+      if (room) {
+        nav.push({ type: 'room', id: room.id });
+        return;
+      }
     }
     // Home pressed while Home is already showing (no page open on top): Home scrolls itself to the top
     if (t === 'home' && tab === 'home' && depth === 0) emitHomeReselect();
@@ -433,7 +436,7 @@ function Root() {
     };
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const tabEl = (id: PageTab) =>
-    !visited.has(id) ? null : id === 'home' ? <HomeTab /> : id === 'search' ? <SearchTab /> : id === 'library' ? <LibraryTab /> : <SettingsTab />;
+    !visited.has(id) ? null : id === 'home' ? <HomeTab /> : id === 'search' ? <SearchTab /> : id === 'library' ? <LibraryTab /> : id === 'live' ? <LiveTab /> : <SettingsTab />;
 
   return (
     // Bảng thao tác (nút ... của bài hát / album) nằm trên cùng, kể cả trên Player
@@ -453,7 +456,6 @@ function Root() {
       <AudioModeHost />
       <QrSheetHost />
       <QrScannerHost />
-      {liveOpen && <CreateRoomPopup onClose={() => setLiveOpen(false)} />}
       <PresenceReporter />
       <View style={{ flex: 1 }}>
         <ContentArea>

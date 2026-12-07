@@ -18,6 +18,7 @@ import { useActionSheet } from './ActionSheet';
 import { Avatar, PopButton, PopCard, PopInput } from './PopKit';
 import { CreateRoomPopup } from './CreateRoomPopup';
 import { Tap } from './Tap';
+import { requestTab } from '../nav/homeEvents';
 import { SmartImage } from './Cover';
 
 export const LIVE_RED = '#E5484D'; // Live's own colour (Tyson 07/12: red by default, not the button colour)
@@ -175,7 +176,7 @@ export function RoomsPanel() {
         {section(t('room.friends'), t('room.liveNow'))}
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingRight: 8 }} style={{ marginHorizontal: -4, paddingHorizontal: 4 }}>
           {!active && (
-            <Tap kind="button" radius={18} onPress={() => setCreating(true)} accessibilityLabel={t('room.createBtn')} style={[styles.face, { backgroundColor: 'rgba(127,127,127,0.2)', alignItems: 'center', justifyContent: 'center' }]}>
+            <Tap kind="button" radius={18} onPress={() => requestTab('live')} accessibilityLabel={t('room.createBtn')} style={[styles.face, { backgroundColor: 'rgba(127,127,127,0.2)', alignItems: 'center', justifyContent: 'center' }]}>
               <Ionicons name="add" size={28} color={text} />
             </Tap>
           )}

@@ -72,7 +72,7 @@ export interface Theme {
     merged: boolean;
     style: { background: string; rectRadius: number };
   };
-  library: { layout: LibraryLayout; order: string[] };
+  library: { layout: LibraryLayout; order: string[]; dirA: boolean /* moved to the big-cover grid once (07/12) */ };
   player: { lyricLook: LyricLook; look?: PlayerLook };
   home: { sections: HomeSection[]; hidden: HomeSection[]; trendingRange: TrendingRange; trendingRegion: TrendingRegion };
 }

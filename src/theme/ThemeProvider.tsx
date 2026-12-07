@@ -73,6 +73,12 @@ const LIBRARY_LAYOUTS: LibraryLayout[] = ['list', 'columns', 'covers2', 'covers3
 function migrate(saved: unknown): unknown {
   // Bản lưu từ trước khi có tuỳ chọn "Theo hệ thống": giữ nguyên bộ màu người dùng đã chọn
   if (isPlainObject(saved) && !('followSystem' in saved)) saved = { ...saved, followSystem: false };
+  // Library direction A (07/12): a save from before it that used the list or the old two-column cards moves to the
+  // big-cover grid, once (dirA marks it done; the layout button keeps any later choice)
+  if (isPlainObject(saved) && isPlainObject(saved.library) && !('dirA' in saved.library)) {
+    const lay = saved.library.layout;
+    saved = { ...saved, library: { ...saved.library, dirA: true, layout: lay === 'list' || lay === 'columns' ? 'covers2' : lay } };
+  }
   // Saves from before the button colour (07/12): a coloured theme (Ocean, Sakura...) keeps its own accent; Dark / Light
   // were green anyway
   if (isPlainObject(saved) && !('accent' in saved)) {
