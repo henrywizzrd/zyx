@@ -29,6 +29,7 @@ type LayerCtx = {
   setSlot: (i: number, s: LayerSlot | null) => void;
   pos: SharedValue<number[]>; // x, y, w, h per slot, in screen coordinates
   dirty: SharedValue<number>;
+  wake: SharedValue<number>; // +1 each time the tab / page comes back on screen
 };
 const Ctx = createContext<LayerCtx | null>(null);
 export const useGlassLayer = () => useContext(Ctx);
@@ -41,6 +42,8 @@ export function GlassLayer({ children }: { children: React.ReactNode }) {
   const slots = useSharedValue<(LayerSlot | null)[]>(new Array(LAYER_SLOTS).fill(null));
   const dirty = useSharedValue(0);
   const version = useSharedValue(0);
+  const wake = useSharedValue(0);
+  const shown = useSharedValue(0);
   const origin = useSharedValue([0, 0]); // where the layer itself is on screen (a tab or page can be moved)
   const free = useRef<number[]>(Array.from({ length: LAYER_SLOTS }, (_, i) => LAYER_SLOTS - 1 - i));
 
@@ -73,6 +76,7 @@ export function GlassLayer({ children }: { children: React.ReactNode }) {
       },
       pos,
       dirty,
+      wake,
     }),
     [] // eslint-disable-line react-hooks/exhaustive-deps
   );
@@ -81,7 +85,18 @@ export function GlassLayer({ children }: { children: React.ReactNode }) {
   useFrameCallback(() => {
     'worklet';
     const m = measure(ref);
-    if (!m) return; // hidden tab
+    if (!m || m.width === 0) {
+      shown.value = 0; // hidden tab
+      return;
+    }
+    // 07/12 fix (glitch when switching Home ⇄ Library with refraction on): coming back from a hidden tab, every glass
+    // in it was asleep (it had backed off to one look every 30 frames) and the canvas showed its old picture until they
+    // woke up. Now the layer wakes them all on the first visible frame and redraws at once.
+    if (!shown.value) {
+      shown.value = 1;
+      wake.value = wake.value + 1;
+      dirty.value = 1;
+    }
     const o = origin.value;
     if (Math.abs(m.pageX - o[0]) > 0.25 || Math.abs(m.pageY - o[1]) > 0.25) {
       origin.value = [m.pageX, m.pageY];

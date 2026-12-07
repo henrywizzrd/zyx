@@ -114,8 +114,17 @@ export function Lens({ image, scale, radius, look, floating = false }: { image: 
     'worklet';
     return y + h > -40 && y < SH + 40 && x + w > -40 && x < SW + 40;
   };
+  const lwake = layerCtx?.wake; // floating glass inside a tab wakes with it too
+  const seenWake = useSharedValue(-1);
   useFrameCallback(() => {
     'worklet';
+    // the page this glass is on just came back on screen: look right now instead of waiting for the back-off
+    if (lwake && lwake.value !== seenWake.value) {
+      seenWake.value = lwake.value;
+      miss.value = 0;
+      idle.value = 0;
+      still.value = 3;
+    }
     const b = box.value;
     if (scroll) {
       const s = scroll.value;
