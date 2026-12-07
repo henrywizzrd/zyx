@@ -47,15 +47,16 @@ function notchPath(w: number, h: number) {
   ].join(' ');
 }
 
-// Repost: two arrows chasing round a square with all four corners rounded (Tyson 07/12, instead of Ionicons "repeat").
-// Top arrow: up the left side, across the top, down the right side to an arrowhead; the bottom one mirrors it.
-const REPOST_D =
-  'M4 11V8.5A3.5 3.5 0 0 1 7.5 5H16.5A3.5 3.5 0 0 1 20 8.5V11M17.5 8.5L20 11L22.5 8.5' +
-  'M20 13V15.5A3.5 3.5 0 0 1 16.5 19H7.5A3.5 3.5 0 0 1 4 15.5V13M1.5 15.5L4 13L6.5 15.5';
+// Repost (Tyson's reference 07/12): two thick arrows going round a square — the top one comes up the left side,
+// turns a rounded corner and runs right to a solid arrowhead; the bottom one comes down the right side, turns a
+// rounded corner and runs left to a solid arrowhead. Only those two corners are rounded.
+const REPOST_LINES = 'M5 13.5V9.5A3 3 0 0 1 8 6.5H16.5M19 10.5V14.5A3 3 0 0 1 16 17.5H7.5';
+const REPOST_HEADS = 'M16 3L20.5 6.5L16 10ZM8 14L3.5 17.5L8 21Z';
 function RepostIcon({ size, color }: { size: number; color: string }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24">
-      <Path d={REPOST_D} stroke={color} strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <Path d={REPOST_LINES} stroke={color} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <Path d={REPOST_HEADS} fill={color} stroke={color} strokeWidth={1} strokeLinejoin="round" />
     </Svg>
   );
 }

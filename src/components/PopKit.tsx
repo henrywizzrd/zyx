@@ -215,9 +215,10 @@ export function Avatar({ name, uri, size = 34, host, color, style }: { name: str
           overflow: 'hidden',
           alignItems: 'center',
           justifyContent: 'center',
-          backgroundColor: color ?? colorFor(name),
-          borderWidth: pop ? 2 : 1,
-          borderColor: pop ? popMode.ink : 'rgba(255,255,255,0.45)',
+          // with a photo: no colour behind it and no rim (07/12: the name colour + white rim showed as a ring round the photo)
+          backgroundColor: uri && !pop ? 'transparent' : color ?? colorFor(name),
+          borderWidth: pop ? 2 : 0,
+          borderColor: pop ? popMode.ink : 'transparent',
         }}
       >
         {uri ? <Image source={{ uri }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#111111', fontWeight: '900', fontSize: size * 0.42 }}>{name.slice(0, 1).toUpperCase()}</Text>}
