@@ -4,6 +4,7 @@
 //   - who can join (everyone / code only), the 4-digit room code with copy, the playlists to play as a 2-column grid
 //   - Go live (red) → the room page
 // While you are already in a live room (one per person) the page offers to go back to it instead.
+import { GlassFill } from '../components/Glass';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -23,7 +24,6 @@ import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { SmartImage } from '../components/Cover';
 import { Avatar, canCopy, copyText } from '../components/PopKit';
 import { Tap } from '../components/Tap';
-import { isLightBg } from '../theme/accents';
 
 const PAD = 16;
 
@@ -37,7 +37,6 @@ export function CreateRoomScreen() {
   const reduced = useReducedMotion();
   const active = useActiveRoom();
   const { text, textSecondary } = theme.colors;
-  const fill = isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
   const list = useMemo(myPlaylists, []);
   const [name, setName] = useState(() => t('room.defaultName', { name: profile.name }));
   const [privacy, setPrivacy] = useState<RoomPrivacy>('public');
@@ -154,7 +153,8 @@ export function CreateRoomScreen() {
           {list.map((p) => {
             const on = picked.includes(p.id);
             return (
-              <Tap key={p.id} kind="row" radius={16} onPress={() => toggle(p.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={p.title} style={[styles.plRow, { backgroundColor: fill }, on && { borderColor: LIVE_RED }]}>
+              <Tap key={p.id} kind="row" radius={16} onPress={() => toggle(p.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={p.title} style={[styles.plRow, on && { borderColor: LIVE_RED }]}>
+                <GlassFill radius={16} solid={0.45} slab />
                 <View style={styles.plThumb}>
                   {p.id === 'liked' ? (
                     <View style={[StyleSheet.absoluteFill, { backgroundColor: '#5B3FD0', alignItems: 'center', justifyContent: 'center' }]}>

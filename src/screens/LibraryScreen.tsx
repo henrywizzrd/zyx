@@ -47,7 +47,6 @@ import { userLink } from '../data/shareLink';
 import { getHoursThisMonth, useDbVersion } from '../data/db';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { Share } from 'react-native';
-import { isLightBg } from '../theme/accents';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { CLUSTER_H, CLUSTER_W, TopCluster } from '../components/TopCluster';
 import type { ProfileTab } from '../components/ProfileFeed';
@@ -353,7 +352,6 @@ export function LibraryScreen() {
   // the New playlist tile ends the cover grids (direction A); list layouts keep the button under the list
   // every Default layout ends with the New playlist cell (07/12: the full-width button under the list didn't fit A)
   const withNewTile = !pop && !query.trim() && !onlyDl;
-  const flatFill = isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
   const shortSubOf = (i: Item) =>
     i.kind === 'liked' || i.kind === 'local' ? t('col.songs', { n: Number(i.subtitle) || 0 }) : i.kind === 'artist' ? t('kind.artist') : subtitleOf(i);
   const renderItems = () => {
@@ -402,11 +400,12 @@ export function LibraryScreen() {
       const cols = Math.max(2, Math.floor(innerW / 220));
       const w = (innerW - 8 * (cols - 1)) / cols;
       grid = { columns: cols, cellWidth: w, gapX: 8, gapY: 8 };
-      // Default: flat cells, no glass or shadow (direction A); Pop keeps its glass chips
+      // Glass cells on the Default style too (07/12: the flat cells looked unfinished over a photo background)
       renderItem = (it) =>
         it.id === NEW_ID ? (
           <Tap kind="card" radius={14} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
-            <View style={[styles.chipRow, { backgroundColor: flatFill }]}>
+            <View style={[styles.chipRow, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+              <GlassFill radius={14} solid={0.5} slab />
               <View style={[{ width: 48, height: 48, borderRadius: 9 }, dashed]}>
                 <Ionicons name="add" size={22} color={text} />
               </View>
@@ -415,8 +414,8 @@ export function LibraryScreen() {
           </Tap>
         ) : tap(
           it,
-          <View style={[styles.chipRow, pop ? glassShadow(0.6, theme.colors.glassTint !== 'dark') : { backgroundColor: flatFill }]}>
-            {pop && <GlassFill radius={14} solid={0.5} slab />}
+          <View style={[styles.chipRow, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+            <GlassFill radius={14} solid={0.5} slab />
             <CoverBox item={it} size={48} radius={9} />
             <Text numberOfLines={2} style={{ color: text, flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '600' }}>
               {titleOf(it)}
@@ -554,8 +553,9 @@ export function LibraryScreen() {
               </>
             ) : (
               <>
-                {/* direction A (07/12): a flat search field, then two plain icon buttons — no boxes */}
-                <View style={[styles.flatField, { backgroundColor: flatFill }]}>
+                {/* glass search field + two round glass buttons (07/12: flat ones disappeared over photo backgrounds) */}
+                <View style={[styles.flatField, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+                  <GlassFill radius={21} solid={0.4} />
                   <Ionicons name="search" size={17} color={textSecondary} />
                   <TextInput
                     value={query}
@@ -573,9 +573,11 @@ export function LibraryScreen() {
                   )}
                 </View>
                 <Tap kind="button" radius={22} onPress={() => setOnlyDownloaded(!onlyDl)} accessibilityLabel={t('lib.onlyDownloaded')} accessibilityState={{ selected: onlyDl }} style={styles.iconBtn}>
+                  <GlassFill radius={22} solid={0.4} />
                   <Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={25} color={onlyDl ? theme.colors.accentText : text} />
                 </Tap>
                 <Tap kind="button" radius={22} onPress={cycleLayout} accessibilityLabel="layout" style={styles.iconBtn}>
+                  <GlassFill radius={22} solid={0.4} />
                   <Ionicons name={LAYOUT_ICON[layout]} size={22} color={text} />
                 </Tap>
               </>
@@ -846,7 +848,7 @@ export function LibraryScreen() {
 
 const styles = StyleSheet.create({
   flatField: { flex: 1, height: 42, borderRadius: 21, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 },
-  iconBtn: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  iconBtn: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   newTile: { borderRadius: 16, borderCurve: 'continuous', borderWidth: 1.5, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center' },
   gridTitle: { fontSize: 14, fontWeight: '700', marginTop: 8 },
   gridSub: { fontSize: 12, fontWeight: '600', marginTop: 2 },

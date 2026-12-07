@@ -311,28 +311,48 @@ export async function getSuggestions(input: string): Promise<Suggestions> {
 
 // ---------- Danh sách "Up next" / radio của YouTube Music ----------
 // Dùng để tự phát tiếp các bài liên quan khi hết hàng đợi. Bài đầu tiên thường chính là bài đang phát.
+// Words in a title that say a user-uploaded video is still a song (cover, live, remix, lyric video, karaoke…)
+const MUSIC_WORDS = /\b(official|mv|m\/v|audio|lyrics?|lyric video|cover|remix|live|acoustic|karaoke|instrumental|ft\.?|feat\.?|prod\.?|sped up|slowed|nightcore|beat|ost|music video|vietsub|lofi|lo-fi)\b/i;
+
 export async function getUpNext(videoId: string): Promise<Song[]> {
   const yt = await getBrowseSession();
   const panel = await yt.music.getUpNext(videoId, true);
   const out: Song[] = [];
+  const dropped: string[] = [];
   for (const raw of (panel?.contents ?? []) as any[]) {
     const v = raw?.type === 'PlaylistPanelVideoWrapper' ? raw.primary : raw;
     if (!v || v.type !== 'PlaylistPanelVideo' || !v.video_id) continue;
-    // Music only (report 07/12: after a song, Autoplay went on to a podcast / a film review). A song on YouTube Music
-    // has artists or an album; a talk video has only a channel name. Anything over 15 minutes without an album
-    // (podcast episodes, long reviews, hour-long compilations) is skipped too
+    // Music only (reports 07/12: after a song, Autoplay went on to a podcast, a film review, a vlog).
+    // youtubei.js counts any channel in the byline as an "artist", so a talk video also has artists: the reliable signal
+    // is YouTube Music's own type of the item: ATV = song, OMV = official video, OFFICIAL_SOURCE_MUSIC = label upload,
+    // UGC = anyone's upload (covers, but also vlogs and reviews), PODCAST_EPISODE = podcast.
     const secs = v.duration?.seconds ?? 0;
-    const music = !!v.artists?.length || !!v.album;
-    if ((!music && secs > 8 * 60) || (!v.album && secs > 15 * 60)) continue;
+    const title: string = v.title?.toString?.() ?? '';
+    const type: string | undefined = v.endpoint?.payload?.watchEndpointMusicSupportedConfigs?.watchEndpointMusicConfig?.musicVideoType;
+    let keep: boolean;
+    if (type === 'MUSIC_VIDEO_TYPE_PODCAST_EPISODE') keep = false;
+    else if (type === 'MUSIC_VIDEO_TYPE_UGC') keep = !!v.album || (MUSIC_WORDS.test(title) && secs >= 60 && secs <= 10 * 60);
+    else if (type) keep = !!v.album || secs <= 15 * 60; // a song / official video; very long ones are compilations
+    else keep = (!!v.album || secs <= 8 * 60) && secs <= 15 * 60; // type missing: the old rule
+    if (!keep) {
+      dropped.push(`${title.slice(0, 24)} [${(type ?? '?').replace('MUSIC_VIDEO_TYPE_', '')} ${Math.round(secs / 60)}m]`);
+      continue;
+    }
     const thumbs = v.thumbnail ?? [];
     out.push({
       id: v.video_id,
-      title: v.title?.toString?.() ?? '—',
+      title: title || '—',
       artist: v.artists?.map((a: { name: string }) => a.name).join(', ') || v.author || '',
       album: v.album?.name,
       duration: v.duration?.seconds,
       thumb: thumbs[thumbs.length - 1]?.url,
     });
+  }
+  // so the log shows what was skipped and why (and whether the type is there at all)
+  if (dropped.length) {
+    try {
+      (require('../data/applog') as typeof import('../data/applog')).log('music', `radio: skipped ${dropped.length} non-music: ${dropped.slice(0, 5).join(' · ')}`);
+    } catch {}
   }
   return out;
 }

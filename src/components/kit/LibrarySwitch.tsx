@@ -45,16 +45,18 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
       }}
       style={[
         styles.track,
-        { backgroundColor: alpha(text, light ? 0.05 : 0.07), borderColor: 'transparent' },
+        { borderColor: 'transparent' },
         pop && { borderWidth: popMode.line, borderColor: popMode.ink },
       ]}
     >
+      {/* glass track on every style (07/12: the flat track vanished over photo backgrounds) */}
+      {!pop && <GlassFill radius={TRACK_H / 2} solid={0.4} />}
       {segW > 0 && (
         <Animated.View
           pointerEvents="none"
           style={[
             styles.thumb,
-            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : light ? '#FFFFFF' : alpha(text, 0.14), borderColor: pop ? popMode.ink : 'transparent' },
+            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : light ? '#FFFFFF' : alpha(text, 0.22), borderColor: pop ? popMode.ink : 'transparent' },
             light && !pop && { boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' },
             pop && { borderWidth: popMode.line },
             thumbStyle,

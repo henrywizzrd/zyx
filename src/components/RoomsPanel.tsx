@@ -1,6 +1,7 @@
 // Home › Live (redesign 07/12, from Tyson's reference): friends who are live now (round-cornered faces with a green dot,
 // a + tile to start your own), the live rooms as tall cards (now-playing cover, host + Follow, room name, LIVE · time ·
 // listeners), then the most-listened rooms as small tilted cards. Joining with a 4-digit code stays at the bottom.
+import { GlassFill } from './Glass';
 import React, { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, Image, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -20,7 +21,6 @@ import { CreateRoomPopup } from './CreateRoomPopup';
 import { Tap } from './Tap';
 import { requestTab } from '../nav/homeEvents';
 import { RoomIcon } from './ZyxIcons';
-import { isLightBg } from '../theme/accents';
 import { SmartImage } from './Cover';
 
 export const LIVE_RED = '#E5484D'; // Live's own colour (Tyson 07/12: red by default, not the button colour)
@@ -130,7 +130,6 @@ export function RoomsPanel() {
   const pop = popMode.on;
   const { text, textSecondary } = theme.colors;
   const active = useActiveRoom();
-  const flatFill = isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
   const [code, setCode] = useState('');
   const [err, setErr] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
@@ -317,7 +316,8 @@ export function RoomsPanel() {
             {/* 4 digit boxes over one hidden field (tap anywhere on them to type) */}
             <Tap kind="button" radius={14} onPress={() => codeInput.current?.focus()} accessibilityLabel={t('room.joinPlaceholder')} style={{ flex: 1, flexDirection: 'row', gap: 6 }}>
               {[0, 1, 2, 3].map((k) => (
-                <View key={k} style={[styles.digit, { backgroundColor: flatFill }, code.length === k && { borderWidth: 1.5, borderColor: LIVE_RED }]}>
+                <View key={k} style={[styles.digit, code.length === k && { borderWidth: 1.5, borderColor: LIVE_RED }]}>
+                  <GlassFill radius={14} solid={0.4} />
                   <Text style={{ color: text, fontSize: 20, fontWeight: '700' }}>{code[k] ?? ''}</Text>
                 </View>
               ))}

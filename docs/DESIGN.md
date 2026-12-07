@@ -6,16 +6,16 @@ dark. The Pop style keeps its own look.
 ## Principles
 
 - Content first. Covers, names and numbers carry the screen; frames, borders and shadows do not.
-- Glass only on things that float over content: the dock, the mini player, the filter + avatar capsule, sheets. Never on
-  cards, rows or page backgrounds.
+- Glass (GlassFill) on fields, switches, buttons and cards, so they stay readable over photo / video backgrounds
+  (changed 07/12: the flat fills vanished over a photo background). Pop keeps its own outlined look.
 - One thing per screen gets the attention (Library: the profile card). Everything under it is quiet.
 
 ## Surfaces
 
 | Use | Light | Dark |
 | --- | --- | --- |
-| Flat field / switch track / small button fill | `rgba(0,0,0,0.05)` | `rgba(255,255,255,0.07)` |
-| Chosen side of a switch | `#FFFFFF` + `0 1px 3px rgba(0,0,0,0.10)` | text colour at 14% |
+| Field / switch track / small button / card | `GlassFill` (solid 0.4–0.5) | `GlassFill` (solid 0.4–0.5) |
+| Chosen side of a switch | `#FFFFFF` + `0 1px 3px rgba(0,0,0,0.10)` | text colour at 22% |
 | Sheet backdrop | black 16% | black 40% |
 
 No drop shadows on in-flow content. Cover art has no frame.
