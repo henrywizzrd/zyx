@@ -2,8 +2,8 @@
 // (avatar, name, the song), the "n liked" pill at the bottom right; at the bottom left a notch is cut out of the
 // image (page colour, with rounded inner corners drawn in SVG) holding like / comment / repost / share. Under the
 // image: the text, then the comments (InlineComments). A post without a cover is a glass card with the same parts.
-import React, { useRef } from 'react';
-import { Image, PixelRatio, Share, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import { Image, PixelRatio, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
@@ -12,7 +12,8 @@ import { useTheme } from '../../theme/ThemeProvider';
 import { popMode } from '../../theme/pop';
 import { useNav } from '../../nav/Nav';
 import { currentAccount } from '../../data/auth';
-import { emitPostPatch, NeedAccount, setLike, setRepost } from '../../data/community';
+import { emitPostPatch, NeedAccount, setLike, setRepost, sharedPlaylistCover } from '../../data/community';
+import { getPlaylist } from '../../data/db';
 import { Post, timeAgo } from '../../data/social';
 import { useActionSheet } from '../ActionSheet';
 import { SmartImage } from '../Cover';
@@ -39,7 +40,7 @@ export function LoopPost({ post }: { post: Post }) {
   const { text, textSecondary, bg } = theme.colors;
   const pop = popMode.on;
   const a = post.attach;
-  const cover = a?.thumb && /^https?:/i.test(a.thumb) ? a.thumb : undefined;
+  const cover = useAttachCover(a);
   const author = post.author;
   const mine = !author || author.id === currentAccount()?.id;
   const openUser = (id?: string) => id && push({ type: 'user', id });
@@ -105,10 +106,11 @@ export function LoopPost({ post }: { post: Post }) {
       {cover ? (
         <View style={[styles.img, pop && { borderWidth: 2.5, borderColor: ink }]}>
           <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
-            <Tap kind="card" radius={26} onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityLabel={a?.title}>
+            {/* no shrink on press: only this layer would shrink and show the card's edge behind it (Tyson 07/12) */}
+            <Pressable onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
               <SmartImage url={cover} size={Math.round(420 * PixelRatio.get())} style={StyleSheet.absoluteFill} />
               <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.25)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
-            </Tap>
+            </Pressable>
             <View style={styles.top}>
               <Tap kind="button" radius={20} onPress={() => openUser(author?.id)} style={[styles.ring, { backgroundColor: theme.colors.accent }]}>
                 <View style={styles.ringIn}>{face(32)}</View>
@@ -163,6 +165,29 @@ export function LoopPost({ post }: { post: Post }) {
       )}
     </View>
   );
+}
+
+// The cover to show for an attachment: a web image as is; a playlist from someone's phone (its cover path only
+// works on that phone) uses the cover of their public copy on the server; my own playlist uses the file on this
+// phone. Animated covers (GIF) play, the image view supports them
+function useAttachCover(a: Post['attach']): string | undefined {
+  const thumb = a?.thumb;
+  const web = !!thumb && /^https?:/i.test(thumb);
+  const mine = !!a && a.source === 'local' && !!getPlaylist(a.id);
+  const [alt, setAlt] = useState<string | null>(null);
+  useEffect(() => {
+    setAlt(null);
+    if (!a || web || mine || a.source !== 'local' || !a.ownerId) return;
+    let live = true;
+    sharedPlaylistCover(a.ownerId, a.id).then((u) => live && setAlt(u)).catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [a?.id, a?.ownerId, web, mine]); // eslint-disable-line react-hooks/exhaustive-deps
+  if (!thumb) return undefined;
+  if (web) return thumb;
+  if (mine) return getPlaylist(a!.id)?.thumb ?? thumb;
+  return alt ?? undefined;
 }
 
 const styles = StyleSheet.create({

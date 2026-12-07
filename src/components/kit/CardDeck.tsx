@@ -49,9 +49,9 @@ type Props = {
 };
 
 const CARD_GAP = 16;
-const STEP = 236 + CARD_GAP; // a straight row (Tyson 07/12: no fan), the cards side by side with a gap
-const CARD_W = 236;
-const ART = 204;
+const CARD_W = 280; // bigger and in the middle of the screen, easier to swipe (Tyson 07/12)
+const ART = 248;
+const STEP = CARD_W + CARD_GAP; // a straight row (Tyson 07/12: no fan), the cards side by side with a gap
 const SPRING = { duration: 320, dampingRatio: 0.85 };
 
 const mod = (a: number, n: number) => ((a % n) + n) % n;
@@ -265,17 +265,17 @@ function DeckCard({ slot, pos, z, item, playing, playingLabel, onPress }: {
 }
 
 const styles = StyleSheet.create({
-  wrap: { flex: 1, alignItems: 'center', paddingTop: 104 },
+  wrap: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 17, fontWeight: '700' },
   meta: { fontSize: 12.5, opacity: 0.6, marginTop: 4 },
-  stage: { width: '100%', height: 380, marginTop: 24 },
+  stage: { width: '100%', height: 440, marginTop: 24 },
   cardPos: { position: 'absolute', left: '50%', top: 0, width: CARD_W, marginLeft: -CARD_W / 2 },
   card: { width: CARD_W, padding: 16, paddingBottom: 18, borderRadius: 36, borderCurve: 'continuous' },
   art: { width: ART, height: ART, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   pill: { position: 'absolute', left: 10, height: 26, paddingHorizontal: 10, borderRadius: 13, justifyContent: 'center' },
   pillText: { fontSize: 11, fontWeight: '800' },
-  cardTitle: { marginTop: 14, fontSize: 17, fontWeight: '700' },
-  cardSub: { fontSize: 13, opacity: 0.6, marginTop: 2 },
+  cardTitle: { marginTop: 14, fontSize: 19, fontWeight: '700' },
+  cardSub: { fontSize: 14, opacity: 0.6, marginTop: 2 },
   dots: { flexDirection: 'row', gap: 6, marginTop: 4 },
   dot: { height: 6, borderRadius: 3 },
   hint: { fontSize: 12, opacity: 0.55, marginTop: 10 },
