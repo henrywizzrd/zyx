@@ -171,7 +171,8 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
               testID="dock-search"
               onPress={() => {
                 onChange('search');
-                requestSearchFocus();
+                // no keyboard on arrival (08/12): Search opens on its discover page; tap the field to type
+                void requestSearchFocus;
               }}
               {...squish(searchPress, 1.12)}
               style={[StyleSheet.absoluteFill, styles.center]}

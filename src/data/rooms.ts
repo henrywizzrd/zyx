@@ -477,7 +477,7 @@ export async function publishNowPlaying(roomId: string, np: { track: Track; posi
 
 // The room's background (07/12): a song / playlist cover (already a web link) or a photo from the phone, which is
 // uploaded to the profiles bucket in the host's own folder first. null = back to the playing song's cover.
-export async function setRoomCover(roomId: string, uri: string | null): Promise<void> {
+export async function setRoomCover(roomId: string, uri: string | null): Promise<string | null> {
   let url = uri ?? '';
   if (url && !url.startsWith('https://')) {
     const acc = currentAccount();
@@ -493,6 +493,7 @@ export async function setRoomCover(roomId: string, uri: string | null): Promise<
   const { error } = await sb().rpc('set_room_cover', { p_room: roomId, p_url: url });
   if (error) throw error;
   log('ui', `phòng nhạc: đổi ảnh nền (${uri ? (uri.startsWith('https://') ? 'bìa' : 'ảnh từ máy') : 'bìa bài đang phát'})`);
+  return url || null;
 }
 
 export async function endLive(roomId: string): Promise<void> {

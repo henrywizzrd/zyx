@@ -156,7 +156,8 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
             {/* the lower part of the photo blurs in gradually. A sibling of FadeBottom, not inside it: two masks
                 nested drew the blur at the top of the screen with a hard edge on iPhone (Tyson 07/12) */}
             {!isPop && (
-              <MaskedView style={styles.heroBlur} maskElement={<LinearGradient colors={['transparent', '#000']} locations={[0, 0.6]} style={{ flex: 1 }} />}>
+              <MaskedView style={styles.heroBlur} maskElement={<LinearGradient colors={['transparent', '#000', '#000', 'transparent']} locations={[0, 0.5, 0.72, 1]} style={{ flex: 1 }} />}>
+                {/* the blur also fades out at the bottom (08/12: it stopped in a hard line where the photo ended) */}
                 <BlurView intensity={30} tint={theme.colors.glassTint === 'dark' ? 'dark' : 'light'} style={{ flex: 1 }} />
               </MaskedView>
             )}

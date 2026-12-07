@@ -19,6 +19,8 @@ import { useActionSheet } from '../components/ActionSheet';
 import { useProfile } from '../data/profile';
 import { createRoom, reserveRoomCode, setRoomCover, useActiveRoom, type RoomPrivacy } from '../data/rooms';
 import { RoomCoverPicker } from '../components/RoomCoverPicker';
+import { kvGet, kvSet } from '../data/db';
+import { deleteAppFile, saveToApp } from '../data/images';
 import { myPlaylists } from '../components/CreateRoomPopup';
 import { LIVE_RED, LiveArt, LiveBadge } from '../components/RoomsPanel';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
@@ -27,6 +29,7 @@ import { Avatar, canCopy, copyText } from '../components/PopKit';
 import { Tap } from '../components/Tap';
 
 const PAD = 16;
+const BG_KEY = 'room.cover';
 
 export function CreateRoomScreen() {
   const { theme } = useTheme();
@@ -46,7 +49,19 @@ export function CreateRoomScreen() {
   const [picked, setPicked] = useState<string[]>(() => (list[0] ? [list[0].id] : []));
   const [busy, setBusy] = useState(false);
   // the room's background (07/12): null = the playing song's cover; else a cover link or a photo on this phone
-  const [bgPick, setBgPick] = useState<string | null>(null);
+  // kept until another one is picked (08/12): a photo is copied into the app's own folder, and once it has been
+  // uploaded for a live, its web link is kept instead so it is not uploaded again
+  const [bgPick, setBgPickState] = useState<string | null>(() => kvGet<string>(BG_KEY) ?? null);
+  const setBgPick = (uri: string | null) => {
+    let keep = uri;
+    try {
+      if (uri && !uri.startsWith('https://')) keep = saveToApp('room', uri);
+    } catch {}
+    const old = kvGet<string>(BG_KEY);
+    if (old && old !== keep) deleteAppFile(old);
+    kvSet(BG_KEY, keep);
+    setBgPickState(keep);
+  };
   const [bgOpen, setBgOpen] = useState(false);
 
   // a fresh code each time there is no room (after a live ends, the next one gets a new code)
@@ -82,7 +97,17 @@ export function CreateRoomScreen() {
       const room = await createRoom({ code, name: name.trim(), privacy, playlists: list.filter((p) => picked.includes(p.id)) });
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
       // the background is set after the room exists (a photo is uploaded first); the room opens without waiting
-      if (bgPick) setRoomCover(room.id, bgPick).catch(() => sheet.toast(t('room.cover.fail')));
+      if (bgPick)
+        setRoomCover(room.id, bgPick)
+          .then((url) => {
+            // remember the uploaded link for the next live (the photo on the phone is no longer needed)
+            if (url && url !== bgPick && kvGet<string>(BG_KEY) === bgPick) {
+              deleteAppFile(bgPick);
+              kvSet(BG_KEY, url);
+              setBgPickState(url);
+            }
+          })
+          .catch(() => sheet.toast(t('room.cover.fail')));
       push({ type: 'room', id: room.id });
     } catch {
       sheet.toast(t('room.createFail'));

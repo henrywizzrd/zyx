@@ -116,7 +116,8 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
 
   const goSearch = () => {
     onChange('search');
-    requestSearchFocus();
+    // no keyboard on arrival (08/12): Search opens on its discover page; tap the field to type
+                void requestSearchFocus;
   };
 
   return (

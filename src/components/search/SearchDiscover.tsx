@@ -181,15 +181,34 @@ function HeroCard({ item, index, x, step, w, h, reduced, onPlay, onLong }: { ite
   const style = useAnimatedStyle(() => {
     if (reduced) return {};
     const d = (x.get() - index * step) / step;
+    // d > 0: the card is leaving to the left — it blurs (see blurStyle) and fades out before it reaches the rail
+    // (08/12: it used to slide under the rail and get cut off). d < 0: cards waiting on the right, smaller and dimmer
+    if (d > 0) {
+      return {
+        transform: [{ scale: interpolate(d, [0, 0.7], [1, 0.94], Extrapolation.CLAMP) }],
+        opacity: interpolate(d, [0, 0.65], [1, 0], Extrapolation.CLAMP),
+      };
+    }
     return {
-      transform: [{ scale: interpolate(Math.abs(d), [0, 1], [1, 0.92], Extrapolation.CLAMP) }],
-      opacity: interpolate(Math.abs(d), [0, 1], [1, 0.7], Extrapolation.CLAMP),
+      transform: [{ scale: interpolate(-d, [0, 1], [1, 0.92], Extrapolation.CLAMP) }],
+      opacity: interpolate(-d, [0, 1], [1, 0.7], Extrapolation.CLAMP),
     };
+  });
+  // a blurred copy of the cover fades in over the sharp one as the card leaves to the left
+  const blurStyle = useAnimatedStyle(() => {
+    if (reduced) return { opacity: 0 };
+    const d = (x.get() - index * step) / step;
+    return { opacity: interpolate(d, [0, 0.4], [0, 1], Extrapolation.CLAMP) };
   });
   return (
     <Animated.View style={[{ width: w, height: h, marginRight: 12 }, style]}>
       <Tap kind="card" radius={28} onPress={onPlay} onLongPress={onLong} accessibilityLabel={item.title} style={[styles.card, { width: w, height: h }]}>
         {item.thumb ? <SmartImage url={item.thumb} size={Math.round(w * 2.5)} style={StyleSheet.absoluteFill} /> : <View style={[StyleSheet.absoluteFill, { backgroundColor: item.track?.color ?? '#2A2D34' }]} />}
+        {!!item.thumb && (
+          <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, blurStyle]}>
+            <Image source={{ uri: item.thumb }} blurRadius={22} style={StyleSheet.absoluteFill} />
+          </Animated.View>
+        )}
         <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.72)']} locations={[0.4, 1]} style={StyleSheet.absoluteFill} />
         <View style={styles.cardText}>
           {!!item.tag && (
