@@ -5,6 +5,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, PixelRatio, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
+import Animated, { Easing, FadeOut, Keyframe, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
+import * as Haptics from 'expo-haptics';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
@@ -74,6 +76,20 @@ function BoldIcon({ d, size, color, filled }: { d: string; size: number; color: 
   );
 }
 
+// Motion for the post actions (Tyson 07/12, frequency: tens a day → short and only on the tap that caused it)
+const EASE = Easing.bezier(0.23, 1, 0.32, 1);
+const EASE_IO = Easing.bezier(0.77, 0, 0.175, 1);
+// the "n liked" number slides up a little when it changes
+const COUNT_IN = new Keyframe({ 0: { opacity: 0, transform: [{ translateY: 8 }] }, 100: { opacity: 1, transform: [{ translateY: 0 }] } }).duration(180);
+const DOUBLE_TAP_MS = 240;
+// the big heart of a double tap: pops in from 70% (never from 0), holds, then fades (exiting)
+const BURST_IN = new Keyframe({
+  0: { opacity: 0, transform: [{ scale: 0.7 }] },
+  40: { opacity: 1, transform: [{ scale: 1.08 }] },
+  70: { opacity: 1, transform: [{ scale: 1 }] },
+  100: { opacity: 0, transform: [{ scale: 1 }] },
+}).duration(700);
+
 export function LoopPost({ post }: { post: Post }) {
   const t = useT();
   const { theme } = useTheme();
@@ -91,10 +107,24 @@ export function LoopPost({ post }: { post: Post }) {
   const mine = !post.author || post.author.id === currentAccount()?.id;
   const openUser = (id?: string) => id && push({ type: 'user', id });
   const [box, setBox] = useState({ w: 0, h: 0 });
+  const reduced = useReducedMotion();
+  // heart: grows to 1.25 then springs back; repost: the arrows turn half a turn; share: the plane nudges up-right
+  const heartS = useSharedValue(1);
+  const spin = useSharedValue(0);
+  const nudge = useSharedValue(0);
+  const heartStyle = useAnimatedStyle(() => ({ transform: [{ scale: heartS.get() }] }));
+  const spinStyle = useAnimatedStyle(() => ({ transform: [{ rotate: `${spin.get() * 180}deg` }] }));
+  const nudgeStyle = useAnimatedStyle(() => ({ transform: [{ translateX: nudge.get() * 4 }, { translateY: nudge.get() * -4 }] }));
+  // double tap on the cover likes it: a big heart appears in the middle and fades
+  const [burst, setBurst] = useState(0);
+  const lastTap = useRef(0);
+  const openTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(() => () => { if (openTimer.current) clearTimeout(openTimer.current); }, []);
 
   const like = () => {
     if (!post.remote) return;
     const liked = !post.liked;
+    if (liked && !reduced) heartS.set(withSequence(withTiming(1.25, { duration: 120, easing: EASE }), withSpring(1, { duration: 300, dampingRatio: 0.5 })));
     emitPostPatch({ id: post.id, liked, likes: Math.max(0, post.likes + (liked ? 1 : -1)) });
     setLike(post.id, liked).catch((e) => {
       emitPostPatch({ id: post.id, liked: post.liked, likes: post.likes });
@@ -104,6 +134,7 @@ export function LoopPost({ post }: { post: Post }) {
   const repost = () => {
     if (!post.remote || mine) return;
     const reposted = !post.reposted;
+    if (!reduced) spin.set(withTiming(reposted ? 1 : 0, { duration: 420, easing: EASE_IO }));
     emitPostPatch({ id: post.id, reposted, reposts: Math.max(0, (post.reposts ?? 0) + (reposted ? 1 : -1)) });
     sheet.toast(t(reposted ? 'community.reposted' : 'community.unreposted'));
     setRepost(post.id, reposted).catch((e) => {
@@ -111,23 +142,52 @@ export function LoopPost({ post }: { post: Post }) {
       sheet.toast(t(e instanceof NeedAccount ? 'community.needAccount' : 'community.failed'));
     });
   };
-  const share = () => Share.share({ message: [post.text, a ? `♪ ${a.title}${a.subtitle ? ' — ' + a.subtitle : ''}` : ''].filter(Boolean).join('\n') }).catch(() => {});
+  const share = () => {
+    if (!reduced) nudge.set(withSequence(withTiming(1, { duration: 120, easing: EASE }), withSpring(0, { duration: 300, dampingRatio: 0.6 })));
+    shareNow();
+  };
+  // one tap opens what the post shares (after a short wait, in case a second tap comes); two taps like it
+  const onCoverTap = () => {
+    const now = Date.now();
+    if (now - lastTap.current < DOUBLE_TAP_MS) {
+      lastTap.current = 0;
+      if (openTimer.current) clearTimeout(openTimer.current);
+      openTimer.current = null;
+      if (!post.liked) like();
+      else if (!reduced) heartS.set(withSequence(withTiming(1.25, { duration: 120, easing: EASE }), withSpring(1, { duration: 300, dampingRatio: 0.5 })));
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+      if (!reduced) setBurst((n) => n + 1);
+      return;
+    }
+    lastTap.current = now;
+    openTimer.current = setTimeout(() => {
+      openTimer.current = null;
+      if (a) openAttach(a);
+    }, DOUBLE_TAP_MS);
+  };
+  const shareNow = () => Share.share({ message: [post.text, a ? `♪ ${a.title}${a.subtitle ? ' — ' + a.subtitle : ''}` : ''].filter(Boolean).join('\n') }).catch(() => {});
 
   const ink = popMode.ink;
   const iconC = pop ? ink : text;
   const actions = (
     <>
       <Tap kind="button" radius={16} haptic="light" onPress={like} hitSlop={6} accessibilityLabel={t('cm.like')}>
-        <BoldIcon d={HEART_D} size={24} color={post.liked ? '#E5484D' : iconC} filled={post.liked} />
+        <Animated.View style={heartStyle}>
+          <BoldIcon d={HEART_D} size={24} color={post.liked ? '#E5484D' : iconC} filled={post.liked} />
+        </Animated.View>
       </Tap>
       <Tap kind="button" radius={16} onPress={() => { comments.current?.showAll(); comments.current?.focus(); }} hitSlop={6} accessibilityLabel={t('community.comments')}>
         <BoldIcon d={BUBBLE_D} size={23} color={iconC} />
       </Tap>
       <Tap kind="button" radius={16} onPress={repost} disabled={mine} hitSlop={6} accessibilityLabel={t('community.reposted')} style={{ opacity: mine ? 0.35 : 1 }}>
-        <RepostIcon size={23} color={post.reposted ? theme.colors.accentText : iconC} />
+        <Animated.View style={spinStyle}>
+          <RepostIcon size={23} color={post.reposted ? theme.colors.accentText : iconC} />
+        </Animated.View>
       </Tap>
       <Tap kind="button" radius={16} onPress={share} hitSlop={6} accessibilityLabel={t('sheet.share')}>
-        <BoldIcon d={PLANE_D} size={23} color={iconC} />
+        <Animated.View style={nudgeStyle}>
+          <BoldIcon d={PLANE_D} size={23} color={iconC} />
+        </Animated.View>
       </Tap>
     </>
   );
@@ -155,7 +215,7 @@ export function LoopPost({ post }: { post: Post }) {
         <View style={[styles.img, { borderWidth: 2.5, borderColor: ink }]}>
           <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
             {/* no shrink on press: only this layer would shrink and show the card's edge behind it (Tyson 07/12) */}
-            <Pressable onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
+            <Pressable onPress={onCoverTap} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
               <SmartImage url={cover} size={Math.round(420 * PixelRatio.get())} style={StyleSheet.absoluteFill} />
               <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.25)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
             </Pressable>
@@ -171,8 +231,13 @@ export function LoopPost({ post }: { post: Post }) {
             {post.likes > 0 && (
               <View style={[styles.liked, onImagePill()]}>
                 <Ionicons name="heart" size={12} color={onImageText()} />
-                <Text style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Text>
+                <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Animated.Text>
               </View>
+            )}
+            {burst > 0 && (
+              <Animated.View key={burst} pointerEvents="none" entering={BURST_IN} exiting={FadeOut.duration(220)} style={styles.burst}>
+                <BoldIcon d={HEART_D} size={96} color="#FFFFFF" filled />
+              </Animated.View>
             )}
             {/* the notch: cut from the image in the page colour */}
             <View style={[styles.cut, { backgroundColor: bg }]}>{actions}</View>
@@ -190,7 +255,7 @@ export function LoopPost({ post }: { post: Post }) {
             <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h)} fill="#000" /></Svg>}>
             <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
               {/* no shrink on press: only this layer would shrink and show the card's edge behind it (Tyson 07/12) */}
-              <Pressable onPress={() => a && openAttach(a)} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
+              <Pressable onPress={onCoverTap} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
                 <SmartImage url={cover} size={Math.round(420 * PixelRatio.get())} style={StyleSheet.absoluteFill} />
                 <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.25)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
               </Pressable>
@@ -206,8 +271,13 @@ export function LoopPost({ post }: { post: Post }) {
               {post.likes > 0 && (
                 <View style={[styles.liked, onImagePill()]}>
                   <Ionicons name="heart" size={12} color={onImageText()} />
-                  <Text style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Text>
+                  <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Animated.Text>
                 </View>
+              )}
+              {burst > 0 && (
+                <Animated.View key={burst} pointerEvents="none" entering={BURST_IN} exiting={FadeOut.duration(220)} style={styles.burst}>
+                  <BoldIcon d={HEART_D} size={96} color="#FFFFFF" filled />
+                </Animated.View>
               )}
             </View>
             </MaskView>
@@ -280,6 +350,7 @@ const styles = StyleSheet.create({
   face: { overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   topName: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
   topSong: { color: '#FFFFFF', fontSize: 11, opacity: 0.9, textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
+  burst: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   liked: { position: 'absolute', right: 12, bottom: 10, height: 32, paddingHorizontal: 12, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
   cut: { position: 'absolute', left: 0, bottom: 0, width: CUT_W, height: CUT_H, borderTopRightRadius: R, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 18 },
   textCard: { padding: 16, borderRadius: 22, borderCurve: 'continuous' },

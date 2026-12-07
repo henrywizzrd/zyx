@@ -7,6 +7,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Image, Linking, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
+import Animated, { Easing, FadeIn, FadeOut, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { Tap } from '../components/Tap';
 import { useTheme } from '../theme/ThemeProvider';
 import { useContentInsets } from '../components/FloatingDock';
@@ -105,6 +106,14 @@ export function SupportScreen() {
       ? { backgroundColor: popMode.fill, borderWidth: popMode.line, borderColor: popMode.ink, boxShadow: `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` }
       : glassShadow(0.8, !dark);
   const left = next ? Math.max(0, next.amountUsd - total) : 0;
+  // the bar runs from 0 to the total once, when the page opens (07/12); later changes move it from where it is
+  const reduced = useReducedMotion();
+  const bar = useSharedValue(0);
+  useEffect(() => {
+    if (!next) return;
+    bar.set(reduced ? pct : withTiming(pct, { duration: 700, easing: Easing.bezier(0.23, 1, 0.32, 1) }));
+  }, [pct, !!next]); // eslint-disable-line react-hooks/exhaustive-deps
+  const barStyle = useAnimatedStyle(() => ({ width: `${bar.get() * 100}%` }));
 
   // 1. Hero: total raised, progress to the next milestone
   const hero = (
@@ -116,7 +125,7 @@ export function SupportScreen() {
         {next ? (
           <>
             <View style={styles.track}>
-              <View style={{ width: `${Math.round(pct * 100)}%`, height: '100%', borderRadius: 5, backgroundColor: '#FFFFFF' }} />
+              <Animated.View style={[{ height: '100%', borderRadius: 5, backgroundColor: '#FFFFFF' }, barStyle]} />
             </View>
             <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 8, gap: 10 }}>
               <Text style={{ color: '#FFFFFF', fontSize: 13.5, fontWeight: '700', flexShrink: 1 }} numberOfLines={1}>{title(next)}</Text>
@@ -203,7 +212,10 @@ export function SupportScreen() {
         {funding ? hero : loading ? <ActivityIndicator color={text} style={{ marginTop: 24 }} /> : failed ? <Group label={t('donate.statement')} color={GROUP_COLORS.mint}>{retryRow}</Group> : null}
 
         {ways}
-        {wayBody}
+        {/* the part under the two tiles cross-fades when the tile changes */}
+        <Animated.View key={way} entering={reduced ? undefined : FadeIn.duration(200)} exiting={reduced ? undefined : FadeOut.duration(120)}>
+          {wayBody}
+        </Animated.View>
 
         {funding && (
           <>

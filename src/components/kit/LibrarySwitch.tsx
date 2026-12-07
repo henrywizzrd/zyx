@@ -8,7 +8,7 @@ import { Image, StyleSheet, Text, View } from 'react-native';
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { Ionicons } from '@expo/vector-icons';
 import { Tap } from '../Tap';
-import { GlassFill } from '../Glass';
+import { GlassFill, glassShadow } from '../Glass';
 import { useTheme } from '../../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../../theme/pop';
 import { isLightBg } from '../../theme/accents';
@@ -103,8 +103,9 @@ export function LibraryCornerPill({
   const { theme } = useTheme();
   const { text } = theme.colors;
   return (
-    <View style={styles.pill}>
-      <GlassFill radius={PILL_H / 2} solid={0.4} />
+    <View style={[styles.pill, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+      {/* the same liquid glass as Home's Song / Live / Feed bar (07/12: it was the plain glass) */}
+      <GlassFill radius={PILL_H / 2} solid={0.5} slab dock />
       <Tap kind="button" radius={20} haptic="select" onPress={onFilter} hitSlop={6} accessibilityLabel={filterLabel} style={styles.filterBtn}>
         <Ionicons name="filter" size={22} color={filtered ? theme.colors.accentText : text} />
       </Tap>

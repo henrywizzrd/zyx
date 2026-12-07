@@ -1,5 +1,6 @@
 import React from 'react';
 import { StyleSheet, Switch, Text, View } from 'react-native';
+import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../theme/pop';
@@ -94,14 +95,34 @@ export function Chevron({ value }: { value?: string }) {
   );
 }
 
-// Segmented choice (2–4 short options)
+// Segmented choice (2–4 short options). The chosen fill slides to the tapped option (200 ms, strong ease-out;
+// 07/12, it used to jump). Options have their own widths, so each one's place is measured.
+const SEG_EASE = Easing.bezier(0.23, 1, 0.32, 1);
 export function Seg<T extends string>({ options, value, onSelect, labels }: { options: readonly T[]; value: T; onSelect: (v: T) => void; labels?: Partial<Record<T, string>> }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
+  const reduced = useReducedMotion();
   const { accent, onAccent, text, border } = theme.colors;
   const line = pop ? Math.min(popMode.line, 2.5) : StyleSheet.hairlineWidth;
+  const [spots, setSpots] = React.useState<Record<string, { x: number; w: number }>>({});
+  const x = useSharedValue(-1);
+  const w = useSharedValue(0);
+  const spot = spots[value];
+  React.useEffect(() => {
+    if (!spot) return;
+    if (x.get() < 0 || reduced) {
+      x.set(spot.x); // first layout: no slide
+      w.set(spot.w);
+    } else {
+      x.set(withTiming(spot.x, { duration: 200, easing: SEG_EASE }));
+      w.set(withTiming(spot.w, { duration: 200, easing: SEG_EASE }));
+    }
+  }, [spot?.x, spot?.w]); // eslint-disable-line react-hooks/exhaustive-deps
+  const fill = useAnimatedStyle(() => ({ opacity: x.get() < 0 ? 0 : 1, transform: [{ translateX: Math.max(0, x.get()) }], width: w.get() }));
   return (
     <View style={[styles.seg, { borderWidth: line, borderColor: pop ? border : theme.colors.border, borderRadius: pop ? 11 : 16 }]}>
+      {/* the sliding fill (absolute, no children: animating its width is cheap) */}
+      <Animated.View pointerEvents="none" style={[styles.segFill, { backgroundColor: accent }, fill]} />
       {options.map((o, i) => {
         const on = o === value;
         return (
@@ -112,7 +133,11 @@ export function Seg<T extends string>({ options, value, onSelect, labels }: { op
             key={o}
             onPress={() => onSelect(o)}
             hitSlop={{ top: 8, bottom: 8 }}
-            style={[styles.segItem, on && { backgroundColor: accent }, i > 0 && { borderLeftWidth: line, borderLeftColor: pop ? border : theme.colors.border }]}
+            onLayout={(e: { nativeEvent: { layout: { x: number; width: number } } }) => {
+              const { x: lx, width } = e.nativeEvent.layout;
+              setSpots((p) => (p[o]?.x === lx && p[o]?.w === width ? p : { ...p, [o]: { x: lx, w: width } }));
+            }}
+            style={[styles.segItem, i > 0 && { borderLeftWidth: line, borderLeftColor: pop ? border : theme.colors.border }]}
           >
             <Text style={{ color: on ? onAccent : text, fontWeight: '800', fontSize: 13 }}>{labels?.[o] ?? o}</Text>
           </Tap>
@@ -144,6 +169,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-end', alignItems: 'center', gap: 12, paddingVertical: 13, minHeight: 52 },
   seg: { flexDirection: 'row', overflow: 'hidden' },
   segItem: { paddingHorizontal: 11, paddingVertical: 6 },
+  segFill: { position: 'absolute', top: 0, bottom: 0, left: 0 },
 });
 
 // Back button + big title for pages opened from Settings (Theme Studio, Dock)

@@ -10,7 +10,7 @@ import { ActivityIndicator, ScrollView, StyleSheet, Text, TextInput, View } from
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
-import Animated, { FadeInDown, useReducedMotion } from 'react-native-reanimated';
+import Animated, { Easing, FadeIn, FadeInDown, FadeOut, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -68,8 +68,15 @@ export function CreateRoomScreen() {
     setPicked((p) => (p.includes(id) ? p.filter((x) => x !== id) : [...p, id]));
   };
   const ready = (!!code || codeFailed) && picked.length > 0 && name.trim().length > 0 && !busy;
+  // Go live: a red ring spreads out from the button once (07/12)
+  const wave = useSharedValue(0);
+  const waveStyle = useAnimatedStyle(() => ({ opacity: wave.get() === 0 ? 0 : 0.55 * (1 - wave.get()), transform: [{ scaleX: 1 + wave.get() * 0.12 }, { scaleY: 1 + wave.get() * 0.5 }] }));
   const goLive = async () => {
     if (!ready) return;
+    if (!reduced) {
+      wave.set(0.001);
+      wave.set(withTiming(1, { duration: 520, easing: Easing.bezier(0.23, 1, 0.32, 1) }));
+    }
     setBusy(true);
     try {
       const room = await createRoom({ code, name: name.trim(), privacy, playlists: list.filter((p) => picked.includes(p.id)) });
@@ -118,7 +125,10 @@ export function CreateRoomScreen() {
 
       {/* preview: the card as it will look on Home; the name is edited right on it */}
       <Animated.View entering={reduced ? undefined : FadeInDown.duration(260)} style={styles.preview}>
-        <LiveArt uri={bgPick ?? cover} />
+        {/* a new background fades in over the old one (keyed by the picture) */}
+        <Animated.View key={bgPick ?? cover ?? 'none'} entering={reduced ? undefined : FadeIn.duration(280)} exiting={reduced ? undefined : FadeOut.duration(280)} style={StyleSheet.absoluteFill}>
+          <LiveArt uri={bgPick ?? cover} />
+        </Animated.View>
         <LinearGradient colors={['rgba(0,0,0,0.25)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.75)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
         {/* top right: choose the room's background (song / playlist cover, or a photo) */}
         <Tap kind="button" radius={20} haptic="light" onPress={() => setBgOpen(true)} accessibilityLabel={t('room.cover.title')} style={styles.bgBtn}>
@@ -209,10 +219,13 @@ export function CreateRoomScreen() {
         )}
       </View>
 
-      <Tap kind="button" radius={28} disabled={!ready} onPress={goLive} accessibilityLabel={t('room.goLive')} style={[styles.goLive, { opacity: ready ? 1 : 0.45 }]}>
-        {busy ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name="radio" size={20} color="#FFFFFF" />}
-        <Text style={styles.goLiveText}>{t('room.goLive')}</Text>
-      </Tap>
+      <View>
+        <Animated.View pointerEvents="none" style={[styles.wave, waveStyle]} />
+        <Tap kind="button" radius={28} disabled={!ready} onPress={goLive} accessibilityLabel={t('room.goLive')} style={[styles.goLive, { opacity: ready ? 1 : 0.45 }]}>
+          {busy ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name="radio" size={20} color="#FFFFFF" />}
+          <Text style={styles.goLiveText}>{t('room.goLive')}</Text>
+        </Tap>
+      </View>
       <RoomCoverPicker visible={bgOpen} hasCustom={!!bgPick} onClose={() => setBgOpen(false)} onPick={setBgPick} />
     </ScrollView>
   );
@@ -233,6 +246,7 @@ const styles = StyleSheet.create({
   checkRow: { width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   check: { position: 'absolute', top: 14, right: 14, width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   goLive: { marginTop: 24, height: 56, borderRadius: 28, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
+  wave: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 56, borderRadius: 28, borderWidth: 3, borderColor: LIVE_RED },
   goLiveText: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
   liveDisc: { width: 76, height: 76, borderRadius: 38, alignItems: 'center', justifyContent: 'center' },
 });
