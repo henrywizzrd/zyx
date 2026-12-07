@@ -269,7 +269,8 @@ const styles = StyleSheet.create({
   title: { fontSize: 17, fontWeight: '700' },
   meta: { fontSize: 12.5, opacity: 0.6, marginTop: 4 },
   stage: { width: '100%', height: 440, marginTop: 24 },
-  cardPos: { position: 'absolute', left: '50%', top: 0, width: CARD_W, marginLeft: -CARD_W / 2 },
+  // cards sit at the bottom of the stage, just above the dots (07/12: they floated ~90 pt too high, empty space below)
+  cardPos: { position: 'absolute', left: '50%', bottom: 24, width: CARD_W, marginLeft: -CARD_W / 2 },
   card: { width: CARD_W, padding: 16, paddingBottom: 18, borderRadius: 36, borderCurve: 'continuous' },
   art: { width: ART, height: ART, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   pill: { position: 'absolute', left: 10, height: 26, paddingHorizontal: 10, borderRadius: 13, justifyContent: 'center' },
