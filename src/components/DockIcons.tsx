@@ -4,7 +4,9 @@
 // nên mỗi icon có hệ số thu nhỏ riêng (scale) để đứng cạnh nhau trông đều nhau; icon thu nhỏ vẫn nằm giữa khung.
 import React, { useEffect } from 'react';
 import { Platform, Text, View } from 'react-native';
-import Animated, { cancelAnimation, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
+import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming } from 'react-native-reanimated';
+import { LinearGradient } from 'expo-linear-gradient';
+import { RoomIcon } from './ZyxIcons';
 import { Ionicons } from '@expo/vector-icons';
 import { VectorIcon, type VectorOp } from './VectorIcon';
 import type { TabId } from '../theme/types';
@@ -63,27 +65,42 @@ const ICONS: Record<Id, { scale: number; ops: VectorOp[] }> = {
 const FALLBACK: Record<Id, keyof typeof Ionicons.glyphMap> = { home: 'home', library: 'library', settings: 'options', search: 'search', live: 'add' };
 
 // size: khung chung cho mọi icon; icon "nặng" tự nhỏ lại bên trong khung
-// Live on the dock (07/12): a small "● LIVE" tag instead of a plus. Not live: the dot is dim. While you are in a live
-// room (one per person) the dot turns red and blinks; tapping goes back to that room.
+// Live on the dock (07/12): the broadcast mark + LIVE. While you are in a live room (one per person) the tag turns red
+// and a red gradient runs around its edge; tapping goes back to that room. Reduce Motion: the ring stays still.
 function LiveGlyph({ size, color }: { size: number; color: string }) {
   const active = useActiveRoom();
   const reduced = useReducedMotion();
-  const blink = useSharedValue(1);
+  const spin = useSharedValue(0);
   useEffect(() => {
-    if (active && !reduced) blink.set(withRepeat(withSequence(withTiming(0.25, { duration: 550 }), withTiming(1, { duration: 550 })), -1));
+    if (active && !reduced) spin.set(withRepeat(withTiming(360, { duration: 2200, easing: Easing.linear }), -1));
     else {
-      cancelAnimation(blink);
-      blink.set(1);
+      cancelAnimation(spin);
+      spin.set(0);
     }
   }, [!!active, reduced]); // eslint-disable-line react-hooks/exhaustive-deps
-  const dotStyle = useAnimatedStyle(() => ({ opacity: blink.get() }));
-  const h = Math.round(size * 0.95);
+  const ringStyle = useAnimatedStyle(() => ({ transform: [{ rotate: `${spin.get()}deg` }] }));
+  const h = Math.round(size * 1.05);
+  const w = Math.round(h * 2.55);
+  const ink = active ? '#FFFFFF' : color;
+  const body = (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: Math.round(h * 0.16) }}>
+      <RoomIcon size={Math.round(h * 0.62)} color={ink} />
+      <Text style={{ color: ink, fontSize: Math.round(h * 0.42), fontWeight: '900', letterSpacing: 0.4 }}>LIVE</Text>
+    </View>
+  );
   return (
     <View style={{ width: size, height: size, alignItems: 'center', justifyContent: 'center', overflow: 'visible' }}>
-      <View style={{ position: 'absolute', height: h, paddingHorizontal: Math.round(h * 0.42), borderRadius: h / 2, flexDirection: 'row', alignItems: 'center', gap: Math.round(h * 0.25), backgroundColor: active ? 'rgba(229,72,77,0.18)' : 'rgba(127,127,127,0.22)' }}>
-        <Animated.View style={[{ width: Math.round(h * 0.34), height: Math.round(h * 0.34), borderRadius: 99, backgroundColor: active ? '#FF3B3F' : 'rgba(229,72,77,0.45)' }, dotStyle]} />
-        <Text style={{ color, fontSize: Math.round(h * 0.5), fontWeight: '900', letterSpacing: 0.5 }}>LIVE</Text>
-      </View>
+      {active ? (
+        <View style={{ position: 'absolute', width: w, height: h, borderRadius: h / 2, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
+          {/* a big gradient square turning behind the tag; only its edge shows around the dark red inside */}
+          <Animated.View style={[{ position: 'absolute', width: w * 1.3, height: w * 1.3 }, ringStyle]}>
+            <LinearGradient colors={['#FF3B3F', '#FF9A5C', '#7A0A1E', '#FF3B3F']} locations={[0, 0.35, 0.7, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={{ flex: 1 }} />
+          </Animated.View>
+          <View style={{ position: 'absolute', left: 2, right: 2, top: 2, bottom: 2, borderRadius: h / 2 - 2, backgroundColor: '#3A0B10', alignItems: 'center', justifyContent: 'center' }}>{body}</View>
+        </View>
+      ) : (
+        <View style={{ position: 'absolute', width: w, height: h, borderRadius: h / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(127,127,127,0.18)' }}>{body}</View>
+      )}
     </View>
   );
 }

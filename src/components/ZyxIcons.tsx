@@ -36,8 +36,9 @@ export function RoomIcon({ size = 24, color }: P) {
   const k = line(color);
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24">
-      <Circle cx={12} cy={9.5} r={2.6} fill={color} />
-      <Path d="M7.5 19.5a4.5 4.5 0 0 1 9 0M6 6.2a7.5 7.5 0 0 0 0 8.6M18 6.2a7.5 7.5 0 0 1 0 8.6M3.2 3.6a11.5 11.5 0 0 0 0 13.8M20.8 3.6a11.5 11.5 0 0 1 0 13.8" {...k} />
+      {/* 07/12: Tyson picked the broadcast mark from the Live mockup — a dot inside two open rings */}
+      <Circle cx={12} cy={13} r={1.6} fill={color} />
+      <Path d="M18.36 19.36a9 9 0 1 0-12.72 0M15.54 16.54a5 5 0 1 0-7.08 0" {...k} />
     </Svg>
   );
 }
