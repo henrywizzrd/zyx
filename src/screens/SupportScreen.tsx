@@ -112,14 +112,14 @@ export function SupportScreen() {
       <LinearGradient colors={['#FF5E8A', '#8B5CF6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
       <View style={{ padding: 18 }}>
         <Text style={{ color: 'rgba(255,255,255,0.85)', fontSize: 13, fontWeight: '700' }}>{t('donate.raised')}</Text>
-        <Text style={{ color: '#FFFFFF', fontSize: 36, fontWeight: '900', marginTop: 2, fontVariant: ['tabular-nums'] }}>{usd(total)}</Text>
+        <Text style={{ color: '#FFFFFF', fontSize: 36, fontWeight: '700', marginTop: 2, fontVariant: ['tabular-nums'] }}>{usd(total)}</Text>
         {next ? (
           <>
             <View style={styles.track}>
               <View style={{ width: `${Math.round(pct * 100)}%`, height: '100%', borderRadius: 5, backgroundColor: '#FFFFFF' }} />
             </View>
             <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 8, gap: 10 }}>
-              <Text style={{ color: '#FFFFFF', fontSize: 13.5, fontWeight: '800', flexShrink: 1 }} numberOfLines={1}>{title(next)}</Text>
+              <Text style={{ color: '#FFFFFF', fontSize: 13.5, fontWeight: '700', flexShrink: 1 }} numberOfLines={1}>{title(next)}</Text>
               <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 13, fontWeight: '700' }}>
                 {t('donate.toGo', { pct: String(Math.round(pct * 100)), left: usd(left) })}
               </Text>
@@ -142,7 +142,7 @@ export function SupportScreen() {
       >
         {!pop && <GlassFill radius={18} solid={0.5} slab />}
         <Ionicons name={icon} size={24} color={pop ? '#111111' : on ? accent : text} />
-        <Text style={{ color: pop ? '#111111' : text, fontSize: 15.5, fontWeight: '800', marginTop: 10 }}>{label}</Text>
+        <Text style={{ color: pop ? '#111111' : text, fontSize: 15.5, fontWeight: '700', marginTop: 10 }}>{label}</Text>
         <Text style={{ color: pop ? '#111111' : textSecondary, fontSize: 12.5, marginTop: 2 }}>{sub}</Text>
       </Tap>
     );
@@ -220,7 +220,7 @@ export function SupportScreen() {
                       title={title(m)}
                       hint={[usd(m.amountUsd), note(m)].filter(Boolean).join(' · ')}
                       left={<Ionicons name={reached ? 'checkmark-circle' : current ? 'ellipse' : 'ellipse-outline'} size={24} color={reached ? '#34C759' : current ? accent : textSecondary} />}
-                      right={current ? <Text style={{ color: accent, fontSize: 14, fontWeight: '800' }}>{`${Math.round(pct * 100)}%`}</Text> : undefined}
+                      right={current ? <Text style={{ color: accent, fontSize: 14, fontWeight: '700' }}>{`${Math.round(pct * 100)}%`}</Text> : undefined}
                     />
                   );
                 })}
@@ -236,9 +236,9 @@ export function SupportScreen() {
                   {top3.map((d, i) => (
                     <View key={d.name.toLowerCase()} style={[styles.topTile, { backgroundColor: pop ? POP_ACCENTS.yellow : theme.colors.surface }, pop ? { borderWidth: 2, borderColor: popMode.ink } : null]}>
                       <View style={[styles.rank, { backgroundColor: MEDAL[i] }]}>
-                        <Text style={{ color: '#111111', fontSize: 13, fontWeight: '900' }}>{i + 1}</Text>
+                        <Text style={{ color: '#111111', fontSize: 13, fontWeight: '700' }}>{i + 1}</Text>
                       </View>
-                      <Text style={{ color: pop ? '#111111' : text, fontSize: 14, fontWeight: '800', marginTop: 8 }} numberOfLines={1}>{d.name}</Text>
+                      <Text style={{ color: pop ? '#111111' : text, fontSize: 14, fontWeight: '700', marginTop: 8 }} numberOfLines={1}>{d.name}</Text>
                       <Text style={{ color: pop ? '#111111' : textSecondary, fontSize: 13, fontWeight: '700', marginTop: 2, fontVariant: ['tabular-nums'] }}>{usd(d.totalUsd)}</Text>
                     </View>
                   ))}
@@ -258,7 +258,7 @@ export function SupportScreen() {
                       first={i === 0}
                       title={d.donorName}
                       hint={statementHint(d)}
-                      right={<Text style={{ color: text, fontSize: 15, fontWeight: '800', fontVariant: ['tabular-nums'] }}>{usd(d.amountUsd)}</Text>}
+                      right={<Text style={{ color: text, fontSize: 15, fontWeight: '700', fontVariant: ['tabular-nums'] }}>{usd(d.amountUsd)}</Text>}
                     />
                   ))}
                   {!showAll && donations.length > STATEMENT_PAGE && (

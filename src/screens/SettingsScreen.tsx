@@ -140,7 +140,7 @@ export function SettingsScreen() {
     <Image source={{ uri: profile.avatar }} style={styles.avatar} />
   ) : (
     <View style={[styles.avatar, { backgroundColor: profile.avatarColor, alignItems: 'center', justifyContent: 'center' }]}>
-      <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '800' }}>{(profile.name || '?').slice(0, 1).toUpperCase()}</Text>
+      <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '700' }}>{(profile.name || '?').slice(0, 1).toUpperCase()}</Text>
     </View>
   );
 
@@ -157,7 +157,7 @@ export function SettingsScreen() {
       {!pop && <GlassFill radius={20} solid={0.5} slab />}
       {avatar}
       <View style={{ flex: 1 }}>
-        <Text style={{ color: text, fontSize: 17, fontWeight: '800' }} numberOfLines={1}>
+        <Text style={{ color: text, fontSize: 17, fontWeight: '700' }} numberOfLines={1}>
           {profile.name || (session?.mode === 'account' ? session.username : t('settings.guestMode'))}
         </Text>
         <Text style={{ color: textSecondary, fontSize: 13, marginTop: 2 }} numberOfLines={1}>
@@ -184,7 +184,7 @@ export function SettingsScreen() {
             <Ionicons name="heart" size={18} color="#FFFFFF" />
           </View>
           <View style={{ flex: 1 }}>
-            <Text style={{ color: '#FFFFFF', fontSize: 17, fontWeight: '800' }}>{t('settings.support')}</Text>
+            <Text style={{ color: '#FFFFFF', fontSize: 17, fontWeight: '700' }}>{t('settings.support')}</Text>
             <Text style={{ color: 'rgba(255,255,255,0.85)', fontSize: 13, marginTop: 1 }} numberOfLines={1}>
               {next ? t('settings.supportNext', { name: theme.language === 'vi' ? next.titleVi : next.titleEn }) : t('settings.supportHint')}
             </Text>
@@ -288,7 +288,7 @@ export function SettingsScreen() {
       ) : (
         <GlassFill radius={14} solid={0.45} slab />
       )}
-      <Text style={{ color: pop ? '#111111' : '#E5484D', fontWeight: '900', fontSize: 15 }}>{t('settings.signOut')}</Text>
+      <Text style={{ color: pop ? '#111111' : '#E5484D', fontWeight: '700', fontSize: 15 }}>{t('settings.signOut')}</Text>
     </Tap>
   );
 
@@ -369,7 +369,7 @@ const styles = StyleSheet.create({
   tile: { width: 30, height: 30, borderRadius: 8, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
   heart: { width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(255,255,255,0.22)', alignItems: 'center', justifyContent: 'center' },
   supportTrack: { height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.3)', overflow: 'hidden', marginTop: 14 },
-  title: { fontSize: 30, fontWeight: '800' },
+  title: { fontSize: 30, fontWeight: '700' },
   avatar: { width: 52, height: 52, borderRadius: 26 },
   signOut: { marginTop: 26, paddingVertical: 15, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center' },
 });
