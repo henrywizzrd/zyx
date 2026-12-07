@@ -23,6 +23,7 @@ import { Group, GROUP_COLORS, PageHeader, Row, Seg, Toggle } from '../components
 import { GlassFill, glassShadow } from '../components/Glass';
 import { POP_LINES, POP_PATTERNS, POP_SHADOW_COLORS, POP_SHADOWS, POP_THEME_NAMES, POP_THEME_ORDER, POP_THEMES, popSystemTheme, type PopThemeId } from '../theme/pop';
 import { Tap } from '../components/Tap';
+import { ThemeArt } from '../components/ThemeArt';
 
 const PAD = 16;
 
@@ -48,9 +49,10 @@ function useThrottle<T>(fn: (v: T) => void, ms = 120) {
 function GlassTile({ id, selected, size, onPress }: { id: ThemePresetId | 'system'; selected: boolean; size: number; onPress: (e: GestureResponderEvent) => void }) {
   const { theme } = useTheme();
   const t = useT();
-  const face = (p: Palette) => (
+  const face = (p: Palette, art?: ThemePresetId) => (
     <>
-      {/* 07/12: no accent dot any more — the button colour is picked below the tiles */}
+      {/* 07/12: no accent dot any more (the button colour is picked below the tiles); a small drawing of the theme */}
+      {art && <ThemeArt id={art} size={size} />}
       <View style={{ position: 'absolute', left: '18%', right: '18%', bottom: '16%', height: '24%', borderRadius: 99, backgroundColor: p.glass, borderWidth: 1, borderColor: p.border }} />
     </>
   );
@@ -74,10 +76,10 @@ function GlassTile({ id, selected, size, onPress }: { id: ThemePresetId | 'syste
           </>
         ) : id === 'cover' ? (
           <View style={{ flex: 1, backgroundColor: PRESETS.cover.bg }}>
-            {face(PRESETS.cover)}
+            {face(PRESETS.cover, 'cover')}
           </View>
         ) : (
-          <View style={{ flex: 1, backgroundColor: PRESETS[id].bg }}>{face(PRESETS[id])}</View>
+          <View style={{ flex: 1, backgroundColor: PRESETS[id].bg }}>{face(PRESETS[id], id)}</View>
         )}
       </View>
       <Text numberOfLines={1} style={{ color: theme.colors.text, fontSize: 12, fontWeight: '800', marginTop: 6 }}>{t(`preset.${id}`)}</Text>
