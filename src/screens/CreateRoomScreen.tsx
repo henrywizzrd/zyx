@@ -17,7 +17,8 @@ import { useNav } from '../nav/Nav';
 import { useContentInsets } from '../components/FloatingDock';
 import { useActionSheet } from '../components/ActionSheet';
 import { useProfile } from '../data/profile';
-import { createRoom, reserveRoomCode, useActiveRoom, type RoomPrivacy } from '../data/rooms';
+import { createRoom, reserveRoomCode, setRoomCover, useActiveRoom, type RoomPrivacy } from '../data/rooms';
+import { RoomCoverPicker } from '../components/RoomCoverPicker';
 import { myPlaylists } from '../components/CreateRoomPopup';
 import { LIVE_RED, LiveArt, LiveBadge } from '../components/RoomsPanel';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
@@ -44,6 +45,9 @@ export function CreateRoomScreen() {
   const [codeFailed, setCodeFailed] = useState(false);
   const [picked, setPicked] = useState<string[]>(() => (list[0] ? [list[0].id] : []));
   const [busy, setBusy] = useState(false);
+  // the room's background (07/12): null = the playing song's cover; else a cover link or a photo on this phone
+  const [bgPick, setBgPick] = useState<string | null>(null);
+  const [bgOpen, setBgOpen] = useState(false);
 
   // a fresh code each time there is no room (after a live ends, the next one gets a new code)
   useEffect(() => {
@@ -70,6 +74,8 @@ export function CreateRoomScreen() {
     try {
       const room = await createRoom({ code, name: name.trim(), privacy, playlists: list.filter((p) => picked.includes(p.id)) });
       Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+      // the background is set after the room exists (a photo is uploaded first); the room opens without waiting
+      if (bgPick) setRoomCover(room.id, bgPick).catch(() => sheet.toast(t('room.cover.fail')));
       push({ type: 'room', id: room.id });
     } catch {
       sheet.toast(t('room.createFail'));
@@ -112,8 +118,13 @@ export function CreateRoomScreen() {
 
       {/* preview: the card as it will look on Home; the name is edited right on it */}
       <Animated.View entering={reduced ? undefined : FadeInDown.duration(260)} style={styles.preview}>
-        <LiveArt uri={cover} />
+        <LiveArt uri={bgPick ?? cover} />
         <LinearGradient colors={['rgba(0,0,0,0.25)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.75)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
+        {/* top right: choose the room's background (song / playlist cover, or a photo) */}
+        <Tap kind="button" radius={20} haptic="light" onPress={() => setBgOpen(true)} accessibilityLabel={t('room.cover.title')} style={styles.bgBtn}>
+          <GlassFill radius={20} solid={0.3} dark />
+          <Ionicons name="image-outline" size={20} color="#FFFFFF" />
+        </Tap>
         <View style={styles.hostChip}>
           <Avatar name={profile.name} uri={profile.avatar} size={28} />
           <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '700' }}>{profile.name}</Text>
@@ -202,6 +213,7 @@ export function CreateRoomScreen() {
         {busy ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name="radio" size={20} color="#FFFFFF" />}
         <Text style={styles.goLiveText}>{t('room.goLive')}</Text>
       </Tap>
+      <RoomCoverPicker visible={bgOpen} hasCustom={!!bgPick} onClose={() => setBgOpen(false)} onPick={setBgPick} />
     </ScrollView>
   );
 }
@@ -209,6 +221,7 @@ export function CreateRoomScreen() {
 const styles = StyleSheet.create({
   labelRow: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', marginTop: 22, marginBottom: 8, marginHorizontal: 2 },
   preview: { alignSelf: 'center', width: 260, height: 300, borderRadius: 28, borderCurve: 'continuous', overflow: 'hidden', marginTop: 16 },
+  bgBtn: { position: 'absolute', top: 12, right: 12, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
   hostChip: { position: 'absolute', top: 10, left: 10, flexDirection: 'row', alignItems: 'center', gap: 8, padding: 5, paddingRight: 12, borderRadius: 20, backgroundColor: 'rgba(0,0,0,0.38)', maxWidth: 220 },
   nameInput: { color: '#FFFFFF', fontSize: 26, fontWeight: '700', letterSpacing: -0.3, paddingVertical: 2, borderBottomWidth: 1.5, borderStyle: 'dashed', borderBottomColor: 'rgba(255,255,255,0.5)' },
   digit: { flex: 1, height: 54, borderRadius: 16, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },

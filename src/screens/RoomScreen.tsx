@@ -329,7 +329,7 @@ export function RoomScreen({ id }: { id: string }) {
     <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
       <View style={StyleSheet.absoluteFill}>
         {/* the album cover sharp and whole; a blurred copy fills what it doesn't cover (07/12) */}
-        <LiveArt uri={np?.track.thumb} color={np?.track.color ?? '#1C1C24'} blurOnly />
+        <LiveArt uri={room?.coverUrl ?? np?.track.thumb} color={np?.track.color ?? '#1C1C24'} blurOnly />
         <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.7)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
       </View>
       <View style={[{ flex: 1, paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding }, padH]}>

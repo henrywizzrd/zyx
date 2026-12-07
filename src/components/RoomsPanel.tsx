@@ -44,7 +44,7 @@ export function LiveArt({ uri, color, blurOnly }: { uri?: string; color?: string
   );
 }
 
-const roomCover = (r: Room) => r.nowPlaying?.track.thumb ?? r.playlists.find((p) => p.thumb)?.thumb;
+const roomCover = (r: Room) => r.coverUrl ?? r.nowPlaying?.track.thumb ?? r.playlists.find((p) => p.thumb)?.thumb;
 export function liveFor(createdAt: number, now = Date.now()) {
   const m = Math.max(1, Math.round((now - createdAt) / 60000));
   return m < 60 ? `${m}m` : `${Math.floor(m / 60)}h`;
