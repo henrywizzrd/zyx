@@ -201,7 +201,8 @@ export function log(tag: LogTag, msg: string) {
   pending.push(line);
   // Lỗi, hoặc app đang ở nền: lưu ngay. App bị iOS tắt ở nền thì không kịp lần lưu 5 giây sau → mất đúng mấy dòng cuối
   // (vụ 14/11 20:46: app chết ~1 giây sau khi xuống nền, nhật ký không còn dòng nào kể chuyện gì xảy ra)
-  if (tag === 'error' || tag === 'jank' || AppState.currentState !== 'active') flushLog();
+  // music lines too (08/12): the last song tapped before a freeze must be on disk even if the app never moves again
+  if (tag === 'error' || tag === 'jank' || tag === 'music' || AppState.currentState !== 'active') flushLog();
   notify();
   // black box: warning signs send a log snapshot right away (see blackbox.ts)
   // Not while the app is in the background or just switching: the OS pauses the app there, which only looks like a freeze

@@ -134,7 +134,7 @@ export function endMotionAny(extra = '') {
 // Luồng JS: một nhịp 250ms, trễ hơn dự kiến bao nhiêu = JS đang bận bấy nhiêu (rẻ hơn chạy requestAnimationFrame liên tục).
 // Mỗi 20 giây ghi một dòng nếu có rớt khung / JS trễ đáng kể, còn không thì 60 giây một dòng "ổn" để biết mốc bình thường.
 // Kèm: đang ở đâu (tab / trang / player), theme + hiệu ứng nền + kính + kiểu player (App.tsx báo qua setPerfInfo), bộ nhớ JS
-const P = { frames: makeMutable(0), dropped: makeMutable(0), worst: makeMutable(0) };
+const P = { frames: makeMutable(0), dropped: makeMutable(0), worst: makeMutable(0), beat: makeMutable(0) };
 let perfInfo = '';
 export function setPerfInfo(s: string) {
   perfInfo = s;
@@ -199,6 +199,36 @@ export function JankMonitor() {
       last = now;
     }, 250);
     const flush = setInterval(() => perfFlush(), 20000);
+    // Whole-screen freeze watch (08/12: Tyson's freezes — music keeps playing, the screen never moves again, and the
+    // log had nothing, because a freeze was only written when the screen moved again). The UI thread counts every
+    // frame in P.beat; when the count stops for 2 s while the app is in front, this JS timer writes it down at once
+    // (jank lines are saved to disk immediately), again at 10 s and 30 s, and once more when the screen moves.
+    let lastBeat = -1;
+    let stillSince = 0;
+    let told = 0;
+    const watch = setInterval(() => {
+      const now = Date.now();
+      const b = P.beat.value;
+      if (AppState.currentState !== 'active' || justResumed()) {
+        lastBeat = b;
+        stillSince = 0;
+        told = 0;
+        return;
+      }
+      if (b !== lastBeat) {
+        if (told) log('jank', `giao diện chạy lại sau ${((now - stillSince) / 1000).toFixed(1)}s đứng hẳn${getLogContext() ? ` · ${getLogContext()}` : ''}`);
+        lastBeat = b;
+        stillSince = now;
+        told = 0;
+        return;
+      }
+      const still = now - stillSince;
+      const step = still >= 30000 ? 3 : still >= 10000 ? 2 : still >= 2000 ? 1 : 0;
+      if (step > told) {
+        told = step;
+        log('jank', `giao diện đứng hẳn ${Math.round(still / 1000)}s (luồng JS vẫn chạy, chưa chạy lại)${getLogContext() ? ` · ${getLogContext()}` : ''}${recent(still)}`);
+      }
+    }, 500);
     const sub = AppState.addEventListener('change', (st) => {
       if (st !== 'active') perfFlush(true); // xuống nền: ghi nốt đoạn đang đo
       else {
@@ -212,6 +242,7 @@ export function JankMonitor() {
     return () => {
       clearInterval(tick);
       clearInterval(flush);
+      clearInterval(watch);
       sub.remove();
     };
   }, []);
@@ -229,6 +260,7 @@ export function JankMonitor() {
   useFrameCallback((f) => {
     'worklet';
     const d = f.timeSincePreviousFrame;
+    P.beat.value += 1;
     if (d != null && d < 3000) {
       P.frames.value += 1;
       if (d > P.worst.value) P.worst.value = d;
@@ -240,7 +272,7 @@ export function JankMonitor() {
       const snap = d < 9.7 ? 1000 / 120 : d < 12.6 ? 1000 / 90 : 1000 / 60;
       if (snap < M.base.value) M.base.value = snap;
     }
-    if (d != null && d > 100 && d < 3000) scheduleOnRN(report, Math.round(d));
+    if (d != null && d > 100 && d < 60000) scheduleOnRN(report, Math.round(d));
     if (M.on.value) {
       const t = f.timestamp;
       if (!M.t0.value) M.t0.value = t;
