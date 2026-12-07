@@ -1,7 +1,10 @@
 // Music room page (04/12): the player is a concert ticket (RoomTicket), then the host's controls and one social bar
 // (host avatar, listeners, react, chat). Host only controls the music. Chat / Queue / People are floating popups (RoomPopups).
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, Image, KeyboardAvoidingView, Platform, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
+import { HostChip, LIVE_RED } from '../components/RoomsPanel';
+import { getFollowingIds } from '../data/community';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { cancelAnimation, Easing, FadeIn, FadeInDown, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
@@ -13,7 +16,7 @@ import { useContentInsets } from '../components/FloatingDock';
 import { useActionSheet } from '../components/ActionSheet';
 import { popMode, POP_ACCENTS } from '../theme/pop';
 import { currentAccount } from '../data/auth';
-import { endLive, hostControl, leaveRoom, onReaction, useRoom } from '../data/rooms';
+import { endLive, hostControl, leaveRoom, onReaction, sendMessage, useRoom } from '../data/rooms';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { useLyrics } from '../music/lyrics';
 import { LyricsView } from '../components/LyricsView';
@@ -55,7 +58,7 @@ function FloatingEmoji({ emoji, x, onDone }: { emoji: string; x: number; onDone:
 }
 
 // Pulsing red dot of the LIVE badge
-function LiveDot() {
+function LiveDot({ white }: { white?: boolean } = {}) {
   const reduced = useReducedMotion();
   const v = useSharedValue(1);
   useEffect(() => {
@@ -64,7 +67,7 @@ function LiveDot() {
     return () => cancelAnimation(v);
   }, [reduced, v]);
   const style = useAnimatedStyle(() => ({ opacity: v.get() }));
-  return <Animated.View style={[{ width: 9, height: 9, borderRadius: 3, backgroundColor: '#E5484D' }, style]} />;
+  return <Animated.View style={[{ width: white ? 7 : 9, height: white ? 7 : 9, borderRadius: white ? 4 : 3, backgroundColor: white ? '#FFFFFF' : '#E5484D' }, style]} />;
 }
 
 export function RoomScreen({ id }: { id: string }) {
@@ -104,6 +107,21 @@ export function RoomScreen({ id }: { id: string }) {
   const floatKey = useRef(0);
   const [now, setNow] = useState(Date.now());
 
+  // Follow on the host chip: hidden once you follow the host
+  const [followsHost, setFollowsHost] = useState(true);
+  const hostIdNow = room?.hostId;
+  useEffect(() => {
+    if (!hostIdNow) return;
+    getFollowingIds(300).then((ids) => setFollowsHost(ids.includes(hostIdNow))).catch(() => {});
+  }, [hostIdNow]);
+  const [draft, setDraft] = useState('');
+  const send = () => {
+    const v = draft.trim();
+    if (!v) return;
+    setDraft('');
+    sendMessage(id, v).catch(() => sheet.toast(t('community.failed')));
+  };
+
   // leave the room when this page closes
   useEffect(() => () => leaveRoom(id), [id]);
 
@@ -118,9 +136,9 @@ export function RoomScreen({ id }: { id: string }) {
     () =>
       onReaction(id, (emoji) => {
         const k = ++floatKey.current;
-        setFloats((f) => [...f.slice(-14), { k, emoji, x: 10 + Math.random() * Math.max(60, width - 120) }]);
+        setFloats((f) => [...f.slice(-14), { k, emoji, x: landscape ? 10 + Math.random() * Math.max(60, width - 120) : width - 70 + Math.random() * 24 }]);
       }),
-    [id, width],
+    [id, width, landscape],
   );
 
   const textCount = messages.filter((m) => m.kind === 'text').length;
@@ -290,39 +308,131 @@ export function RoomScreen({ id }: { id: string }) {
   const enter = (i: number) => (reduced ? FadeIn.duration(120) : FadeInDown.delay(i * 50).duration(260));
   const padH = { paddingLeft: 16 + (insets.left ?? 0), paddingRight: 16 + (insets.right ?? 0) };
 
-  // ---------------------------------------------------------------- PORTRAIT: ticket, controls, social bar
   const coverSize = Math.min(260, Math.round(((tileW || width - 32) - 28) * 0.7));
+  // ---------------------------------------------------------------- PORTRAIT (redesign 07/12, Tyson's live reference)
+  // The now-playing cover fills the screen, blurred and darkened. Top: back, host + Follow, listeners, LIVE (host: tap
+  // to end). Then the room name + code and a small now-playing pill (host: pause / next; tap: the room's queue).
+  // Bottom: the latest messages over the picture, hearts floating up on the right, and a message bar.
+  const ago = (at: number) => {
+    const m = Math.floor((now - at) / 60000);
+    return m < 1 ? t('room.now') : m < 60 ? `${m}m` : `${Math.floor(m / 60)}h`;
+  };
+  const recent = messages.filter((m) => m.kind === 'text' || m.kind === 'join').slice(-6);
+  const W = '#FFFFFF';
+  const SOFT = 'rgba(255,255,255,0.72)';
+  const glassBtn = { backgroundColor: 'rgba(0,0,0,0.32)' };
   const portrait = (
-    <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={[{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding, gap: 12 }, padH]}>
-      {header}
-      {endedCard}
-      {/* the cover is sized from the measured ticket, never from the window */}
-      <Animated.View entering={enter(0)} onLayout={(e) => setTileW(e.nativeEvent.layout.width)}>
-        <RoomTicket stubHeight={56} stub={stub(56)}>
-          <View style={{ padding: 14, gap: 12 }}>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-              {liveBtn}
-              {privacyLabel}
-            </View>
-            <View style={{ alignItems: 'center' }}>
-              <CoverBox uri={np?.track.thumb} size={coverSize} color={np?.track.color} icon="musical-notes" />
-            </View>
-            <View style={{ gap: 3 }}>
-              <Text numberOfLines={1} style={{ color: text, fontSize: 22, fontWeight: '900', textAlign: 'center' }}>
-                {np?.track.title ?? room.name}
-              </Text>
-              <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 14, fontWeight: '700', textAlign: 'center' }}>
-                {np?.track.artist ?? room.hostName}
-              </Text>
-            </View>
-            {progress}
+    <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
+      <View style={[StyleSheet.absoluteFill, { backgroundColor: np?.track.color ?? '#1C1C24' }]}>
+        {!!np?.track.thumb && <Image source={{ uri: np.track.thumb }} blurRadius={28} resizeMode="cover" style={StyleSheet.absoluteFill} />}
+        <LinearGradient colors={['rgba(0,0,0,0.45)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.7)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
+      </View>
+      <View style={[{ flex: 1, paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding }, padH]}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <Tap kind="button" radius={21} onPress={goBack} accessibilityLabel={t('room.back')} style={[styles.round, glassBtn]}>
+            <Ionicons name="chevron-back" size={22} color={W} />
+          </Tap>
+          <View style={{ flex: 1, minWidth: 0 }}>
+            <HostChip room={room} following={followsHost} onFollowed={() => setFollowsHost(true)} />
           </View>
-        </RoomTicket>
-      </Animated.View>
-      <Animated.View entering={enter(1)}>{controls(64)}</Animated.View>
-      <Animated.View entering={enter(2)}>{social(56, 48, 10)}</Animated.View>
-    </ScrollView>
+          <Animated.View style={bumpStyle}>
+            <Tap kind="button" radius={18} onPress={() => setPopup('people')} accessibilityLabel={t('room.listening')} style={[styles.pillBtn, glassBtn]}>
+              <Ionicons name="headset" size={15} color={W} />
+              <RollingNumber value={room.listenerCount} size={14} color={W} />
+            </Tap>
+          </Animated.View>
+          <Tap kind="button" radius={16} disabled={!isHost || ended} onPress={askEnd} accessibilityLabel={ended ? t('room.ended') : t('room.live')} style={[styles.pillBtn, { backgroundColor: ended ? 'rgba(127,127,127,0.5)' : LIVE_RED }]}>
+            {!ended && <LiveDot white />}
+            <Text style={{ color: W, fontSize: 12, fontWeight: '900', letterSpacing: 0.4 }}>{ended ? t('room.ended') : 'LIVE'}</Text>
+          </Tap>
+        </View>
+
+        <View style={{ marginTop: 16, gap: 10 }}>
+          <View style={{ flexDirection: 'row', alignItems: 'baseline', gap: 8 }}>
+            <Text numberOfLines={1} style={{ flexShrink: 1, color: W, fontSize: 24, fontWeight: '900', letterSpacing: -0.3 }}>{room.name}</Text>
+            <Tap kind="button" radius={10} disabled={!canCopy()} onPress={copyCode} hitSlop={8} accessibilityLabel={t('room.copy')}>
+              <Text style={{ color: SOFT, fontSize: 14, fontWeight: '800' }}>#{room.code}</Text>
+            </Tap>
+          </View>
+          <Tap kind="button" radius={22} onPress={() => setPopup('queue')} accessibilityLabel={t('room.queueShort')} style={[styles.np, glassBtn]}>
+            <CoverBox uri={np?.track.thumb} size={36} color={np?.track.color} icon="musical-notes" />
+            <View style={{ flexShrink: 1, minWidth: 0 }}>
+              <Text numberOfLines={1} style={{ color: W, fontSize: 13.5, fontWeight: '800' }}>{np?.track.title ?? t('room.hostOnly')}</Text>
+              <Text numberOfLines={1} style={{ color: SOFT, fontSize: 11.5, fontWeight: '600' }}>
+                {np ? `${np.track.artist} · ${fmtTime(pos)} / ${fmtTime(dur)}` : ''}
+              </Text>
+            </View>
+            {isHost && !ended && (
+              <>
+                <Tap kind="button" radius={16} onPress={() => control(np?.paused ? 'play' : 'pause')} hitSlop={6} accessibilityLabel={np?.paused ? 'play' : 'pause'}>
+                  <Ionicons name={np?.paused ? 'play' : 'pause'} size={20} color={W} />
+                </Tap>
+                <Tap kind="button" radius={16} onPress={() => control('next')} hitSlop={6} accessibilityLabel="next">
+                  <Ionicons name="play-skip-forward" size={18} color={W} />
+                </Tap>
+              </>
+            )}
+          </Tap>
+          {endedCard}
+        </View>
+
+        {/* latest messages over the picture; the full chat is one tap away */}
+        <View style={{ flex: 1, justifyContent: 'flex-end', paddingRight: 56, gap: 12, paddingBottom: 12 }}>
+          {recent.map((m) =>
+            m.kind === 'join' ? (
+              <Animated.View key={m.id} entering={reduced ? undefined : FadeInDown.duration(220)} style={[styles.joined]}>
+                <Avatar name={m.name} uri={m.avatar} size={20} />
+                <Ionicons name="heart" size={12} color="#FF6B6B" />
+                <Text numberOfLines={1} style={{ color: W, fontSize: 12, fontWeight: '700', flexShrink: 1 }}>{t('room.joined', { name: m.name })}</Text>
+              </Animated.View>
+            ) : (
+              <Animated.View key={m.id} entering={reduced ? undefined : FadeInDown.duration(220)} style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start' }}>
+                <Avatar name={m.name} uri={m.avatar} size={28} />
+                <View style={{ flexShrink: 1 }}>
+                  <Text numberOfLines={1} style={{ color: SOFT, fontSize: 12, fontWeight: '600' }}>{m.name} · {ago(m.at)}</Text>
+                  <Text style={{ color: W, fontSize: 14.5, fontWeight: '600', marginTop: 1 }}>{m.text}</Text>
+                </View>
+              </Animated.View>
+            ),
+          )}
+        </View>
+
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+          <View style={[styles.input, glassBtn]}>
+            <TextInput
+              value={draft}
+              onChangeText={setDraft}
+              placeholder={t('room.chatPlaceholder')}
+              placeholderTextColor={SOFT}
+              editable={!ended}
+              returnKeyType="send"
+              onSubmitEditing={send}
+              maxLength={300}
+              style={{ flex: 1, color: W, fontSize: 15, paddingVertical: 0 }}
+            />
+            <Tap kind="button" radius={16} onPress={() => setPopup('chat')} hitSlop={6} accessibilityLabel={t('room.chat')}>
+              <View>
+                <ChatsIcon size={20} color={SOFT} />
+                {unread > 0 && <View style={styles.unread} />}
+              </View>
+            </Tap>
+          </View>
+          <ReactButton roomId={id} size={46} disabled={ended} />
+          <Tap kind="button" radius={23} onPress={() => setPopup('queue')} accessibilityLabel={t('room.queueShort')} style={[styles.round46, glassBtn]}>
+            <Ionicons name="list" size={20} color={W} />
+          </Tap>
+        </View>
+      </View>
+    </KeyboardAvoidingView>
   );
+  void stub;
+  void social;
+  void controls;
+  void coverSize;
+  void progress;
+  void header;
+  void tileW;
+  void setTileW;
 
   // ---------------------------------------------------------------- LANDSCAPE: ticket + controls + social bar left, lyrics right
   // The left column scrolls; everything stays above the mini player (endPadding).
@@ -379,3 +489,13 @@ export function RoomScreen({ id }: { id: string }) {
     </View>
   );
 }
+
+const styles = StyleSheet.create({
+  round: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center' },
+  round46: { width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center' },
+  pillBtn: { height: 34, paddingHorizontal: 11, borderRadius: 17, flexDirection: 'row', alignItems: 'center', gap: 5 },
+  np: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 6, paddingRight: 14, borderRadius: 24, alignSelf: 'flex-start', maxWidth: '100%' },
+  joined: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', paddingVertical: 4, paddingLeft: 4, paddingRight: 12, borderRadius: 16, backgroundColor: 'rgba(255,255,255,0.18)' },
+  input: { flex: 1, height: 46, borderRadius: 23, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, gap: 10 },
+  unread: { position: 'absolute', top: -2, right: -2, width: 9, height: 9, borderRadius: 5, backgroundColor: '#E5484D' },
+});
