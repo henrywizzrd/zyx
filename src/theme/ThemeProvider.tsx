@@ -22,7 +22,7 @@ const POSITIONS: Position[] = [
   'top-left', 'top-right', 'bottom-left', 'bottom-right',
 ];
 const EDGES: Edge[] = ['top', 'bottom', 'left', 'right'];
-const TABS: TabId[] = ['home', 'search', 'library', 'settings'];
+const TABS: TabId[] = ['home', 'search', 'library', 'live'];
 const SECTIONS: HomeSection[] = ['myPlaylists', 'recent', 'trending', 'topArtists', 'recommended', 'playlistPicks']; // saved 'feed' is dropped: it is Home's Community tab now
 const RANGES: TrendingRange[] = ['week', 'month', 'year'];
 const LANGS = ['vi', 'en'] as const;
@@ -117,7 +117,8 @@ function sanitizePop(p: PopSettings): PopSettings {
 // Chặn giá trị không hợp lệ (ví dụ file lưu bị sửa tay hoặc từ phiên bản cũ)
 function sanitize(t: Theme): Theme {
   const d = defaultTheme;
-  const items = t.dock.items.filter((i) => TABS.includes(i));
+  // 07/12: Settings moved into the avatar menu; a saved dock that had it gets Live (+) in its place
+  const items = t.dock.items.map((i) => (i === 'settings' ? 'live' : i)).filter((i, k, a) => TABS.includes(i) && a.indexOf(i) === k);
   // Giữ thứ tự đã lưu, bỏ khối lạ (bản cũ), thêm khối mới chưa có vào cuối
   const kept = t.home.sections.filter((s, i, a) => SECTIONS.includes(s) && a.indexOf(s) === i);
   // A block added in a later version goes in right after the block it follows in SECTIONS (Top artists after Trending),

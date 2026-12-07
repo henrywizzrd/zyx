@@ -990,7 +990,7 @@ export function HomeScreen() {
       y={homeY}
       anchor={swAnchor}
       stickTop={rowTop}
-      slot={{ left: 16 + 44 + 10, right: winW - 16 - CLUSTER_W - 8 }}
+      slot={{ left: 16 + 44 + 6, right: winW - 16 - CLUSTER_W - 6, center: winW / 2 }}
     />
   );
 

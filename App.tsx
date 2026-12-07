@@ -50,6 +50,7 @@ import { PlayerTransition } from './src/components/PlayerTransition';
 import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
 import { emitHomeReselect, onTabRequest } from './src/nav/homeEvents';
+import { CreateRoomPopup } from './src/components/CreateRoomPopup';
 import { CollectionScreen } from './src/screens/CollectionScreen';
 import { ArtistScreen } from './src/screens/ArtistScreen';
 import { FadeLayer, SwipeBack } from './src/nav/SwipeBack';
@@ -124,7 +125,7 @@ function pageKey(pg: Page, i: number) {
 //  - nhảy xa (Home → Settings): đi thẳng, chỉ thấy 2 tab, các tab ở giữa vẫn đóng băng
 //  - bấm liên tục: mỗi tab có độ mờ / vị trí riêng, mỗi lần bấm là chạy tiếp từ đúng chỗ đang dở (không giật, không chạy lại từ đầu)
 // Tất cả chạy trên UI thread. Tab ẩn hẳn (mờ xong) thì đóng băng lại như trước.
-type PageTab = Exclude<TabId, 'player'>;
+type PageTab = Exclude<TabId, 'player' | 'live'>;
 const TAB_ORDER: PageTab[] = ['home', 'search', 'library', 'settings'];
 // Feel pass 05/12: tabs are peers, so no slide any more (TAB_SHIFT 0), only a short cross-fade
 const TAB_SHIFT = 0;
@@ -314,7 +315,12 @@ function Root() {
       tabFade.value = 1;
     }
   }, [depth, tabFade]);
+  const [liveOpen, setLiveOpen] = useState(false); // dock + (Live): the "start a live room" popup
   const go = (t: TabId) => {
+    if (t === 'live') {
+      setLiveOpen(true);
+      return;
+    }
     // Home pressed while Home is already showing (no page open on top): Home scrolls itself to the top
     if (t === 'home' && tab === 'home' && depth === 0) emitHomeReselect();
     if (t !== 'player') {
@@ -443,6 +449,7 @@ function Root() {
       <AudioModeHost />
       <QrSheetHost />
       <QrScannerHost />
+      {liveOpen && <CreateRoomPopup onClose={() => setLiveOpen(false)} />}
       <PresenceReporter />
       <View style={{ flex: 1 }}>
         <ContentArea>

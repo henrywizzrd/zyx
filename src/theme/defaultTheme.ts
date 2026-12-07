@@ -17,7 +17,7 @@ export const defaultTheme: Theme = {
   effects: { ambient: { snow: true, green: true, ocean: true, latte: true, sakura: true, meteor: true, starry: true, aurora: true, smoke: true }, meteorLevel: 1, smokeTone: 'coffee', smokeSpeed: 1 },
   dock: {
     position: 'bottom',
-    items: ['home', 'search', 'library', 'settings'],
+    items: ['home', 'search', 'library', 'live'],
     labels: true,
     rimLight: true,
     mode: 'bar',

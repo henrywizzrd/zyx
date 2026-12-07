@@ -14,6 +14,7 @@ export const vi = {
   'tab.search': 'Tìm kiếm',
   'tab.library': 'Thư viện',
   'tab.settings': 'Cài đặt',
+  'tab.live': 'Live',
 
   // Chung
   'common.done': 'Xong',
@@ -875,6 +876,7 @@ export const en: Record<StringKey, string> = {
   'tab.search': 'Search',
   'tab.library': 'Library',
   'tab.settings': 'Settings',
+  'tab.live': 'Live',
 
   'common.done': 'Done',
   'common.cancel': 'Cancel',

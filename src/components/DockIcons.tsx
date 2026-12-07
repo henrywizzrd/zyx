@@ -42,6 +42,14 @@ const ICONS: Record<Id, { scale: number; ops: VectorOp[] }> = {
       { circle: [9.3, 14.8, 1.55] },
     ],
   },
+  // Live (07/12): a thick plus — starts a live room
+  live: {
+    scale: 0.9,
+    ops: [
+      { d: 'M12 4 V20', stroke: 3, round: true },
+      { d: 'M4 12 H20', stroke: 3, round: true },
+    ],
+  },
   search: {
     scale: 0.93, // nét dày → nhỏ lại chút
     ops: [
@@ -50,7 +58,7 @@ const ICONS: Record<Id, { scale: number; ops: VectorOp[] }> = {
     ],
   },
 };
-const FALLBACK: Record<Id, keyof typeof Ionicons.glyphMap> = { home: 'home', library: 'library', settings: 'options', search: 'search' };
+const FALLBACK: Record<Id, keyof typeof Ionicons.glyphMap> = { home: 'home', library: 'library', settings: 'options', search: 'search', live: 'add' };
 
 // size: khung chung cho mọi icon; icon "nặng" tự nhỏ lại bên trong khung
 export function DockGlyph({ id, size, color }: { id: Id; size: number; color: string }) {

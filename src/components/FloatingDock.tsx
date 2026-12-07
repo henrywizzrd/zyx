@@ -42,10 +42,11 @@ export const ICONS: Record<Exclude<TabId, 'player'>, keyof typeof Ionicons.glyph
   search: 'search',
   library: 'library',
   settings: 'settings',
+  live: 'add',
 };
 
 // Nhãn dưới icon lấy từ bộ chữ theo ngôn ngữ
-export const LABELS = { home: 'tab.home', search: 'tab.search', library: 'tab.library', settings: 'tab.settings' } as const;
+export const LABELS = { home: 'tab.home', search: 'tab.search', library: 'tab.library', settings: 'tab.settings', live: 'tab.live' } as const;
 
 // Dock và mini player nổi trên nội dung, nên chỉ trả về safe area.
 // endPadding dùng để màn hình cuộn kéo được mục cuối lên khỏi các khối nổi ở đáy.

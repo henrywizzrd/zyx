@@ -42,7 +42,7 @@ export function HomeSwitcher({
 }: {
   // 07/12 top row: open, the bar sits centred between x = slot.left and slot.right (shrunk if it doesn't fit);
   // as the small pill it moves right, ending at slot.right, next to the filter + avatar capsule
-  slot?: { left: number; right: number };
+  slot?: { left: number; right: number; center: number };
   value: HomeTabId;
   onChange: (v: HomeTabId) => void;
   y?: SharedValue<number>; // list scroll offset (floating only)
@@ -55,18 +55,21 @@ export function HomeSwitcher({
   const pop = popMode.on;
   const ink = pop ? popMode.ink : theme.colors.text;
   const [labelW, setLabelW] = useState<Record<HomeTabId, number>>({ rooms: 40, forYou: 44, community: 40 });
-  const selW = (id: HomeTabId) => 14 + 22 + 8 + labelW[id] + 16;
+  // top row (slot): a little tighter so the open bar fits between Donate and the capsule without scaling
+  const iconW = slot ? 46 : ICON_W;
+  const segPad = slot ? 12 : 14;
+  const selW = (id: HomeTabId) => (slot ? 12 + 22 + 6 + labelW[id] + 12 : 14 + 22 + 8 + labelW[id] + 16);
   const sel = ORDER.indexOf(value);
 
   // segment widths, animated when the choice changes (chosen = icon + label, others = icon)
-  const w0 = useSharedValue(sel === 0 ? selW('rooms') : ICON_W);
-  const w1 = useSharedValue(sel === 1 ? selW('forYou') : ICON_W);
-  const w2 = useSharedValue(sel === 2 ? selW('community') : ICON_W);
+  const w0 = useSharedValue(sel === 0 ? selW('rooms') : iconW);
+  const w1 = useSharedValue(sel === 1 ? selW('forYou') : iconW);
+  const w2 = useSharedValue(sel === 2 ? selW('community') : iconW);
   const si = useSharedValue(sel);
   useEffect(() => {
-    w0.value = withTiming(sel === 0 ? selW('rooms') : ICON_W, EASE);
-    w1.value = withTiming(sel === 1 ? selW('forYou') : ICON_W, EASE);
-    w2.value = withTiming(sel === 2 ? selW('community') : ICON_W, EASE);
+    w0.value = withTiming(sel === 0 ? selW('rooms') : iconW, EASE);
+    w1.value = withTiming(sel === 1 ? selW('forYou') : iconW, EASE);
+    w2.value = withTiming(sel === 2 ? selW('community') : iconW, EASE);
     si.value = sel;
   }, [sel, labelW]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -93,15 +96,12 @@ export function HomeSwitcher({
     const top = floating && y && anchor ? Math.max(stickTop, anchor.value - y.value) : 0;
     const width = full + (small - full) * c.value;
     if (!slot) return { width, transform: [{ translateY: top }] };
-    const room = slot.right - slot.left;
-    const s0 = Math.min(1, room / full); // open bar too wide for the row (small phones, long labels): scale it down
-    const sc = s0 + (1 - s0) * c.value;
-    // left edge as seen on screen: centred in the row when open, against slot.right as the pill
-    const leftOpen = slot.left + (room - full * s0) / 2;
-    const leftPill = slot.right - small;
-    const seenLeft = leftOpen + (leftPill - leftOpen) * c.value;
-    const x = seenLeft - (width - width * sc) / 2; // scale works around the centre
-    return { width, transform: [{ translateX: x }, { translateY: top }, { scale: sc }] };
+    // no scale any more (the glass fill did not follow a scaled bar, 07/12 screenshot): open = centred between Donate
+    // and the capsule, small pill = centred on the screen
+    const xOpen = slot.left + (slot.right - slot.left - full) / 2;
+    const xPill = slot.center - small / 2;
+    const x = xOpen + (xPill - xOpen) * c.value;
+    return { width, transform: [{ translateX: x }, { translateY: top }] };
   });
   const rowStyle = useAnimatedStyle(() => ({ transform: [{ translateX: -before.value * c.value }] }));
   const hiStyle = useAnimatedStyle(() => ({ left: PAD + before.value * (1 - c.value), width: selWidth.value }));
@@ -165,7 +165,7 @@ export function HomeSwitcher({
                     accessibilityLabel={t(KEY[id])}
                     accessibilityState={{ selected: on }}
                     onPress={() => (c.value > 0.5 ? expand() : pick(i))}
-                    style={styles.tap}
+                    style={[styles.tap, slot && { paddingHorizontal: segPad, gap: 6 }]}
                   >
                     <Icon id={id} color={ink} />
                     {on && (

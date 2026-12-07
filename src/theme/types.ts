@@ -7,7 +7,8 @@ export type DockPosition = Position;
 export type Edge = 'top' | 'bottom' | 'left' | 'right';
 export interface MiniAnchor { edge: Edge; t: number }
 
-export type TabId = 'home' | 'search' | 'library' | 'settings' | 'player';
+// 'live' (07/12) is an action on the dock, not a screen: it opens "start a live room"; Settings left the dock
+export type TabId = 'home' | 'search' | 'library' | 'settings' | 'player' | 'live';
 // Các khối của Home (thứ tự trong home.sections = thứ tự hiển thị)
 // 'feed' left Home's sections on 27/11: it is now Home's Community tab
 export type HomeSection = 'myPlaylists' | 'recent' | 'trending' | 'topArtists' | 'recommended' | 'playlistPicks';
