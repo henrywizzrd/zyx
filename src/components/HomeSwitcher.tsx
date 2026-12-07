@@ -38,7 +38,11 @@ export function HomeSwitcher({
   anchor,
   stickTop = 0,
   floating = true,
+  slot,
 }: {
+  // 07/12 top row: open, the bar sits centred between x = slot.left and slot.right (shrunk if it doesn't fit);
+  // as the small pill it moves right, ending at slot.right, next to the filter + avatar capsule
+  slot?: { left: number; right: number };
   value: HomeTabId;
   onChange: (v: HomeTabId) => void;
   y?: SharedValue<number>; // list scroll offset (floating only)
@@ -87,7 +91,17 @@ export function HomeSwitcher({
     const full = w0.value + w1.value + w2.value + PAD * 2;
     const small = selWidth.value + PAD * 2;
     const top = floating && y && anchor ? Math.max(stickTop, anchor.value - y.value) : 0;
-    return { width: full + (small - full) * c.value, transform: [{ translateY: top }] };
+    const width = full + (small - full) * c.value;
+    if (!slot) return { width, transform: [{ translateY: top }] };
+    const room = slot.right - slot.left;
+    const s0 = Math.min(1, room / full); // open bar too wide for the row (small phones, long labels): scale it down
+    const sc = s0 + (1 - s0) * c.value;
+    // left edge as seen on screen: centred in the row when open, against slot.right as the pill
+    const leftOpen = slot.left + (room - full * s0) / 2;
+    const leftPill = slot.right - small;
+    const seenLeft = leftOpen + (leftPill - leftOpen) * c.value;
+    const x = seenLeft - (width - width * sc) / 2; // scale works around the centre
+    return { width, transform: [{ translateX: x }, { translateY: top }, { scale: sc }] };
   });
   const rowStyle = useAnimatedStyle(() => ({ transform: [{ translateX: -before.value * c.value }] }));
   const hiStyle = useAnimatedStyle(() => ({ left: PAD + before.value * (1 - c.value), width: selWidth.value }));
@@ -187,7 +201,7 @@ export function HomeSwitcher({
         ))}
       </View>
       {floating ? (
-        <View pointerEvents="box-none" style={styles.float}>
+        <View pointerEvents="box-none" style={[styles.float, slot && { alignItems: 'flex-start' }]}>
           {bar}
         </View>
       ) : (

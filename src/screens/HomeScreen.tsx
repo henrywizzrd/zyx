@@ -17,6 +17,8 @@ import { PickCard } from '../components/kit/PickCard';
 import { CardDeck } from '../components/kit/CardDeck';
 
 const SWITCH_H = 52; // HomeSwitcher's height
+import { CLUSTER_H, CLUSTER_W, TopCluster } from '../components/TopCluster';
+import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, LayoutChangeEvent, Modal, PixelRatio, Pressable, RefreshControl, ScrollView, StyleSheet, Switch, Text, TextInput, useWindowDimensions, View } from 'react-native';
@@ -751,7 +753,7 @@ function PlaylistPicks({ side }: { side?: boolean }) {
 // ---------------------------------------------------------------------------
 // Chỉnh Home: bật/tắt khối và đổi thứ tự
 // ---------------------------------------------------------------------------
-export function EditHome({ onClose }: { onClose?: () => void }) {
+export function EditHome({ onClose, bare }: { onClose?: () => void; bare?: boolean /* inside a sheet that has its own title */ }) {
   const { theme, setHome } = useTheme();
   const t = useT();
   const { sections, hidden } = theme.home;
@@ -765,7 +767,8 @@ export function EditHome({ onClose }: { onClose?: () => void }) {
   };
   const toggle = (s: HomeSection, on: boolean) => setHome({ hidden: on ? hidden.filter((h) => h !== s) : [...hidden, s] });
   return (
-    <View style={[styles.editBox, { backgroundColor: surface }]}>
+    <View style={[styles.editBox, { backgroundColor: bare ? 'transparent' : surface }, bare && { padding: 0, marginBottom: 8 }]}>
+      {!bare && (
       <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 6 }}>
         <Text style={{ flex: 1, color: text, fontSize: 17, fontWeight: '800' }}>{t('home.edit.title')}</Text>
         {onClose && (
@@ -774,6 +777,7 @@ export function EditHome({ onClose }: { onClose?: () => void }) {
           </Tap>
         )}
       </View>
+      )}
       <Text style={{ color: textSecondary, fontSize: 13, marginBottom: 8 }}>{t('home.edit.hint')}</Text>
       {sections.map((s, i) => (
         <View key={s} style={styles.editRow}>
@@ -840,6 +844,14 @@ export function HomeScreen() {
     []
   );
   const offline = useOffline();
+  // Top row (07/12): Donate on the left, Live / Song / Feed in the middle, the filter + avatar capsule on the right.
+  // The capsule and the bar stay at the top while the page scrolls; the bar shrinks to a pill next to the capsule.
+  // The capsule's three lines open "Edit Home" (show / hide and reorder sections; it left Settings)
+  const { width: winW } = useWindowDimensions();
+  const rowTop = pad.top + 16; // where the list's content starts (its top padding), = the top row
+  const sheet = useHomeSheet();
+  const openHomeFilter = () => sheet.openCustom({ title: t('home.edit.title'), icon: 'options-outline' }, () => <EditHome bare />);
+  const homeFiltered = theme.home.hidden.length > 0;
   useRenderProbe('Home', { theme, landscape, t, pad, push, offline });
   // Xoay máy (dọc ⇄ ngang): bố cục Home đổi hẳn (một cột ⇄ hai cột) nên dựng lại từ đầu → trước đây các khối "nhảy" sang
   // chỗ mới. Giờ ngay sau khi xoay, từng khối nảy vào chỗ của mình, lần lượt cách nhau 45ms (~0,5 giây cả màn):
@@ -921,17 +933,15 @@ export function HomeScreen() {
       style={{ marginBottom: 22 }}
       onLayout={(e) => {
         // portrait: the list's top padding comes before its header and is not counted in y
-        if (!landscape) swAnchor.value = e.nativeEvent.layout.y + e.nativeEvent.layout.height - SWITCH_H + pad.top + 16;
+        if (!landscape) swAnchor.value = e.nativeEvent.layout.y + rowTop;
       }}
     >
-      <HomeBento greeting={t(greetingKey())} landscape={landscape} onDonate={() => push({ type: 'support' })} fontStyle={df} />
-      {!offline && (landscape ? (
+      <HomeBento noGreeting greeting={t(greetingKey())} landscape={landscape} onDonate={() => push({ type: 'support' })} fontStyle={df} />
+      {!offline && landscape && (
         <View style={{ marginTop: 14 }}>
           <HomeSwitcher value={tab} onChange={setTab} floating={false} />
         </View>
-      ) : (
-        <View style={{ height: SWITCH_H, marginTop: 14 }} />
-      ))}
+      )}
     </Animated.View>
   );
   const community = tab === 'community' && !offline;
@@ -949,6 +959,7 @@ export function HomeScreen() {
     const leftList = visible.filter((s) => LEFT.includes(s));
     const rightList = visible.filter((s) => !LEFT.includes(s));
     return (
+      <View style={{ flex: 1 }}>
       <SplitPane
         noEnter
         ratio={0.46}
@@ -960,8 +971,10 @@ export function HomeScreen() {
             {visible.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
           </>
         }
-        right={<Animated.View key={tab} entering={switchEnter()} style={{ paddingTop: 4 }}>{community ? <CommunityInline /> : rooms ? <RoomsPanel /> : blocks(rightList, 'right', 0)}</Animated.View>}
+        right={<Animated.View key={tab} entering={switchEnter()} style={{ paddingTop: CLUSTER_H + 12 }}>{community ? <CommunityInline /> : rooms ? <RoomsPanel /> : blocks(rightList, 'right', 0)}</Animated.View>}
       />
+      <TopCluster top={pad.top + 6} onFilter={openHomeFilter} filtered={homeFiltered} filterLabel={t('home.edit.title')} />
+      </View>
     );
   }
 
@@ -976,7 +989,8 @@ export function HomeScreen() {
       }}
       y={homeY}
       anchor={swAnchor}
-      stickTop={pad.top + 6}
+      stickTop={rowTop}
+      slot={{ left: 16 + 44 + 10, right: winW - 16 - CLUSTER_W - 8 }}
     />
   );
 
@@ -1009,6 +1023,7 @@ export function HomeScreen() {
         <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} rowEnter={rowEnter} />
       </GlassScroll>
       {pill}
+      <TopCluster top={rowTop + (SWITCH_H - CLUSTER_H) / 2} onFilter={openHomeFilter} filtered={homeFiltered} filterLabel={t('home.edit.title')} />
     </View>
   );
 }

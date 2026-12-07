@@ -19,13 +19,15 @@ import { popEdge, popInner, popMode } from '../theme/pop';
 import { solidShadow } from './Glass';
 import { Tap } from './Tap';
 
-type Tab = 'home' | 'reposts' | 'share';
+export type ProfileTab = 'home' | 'reposts' | 'share';
+type Tab = ProfileTab;
 
 // Phần Profile trong Thư viện (kiểu Threads): 3 tab Trang chủ / Đăng lại / Share
 //  - Trang chủ: ô "Có gì mới?" để đăng bài (chữ, tối đa 500 ký tự, đính kèm nhạc) + các bài mình đã đăng
 //  - Đăng lại: bài của người khác mình đăng lại (hiện là bài mẫu, chờ có server)
 //  - Share: chỗ chia sẻ playlist, bàn thêm sau
-export function ProfileFeed() {
+// tab + hideTabs: Library picks the tab from the filter button of the top-right capsule (07/12) and hides the row
+export function ProfileFeed({ tab: tabProp, hideTabs }: { tab?: Tab; hideTabs?: boolean } = {}) {
   const { theme } = useTheme();
   const t = useT();
   const profile = useProfile();
@@ -68,7 +70,8 @@ export function ProfileFeed() {
   const dbv = useDbVersion();
   const shared = useMemo(() => getPlaylists().filter((p) => p.isPublic), [dbv]); // eslint-disable-line react-hooks/exhaustive-deps
   const { push } = useNav();
-  const [tab, setTab] = useState<Tab>('home');
+  const [tabOwn, setTab] = useState<Tab>('home');
+  const tab = tabProp ?? tabOwn;
   const [composing, setComposing] = useState(false);
   const { text, textSecondary, border, surface } = theme.colors;
   const pop = popMode.on;
@@ -103,11 +106,13 @@ export function ProfileFeed() {
   return (
     <View>
       {/* Pop: the three tabs sit in one outlined box, the open one is an accent block (like Home's For You / Community) */}
+      {!hideTabs && (
       <View style={[styles.tabs, pop && [styles.popTabs, popInner(), solidShadow(0.8)]]}>
         {tabBtn('home', t('social.tabHome'))}
         {tabBtn('reposts', t('social.tabReposts'))}
         {tabBtn('share', t('social.tabShare'))}
       </View>
+      )}
 
       {tab === 'home' && (
         <View>

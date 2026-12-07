@@ -90,7 +90,9 @@ export function HomeBento({
   onDonate,
   onLayout,
   fontStyle,
+  noGreeting,
 }: {
+  noGreeting?: boolean; // 07/12: the greeting is gone; only Donate stays, on the left of the top row
   greeting: string;
   landscape: boolean;
   showTabs?: boolean; // the old tab tiles (unused since the HomeSwitcher, 06/12)
@@ -110,6 +112,13 @@ export function HomeBento({
   const second = name ? `${name} · ${date}` : date;
   const lift = !popMode.on && theme.colors.glassTint === 'dark'; // dark glass themes only: a light theme would get a muddy halo
   const iconColor = (fill?: boolean) => (popMode.on && fill ? '#111111' : theme.colors.text);
+  if (noGreeting) {
+    return (
+      <View onLayout={onLayout} style={{ height: 52, justifyContent: 'center', alignItems: 'flex-start' }}>
+        <PopButton height={44} fill={POP_ACCENTS.coral} accessibilityLabel={t('donate.button')} onPress={onDonate} style={{ width: 44 }} icon={<Ionicons name="cash-outline" size={21} color={iconColor(true)} />} />
+      </View>
+    );
+  }
   return (
     <View onLayout={onLayout} style={{ gap }}>
       {/* Greeting on the background, no card; Donate is a small money pill on the same row (Tyson 06/12). Stats and
