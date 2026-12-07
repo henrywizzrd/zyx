@@ -107,7 +107,7 @@ export function HomeSwitcher({
     if (!slot) return { width, transform: [{ translateY: top }] };
     // no scale any more (the glass fill did not follow a scaled bar, 07/12 screenshot): open = centred between Donate
     // and the capsule, small pill = centred on the screen
-    const xOpen = slot.left + (slot.right - slot.left - full) / 2;
+    const xOpen = slot.left; // open: in the top-left corner
     const xPill = slot.center - small / 2;
     const x = xOpen + (xPill - xOpen) * c.value;
     return { width, transform: [{ translateX: x }, { translateY: top }] };

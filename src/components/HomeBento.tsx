@@ -114,9 +114,8 @@ export function HomeBento({
   const iconColor = (fill?: boolean) => (popMode.on && fill ? '#111111' : theme.colors.text);
   if (noGreeting) {
     return (
-      <View onLayout={onLayout} style={{ height: 52, justifyContent: 'center', alignItems: 'flex-start' }}>
-        <PopButton height={44} fill={POP_ACCENTS.coral} accessibilityLabel={t('donate.button')} onPress={onDonate} style={{ width: 44 }} icon={<Ionicons name="cash-outline" size={21} color={iconColor(true)} />} />
-      </View>
+      // 07/12 (later): Donate left Home (Support ZYX is in Settings); the row is only the slot of the floating bar
+      <View onLayout={onLayout} style={{ height: 52 }} />
     );
   }
   return (
