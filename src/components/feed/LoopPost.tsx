@@ -61,6 +61,19 @@ function RepostIcon({ size, color }: { size: number; color: string }) {
   );
 }
 
+// The other three actions drawn with the same thick stroke as the repost arrows (Tyson 07/12). The paper plane has
+// no fold line down its middle.
+const HEART_D = 'M12 20.3C10.6 19.4 4.4 15.4 3.2 11.2 2.2 7.8 4.3 4.6 7.5 4.6c1.9 0 3.4 1 4.5 2.6 1.1-1.6 2.6-2.6 4.5-2.6 3.2 0 5.3 3.2 4.3 6.6-1.2 4.2-7.4 8.2-8.8 9.1Z';
+const BUBBLE_D = 'M12 3.8a8.2 8.2 0 0 0-7.1 12.3L3.8 20.2l4.1-1.1A8.2 8.2 0 1 0 12 3.8Z';
+const PLANE_D = 'M20.6 3.4 3.4 10.2l7.1 3.3 3.3 7.1 6.8-17.2Z';
+function BoldIcon({ d, size, color, filled }: { d: string; size: number; color: string; filled?: boolean }) {
+  return (
+    <Svg width={size} height={size} viewBox="0 0 24 24">
+      <Path d={d} stroke={color} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" fill={filled ? color : 'none'} />
+    </Svg>
+  );
+}
+
 export function LoopPost({ post }: { post: Post }) {
   const t = useT();
   const { theme } = useTheme();
@@ -105,16 +118,16 @@ export function LoopPost({ post }: { post: Post }) {
   const actions = (
     <>
       <Tap kind="button" radius={16} haptic="light" onPress={like} hitSlop={6} accessibilityLabel={t('cm.like')}>
-        <Ionicons name={post.liked ? 'heart' : 'heart-outline'} size={23} color={post.liked ? '#E5484D' : iconC} />
+        <BoldIcon d={HEART_D} size={24} color={post.liked ? '#E5484D' : iconC} filled={post.liked} />
       </Tap>
       <Tap kind="button" radius={16} onPress={() => { comments.current?.showAll(); comments.current?.focus(); }} hitSlop={6} accessibilityLabel={t('community.comments')}>
-        <Ionicons name="chatbubble-outline" size={21} color={iconC} />
+        <BoldIcon d={BUBBLE_D} size={23} color={iconC} />
       </Tap>
       <Tap kind="button" radius={16} onPress={repost} disabled={mine} hitSlop={6} accessibilityLabel={t('community.reposted')} style={{ opacity: mine ? 0.35 : 1 }}>
         <RepostIcon size={23} color={post.reposted ? theme.colors.accentText : iconC} />
       </Tap>
       <Tap kind="button" radius={16} onPress={share} hitSlop={6} accessibilityLabel={t('sheet.share')}>
-        <Ionicons name="paper-plane-outline" size={21} color={iconC} />
+        <BoldIcon d={PLANE_D} size={23} color={iconC} />
       </Tap>
     </>
   );
