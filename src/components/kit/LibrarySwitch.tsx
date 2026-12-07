@@ -11,10 +11,12 @@ import { Tap } from '../Tap';
 import { GlassFill } from '../Glass';
 import { useTheme } from '../../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../../theme/pop';
+import { isLightBg } from '../../theme/accents';
 
 const EASE_OUT = Easing.bezier(0.23, 1, 0.32, 1);
-const TRACK_H = 52;
-const INSET = 5;
+// direction A (07/12): 40 pt, sentence case; the chosen side is white on light themes, a lighter grey on dark ones
+const TRACK_H = 40;
+const INSET = 3;
 
 // "#RRGGBB" + alpha
 const alpha = (hex: string, a: number) => hex.slice(0, 7) + Math.round(a * 255).toString(16).padStart(2, '0');
@@ -23,6 +25,7 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
   const { theme } = useTheme();
   const pop = popMode.on;
   const { text, textSecondary } = theme.colors;
+  const light = isLightBg(theme.colors.bg);
   const [w, setW] = useState(0);
   const segW = w > 0 ? (w - INSET * 2) / options.length : 0;
   const x = useSharedValue(0);
@@ -42,7 +45,7 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
       }}
       style={[
         styles.track,
-        { backgroundColor: alpha(text, 0.07), borderColor: alpha(text, 0.06) },
+        { backgroundColor: alpha(text, light ? 0.05 : 0.07), borderColor: 'transparent' },
         pop && { borderWidth: popMode.line, borderColor: popMode.ink },
       ]}
     >
@@ -51,7 +54,8 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
           pointerEvents="none"
           style={[
             styles.thumb,
-            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : alpha(text, 0.13), borderColor: pop ? popMode.ink : alpha(text, 0.08) },
+            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : light ? '#FFFFFF' : alpha(text, 0.14), borderColor: pop ? popMode.ink : 'transparent' },
+            light && !pop && { boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' },
             pop && { borderWidth: popMode.line },
             thumbStyle,
           ]}
@@ -71,8 +75,8 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
             accessibilityLabel={label}
             style={styles.seg}
           >
-            <Text numberOfLines={1} style={[styles.segText, { color: on ? (pop ? '#111111' : text) : textSecondary }]}>
-              {label.toUpperCase()}
+            <Text numberOfLines={1} style={[styles.segText, { color: on ? (pop ? '#111111' : text) : textSecondary, fontWeight: on ? '700' : '600' }]}>
+              {label}
             </Text>
           </Tap>
         );
@@ -123,7 +127,7 @@ const styles = StyleSheet.create({
   track: { height: TRACK_H, borderRadius: TRACK_H / 2, borderCurve: 'continuous', borderWidth: 1, flexDirection: 'row', padding: INSET, overflow: 'hidden' },
   thumb: { position: 'absolute', top: INSET, left: INSET, bottom: INSET, borderRadius: (TRACK_H - INSET * 2) / 2, borderWidth: 1 },
   seg: { flex: 1, alignItems: 'center', justifyContent: 'center' },
-  segText: { fontSize: 14.5, fontWeight: '800', letterSpacing: 0.6 },
+  segText: { fontSize: 14 },
   pill: { height: PILL_H, borderRadius: PILL_H / 2, flexDirection: 'row', alignItems: 'center', paddingLeft: 8, paddingRight: 5, gap: 4, overflow: 'visible' },
   filterBtn: { width: 40, height: 36, alignItems: 'center', justifyContent: 'center' },
   avWrap: { width: AV, height: AV },

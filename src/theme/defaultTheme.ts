@@ -32,7 +32,7 @@ export const defaultTheme: Theme = {
   },
   // look phải có sẵn ở đây: merge() chỉ giữ các trường có trong theme mặc định, thiếu là kiểu player đã chọn bị mất mỗi lần mở app
   player: { lyricLook: 'glow', look: 'classic' },
-  library: { layout: 'list', order: [] },
+  library: { layout: 'covers2', order: [] }, // direction A (07/12): big covers by default
   home: {
     sections: ['myPlaylists', 'recent', 'trending', 'topArtists', 'recommended', 'playlistPicks'],
     hidden: [],

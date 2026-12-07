@@ -28,7 +28,7 @@ import { Reorderable } from '../components/Reorderable';
 import { ReorderableScrollView } from '../components/ReorderableScrollView';
 import { ProfileFeed } from '../components/ProfileFeed';
 import { StretchyBg } from '../components/Stretchy';
-import Animated, { FadeInDown, FadeOut, useSharedValue } from 'react-native-reanimated';
+import Animated, { FadeInDown, FadeOut, useReducedMotion, useSharedValue } from 'react-native-reanimated';
 import { useRotateEnter } from '../components/rotateEnter';
 import { useDockCollapse } from '../components/dockCollapse';
 import { useRenderProbe } from '../components/JankMonitor';
@@ -44,14 +44,17 @@ import { openMyQr } from '../components/QrSheet';
 import { getMyFollowingCount, useShowListening } from '../data/presence';
 import { getMyFollowers } from '../data/community';
 import { userLink } from '../data/shareLink';
-import { getHoursThisMonth, useDbVersion } from '../data/db';
+import { getHoursThisMonth, kvGet, kvSet, useDbVersion } from '../data/db';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { Share } from 'react-native';
+import { isLightBg } from '../theme/accents';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { CLUSTER_H, CLUSTER_W, TopCluster } from '../components/TopCluster';
 import type { ProfileTab } from '../components/ProfileFeed';
 
 const H_PAD = 16;
+const NEW_ID = '__new_playlist';
+const NEW_ITEM = { id: NEW_ID, key: NEW_ID, kind: 'playlist', title: '' } as unknown as LibraryEntry & { id: string };
 const COVER_H = 520; // chiều cao vùng ảnh bìa: phủ phần đầu trang rồi mờ dần xuống tận danh sách
 
 // Màu "#RRGGBB" thêm độ trong suốt (0..1)
@@ -181,6 +184,13 @@ export function LibraryScreen() {
   const [query, setQuery] = useState('');
 
   const layout = theme.library.layout;
+  // Direction A (07/12): the big-cover grid becomes the Library's look; switch everyone once, after that the layout
+  // button keeps whatever they pick
+  useEffect(() => {
+    if (kvGet<boolean>('lib:dirA')) return;
+    kvSet('lib:dirA', true);
+    if (layout === 'list' || layout === 'columns') setLibraryLayout('covers2');
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const innerW = (landscape ? width * 0.6 : width) - H_PAD * 2; // ngang: danh sách nằm ở cột phải 
   const { text, textSecondary, accent, accentText, surface } = theme.colors;
 
@@ -280,7 +290,8 @@ export function LibraryScreen() {
 
   // Kéo đổi thứ tự khi đang lọc (vd chỉ Playlists): đặt lại thứ tự các mục đang hiện vào đúng các chỗ của chúng
   // trong thứ tự chung, các mục bị ẩn (album, nghệ sĩ) giữ nguyên chỗ cũ
-  const reorderSubset = (ids: string[]) => {
+  const reorderSubset = (raw: string[]) => {
+    const ids = raw.filter((x) => x !== NEW_ID); // the New playlist tile is not part of the order
     const full = ordered.map((x) => x.id);
     const shown = new Set(ids);
     let k = 0;
@@ -345,6 +356,13 @@ export function LibraryScreen() {
   );
 
   // ----- Các kiểu hiển thị -----
+  const reducedMotion = useReducedMotion();
+  // the New playlist tile ends the cover grids (direction A); list layouts keep the button under the list
+  const coverGrid = !pop && (layout === 'covers2' || layout === 'covers3');
+  const withNewTile = coverGrid && !query.trim() && !onlyDl;
+  const flatFill = isLightBg(theme.colors.bg) ? 'rgba(0,0,0,0.05)' : 'rgba(255,255,255,0.07)';
+  const shortSubOf = (i: Item) =>
+    i.kind === 'liked' || i.kind === 'local' ? t('col.songs', { n: Number(i.subtitle) || 0 }) : i.kind === 'artist' ? t('kind.artist') : subtitleOf(i);
   const renderItems = () => {
     if (items.length === 0) {
       return <Text style={{ color: textSecondary, marginTop: 24 }}>{t(library.length <= 1 && filter === 'all' && !query.trim() ? 'lib.empty' : 'lib.noResults')}</Text>;
@@ -426,19 +444,38 @@ export function LibraryScreen() {
       const gap = 14;
       const w = (innerW - gap * (cols - 1)) / cols;
       grid = { columns: cols, cellWidth: w, gapX: gap, gapY: gap };
-      renderItem = (it) =>
-        tap(
-          it,
-          <View>
-            <CoverBox item={it} size={w} radius={6} />
-            <Text numberOfLines={1} style={{ color: text, fontSize: 14, fontWeight: '600', marginTop: 8, textAlign: it.kind === 'artist' ? 'center' : 'left' }}>
-              {titleOf(it)}
-            </Text>
-            <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, marginTop: 2, textAlign: it.kind === 'artist' ? 'center' : 'left' }}>
-              {subtitleOf(it)}
-            </Text>
-          </View>
+      // direction A (07/12): big covers, no frame or shadow, name + count under; the last cell is "New playlist".
+      // Cells come in one after another when the grid is built (Reduce Motion: they just appear)
+      renderItem = (it) => {
+        const k = it.id === NEW_ID ? Math.min(items.length, 7) : items.indexOf(it);
+        const enterAnim = !reducedMotion && k >= 0 && k < 8 ? FadeInDown.delay(k * 40).duration(260) : undefined;
+        if (it.id === NEW_ID) {
+          return (
+            <Animated.View entering={enterAnim}>
+              <Tap kind="card" radius={16} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
+                <View style={[styles.newTile, { width: w, height: w, borderColor: theme.colors.textSecondary + '66' }]}>
+                  <Ionicons name="add" size={30} color={text} />
+                </View>
+                <Text numberOfLines={1} style={[styles.gridTitle, { color: text }]}>{t('lib.newPlaylist')}</Text>
+                <Text numberOfLines={1} style={[styles.gridSub, { color: textSecondary }]}>{t('lib.newPlaylistSub')}</Text>
+              </Tap>
+            </Animated.View>
+          );
+        }
+        const align = it.kind === 'artist' ? ('center' as const) : ('left' as const);
+        return (
+          <Animated.View entering={enterAnim}>
+            {tap(
+              it,
+              <View>
+                <CoverBox item={it} size={w} radius={16} />
+                <Text numberOfLines={1} style={[styles.gridTitle, { color: text, textAlign: align }]}>{titleOf(it)}</Text>
+                <Text numberOfLines={1} style={[styles.gridSub, { color: textSecondary, textAlign: align }]}>{shortSubOf(it)}</Text>
+              </View>
+            )}
+          </Animated.View>
         );
+      };
     }
 
     return (
@@ -446,7 +483,7 @@ export function LibraryScreen() {
       <Reorderable
         // Đổi kiểu hiển thị hoặc bề rộng thì dựng lại để đo chiều cao ô từ đầu
         key={`${layout}:${Math.round(grid.cellWidth)}`}
-        data={items}
+        data={withNewTile ? [...items, NEW_ITEM] : items}
         enabled={reorderable}
         columns={grid.columns}
         cellWidth={grid.cellWidth}
@@ -463,8 +500,10 @@ export function LibraryScreen() {
     <>
         {/* Bento toolbar (04/12): row 1 = search (3) + add (1), row 2 = sort (2) + downloaded only (1) + layout (1).
             Cells are sized with flex, never fixed widths, so nothing runs past the right edge at any phone width */}
-        <View style={{ paddingHorizontal: H_PAD, marginTop: 16, gap: 12 }}>
-          <View style={{ flexDirection: 'row', gap: 12 }}>
+        <View style={{ paddingHorizontal: H_PAD, marginTop: pop ? 16 : 12, gap: 12 }}>
+          <View style={{ flexDirection: 'row', gap: pop ? 12 : 6, alignItems: 'center' }}>
+            {pop ? (
+              <>
             <View style={{ flex: 1, minWidth: 0, justifyContent: 'center' }}>
               <PopInput
                 value={query}
@@ -496,6 +535,35 @@ export function LibraryScreen() {
               icon={<Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={23} color={onlyDl && popMode.on ? '#111111' : text} />}
             />
             <PopButton height={48} square onPress={cycleLayout} accessibilityLabel="layout" icon={<Ionicons name={LAYOUT_ICON[layout]} size={21} color={text} />} />
+              </>
+            ) : (
+              <>
+                {/* direction A (07/12): a flat search field, then two plain icon buttons — no boxes */}
+                <View style={[styles.flatField, { backgroundColor: flatFill }]}>
+                  <Ionicons name="search" size={17} color={textSecondary} />
+                  <TextInput
+                    value={query}
+                    onChangeText={setQuery}
+                    placeholder={t('lib.searchPlaceholder')}
+                    placeholderTextColor={textSecondary}
+                    returnKeyType="search"
+                    autoCorrect={false}
+                    style={{ flex: 1, color: text, fontSize: 15, paddingVertical: 0 }}
+                  />
+                  {query.length > 0 && (
+                    <Tap kind="button" radius={12} onPress={() => setQuery('')} hitSlop={8} accessibilityLabel="clear">
+                      <Ionicons name="close-circle" size={18} color={textSecondary} />
+                    </Tap>
+                  )}
+                </View>
+                <Tap kind="button" radius={22} onPress={() => setOnlyDownloaded(!onlyDl)} accessibilityLabel={t('lib.onlyDownloaded')} accessibilityState={{ selected: onlyDl }} style={styles.iconBtn}>
+                  <Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={25} color={onlyDl ? theme.colors.accentText : text} />
+                </Tap>
+                <Tap kind="button" radius={22} onPress={cycleLayout} accessibilityLabel="layout" style={styles.iconBtn}>
+                  <Ionicons name={LAYOUT_ICON[layout]} size={22} color={text} />
+                </Tap>
+              </>
+            )}
           </View>
         </View>
         {/* One-time note: playlists became public by default (04/12) */}
@@ -680,7 +748,7 @@ export function LibraryScreen() {
               <>
                 {listControls}
                 <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>{renderItems()}</View>
-                {addRow}
+                {!withNewTile && addRow}
               </>
             )}
           </ReorderableScrollView>
@@ -748,7 +816,7 @@ export function LibraryScreen() {
         <View style={{ paddingHorizontal: H_PAD, marginTop: 16 }}>
           {renderItems()}
         </View>
-        {addRow}
+        {!withNewTile && addRow}
         </>
         )}
       </Animated.View>
@@ -761,6 +829,11 @@ export function LibraryScreen() {
 }
 
 const styles = StyleSheet.create({
+  flatField: { flex: 1, height: 42, borderRadius: 21, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 },
+  iconBtn: { width: 44, height: 44, alignItems: 'center', justifyContent: 'center' },
+  newTile: { borderRadius: 16, borderCurve: 'continuous', borderWidth: 1.5, borderStyle: 'dashed', alignItems: 'center', justifyContent: 'center' },
+  gridTitle: { fontSize: 14, fontWeight: '700', marginTop: 8 },
+  gridSub: { fontSize: 12, fontWeight: '600', marginTop: 2 },
   libHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', height: 44 },
   libMore: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center' },
   popCover: { height: 180, borderRadius: 18, borderCurve: 'continuous' },
