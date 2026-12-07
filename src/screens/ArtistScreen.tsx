@@ -151,13 +151,15 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
                   <Ionicons name="person" size={96} color={textSecondary} />
                 </View>
               )}
-              {!isPop && (
-                <MaskedView style={[StyleSheet.absoluteFill, { top: HERO_H * 0.54 }]} maskElement={<LinearGradient colors={['transparent', '#000']} locations={[0, 0.55]} style={{ flex: 1 }} />}>
-                  <BlurView intensity={30} tint="dark" style={StyleSheet.absoluteFill} />
-                </MaskedView>
-              )}
               <LinearGradient colors={['rgba(0,0,0,0.3)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.45)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
             </FadeBottom>
+            {/* the lower part of the photo blurs in gradually. A sibling of FadeBottom, not inside it: two masks
+                nested drew the blur at the top of the screen with a hard edge on iPhone (Tyson 07/12) */}
+            {!isPop && (
+              <MaskedView style={styles.heroBlur} maskElement={<LinearGradient colors={['transparent', '#000']} locations={[0, 0.6]} style={{ flex: 1 }} />}>
+                <BlurView intensity={30} tint={theme.colors.glassTint === 'dark' ? 'dark' : 'light'} style={{ flex: 1 }} />
+              </MaskedView>
+            )}
           </StretchyBg>
           <View style={styles.heroBottom}>
             <Text numberOfLines={2} style={[styles.name, { color: isPop ? text : '#FFFFFF' }]}>{name}</Text>
@@ -331,6 +333,7 @@ const styles = StyleSheet.create({
     position: 'absolute', zIndex: 3, width: 42, height: 42,
     backgroundColor: 'rgba(0,0,0,0.35)', alignItems: 'center', justifyContent: 'center',
   },
+  heroBlur: { position: 'absolute', left: 0, right: 0, bottom: 0, height: Math.round(HERO_H * 0.46) },
   heroBottom: { position: 'absolute', left: PAD, right: PAD, bottom: 18, alignItems: 'center' },
   name: { fontSize: 40, fontWeight: '800', letterSpacing: -1.2, lineHeight: 42, textAlign: 'center' },
   heroSub: { fontSize: 14, marginTop: 6, opacity: 0.75 },
