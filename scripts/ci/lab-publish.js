@@ -28,9 +28,19 @@ const MIME = {
 const b64url = (buf) => buf.toString('base64').replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const publicUrl = (p) => `${SUPABASE}/storage/v1/object/public/${BUCKET}/${p}`;
 
+// Content-hashed files that are already there come back as a "duplicate" error (409), sometimes with no message at all
+// (07/12 run failed on "<none>"): that is fine. Anything else is retried a few times before giving up.
 async function put(objectPath, body, contentType, upsert) {
-  const { error } = await db.storage.from(BUCKET).upload(objectPath, body, { contentType, upsert, cacheControl: upsert ? '0' : '31536000' });
-  if (error && !/exists|Duplicate/i.test(error.message)) throw new Error(`${objectPath}: ${error.message}`);
+  for (let attempt = 1; ; attempt++) {
+    const { error } = await db.storage.from(BUCKET).upload(objectPath, body, { contentType, upsert, cacheControl: upsert ? '0' : '31536000' });
+    if (!error) return;
+    const status = String(error.statusCode ?? error.status ?? '');
+    const msg = String(error.message ?? '');
+    if (!upsert && (status === '409' || /exists|duplicate/i.test(msg) || /exists|duplicate/i.test(JSON.stringify(error)))) return;
+    if (attempt >= 4) throw new Error(`${objectPath}: ${msg || status || JSON.stringify(error)}`);
+    console.log(`retry ${attempt} for ${objectPath}: ${msg || status || JSON.stringify(error)}`);
+    await new Promise((r) => setTimeout(r, 1500 * attempt));
+  }
 }
 
 async function asset(rel, contentType, ext) {
