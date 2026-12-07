@@ -327,7 +327,15 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
     if (c.kind === 'custom') return c.body({ close, colors, dark });
     if (c.kind === 'song' || c.kind === 'actions') {
       const actions = c.kind === 'song' ? songActions(c.track, c.extra) : c.actions;
-      return actions.map((a, i) => <ActionRow key={`${i}:${a.label}`} a={a} colors={colors} onClose={close} />);
+      // Bento grid (Tyson 07/12): two tiles a row; a lone last tile, chip rows and destructive actions take the full width
+      return (
+        <View style={styles.bento}>
+          {actions.map((a, i) => {
+            const wide = !!a.chips || !!a.destructive || (i === actions.length - 1 && i % 2 === 0 && !actions.slice(0, i).some((x) => x.chips || x.destructive));
+            return <BentoTile key={`${i}:${a.label}`} a={a} colors={colors} onClose={close} wide={wide} dark={dark} />;
+          })}
+        </View>
+      );
     }
     if (c.kind === 'playlists') {
       const lists = getPlaylists();
@@ -487,6 +495,10 @@ const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingHorizontal: 20, paddingBottom: 14, borderBottomWidth: StyleSheet.hairlineWidth },
   titleBar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingBottom: 10 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 16, paddingHorizontal: 20, height: 56 },
+  bento: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, paddingHorizontal: 16, paddingTop: 6, paddingBottom: 8 },
+  tile: { flexBasis: '46%', flexGrow: 1, height: 84, borderRadius: 20, borderCurve: 'continuous', padding: 14, justifyContent: 'space-between' },
+  tileWide: { flexBasis: '100%' },
+  tileLabel: { fontSize: 15, fontWeight: '700' },
   rowIcon: { width: 28, alignItems: 'center' },
   rowLabel: { flex: 1, fontSize: 17, fontWeight: '600' },
   listRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingHorizontal: 20, paddingVertical: 8 },
@@ -537,6 +549,47 @@ function ChipsRow({ a, colors, onClose }: { a: SheetAction; colors: Colors; onCl
     </View>
   );
 }
+
+function BentoTile({ a, colors, onClose, wide, dark }: { a: SheetAction; colors: Colors; onClose: () => void; wide: boolean; dark: boolean }) {
+  const fill = dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)';
+  if (a.chips) {
+    return (
+      <View style={[styles.tile, styles.tileWide, { backgroundColor: fill, paddingHorizontal: 0, paddingVertical: 4, height: undefined }]}>
+        <ChipsRow a={a} colors={colors} onClose={onClose} />
+      </View>
+    );
+  }
+  const color = a.destructive ? DANGER : colors.text;
+  return (
+    <Tap
+      kind="card"
+      radius={20}
+      haptic={a.destructive ? 'medium' : false}
+      onPress={() => {
+        if (a.busy) return;
+        if (!a.keepOpen) onClose();
+        a.run();
+      }}
+      accessibilityLabel={a.label}
+      accessibilityState={{ selected: !!a.on }}
+      style={[
+        styles.tile,
+        wide && styles.tileWide,
+        { backgroundColor: a.destructive ? 'rgba(229,72,77,0.14)' : fill },
+        a.on && { borderWidth: 1.5, borderColor: colors.accentText },
+        wide && { flexDirection: 'row', alignItems: 'center', height: 60, gap: 12 },
+      ]}
+    >
+      {a.busy ? (
+        <ActivityIndicator color={colors.textSecondary} />
+      ) : (
+        <Ionicons name={a.icon} size={24} color={a.on ? colors.accentText : a.destructive ? DANGER : colors.text} />
+      )}
+      <Text numberOfLines={2} style={[styles.tileLabel, { color }, wide && { flex: 1 }]}>{a.label}</Text>
+    </Tap>
+  );
+}
+void ActionRow;
 
 function ActionRow({ a, colors, onClose }: { a: SheetAction; colors: Colors; onClose: () => void }) {
   if (a.chips) return <ChipsRow a={a} colors={colors} onClose={onClose} />;

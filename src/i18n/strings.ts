@@ -270,7 +270,7 @@ export const vi = {
   'home.picksNote': 'Tạm lấy từ YouTube Music. Khi có tài khoản, đây sẽ là playlist công khai của người dùng ZYX.',
   'home.picksEmpty': 'Chưa có playlist nào để gợi ý.',
   'home.edit.title': 'Chỉnh Home',
-  'home.edit.hint': 'Bật/tắt từng khối và dùng mũi tên để đổi thứ tự.',
+  'home.edit.hint': 'Chạm một ô để ẩn / hiện, dùng mũi tên để đổi thứ tự.',
   'home.allHidden': 'Bạn đã tắt hết các khối. Bấm nút ở góc trên để bật lại.',
 
   // Trang playlist / album
@@ -1148,7 +1148,7 @@ export const en: Record<StringKey, string> = {
   'home.picksNote': 'From YouTube Music for now. Once accounts are live, this will show public playlists from ZYX users.',
   'home.picksEmpty': 'No playlists to suggest yet.',
   'home.edit.title': 'Edit Home',
-  'home.edit.hint': 'Turn sections on or off and use the arrows to reorder them.',
+  'home.edit.hint': 'Tap a tile to show or hide it; use the arrows to reorder.',
   'home.allHidden': 'All sections are hidden. Tap the button at the top to turn them back on.',
 
   'col.songs': '{n} songs',

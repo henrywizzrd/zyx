@@ -779,18 +779,39 @@ export function EditHome({ onClose, bare }: { onClose?: () => void; bare?: boole
       </View>
       )}
       <Text style={{ color: textSecondary, fontSize: 13, marginBottom: 8 }}>{t('home.edit.hint')}</Text>
-      {sections.map((s, i) => (
-        <View key={s} style={styles.editRow}>
-          <Switch value={!hidden.includes(s)} onValueChange={(v) => toggle(s, v)} trackColor={{ true: accent, false: theme.colors.switchOff }} />
-          <Text style={{ flex: 1, color: text, fontSize: 15, fontWeight: '600' }}>{t(`home.section.${s}`)}</Text>
-          <Tap kind="button" radius={12} onPress={() => move(i, -1)} hitSlop={8} disabled={i === 0} style={{ opacity: i === 0 ? 0.3 : 1 }}>
-            <Ionicons name="chevron-up" size={22} color={text} />
-          </Tap>
-          <Tap kind="button" radius={12} onPress={() => move(i, 1)} hitSlop={8} disabled={i === sections.length - 1} style={{ opacity: i === sections.length - 1 ? 0.3 : 1 }}>
-            <Ionicons name="chevron-down" size={22} color={text} />
-          </Tap>
-        </View>
-      ))}
+      {/* Bento (07/12): one tile per section, two a row. Tap a tile to show / hide it; the arrows move it earlier / later */}
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
+        {sections.map((s, i) => {
+          const on = !hidden.includes(s);
+          const tileFill = theme.colors.glassTint === 'dark' || theme.colors.text.toUpperCase() === '#FFFFFF' ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)';
+          return (
+            <Tap
+              key={s}
+              kind="card"
+              radius={20}
+              haptic="select"
+              onPress={() => toggle(s, !on)}
+              accessibilityRole="switch"
+              accessibilityState={{ checked: on }}
+              accessibilityLabel={t(`home.section.${s}`)}
+              style={[styles.editTile, { backgroundColor: tileFill }, on && { borderWidth: 1.5, borderColor: accent }]}
+            >
+              <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
+                <Ionicons name={on ? 'checkmark-circle' : 'ellipse-outline'} size={22} color={on ? accentText : textSecondary} />
+                <View style={{ flexDirection: 'row', gap: 2 }}>
+                  <Tap kind="button" radius={12} onPress={() => move(i, -1)} hitSlop={6} disabled={i === 0} accessibilityLabel="move earlier" style={{ opacity: i === 0 ? 0.25 : 1, padding: 2 }}>
+                    <Ionicons name="chevron-back" size={18} color={text} />
+                  </Tap>
+                  <Tap kind="button" radius={12} onPress={() => move(i, 1)} hitSlop={6} disabled={i === sections.length - 1} accessibilityLabel="move later" style={{ opacity: i === sections.length - 1 ? 0.25 : 1, padding: 2 }}>
+                    <Ionicons name="chevron-forward" size={18} color={text} />
+                  </Tap>
+                </View>
+              </View>
+              <Text numberOfLines={2} style={{ color: on ? text : textSecondary, fontSize: 15, fontWeight: '700' }}>{t(`home.section.${s}`)}</Text>
+            </Tap>
+          );
+        })}
+      </View>
     </View>
   );
 }
@@ -1047,6 +1068,7 @@ const styles = StyleSheet.create({
   chipName: { fontSize: 13, fontWeight: '700' },
   chipSub: { fontSize: 11.5, marginTop: 1 },
   editBox: { borderRadius: 12, padding: 14, marginBottom: 24 },
+  editTile: { flexBasis: '46%', flexGrow: 1, height: 96, borderRadius: 20, borderCurve: 'continuous', padding: 14, justifyContent: 'space-between' },
   editRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
   sectionHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 12, gap: 8 },
   sectionTitle: { fontSize: 20, fontWeight: '800', flexShrink: 1 },
