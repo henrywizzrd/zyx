@@ -78,6 +78,9 @@ export function Tap({ kind = 'button', radius = 14, shadow = 'none', haptic: hk 
       ref={ref}
       accessibilityRole="button"
       disabled={disabled}
+      // Rows sit in scrolling lists: wait a moment before lighting up, so a finger that starts a scroll on a row
+      // doesn't light it (the scroll takes the touch before the delay ends). iOS lists do the same (07/12)
+      unstable_pressDelay={kind === 'row' ? 110 : undefined}
       onPressIn={(e) => {
         p.set(reduced ? withTiming(1, { duration: 90 }) : withSpring(1, SQUISH));
         onPressIn?.(e);
