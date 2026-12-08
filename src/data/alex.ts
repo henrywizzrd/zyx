@@ -6,7 +6,7 @@ import { kvGet, kvSet } from './db';
 
 export type AlexPalette = 'violet' | 'noel' | 'ocean' | 'sunset';
 export type AlexAccessory = 'none' | 'hat' | 'phones';
-export type AlexMood = 'open' | 'blink' | 'happy' | 'sleepy';
+export type AlexMood = 'open' | 'blink' | 'happy' | 'sleepy' | 'sad' | 'asleep'; // sad: listening little; asleep: after midnight
 export const ALEX_PALETTES: AlexPalette[] = ['violet', 'noel', 'ocean', 'sunset'];
 export const ALEX_ACCESSORIES: AlexAccessory[] = ['none', 'hat', 'phones'];
 
@@ -65,6 +65,8 @@ const EYES = {
   blink: { s: require('../../assets/alex/eyes_blink_126.png'), l: require('../../assets/alex/eyes_blink_510.png') },
   happy: { s: require('../../assets/alex/eyes_happy_126.png'), l: require('../../assets/alex/eyes_happy_510.png') },
   sleepy: { s: require('../../assets/alex/eyes_sleepy_126.png'), l: require('../../assets/alex/eyes_sleepy_510.png') },
+  sad: { s: require('../../assets/alex/eyes_sad_126.png'), l: require('../../assets/alex/eyes_sad_510.png') },
+  asleep: { s: require('../../assets/alex/eyes_asleep_126.png'), l: require('../../assets/alex/eyes_asleep_510.png') },
 };
 const ACC = {
   hat: {

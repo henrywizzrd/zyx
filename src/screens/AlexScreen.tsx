@@ -35,7 +35,7 @@ const LOCKED: { icon: React.ComponentProps<typeof Ionicons>['name']; key: String
   { icon: 'glasses-outline', key: 'alex.acc.glasses', days: 30 },
   { icon: 'happy-outline', key: 'alex.acc.ears', days: 60 },
 ];
-const MOODS: AlexMood[] = ['open', 'happy', 'sleepy', 'blink'];
+const MOODS: AlexMood[] = ['open', 'happy', 'sad', 'sleepy', 'asleep', 'blink'];
 
 export function AlexScreen() {
   const { theme } = useTheme();

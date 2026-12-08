@@ -1062,6 +1062,14 @@ export const vi = {
   "player.pause": "Tạm dừng",
   "player.next": "Bài tiếp theo",
   "player.prev": "Bài trước",
+  "alexSay.morning": "Chào buổi sáng, {name}! Thử",
+  "alexSay.busy": "Đang làm/học hả? Tiếp năng lượng nè",
+  "alexSay.lunch": "Nghỉ trưa chút nè, {name}",
+  "alexSay.fun": "Giải trí chút hong?",
+  "alexSay.bed": "Ngủ chưa? Nghe cái này cho dễ ngủ",
+  "alexSay.asleep": "💤 zzz… suỵt, nhỏ tiếng thôi nhé",
+  "alex.mood.sad": "Buồn",
+  "alex.mood.asleep": "Ngủ",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2107,4 +2115,12 @@ export const en: Record<StringKey, string> = {
   "player.pause": "Pause",
   "player.next": "Next song",
   "player.prev": "Previous song",
+  "alexSay.morning": "Good morning, {name}! Try",
+  "alexSay.busy": "Working or studying? Here's some energy",
+  "alexSay.lunch": "Lunch break, {name}",
+  "alexSay.fun": "Time for some fun?",
+  "alexSay.bed": "Still up? This helps you sleep",
+  "alexSay.asleep": "💤 zzz… shh, keep it down",
+  "alex.mood.sad": "Sad",
+  "alex.mood.asleep": "Asleep",
 };

@@ -180,6 +180,11 @@ export function recordPlay(t: Track, ctx: PlayContext) {
   changed();
 }
 
+// How many songs were played since a moment (Alex's mood: listening a lot / a little)
+export function getPlayCountSince(since: number): number {
+  return safe(0, (d) => d.getFirstSync<{ n: number }>('SELECT COUNT(*) AS n FROM play_history WHERE played_at >= ?', [since])?.n ?? 0);
+}
+
 // Days (local time, YYYY-MM-DD) on which at least one song was played, newest first — for the listening streak
 export function getPlayDays(limit = 400): string[] {
   return safe([], (d) =>

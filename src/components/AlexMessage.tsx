@@ -22,6 +22,7 @@ import { getStreak, markUnlockSeen, spendFreeze, wearBorder, dayKey, BORDERS, ty
 import { kvGet, kvSet } from '../data/db';
 import { usePlayerPick } from '../player/PlayerProvider';
 import type { AlexMood } from '../data/alex';
+import { useAlexNow } from '../data/alexBrain';
 import { log } from '../data/applog';
 
 type Kind = 'unlock' | 'risk' | 'hello';
@@ -182,6 +183,7 @@ export function AlexButton({ size = 44 }: { size?: number }) {
   const { push } = useNav();
   const t = useT();
   const dot = useUnread();
+  const { mood } = useAlexNow(); // his eyes follow the hour and how much the user has been listening
   return (
     <Tap
       kind="button"
@@ -194,7 +196,7 @@ export function AlexButton({ size = 44 }: { size?: number }) {
       accessibilityLabel={t('alex.open')}
       style={{ width: size, height: size }}
     >
-      <Alex size={size} />
+      <Alex size={size} mood={mood} />
       {dot && <View style={styles.dot} />}
     </Tap>
   );
