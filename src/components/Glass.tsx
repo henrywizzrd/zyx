@@ -13,6 +13,7 @@ import { SmartImage } from './Cover';
 import { isLens, LENS, rimShadow, type GlassMaterial } from './glass/materials';
 import { useGlassBackdrop } from './glass/backdropContext';
 import { useLiquidEpoch } from './glass/liquidEpoch';
+import { useGlassA11y } from '../theme/a11y';
 // Skia only on iOS / Android (web has no refraction)
 const LensMod: typeof import('./glass/Lens') | null = Platform.OS === 'web' ? null : require('./glass/Lens');
 const Lens = LensMod?.Lens ?? null;
@@ -182,6 +183,7 @@ export function GlassFill({
   const noLens = useContext(NoLensCtx);
   const backdrop = useGlassBackdrop();
   const liquidEpoch = useLiquidEpoch(chrome);
+  const a11y = useGlassA11y();
   const glassRgb = forceDark ? '22,22,26' : theme.colors.glassRgb;
   const glassTint = forceDark ? 'dark' : theme.colors.glassTint;
   const g = useGlass();
@@ -202,6 +204,21 @@ export function GlassFill({
           { borderRadius: radius, borderCurve: 'circular', backgroundColor: fill, borderWidth: popMode.line, borderColor: ink },
           // hard shadow on this same view (see glassShadow). solid 0 = a highlight inside another card: no shadow
           solid !== 0 && popMode.offset && !pressed ? { boxShadow: `${popShadowOffset(radius)}px ${popShadowOffset(radius)}px 0px ${popMode.shadow}` } : null,
+        ]}
+      />
+    );
+  }
+  // ---- Reduce Transparency (iOS setting): no blur, no refraction, no see-through — a solid sheet in the theme's
+  // surface colour with a thin edge, so text on it always has the palette's full contrast. Increase Contrast keeps
+  // the glass but gets a clearer edge (below).
+  if (a11y.reduceTransparency) {
+    return (
+      <View
+        pointerEvents="none"
+        style={[
+          StyleSheet.absoluteFill,
+          SQUIRCLE,
+          { borderRadius: radius, backgroundColor: forceDark ? '#1A1A1E' : theme.colors.surface, borderWidth: StyleSheet.hairlineWidth * 2, borderColor: dark ? 'rgba(255,255,255,0.28)' : 'rgba(0,0,0,0.22)' },
         ]}
       />
     );
@@ -274,6 +291,8 @@ export function GlassFill({
       {/* solid: things that must stay readable over anything (dock, mini player, popups) get a little more of the theme colour */}
       {solid > 0 && <View style={[StyleSheet.absoluteFill, { backgroundColor: `rgba(${glassRgb},${(solid * (img ? 0.16 : 0.3) + (Platform.OS === 'android' && !img ? 0.15 : 0)).toFixed(2)})` }]} />}
       {!!rimShadow(look.rim, dark) && <View style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, boxShadow: rimShadow(look.rim, dark) }]} />}
+      {/* Increase Contrast: a little more of the theme colour under the text and a clear edge */}
+      {a11y.moreContrast && <View style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, backgroundColor: `rgba(${glassRgb},0.35)`, borderWidth: 1, borderColor: dark ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.4)' }]} />}
     </View>
   );
 }

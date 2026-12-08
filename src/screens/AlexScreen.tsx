@@ -105,9 +105,9 @@ export function AlexScreen() {
 
       {tab === 0 && (
         <View>
-          <Text style={[styles.label, { color: textSecondary }]}>{t('alex.style')}</Text>
+          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.style')}</Text>
           <SegmentSwitch options={[t('alex.smoke'), t('alex.solid')]} index={saved.solid ? 1 : 0} onChange={(i) => pick({ solid: i === 1 })} />
-          <Text style={[styles.label, { color: textSecondary }]}>{t('alex.colors')}</Text>
+          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.colors')}</Text>
           <View style={styles.swatches}>
             {ALEX_PALETTES.map((p: AlexPalette) => {
               const on = !saved.solid && shown.palette === p;
@@ -118,7 +118,7 @@ export function AlexScreen() {
               );
             })}
           </View>
-          <Text style={[styles.label, { color: textSecondary }]}>{t('alex.seasonal')}</Text>
+          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.seasonal')}</Text>
           <View style={[styles.rowCard, glassShadow(0.4, !dark)]}>
             <GlassFill radius={18} solid={0.45} slab />
             <Text style={{ flex: 1, color: text, fontSize: 13.5 }}>{t('alex.seasonalHint')}</Text>
@@ -129,7 +129,7 @@ export function AlexScreen() {
 
       {tab === 1 && (
         <View>
-          <Text style={[styles.label, { color: textSecondary }]}>{t('alex.owned')}</Text>
+          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.owned')}</Text>
           <View style={styles.grid}>
             {ALEX_ACCESSORIES.map((a: AlexAccessory) => {
               const on = shown.accessory === a;
@@ -142,7 +142,7 @@ export function AlexScreen() {
               );
             })}
           </View>
-          <Text style={[styles.label, { color: textSecondary }]}>{t('alex.lockedTitle')}</Text>
+          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.lockedTitle')}</Text>
           <View style={styles.grid}>
             {LOCKED.map((x) => (
               <View key={x.key} style={[styles.tile, { opacity: 0.55 }]}>
