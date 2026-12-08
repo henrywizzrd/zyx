@@ -1181,6 +1181,7 @@ const styles = StyleSheet.create({
   popBox: { alignItems: 'center', justifyContent: 'center' },
 });
 
+const KEEP_POSTS = 4; // posts that stay built (hidden) while Song is showing: what fills the first screen of Feed
 const noRefresh = () => {};
 // How Home hides the page that is not chosen (Song or Feed), 08/12. NOT display: none any more.
 // Log 17:22: every switch still froze the screen ~140 ms about 0.1 s after the tap, although React now only flips a
@@ -1211,7 +1212,13 @@ function HomeList({
   if (community) feedBuilt.current = true;
   const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, feedBuilt.current);
   const { accent, accentText } = theme.colors;
-  const rows = feedBuilt.current ? (posts ?? []) : [];
+  const allRows = feedBuilt.current ? (posts ?? []) : [];
+  // On Song the hidden posts take no room (height 0), so the list believed its screen was empty and kept building more
+  // and more posts under the Song page — 5 to 9 new posts mounted during every switch to Song (log 08/12 17:33), right
+  // while the page was sliding in. On Song the list now only keeps the first few posts (already built, hidden); the
+  // rest come back, below the fold, when Feed is opened again.
+  const kept = useMemo(() => allRows.slice(0, KEEP_POSTS), [allRows]);
+  const rows = community ? allRows : kept;
   const refreshFeed = useCallback(() => refresh(true), [refresh]);
   const hide = community ? undefined : TUCKED; // see TUCKED: hidden, but never an empty size
   // a stable renderItem: with an inline one every visible post was drawn again on each tab switch (08/12 log)
