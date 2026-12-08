@@ -1094,7 +1094,8 @@ export function HomeScreen() {
   // For You and Rooms sit under the header; Community's posts are the list's rows
   const forYouShown = !community && !rooms;
   const forYouBodyEl = (
-    <Animated.View style={[{ display: forYouShown ? 'flex' : 'none' }, swapStyle]}>
+    <View pointerEvents={forYouShown ? 'auto' : 'none'} accessibilityElementsHidden={!forYouShown} importantForAccessibility={forYouShown ? 'auto' : 'no-hide-descendants'} style={forYouShown ? undefined : TUCKED}>
+    <Animated.View style={swapStyle}>
       {offline && (
         <View style={{ marginBottom: 30 }}>
           <Downloaded />
@@ -1102,6 +1103,7 @@ export function HomeScreen() {
       )}
       <SongSections sections={visibleStable} landscape={landscape} />
     </Animated.View>
+    </View>
   );
   // 07/12: Song and Live stay built once opened and are only hidden, so switching back is instant (rebuilding Song's
   // sections took ~80 ms of React plus ~130 ms of native mounting on every switch, the "delay" Tyson felt)
@@ -1180,6 +1182,14 @@ const styles = StyleSheet.create({
 });
 
 const noRefresh = () => {};
+// How Home hides the page that is not chosen (Song or Feed), 08/12. NOT display: none any more.
+// Log 17:22: every switch still froze the screen ~140 ms about 0.1 s after the tap, although React now only flips a
+// style. Cause (expo-image, ImageView.swift): an image view reloads its picture whenever its size goes from empty to
+// not empty — and display: none gives every view under it an empty size. So each time Song came back, all of its
+// ~50 covers (several of them blurred) were loaded, processed and cross-faded again on the main thread.
+// Hidden content now keeps its size: its wrapper takes no room (height 0, clipped) and is pushed far off screen,
+// so nothing is drawn, glass does not refract there, and no image notices anything.
+const TUCKED = { height: 0, overflow: 'hidden', transform: [{ translateX: 20000 }] } as const;
 // Portrait Home list: the header (greeting + tab buttons) on top, then For You / Rooms (`body`), or Community's posts as
 // rows. Posts load the first time Community opens and stay while other tabs show. Pull to refresh and older posts on
 // Community only
@@ -1203,16 +1213,18 @@ function HomeList({
   const { accent, accentText } = theme.colors;
   const rows = feedBuilt.current ? (posts ?? []) : [];
   const refreshFeed = useCallback(() => refresh(true), [refresh]);
-  const hide = useMemo(() => ({ display: community ? ('flex' as const) : ('none' as const) }), [community]);
+  const hide = community ? undefined : TUCKED; // see TUCKED: hidden, but never an empty size
   // a stable renderItem: with an inline one every visible post was drawn again on each tab switch (08/12 log)
   const renderPost = useCallback(
     ({ item }: { item: Post }) => (
       // every row follows the page's swap slide; nothing here changes between renders, so posts are not drawn again
-      <Animated.View style={[hide, swapStyle]}>
-        <Prof id="Home.post">
-          <LoopPost post={item} />
-        </Prof>
-      </Animated.View>
+      <View pointerEvents={hide ? 'none' : 'auto'} accessibilityElementsHidden={!!hide} importantForAccessibility={hide ? 'no-hide-descendants' : 'auto'} style={hide}>
+        <Animated.View style={swapStyle}>
+          <Prof id="Home.post">
+            <LoopPost post={item} />
+          </Prof>
+        </Animated.View>
+      </View>
     ),
     [hide, swapStyle]
   );
@@ -1251,11 +1263,13 @@ function HomeList({
           <Prof id="Home.header">{header}</Prof>
           <Prof id="Home.song+live">{body}</Prof>
           {feedBuilt.current && (
-            <Animated.View style={[hide, swapStyle]}>
-              <Prof id="Home.followRow">
-                <FollowRow />
-              </Prof>
-            </Animated.View>
+            <View pointerEvents={hide ? 'none' : 'auto'} accessibilityElementsHidden={!!hide} importantForAccessibility={hide ? 'no-hide-descendants' : 'auto'} style={hide}>
+              <Animated.View style={swapStyle}>
+                <Prof id="Home.followRow">
+                  <FollowRow />
+                </Prof>
+              </Animated.View>
+            </View>
           )}
         </>
       }

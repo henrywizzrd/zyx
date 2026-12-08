@@ -143,12 +143,23 @@ const TAB_SHIFT = 0;
 const TAB_IN = { duration: 180, easing: REasing.out(REasing.cubic) };
 const TAB_OUT = { duration: 140, easing: REasing.out(REasing.quad) };
 
+const PARKED = { left: 20000, right: -20000 } as const; // a hidden tab that keeps its size: far off screen
 function TabPane({ id, o, x, visible, active, pre, keepLayout, children }: { id: string; o: SharedValue<number>; x: SharedValue<number>; visible: boolean; active: boolean; pre?: boolean; keepLayout?: boolean; children: React.ReactNode }) {
   const style = useAnimatedStyle(() => ({ opacity: o.value, transform: [{ translateX: x.value }] }));
   return (
     // the refraction canvas sits outside the hidden view (see GlassLayer: fade / shift / awake)
     <GlassLayer fade={o} shift={x} awake={visible || !!pre}>
-      <RAnimated.View pointerEvents={active ? 'auto' : 'none'} style={[StyleSheet.absoluteFill, { display: visible || keepLayout ? 'flex' : 'none' }, style]}>
+      {/* keepLayout (Home), 08/12 log 17:22: coming back to Home froze the screen ~140 ms. Not the glass: expo-image
+          reloads every picture whose view goes from an empty size to a real one, and both display: none and a frozen
+          (suspended) subtree give every view inside an empty size — Home has ~50 covers. So Home is never display:
+          none and never frozen: while hidden it is parked off screen at full size (nothing is drawn there). The 07/12
+          try "kept its layout" but still froze it, and freezing hides with display: none again, so it could not help. */}
+      <RAnimated.View
+        pointerEvents={active ? 'auto' : 'none'}
+        accessibilityElementsHidden={!active}
+        importantForAccessibility={active ? 'auto' : 'no-hide-descendants'}
+        style={[StyleSheet.absoluteFill, keepLayout ? (visible ? null : PARKED) : { display: visible ? 'flex' : 'none' }, style]}
+      >
         {/* Tab đang ẩn: đóng băng, không vẽ lại cho tới khi quay lại tab đó */}
         {/* Home keeps its layout while hidden (opacity 0, frozen): putting its big tree back from display none stalled the
             screen ~110 ms on every return to Home (log 07/12 20:10) */}
@@ -157,7 +168,7 @@ function TabPane({ id, o, x, visible, active, pre, keepLayout, children }: { id:
         <GlassInside>
           <LiquidTabCtx.Provider value={id}>
             <TabFadeCtx.Provider value={o}>
-              <Freeze freeze={!visible && !pre}>{children}</Freeze>
+              <Freeze freeze={!keepLayout && !visible && !pre}>{children}</Freeze>
             </TabFadeCtx.Provider>
           </LiquidTabCtx.Provider>
         </GlassInside>
@@ -252,7 +263,7 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
         const el = render(id);
         if (!el) return null;
         return (
-          <TabPane key={id} id={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id}>
+          <TabPane key={id} id={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id} keepLayout={id === 'home'}>
             <Prof id={`tab ${id}`}>{el}</Prof>
           </TabPane>
         );
