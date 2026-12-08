@@ -4,8 +4,9 @@
 // playlists for that moment (YouTube Music playlist search), each showing its own cover; tap opens the playlist.
 // Results are kept for the day per moment, so Home does not search again on every visit.
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
+import Animated, { FadeIn } from 'react-native-reanimated';
 import { useT, type StringKey } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
 import { searchPlaylists, type Card } from '../music/ytmusic';
@@ -14,6 +15,7 @@ import { kvGet, kvSet } from '../data/db';
 import { log } from '../data/applog';
 import { dayKey } from '../data/streak';
 import { SmartImage } from './Cover';
+import { Bone, Pulse } from './Skeleton';
 import { Tap } from './Tap';
 
 export type MomentId = 'wake' | 'work' | 'study' | 'workout' | 'commute' | 'chill' | 'focus' | 'party' | 'sleep';
@@ -109,13 +111,16 @@ export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: 
       <Text style={[styles.moment, { color: theme.colors.textSecondary }]}>{t(`moment.${slot.key}` as StringKey)}</Text>
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingHorizontal: 16 }} style={{ marginHorizontal: -16 }}>
         {cards === null
-          ? [0, 1, 2].map((i) => (
-              <View key={i} style={[styles.card, { backgroundColor: theme.colors.glassTint === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)', alignItems: 'center', justifyContent: 'center' }]}>
-                {i === 0 && <ActivityIndicator color={theme.colors.textSecondary} />}
-              </View>
-            ))
+          ? (
+            <Pulse style={{ flexDirection: 'row', gap: 12 }}>
+              {[0, 1, 2].map((i) => (
+                <Bone key={i} w={150} h={170} r={20} />
+              ))}
+            </Pulse>
+          )
           : cards.map((c, i) => (
-              <Tap key={c.id} kind="card" radius={20} onPress={() => open(c)} accessibilityLabel={c.title} style={styles.card}>
+              <Animated.View key={c.id} entering={FadeIn.duration(220)}>
+              <Tap kind="card" radius={20} onPress={() => open(c)} accessibilityLabel={c.title} style={styles.card}>
                 <LinearGradient colors={GRADS[i % GRADS.length]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
                 <SmartImage url={c.thumb!} size={300} style={StyleSheet.absoluteFill} />
                 <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.78)']} locations={[0, 0.45, 1]} style={StyleSheet.absoluteFill} />
@@ -123,6 +128,7 @@ export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: 
                 <Text numberOfLines={2} style={styles.name}>{c.title}</Text>
                 {!!c.subtitle && <Text numberOfLines={1} style={styles.sub}>{c.subtitle}</Text>}
               </Tap>
+              </Animated.View>
             ))}
       </ScrollView>
     </View>

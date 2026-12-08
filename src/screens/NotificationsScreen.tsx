@@ -4,6 +4,7 @@
 // Posts, then Today and Earlier. Unread rows have a dot on the left; everything is marked read a moment after the
 // page opens (so the dots are still seen). Row actions: Join (red) on a live room that is still on, Follow back on a
 // new follower you don't follow yet. Tapping a row opens the person, the room, or Support ZYX for a milestone.
+import { RowBones } from '../components/Skeleton';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Image, RefreshControl, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -231,7 +232,9 @@ export function NotificationsScreen() {
       </View>
 
       {list === null && !failed ? (
-        <ActivityIndicator color={text} style={{ marginTop: 40 }} />
+        <View style={{ marginTop: 22 }}>
+          <RowBones count={6} rowH={64} art={44} round />
+        </View>
       ) : groups.length === 0 ? (
         <Animated.View entering={reduced ? undefined : FadeIn.duration(240)} style={styles.empty}>
           <View style={[styles.bell, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>

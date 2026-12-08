@@ -10,6 +10,7 @@ import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
 import { GlassFill, glassShadow } from '../components/Glass';
 import { Tap } from '../components/Tap';
+import { Count } from '../components/Count';
 import { Alex } from '../components/Alex';
 import { RingAvatar } from '../components/StreakAvatar';
 import { useProfile } from '../data/profile';
@@ -40,11 +41,11 @@ export function BordersScreen() {
       </View>
 
       <View style={[...card, { alignItems: 'center', paddingVertical: 22 }]}>
-        <GlassFill radius={24} solid={0.4} />
+        <GlassFill radius={24} solid={0.7} />
         <Alex size={72} mood={s.listenedToday ? 'happy' : 'open'} />
-        <Text style={[styles.big, { color: text }]}>🔥 {s.current}</Text>
-        <Text style={{ color: textSecondary, fontSize: 14 }}>{t('streak.days', { best: s.best })}</Text>
-        <Text style={{ color: textSecondary, fontSize: 13, marginTop: 10, textAlign: 'center' }}>
+        <Count value={s.current} prefix="🔥 " style={[styles.big, { color: text }]} />
+        <Text style={{ color: text, opacity: 0.8, fontSize: 14 }}>{t('streak.days', { best: s.best })}</Text>
+        <Text style={{ color: text, opacity: 0.8, fontSize: 13, marginTop: 10, textAlign: 'center' }}>
           {s.listenedToday ? t('streak.doneToday') : t('streak.notYet')}
         </Text>
         {!s.listenedToday && s.current > 0 && s.freezeLeft && (
@@ -52,13 +53,13 @@ export function BordersScreen() {
             <Text style={{ color: onAccent, fontWeight: '700' }}>{t('alexMsg.freeze')}</Text>
           </Tap>
         )}
-        <Text style={{ color: textSecondary, fontSize: 12, marginTop: 10 }}>{s.freezeLeft ? t('streak.freezeLeft') : t('streak.freezeUsed')}</Text>
+        <Text style={{ color: text, opacity: 0.7, fontSize: 12, marginTop: 10 }}>{s.freezeLeft ? t('streak.freezeLeft') : t('streak.freezeUsed')}</Text>
       </View>
 
       <Text style={[styles.section, { color: text }]}>{t('streak.pick')}</Text>
       <View style={styles.grid}>
         <Tap kind="button" radius={20} onPress={() => wearBorder(null)} style={[...card, styles.tile, s.border === null && { borderColor: accent, borderWidth: 2 }]}>
-          <GlassFill radius={20} solid={0.4} />
+          <GlassFill radius={20} solid={0.7} />
           <RingAvatar size={64} ring={null} uri={profile.avatar} color={profile.avatarColor} initial={initial} />
           <Text style={[styles.tileName, { color: text }]}>{t('alex.acc.none')}</Text>
         </Tap>
@@ -75,13 +76,13 @@ export function BordersScreen() {
               accessibilityState={{ selected: on, disabled: !have }}
               style={[...card, styles.tile, on && { borderColor: accent, borderWidth: 2 }]}
             >
-              <GlassFill radius={20} solid={0.4} />
+              <GlassFill radius={20} solid={0.7} />
               <View style={{ opacity: have ? 1 : 0.35 }}>
                 <RingAvatar size={64} ring={b.id} uri={profile.avatar} color={profile.avatarColor} initial={initial} />
               </View>
               {!have && <Ionicons name="lock-closed" size={18} color={text} style={styles.lock} />}
               <Text style={[styles.tileName, { color: text }]}>{t(`border.${b.id}` as StringKey)}</Text>
-              <Text style={{ color: textSecondary, fontSize: 11.5 }}>{have ? (on ? t('streak.wearing') : t('alex.owned')) : t('streak.need', { n: b.days })}</Text>
+              <Text style={{ color: text, opacity: on ? 1 : 0.75, fontSize: 11.5, fontWeight: on ? '700' : '500' }}>{have ? (on ? t('streak.wearing') : t('alex.owned')) : t('streak.need', { n: b.days })}</Text>
             </Tap>
           );
         })}

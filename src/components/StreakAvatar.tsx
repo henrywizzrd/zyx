@@ -11,6 +11,7 @@ import { useStreak, type BorderId } from '../data/streak';
 import { startNotificationWatch, useUnreadCount } from '../data/notifications';
 import { openAccountDrawer } from './AccountDrawer';
 import { Tap } from './Tap';
+import { Count } from './Count';
 
 // Colours of each border, drawn as a gradient ring around the avatar
 export const BORDER_COLORS: Record<BorderId, string[]> = {
@@ -53,7 +54,7 @@ export function StreakAvatar({ size = 44 }: { size?: number }) {
       <RingAvatar size={size} ring={s.border} uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
       {s.current > 0 && (
         <View style={[styles.badge, { backgroundColor: theme.colors.bg, borderColor: s.listenedToday ? '#FF9500' : theme.colors.textSecondary }]}>
-          <Text style={[styles.badgeText, { color: theme.colors.text, opacity: s.listenedToday ? 1 : 0.7 }]}>🔥{s.current}</Text>
+          <Count value={s.current} prefix="🔥" style={[styles.badgeText, { color: theme.colors.text, opacity: s.listenedToday ? 1 : 0.7 }]} />
         </View>
       )}
       {unread > 0 && <View style={[styles.dot, { borderColor: theme.colors.bg }]} />}

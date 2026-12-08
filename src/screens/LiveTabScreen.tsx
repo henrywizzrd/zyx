@@ -10,7 +10,7 @@ import { ActivityIndicator, Image, RefreshControl, ScrollView, StyleSheet, Text,
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
-import Animated, { FadeIn, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
+import Animated, { FadeIn, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT, type StringKey } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -22,8 +22,11 @@ import { LIVE_RED, LiveArt, LiveBadge, liveFor } from '../components/RoomsPanel'
 import { SmartImage } from '../components/Cover';
 import { GlassFill, glassShadow } from '../components/Glass';
 import { Tap } from '../components/Tap';
-import { HEADER_H, TabHeader } from '../components/TabHeader';
+import { HEADER_GAP, HEADER_H, TabHeader } from '../components/TabHeader';
+import { Bone, Pulse, RowBones } from '../components/Skeleton';
+import { Count } from '../components/Count';
 import { log } from '../data/applog';
+import { useDockCollapse } from '../components/dockCollapse';
 
 const PAD = 16;
 const ROW_H = 66;
@@ -68,6 +71,11 @@ export function LiveTabScreen() {
   const [refreshing, setRefreshing] = useState(false);
   const [all, setAll] = useState(false);
   const [busy, setBusy] = useState(false);
+  const scrollY = useSharedValue(0); // for the header's scroll-edge fade and the dock collapse
+  const onScroll = useAnimatedScrollHandler((e) => {
+    scrollY.value = e.contentOffset.y;
+  });
+  useDockCollapse(scrollY);
 
   const load = useCallback(async () => {
     try {
@@ -124,10 +132,12 @@ export function LiveTabScreen() {
 
   return (
     <View style={{ flex: 1 }}>
-      <ScrollView
+      <Animated.ScrollView
+        onScroll={onScroll}
+        scrollEventThrottle={16}
         showsVerticalScrollIndicator={false}
         refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={textSecondary} progressViewOffset={pad.top + HEADER_H} />}
-        contentContainerStyle={{ paddingTop: pad.top + 10 + HEADER_H + 10, paddingBottom: pad.bottom + pad.endPadding + 8 }}
+        contentContainerStyle={{ paddingTop: pad.top + HEADER_GAP + HEADER_H + 10, paddingBottom: pad.bottom + pad.endPadding + 8 }}
       >
         {/* 0: friends on air */}
         <View>
@@ -172,7 +182,13 @@ export function LiveTabScreen() {
         {/* 4: the rooms */}
         <View style={{ paddingHorizontal: PAD }}>
           {rooms === null ? (
-            <ActivityIndicator color={textSecondary} style={{ marginTop: 30 }} />
+            // the shape of what is coming: the featured card, then rows
+            <View>
+              <Pulse>
+                <Bone w="100%" h={200} r={24} style={{ marginTop: 4, marginBottom: 10 }} />
+              </Pulse>
+              <RowBones count={4} rowH={ROW_H} trailing />
+            </View>
           ) : list.length === 0 ? (
             <Animated.View entering={FadeIn.duration(220)} style={styles.hero}>
               <LinearGradient colors={['#5A1420', '#1A0E1E', '#2E1A5A']} locations={[0, 0.5, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
@@ -222,7 +238,7 @@ export function LiveTabScreen() {
                     </Text>
                   </View>
                   <View style={{ alignItems: 'flex-end' }}>
-                    <Text style={{ color: text, fontSize: 13, fontWeight: '700' }}>👥 {fmt(r.listenerCount)}</Text>
+                    <Count value={fmt(r.listenerCount)} prefix="👥 " style={{ color: text, fontSize: 13, fontWeight: '700' }} />
                     <Text style={{ color: textSecondary, fontSize: 11 }}>{liveFor(r.createdAt)}</Text>
                   </View>
                 </Tap>
@@ -235,8 +251,8 @@ export function LiveTabScreen() {
             </>
           )}
         </View>
-      </ScrollView>
-      <TabHeader top={pad.top + 10} title={t('tab.live')} right={liveBtn} />
+      </Animated.ScrollView>
+      <TabHeader top={pad.top + HEADER_GAP} title={t('tab.live')} right={liveBtn} y={scrollY} />
     </View>
   );
 }
