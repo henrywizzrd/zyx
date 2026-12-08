@@ -24,7 +24,7 @@ import { StreakAvatar } from '../components/StreakAvatar';
 import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
 import type { Post } from '../data/social';
-import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, LayoutChangeEvent, Modal, PixelRatio, Pressable, RefreshControl, ScrollView, StyleSheet, Switch, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import Animated, { Easing, FadeIn, FadeOut, SharedValue, useAnimatedReaction, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { setDockCollapsed, useDockCollapse } from '../components/dockCollapse';
@@ -888,13 +888,30 @@ export function HomeScreen() {
   const tabChanged = useRef(false); // false until the first tab change, so opening the app does not slide
   const tabDir = useRef<1 | -1>(1); // which way the last tab change went, so the new content slides in from that side
   const switchedAt = useRef(0); // when the tab last changed: only rows that mount right then slide in
+  // Song <-> Feed swap (08/12, after Tyson's recording: the page cut over ~0.4 s after the bar, with no motion at all).
+  // Both pages stay built and are only shown / hidden, so nothing "enters" any more and the old slide never ran.
+  // Now: the page on screen fades out at once (the UI thread is free while React works), and once the other page
+  // has been put on screen it fades in with a short slide from its side. All on the UI thread.
+  const swap = useSharedValue(1); // opacity of the page under the bar
+  const swapX = useSharedValue(0); // its sideways offset while coming in
+  const reduceSwap = useReducedMotion();
   const setTab = (v: HomeTab) => {
+    if (v === lastHomeTab) return;
     tabChanged.current = true;
     switchedAt.current = Date.now();
     tabDir.current = HOME_TABS.indexOf(v) >= HOME_TABS.indexOf(lastHomeTab) ? 1 : -1;
     lastHomeTab = v;
+    swap.value = withTiming(0, { duration: 90, easing: Easing.out(Easing.quad) });
     setTabState(v);
   };
+  useLayoutEffect(() => {
+    if (!tabChanged.current) return; // first show: no motion
+    // runs after the new page is committed, so the fade starts once it is really there
+    swapX.value = reduceSwap ? 0 : tabDir.current * 20;
+    swapX.value = withTiming(0, { duration: 240, easing: Easing.bezier(0.23, 1, 0.32, 1) });
+    swap.value = withTiming(1, { duration: 200, easing: Easing.bezier(0.23, 1, 0.32, 1) });
+  }, [tab]); // eslint-disable-line react-hooks/exhaustive-deps
+  const swapStyle = useAnimatedStyle(() => ({ opacity: swap.value, transform: [{ translateX: swapX.value }] }));
   // dock Apple Music: cuộn xuống thì thu dock, cuộn lên thì mở lại
   const homeY = useSharedValue(0);
   const dockScroll = useAnimatedScrollHandler((e) => {
@@ -1077,17 +1094,16 @@ export function HomeScreen() {
   // Portrait: ONE list for all three tabs, so the header (greeting + tab buttons) stays mounted and still while the tab
   // changes (05/12: Community used its own list, so the header was built again and slid in with it — the buttons glitched).
   // For You and Rooms sit under the header; Community's posts are the list's rows
-  const rowEnter = (index: number) => (index < 6 && Date.now() - switchedAt.current < 400 ? switchEnter() : undefined);
   const forYouShown = !community && !rooms;
   const forYouBodyEl = (
-    <View style={{ display: forYouShown ? 'flex' : 'none' }}>
+    <Animated.View style={[{ display: forYouShown ? 'flex' : 'none' }, swapStyle]}>
       {offline && (
         <View style={{ marginBottom: 30 }}>
           <Downloaded />
         </View>
       )}
       <SongSections sections={visibleStable} landscape={landscape} />
-    </View>
+    </Animated.View>
   );
   // 07/12: Song and Live stay built once opened and are only hidden, so switching back is instant (rebuilding Song's
   // sections took ~80 ms of React plus ~130 ms of native mounting on every switch, the "delay" Tyson felt)
@@ -1107,7 +1123,7 @@ export function HomeScreen() {
     <View style={{ flex: 1 }}>
       <GlassScroll y={homeY}>
         <Prof id="Home.list">
-          <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} rowEnter={rowEnter} />
+          <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} swapStyle={swapStyle} />
         </Prof>
       </GlassScroll>
       {/* scroll-edge fade: above the list, under the switch and the header row */}
@@ -1169,14 +1185,14 @@ const styles = StyleSheet.create({
 // rows. Posts load the first time Community opens and stay while other tabs show. Pull to refresh and older posts on
 // Community only
 function HomeList({
-  header, body, community, onScroll, listRef, rowEnter,
+  header, body, community, onScroll, listRef, swapStyle,
 }: {
   header: React.ReactNode;
   body: React.ReactNode;
   community: boolean;
   onScroll: ReturnType<typeof useAnimatedScrollHandler>;
   listRef?: React.Ref<any>;
-  rowEnter: (index: number) => any;
+  swapStyle: any; // opacity + slide shared by everything under the bar (HomeScreen: Song <-> Feed swap)
 }) {
   const { theme } = useTheme();
   const pad = useContentInsets();
@@ -1190,15 +1206,15 @@ function HomeList({
   const hide = useMemo(() => ({ display: community ? ('flex' as const) : ('none' as const) }), [community]);
   // a stable renderItem: with an inline one every visible post was drawn again on each tab switch (08/12 log)
   const renderPost = useCallback(
-    ({ item, index }: { item: Post; index: number }) => (
-      // only the first rows, and only right after the tab changed, slide in with the tab (never while scrolling)
-      <Animated.View entering={community ? rowEnter(index) : undefined} style={hide}>
+    ({ item }: { item: Post }) => (
+      // every row follows the page's swap fade; nothing here changes between renders, so posts are not drawn again
+      <Animated.View style={[hide, swapStyle]}>
         <Prof id="Home.post">
           <LoopPost post={item} />
         </Prof>
       </Animated.View>
     ),
-    [community, rowEnter, hide]
+    [hide, swapStyle]
   );
   return (
     <Animated.FlatList
@@ -1216,17 +1232,17 @@ function HomeList({
       maxToRenderPerBatch={3}
       windowSize={7}
       refreshControl={community ? <RefreshControl refreshing={refreshing} onRefresh={() => refresh(true)} tintColor={accent} colors={[accent]} /> : undefined}
-      contentContainerStyle={{ paddingTop: pad.top + 16, paddingBottom: pad.bottom + pad.endPadding, paddingLeft: pad.left + PAD, paddingRight: pad.right + PAD }}
+      contentContainerStyle={{ paddingTop: pad.top + HEADER_GAP, paddingBottom: pad.bottom + pad.endPadding, paddingLeft: pad.left + PAD, paddingRight: pad.right + PAD }}
       ListHeaderComponent={
         <>
           <Prof id="Home.header">{header}</Prof>
           <Prof id="Home.song+live">{body}</Prof>
           {feedBuilt.current && (
-            <View style={hide}>
+            <Animated.View style={[hide, swapStyle]}>
               <Prof id="Home.followRow">
                 <FollowRow />
               </Prof>
-            </View>
+            </Animated.View>
           )}
         </>
       }

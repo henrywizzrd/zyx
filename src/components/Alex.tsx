@@ -1,10 +1,9 @@
 // Alex on screen: the pre-rendered layers (data/alex.ts) stacked in one square frame, plus what is done in code:
 // the coloured halo, the gentle float and the blink (both on the UI thread). `size` is the orb's diameter in points.
-import React, { useCallback, useContext, useEffect, useRef } from 'react';
+import React, { useContext, useEffect } from 'react';
 import { StyleSheet, View, type ViewStyle } from 'react-native';
 import { Image } from 'expo-image';
 import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
-import { scheduleOnRN } from 'react-native-worklets';
 import { TabFadeCtx } from './tabFade';
 import { ALEX_GLOW, alexLayers, effectiveLook, useAlexLook, type AlexLook, type AlexMood } from '../data/alex';
 
@@ -48,26 +47,19 @@ export function Alex({
     if (canFloat) y.value = withRepeat(withTiming(dy, { duration: 1600, easing: Easing.inOut(Easing.sin) }), -1, true);
     if (canBlink) blink.value = withRepeat(withSequence(withDelay(4300, withTiming(1, { duration: 0 })), withDelay(140, withTiming(0, { duration: 0 }))), -1);
   };
-  // Polish pass: Alex sits in the header of four tabs that stay mounted. While his tab is hidden (faded out, frozen)
-  // the smoke loop stops decoding frames and the float / blink loops stop running; they pick up again when the tab returns
+  // Alex sits in the header of four tabs that stay mounted. While his tab is hidden the float / blink loops are
+  // stopped. They start again only once the tab has fully faded in, and nothing is done on the frame a switch starts
+  // (08/12: the first version also stopped / restarted the smoke image right at the switch, on the path of the tab fade)
   const fade = useContext(TabFadeCtx);
-  const orbRef = useRef<Image>(null);
-  const setSmoke = useCallback((on: boolean) => {
-    const img = orbRef.current;
-    if (!img) return;
-    (on ? img.startAnimating() : img.stopAnimating()).catch(() => {});
-  }, []);
   useAnimatedReaction(
-    () => (fade ? fade.value > 0.01 : true),
-    (shown, was) => {
-      if (was === null || shown === was) return;
-      run(shown);
-      scheduleOnRN(setSmoke, shown);
+    () => (fade ? (fade.value >= 0.99 ? 1 : fade.value <= 0.01 ? 0 : -1) : 1),
+    (state, was) => {
+      if (was === null || state === was || state === -1) return;
+      run(state === 1);
     }
   );
   useEffect(() => {
-    const shown = fade ? fade.value > 0.01 : true;
-    run(shown);
+    run(fade ? fade.value >= 0.99 : true);
     return () => run(false);
   }, [canFloat, canBlink, dy]); // eslint-disable-line react-hooks/exhaustive-deps
   const floatStyle = useAnimatedStyle(() => ({ transform: [{ translateY: y.value }] }));
@@ -97,7 +89,7 @@ export function Alex({
             }}
           />
         )}
-        <Image ref={orbRef} onLoad={() => fade && fade.value <= 0.01 && setSmoke(false) /* built while its tab is hidden */} source={L.orb} style={{ position: 'absolute', left: W * ORB_INSET, top: W * ORB_INSET, width: W * (1 - 2 * ORB_INSET), height: W * (1 - 2 * ORB_INSET) }} autoplay contentFit="fill" />
+        <Image source={L.orb} style={{ position: 'absolute', left: W * ORB_INSET, top: W * ORB_INSET, width: W * (1 - 2 * ORB_INSET), height: W * (1 - 2 * ORB_INSET) }} autoplay contentFit="fill" />
         {L.shadow && <Image source={L.shadow} style={fill} contentFit="fill" />}
         {mood === 'open' ? (
           <>

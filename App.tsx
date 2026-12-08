@@ -183,6 +183,15 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
   };
   // Các tab đang hiện trên màn hình (tab đích + các tab đang mờ dần)
   const [visible, setVisible] = useState<Set<PageTab>>(() => new Set([shown]));
+  const visibleRef = useRef(visible);
+  visibleRef.current = visible;
+  const fadeInFor = useRef<PageTab | null>(shown); // the tab whose fade-in has been started (once per switch)
+  const startFadeIn = (id: PageTab) => {
+    if (fadeInFor.current === id) return;
+    fadeInFor.current = id;
+    sv[id].o.value = withTiming(1, TAB_IN);
+    sv[id].x.value = withTiming(0, TAB_IN);
+  };
   const shownRef = useRef(shown);
   const prev = useRef(shown);
   const hide = useCallback((id: PageTab) => {
@@ -204,8 +213,12 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
     // Tab mới: đang ẩn hẳn thì đặt ở bên phía nó đi vào; đang mờ dở thì chạy tiếp từ chỗ đó
     const t = sv[shown];
     if (t.o.value < 0.01) t.x.value = dir * TAB_SHIFT;
-    t.o.value = withTiming(1, TAB_IN);
-    t.x.value = withTiming(0, TAB_IN);
+    // 08/12 (Tyson's recording: tabs cut over with no fade): the fade-in used to start here, one render BEFORE the
+    // tab is put back on screen (display none -> flex, unfreeze). Putting a big tab back stalls the UI thread for
+    // ~100 ms or more, and that stall swallowed most of the 180 ms fade. The fade now starts in the effect below,
+    // after the tab is really there. A tab that is still on screen (fading out) turns round at once.
+    fadeInFor.current = null;
+    if (visibleRef.current.has(shown)) startFadeIn(shown);
     // Mọi tab khác đang hiện: trượt ra phía ngược lại và mờ đi, mờ xong thì ẩn + đóng băng
     for (const id of TAB_ORDER) {
       if (id === shown) continue;
@@ -222,6 +235,10 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
       return n;
     });
   }, [shown]); // eslint-disable-line react-hooks/exhaustive-deps
+  // the shown tab has been put on screen (this render committed display: flex): now fade it in
+  useLayoutEffect(() => {
+    if (visible.has(shown)) startFadeIn(shown);
+  }, [visible, shown]); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <>
