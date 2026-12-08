@@ -14,6 +14,7 @@ import Animated, { FadeIn, useAnimatedStyle, useReducedMotion, useSharedValue, w
 import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
+import { SPRING_SETTLE } from '../theme/motion';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useProfile } from '../data/profile';
@@ -31,7 +32,7 @@ export function openAccountDrawer() {
   subs.forEach((f) => f());
 }
 
-const SPRING = { duration: 320, dampingRatio: 1 };
+const SPRING = SPRING_SETTLE; // shared: comes to rest with no overshoot (theme/motion.ts)
 
 export function AccountDrawer() {
   const { theme } = useTheme();

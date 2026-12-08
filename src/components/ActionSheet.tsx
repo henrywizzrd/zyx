@@ -1,3 +1,4 @@
+import { EASE_SHEET } from '../theme/motion';
 import { isLightBg } from '../theme/accents';
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -141,7 +142,7 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
       y.value =
         velocity > 0
           ? withSpring(to, { duration: 300, dampingRatio: 1, velocity, overshootClamping: true }, done)
-          : withTiming(to, { duration: 220, easing: Easing.bezier(0.32, 0.72, 0, 1) }, done);
+          : withTiming(to, { duration: 220, easing: EASE_SHEET }, done);
     },
     [y, cardH, unmount]
   );
@@ -168,7 +169,7 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
       if (toastTimer.current) clearTimeout(toastTimer.current);
       RNAnimated.timing(toastA, { toValue: 1, duration: 180, useNativeDriver: true }).start();
       toastTimer.current = setTimeout(() => {
-        RNAnimated.timing(toastA, { toValue: 0, duration: 260, useNativeDriver: true }).start(({ finished }) => finished && setToastMsg(null));
+        RNAnimated.timing(toastA, { toValue: 0, duration: 150, useNativeDriver: true }) /* out faster than in */.start(({ finished }) => finished && setToastMsg(null));
       }, 1800);
     },
     [toastA]
