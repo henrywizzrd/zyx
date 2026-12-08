@@ -2,8 +2,9 @@
 // towards the bottom; on it the round avatar (green dot when the person is listening right now), Name #tag, the
 // "Listening now" line, three numbers in a box, and a row of buttons (a wide one and round ones).
 import { AvatarFrame } from '../AvatarFrame';
-import type { FrameId } from '../../data/frames';
-import React from 'react';
+import { CardFrameOverlay } from '../CardFrame';
+import { CARD_FRAMES, isPremiumFrame, type FrameId } from '../../data/frames';
+import React, { useState } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
@@ -20,7 +21,7 @@ export type ProfileRound = { icon: Icon; label: string; onPress: () => void };
 export function ProfileHeroCard({
   cover, wall, avatar, avatarColor, name, tag, status, online, stats, main, rounds, onAvatar, onCover, frame,
 }: {
-  frame?: FrameId | null; // avatar frame worn (own profile only for now)
+  frame?: FrameId | null; // avatar frame worn (own profile only for now); a premium set also frames the whole card
   cover?: string;
   wall: string;
   avatar?: string;
@@ -39,6 +40,11 @@ export function ProfileHeroCard({
   const pop = popMode.on;
   const ink = popMode.ink;
   const { accent, onAccent } = theme.colors;
+  // a premium avatar frame spills further below the avatar, so the name sits lower; a card frame has ornaments on the
+  // bottom corners, so the buttons move in and up a little
+  const premium = isPremiumFrame(frame);
+  const cardFrame = !!frame && !!CARD_FRAMES[frame];
+  const [box, setBox] = useState({ w: 0, h: 0 });
   const avatarEl = (
     <View style={[styles.avatar, { backgroundColor: avatarColor }, frame ? { borderWidth: 0 } : pop ? { borderWidth: 2.5, borderColor: ink } : { borderWidth: 3, borderColor: 'rgba(255,255,255,0.9)' }]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: 48, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }]}>
@@ -54,7 +60,10 @@ export function ProfileHeroCard({
     </View>
   );
   return (
-    <View style={[styles.card, { backgroundColor: wall }, pop ? { borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { boxShadow: '0px 10px 28px rgba(0,0,0,0.3)' }]}>
+    <View
+      onLayout={cardFrame ? (e) => { const { width: w, height: h } = e.nativeEvent.layout; if (Math.abs(w - box.w) > 0.5 || Math.abs(h - box.h) > 0.5) setBox({ w, h }); } : undefined}
+      style={[styles.card, { backgroundColor: wall }, pop ? { borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { boxShadow: '0px 10px 28px rgba(0,0,0,0.3)' }]}
+    >
       <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 29.5 : 32, overflow: 'hidden' }]}>
         {!!cover && <Image source={{ uri: cover }} resizeMode="cover" style={StyleSheet.absoluteFill} />}
         <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.18)', 'rgba(0,0,0,0.62)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
@@ -66,7 +75,7 @@ export function ProfileHeroCard({
           </Tap>
         )}
       </View>
-      <View style={styles.body}>
+      <View style={[styles.body, cardFrame && { paddingBottom: 40 }]}>
         {onAvatar ? (
           <Tap kind="button" radius={48} onPress={onAvatar} accessibilityLabel={name}>
             {avatarEl}
@@ -74,7 +83,7 @@ export function ProfileHeroCard({
         ) : (
           avatarEl
         )}
-        <Text numberOfLines={1} style={styles.name}>
+        <Text numberOfLines={1} style={[styles.name, premium && { marginTop: 34 }]}>
           {name}
           {!!tag && <Text style={{ opacity: 0.45, fontWeight: '600' }}>{` #${tag}`}</Text>}
         </Text>
@@ -92,7 +101,7 @@ export function ProfileHeroCard({
             </View>
           ))}
         </View>
-        <View style={styles.btns}>
+        <View style={[styles.btns, cardFrame && { marginHorizontal: 22 }]}>
           <Tap
             kind="button"
             radius={25}
@@ -120,6 +129,7 @@ export function ProfileHeroCard({
           ))}
         </View>
       </View>
+      {cardFrame && frame && <CardFrameOverlay id={frame} width={box.w} height={box.h} radius={pop ? 29.5 : 32} />}
     </View>
   );
 }

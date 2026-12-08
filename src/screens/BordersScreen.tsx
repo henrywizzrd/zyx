@@ -15,8 +15,7 @@ import { Alex } from '../components/Alex';
 import { RingAvatar } from '../components/StreakAvatar';
 import { useProfile } from '../data/profile';
 import { BORDERS, spendFreeze, useStreak, wearBorder } from '../data/streak';
-import { FRAME_IDS, useFrame, wearFrame } from '../data/frames';
-import { useIsAdmin } from './AdminScreen';
+import { isPremiumFrame, ownedFrames, useFrame, wearFrame } from '../data/frames';
 
 export function BordersScreen() {
   const { theme } = useTheme();
@@ -26,7 +25,6 @@ export function BordersScreen() {
   const pad = useContentInsets();
   const s = useStreak();
   const profile = useProfile();
-  const isAdmin = useIsAdmin();
   const frame = useFrame();
   const { text, textSecondary, accent, onAccent } = theme.colors;
   const dark = theme.colors.glassTint === 'dark';
@@ -93,28 +91,26 @@ export function BordersScreen() {
       </View>
       <Text style={{ color: textSecondary, fontSize: 12, marginTop: 14, textAlign: 'center' }}>{t('streak.localNote')}</Text>
 
-      {/* Avatar frames: a paid feature in the making, so only the admin account sees and can wear them for now */}
-      {isAdmin && (
-        <>
+      {/* Avatar frames: four free ones, and premium sets (bought later; open to everyone on the test builds) */}
+      <>
           <Text style={[styles.section, { color: text }]}>{t('frame.title')}</Text>
           <View style={styles.grid}>
-            {[null, ...FRAME_IDS].map((id) => {
+            {[null, ...ownedFrames()].map((id) => {
               const on = frame === id;
               return (
                 <Tap key={id ?? 'none'} kind="button" radius={20} onPress={() => wearFrame(id)} accessibilityState={{ selected: on }} style={[...card, styles.frameTile, on && { borderColor: accent, borderWidth: 2 }]}>
                   <GlassFill radius={20} solid={0.7} />
-                  <View style={{ height: 112, alignItems: 'center', justifyContent: 'center' }}>
+                  <View style={{ height: 124, alignItems: 'center', justifyContent: 'center' }}>
                     <RingAvatar size={62} ring={null} frame={id} animated uri={profile.avatar} color={profile.avatarColor} initial={initial} />
                   </View>
                   <Text style={[styles.tileName, { color: text, marginTop: 0 }]}>{id ? t(`frame.${id}` as StringKey) : t('alex.acc.none')}</Text>
-                  <Text style={{ color: text, opacity: on ? 1 : 0.75, fontSize: 11.5, fontWeight: on ? '700' : '500' }}>{on ? t('streak.wearing') : ' '}</Text>
+                  <Text style={{ color: text, opacity: on ? 1 : 0.75, fontSize: 11.5, fontWeight: on ? '700' : '500' }}>{on ? t('streak.wearing') : isPremiumFrame(id) ? t('frame.premium') : ' '}</Text>
                 </Tap>
               );
             })}
           </View>
           <Text style={{ color: textSecondary, fontSize: 12, marginTop: 14, textAlign: 'center' }}>{t('frame.note')}</Text>
-        </>
-      )}
+      </>
     </ScrollView>
   );
 }

@@ -5,12 +5,14 @@
 //    wings. They cost a few tiny sprites (3 KB each, the butterfly loop ~35 KB) instead of a 300 KB animated picture
 //    per frame. Only where it is asked for (Home's avatar, the profile card, the picker); lists stay still.
 //    Off with Reduce Motion, and paused while the tab it sits in is hidden.
-import React, { useContext, useEffect } from 'react';
+//  - premium frames (08/12) are denser and spill further (data/frames.ts frameScale); Christmas adds falling snow and
+//    a reindeer sleigh galloping at the top-left, hidden on avatars under 56 pt (the Home header avatar is 44 pt: there it would be a speck and would spill over the header).
+import React from 'react';
 import { View } from 'react-native';
 import { Image } from 'expo-image';
-import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming, type SharedValue } from 'react-native-reanimated';
-import { FRAME_FX, FRAME_SCALE, frameImage, FX_SPRITES, type FrameId } from '../data/frames';
-import { TabFadeCtx } from './tabFade';
+import Animated, { useAnimatedStyle, useReducedMotion, type SharedValue } from 'react-native-reanimated';
+import { FRAME_FX, frameImage, frameScale, FX_SPRITES, type FrameId } from '../data/frames';
+import { useFxClock } from './fxClock';
 
 const PERIOD = 4800; // one turn of the effects clock, ms; every effect is a whole number of cycles of it, so it loops cleanly
 const TAU = Math.PI * 2;
@@ -44,7 +46,7 @@ function Pulse({ c, x, y, d, phase, tint }: { c: SharedValue<number>; x: number;
   );
 }
 // falls through the whole frame; fades in and out at the ends, so the wrap is never seen
-function Petal({ c, u, i, x0, phase, d }: { c: SharedValue<number>; u: number; i: number; x0: number; phase: number; d: number }) {
+function Petal({ c, u, i, x0, phase, d, snow }: { c: SharedValue<number>; u: number; i: number; x0: number; phase: number; d: number; snow?: boolean }) {
   const st = useAnimatedStyle(() => {
     const t = (c.value + phase) % 1;
     const x = (x0 + 0.22 * Math.sin(TAU * (t + i * 0.3)) + 0.25 * t) * u;
@@ -53,7 +55,7 @@ function Petal({ c, u, i, x0, phase, d }: { c: SharedValue<number>; u: number; i
   });
   return (
     <Animated.View style={[{ position: 'absolute', left: -d / 2, top: -d / 2, width: d, height: d }, st]}>
-      <Image source={FX_SPRITES.petal} style={{ width: d, height: d }} />
+      <Image source={snow ? FX_SPRITES.glow : FX_SPRITES.petal} tintColor={snow ? '#FFFFFF' : undefined} style={{ width: d, height: d }} />
     </Animated.View>
   );
 }
@@ -66,30 +68,23 @@ function Butterfly({ c, x, y, d, rot, phase, live }: { c: SharedValue<number>; x
   );
 }
 
+// gallops in place (the picture itself is the 8-frame loop) and rides up and down a little, nose first
+function Sleigh({ c, x, y, w, live }: { c: SharedValue<number>; x: number; y: number; w: number; live: boolean }) {
+  const st = useAnimatedStyle(() => {
+    const k = live ? Math.sin(TAU * 2 * c.value) : 0;
+    return { transform: [{ translateX: -w * 0.03 * (0.5 + 0.5 * k) }, { translateY: -w * 0.05 * (0.5 + 0.5 * k) }, { rotate: `${-2.5 * (0.5 + 0.5 * k)}deg` }] };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: x - w / 2, top: y - w / 4, width: w, height: w / 2 }, st]}>
+      <Image source={FX_SPRITES.sleigh} autoplay={live} style={{ width: w, height: w / 2 }} />
+    </Animated.View>
+  );
+}
+
 function FrameFx({ id, size, live }: { id: FrameId; size: number; live: boolean }) {
   const fx = FRAME_FX[id];
   const u = size / 2; // one avatar radius, in points
-  const c = useSharedValue(0);
-  const fade = useContext(TabFadeCtx);
-  const run = (on: boolean) => {
-    'worklet';
-    cancelAnimation(c);
-    if (on) {
-      c.value = 0;
-      c.value = withRepeat(withTiming(1, { duration: PERIOD, easing: Easing.linear }), -1, false);
-    }
-  };
-  useAnimatedReaction(
-    () => (fade ? (fade.value >= 0.99 ? 1 : fade.value <= 0.01 ? 0 : -1) : 1),
-    (s, was) => {
-      if (was === null || s === was || s === -1 || !live) return;
-      run(s === 1);
-    }
-  );
-  useEffect(() => {
-    run(live && (fade ? fade.value >= 0.99 : true));
-    return () => run(false);
-  }, [live]); // eslint-disable-line react-hooks/exhaustive-deps
+  const c = useFxClock(PERIOD, live);
   return (
     // origin = the avatar's centre
     <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ position: 'absolute', left: u, top: u, width: 0, height: 0 }}>
@@ -108,13 +103,18 @@ function FrameFx({ id, size, live }: { id: FrameId; size: number; live: boolean 
           return <Twinkle key={`s${i}`} c={c} x={p.x} y={p.y} d={Math.max(7, s.s * 2.4 * u)} phase={i / all.length} tint={fx.tint ?? '#FFFFFF'} />;
         })}
       {live && fx.petals?.map((p, i) => <Petal key={`p${i}`} c={c} u={u} i={i} x0={p.x} phase={p.phase} d={Math.max(5, p.s * 2.6 * u)} />)}
+      {live && fx.flakes?.map((p, i) => <Petal key={`f${i}`} snow c={c} u={u} i={i} x0={p.x} phase={p.phase} d={Math.max(5, p.s * 3.2 * u)} />)}
+      {fx.sleigh && size >= 56 && (() => {
+        const p = place(fx.sleigh.a, fx.sleigh.R, u);
+        return <Sleigh c={c} x={p.x} y={p.y} w={fx.sleigh.s * u} live={live} />;
+      })()}
     </View>
   );
 }
 
 export function AvatarFrame({ id, size, animated }: { id: FrameId; size: number; animated?: boolean }) {
   const reduced = useReducedMotion();
-  const w = size * FRAME_SCALE;
+  const w = size * frameScale(id);
   const live = !!animated && !reduced;
   return (
     <>

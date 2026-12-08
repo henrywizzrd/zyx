@@ -1071,12 +1071,14 @@ export const vi = {
   "alex.mood.sad": "Buồn",
   "alex.mood.asleep": "Ngủ",
   "alexSay.forYou": "Playlist · theo gu của cậu",
-  "frame.title": "Khung avatar (thử nghiệm)",
-  "frame.note": "Chỉ tài khoản admin thấy mục này. Khung đang lưu trên máy này, người khác chưa thấy.",
+  "frame.title": "Khung avatar",
+  "frame.note": "Bộ Premium đang mở cho mọi người dùng thử. Khung đang lưu trên máy này, người khác chưa thấy.",
   "frame.rose_ribbon": "Nơ hồng",
   "frame.midnight_butterfly": "Bướm đêm",
   "frame.golden_laurel": "Nguyệt quế vàng",
   "frame.sakura_breeze": "Gió anh đào",
+  "frame.christmas": "Giáng sinh",
+  "frame.premium": "Premium",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2131,10 +2133,12 @@ export const en: Record<StringKey, string> = {
   "alex.mood.sad": "Sad",
   "alex.mood.asleep": "Asleep",
   "alexSay.forYou": "Playlist · picked for your taste",
-  "frame.title": "Avatar frames (preview)",
-  "frame.note": "Only the admin account sees this. The frame is kept on this phone; others do not see it yet.",
+  "frame.title": "Avatar frames",
+  "frame.note": "Premium sets are open to everyone while in testing. The frame is kept on this phone; others do not see it yet.",
   "frame.rose_ribbon": "Rose ribbon",
   "frame.midnight_butterfly": "Midnight butterfly",
   "frame.golden_laurel": "Golden laurel",
   "frame.sakura_breeze": "Sakura breeze",
+  "frame.christmas": "Christmas",
+  "frame.premium": "Premium",
 };

@@ -1,17 +1,24 @@
 // Avatar frames (08/12): decorative frames around the avatar, like Discord's avatar decorations — ONE transparent
 // picture laid over the avatar, nothing drawn in code, so a frame costs one small image wherever an avatar shows.
-// The pictures are 3D renders on a square canvas 1.6x the avatar's width (the avatar is the middle 62.5 %).
-// Paid feature in the making: for now only the admin account can pick one, and the choice is kept on this phone
-// (other people do not see it yet — that needs a column on the server).
+// The pictures are 3D renders on a square canvas 1.6x the avatar's width (the avatar is the middle 62.5 %); the
+// premium ones are denser and spill further, on a canvas 1.8x the avatar's width.
+// 08/12: the first four frames are free for everyone. Premium sets (an avatar frame + a frame round the profile
+// card) will be bought; the shop is not built yet, so on the test builds every frame can be worn by everyone.
+// The choice is kept on this phone (other people do not see it yet — that needs a column on the server).
 import { useSyncExternalStore } from 'react';
 import { kvGet, kvSet } from './db';
 
-export type FrameId = 'rose_ribbon' | 'midnight_butterfly' | 'golden_laurel' | 'sakura_breeze';
-export const FRAME_IDS: FrameId[] = ['rose_ribbon', 'midnight_butterfly', 'golden_laurel', 'sakura_breeze'];
-export const FRAME_SCALE = 1.6; // frame picture width / avatar width
+export type FrameId = 'rose_ribbon' | 'midnight_butterfly' | 'golden_laurel' | 'sakura_breeze' | 'christmas';
+export const FREE_FRAMES: FrameId[] = ['rose_ribbon', 'midnight_butterfly', 'golden_laurel', 'sakura_breeze'];
+export const PREMIUM_FRAMES: FrameId[] = ['christmas'];
+export const FRAME_IDS: FrameId[] = [...PREMIUM_FRAMES, ...FREE_FRAMES];
+export const isPremiumFrame = (id: FrameId | null | undefined) => !!id && PREMIUM_FRAMES.includes(id);
+// frame picture width / avatar width
+export const frameScale = (id: FrameId) => (isPremiumFrame(id) ? 1.8 : 1.6);
 
 /* eslint-disable @typescript-eslint/no-require-imports */
 const IMG: Record<FrameId, { s: number; l: number }> = {
+  christmas: { s: require('../../assets/frames/christmas_216.webp'), l: require('../../assets/frames/christmas_486.webp') },
   rose_ribbon: { s: require('../../assets/frames/rose_ribbon_192.webp'), l: require('../../assets/frames/rose_ribbon_432.webp') },
   midnight_butterfly: { s: require('../../assets/frames/midnight_butterfly_192.webp'), l: require('../../assets/frames/midnight_butterfly_432.webp') },
   golden_laurel: { s: require('../../assets/frames/golden_laurel_192.webp'), l: require('../../assets/frames/golden_laurel_432.webp') },
@@ -22,6 +29,21 @@ export const FX_SPRITES = {
   glow: require('../../assets/frames/fx_glow.png'),
   petal: require('../../assets/frames/fx_petal.png'),
   butterfly: require('../../assets/frames/fx_butterfly.webp'),
+  sleigh: require('../../assets/frames/fx_sleigh.webp'), // 8 frames, one gallop, 2:1
+};
+// The frame round the profile card that comes with a premium set: one render cut in three bands — the top and bottom
+// ones hold every ornament and keep their size, the middle one is only the two plain rails and stretches with the card.
+// Numbers are in pixels of that render: the whole canvas, the card's own box inside it, and the two band heights.
+export type CardFrame = { top: number; mid: number; bottom: number; w: number; h: number; cardW: number; padY: number; topH: number; bottomH: number; snow?: boolean; sleigh?: boolean };
+export const CARD_FRAMES: Partial<Record<FrameId, CardFrame>> = {
+  christmas: {
+    top: require('../../assets/frames/christmas_card_top.webp'),
+    mid: require('../../assets/frames/christmas_card_mid.webp'),
+    bottom: require('../../assets/frames/christmas_card_bottom.webp'),
+    w: 759, h: 962, cardW: 759 * (4.98 / 5.68), padY: 962 * (0.6 / 7.2), topH: 347, bottomH: 307,
+    snow: true,
+    sleigh: true,
+  },
 };
 /* eslint-enable @typescript-eslint/no-require-imports */
 
@@ -34,8 +56,16 @@ export type FrameFx = {
   pulses?: { a: number; R: number; s: number }[];
   petals?: { x: number; phase: number; s: number }[];
   butterflies?: { a: number; R: number; s: number; rot: number }[]; // s = sprite width
+  flakes?: { x: number; phase: number; s: number }[]; // snow falling through the frame (soft white dots)
+  sleigh?: { a: number; R: number; s: number }; // the reindeer sleigh galloping in place; s = sprite width
 };
 export const FRAME_FX: Record<FrameId, FrameFx> = {
+  christmas: {
+    tint: '#FFE9A8', // the garland's lights
+    twinkles: [{ a: 100, R: 1.24, s: 0.07 }, { a: 142, R: 1.02, s: 0.06 }, { a: 198, R: 1.24, s: 0.07 }, { a: 240, R: 1.02, s: 0.06 }, { a: 300, R: 1.24, s: 0.07 }, { a: 338, R: 1.02, s: 0.06 }, { a: 12, R: 1.24, s: 0.07 }, { a: 20, R: 1.56, s: 0.08 }],
+    flakes: [{ x: -1.3, phase: 0, s: 0.05 }, { x: -0.5, phase: 0.42, s: 0.04 }, { x: 0.4, phase: 0.76, s: 0.045 }, { x: 1.2, phase: 0.22, s: 0.04 }, { x: 0.85, phase: 0.6, s: 0.035 }],
+    sleigh: { a: 133, R: 2.05, s: 2.1 },
+  },
   rose_ribbon: {
     tint: '#FFD9EA',
     glow: '#FF6FA3',
@@ -60,8 +90,8 @@ export const FRAME_FX: Record<FrameId, FrameFx> = {
     twinkles: [{ a: 100, R: 1.3, s: 0.05 }, { a: 320, R: 1.3, s: 0.05 }],
   },
 };
-// avatarSize in points: the small picture (192 px) is enough up to a 40 pt avatar at 3x
-export const frameImage = (id: FrameId, avatarSize: number) => (avatarSize * FRAME_SCALE * 3 > 192 * 1.4 ? IMG[id].l : IMG[id].s);
+// avatarSize in points: the small picture is enough up to a 40 pt avatar at 3x
+export const frameImage = (id: FrameId, avatarSize: number) => (avatarSize > 56 ? IMG[id].l : IMG[id].s);
 
 const KEY = 'avatar.frame';
 let current: FrameId | null = (() => {
@@ -81,10 +111,12 @@ export function useFrame(): FrameId | null {
   );
 }
 
-// Who owns what: nobody owns a frame by default — they are bought (the shop is not built yet). The admin account owns
-// them all for testing. A frame that is not owned is never shown, even if an old choice is still stored.
+// Who owns what. The four first frames are free. Premium sets will be bought (kv 'frames.owned' is where a purchase
+// will land); until the shop exists the test builds let everyone wear them, so they can be tried on real phones.
 const K_OWNED = 'frames.owned';
-export function ownedFrames(isAdmin: boolean): FrameId[] {
-  if (isAdmin) return FRAME_IDS;
-  return (kvGet<string[]>(K_OWNED) ?? []).filter((x): x is FrameId => FRAME_IDS.includes(x as FrameId));
+const PREMIUM_OPEN = true; // TODO(shop): false once frames can be bought
+export function ownedFrames(): FrameId[] {
+  if (PREMIUM_OPEN) return FRAME_IDS;
+  const bought = kvGet<string[]>(K_OWNED) ?? [];
+  return FRAME_IDS.filter((id) => !isPremiumFrame(id) || bought.includes(id));
 }
