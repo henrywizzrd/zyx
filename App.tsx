@@ -3,9 +3,6 @@ import { installAppLog, log, previousSession, setLogContext } from './src/data/a
 import { reportPreviousRun } from './src/data/blackbox';
 import { beginMotion, endMotion, JankMonitor, setPerfInfo, useRenderProbe, heapMB } from './src/components/JankMonitor';
 import { updateCoverTint } from './src/theme/coverTint';
-import { LogScreen } from './src/screens/LogScreen';
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-import { StatsScreen } from './src/screens/StatsScreen';
 import { HomeEditScreen } from './src/screens/HomeEditScreen';
 import { AppleDock } from './src/components/AppleDock';
 import { AppleDockLand } from './src/components/AppleDockLand';
@@ -29,7 +26,6 @@ import { ActionSheetProvider } from './src/components/ActionSheet';
 import { Freeze } from './src/components/Freeze';
 import { GenreScreen } from './src/screens/GenreScreen';
 import { SectionScreen } from './src/screens/SectionScreen';
-import { MuseumScreen } from './src/screens/MuseumScreen';
 import { AudioModeHost } from './src/components/AudioModeSheet';
 import { QrSheetHost } from './src/components/QrSheet';
 import { AccountDrawer } from './src/components/AccountDrawer';
@@ -71,27 +67,33 @@ import { AppBackground } from './src/components/AppBackground';
 import { AmbientEffect } from './src/components/AmbientLayer';
 import { musicSupported, ytmusic } from './src/music/lazy';
 import { ThemeTransition } from './src/theme/ThemeTransition';
-import { ThemeStudioScreen } from './src/screens/ThemeStudioScreen';
 import { AppUpdater } from './src/components/AppUpdater';
 import { AppGateLock } from './src/components/AppGateLock';
 import { UpdateNotice } from './src/components/UpdateNotice';
 import { AuthGate } from './src/screens/AuthGate';
-import { DockSettingsScreen } from './src/screens/DockSettingsScreen';
-import { AppIconScreen } from './src/screens/AppIconScreen';
 import { AdminDeviceScreen, AdminScreen } from './src/screens/AdminScreen';
-import { SupportScreen } from './src/screens/SupportScreen';
 import { NotificationsScreen } from './src/screens/NotificationsScreen';
-import { AlexScreen } from './src/screens/AlexScreen';
 import { LiveTabScreen } from './src/screens/LiveTabScreen';
-import { BordersScreen } from './src/screens/BordersScreen';
 import { AlexMessageHost } from './src/components/AlexMessage';
-import { RoomScreen } from './src/screens/RoomScreen';
 import { RoomSync } from './src/components/RoomSync';
-import { ImportScreen } from './src/screens/ImportScreen';
 import { loadFonts } from './src/theme/fonts';
 import { installDeviceReport } from './src/data/deviceReport';
 
 // Pop title font: start loading as soon as the bundle runs (does not block the first screen)
+import { lazyScreen } from './src/nav/lazyScreen';
+import { TabFadeCtx } from './src/components/tabFade';
+// Pages most sessions never open: their modules load on first use, not at app start (src/nav/lazyScreen.tsx)
+const LogScreen = lazyScreen(() => (require('./src/screens/LogScreen') as typeof import('./src/screens/LogScreen')).LogScreen);
+const MuseumScreen = lazyScreen(() => (require('./src/screens/MuseumScreen') as typeof import('./src/screens/MuseumScreen')).MuseumScreen);
+const ThemeStudioScreen = lazyScreen(() => (require('./src/screens/ThemeStudioScreen') as typeof import('./src/screens/ThemeStudioScreen')).ThemeStudioScreen);
+const AppIconScreen = lazyScreen(() => (require('./src/screens/AppIconScreen') as typeof import('./src/screens/AppIconScreen')).AppIconScreen);
+const SupportScreen = lazyScreen(() => (require('./src/screens/SupportScreen') as typeof import('./src/screens/SupportScreen')).SupportScreen);
+const ImportScreen = lazyScreen(() => (require('./src/screens/ImportScreen') as typeof import('./src/screens/ImportScreen')).ImportScreen);
+const AlexScreen = lazyScreen(() => (require('./src/screens/AlexScreen') as typeof import('./src/screens/AlexScreen')).AlexScreen);
+const BordersScreen = lazyScreen(() => (require('./src/screens/BordersScreen') as typeof import('./src/screens/BordersScreen')).BordersScreen);
+const DockSettingsScreen = lazyScreen(() => (require('./src/screens/DockSettingsScreen') as typeof import('./src/screens/DockSettingsScreen')).DockSettingsScreen);
+const RoomScreen = lazyScreen(() => (require('./src/screens/RoomScreen') as typeof import('./src/screens/RoomScreen')).RoomScreen);
+
 loadFonts();
 
 // Các màn hình tab không nhận props: bọc memo để App vẽ lại (đổi tab, mở trang...) thì chúng không phải vẽ lại theo.
@@ -153,7 +155,9 @@ function TabPane({ o, x, visible, active, pre, keepLayout, children }: { o: Shar
         {/* pre: đang được dựng sẵn lúc rảnh → cho vẽ một lần (vẫn ẩn), xong thì đóng băng như tab ẩn khác */}
         {/* Kính trong tab dùng kính tự vẽ (xem GlassInside trong Glass.tsx) */}
         <GlassInside>
-          <Freeze freeze={!visible && !pre}>{children}</Freeze>
+          <TabFadeCtx.Provider value={o}>
+            <Freeze freeze={!visible && !pre}>{children}</Freeze>
+          </TabFadeCtx.Provider>
         </GlassInside>
       </RAnimated.View>
     </GlassLayer>
