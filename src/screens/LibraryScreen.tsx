@@ -50,6 +50,7 @@ import { Share } from 'react-native';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { CLUSTER_H } from '../components/TopCluster';
 import { HEADER_GAP, HEADER_H, HeaderCircle, TabHeader } from '../components/TabHeader';
+import { useFrame as useAvatarFrame } from '../data/frames';
 import type { ProfileTab } from '../components/ProfileFeed';
 
 const H_PAD = 16;
@@ -147,6 +148,7 @@ export function LibraryScreen() {
   };
   const pad = useContentInsets();
   const { width, height } = useFrame();
+  const avatarFrame = useAvatarFrame(); // avatar frame worn (data/frames.ts)
   const scrollY = useSharedValue(0); // để ảnh bìa giãn ra khi kéo quá đầu trang
   useDockCollapse(scrollY); // dock Apple Music: cuộn xuống thì thu dock
 
@@ -811,6 +813,7 @@ export function LibraryScreen() {
               ]}
               onAvatar={() => editImage('avatar')}
               onCover={() => editImage('cover')}
+              frame={avatarFrame}
             />
           </View>
         </View>

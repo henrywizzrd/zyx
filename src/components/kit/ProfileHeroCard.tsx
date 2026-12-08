@@ -1,6 +1,8 @@
 // The profile card (Library and someone's profile, redesign 07/12): the cover photo fills the whole card and darkens
 // towards the bottom; on it the round avatar (green dot when the person is listening right now), Name #tag, the
 // "Listening now" line, three numbers in a box, and a row of buttons (a wide one and round ones).
+import { AvatarFrame } from '../AvatarFrame';
+import type { FrameId } from '../../data/frames';
 import React from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -16,8 +18,9 @@ export type ProfileStat = { value: string; label: string };
 export type ProfileRound = { icon: Icon; label: string; onPress: () => void };
 
 export function ProfileHeroCard({
-  cover, wall, avatar, avatarColor, name, tag, status, online, stats, main, rounds, onAvatar, onCover,
+  cover, wall, avatar, avatarColor, name, tag, status, online, stats, main, rounds, onAvatar, onCover, frame,
 }: {
+  frame?: FrameId | null; // avatar frame worn (own profile only for now)
   cover?: string;
   wall: string;
   avatar?: string;
@@ -37,11 +40,17 @@ export function ProfileHeroCard({
   const ink = popMode.ink;
   const { accent, onAccent } = theme.colors;
   const avatarEl = (
-    <View style={[styles.avatar, { backgroundColor: avatarColor }, pop ? { borderWidth: 2.5, borderColor: ink } : { borderWidth: 3, borderColor: 'rgba(255,255,255,0.9)' }]}>
+    <View style={[styles.avatar, { backgroundColor: avatarColor }, frame ? { borderWidth: 0 } : pop ? { borderWidth: 2.5, borderColor: ink } : { borderWidth: 3, borderColor: 'rgba(255,255,255,0.9)' }]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: 48, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }]}>
         {avatar ? <Image source={{ uri: avatar }} resizeMode="cover" style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 36, fontWeight: '800' }}>{name.slice(0, 1).toUpperCase()}</Text>}
       </View>
       {online && <View style={[styles.dot, { borderColor: pop ? ink : '#FFFFFF' }]} />}
+      {/* avatar frame (data/frames.ts): laid over the avatar, spilling outside it; offset by the border width */}
+      {frame && (
+        <View pointerEvents="none" style={{ position: 'absolute', left: 0, top: 0, width: 96, height: 96 }}>
+          <AvatarFrame id={frame} size={96} />
+        </View>
+      )}
     </View>
   );
   return (
