@@ -5,10 +5,12 @@
 //  - hello:  first open of the day with a streak going -> say hi and resume
 // The header Alex (AlexButton) opens the customizer on tap; a long press brings the last message back. While a
 // message was put off ("Later") Alex keeps a red dot.
-import React, { useEffect, useState, useSyncExternalStore } from 'react';
+import React, { useEffect, useRef, useSyncExternalStore } from 'react';
 import { AppState, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import { BlurView } from 'expo-blur';
-import Animated, { Easing, FadeIn, FadeOut, withTiming } from 'react-native-reanimated';
+import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
+import { scheduleOnRN } from 'react-native-worklets';
+import { EASE_OUT } from '../theme/motion';
 import * as Haptics from 'expo-haptics';
 import { useT, type StringKey } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
@@ -75,71 +77,99 @@ const close = (later: boolean) => {
   emit();
 };
 
-// Checks for a message when the app opens and each time it comes back to the front
+// Checks for a message when the app opens and each time it comes back to the front. The host itself only listens
+// for "is there a message"; everything else (player state, theme) lives in the popup, mounted only while one shows
 export function AlexMessageHost() {
   const m = useMsgState();
-  const t = useT();
-  const { theme } = useTheme();
-  const { track, isPlaying, togglePlay } = usePlayerPick('track', 'isPlaying', 'togglePlay');
-  const [, force] = useState(0);
   useEffect(() => {
-    const first = setTimeout(() => showAlexMessage(), 1800); // after the app has settled
-    const sub = AppState.addEventListener('change', (st) => st === 'active' && setTimeout(() => showAlexMessage(), 800));
+    const timers = new Set<ReturnType<typeof setTimeout>>();
+    const soon = (ms: number) => {
+      const id = setTimeout(() => {
+        timers.delete(id);
+        showAlexMessage();
+      }, ms);
+      timers.add(id);
+    };
+    soon(1800); // after the app has settled
+    const sub = AppState.addEventListener('change', (st) => st === 'active' && soon(800));
     return () => {
-      clearTimeout(first);
+      timers.forEach(clearTimeout);
       sub.remove();
     };
   }, []);
-  useEffect(() => force((n) => n + 1), [m]);
-  if (!m) return null;
+  return m ? <AlexPopup m={m} /> : null;
+}
+
+function AlexPopup({ m }: { m: Msg }) {
+  const t = useT();
+  const { theme } = useTheme();
+  const reduced = useReducedMotion();
+  const { track, isPlaying, togglePlay } = usePlayerPick('track', 'isPlaying', 'togglePlay');
+  // 0 = hidden, 1 = shown. In: a calm 96 % → 100 % with a fade (no bounce). Out: the same, quicker, then unmount —
+  // a Modal that just disappears reads as a glitch
+  const show = useSharedValue(0);
+  useEffect(() => {
+    show.set(withTiming(1, { duration: 220, easing: EASE_OUT }));
+  }, [show]);
+  const leaving = useRef(false);
+  const dismiss = (later: boolean, then?: () => void) => {
+    if (leaving.current) return;
+    leaving.current = true;
+    const end = () => {
+      then?.();
+      close(later);
+    };
+    show.set(withTiming(0, { duration: 150, easing: EASE_OUT }, (done) => done && scheduleOnRN(end)));
+  };
+  const shade = useAnimatedStyle(() => ({ opacity: show.get() }));
+  const card = useAnimatedStyle(() => ({ opacity: show.get(), transform: [{ scale: reduced ? 1 : 0.96 + 0.04 * show.get() }] }));
 
   const mood: AlexMood = m.kind === 'risk' ? 'sleepy' : m.kind === 'unlock' ? 'happy' : 'open';
   const title = t(`alexMsg.${m.kind}.title` as StringKey, { n: m.days });
   const body = t(`alexMsg.${m.kind}.body` as StringKey, { n: m.days, border: m.border ? t(`border.${m.border}` as StringKey) : '' });
-  const play = () => {
-    if (track && !isPlaying) togglePlay();
-    close(false);
-  };
+  const play = () => dismiss(false, () => track && !isPlaying && togglePlay());
   const buttons: { label: string; primary?: boolean; onPress: () => void }[] =
     m.kind === 'unlock'
-      ? [{ label: t('alexMsg.wear'), primary: true, onPress: () => (m.border && wearBorder(m.border), close(false)) }]
+      ? [{ label: t('alexMsg.wear'), primary: true, onPress: () => dismiss(false, () => m.border && wearBorder(m.border)) }]
       : m.kind === 'risk'
         ? [
             { label: t('alexMsg.playNow'), primary: true, onPress: play },
-            ...(getStreak().freezeLeft ? [{ label: t('alexMsg.freeze'), onPress: () => (spendFreeze(), close(false)) }] : []),
+            ...(getStreak().freezeLeft ? [{ label: t('alexMsg.freeze'), onPress: () => dismiss(false, () => spendFreeze()) }] : []),
           ]
         : [{ label: track ? t('alexMsg.resume') : t('alexMsg.ok'), primary: true, onPress: play }];
   const text = '#FFFFFF';
   return (
-    <Modal visible transparent animationType="none" statusBarTranslucent onRequestClose={() => close(true)} supportedOrientations={['portrait', 'landscape-left', 'landscape-right']}>
-      <Animated.View entering={FadeIn.duration(220)} exiting={FadeOut.duration(160)} style={StyleSheet.absoluteFill}>
+    <Modal visible transparent animationType="none" statusBarTranslucent onRequestClose={() => dismiss(true)} supportedOrientations={['portrait', 'landscape-left', 'landscape-right']}>
+      {/* the blur's strength never animates, only this wrapper's opacity */}
+      <Animated.View style={[StyleSheet.absoluteFill, shade]}>
         <BlurView intensity={30} tint="dark" style={StyleSheet.absoluteFill} />
-        <Pressable style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.35)' }]} onPress={() => close(true)} />
+        <Pressable style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.35)' }]} onPress={() => dismiss(true)} accessibilityLabel={t('alexMsg.later')} />
       </Animated.View>
       <View pointerEvents="box-none" style={styles.center}>
-        <Animated.View entering={popIn} style={styles.card}>
-          <GlassFill radius={32} solid={0.85} slab dark />
+        <Animated.View style={[styles.card, card]} accessibilityViewIsModal>
+          {/* over a Modal, not on the app background: no refraction */}
+          <GlassFill radius={32} solid={0.85} slab dark lens={false} />
           <View style={styles.alex}>
             <Alex size={104} mood={mood} />
           </View>
-          <Text style={[styles.title, { color: text }]}>{title}</Text>
-          <Text style={[styles.body, { color: 'rgba(255,255,255,0.8)' }]}>{body}</Text>
+          <Text accessibilityRole="header" style={[styles.title, { color: text }]}>{title}</Text>
+          <Text style={[styles.body, { color: 'rgba(255,255,255,0.82)' }]}>{body}</Text>
           <View style={{ gap: 8, marginTop: 16, alignSelf: 'stretch' }}>
             {buttons.map((b) => (
               <Tap
                 key={b.label}
                 kind="button"
-                radius={22}
+                radius={24}
                 haptic="light"
                 onPress={b.onPress}
-                style={[styles.btn, b.primary ? { backgroundColor: theme.colors.accent } : { backgroundColor: 'rgba(255,255,255,0.12)' }]}
+                style={[styles.btn, b.primary ? { backgroundColor: theme.colors.accent } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}
               >
                 <Text style={{ color: b.primary ? theme.colors.onAccent : text, fontSize: 15, fontWeight: '700' }}>{b.label}</Text>
               </Tap>
             ))}
           </View>
-          <Tap kind="row" radius={12} onPress={() => close(true)} style={{ paddingVertical: 10, paddingHorizontal: 16, marginTop: 4 }}>
-            <Text style={{ color: 'rgba(255,255,255,0.55)', fontSize: 13 }}>{t('alexMsg.later')}</Text>
+          <Tap kind="row" radius={12} onPress={() => dismiss(true)} hitSlop={8} style={{ paddingVertical: 10, paddingHorizontal: 16, marginTop: 4 }}>
+            <Text style={{ color: 'rgba(255,255,255,0.72)', fontSize: 13, fontWeight: '600' }}>{t('alexMsg.later')}</Text>
           </Tap>
         </Animated.View>
       </View>
@@ -169,16 +199,6 @@ export function AlexButton({ size = 44 }: { size?: number }) {
     </Tap>
   );
 }
-
-// 08/12 feedback: the spring bounced too much. A short calm entrance: 96% -> 100% with a fade, no overshoot
-const popIn = () => {
-  'worklet';
-  const ease = Easing.bezier(0.23, 1, 0.32, 1);
-  return {
-    initialValues: { opacity: 0, transform: [{ scale: 0.96 }] },
-    animations: { opacity: withTiming(1, { duration: 220, easing: ease }), transform: [{ scale: withTiming(1, { duration: 260, easing: ease }) }] },
-  };
-};
 
 const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 22 },

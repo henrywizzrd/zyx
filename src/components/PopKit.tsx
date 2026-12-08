@@ -21,7 +21,8 @@ import { SmartImage } from './Cover';
 import { GlassFill, glassShadow, squareRadius } from './Glass';
 import { Tap, type TapHaptic } from './Tap';
 
-export const EASE = Easing.bezier(0.23, 1, 0.32, 1);
+import { EASE_OUT as EASE } from '../theme/motion';
+export { EASE };
 
 export const alpha = (hex: string, a: number) => {
   const h = hex.replace('#', '');

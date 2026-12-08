@@ -11,7 +11,7 @@ import { useAnimatedBack } from '../nav/SwipeBack';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
-import Animated, { Easing, FadeIn, FadeInDown, FadeOut, ZoomIn, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { Easing, FadeIn, FadeInDown, FadeOut, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -28,6 +28,16 @@ import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { SmartImage } from '../components/Cover';
 import { Avatar, canCopy, copyText } from '../components/PopKit';
 import { Tap } from '../components/Tap';
+
+// each countdown number grows in from 70 % (never from nothing) and settles without overshoot
+const countIn = () => {
+  'worklet';
+  const ease = Easing.bezier(0.23, 1, 0.32, 1);
+  return {
+    initialValues: { opacity: 0, transform: [{ scale: 0.7 }] },
+    animations: { opacity: withTiming(1, { duration: 180, easing: ease }), transform: [{ scale: withTiming(1, { duration: 320, easing: ease }) }] },
+  };
+};
 
 const PAD = 16;
 const BG_KEY = 'room.cover';
@@ -276,7 +286,7 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
       <RoomCoverPicker visible={bgOpen} hasCustom={!!bgPick} onClose={() => setBgOpen(false)} onPick={setBgPick} />
       <Modal visible={count > 0} transparent animationType="fade" statusBarTranslucent>
         <View style={styles.countWrap}>
-          <Animated.Text key={count} entering={ZoomIn.duration(320)} style={styles.countText}>
+          <Animated.Text key={count} entering={countIn} style={styles.countText}>
             {count}
           </Animated.Text>
           <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 15, fontWeight: '600', marginTop: 8 }}>{t('room.startingLive')}</Text>

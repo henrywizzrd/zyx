@@ -1,5 +1,7 @@
+import { EASE_IN_OUT } from '../theme/motion';
+import { EASE_OUT } from '../theme/motion';
 import { SplitPane } from '../components/SplitPane';
-import { HEADER_H, TabHeader } from '../components/TabHeader';
+import { HEADER_GAP, HEADER_H, TabHeader } from '../components/TabHeader';
 import { useRotateEnter } from '../components/rotateEnter';
 import { onSearchFocusRequest, takePeopleRequest } from './searchFocus';
 import { useRenderProbe } from '../components/JankMonitor';
@@ -27,8 +29,6 @@ import { searchUsers, UserRow } from '../data/community';
 
 // Lịch sử tìm kiếm: các từ khoá gần đây (mới nhất trước), hiện khi bấm vào ô tìm kiếm còn trống
 const HISTORY = 'search:history';
-const EASE_OUT = REasing.bezier(0.23, 1, 0.32, 1);
-const EASE_IN_OUT = REasing.bezier(0.77, 0, 0.175, 1);
 const HISTORY_MAX = 12;
 const addHistory = (q: string) => {
   const v = q.trim();
@@ -391,7 +391,7 @@ export function SearchScreen() {
               <Text style={{ color: theme.colors.onAccent, fontSize: 13.5, fontWeight: '700' }}>{tr('col.play')}</Text>
             </Tap>
             {list.length > 1 && (
-              <Tap kind="button" radius={19} haptic="light" onPress={() => play(true)} accessibilityLabel="Shuffle" style={styles.topBtn}>
+              <Tap kind="button" radius={19} haptic="light" onPress={() => play(true)} accessibilityLabel={tr('artist.shuffle')} style={styles.topBtn}>
                 <GlassFill radius={19} solid={0.35} />
                 <Ionicons name="shuffle" size={16} color={text} />
                 <Text style={{ color: text, fontSize: 13.5, fontWeight: '700' }}>{tr('search.shuffle')}</Text>
@@ -803,7 +803,7 @@ export function SearchScreen() {
       {/* vừa xoay về dọc: trượt từ dưới lên vào chỗ (rotateEnter.ts) */}
       <RAnimated.View entering={rotEnter(0, 'up')} style={{ width: '100%', paddingHorizontal: H_PAD }}>
         {/* 08/12 header: Alex left, the title centred (it scrolls with the page here, the search box sits right under it) */}
-        <View style={{ marginTop: pad.top + 8, height: HEADER_H, marginHorizontal: -H_PAD }}>
+        <View style={{ marginTop: pad.top + HEADER_GAP, height: HEADER_H, marginHorizontal: -H_PAD }}>
           <TabHeader top={0} title={tr('search.title')} right={<View />} />
         </View>
 

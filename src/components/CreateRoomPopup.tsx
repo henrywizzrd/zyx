@@ -4,7 +4,8 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Image, ScrollView, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
-import Animated, { FadeIn, FadeInDown, useReducedMotion, ZoomIn } from 'react-native-reanimated';
+import Animated, { FadeIn, FadeInDown, useReducedMotion } from 'react-native-reanimated';
+import { popIn } from '../theme/motion';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -196,7 +197,7 @@ export function CreateRoomPopup({ onClose }: { onClose: () => void }) {
                         }}
                       >
                         {on && (
-                          <Animated.View entering={ZoomIn.duration(reduced ? 60 : 160)}>
+                          <Animated.View entering={reduced ? FadeIn.duration(60) : popIn}>
                             <Ionicons name="checkmark" size={17} color={pop ? '#FFFFFF' : theme.colors.onAccent} />
                           </Animated.View>
                         )}

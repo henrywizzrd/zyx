@@ -9,7 +9,7 @@ import { useT } from '../i18n';
 import { useOffline } from '../data/net';
 import { GlassFill, glassShadow } from './Glass';
 
-const EASE = Easing.bezier(0.23, 1, 0.32, 1);
+import { EASE_OUT as EASE } from '../theme/motion';
 
 export function OfflineBanner() {
   const offline = useOffline();

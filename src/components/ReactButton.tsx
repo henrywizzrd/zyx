@@ -51,7 +51,7 @@ function ReactMenu({ anchor, current, onPick, onClose }: { anchor: Anchor; curre
   const open = useSharedValue(0);
   const closing = useSharedValue(0);
   useEffect(() => {
-    open.set(reduced ? withTiming(1, { duration: 120, easing: EASE }) : withSpring(1, { duration: 300, dampingRatio: 0.7 }));
+    open.set(reduced ? withTiming(1, { duration: 120, easing: EASE }) : withSpring(1, { duration: 260, dampingRatio: 1 }));
   }, [open, reduced]);
   const done = useRef(false);
   const close = (after?: () => void) => {

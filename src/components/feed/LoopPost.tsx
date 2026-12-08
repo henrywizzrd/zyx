@@ -2,6 +2,8 @@
 // (avatar, name, the song), the "n liked" pill at the bottom right; at the bottom left a notch is cut out of the
 // image (page colour, with rounded inner corners drawn in SVG) holding like / comment / repost / share. Under the
 // image: the text, then the comments (InlineComments). A post without a cover is a glass card with the same parts.
+import { EASE_IN_OUT as EASE_IO } from '../../theme/motion';
+import { EASE_OUT as EASE } from '../../theme/motion';
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, PixelRatio, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
@@ -77,8 +79,6 @@ function BoldIcon({ d, size, color, filled }: { d: string; size: number; color: 
 }
 
 // Motion for the post actions (Tyson 07/12, frequency: tens a day → short and only on the tap that caused it)
-const EASE = Easing.bezier(0.23, 1, 0.32, 1);
-const EASE_IO = Easing.bezier(0.77, 0, 0.175, 1);
 // the "n liked" number slides up a little when it changes
 const COUNT_IN = new Keyframe({ 0: { opacity: 0, transform: [{ translateY: 8 }] }, 100: { opacity: 1, transform: [{ translateY: 0 }] } }).duration(180);
 const DOUBLE_TAP_MS = 240;

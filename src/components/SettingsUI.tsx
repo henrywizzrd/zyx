@@ -1,3 +1,4 @@
+import { EASE_OUT as SEG_EASE } from '../theme/motion';
 import React from 'react';
 import { StyleSheet, Switch, Text, View } from 'react-native';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
@@ -97,7 +98,6 @@ export function Chevron({ value }: { value?: string }) {
 
 // Segmented choice (2–4 short options). The chosen fill slides to the tapped option (200 ms, strong ease-out;
 // 07/12, it used to jump). Options have their own widths, so each one's place is measured.
-const SEG_EASE = Easing.bezier(0.23, 1, 0.32, 1);
 export function Seg<T extends string>({ options, value, onSelect, labels }: { options: readonly T[]; value: T; onSelect: (v: T) => void; labels?: Partial<Record<T, string>> }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';

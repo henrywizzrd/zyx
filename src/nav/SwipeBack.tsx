@@ -1,3 +1,4 @@
+import { EASE_SHEET as SHEET } from '../theme/motion';
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -13,7 +14,6 @@ const EDGE = 28; // ngón tay đặt cách cạnh trái bao nhiêu px thì tính
 const SHADOW_W = 22; // bóng mềm ở mép trái trang
 const ENTER_MS = 350;
 const LEAVE_MS = 240;
-const SHEET = Easing.bezier(0.32, 0.72, 0, 1); // iOS push / sheet curve
 const PARALLAX = 0.3; // the layer underneath sits this share of the screen to the left while covered (like iOS)
 
 // Cho nút "quay lại" trong trang dùng chung hiệu ứng trượt ra

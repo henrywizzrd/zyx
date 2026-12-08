@@ -6,6 +6,7 @@
 //  - Speed tile: the app's stepped slider (4 stops, labels under them)
 // Opening, the pieces rise one after another. Dragging the stack down, each piece follows the finger a little more
 // than the one above it; let go past 180 pt (or flick) and it closes. The Log tile moved to Settings → Audio log.
+import { EASE_OUT as EASE } from '../theme/motion';
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
 import { Modal, Platform, Pressable, StyleSheet, Text, TurboModuleRegistry, View } from 'react-native';
 import Animated, { Easing, SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
@@ -26,7 +27,6 @@ import { Tap } from './Tap';
 
 const STOPS: FxSpeed[] = ['slowed', 'normal', 'spedUp', 'nightcore'];
 const PRESETS = [15, 30, 45, 60];
-const EASE = Easing.bezier(0.23, 1, 0.32, 1);
 
 // open / close from anywhere (the player's headset button)
 let shown = false;

@@ -13,7 +13,7 @@ import { useTheme } from '../../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../../theme/pop';
 import { isLightBg } from '../../theme/accents';
 
-const EASE_OUT = Easing.bezier(0.23, 1, 0.32, 1);
+import { EASE_OUT } from '../../theme/motion';
 // direction A (07/12): 40 pt, sentence case; the chosen side is white on light themes, a lighter grey on dark ones
 const TRACK_H = 40;
 const INSET = 3;

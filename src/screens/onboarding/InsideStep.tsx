@@ -98,7 +98,7 @@ function PeopleDemo({ live }: { live: boolean }) {
     const id = setInterval(() => {
       setLikes((x) => x + 1);
       s.value = 1.35;
-      s.value = withSpring(1, { duration: 400, dampingRatio: 0.45 });
+      s.value = withSpring(1, { duration: 360, dampingRatio: 0.7 });
     }, 1200);
     return () => clearInterval(id);
   }, [live, s]);
