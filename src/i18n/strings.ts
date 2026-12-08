@@ -1059,6 +1059,9 @@ export const vi = {
   "moment.homework": "✏️ Làm bài tập",
   "moment.deepWork": "🎧 Tập trung làm việc",
   "moment.create": "🎨 Sáng tạo",
+  "player.pause": "Tạm dừng",
+  "player.next": "Bài tiếp theo",
+  "player.prev": "Bài trước",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2101,4 +2104,7 @@ export const en: Record<StringKey, string> = {
   "moment.homework": "✏️ Homework",
   "moment.deepWork": "🎧 Deep work",
   "moment.create": "🎨 Creating",
+  "player.pause": "Pause",
+  "player.next": "Next song",
+  "player.prev": "Previous song",
 };

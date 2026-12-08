@@ -15,7 +15,7 @@ import { popMode, POP_ACCENTS } from '../theme/pop';
 import { SquareBox } from './TicketPost';
 import { Tap } from './Tap';
 
-const EASE = Easing.bezier(0.23, 1, 0.32, 1);
+import { EASE_OUT as EASE } from '../theme/motion';
 
 // Comments as a popup: the post is lifted over a blurred, dimmed screen, the comments sit under it and the input is
 // pinned at the bottom. Tapping anywhere outside the post, the comments and the input closes it. While the keyboard
@@ -159,9 +159,9 @@ export function CommentsPopup({ post, postMine, card, onClose, onOpenUser }: {
                 {list === null && !failed ? (
                   <ActivityIndicator color="#fff" style={{ marginVertical: 24 }} />
                 ) : failed && !list ? (
-                  <Pressable onPress={load} style={[styles.note, edge, { backgroundColor: bubbleFill }]}>
+                  <Tap kind="button" radius={16} onPress={load} style={[styles.note, edge, { backgroundColor: bubbleFill }]}>
                     <Text style={{ color: text, textAlign: 'center' }}>{t('community.loadFailed')}</Text>
-                  </Pressable>
+                  </Tap>
                 ) : list && list.length === 0 ? (
                   <View style={[styles.note, edge, { backgroundColor: bubbleFill }]}>
                     <Text style={{ color: textSecondary, textAlign: 'center' }}>{t('community.noComments')}</Text>

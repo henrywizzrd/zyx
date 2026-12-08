@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
-import { ActivityIndicator, Image, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Image, Modal, StyleSheet, Text, View } from 'react-native';
+import { Tap } from './Tap';
 import { GestureDetector, GestureHandlerRootView, usePanGesture, usePinchGesture, useSimultaneousGestures } from 'react-native-gesture-handler';
 import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
@@ -208,13 +209,13 @@ export function CoverCropper({
 
         {/* Thanh trên: Huỷ / tiêu đề / Xong */}
         <View style={[styles.bar, { paddingTop: insets.top + 8 }]}>
-          <Pressable onPress={onCancel} hitSlop={10} disabled={busy}>
+          <Tap kind="button" radius={12} onPress={onCancel} hitSlop={12} disabled={busy}>
             <Text style={styles.barBtn}>{t('common.cancel')}</Text>
-          </Pressable>
+          </Tap>
           <Text style={styles.barTitle}>{t('crop.title')}</Text>
-          <Pressable onPress={done} hitSlop={10} disabled={busy}>
+          <Tap kind="button" radius={12} haptic="light" onPress={done} hitSlop={12} disabled={busy}>
             {busy ? <ActivityIndicator color={theme.colors.accentText} /> : <Text style={[styles.barBtn, { color: theme.colors.accentText }]}>{t('common.done')}</Text>}
-          </Pressable>
+          </Tap>
         </View>
         <Text pointerEvents="none" style={[styles.hint, { bottom: insets.bottom + 28 }]}>{t('crop.hint')}</Text>
       </GestureHandlerRootView>

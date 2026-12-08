@@ -10,6 +10,8 @@ import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-na
 import Animated, { interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
+import { useT } from '../i18n';
+import { Tap } from './Tap';
 import { TabId } from '../theme/types';
 import { requestSearchFocus } from '../screens/searchFocus';
 import { DockGlyph } from './DockIcons';
@@ -35,6 +37,7 @@ const MINI_W = 340; // bề ngang viên mini player (vừa phải, không kéo d
 
 export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }: { active: TabId; onChange: (t: TabId) => void; onOpenPlayer: () => void; hidden: boolean; square?: boolean }) {
   const { theme } = useTheme();
+  const t = useT();
   const light = theme.colors.glassTint !== 'dark';
   // Rim light only with real Liquid Glass (iOS 26+), which draws its own edge light; self-drawn glass has none (27/11: setting removed)
   const noRim = !hasLiquidGlass;
@@ -122,12 +125,12 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
                 {track.artist}
               </Text>
             </View>
-            <Pressable onPress={togglePlay} hitSlop={6} style={styles.miniBtn}>
+            <Tap kind="button" radius={19} haptic="light" onPress={togglePlay} hitSlop={8} accessibilityLabel={t(isPlaying ? 'player.pause' : 'home.play')} style={styles.miniBtn}>
               <PlayPauseGlyph playing={isPlaying} size={22} color={theme.colors.text} />
-            </Pressable>
-            <Pressable onPress={next} hitSlop={6} style={styles.miniBtn}>
+            </Tap>
+            <Tap kind="button" radius={19} haptic="light" onPress={next} hitSlop={8} accessibilityLabel={t('player.next')} style={styles.miniBtn}>
               <SkipGlyph dir="forward" size={26} color={theme.colors.text} />
-            </Pressable>
+            </Tap>
           </Pressable>
         </Animated.View>
       )}

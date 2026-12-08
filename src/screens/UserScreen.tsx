@@ -128,7 +128,7 @@ export function UserScreen({ page }: { page: UserPage }) {
 
   // a round glass back button, like Library's buttons (08/12)
   const backBtn = (
-    <Tap kind="button" radius={22} onPress={goBack} hitSlop={10} accessibilityLabel="back" style={[styles.roundBtn, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+    <Tap kind="button" radius={22} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={[styles.roundBtn, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
       <GlassFill radius={22} solid={0.5} slab dock />
       <Ionicons name="chevron-back" size={24} color={text} />
     </Tap>
