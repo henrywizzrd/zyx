@@ -122,17 +122,18 @@ function SwayLayer({ c, l, k, ox, oy, mid }: { c: SharedValue<number>; l: FrameL
   // where the part sits round the avatar sets its phase, so the gust travels round the frame
   const phase = Math.atan2(mid - l.pivot[1], l.pivot[0] - mid) / TAU;
   const flower = l.kind === 'rose' || l.kind === 'bud';
-  const amp = l.kind === 'leaf' ? 3.2 * (0.8 + 0.5 * (w / 160)) : l.kind === 'bud' ? 6 : l.kind === 'rose' ? 4.2 : 0;
-  // a flower sits on a short stalk, so turning alone barely moves it: it also nods sideways and dips a little
-  const nod = flower ? w * k * 0.035 : 0;
+  // A flower's picture is itself a loop in which every petal moves on its own (frameLayers.ts `anim`), so the flower
+  // as a whole only leans a little on its stalk; without that loop it would just be a picture rocking from side to side
+  const amp = l.kind === 'leaf' ? 3.2 * (0.8 + 0.5 * (w / 160)) : l.kind === 'bud' ? 3.5 : l.kind === 'rose' ? 2 : 0;
+  const nod = flower ? w * k * 0.018 : 0;
   const st = useAnimatedStyle(() => {
     if (!amp) return {};
-    const s = Math.sin(TAU * (4 * c.value + phase));
+    const s = Math.sin(TAU * ((flower ? 2 : 4) * c.value + phase)); // flowers lean slowly (6 s), leaves flick faster (3 s)
     return { transform: [{ translateX: nod * s }, { translateY: nod * 0.25 * (1 + s) }, { rotate: `${amp * s}deg` }] };
   });
   return (
     <Animated.View style={[{ position: 'absolute', left: ox + x * k, top: oy + y * k, width: w * k, height: h * k, transformOrigin: [(l.pivot[0] - x) * k, (l.pivot[1] - y) * k, 0] }, st]}>
-      <Image source={l.src} contentFit="fill" style={{ width: w * k, height: h * k }} />
+      <Image source={l.src} autoplay={!!l.anim} contentFit="fill" style={{ width: w * k, height: h * k }} />
     </Animated.View>
   );
 }

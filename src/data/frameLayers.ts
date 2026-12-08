@@ -2,9 +2,10 @@
 // A layered frame: the same picture as the still frame, cut into parts that can sway on their own — the vine (still),
 // every leaf, every flower with its stalk — listed back to front. Numbers are pixels of the 640 px render:
 // box = left, top, width, height of the part; pivot = the point it swings on (a leaf's foot, where a flower's stalk
-// meets the vine).
+// meets the vine). anim: the part's picture is itself a 3 s loop (30 frames) rendered in 3D, in which every petal
+// of the flower moves on its own hinge as a breeze crosses it.
 /* eslint-disable @typescript-eslint/no-require-imports */
-export type FrameLayer = { src: number; kind: 'base' | 'leaf' | 'rose' | 'bud'; box: [number, number, number, number]; pivot: [number, number] };
+export type FrameLayer = { src: number; kind: 'base' | 'leaf' | 'rose' | 'bud'; box: [number, number, number, number]; pivot: [number, number]; anim?: boolean };
 export type LayeredFrame = { size: number; layers: FrameLayer[]; petals: number[] };
 export const WHITE_ROSE_LAYERS: LayeredFrame = {
   size: 640,
@@ -24,13 +25,13 @@ export const WHITE_ROSE_LAYERS: LayeredFrame = {
     { src: require('../../assets/frames/white_rose/leaf1.webp'), kind: 'leaf', box: [174, 99, 46, 78], pivot: [196.6, 172.9] },
     { src: require('../../assets/frames/white_rose/leaf0.webp'), kind: 'leaf', box: [227, 99, 47, 52], pivot: [235.8, 147.4] },
     { src: require('../../assets/frames/white_rose/vine.webp'), kind: 'base', box: [114, 105, 428, 431], pivot: [320.0, 320.0] },
-    { src: require('../../assets/frames/white_rose/rose6.webp'), kind: 'bud', box: [181, 91, 42, 82], pivot: [216.1, 164.9] },
-    { src: require('../../assets/frames/white_rose/rose4.webp'), kind: 'bud', box: [168, 334, 45, 114], pivot: [179.1, 442.5] },
-    { src: require('../../assets/frames/white_rose/rose5.webp'), kind: 'bud', box: [496, 343, 81, 55], pivot: [503.3, 355.3] },
-    { src: require('../../assets/frames/white_rose/rose3.webp'), kind: 'rose', box: [371, 432, 95, 100], pivot: [390.6, 492.8] },
-    { src: require('../../assets/frames/white_rose/rose1.webp'), kind: 'rose', box: [85, 219, 119, 153], pivot: [136.5, 285.8] },
-    { src: require('../../assets/frames/white_rose/rose2.webp'), kind: 'rose', box: [216, 430, 152, 136], pivot: [281.8, 502.7] },
-    { src: require('../../assets/frames/white_rose/rose0.webp'), kind: 'rose', box: [74, 323, 198, 215], pivot: [179.2, 442.6] },
+    { src: require('../../assets/frames/white_rose/rose6.webp'), kind: 'bud', box: [171, 81, 62, 102], pivot: [216.1, 164.9], anim: true },
+    { src: require('../../assets/frames/white_rose/rose4.webp'), kind: 'bud', box: [158, 324, 65, 134], pivot: [179.1, 442.5], anim: true },
+    { src: require('../../assets/frames/white_rose/rose5.webp'), kind: 'bud', box: [486, 333, 101, 75], pivot: [503.3, 355.3], anim: true },
+    { src: require('../../assets/frames/white_rose/rose3.webp'), kind: 'rose', box: [361, 422, 115, 120], pivot: [390.6, 492.8], anim: true },
+    { src: require('../../assets/frames/white_rose/rose1.webp'), kind: 'rose', box: [75, 209, 139, 173], pivot: [136.5, 285.8], anim: true },
+    { src: require('../../assets/frames/white_rose/rose2.webp'), kind: 'rose', box: [206, 420, 172, 156], pivot: [281.8, 502.7], anim: true },
+    { src: require('../../assets/frames/white_rose/rose0.webp'), kind: 'rose', box: [64, 313, 218, 235], pivot: [179.2, 442.6], anim: true },
   ],
   // loose petals that drift down inside the avatar: white and blush, three poses each
   petals: [require('../../assets/frames/white_rose/petal_white_0.webp'), require('../../assets/frames/white_rose/petal_white_1.webp'), require('../../assets/frames/white_rose/petal_white_2.webp'), require('../../assets/frames/white_rose/petal_blush_0.webp'), require('../../assets/frames/white_rose/petal_blush_1.webp'), require('../../assets/frames/white_rose/petal_blush_2.webp')],
