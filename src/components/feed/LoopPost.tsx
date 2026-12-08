@@ -23,13 +23,16 @@ import { getPlaylist } from '../../data/db';
 import { Post, timeAgo } from '../../data/social';
 import { useActionSheet } from '../ActionSheet';
 import { SmartImage } from '../Cover';
-import { GlassFill } from '../Glass';
+import { GlassFill, glassShadow } from '../Glass';
 import { Tap } from '../Tap';
 import { useOpenAttachment } from '../PostCard';
 import { onImagePill, onImageText } from '../kit/pill';
 import { InlineComments, InlineHandle } from './InlineComments';
 
-const IMG_H = 380;
+// 08/12 (Tyson): each post sits in its own frame, and the cover is a third shorter (was 380)
+const IMG_H = 254;
+const FRAME_PAD = 10;
+const FRAME_R = 26 + FRAME_PAD; // concentric with the cover's corners
 const CUT_W = 176;
 const CUT_H = 52;
 const R = 22; // the notch's inner corner radius
@@ -100,6 +103,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
   const comments = useRef<InlineHandle | null>(null);
   const { text, textSecondary, bg } = theme.colors;
   const pop = popMode.on;
+  const frameFill = theme.colors.surface; // Pop: the frame's colour, so the notch reads as cut out of the cover
   const a = post.attach;
   const cover = useAttachCover(a);
   // A post saved on this phone has no author (= me): show my own name and photo, not "?"
@@ -205,7 +209,9 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
   );
 
   return (
-    <View style={styles.post}>
+    <View style={[styles.post, !pop && glassShadow(0.4, theme.colors.glassTint !== 'dark')]}>
+      {/* the post's own frame: glass in the glass themes, an outlined card in Pop (GlassFill draws both) */}
+      <GlassFill radius={FRAME_R} solid={0.45} slab />
       {post.repostedBy && (
         <Text numberOfLines={1} style={[styles.repost, { color: textSecondary }]}>
           <Ionicons name="repeat" size={13} color={textSecondary} /> {t('community.xReposted', { name: post.repostedBy.name })}
@@ -241,12 +247,12 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
               </Animated.View>
             )}
             {/* the notch: cut from the image in the page colour */}
-            <View style={[styles.cut, { backgroundColor: bg }]}>{actions}</View>
+            <View style={[styles.cut, { backgroundColor: frameFill }]}>{actions}</View>
             <Svg width={R} height={R} style={{ position: 'absolute', left: 0, bottom: CUT_H }}>
-              <Path d={CORNER} fill={bg} />
+              <Path d={CORNER} fill={frameFill} />
             </Svg>
             <Svg width={R} height={R} style={{ position: 'absolute', left: CUT_W, bottom: 0 }}>
-              <Path d={CORNER} fill={bg} />
+              <Path d={CORNER} fill={frameFill} />
             </Svg>
           </View>
         </View>
@@ -289,7 +295,6 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
         )
       ) : (
         <View style={styles.textCard}>
-          {!pop && <GlassFill radius={22} solid={0.45} slab />}
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
             <Tap kind="button" radius={17} onPress={() => openUser(author?.id)}>{face(34)}</Tap>
             <View style={{ flex: 1 }}>{head}</View>
@@ -342,7 +347,7 @@ function useAttachCover(a: Post['attach']): string | undefined {
 }
 
 const styles = StyleSheet.create({
-  post: { marginBottom: 28 },
+  post: { marginBottom: 18, padding: FRAME_PAD, paddingBottom: 14, borderRadius: FRAME_R, borderCurve: 'continuous' },
   repost: { fontSize: 12.5, fontWeight: '600', marginBottom: 6, paddingLeft: 4 },
   img: { height: IMG_H, borderRadius: 26, borderCurve: 'continuous' },
   top: { position: 'absolute', top: 12, left: 12, right: 12, flexDirection: 'row', alignItems: 'center', gap: 10 },
@@ -354,6 +359,6 @@ const styles = StyleSheet.create({
   burst: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   liked: { position: 'absolute', right: 12, bottom: 10, height: 32, paddingHorizontal: 12, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
   cut: { position: 'absolute', left: 0, bottom: 0, width: CUT_W, height: CUT_H, borderTopRightRadius: R, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 18 },
-  textCard: { padding: 16, borderRadius: 22, borderCurve: 'continuous' },
+  textCard: { padding: 8, paddingBottom: 2 },
   actionsRow: { flexDirection: 'row', alignItems: 'center', gap: 16 },
 });
