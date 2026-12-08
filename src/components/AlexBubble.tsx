@@ -4,10 +4,21 @@
 // The bubble and its tail are ONE shape (a single SVG path with one fill and one outline): the first version drew the
 // tail as a separate rotated square, which showed a seam and a different shade where it met the bubble.
 // Scrolling down tucks the bubble back into Alex; scrolling up (or the top of the page) brings it out again — on the
-// UI thread. It is a plain solid shape, not glass: it fades, and Liquid Glass must not.
+// UI thread.
+// 08/12 (Tyson): the bubble wears the theme's glass (Theme Studio → Glass type) instead of one solid fill:
+//  - Pop: the flat card with the ink outline and the hard shadow, in the bubble's own shape
+//  - Neon: a dark see-through body with the theme's neon line glowing round the whole outline, tail included
+//  - Frosted / Liquid / the card looks: what is behind is blurred through the bubble's shape (a mask cut from the same
+//    path), with that look's blur strength and tint and a light edge. iOS's own Liquid Glass view cannot be cut to a
+//    shape with a tail, so the Liquid theme gets this blurred glass with a brighter edge, without the refraction.
+//  - Reduce Transparency, Android (blur under a mask is not reliable there) and web: the solid bubble, as before.
+// A blurred view must not be faded (iOS drops the blur while its parent is see-through), so with a glass skin the
+// bubble shrinks into Alex instead of fading.
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Platform, StyleSheet, Text, View } from 'react-native';
 import Svg, { Path } from 'react-native-svg';
+import { BlurView } from 'expo-blur';
+import RNMaskedView from '@react-native-masked-view/masked-view';
 import Animated, { Easing, useAnimatedProps, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withTiming, type SharedValue } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';
 import { popMode } from '../theme/pop';
@@ -22,6 +33,11 @@ import { log } from '../data/applog';
 import { useActionSheet } from './ActionSheet';
 import { SmartImage } from './Cover';
 import { Tap } from './Tap';
+import { useGlass } from './Glass';
+import { isLens, LENS } from './glass/materials';
+import { useGlassA11y } from '../theme/a11y';
+
+const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
 
 export const BUBBLE_MIN = 40; // height before it has been measured (the one-line bubble)
 const R = 20; // corner radius
@@ -47,6 +63,77 @@ function bubblePath(w: number, h: number) {
     `A${R} ${R} 0 0 1 ${R} ${T}`,
     'Z',
   ].join(' ');
+}
+
+type Skin = 'pop' | 'neon' | 'glass' | 'solid';
+// which skin the bubble wears, from the theme (see the note at the top)
+function useBubbleSkin(): Skin {
+  const { theme } = useTheme();
+  const a11y = useGlassA11y();
+  if (popMode.on) return 'pop';
+  if (a11y.reduceTransparency || Platform.OS !== 'ios') return theme.glass.material === 'neon' && Platform.OS !== 'web' ? 'neon' : 'solid';
+  return theme.glass.material === 'neon' ? 'neon' : 'glass';
+}
+
+// The bubble's body in the theme's material. w, h: the body's size; the drawing is TAIL_H taller (the tail on top)
+function BubbleSkin({ skin, w, h }: { skin: Skin; w: number; h: number }) {
+  const { theme } = useTheme();
+  const g = useGlass();
+  const a11y = useGlassA11y();
+  const d = bubblePath(w, h);
+  const H = h + TAIL_H;
+  const dark = theme.colors.glassTint === 'dark';
+  if (skin === 'pop') {
+    const o = popMode.offset ? Math.max(3, Math.round(popMode.offset * 0.75)) : 0;
+    return (
+      <Svg pointerEvents="none" width={w + o + 2} height={H + o + 2} style={{ position: 'absolute', left: 0, top: 0 }}>
+        {o > 0 && <Path d={d} transform={`translate(${o} ${o})`} fill={popMode.shadow} />}
+        <Path d={d} fill={theme.colors.surface} stroke={popMode.ink} strokeWidth={popMode.line} strokeLinejoin="round" />
+      </Svg>
+    );
+  }
+  if (skin === 'solid') {
+    return (
+      <Svg pointerEvents="none" width={w} height={H} style={StyleSheet.absoluteFill}>
+        <Path d={d} fill={dark ? 'rgba(44,44,50,0.96)' : 'rgba(255,255,255,0.97)'} stroke={dark ? 'rgba(255,255,255,0.14)' : 'rgba(0,0,0,0.1)'} strokeWidth={1} strokeLinejoin="round" />
+      </Svg>
+    );
+  }
+  const neon = skin === 'neon';
+  const material = theme.glass.material ?? 'glow';
+  const look = LENS[isLens(material) ? material : material === 'liquid' ? theme.glass.cardLook ?? 'ios' : 'glow'];
+  const liquid = material === 'liquid';
+  const col = theme.glass.neon || theme.colors.accent;
+  const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency;
+  const blur = neon ? Math.round(10 + 30 * g.level) : Math.round(Math.min(100, 10 + (look.frost + 6 * g.level) * 7));
+  // enough of the theme colour under the text to read it over anything that scrolls behind; clearer looks get more
+  const wash = neon
+    ? `rgba(8,8,20,${(canBlur ? 0.5 : 0.86) + 0.2 * g.level})`
+    : `rgba(${theme.colors.glassRgb},${Math.min(0.9, (look.frost >= 8 ? 0.22 : 0.36) + 0.3 * g.level + (a11y.moreContrast ? 0.25 : 0)).toFixed(2)})`;
+  const edge = neon ? col : dark ? `rgba(255,255,255,${liquid && theme.glass.rim !== false ? 0.34 : 0.18})` : liquid && theme.glass.rim !== false ? 'rgba(255,255,255,0.85)' : 'rgba(0,0,0,0.1)';
+  return (
+    <>
+      <MaskedView
+        pointerEvents="none"
+        style={{ position: 'absolute', left: 0, top: 0, width: w, height: H }}
+        maskElement={
+          <Svg width={w} height={H}>
+            <Path d={d} fill="#000" />
+          </Svg>
+        }
+      >
+        {canBlur && <BlurView intensity={blur} tint={neon || dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />}
+        {!neon && <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? look.tintDark : look.tintLight }]} />}
+        <View style={[StyleSheet.absoluteFill, { backgroundColor: wash }]} />
+      </MaskedView>
+      {/* the edge, on top: one line round the body and the tail; neon adds two wider, fainter lines as its glow */}
+      <Svg pointerEvents="none" width={w + 16} height={H + 16} style={{ position: 'absolute', left: -8, top: -8 }}>
+        {neon && <Path d={d} transform="translate(8 8)" fill="none" stroke={col} strokeOpacity={0.16} strokeWidth={9} strokeLinejoin="round" />}
+        {neon && <Path d={d} transform="translate(8 8)" fill="none" stroke={col} strokeOpacity={0.32} strokeWidth={4.5} strokeLinejoin="round" />}
+        <Path d={d} transform="translate(8 8)" fill="none" stroke={edge} strokeWidth={neon ? 1.3 : 1} strokeLinejoin="round" />
+      </Svg>
+    </>
+  );
 }
 
 // "z z z" drifting up beside a sleeping Alex
@@ -107,18 +194,20 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
     }
   );
   // grows out of Alex (above, to the left): the corner nearest him stays put
+  const skin = useBubbleSkin();
+  const blurred = skin === 'glass' || skin === 'neon'; // has a blur inside: never faded, it shrinks into Alex instead
   const style = useAnimatedStyle(() => {
     const s = show.value;
+    if (blurred) return reduced ? { opacity: s > 0.5 ? 1 : 0 } : { opacity: s < 0.03 ? 0 : 1, transform: [{ translateY: (1 - s) * -10 }, { scale: Math.max(0.001, s) }] };
     return reduced ? { opacity: s } : { opacity: s, transform: [{ translateY: (1 - s) * -14 }, { scale: 0.6 + 0.4 * s }] };
   });
   const touch = useAnimatedProps(() => ({ pointerEvents: (show.value > 0.5 ? 'box-none' : 'none') as 'box-none' | 'none' }));
 
   const pop = popMode.on;
   const dark = theme.colors.glassTint === 'dark';
-  const fill = pop ? theme.colors.surface : dark ? 'rgba(44,44,50,0.96)' : 'rgba(255,255,255,0.97)';
-  const edge = pop ? popMode.ink : dark ? 'rgba(255,255,255,0.14)' : 'rgba(0,0,0,0.1)';
-  const ink = pop ? popMode.ink : theme.colors.text;
-  const soft = pop ? popMode.ink : theme.colors.textSecondary;
+  const neon = skin === 'neon'; // always a dark body, whatever the theme
+  const ink = pop ? popMode.ink : neon ? '#FFFFFF' : theme.colors.text;
+  const soft = pop ? popMode.ink : neon ? 'rgba(255,255,255,0.66)' : theme.colors.textSecondary;
   const name = me.name.split(' ').slice(-1)[0] || me.name; // Vietnamese given name comes last
   const asleep = phase === 'asleep';
   const line = t(`alexSay.${phase}` as StringKey, { name });
@@ -149,12 +238,8 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
       {asleep && <Zzz left={left + 40} top={top - 62} />}
       <Animated.View animatedProps={touch} style={[styles.wrap, { top: top - TAIL_H, left, transformOrigin: 'left top' }, asleep ? { maxWidth: width } : { width }, style]}>
         {/* soft shadow under the body only (the tail is too thin to cast one) */}
-        <View pointerEvents="none" style={[styles.shadow, { top: TAIL_H }, pop && { boxShadow: undefined }]} />
-        {box.w > 0 && (
-          <Svg pointerEvents="none" width={box.w} height={box.h + TAIL_H} style={StyleSheet.absoluteFill}>
-            <Path d={bubblePath(box.w, box.h)} fill={fill} stroke={edge} strokeWidth={pop ? 2 : 1} strokeLinejoin="round" />
-          </Svg>
-        )}
+        <View pointerEvents="none" style={[styles.shadow, { top: TAIL_H }, pop && { boxShadow: undefined }, blurred && { boxShadow: '0px 8px 22px rgba(0,0,0,0.18)' }]} />
+        {box.w > 0 && <BubbleSkin skin={skin} w={box.w} h={box.h} />}
         <View
           style={[styles.body, { marginTop: TAIL_H }, asleep && styles.bodySmall]}
           onLayout={(e) => {
@@ -169,7 +254,7 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
             {line}
           </Text>
           {card && (
-            <Tap kind="row" radius={14} onPress={open} accessibilityLabel={card.title} style={[styles.row, { backgroundColor: pop ? 'rgba(17,17,17,0.06)' : dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
+            <Tap kind="row" radius={14} onPress={open} accessibilityLabel={card.title} style={[styles.row, { backgroundColor: pop ? 'rgba(17,17,17,0.06)' : dark || neon ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
               {card.thumb ? <SmartImage url={card.thumb} size={120} style={styles.cover} /> : <View style={[styles.cover, { backgroundColor: theme.colors.skeleton }]} />}
               <View style={{ flex: 1, minWidth: 0 }}>
                 <Text numberOfLines={1} style={{ color: ink, fontSize: 13.5, fontWeight: '600' }}>
@@ -179,7 +264,7 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
                   {t('alexSay.forYou')}
                 </Text>
               </View>
-              <Tap kind="button" radius={16} haptic="light" onPress={play} hitSlop={8} accessibilityLabel={t('home.play')} style={[styles.play, { backgroundColor: pop ? theme.colors.accent : dark ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.08)' }]}>
+              <Tap kind="button" radius={16} haptic="light" onPress={play} hitSlop={8} accessibilityLabel={t('home.play')} style={[styles.play, { backgroundColor: pop ? theme.colors.accent : dark || neon ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.08)' }]}>
                 {busy ? <ActivityIndicator size="small" color={ink} /> : <Text style={{ color: pop ? theme.colors.onAccent : ink, fontSize: 11, marginLeft: 2 }}>▶</Text>}
               </Tap>
             </Tap>
