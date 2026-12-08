@@ -81,7 +81,8 @@ export function HomeTabTiles({ value, onChange, compact, height = 56, gap = 12 }
   );
 }
 
-export function HomeBento({
+// memo (08/12 log): a Home tab switch drew it again each time (~25–38 ms) though none of its props changed
+export const HomeBento = React.memo(function HomeBento({
   greeting,
   landscape,
   showTabs,
@@ -137,7 +138,7 @@ export function HomeBento({
       {showTabs && tab && onTab && <HomeTabTiles value={tab} onChange={onTab} height={rowH} gap={gap} />}
     </View>
   );
-}
+});
 
 const styles = StyleSheet.create({
   lift: { textShadowColor: 'rgba(0,0,0,0.35)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 6 },

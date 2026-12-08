@@ -2,6 +2,9 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Modal, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { GlassFill } from './Glass';
+import { BlurView } from 'expo-blur';
+import { LinearGradient } from 'expo-linear-gradient';
+import RNMaskedView from '@react-native-masked-view/masked-view';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GestureDetector, GestureHandlerRootView, GestureStateManager, useNativeGesture, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, interpolate, useAnimatedStyle, useSharedValue, withSpring, withTiming } from 'react-native-reanimated';
@@ -13,6 +16,9 @@ import { Cover } from './Cover';
 import { Reorderable } from './Reorderable';
 import { ReorderableScrollView } from './ReorderableScrollView';
 import { Tap } from './Tap';
+
+const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
+const EDGE_H = 34; // how tall the blurred strip under the header is
 
 // Colours: white on dark glass normally; in Pop the sheet is a flat outlined card in the theme's card colour,
 // so text follows the theme (set on every render of the sheet)
@@ -178,6 +184,9 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
   const upNext = useMemo(() => queue.slice(index + 1, index + 1 + limit).map((q) => ({ id: q.qid, item: q })), [queue, index, limit]);
   // sheet width minus the list's side padding (10) and the Next up tile's padding (8): the × no longer runs off the edge
   const listW = Math.max(0, Math.min(box.width - 16, 520) - 10 * 2 - 8 * 2);
+  // 08/12 (Tyson): rows scrolled up under the header blur out instead of being cut by a hard line. The strip is a static
+  // BlurView faded in by the scroll position (opacity only; animating blur intensity re-renders the blur each frame)
+  const edgeStyle = useAnimatedStyle(() => ({ opacity: interpolate(listY.value, [0, 24], [0, 1], 'clamp') }));
 
   // Queue redesign 07/12 (same logic, new look): the song playing sits in its own tile, the songs after it in one
   // tile under it; rounder covers, the "why" of a suggested song as a pill, × as a small round button
@@ -240,6 +249,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
         </View>
         </GestureDetector>
 
+        <View style={{ flex: 1 }}>
         <ReorderableScrollView
           scrollEnabled={full}
           scrollYOut={listY}
@@ -299,6 +309,14 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
           )}
           </View>
         </ReorderableScrollView>
+        {Platform.OS !== 'web' && (
+          <Animated.View pointerEvents="none" style={[styles.edgeBlur, edgeStyle]}>
+            <MaskedView style={StyleSheet.absoluteFill} maskElement={<LinearGradient colors={['#000', '#000', 'transparent']} locations={[0, 0.45, 1]} style={{ flex: 1 }} />}>
+              <BlurView intensity={28} tint={POP ? 'light' : 'dark'} style={StyleSheet.absoluteFill} />
+            </MaskedView>
+          </Animated.View>
+        )}
+        </View>
       </Animated.View>
       </GestureDetector>
     </View>
@@ -321,6 +339,7 @@ const styles = StyleSheet.create({
     borderCurve: 'continuous',
     overflow: 'hidden',
   },
+  edgeBlur: { position: 'absolute', top: 0, left: 0, right: 0, height: EDGE_H },
   tile: { borderRadius: 26, borderCurve: 'continuous', paddingVertical: 10 },
   x: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center', marginLeft: 6 },
   edge: {

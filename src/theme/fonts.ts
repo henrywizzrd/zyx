@@ -29,6 +29,9 @@ export function loadFonts() {
 
 // Style for big titles: the display font in Pop style, nothing in Glass style.
 // fontWeight is reset because a custom family with a bold weight falls back to the system font on Android.
+// the same two objects every time, so a memoized child that takes the font as a prop is not drawn again (08/12)
+const POP_FONT = { fontFamily: DISPLAY_FONT, fontWeight: 'normal' as const };
+const NO_FONT = {};
 export function useDisplayFont(): { fontFamily?: string; fontWeight?: 'normal' } {
   const { theme } = useTheme();
   const [, bump] = useState(0);
@@ -40,7 +43,7 @@ export function useDisplayFont(): { fontFamily?: string; fontWeight?: 'normal' }
       waiting.delete(f);
     };
   }, []);
-  return theme.style === 'pop' && ready ? { fontFamily: DISPLAY_FONT, fontWeight: 'normal' } : {};
+  return theme.style === 'pop' && ready ? POP_FONT : NO_FONT;
 }
 
 // True once the fonts above are loaded (screens that must not jump from the system font wait for it)

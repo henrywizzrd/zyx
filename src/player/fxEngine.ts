@@ -79,15 +79,25 @@ AsyncStorage.getItem(SPEED_KEY)
 // Now the sheet shows the pick at once (uiMode / uiSpeed), and the engine follows only once the taps settle (latest wins)
 let uiMode: FxMode = 'off';
 let uiSpeed: FxSpeed = 'normal';
-const SETTLE_MS = 220;
+// 08/12 (Tyson: "spam the 4 speeds, then with 8D on"): wait a little longer for the taps to stop, and never start a
+// change while a speed glide is still running; wait for it (at most ~1 s) and then apply only the latest pick
+const SETTLE_MS = 300;
+const GLIDE_WAIT_MS = 120;
 let settleTimer: ReturnType<typeof setTimeout> | null = null;
+let settleSince = 0;
 function scheduleCommit() {
   if (settleTimer) clearTimeout(settleTimer);
-  settleTimer = setTimeout(() => {
+  settleSince = Date.now();
+  const run = () => {
     settleTimer = null;
+    if (gliding && Date.now() - settleSince < 1300) {
+      settleTimer = setTimeout(run, GLIDE_WAIT_MS);
+      return;
+    }
     if (uiSpeed !== speed) engineSetSpeed(uiSpeed);
     if (uiMode !== mode) engineSetMode(uiMode);
-  }, SETTLE_MS);
+  };
+  settleTimer = setTimeout(run, SETTLE_MS);
 }
 
 export function getFxSpeed() {
@@ -263,7 +273,8 @@ function engineSetMode(m: FxMode) {
     transition(() => applyMode(true));
     return;
   }
-  applyMode();
+  // 08/12: 8D on / off while a speed is running: dip the volume, swap, swell back (was an instant swap, it clicked)
+  transition(() => applyMode());
 }
 export function useFxMode(): FxMode {
   return useSyncExternalStore(

@@ -346,7 +346,7 @@ async function uploadTracks(roomId: string, lists: { id: string; tracks: Track[]
   }
 }
 
-// Errors (Error.message): not_found, too_many_attempts, full, not_signed_in
+// Errors (Error.message): not_found, too_many_attempts, full, hosting (you host a live room), not_signed_in
 export async function joinRoomByCode(code: string): Promise<Room> {
   const { data, error } = await sb().rpc('join_room', { p_code: code });
   if (error) throw error;

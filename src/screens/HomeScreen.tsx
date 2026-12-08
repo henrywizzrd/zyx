@@ -20,7 +20,8 @@ const SWITCH_H = 52; // HomeSwitcher's height
 import { CLUSTER_H, CLUSTER_W, TopCluster } from '../components/TopCluster';
 import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import type { Post } from '../data/social';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, LayoutChangeEvent, Modal, PixelRatio, Pressable, RefreshControl, ScrollView, StyleSheet, Switch, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import Animated, { Easing, FadeIn, FadeOut, SharedValue, useAnimatedReaction, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { setDockCollapsed, useDockCollapse } from '../components/dockCollapse';
@@ -998,6 +999,7 @@ export function HomeScreen() {
 
   // Portrait: the Live / Song / Feed bar floats over the list (HomeSwitcher); the header keeps an empty slot for it and
   // tells it where that slot is. Landscape: the bar sits in the left column like any other row
+  const openSupport = useCallback(() => push({ type: 'support' }), [push]);
   const header = (from: 'up' | 'left') => (
     <Animated.View
       entering={enter(0, from)}
@@ -1007,7 +1009,7 @@ export function HomeScreen() {
         if (!landscape) swAnchor.value = e.nativeEvent.layout.y + rowTop;
       }}
     >
-      <HomeBento noGreeting greeting={t(greetingKey())} landscape={landscape} onDonate={() => push({ type: 'support' })} fontStyle={df} />
+      <HomeBento noGreeting greeting={t(greetingKey())} landscape={landscape} onDonate={openSupport} fontStyle={df} />
       {!offline && landscape && (
         <View style={{ marginTop: 14 }}>
           <HomeSwitcher value={tab} onChange={setTab} floating={false} />
@@ -1175,7 +1177,19 @@ function HomeList({
   const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, feedBuilt.current);
   const { accent, accentText } = theme.colors;
   const rows = feedBuilt.current ? (posts ?? []) : [];
-  const hide = { display: community ? ('flex' as const) : ('none' as const) };
+  const hide = useMemo(() => ({ display: community ? ('flex' as const) : ('none' as const) }), [community]);
+  // a stable renderItem: with an inline one every visible post was drawn again on each tab switch (08/12 log)
+  const renderPost = useCallback(
+    ({ item, index }: { item: Post; index: number }) => (
+      // only the first rows, and only right after the tab changed, slide in with the tab (never while scrolling)
+      <Animated.View entering={community ? rowEnter(index) : undefined} style={hide}>
+        <Prof id="Home.post">
+          <LoopPost post={item} />
+        </Prof>
+      </Animated.View>
+    ),
+    [community, rowEnter, hide]
+  );
   return (
     <Animated.FlatList
       ref={listRef}
@@ -1208,14 +1222,7 @@ function HomeList({
       }
       ListEmptyComponent={community ? <CommunityEmpty posts={posts} error={error} refresh={() => refresh()} /> : undefined}
       ListFooterComponent={community && posts?.length && more ? <ActivityIndicator color={accentText} style={{ marginVertical: 16 }} /> : undefined}
-      renderItem={({ item, index }) => (
-        // only the first rows, and only right after the tab changed, slide in with the tab (never while scrolling)
-        <Animated.View entering={community ? rowEnter(index) : undefined} style={hide}>
-          <Prof id="Home.post">
-            <LoopPost post={item} />
-          </Prof>
-        </Animated.View>
-      )}
+      renderItem={renderPost}
     />
   );
 }

@@ -28,7 +28,8 @@ const SEEN = 'feed:seen24';
 const W = 64;
 const H = 84;
 
-export function FollowRow() {
+// memo (08/12): it has no props, so a Home tab switch has no reason to draw it again
+export const FollowRow = React.memo(function FollowRow() {
   const t = useT();
   const { theme } = useTheme();
   const [people, setPeople] = useState<Person[] | null>(null);
@@ -101,7 +102,7 @@ export function FollowRow() {
       <PersonPopup person={open} onClose={() => setOpen(null)} />
     </View>
   );
-}
+});
 
 function PersonPopup({ person, onClose }: { person: Person | null; onClose: () => void }) {
   const t = useT();

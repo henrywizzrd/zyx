@@ -90,7 +90,8 @@ const BURST_IN = new Keyframe({
   100: { opacity: 0, transform: [{ scale: 1 }] },
 }).duration(700);
 
-export function LoopPost({ post }: { post: Post }) {
+// memo (08/12 log): switching Song / Live / Feed re-rendered every post (14–40 ms each) though none had changed
+export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
   const t = useT();
   const { theme } = useTheme();
   const sheet = useActionSheet();
@@ -315,7 +316,7 @@ export function LoopPost({ post }: { post: Post }) {
       )}
     </View>
   );
-}
+});
 
 // The cover to show for an attachment: a web image as is; a playlist from someone's phone (its cover path only
 // works on that phone) uses the cover of their public copy on the server; my own playlist uses the file on this

@@ -12,7 +12,8 @@ import { hapticTick } from './haptics';
 //  - onPreview: the stop under the finger while dragging (only when it changes), e.g. to update a label
 // Each stop is a separate value for the screen reader (adjustable: swipe up / down)
 const THUMB = 24;
-const SPRING = { stiffness: 600, damping: 28 };
+// 08/12 (Tyson: the thumb bounced too much between stops): critically damped, settles without overshoot
+const SPRING = { duration: 260, dampingRatio: 1 };
 
 export function DetentSlider({
   count,
