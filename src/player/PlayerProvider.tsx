@@ -446,11 +446,20 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       fetchRadio: (id) => ytmusic().getUpNext(id),
     })
       .then(async (picks) => {
-        let add: QueueItem[] = picks.map((p) => ({ ...enqueue(toTrack(p.song), mixCtx(p.seed), true), why: p.reason }));
+        // 08/12: never queue another version (slowed, lyrics video, re-upload) of a song already in the queue
+        const titles = new Set(queueRef.current.map((x) => ytmusic().coreTitle(x.title)).filter((c) => c.length >= 3));
+        const fresh = (title: string) => {
+          const c = ytmusic().coreTitle(title);
+          if (c.length < 3) return true;
+          if (titles.has(c)) return false;
+          titles.add(c);
+          return true;
+        };
+        let add: QueueItem[] = picks.filter((p) => fresh(p.song.title)).map((p) => ({ ...enqueue(toTrack(p.song), mixCtx(p.seed), true), why: p.reason }));
         if (add.length < 3) {
           const songs = await ytmusic().getUpNext(last.id);
           const have = new Set([...queueRef.current.map((x) => x.id), ...add.map((x) => x.id)]);
-          add = [...add, ...songs.filter((s) => !have.has(s.id)).slice(0, 10 - add.length).map((s) => enqueue(toTrack(s), mixCtx(last), true))];
+          add = [...add, ...songs.filter((s) => !have.has(s.id) && fresh(s.title)).slice(0, 10 - add.length).map((s) => enqueue(toTrack(s), mixCtx(last), true))];
         }
         if (add.length) commitQueue([...queueRef.current, ...add]);
         return add.length > 0;

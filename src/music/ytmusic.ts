@@ -314,14 +314,35 @@ export async function getSuggestions(input: string): Promise<Suggestions> {
 // Words in a title that say a user-uploaded video is still a song (cover, live, remix, lyric video, karaoke…)
 const MUSIC_WORDS = /\b(official|mv|m\/v|audio|lyrics?|lyric video|cover|remix|live|acoustic|karaoke|instrumental|ft\.?|feat\.?|prod\.?|sped up|slowed|nightcore|beat|ost|music video|vietsub|lofi|lo-fi)\b/i;
 
+// Core of a title for spotting versions of the same song: "Ravyn Lenae - Love Me Not [Slowed + Reverb]" → "lovemenot"
+export function coreTitle(t: string): string {
+  const noise = /\b(official|music video|mv|m\/v|audio|lyrics?|lyric video|visuali[sz]er|sped up|slowed|reverb|nightcore|remix|cover|ft\.?|feat\.?).*$/i;
+  const clean = (x: string) => x.replace(noise, '').replace(/đ/g, 'd').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '');
+  const parts = t.toLowerCase().replace(/[\[(（【][^\])）】]*[\])）】]/g, ' ').split(' - ').map(clean).filter(Boolean);
+  return parts[parts.length - 1] ?? ''; // "artist - title": the title is the last part that is not just "lyrics" etc.
+}
+
 export async function getUpNext(videoId: string): Promise<Song[]> {
   const yt = await getBrowseSession();
   const panel = await yt.music.getUpNext(videoId, true);
   const out: Song[] = [];
   const dropped: string[] = [];
-  for (const raw of (panel?.contents ?? []) as any[]) {
-    const v = raw?.type === 'PlaylistPanelVideoWrapper' ? raw.primary : raw;
+  // 08/12 (Tyson): the radio of a song is full of re-uploads of that same song (slowed, sped up, lyrics videos).
+  // Skip anything whose title is the seed's title, and keep only one item per title
+  const items = ((panel?.contents ?? []) as any[]).map((raw) => (raw?.type === 'PlaylistPanelVideoWrapper' ? raw.primary : raw));
+  const seed = items.find((v) => v?.video_id === videoId);
+  const seen = new Set<string>();
+  const seedCore = seed ? coreTitle(seed.title?.toString?.() ?? '') : '';
+  if (seedCore.length >= 3) seen.add(seedCore);
+  let variants = 0;
+  for (const v of items) {
     if (!v || v.type !== 'PlaylistPanelVideo' || !v.video_id) continue;
+    if (v.video_id === videoId) continue;
+    const core = coreTitle(v.title?.toString?.() ?? '');
+    if (core.length >= 3 && (seen.has(core) || (seedCore.length >= 6 && core.includes(seedCore)))) {
+      variants++;
+      continue;
+    }
     // Music only (reports 07/12: after a song, Autoplay went on to a podcast, a film review, a vlog).
     // youtubei.js counts any channel in the byline as an "artist", so a talk video also has artists: the reliable signal
     // is YouTube Music's own type of the item: ATV = song, OMV = official video, OFFICIAL_SOURCE_MUSIC = label upload,
@@ -338,6 +359,7 @@ export async function getUpNext(videoId: string): Promise<Song[]> {
       dropped.push(`${title.slice(0, 24)} [${(type ?? '?').replace('MUSIC_VIDEO_TYPE_', '')} ${Math.round(secs / 60)}m]`);
       continue;
     }
+    if (core.length >= 3) seen.add(core);
     const thumbs = v.thumbnail ?? [];
     out.push({
       id: v.video_id,
@@ -349,6 +371,11 @@ export async function getUpNext(videoId: string): Promise<Song[]> {
     });
   }
   // so the log shows what was skipped and why (and whether the type is there at all)
+  if (variants) {
+    try {
+      (require('../data/applog') as typeof import('../data/applog')).log('music', `radio: skipped ${variants} versions of the same song`);
+    } catch {}
+  }
   if (dropped.length) {
     try {
       (require('../data/applog') as typeof import('../data/applog')).log('music', `radio: skipped ${dropped.length} non-music: ${dropped.slice(0, 5).join(' · ')}`);

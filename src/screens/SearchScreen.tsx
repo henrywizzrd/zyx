@@ -357,7 +357,9 @@ export function SearchScreen() {
   // Kết quả hàng đầu: thẻ lớn
   const renderTop = (top: Card, playable: Track[]) => {
     const round = top.kind === 'artist';
-    const list = top.song ? [toTrack(top.song), ...playable.filter((x) => x.id !== top.song!.id)] : playable;
+    // 08/12 (Tyson): a song as top result plays alone, so Autoplay fills the queue with recommendations; before, the
+    // other search results (mostly re-uploads / slowed versions of the same song) became the queue
+    const list = top.song ? [toTrack(top.song)] : playable;
     const play = (shuffle: boolean) => {
       if (!list.length) return openCard(top);
       const l = shuffle ? [...list].sort(() => Math.random() - 0.5) : list;
