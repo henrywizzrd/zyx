@@ -26,7 +26,7 @@ import { Tap } from './Tap';
 export const BUBBLE_MIN = 40; // height before it has been measured (the one-line bubble)
 const R = 20; // corner radius
 const TAIL_H = 13; // how far the tail rises above the bubble
-const TAIL_X = 22; // where the tail leaves the top edge (from the bubble's left)
+const TAIL_X = 26; // where the tail leaves the top edge (from the bubble's left)
 
 // The whole bubble as one outline: a rounded rectangle whose top edge flows into a curved tail pointing up-left
 function bubblePath(w: number, h: number) {
@@ -79,7 +79,9 @@ function Zzz({ left, top }: { left: number; top: number }) {
   );
 }
 
-export function AlexBubble({ y, top, left = 20, maxWidth, onHeight }: { y: SharedValue<number>; top: number; left?: number; maxWidth: number; onHeight?: (h: number) => void }) {
+// width: the bubble fills this width (Home: the page width inside its margins), so it lines up with the cards under
+// it instead of leaving a gap on the right (Tyson 08/12). Asleep, it stays a small bubble.
+export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedValue<number>; top: number; left?: number; width: number; onHeight?: (h: number) => void }) {
   const { theme } = useTheme();
   const t = useT();
   const { push } = useNav();
@@ -145,7 +147,7 @@ export function AlexBubble({ y, top, left = 20, maxWidth, onHeight }: { y: Share
   return (
     <>
       {asleep && <Zzz left={left + 40} top={top - 62} />}
-      <Animated.View animatedProps={touch} style={[styles.wrap, { top: top - TAIL_H, left, maxWidth, transformOrigin: 'left top' }, style]}>
+      <Animated.View animatedProps={touch} style={[styles.wrap, { top: top - TAIL_H, left, transformOrigin: 'left top' }, asleep ? { maxWidth: width } : { width }, style]}>
         {/* soft shadow under the body only (the tail is too thin to cast one) */}
         <View pointerEvents="none" style={[styles.shadow, { top: TAIL_H }, pop && { boxShadow: undefined }]} />
         {box.w > 0 && (

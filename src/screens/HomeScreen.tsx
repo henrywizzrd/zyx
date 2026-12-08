@@ -1132,7 +1132,7 @@ export function HomeScreen() {
       </GlassScroll>
       {/* scroll-edge fade: above the list, under the switch and the header row */}
       <ScrollEdge y={homeY} top={rowTop} />
-      <AlexBubble y={homeY} top={rowTop + SWITCH_H + 10} maxWidth={Math.min(winW - 40, 340)} onHeight={setBubbleH} />
+      <AlexBubble y={homeY} top={rowTop + SWITCH_H + 10} width={winW - 32} onHeight={setBubbleH} />
       <Prof id="Home.bar">{pill}</Prof>
       {/* 08/12 header: Alex left, the Song / Feed switch (pill above) centred, avatar with streak right */}
       <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar />} />
