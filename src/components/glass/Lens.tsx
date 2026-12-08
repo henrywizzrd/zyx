@@ -41,7 +41,14 @@ float prof(float s) {
 half4 main(float2 xy) {
   float2 c = size * 0.5;
   float2 p = xy - c;
-  float d = sdr(p, c, radius);
+  // 08/12 fix ("the cards look dented", Droplet on cards): the bend follows the distance to the glass's edge, and on a
+  // rounded rectangle that distance has creases running in from every corner wherever the bent band is wider than the
+  // corner radius — the direction of the bend flips there, so a wide band (Droplet's dome = half the card's height)
+  // drew four fold lines like the back of an envelope. The bend is now measured to a rounder shape inside the glass,
+  // whose corner radius is at least as wide as the band: its distance has no creases anywhere the band reaches.
+  // A pill (radius = half its height) is that shape already, so pills look as before.
+  float rr = max(radius, min(bezel, min(c.x, c.y)));
+  float d = sdr(p, c, rr);
   float2 at = origin + xy;
   // 07/12 speed-up: most of a card is its flat middle, where the edge bend is zero — one texture read, no edge maths
   // (the middle only gets the slight centre zoom, if the look has one)
@@ -50,8 +57,8 @@ half4 main(float2 xy) {
     return image.eval((at + o) * K);
   }
   float e = 0.75;
-  float2 g = float2(sdr(p + float2(e, 0.0), c, radius) - sdr(p - float2(e, 0.0), c, radius),
-                    sdr(p + float2(0.0, e), c, radius) - sdr(p - float2(0.0, e), c, radius));
+  float2 g = float2(sdr(p + float2(e, 0.0), c, rr) - sdr(p - float2(e, 0.0), c, rr),
+                    sdr(p + float2(0.0, e), c, rr) - sdr(p - float2(0.0, e), c, rr));
   float gl = length(g);
   float2 n = gl > 0.0001 ? g / gl : float2(0.0);
   float s = clamp(-d / bezel, 0.0001, 1.0);
