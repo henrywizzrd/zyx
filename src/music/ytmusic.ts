@@ -850,6 +850,21 @@ export async function searchMusic(query: string, kind: SearchKind): Promise<Sear
   return out;
 }
 
+// Playlists for a query (Home "For right now", 08/12): YouTube Music's playlist filter, playlist cards only
+export async function searchPlaylists(query: string): Promise<Card[]> {
+  const yt = await getBrowseSession();
+  const res: any = await yt.music.search(query, { type: 'playlist' });
+  const out: Card[] = [];
+  for (const section of (res.contents ?? []) as any[]) {
+    if (section?.type !== 'MusicShelf') continue;
+    for (const n of (section.contents ?? []) as any[]) {
+      const c = listCard(n);
+      if (c && c.kind === 'playlist' && !out.some((x) => x.id === c.id)) out.push(c);
+    }
+  }
+  return out;
+}
+
 // ---------- Trang nghệ sĩ ----------
 export interface ArtistPage {
   name: string;

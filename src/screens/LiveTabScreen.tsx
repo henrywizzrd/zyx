@@ -118,7 +118,7 @@ export function LiveTabScreen() {
   const liveBtn = (
     <Tap kind="button" radius={22} haptic="light" onPress={goLive} accessibilityLabel={active ? t('live.myRoom') : t('live.goLive')} style={styles.liveBtn}>
       <Ionicons name="radio" size={16} color="#FFFFFF" />
-      <Text style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '800' }}>{active ? t('live.myRoom') : t('live.goLive')}</Text>
+      <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '800' }}>{active ? t('live.myRoom') : t('live.goLive')}</Text>
     </Tap>
   );
 
@@ -126,7 +126,6 @@ export function LiveTabScreen() {
     <View style={{ flex: 1 }}>
       <ScrollView
         showsVerticalScrollIndicator={false}
-        stickyHeaderIndices={rooms && list.length > 0 ? [3] : undefined}
         refreshControl={<RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={textSecondary} progressViewOffset={pad.top + HEADER_H} />}
         contentContainerStyle={{ paddingTop: pad.top + 10 + HEADER_H + 10, paddingBottom: pad.bottom + pad.endPadding + 8 }}
       >
@@ -164,8 +163,8 @@ export function LiveTabScreen() {
         </View>
         {/* 2: spacer so the sticky title is index 3 */}
         <View style={{ height: 14 }} />
-        {/* 3: sticky title */}
-        <View style={{ backgroundColor: theme.colors.bg, paddingHorizontal: PAD, paddingVertical: 8 }}>
+        {/* 3: section title */}
+        <View style={{ paddingHorizontal: PAD, paddingVertical: 8 }}>
           <Text style={[styles.sectionNoPad, { color: text }]}>
             {t('live.everyone')} <Text style={{ color: textSecondary, fontWeight: '500' }}>{rooms ? list.length : ''}</Text>
           </Text>
@@ -177,7 +176,9 @@ export function LiveTabScreen() {
           ) : list.length === 0 ? (
             <Animated.View entering={FadeIn.duration(220)} style={styles.hero}>
               <LinearGradient colors={['#5A1420', '#1A0E1E', '#2E1A5A']} locations={[0, 0.5, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-              <LiveBadge small />
+              <View style={{ alignSelf: 'flex-start' }}>
+                <LiveBadge small />
+              </View>
               <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '700', lineHeight: 27, marginTop: 10 }}>{t('room.emptyLine')}</Text>
               <Tap kind="button" radius={22} onPress={goLive} style={[styles.liveBtn, { alignSelf: 'flex-start', marginTop: 16 }]}>
                 <Ionicons name="radio" size={16} color="#FFFFFF" />
@@ -243,7 +244,7 @@ export function LiveTabScreen() {
 const styles = StyleSheet.create({
   section: { fontSize: 18, fontWeight: '700', marginBottom: 10, paddingHorizontal: PAD },
   sectionNoPad: { fontSize: 18, fontWeight: '700' },
-  liveBtn: { height: 40, paddingHorizontal: 14, borderRadius: 20, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', gap: 6 },
+  liveBtn: { height: 40, paddingHorizontal: 14, flexShrink: 0, borderRadius: 20, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', gap: 6 },
   friendRing: { width: 68, height: 68, borderRadius: 34, borderWidth: 2.5, borderColor: LIVE_RED, alignItems: 'center', justifyContent: 'center' },
   friendAv: { width: 58, height: 58, borderRadius: 29, overflow: 'hidden', backgroundColor: '#5A3A8A', alignItems: 'center', justifyContent: 'center' },
   codeRow: { height: 48, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: 14, overflow: 'hidden' },

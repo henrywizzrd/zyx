@@ -1,112 +1,137 @@
-// Home "For right now" (08/12): cards for what people do at this time of day (before work, studying, working out,
-// just woke up, winding down…). Tapping one searches a fitting mix and plays it; "Sleep" also sets a 30 min sleep
-// timer. Moments the user picked in onboarding come first. Sits after Recently played, before Trending.
-import React, { useMemo, useState } from 'react';
+// Home "For right now" (08/12, second pass after Tyson's feedback): what fits THIS hour of THIS person's day.
+// The day is picked from what they do (onboarding: office job, student, freelance…): an office worker at 7:00 gets
+// "Before work", at 9:00 "At work", at 12:00 "Lunch break", after 17:30 "On the way home"… The cards are real
+// playlists for that moment (YouTube Music playlist search), each showing its own cover; tap opens the playlist.
+// Results are kept for the day per moment, so Home does not search again on every visit.
+import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
-import * as Haptics from 'expo-haptics';
 import { useT, type StringKey } from '../i18n';
-import { searchSongs } from '../music/ytmusic';
-import { toTrack } from '../music/lazy';
-import { usePlayerPick } from '../player/PlayerProvider';
-import { sleepMinutes } from '../player/sleepTimer';
-import { kvGet } from '../data/db';
+import { useTheme } from '../theme/ThemeProvider';
+import { searchPlaylists, type Card } from '../music/ytmusic';
+import { useNav } from '../nav/Nav';
+import { kvGet, kvSet } from '../data/db';
 import { log } from '../data/applog';
-import { useActionSheet } from './ActionSheet';
+import { dayKey } from '../data/streak';
+import { SmartImage } from './Cover';
 import { Tap } from './Tap';
 
 export type MomentId = 'wake' | 'work' | 'study' | 'workout' | 'commute' | 'chill' | 'focus' | 'party' | 'sleep';
-export const MOMENTS: MomentId[] = ['wake', 'work', 'study', 'workout', 'commute', 'chill', 'focus', 'party', 'sleep'];
-const EMOJI: Record<MomentId, string> = { wake: '☀️', work: '💼', study: '📚', workout: '🏋️', commute: '🚌', chill: '🍃', focus: '🎧', party: '🎉', sleep: '🌙' };
-const COLORS: Record<MomentId, [string, string]> = {
-  wake: ['#FFB547', '#FF7A59'],
-  work: ['#4F7CFF', '#2A3D8F'],
-  study: ['#6C5CE7', '#3B2E8F'],
-  workout: ['#FF4D6D', '#A3122E'],
-  commute: ['#20B2AA', '#11615C'],
-  chill: ['#5BD1A0', '#23795A'],
-  focus: ['#3A86FF', '#1B3F80'],
-  party: ['#FF4FD8', '#7A1FA2'],
-  sleep: ['#3D3B8E', '#14123A'],
-};
-// what to search for each moment (Vietnamese-leaning mixes; the user's region still shapes the results)
-const QUERY: Record<MomentId, string> = {
-  wake: 'nhạc buổi sáng nhẹ nhàng',
-  work: 'nhạc lofi làm việc',
-  study: 'nhạc học bài tập trung lofi',
-  workout: 'nhạc tập gym sôi động',
-  commute: 'nhạc chill đi đường',
-  chill: 'nhạc chill acoustic',
-  focus: 'nhạc tập trung không lời',
-  party: 'nhạc remix sôi động',
-  sleep: 'nhạc dễ ngủ piano',
-};
+type Slot = { from: number; key: string; query: string }; // from = hour (decimal) the slot starts
 
-// The order for the hour: moments that fit now first, then the ones the user picked in onboarding
-export function momentsForNow(h = new Date().getHours()): MomentId[] {
-  const now: MomentId[] =
-    h >= 5 && h < 9 ? ['wake', 'workout', 'commute', 'work']
-    : h >= 9 && h < 12 ? ['work', 'study', 'focus', 'chill']
-    : h >= 12 && h < 14 ? ['chill', 'work', 'study', 'focus']
-    : h >= 14 && h < 18 ? ['study', 'work', 'workout', 'focus']
-    : h >= 18 && h < 22 ? ['chill', 'workout', 'party', 'study']
-    : ['sleep', 'chill', 'focus', 'study'];
-  const picked = (kvGet<MomentId[]>('onboard.moments') ?? []).filter((m) => MOMENTS.includes(m));
-  const order = [...now, ...picked.filter((m) => !now.includes(m))];
-  return [...order, ...MOMENTS.filter((m) => !order.includes(m))].slice(0, 6);
+// One day per kind of person. Keys are i18n keys under moment.*; queries lean Vietnamese
+const OFFICE: Slot[] = [
+  { from: 5, key: 'wakeUp', query: 'playlist nhạc buổi sáng nhẹ nhàng' },
+  { from: 6.5, key: 'beforeWork', query: 'playlist nhạc trước giờ đi làm' },
+  { from: 8, key: 'atWork', query: 'playlist nhạc làm việc văn phòng tập trung' },
+  { from: 11.5, key: 'lunch', query: 'playlist nhạc chill giờ nghỉ trưa' },
+  { from: 13.5, key: 'afternoonWork', query: 'playlist lofi làm việc buổi chiều' },
+  { from: 17.5, key: 'wayHome', query: 'playlist nhạc tan làm đi đường' },
+  { from: 19, key: 'evening', query: 'playlist nhạc thư giãn buổi tối' },
+  { from: 22.5, key: 'sleep', query: 'playlist nhạc dễ ngủ' },
+];
+const STUDENT: Slot[] = [
+  { from: 5, key: 'wakeUp', query: 'playlist nhạc buổi sáng năng lượng' },
+  { from: 6.5, key: 'beforeClass', query: 'playlist nhạc trên đường đi học' },
+  { from: 8, key: 'inClass', query: 'playlist nhạc học bài tập trung' },
+  { from: 11.5, key: 'lunch', query: 'playlist nhạc chill giờ nghỉ trưa' },
+  { from: 13.5, key: 'study', query: 'playlist lofi học bài' },
+  { from: 17, key: 'workout', query: 'playlist nhạc tập thể dục sôi động' },
+  { from: 19, key: 'homework', query: 'playlist nhạc làm bài tập buổi tối' },
+  { from: 22.5, key: 'sleep', query: 'playlist nhạc dễ ngủ' },
+];
+const FREE: Slot[] = [
+  { from: 5, key: 'wakeUp', query: 'playlist nhạc buổi sáng nhẹ nhàng' },
+  { from: 8, key: 'deepWork', query: 'playlist nhạc tập trung không lời' },
+  { from: 11.5, key: 'lunch', query: 'playlist nhạc chill giờ nghỉ trưa' },
+  { from: 13.5, key: 'create', query: 'playlist nhạc sáng tạo cảm hứng' },
+  { from: 17.5, key: 'workout', query: 'playlist nhạc tập gym sôi động' },
+  { from: 19, key: 'evening', query: 'playlist nhạc thư giãn buổi tối' },
+  { from: 22.5, key: 'sleep', query: 'playlist nhạc dễ ngủ' },
+];
+function dayFor(job: string | null): Slot[] {
+  if (job === 'school' || job === 'uni') return STUDENT;
+  if (job === 'freelance' || job === 'creative') return FREE;
+  return OFFICE; // office, other, or skipped
+}
+export function slotNow(job = kvGet<string>('onboard.job') ?? null, d = new Date()): Slot {
+  const h = d.getHours() + d.getMinutes() / 60;
+  const day = dayFor(job);
+  let cur = day[day.length - 1]; // before 5:00 = the last slot (sleep)
+  for (const s of day) if (h >= s.from) cur = s;
+  return cur;
 }
 
-export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: string }> }) {
+const CACHE = 'home.moments'; // { day, key, cards }
+const GRADS: [string, string][] = [
+  ['#6C5CE7', '#3B2E8F'],
+  ['#4F7CFF', '#2A3D8F'],
+  ['#FF4D6D', '#A3122E'],
+  ['#20B2AA', '#11615C'],
+  ['#FFB547', '#C2410C'],
+  ['#3D3B8E', '#14123A'],
+];
+
+export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: string; right?: React.ReactNode }> }) {
   const t = useT();
-  const sheet = useActionSheet();
-  const { playTrack } = usePlayerPick('playTrack');
-  const [busy, setBusy] = useState<MomentId | null>(null);
-  const list = useMemo(() => momentsForNow(), []);
-  const play = async (m: MomentId) => {
-    if (busy) return;
-    setBusy(m);
-    log('ui', `home moments: ${m}`);
-    try {
-      const songs = (await searchSongs(QUERY[m])).slice(0, 25).map(toTrack);
-      if (!songs.length) throw new Error('empty');
-      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
-      playTrack(songs[0], songs);
-      if (m === 'sleep') {
-        sleepMinutes(30);
-        sheet.toast(t('moment.sleepSet'));
-      }
-    } catch {
-      sheet.toast(t('moment.fail'));
-    }
-    setBusy(null);
+  const { theme } = useTheme();
+  const { push } = useNav();
+  const [slot] = useState(() => slotNow());
+  const [cards, setCards] = useState<Card[] | null>(() => {
+    const c = kvGet<{ day: string; key: string; cards: Card[] }>(CACHE);
+    return c && c.day === dayKey() && c.key === slot.key ? c.cards : null;
+  });
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    if (cards) return;
+    let alive = true;
+    searchPlaylists(slot.query)
+      .then((list) => {
+        const top = list.filter((c) => c.thumb).slice(0, 8);
+        if (!alive) return;
+        setCards(top);
+        if (top.length) kvSet(CACHE, { day: dayKey(), key: slot.key, cards: top });
+      })
+      .catch(() => alive && setFailed(true));
+    return () => {
+      alive = false;
+    };
+  }, [slot.key]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  if (failed || (cards && cards.length === 0)) return null; // nothing to show rather than an empty row
+  const open = (c: Card) => {
+    log('ui', `home moments: ${slot.key} → ${c.title}`);
+    push({ type: 'collection', source: 'yt', kind: 'playlist', id: c.id, title: c.title, thumb: c.thumb });
   };
   return (
     <View>
       <Title title={t('home.section.moments')} />
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 10, paddingRight: 16 }} style={{ marginHorizontal: -16, paddingLeft: 16 }}>
-        {list.map((m) => (
-          <Tap key={m} kind="card" radius={20} onPress={() => play(m)} accessibilityLabel={t(`moment.${m}` as StringKey)} style={styles.card}>
-            <LinearGradient colors={COLORS[m]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-            <Text style={styles.emoji}>{EMOJI[m]}</Text>
-            <View style={{ flex: 1 }} />
-            <Text numberOfLines={2} style={styles.name}>{t(`moment.${m}` as StringKey)}</Text>
-            <Text numberOfLines={1} style={styles.sub}>{m === 'sleep' ? t('moment.sleepSub') : t('moment.playMix')}</Text>
-            {busy === m && (
-              <View style={[StyleSheet.absoluteFill, styles.busy]}>
-                <ActivityIndicator color="#FFFFFF" />
+      <Text style={[styles.moment, { color: theme.colors.textSecondary }]}>{t(`moment.${slot.key}` as StringKey)}</Text>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingHorizontal: 16 }} style={{ marginHorizontal: -16 }}>
+        {cards === null
+          ? [0, 1, 2].map((i) => (
+              <View key={i} style={[styles.card, { backgroundColor: theme.colors.glassTint === 'dark' ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)', alignItems: 'center', justifyContent: 'center' }]}>
+                {i === 0 && <ActivityIndicator color={theme.colors.textSecondary} />}
               </View>
-            )}
-          </Tap>
-        ))}
+            ))
+          : cards.map((c, i) => (
+              <Tap key={c.id} kind="card" radius={20} onPress={() => open(c)} accessibilityLabel={c.title} style={styles.card}>
+                <LinearGradient colors={GRADS[i % GRADS.length]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
+                <SmartImage url={c.thumb!} size={300} style={StyleSheet.absoluteFill} />
+                <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.78)']} locations={[0, 0.45, 1]} style={StyleSheet.absoluteFill} />
+                <View style={{ flex: 1 }} />
+                <Text numberOfLines={2} style={styles.name}>{c.title}</Text>
+                {!!c.subtitle && <Text numberOfLines={1} style={styles.sub}>{c.subtitle}</Text>}
+              </Tap>
+            ))}
       </ScrollView>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  card: { width: 132, height: 150, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden', padding: 12 },
-  emoji: { fontSize: 30 },
+  moment: { fontSize: 14, fontWeight: '600', marginTop: -6, marginBottom: 12 },
+  card: { width: 150, height: 170, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden', padding: 12 },
   name: { color: '#FFFFFF', fontSize: 15, fontWeight: '800', lineHeight: 19 },
   sub: { color: 'rgba(255,255,255,0.8)', fontSize: 11.5, marginTop: 3 },
-  busy: { backgroundColor: 'rgba(0,0,0,0.35)', alignItems: 'center', justifyContent: 'center' },
 });

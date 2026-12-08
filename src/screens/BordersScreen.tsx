@@ -29,7 +29,7 @@ export function BordersScreen() {
   const card = [styles.card, glassShadow(0.4, !dark)];
 
   return (
-    <ScrollView contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + 40, paddingHorizontal: 16 }}>
+    <ScrollView contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding + 24, paddingHorizontal: 16 }}>
       <View style={styles.head}>
         <Tap kind="button" radius={21} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back' as StringKey)} style={[styles.circle, glassShadow(0.6, !dark)]}>
           <GlassFill radius={21} solid={0.5} slab dock />
@@ -55,7 +55,7 @@ export function BordersScreen() {
         <Text style={{ color: textSecondary, fontSize: 12, marginTop: 10 }}>{s.freezeLeft ? t('streak.freezeLeft') : t('streak.freezeUsed')}</Text>
       </View>
 
-      <Text style={[styles.section, { color: textSecondary }]}>{t('streak.pick')}</Text>
+      <Text style={[styles.section, { color: text }]}>{t('streak.pick')}</Text>
       <View style={styles.grid}>
         <Tap kind="button" radius={20} onPress={() => wearBorder(null)} style={[...card, styles.tile, s.border === null && { borderColor: accent, borderWidth: 2 }]}>
           <GlassFill radius={20} solid={0.4} />
@@ -98,7 +98,7 @@ const styles = StyleSheet.create({
   card: { borderRadius: 24, borderCurve: 'continuous', padding: 14, overflow: 'hidden' },
   big: { fontSize: 40, fontWeight: '900', marginTop: 8 },
   btn: { marginTop: 14, height: 44, paddingHorizontal: 20, alignItems: 'center', justifyContent: 'center' },
-  section: { fontSize: 13, fontWeight: '700', marginTop: 24, marginBottom: 10, marginLeft: 4 },
+  section: { fontSize: 17, fontWeight: '800', marginTop: 24, marginBottom: 10, marginLeft: 4 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   tile: { width: '31%', flexGrow: 1, alignItems: 'center', gap: 4, paddingVertical: 14 },
   tileName: { fontSize: 13, fontWeight: '700', marginTop: 6 },

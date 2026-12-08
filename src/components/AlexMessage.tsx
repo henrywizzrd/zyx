@@ -8,7 +8,7 @@
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
 import { AppState, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import { BlurView } from 'expo-blur';
-import Animated, { FadeIn, FadeOut, ZoomIn } from 'react-native-reanimated';
+import Animated, { Easing, FadeIn, FadeOut, withTiming } from 'react-native-reanimated';
 import * as Haptics from 'expo-haptics';
 import { useT, type StringKey } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
@@ -117,7 +117,7 @@ export function AlexMessageHost() {
         <Pressable style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.35)' }]} onPress={() => close(true)} />
       </Animated.View>
       <View pointerEvents="box-none" style={styles.center}>
-        <Animated.View entering={ZoomIn.springify().damping(16)} style={styles.card}>
+        <Animated.View entering={popIn} style={styles.card}>
           <GlassFill radius={32} solid={0.85} slab dark />
           <View style={styles.alex}>
             <Alex size={104} mood={mood} />
@@ -169,6 +169,16 @@ export function AlexButton({ size = 44 }: { size?: number }) {
     </Tap>
   );
 }
+
+// 08/12 feedback: the spring bounced too much. A short calm entrance: 96% -> 100% with a fade, no overshoot
+const popIn = () => {
+  'worklet';
+  const ease = Easing.bezier(0.23, 1, 0.32, 1);
+  return {
+    initialValues: { opacity: 0, transform: [{ scale: 0.96 }] },
+    animations: { opacity: withTiming(1, { duration: 220, easing: ease }), transform: [{ scale: withTiming(1, { duration: 260, easing: ease }) }] },
+  };
+};
 
 const styles = StyleSheet.create({
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 22 },

@@ -16,9 +16,7 @@ export function TabHeader({ top, title, right, center }: { top: number; title?: 
   const { theme } = useTheme();
   return (
     <View pointerEvents="box-none" style={[styles.row, { top }]}>
-      <View style={styles.side}>
-        <AlexButton size={44} />
-      </View>
+      {/* the title is centred on the screen, whatever the widths of the two sides */}
       <View pointerEvents="box-none" style={styles.center}>
         {center ?? (
           <Text numberOfLines={1} accessibilityRole="header" style={[styles.title, { color: popMode.on ? popMode.ink : theme.colors.text }]}>
@@ -26,15 +24,16 @@ export function TabHeader({ top, title, right, center }: { top: number; title?: 
           </Text>
         )}
       </View>
-      <View style={[styles.side, { alignItems: 'flex-end' }]}>{right}</View>
+      <AlexButton size={44} />
+      <View style={{ flex: 1 }} />
+      <View>{right}</View>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   row: { position: 'absolute', left: 16, right: 16, height: HEADER_H, flexDirection: 'row', alignItems: 'center', zIndex: 20 },
-  side: { width: 56, justifyContent: 'center' },
-  center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  center: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 20, fontWeight: '800' },
 });
 
