@@ -121,3 +121,26 @@ ideally on the slowest supported Android and a ProMotion iPhone:
 - Open a 200-song playlist and scroll fast: no blank rows with `windowSize 9`; raise it if blanks show.
 - Settings → Accessibility → Reduce Transparency and Increase Contrast: every glass surface readable.
 - Reduce Motion: popups fade only; Alex does not float or blink; skeletons do not pulse.
+
+## 8. Final report
+
+| Task | Commit | What changed |
+|------|--------|--------------|
+| 1 Audit | 2c8b557 | This document |
+| 2 Liquid Glass | 616633a | Reduce Transparency / Increase Contrast fallbacks in `GlassFill`; Alex page labels readable |
+| 3 Tab header | f619dfe | `HEADER_GAP` on all four tabs; scroll-edge blur (`ScrollEdge`); Home's fade sits under the Song/Feed switch |
+| 4 Motion | cfbac73 | `theme/motion.ts`; 10 files share it; calmer popups; no scale-from-zero entrances |
+| 5 Press feedback | a92213e | Mini player play/next, cropper Cancel/Done, comments retry → `Tap`; labels; new strings `player.pause/next/prev` |
+| 6 Transitions | 20eef11 | Sheet curve and drawer spring from the tokens; toast and profile sheet exits |
+| 7 Lists | 4da70f3 | Collection separators + window; Feed renderer + budget; stable streak snapshot |
+| 8 Startup / memory | 0405c97 | 10 pages load on first open; Alex paused on hidden tabs; Alex popup timers cleared |
+| 9 Small effects | 96f4d29 | `Skeleton.tsx`, `Count.tsx`; Live / Notifications / For right now placeholders; border tiles legibility |
+
+Skipped, and why
+- Task 6 deeper changes (player open/close, dock collapse, swipe-back): read through, already interruptible and
+  velocity-aware; no defect found by reading, and they cannot be re-tuned responsibly without a device.
+- Task 7 measurements: no device, so no numbers (see §7).
+- Glass off content tiles, 0.97 press shrink, FlashList: design or dependency decisions — proposals in §6.
+- No library was installed or upgraded.
+
+Checks run: `npx tsc --noEmit` clean; `npx expo export --platform ios` succeeds. Not run on a phone.
