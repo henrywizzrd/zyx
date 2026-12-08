@@ -49,7 +49,7 @@ import { usePlayerPick } from '../player/PlayerProvider';
 import { Share } from 'react-native';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { CLUSTER_H } from '../components/TopCluster';
-import { HEADER_H, HeaderCircle, TabHeader } from '../components/TabHeader';
+import { HEADER_GAP, HEADER_H, HeaderCircle, TabHeader } from '../components/TabHeader';
 import type { ProfileTab } from '../components/ProfileFeed';
 
 const H_PAD = 16;
@@ -786,7 +786,7 @@ export function LibraryScreen() {
       <Animated.View entering={enter(0, 'up')} style={{ width: '100%' }}>
         {/* Profile card (redesign 07/12): the cover fills the card; Edit profile, my QR code, Share profile. The old
             glass / Pop headers above stay in the file, unused, until the card has been tried on phones */}
-        <View style={{ paddingTop: pad.top + 10, paddingHorizontal: H_PAD }}>
+        <View style={{ paddingTop: pad.top + HEADER_GAP, paddingHorizontal: H_PAD }}>
           {/* 08/12 header: Alex · "Library" · filter float over this spot (TabHeader below), so they stay while scrolling */}
           <View style={{ height: HEADER_H }} />
           <View style={{ marginTop: 14 }}>
@@ -839,7 +839,7 @@ export function LibraryScreen() {
       {overlays}
     </ReorderableScrollView>
     </GlassScroll>
-    <TabHeader top={pad.top + 10} title={t('tab.library')} right={<HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} />} />
+    <TabHeader top={pad.top + HEADER_GAP} title={t('tab.library')} y={scrollY} right={<HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} />} />
     </View>
   );
 }

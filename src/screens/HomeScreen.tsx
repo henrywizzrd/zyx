@@ -19,7 +19,7 @@ import { CardDeck } from '../components/kit/CardDeck';
 
 const SWITCH_H = 52; // HomeSwitcher's height
 import { CLUSTER_H } from '../components/TopCluster';
-import { HEADER_H, HEADER_SIDE, TabHeader } from '../components/TabHeader';
+import { HEADER_GAP, HEADER_H, HEADER_SIDE, ScrollEdge, TabHeader } from '../components/TabHeader';
 import { StreakAvatar } from '../components/StreakAvatar';
 import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
@@ -923,7 +923,7 @@ export function HomeScreen() {
   // The capsule and the bar stay at the top while the page scrolls; the bar shrinks to a pill next to the capsule.
   // The capsule's three lines open "Edit Home" (show / hide and reorder sections; it left Settings)
   const { width: winW } = useWindowDimensions();
-  const rowTop = pad.top + 16; // where the list's content starts (its top padding), = the top row
+  const rowTop = pad.top + HEADER_GAP; // where the list's content starts (its top padding), = the top row
   const sheet = useHomeSheet();
   const openHomeFilter = () => sheet.openCustom({ title: t('home.edit.title'), icon: 'options-outline' }, () => <EditHome bare />);
   const homeFiltered = theme.home.hidden.length > 0;
@@ -1110,6 +1110,8 @@ export function HomeScreen() {
           <HomeList header={header('up')} body={body} community={community} onScroll={dockScroll} listRef={listRef} rowEnter={rowEnter} />
         </Prof>
       </GlassScroll>
+      {/* scroll-edge fade: above the list, under the switch and the header row */}
+      <ScrollEdge y={homeY} top={rowTop} />
       <Prof id="Home.bar">{pill}</Prof>
       {/* 08/12 header: Alex left, the Song / Feed switch (pill above) centred, avatar with streak right */}
       <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar />} />
