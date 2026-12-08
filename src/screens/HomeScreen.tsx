@@ -888,12 +888,11 @@ export function HomeScreen() {
   const tabChanged = useRef(false); // false until the first tab change, so opening the app does not slide
   const tabDir = useRef<1 | -1>(1); // which way the last tab change went, so the new content slides in from that side
   const switchedAt = useRef(0); // when the tab last changed: only rows that mount right then slide in
-  // Song <-> Feed swap (08/12, after Tyson's recording: the page cut over ~0.4 s after the bar, with no motion at all).
+  // Song <-> Feed swap (08/12, Tyson's recording + log 17:11: the page cut over ~0.4 s after the bar, no motion).
   // Both pages stay built and are only shown / hidden, so nothing "enters" any more and the old slide never ran.
-  // Now: the page on screen fades out at once (the UI thread is free while React works), and once the other page
-  // has been put on screen it fades in with a short slide from its side. All on the UI thread.
-  const swap = useSharedValue(1); // opacity of the page under the bar
-  const swapX = useSharedValue(0); // its sideways offset while coming in
+  // Now the page that comes on screen slides in from its side (UI thread). Slide only, never a fade: iOS Liquid
+  // Glass does not redraw after its parent has been see-through (see the note on `enter` below).
+  const swapX = useSharedValue(0); // sideways offset of the page under the bar while it comes in
   const reduceSwap = useReducedMotion();
   const setTab = (v: HomeTab) => {
     if (v === lastHomeTab) return;
@@ -901,17 +900,16 @@ export function HomeScreen() {
     switchedAt.current = Date.now();
     tabDir.current = HOME_TABS.indexOf(v) >= HOME_TABS.indexOf(lastHomeTab) ? 1 : -1;
     lastHomeTab = v;
-    swap.value = withTiming(0, { duration: 90, easing: Easing.out(Easing.quad) });
     setTabState(v);
   };
   useLayoutEffect(() => {
     if (!tabChanged.current) return; // first show: no motion
     // runs after the new page is committed, so the fade starts once it is really there
-    swapX.value = reduceSwap ? 0 : tabDir.current * 20;
+    if (reduceSwap) return;
+    swapX.value = tabDir.current * 48;
     swapX.value = withTiming(0, { duration: 240, easing: Easing.bezier(0.23, 1, 0.32, 1) });
-    swap.value = withTiming(1, { duration: 200, easing: Easing.bezier(0.23, 1, 0.32, 1) });
   }, [tab]); // eslint-disable-line react-hooks/exhaustive-deps
-  const swapStyle = useAnimatedStyle(() => ({ opacity: swap.value, transform: [{ translateX: swapX.value }] }));
+  const swapStyle = useAnimatedStyle(() => ({ transform: [{ translateX: swapX.value }] }));
   // dock Apple Music: cuộn xuống thì thu dock, cuộn lên thì mở lại
   const homeY = useSharedValue(0);
   const dockScroll = useAnimatedScrollHandler((e) => {
@@ -1181,6 +1179,7 @@ const styles = StyleSheet.create({
   popBox: { alignItems: 'center', justifyContent: 'center' },
 });
 
+const noRefresh = () => {};
 // Portrait Home list: the header (greeting + tab buttons) on top, then For You / Rooms (`body`), or Community's posts as
 // rows. Posts load the first time Community opens and stay while other tabs show. Pull to refresh and older posts on
 // Community only
@@ -1192,7 +1191,7 @@ function HomeList({
   community: boolean;
   onScroll: ReturnType<typeof useAnimatedScrollHandler>;
   listRef?: React.Ref<any>;
-  swapStyle: any; // opacity + slide shared by everything under the bar (HomeScreen: Song <-> Feed swap)
+  swapStyle: any; // the slide shared by everything under the bar (HomeScreen: Song <-> Feed swap)
 }) {
   const { theme } = useTheme();
   const pad = useContentInsets();
@@ -1203,11 +1202,12 @@ function HomeList({
   const { posts, error, refreshing, more, refresh, loadMore } = useFeed(20, feedBuilt.current);
   const { accent, accentText } = theme.colors;
   const rows = feedBuilt.current ? (posts ?? []) : [];
+  const refreshFeed = useCallback(() => refresh(true), [refresh]);
   const hide = useMemo(() => ({ display: community ? ('flex' as const) : ('none' as const) }), [community]);
   // a stable renderItem: with an inline one every visible post was drawn again on each tab switch (08/12 log)
   const renderPost = useCallback(
     ({ item }: { item: Post }) => (
-      // every row follows the page's swap fade; nothing here changes between renders, so posts are not drawn again
+      // every row follows the page's swap slide; nothing here changes between renders, so posts are not drawn again
       <Animated.View style={[hide, swapStyle]}>
         <Prof id="Home.post">
           <LoopPost post={item} />
@@ -1231,7 +1231,20 @@ function HomeList({
       initialNumToRender={3}
       maxToRenderPerBatch={3}
       windowSize={7}
-      refreshControl={community ? <RefreshControl refreshing={refreshing} onRefresh={() => refresh(true)} tintColor={accent} colors={[accent]} /> : undefined}
+      // ALWAYS present (log 08/12 17:11: every Song <-> Feed switch built the header, the Song sections and all posts
+      // again, 80-200 ms of JS plus a 130-200 ms stall). On iOS the refresh control is a child of the scroll view next
+      // to the content; adding / removing it moved the content to another child slot, so React threw the whole list
+      // content away and mounted it again. On Song it stays, invisible and doing nothing.
+      refreshControl={
+        <RefreshControl
+          refreshing={community && refreshing}
+          onRefresh={community ? refreshFeed : noRefresh}
+          tintColor={community ? accent : 'transparent'}
+          colors={[community ? accent : 'transparent']}
+          progressBackgroundColor={community ? undefined : 'transparent'}
+          enabled={community}
+        />
+      }
       contentContainerStyle={{ paddingTop: pad.top + HEADER_GAP, paddingBottom: pad.bottom + pad.endPadding, paddingLeft: pad.left + PAD, paddingRight: pad.right + PAD }}
       ListHeaderComponent={
         <>

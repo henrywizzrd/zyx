@@ -58,7 +58,7 @@ import { GlassInside } from './src/components/Glass';
 // one refraction canvas per tab / page (native only: the web build has no Skia lens)
 const GlassLayer: React.ComponentType<{ children: React.ReactNode; fade?: SharedValue<number>; shift?: SharedValue<number>; awake?: boolean }> =
   Platform.OS === 'web' ? ({ children }) => <>{children}</> : require('./src/components/glass/GlassLayer').GlassLayer;
-import { bumpLiquid } from './src/components/glass/liquidEpoch';
+import { bumpLiquid, LiquidTabCtx, setLiquidTab } from './src/components/glass/liquidEpoch';
 // Skia only on iOS / Android
 const GlassBackdropProvider: typeof import('./src/components/glass/backdrop').GlassBackdropProvider =
   Platform.OS === 'web' ? ({ children }: { children: React.ReactNode }) => <>{children}</> : require('./src/components/glass/backdrop').GlassBackdropProvider;
@@ -143,7 +143,7 @@ const TAB_SHIFT = 0;
 const TAB_IN = { duration: 180, easing: REasing.out(REasing.cubic) };
 const TAB_OUT = { duration: 140, easing: REasing.out(REasing.quad) };
 
-function TabPane({ o, x, visible, active, pre, keepLayout, children }: { o: SharedValue<number>; x: SharedValue<number>; visible: boolean; active: boolean; pre?: boolean; keepLayout?: boolean; children: React.ReactNode }) {
+function TabPane({ id, o, x, visible, active, pre, keepLayout, children }: { id: string; o: SharedValue<number>; x: SharedValue<number>; visible: boolean; active: boolean; pre?: boolean; keepLayout?: boolean; children: React.ReactNode }) {
   const style = useAnimatedStyle(() => ({ opacity: o.value, transform: [{ translateX: x.value }] }));
   return (
     // the refraction canvas sits outside the hidden view (see GlassLayer: fade / shift / awake)
@@ -155,9 +155,11 @@ function TabPane({ o, x, visible, active, pre, keepLayout, children }: { o: Shar
         {/* pre: đang được dựng sẵn lúc rảnh → cho vẽ một lần (vẫn ẩn), xong thì đóng băng như tab ẩn khác */}
         {/* Kính trong tab dùng kính tự vẽ (xem GlassInside trong Glass.tsx) */}
         <GlassInside>
-          <TabFadeCtx.Provider value={o}>
-            <Freeze freeze={!visible && !pre}>{children}</Freeze>
-          </TabFadeCtx.Provider>
+          <LiquidTabCtx.Provider value={id}>
+            <TabFadeCtx.Provider value={o}>
+              <Freeze freeze={!visible && !pre}>{children}</Freeze>
+            </TabFadeCtx.Provider>
+          </LiquidTabCtx.Provider>
         </GlassInside>
       </RAnimated.View>
     </GlassLayer>
@@ -186,10 +188,14 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
   const visibleRef = useRef(visible);
   visibleRef.current = visible;
   const fadeInFor = useRef<PageTab | null>(shown); // the tab whose fade-in has been started (once per switch)
+  // the tab is fully opaque again: now (not on a fixed timer from the tap) its Liquid Glass can be re-created
+  const fadeDone = useCallback(() => bumpLiquid('tab', 60, 'screen'), []);
   const startFadeIn = (id: PageTab) => {
     if (fadeInFor.current === id) return;
     fadeInFor.current = id;
-    sv[id].o.value = withTiming(1, TAB_IN);
+    sv[id].o.value = withTiming(1, TAB_IN, (done) => {
+      if (done) scheduleOnRN(fadeDone);
+    });
     sv[id].x.value = withTiming(0, TAB_IN);
   };
   const shownRef = useRef(shown);
@@ -246,7 +252,7 @@ function TabStage({ shown, render, pre }: { shown: PageTab; render: (id: PageTab
         const el = render(id);
         if (!el) return null;
         return (
-          <TabPane key={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id}>
+          <TabPane key={id} id={id} o={sv[id].o} x={sv[id].x} visible={visible.has(id)} active={id === shown} pre={pre === id}>
             <Prof id={`tab ${id}`}>{el}</Prof>
           </TabPane>
         );
@@ -302,7 +308,12 @@ function Root() {
   useEffect(() => {
     if (tab === 'player') bumpLiquid('player opened', 550);
     else if (liquidPrevTab.current === 'player') bumpLiquid('player closed', 650);
-    else bumpLiquid('tab', 260, 'screen'); // the dock stays put on a tab switch: only the new screen's glass is rebuilt
+    else {
+      // the dock stays put on a tab switch: only the new tab's glass is rebuilt, and only once its fade-in has ended
+      // (TabStage calls bumpLiquid('tab', 60) then, replacing this timer). This long delay is only a safety net
+      setLiquidTab(tab);
+      bumpLiquid('tab', 900, 'screen');
+    }
     liquidPrevTab.current = tab;
   }, [tab]);
   useEffect(() => {

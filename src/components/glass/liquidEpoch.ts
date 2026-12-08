@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { createContext, useContext, useSyncExternalStore } from 'react';
 import { log } from '../../data/applog';
 
 // Real iOS Liquid Glass everywhere (material 'liquid', Tyson 05/12: "use the dock's glass on everything").
@@ -11,8 +11,19 @@ import { log } from '../../data/applog';
 // the dock, mini player and landscape columns sit above the tabs and never fade with them, so a tab switch or a page
 // push / pop ('screen') only rebuilds glass inside the screens; the player, app return, rotation and launch ('all')
 // rebuild everything, the app chrome included
+// 08/12 (log 17:11: every return to Home stalled twice, ~90 ms as the tab came back and ~135 ms in the middle of its
+// fade): the 'screen' counter was shared by every tab. A hidden (frozen) tab therefore saw a changed counter the moment
+// it came back and re-created all its glass right then, during the fade — and again when its own rebuild fired. Now
+// each tab has its own counter: a tab's glass is rebuilt once, after that tab has finished fading in.
 let epoch = 0; // all glass
-let screenEpoch = 0; // glass inside screens only
+let screenEpoch = 0; // glass in pages (outside the tabs)
+const tabEpoch: Record<string, number> = {}; // glass inside each tab
+let activeTab = 'home';
+export const setLiquidTab = (id: string) => {
+  activeTab = id;
+};
+// which tab a glass sits in (App.tsx TabPane); null = a page or the app chrome
+export const LiquidTabCtx = createContext<string | null>(null);
 const subs = new Set<() => void>();
 const timers = new Map<string, ReturnType<typeof setTimeout>>();
 
@@ -24,7 +35,10 @@ export function bumpLiquid(reason: string, delayMs = 0, scope: 'all' | 'screen' 
     setTimeout(() => {
       timers.delete(reason);
       if (scope === 'all') epoch += 1;
-      else screenEpoch += 1;
+      else {
+        screenEpoch += 1;
+        tabEpoch[activeTab] = (tabEpoch[activeTab] ?? 0) + 1; // only the tab on screen, never the hidden ones
+      }
       // in the app's own Log (Settings → Log) too, so a report of black glass can be matched to the last rebuild
       log('ui', `kính iOS: dựng lại #${epoch}.${screenEpoch} (${reason}${scope === 'screen' ? ', trong trang' : ''})`);
       subs.forEach((f) => f());
@@ -41,4 +55,8 @@ const subscribe = (f: () => void) => {
 const getAll = () => `${epoch}`;
 const getScreen = () => `${epoch}.${screenEpoch}`;
 // chrome: the dock / mini player (rebuilt only by 'all' bumps); everything else also follows 'screen' bumps
-export const useLiquidEpoch = (chrome = false) => useSyncExternalStore(subscribe, chrome ? getAll : getScreen, chrome ? getAll : getScreen);
+export const useLiquidEpoch = (chrome = false) => {
+  const tab = useContext(LiquidTabCtx);
+  const get = chrome ? getAll : tab ? () => `${epoch}.t${tabEpoch[tab] ?? 0}` : getScreen;
+  return useSyncExternalStore(subscribe, get, get);
+};
