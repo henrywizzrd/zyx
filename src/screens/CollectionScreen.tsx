@@ -423,7 +423,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           </>
           )}
         </Tap>
-        <Tap kind="button" radius={ROUND_R} shadow="fill" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel="Shuffle" style={[styles.roundBtn, { borderRadius: ROUND_R }, gs, { opacity: rows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={ROUND_R} shadow="fill" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel={t('artist.shuffle')} style={[styles.roundBtn, { borderRadius: ROUND_R }, gs, { opacity: rows.length ? 1 : 0.4 }]}>
           {(p) => (
             <>
               {roundGlass(p)}
@@ -529,6 +529,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   handlers.current.play = (r: Row) => playTrack(r, rows, ctx);
   handlers.current.menu = menuFor;
   const rowExtra = `${track.id}:${liked.size}:${text}:${dlVer}`;
+  // One stable separator component: an inline arrow here was a new component type on every render, so every
+  // separator in the list was thrown away and built again each time the screen re-rendered (polish pass)
+  const Separator = useCallback(() => <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: border }} />, [border]);
   const renderRow = useCallback(
     ({ item, index }: { item: Row; index: number }) => (
       <Stagger i={index}>
@@ -590,7 +593,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           initialNumToRender={14}
           showsVerticalScrollIndicator={false}
           contentContainerStyle={{ paddingTop: pad.top + 8, paddingHorizontal: 16, paddingBottom: pad.bottom + pad.endPadding }}
-          ItemSeparatorComponent={popMode.on ? undefined : () => <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: border }} />}
+          ItemSeparatorComponent={popMode.on ? undefined : Separator}
+          maxToRenderPerBatch={10}
+          windowSize={9}
           extraData={rowExtra}
           renderItem={renderRow}
         />
@@ -650,7 +655,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
         ListFooterComponent={Footer}
         initialNumToRender={14}
         contentContainerStyle={{ paddingHorizontal: pad.left + 16, paddingBottom: pad.bottom + pad.endPadding }}
-        ItemSeparatorComponent={popMode.on ? undefined : () => <View style={{ height: StyleSheet.hairlineWidth, backgroundColor: border }} />}
+        ItemSeparatorComponent={popMode.on ? undefined : Separator}
+          maxToRenderPerBatch={10}
+          windowSize={9}
         extraData={rowExtra}
         renderItem={renderRow}
       />

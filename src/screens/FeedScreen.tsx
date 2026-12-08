@@ -14,6 +14,9 @@ import { Tap } from '../components/Tap';
 
 // Bảng tin đầy đủ (bấm >> ở mục Bảng tin trên Home): kéo xuống ở đầu trang để làm mới,
 // cuộn tới cuối tự tải thêm bài cũ hơn. Không có thanh cuộn
+// stable renderer (LoopPost is memoised): a new arrow each render made every visible post re-render
+const renderPost = ({ item }: { item: Parameters<typeof LoopPost>[0]['post'] }) => <LoopPost post={item} />;
+
 export function FeedScreen() {
   const BACK_R = squareRadius(40); // computed while rendering so Theme Studio → Button shape applies
   const { theme } = useTheme();
@@ -26,6 +29,7 @@ export function FeedScreen() {
 
   return (
     <View style={StyleSheet.absoluteFill}>
+      {/* same list budget as Home's feed: posts are tall, three fill the screen */}
       <FlatList
         data={posts ?? []}
         keyExtractor={feedKey}
@@ -57,7 +61,10 @@ export function FeedScreen() {
           )
         }
         ListFooterComponent={posts?.length && more ? <ActivityIndicator color={accentText} style={{ marginVertical: 16 }} /> : undefined}
-        renderItem={({ item }) => <LoopPost post={item} />}
+        renderItem={renderPost}
+        initialNumToRender={3}
+        maxToRenderPerBatch={3}
+        windowSize={7}
       />
     </View>
   );

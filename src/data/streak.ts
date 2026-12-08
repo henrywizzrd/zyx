@@ -98,7 +98,12 @@ function compute(): Streak {
 
 export function getStreak(): Streak {
   const v = dbVersion();
-  if (!cache || cache.v !== v || cache.extra !== extra) cache = { v, extra, s: compute() };
+  if (!cache || cache.v !== v || cache.extra !== extra) {
+    const next = compute();
+    // keep the same object when nothing changed: the db version moves on every kv write anywhere in the app, and a
+    // new object each time re-rendered every streak reader (header avatar, Alex screen) for nothing
+    cache = { v, extra, s: cache && JSON.stringify(cache.s) === JSON.stringify(next) ? cache.s : next };
+  }
   return cache.s;
 }
 export function useStreak(): Streak {
