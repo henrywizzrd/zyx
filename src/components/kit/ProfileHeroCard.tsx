@@ -48,7 +48,7 @@ export function ProfileHeroCard({
       {/* avatar frame (data/frames.ts): laid over the avatar, spilling outside it; offset by the border width */}
       {frame && (
         <View pointerEvents="none" style={{ position: 'absolute', left: 0, top: 0, width: 96, height: 96 }}>
-          <AvatarFrame id={frame} size={96} />
+          <AvatarFrame id={frame} size={96} animated />
         </View>
       )}
     </View>

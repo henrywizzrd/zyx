@@ -25,7 +25,7 @@ export const BORDER_COLORS: Record<BorderId, string[]> = {
 };
 
 // An avatar with a ring. ring = null shows a thin plain ring in the text colour
-export function RingAvatar({ size, ring, uri, color, initial, frame }: { size: number; ring: BorderId | null; uri?: string; color: string; initial: string; frame?: FrameId | null }) {
+export function RingAvatar({ size, ring, uri, color, initial, frame, animated }: { size: number; ring: BorderId | null; uri?: string; color: string; initial: string; frame?: FrameId | null; animated?: boolean /* run the frame's effects */ }) {
   const { theme } = useTheme();
   // with an avatar frame (data/frames.ts) the picture fills the circle and the frame's own ring replaces the border
   if (frame) {
@@ -34,7 +34,7 @@ export function RingAvatar({ size, ring, uri, color, initial, frame }: { size: n
         <View style={{ width: size, height: size, borderRadius: size / 2, backgroundColor: color, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
           {uri ? <Image source={{ uri }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800', fontSize: size * 0.4 }}>{initial}</Text>}
         </View>
-        <AvatarFrame id={frame} size={size} />
+        <AvatarFrame id={frame} size={size} animated={animated} />
       </View>
     );
   }
@@ -65,7 +65,7 @@ export function StreakAvatar({ size = 44 }: { size?: number }) {
   React.useEffect(() => startNotificationWatch(), []);
   return (
     <Tap kind="button" radius={size / 2} onPress={openAccountDrawer} hitSlop={6} accessibilityLabel={t('lib.account')} style={{ width: size, height: size }}>
-      <RingAvatar size={size} ring={s.border} frame={frame} uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
+      <RingAvatar size={size} ring={s.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
       {s.current > 0 && (
         <View style={[styles.badge, { backgroundColor: theme.colors.bg, borderColor: s.listenedToday ? '#FF9500' : theme.colors.textSecondary }]}>
           <Count value={s.current} prefix="🔥" style={[styles.badgeText, { color: theme.colors.text, opacity: s.listenedToday ? 1 : 0.7 }]} />

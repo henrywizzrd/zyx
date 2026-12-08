@@ -104,7 +104,7 @@ export function BordersScreen() {
                 <Tap key={id ?? 'none'} kind="button" radius={20} onPress={() => wearFrame(id)} accessibilityState={{ selected: on }} style={[...card, styles.frameTile, on && { borderColor: accent, borderWidth: 2 }]}>
                   <GlassFill radius={20} solid={0.7} />
                   <View style={{ height: 112, alignItems: 'center', justifyContent: 'center' }}>
-                    <RingAvatar size={62} ring={null} frame={id} uri={profile.avatar} color={profile.avatarColor} initial={initial} />
+                    <RingAvatar size={62} ring={null} frame={id} animated uri={profile.avatar} color={profile.avatarColor} initial={initial} />
                   </View>
                   <Text style={[styles.tileName, { color: text, marginTop: 0 }]}>{id ? t(`frame.${id}` as StringKey) : t('alex.acc.none')}</Text>
                   <Text style={{ color: text, opacity: on ? 1 : 0.75, fontSize: 11.5, fontWeight: on ? '700' : '500' }}>{on ? t('streak.wearing') : ' '}</Text>
