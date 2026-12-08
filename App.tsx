@@ -81,6 +81,10 @@ import { AppIconScreen } from './src/screens/AppIconScreen';
 import { AdminDeviceScreen, AdminScreen } from './src/screens/AdminScreen';
 import { SupportScreen } from './src/screens/SupportScreen';
 import { NotificationsScreen } from './src/screens/NotificationsScreen';
+import { AlexScreen } from './src/screens/AlexScreen';
+import { LiveTabScreen } from './src/screens/LiveTabScreen';
+import { BordersScreen } from './src/screens/BordersScreen';
+import { AlexMessageHost } from './src/components/AlexMessage';
 import { RoomScreen } from './src/screens/RoomScreen';
 import { RoomSync } from './src/components/RoomSync';
 import { ImportScreen } from './src/screens/ImportScreen';
@@ -99,7 +103,7 @@ const NowPlayingMemo = React.memo(NowPlayingScreen);
 const SearchTab = React.memo(SearchScreen);
 const LibraryTab = React.memo(LibraryScreen);
 const SettingsTab = React.memo(SettingsScreen);
-const LiveTab = React.memo(CreateRoomScreen); // 07/12: Live is a tab of its own (start a room), not a popup
+const LiveTab = React.memo(LiveTabScreen); // 08/12: the rooms list; Go live opens CreateRoomScreen as a page // 07/12: Live is a tab of its own (start a room), not a popup
 
 // Xoay theo điện thoại: dọc, ngang trái, ngang phải (không lộn ngược)
 ScreenOrientation.lockAsync(ScreenOrientation.OrientationLock.DEFAULT).catch(() => {});
@@ -461,6 +465,7 @@ function Root() {
       <AudioModeHost />
       <QrSheetHost />
       <AccountDrawer />
+      <AlexMessageHost />
       <QrScannerHost />
       <PresenceReporter />
       <View style={{ flex: 1 }}>
@@ -510,6 +515,12 @@ function Root() {
                   <SupportScreen />
                 ) : pg.type === 'notifications' ? (
                   <NotificationsScreen />
+                ) : pg.type === 'alex' ? (
+                  <AlexScreen />
+                ) : pg.type === 'borders' ? (
+                  <BordersScreen />
+                ) : pg.type === 'goLive' ? (
+                  <CreateRoomScreen asPage />
                 ) : pg.type === 'settings' ? (
                   <SettingsScreen asPage />
                 ) : pg.type === 'room' ? (

@@ -6,11 +6,12 @@
 // While you are already in a live room (one per person) the page offers to go back to it instead.
 import { GlassFill } from '../components/Glass';
 import React, { useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, Modal, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useAnimatedBack } from '../nav/SwipeBack';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import * as Haptics from 'expo-haptics';
-import Animated, { Easing, FadeIn, FadeInDown, FadeOut, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { Easing, FadeIn, FadeInDown, FadeOut, ZoomIn, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -31,10 +32,14 @@ import { Tap } from '../components/Tap';
 const PAD = 16;
 const BG_KEY = 'room.cover';
 
-export function CreateRoomScreen() {
+// 08/12: opened as a page from the Live tab's red "Go live" button (asPage adds a back button); after the room is
+// made a 3-2-1 countdown plays, then the room opens
+export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
   const { theme } = useTheme();
   const t = useT();
-  const { push } = useNav();
+  const { push, pop: popPage } = useNav();
+  const goBack = useAnimatedBack() ?? popPage;
+  const [count, setCount] = useState(0); // 3, 2, 1 before the room opens; 0 = hidden
   const sheet = useActionSheet();
   const pad = useContentInsets();
   const profile = useProfile();
@@ -108,7 +113,16 @@ export function CreateRoomScreen() {
             }
           })
           .catch(() => sheet.toast(t('room.cover.fail')));
-      push({ type: 'room', id: room.id });
+      if (reduced) push({ type: 'room', id: room.id });
+      else {
+        for (const n of [3, 2, 1]) {
+          setCount(n);
+          Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+          await new Promise((r) => setTimeout(r, 750));
+        }
+        setCount(0);
+        push({ type: 'room', id: room.id });
+      }
     } catch {
       sheet.toast(t('room.createFail'));
     }
@@ -146,7 +160,15 @@ export function CreateRoomScreen() {
       keyboardShouldPersistTaps="handled"
       contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding + 8, paddingHorizontal: PAD, width: '100%', maxWidth: 560, alignSelf: 'center' }}
     >
-      <Text style={{ color: text, fontSize: 30, fontWeight: '700', letterSpacing: -0.6 }}>{t('room.newLive')}</Text>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        {asPage && (
+          <Tap kind="button" radius={21} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back')} style={styles.back}>
+            <GlassFill radius={21} solid={0.5} slab dock />
+            <Ionicons name="chevron-back" size={22} color={text} />
+          </Tap>
+        )}
+        <Text style={{ color: text, fontSize: asPage ? 24 : 30, fontWeight: '700', letterSpacing: -0.6 }}>{t('room.newLive')}</Text>
+      </View>
 
       {/* preview: the card as it will look on Home; the name is edited right on it */}
       <Animated.View entering={reduced ? undefined : FadeInDown.duration(260)} style={styles.preview}>
@@ -252,6 +274,14 @@ export function CreateRoomScreen() {
         </Tap>
       </View>
       <RoomCoverPicker visible={bgOpen} hasCustom={!!bgPick} onClose={() => setBgOpen(false)} onPick={setBgPick} />
+      <Modal visible={count > 0} transparent animationType="fade" statusBarTranslucent>
+        <View style={styles.countWrap}>
+          <Animated.Text key={count} entering={ZoomIn.duration(320)} style={styles.countText}>
+            {count}
+          </Animated.Text>
+          <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 15, fontWeight: '600', marginTop: 8 }}>{t('room.startingLive')}</Text>
+        </View>
+      </Modal>
     </ScrollView>
   );
 }
@@ -270,6 +300,9 @@ const styles = StyleSheet.create({
   plThumb: { width: 46, height: 46, borderRadius: 11, overflow: 'hidden' },
   checkRow: { width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   check: { position: 'absolute', top: 14, right: 14, width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
+  back: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
+  countWrap: { flex: 1, backgroundColor: 'rgba(20,4,8,0.88)', alignItems: 'center', justifyContent: 'center' },
+  countText: { color: '#FFFFFF', fontSize: 120, fontWeight: '900', textShadowColor: LIVE_RED, textShadowRadius: 40 },
   goLive: { marginTop: 24, height: 56, borderRadius: 28, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   wave: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 56, borderRadius: 28, borderWidth: 3, borderColor: LIVE_RED },
   goLiveText: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },

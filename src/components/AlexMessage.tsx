@@ -1,0 +1,181 @@
+// What Alex tells the user (08/12 design): a popup in the middle of the screen over a blurred backdrop, with Alex
+// rising from its top edge, one line, and one or two big buttons. At most one message per app open.
+//  - unlock: a streak milestone was reached -> wear the new profile border
+//  - risk:   evening, nothing played today, the streak would end -> play now / spend the weekly keep-streak
+//  - hello:  first open of the day with a streak going -> say hi and resume
+// The header Alex (AlexButton) opens the customizer on tap; a long press brings the last message back. While a
+// message was put off ("Later") Alex keeps a red dot.
+import React, { useEffect, useState, useSyncExternalStore } from 'react';
+import { AppState, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { BlurView } from 'expo-blur';
+import Animated, { FadeIn, FadeOut, ZoomIn } from 'react-native-reanimated';
+import * as Haptics from 'expo-haptics';
+import { useT, type StringKey } from '../i18n';
+import { useTheme } from '../theme/ThemeProvider';
+import { Alex } from './Alex';
+import { Tap } from './Tap';
+import { GlassFill } from './Glass';
+import { useNav } from '../nav/Nav';
+import { getStreak, markUnlockSeen, spendFreeze, wearBorder, dayKey, BORDERS, type BorderId } from '../data/streak';
+import { kvGet, kvSet } from '../data/db';
+import { usePlayerPick } from '../player/PlayerProvider';
+import type { AlexMood } from '../data/alex';
+import { log } from '../data/applog';
+
+type Kind = 'unlock' | 'risk' | 'hello';
+interface Msg {
+  kind: Kind;
+  border?: BorderId;
+  days: number;
+}
+
+let current: Msg | null = null; // showing now
+let last: Msg | null = null; // for the long press
+let unread = false; // put off with "Later"
+const subs = new Set<() => void>();
+const emit = () => subs.forEach((f) => f());
+const useMsgState = () =>
+  useSyncExternalStore(
+    (f) => (subs.add(f), () => subs.delete(f)),
+    () => current
+  );
+const useUnread = () =>
+  useSyncExternalStore(
+    (f) => (subs.add(f), () => subs.delete(f)),
+    () => unread
+  );
+
+const K_SHOWN = 'alex.msgShown'; // { day, kinds[] } so each kind shows once a day
+function pickMessage(): Msg | null {
+  const s = getStreak();
+  const today = dayKey();
+  const shown = kvGet<{ day: string; kinds: Kind[] }>(K_SHOWN);
+  const done = shown?.day === today ? shown.kinds : [];
+  const hour = new Date().getHours();
+  let m: Msg | null = null;
+  if (s.newUnlock) m = { kind: 'unlock', border: s.newUnlock, days: BORDERS.find((b) => b.id === s.newUnlock)!.days };
+  else if (s.atRisk && hour >= 18 && !done.includes('risk')) m = { kind: 'risk', days: s.current };
+  else if (s.current > 0 && hour >= 5 && !done.includes('hello') && !done.includes('risk')) m = { kind: 'hello', days: s.current };
+  if (m) kvSet(K_SHOWN, { day: today, kinds: [...done, m.kind] });
+  return m;
+}
+export function showAlexMessage(m: Msg | null = pickMessage()) {
+  if (!m) return;
+  current = m;
+  last = m;
+  unread = false;
+  if (m.kind === 'unlock' && m.border) markUnlockSeen(m.border);
+  log('ui', `alex: message ${m.kind}`);
+  emit();
+}
+export const reopenAlexMessage = () => last && showAlexMessage(last);
+const close = (later: boolean) => {
+  current = null;
+  unread = later;
+  emit();
+};
+
+// Checks for a message when the app opens and each time it comes back to the front
+export function AlexMessageHost() {
+  const m = useMsgState();
+  const t = useT();
+  const { theme } = useTheme();
+  const { track, isPlaying, togglePlay } = usePlayerPick('track', 'isPlaying', 'togglePlay');
+  const [, force] = useState(0);
+  useEffect(() => {
+    const first = setTimeout(() => showAlexMessage(), 1800); // after the app has settled
+    const sub = AppState.addEventListener('change', (st) => st === 'active' && setTimeout(() => showAlexMessage(), 800));
+    return () => {
+      clearTimeout(first);
+      sub.remove();
+    };
+  }, []);
+  useEffect(() => force((n) => n + 1), [m]);
+  if (!m) return null;
+
+  const mood: AlexMood = m.kind === 'risk' ? 'sleepy' : m.kind === 'unlock' ? 'happy' : 'open';
+  const title = t(`alexMsg.${m.kind}.title` as StringKey, { n: m.days });
+  const body = t(`alexMsg.${m.kind}.body` as StringKey, { n: m.days, border: m.border ? t(`border.${m.border}` as StringKey) : '' });
+  const play = () => {
+    if (track && !isPlaying) togglePlay();
+    close(false);
+  };
+  const buttons: { label: string; primary?: boolean; onPress: () => void }[] =
+    m.kind === 'unlock'
+      ? [{ label: t('alexMsg.wear'), primary: true, onPress: () => (m.border && wearBorder(m.border), close(false)) }]
+      : m.kind === 'risk'
+        ? [
+            { label: t('alexMsg.playNow'), primary: true, onPress: play },
+            ...(getStreak().freezeLeft ? [{ label: t('alexMsg.freeze'), onPress: () => (spendFreeze(), close(false)) }] : []),
+          ]
+        : [{ label: track ? t('alexMsg.resume') : t('alexMsg.ok'), primary: true, onPress: play }];
+  const text = '#FFFFFF';
+  return (
+    <Modal visible transparent animationType="none" statusBarTranslucent onRequestClose={() => close(true)} supportedOrientations={['portrait', 'landscape-left', 'landscape-right']}>
+      <Animated.View entering={FadeIn.duration(220)} exiting={FadeOut.duration(160)} style={StyleSheet.absoluteFill}>
+        <BlurView intensity={30} tint="dark" style={StyleSheet.absoluteFill} />
+        <Pressable style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.35)' }]} onPress={() => close(true)} />
+      </Animated.View>
+      <View pointerEvents="box-none" style={styles.center}>
+        <Animated.View entering={ZoomIn.springify().damping(16)} style={styles.card}>
+          <GlassFill radius={32} solid={0.85} slab dark />
+          <View style={styles.alex}>
+            <Alex size={104} mood={mood} />
+          </View>
+          <Text style={[styles.title, { color: text }]}>{title}</Text>
+          <Text style={[styles.body, { color: 'rgba(255,255,255,0.8)' }]}>{body}</Text>
+          <View style={{ gap: 8, marginTop: 16, alignSelf: 'stretch' }}>
+            {buttons.map((b) => (
+              <Tap
+                key={b.label}
+                kind="button"
+                radius={22}
+                haptic="light"
+                onPress={b.onPress}
+                style={[styles.btn, b.primary ? { backgroundColor: theme.colors.accent } : { backgroundColor: 'rgba(255,255,255,0.12)' }]}
+              >
+                <Text style={{ color: b.primary ? theme.colors.onAccent : text, fontSize: 15, fontWeight: '700' }}>{b.label}</Text>
+              </Tap>
+            ))}
+          </View>
+          <Tap kind="row" radius={12} onPress={() => close(true)} style={{ paddingVertical: 10, paddingHorizontal: 16, marginTop: 4 }}>
+            <Text style={{ color: 'rgba(255,255,255,0.55)', fontSize: 13 }}>{t('alexMsg.later')}</Text>
+          </Tap>
+        </Animated.View>
+      </View>
+    </Modal>
+  );
+}
+
+// Alex in a tab header: tap = customizer, long press = the last message again; red dot while a message was put off
+export function AlexButton({ size = 44 }: { size?: number }) {
+  const { push } = useNav();
+  const t = useT();
+  const dot = useUnread();
+  return (
+    <Tap
+      kind="button"
+      radius={size / 2}
+      onPress={() => push({ type: 'alex' })}
+      onLongPress={() => {
+        Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light).catch(() => {});
+        reopenAlexMessage();
+      }}
+      accessibilityLabel={t('alex.open')}
+      style={{ width: size, height: size }}
+    >
+      <Alex size={size} />
+      {dot && <View style={styles.dot} />}
+    </Tap>
+  );
+}
+
+const styles = StyleSheet.create({
+  center: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 22 },
+  card: { width: '100%', maxWidth: 360, borderRadius: 32, borderCurve: 'continuous', alignItems: 'center', paddingHorizontal: 18, paddingBottom: 10, paddingTop: 70, overflow: 'visible' },
+  alex: { position: 'absolute', top: -52, alignSelf: 'center' },
+  title: { fontSize: 19, fontWeight: '800', textAlign: 'center' },
+  body: { fontSize: 14, lineHeight: 20, textAlign: 'center', marginTop: 6 },
+  btn: { height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
+  dot: { position: 'absolute', right: -1, top: -1, width: 13, height: 13, borderRadius: 7, backgroundColor: '#E5484D', borderWidth: 2, borderColor: '#000000' },
+});

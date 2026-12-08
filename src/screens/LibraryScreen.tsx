@@ -48,7 +48,8 @@ import { getHoursThisMonth, useDbVersion } from '../data/db';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { Share } from 'react-native';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
-import { CLUSTER_H, CLUSTER_W, TopCluster } from '../components/TopCluster';
+import { CLUSTER_H } from '../components/TopCluster';
+import { HEADER_H, HeaderCircle, TabHeader } from '../components/TabHeader';
 import type { ProfileTab } from '../components/ProfileFeed';
 
 const H_PAD = 16;
@@ -772,7 +773,7 @@ export function LibraryScreen() {
           </ReorderableScrollView>
         </Animated.View>
         {overlays}
-        <TopCluster top={pad.top + 4} onFilter={openFilterMenu} filtered={filtered} filterLabel={t('lib.filter')} />
+        <TabHeader top={pad.top + 4} title={t('tab.library')} right={<HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} />} />
       </View>
     );
   }
@@ -786,11 +787,8 @@ export function LibraryScreen() {
         {/* Profile card (redesign 07/12): the cover fills the card; Edit profile, my QR code, Share profile. The old
             glass / Pop headers above stay in the file, unused, until the card has been tried on phones */}
         <View style={{ paddingTop: pad.top + 10, paddingHorizontal: H_PAD }}>
-          <View style={styles.libHead}>
-            <Text style={[{ color: theme.colors.text, fontSize: 30, fontWeight: '800', letterSpacing: -0.6 }, df]}>{t('tab.library')}</Text>
-            {/* the filter + avatar capsule floats over this spot (TopCluster below), so it stays while scrolling */}
-            <View style={{ width: CLUSTER_W, height: CLUSTER_H }} />
-          </View>
+          {/* 08/12 header: Alex · "Library" · filter float over this spot (TabHeader below), so they stay while scrolling */}
+          <View style={{ height: HEADER_H }} />
           <View style={{ marginTop: 14 }}>
             <ProfileHeroCard
               cover={profile.cover}
@@ -841,7 +839,7 @@ export function LibraryScreen() {
       {overlays}
     </ReorderableScrollView>
     </GlassScroll>
-    <TopCluster top={pad.top + 10 + (44 - CLUSTER_H) / 2} onFilter={openFilterMenu} filtered={filtered} filterLabel={t('lib.filter')} />
+    <TabHeader top={pad.top + 10} title={t('tab.library')} right={<HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} />} />
     </View>
   );
 }

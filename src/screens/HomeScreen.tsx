@@ -9,6 +9,7 @@ import { FollowRow } from '../components/feed/FollowRow';
 import { RoomsPanel } from '../components/RoomsPanel';
 import { HOME_TAB_ORDER, HomeBento } from '../components/HomeBento';
 import { HomeSwitcher } from '../components/HomeSwitcher';
+import { MomentsSection } from '../components/MomentsSection';
 import { MediaCard } from '../components/kit/MediaCard';
 import { RecentCard } from '../components/kit/RecentCard';
 import { ArtistCard } from '../components/kit/ArtistCard';
@@ -17,7 +18,9 @@ import { PickCard } from '../components/kit/PickCard';
 import { CardDeck } from '../components/kit/CardDeck';
 
 const SWITCH_H = 52; // HomeSwitcher's height
-import { CLUSTER_H, CLUSTER_W, TopCluster } from '../components/TopCluster';
+import { CLUSTER_H } from '../components/TopCluster';
+import { HEADER_H, HEADER_SIDE, TabHeader } from '../components/TabHeader';
+import { StreakAvatar } from '../components/StreakAvatar';
 import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
 import type { Post } from '../data/social';
@@ -65,7 +68,7 @@ const ROW_BLEED_BOTTOM = 28;
 // Portrait: a full list under the Home header, pull down to refresh, more posts load near the end.
 type HomeTab = 'forYou' | 'community' | 'rooms';
 let lastHomeTab: HomeTab = 'forYou'; // remembered while the app is open
-const HOME_TABS: HomeTab[] = HOME_TAB_ORDER; // left to right as the tiles sit on screen
+const HOME_TABS: HomeTab[] = HOME_TAB_ORDER.filter((x) => x !== 'rooms'); // 08/12: Live has its own tab now
 
 // Small copy of the For You / Community switch that fades in at the top once the full one has scrolled away, so the
 // tab can be changed from anywhere in the list. y = scroll offset, end = where the full switch ends (both shared values)
@@ -839,6 +842,8 @@ const SongSections = React.memo(function SongSections({ sections, landscape }: {
         return <MyPlaylists row={!landscape} />;
       case 'recent':
         return <Recent list={landscape} />;
+      case 'moments':
+        return <MomentsSection Title={SectionTitle} />;
       case 'trending':
         return <Trending />;
       case 'topArtists':
@@ -878,7 +883,7 @@ export function HomeScreen() {
   const t = useT();
   const pad = useContentInsets();
   const { push } = useNav();
-  const [tab, setTabState] = useState<HomeTab>(lastHomeTab);
+  const [tab, setTabState] = useState<HomeTab>(lastHomeTab === 'rooms' ? 'forYou' : lastHomeTab);
   const builtTabs = useRef(new Set<string>()); // Home tabs already built: kept and only hidden when another is open (07/12)
   const tabChanged = useRef(false); // false until the first tab change, so opening the app does not slide
   const tabDir = useRef<1 | -1>(1); // which way the last tab change went, so the new content slides in from that side
@@ -976,6 +981,8 @@ export function HomeScreen() {
         return <MyPlaylists row={!landscape} />;
       case 'recent':
         return <Recent list={landscape} />;
+      case 'moments':
+        return <MomentsSection Title={SectionTitle} />;
       case 'trending':
         return <Trending />;
       case 'topArtists':
@@ -1046,7 +1053,7 @@ export function HomeScreen() {
         }
         right={<Animated.View key={tab} entering={switchEnter()} style={{ paddingTop: CLUSTER_H + 12 }}>{community ? <CommunityInline /> : rooms ? <RoomsPanel /> : blocks(rightList, 'right', 0)}</Animated.View>}
       />
-      <TopCluster top={pad.top + 6} onFilter={openHomeFilter} filtered={homeFiltered} filterLabel={t('home.edit.title')} />
+      <TabHeader top={pad.top + 2} center={<View />} right={<StreakAvatar />} />
       </View>
     );
   }
@@ -1063,7 +1070,7 @@ export function HomeScreen() {
       y={homeY}
       anchor={swAnchor}
       stickTop={rowTop}
-      slot={{ left: 16, right: winW - 16 - CLUSTER_W - 6, center: winW / 2 }}
+      slot={{ left: HEADER_SIDE, right: winW - HEADER_SIDE, center: winW / 2 }}
     />
   );
 
@@ -1104,7 +1111,8 @@ export function HomeScreen() {
         </Prof>
       </GlassScroll>
       <Prof id="Home.bar">{pill}</Prof>
-      <TopCluster top={rowTop + (SWITCH_H - CLUSTER_H) / 2} onFilter={openHomeFilter} filtered={homeFiltered} filterLabel={t('home.edit.title')} />
+      {/* 08/12 header: Alex left, the Song / Feed switch (pill above) centred, avatar with streak right */}
+      <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar />} />
     </View>
   );
 }

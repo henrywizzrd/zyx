@@ -119,6 +119,8 @@ export function AccountDrawer() {
       { icon: 'download', label: t('import.title'), run: () => push({ type: 'import' }), color: '#34C759' },
     ],
     [
+      { icon: 'options', label: t('home.edit.title'), run: () => push({ type: 'homeEdit' }), color: '#AF52DE' }, // the Home filter moved here (08/12 header)
+      { icon: 'flame', label: t('streak.borders'), run: () => push({ type: 'borders' }), color: '#FF9500' },
       { icon: 'settings', label: t('tab.settings'), run: () => push({ type: 'settings' }), color: '#8E8E93' },
       { icon: 'heart', label: t('settings.support'), run: () => push({ type: 'support' }), color: '#FF2D55' },
     ],

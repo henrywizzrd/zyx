@@ -34,7 +34,7 @@ export const defaultTheme: Theme = {
   player: { lyricLook: 'glow', look: 'classic' },
   library: { layout: 'covers2', order: [], dirA: true }, // direction A (07/12): big covers by default
   home: {
-    sections: ['myPlaylists', 'recent', 'trending', 'topArtists', 'recommended', 'playlistPicks'],
+    sections: ['myPlaylists', 'recent', 'moments', 'trending', 'topArtists', 'recommended', 'playlistPicks'],
     hidden: [],
     trendingRange: 'week',
     trendingRegion: 'ZZ',

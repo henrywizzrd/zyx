@@ -1,4 +1,5 @@
 import { SplitPane } from '../components/SplitPane';
+import { HEADER_H, TabHeader } from '../components/TabHeader';
 import { useRotateEnter } from '../components/rotateEnter';
 import { onSearchFocusRequest, takePeopleRequest } from './searchFocus';
 import { useRenderProbe } from '../components/JankMonitor';
@@ -801,7 +802,10 @@ export function SearchScreen() {
     >
       {/* vừa xoay về dọc: trượt từ dưới lên vào chỗ (rotateEnter.ts) */}
       <RAnimated.View entering={rotEnter(0, 'up')} style={{ width: '100%', paddingHorizontal: H_PAD }}>
-        <Text style={[{ color: text, fontSize: 26, fontWeight: '700', marginTop: pad.top + 16 }, df]}>{tr('search.title')}</Text>
+        {/* 08/12 header: Alex left, the title centred (it scrolls with the page here, the search box sits right under it) */}
+        <View style={{ marginTop: pad.top + 8, height: HEADER_H, marginHorizontal: -H_PAD }}>
+          <TabHeader top={0} title={tr('search.title')} right={<View />} />
+        </View>
 
         {searchBox}
 

@@ -18,7 +18,8 @@ import { Tap } from './Tap';
 import { FeedIcon, ForYouIcon, RoomIcon } from './ZyxIcons';
 import type { HomeTabId } from './HomeBento';
 
-const ORDER: HomeTabId[] = ['rooms', 'forYou', 'community'];
+// 08/12: Live moved to its own tab, Home keeps Song / Feed
+const ORDER: HomeTabId[] = ['forYou', 'community'];
 const KEY = { rooms: 'home.tab.rooms', forYou: 'home.tab.forYou', community: 'home.tab.community' } as const;
 const H = 52;
 const PAD = 5;
@@ -71,14 +72,12 @@ export function HomeSwitcher({
   const sel = ORDER.indexOf(local);
 
   // segment widths, animated when the choice changes (chosen = icon + label, others = icon)
-  const w0 = useSharedValue(sel === 0 ? selW('rooms') : iconW);
-  const w1 = useSharedValue(sel === 1 ? selW('forYou') : iconW);
-  const w2 = useSharedValue(sel === 2 ? selW('community') : iconW);
+  const w0 = useSharedValue(sel === 0 ? selW('forYou') : iconW);
+  const w1 = useSharedValue(sel === 1 ? selW('community') : iconW);
   const si = useSharedValue(sel);
   useEffect(() => {
-    w0.value = withTiming(sel === 0 ? selW('rooms') : iconW, EASE);
-    w1.value = withTiming(sel === 1 ? selW('forYou') : iconW, EASE);
-    w2.value = withTiming(sel === 2 ? selW('community') : iconW, EASE);
+    w0.value = withTiming(sel === 0 ? selW('forYou') : iconW, EASE);
+    w1.value = withTiming(sel === 1 ? selW('community') : iconW, EASE);
     si.value = sel;
   }, [sel, labelW]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -97,17 +96,17 @@ export function HomeSwitcher({
     }
   );
 
-  const before = useDerivedValue(() => (si.value === 0 ? 0 : si.value === 1 ? w0.value : w0.value + w1.value));
-  const selWidth = useDerivedValue(() => (si.value === 0 ? w0.value : si.value === 1 ? w1.value : w2.value));
+  const before = useDerivedValue(() => (si.value === 0 ? 0 : w0.value));
+  const selWidth = useDerivedValue(() => (si.value === 0 ? w0.value : w1.value));
   const barStyle = useAnimatedStyle(() => {
-    const full = w0.value + w1.value + w2.value + PAD * 2;
+    const full = w0.value + w1.value + PAD * 2;
     const small = selWidth.value + PAD * 2;
     const top = floating && y && anchor ? Math.max(stickTop, anchor.value - y.value) : 0;
     const width = full + (small - full) * c.value;
     if (!slot) return { width, transform: [{ translateY: top }] };
     // no scale any more (the glass fill did not follow a scaled bar, 07/12 screenshot): open = centred between Donate
     // and the capsule, small pill = centred on the screen
-    const xOpen = slot.left; // open: in the top-left corner
+    const xOpen = slot.center - full / 2; // 08/12: open = centred too (Alex left, avatar right)
     const xPill = slot.center - small / 2;
     const x = xOpen + (xPill - xOpen) * c.value;
     return { width, transform: [{ translateX: x }, { translateY: top }] };
@@ -119,8 +118,7 @@ export function HomeSwitcher({
     useAnimatedStyle(() => ({ width: w.value, opacity: si.value === i ? 1 : 1 - c.value }));
   const s0 = segStyle(0, w0);
   const s1 = segStyle(1, w1);
-  const s2 = segStyle(2, w2);
-  const segStyles = [s0, s1, s2];
+  const segStyles = [s0, s1];
 
   // drag across the bar to switch (like the dock)
   const pick = (i: number) => {
@@ -147,7 +145,7 @@ export function HomeSwitcher({
       'worklet';
       if (c.value > 0.5) return;
       const x = e.x - PAD;
-      const i = x < w0.value ? 0 : x < w0.value + w1.value ? 1 : 2;
+      const i = x < w0.value ? 0 : 1;
       if (i !== si.value) {
         si.value = i;
         scheduleOnRN(pick, i);

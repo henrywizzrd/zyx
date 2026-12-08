@@ -180,6 +180,18 @@ export function recordPlay(t: Track, ctx: PlayContext) {
   changed();
 }
 
+// Days (local time, YYYY-MM-DD) on which at least one song was played, newest first — for the listening streak
+export function getPlayDays(limit = 400): string[] {
+  return safe([], (d) =>
+    d
+      .getAllSync<{ day: string }>(
+        "SELECT DISTINCT date(played_at / 1000, 'unixepoch', 'localtime') AS day FROM play_history ORDER BY day DESC LIMIT ?",
+        [limit]
+      )
+      .map((r) => r.day)
+  );
+}
+
 // Những thứ vừa nghe, mỗi playlist/album/mix chỉ hiện một lần (lần nghe gần nhất).
 // Bài nghe lẻ (từ Search) thì hiện chính bài đó.
 export function getRecent(limit = 12): RecentItem[] {

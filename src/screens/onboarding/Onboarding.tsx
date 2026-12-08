@@ -1,4 +1,4 @@
-// Welcome screens after sign-in (27/11): genres → what's inside → pick your look → drop the needle.
+// Welcome screens after sign-in (27/11): genres → about you (08/12) → what's inside → pick your look → drop the needle.
 // Shown once per account (and once for guest) on each device, after signing in from the sign-in screen.
 // English only. preview: opened from the admin screen; nothing is saved or applied.
 import React, { useState } from 'react';
@@ -11,6 +11,7 @@ import { log as appLog } from '../../data/applog';
 import { useTheme } from '../../theme/ThemeProvider';
 import { OB } from './kit';
 import { GenresStep } from './GenresStep';
+import { AboutStep } from './AboutStep';
 import { InsideStep } from './InsideStep';
 import { LookChoice, LookStep } from './LookStep';
 import { NeedleStep } from './NeedleStep';
@@ -64,9 +65,11 @@ export function Onboarding({ onDone, preview }: { onDone: () => void; preview?: 
     <WelcomeFrame>
       <Animated.View key={step} entering={FadeInRight.duration(350)} exiting={FadeOutLeft.duration(200)} style={{ flex: 1 }}>
         {step === 0 && <GenresStep picked={picked} setPicked={setPicked} onNext={() => setStep(1)} scale={scale} />}
-        {step === 1 && <InsideStep onBack={() => setStep(0)} onNext={() => setStep(2)} scale={scale} />}
-        {step === 2 && <LookStep look={look} setLook={setLook} onBack={() => setStep(1)} onNext={() => setStep(3)} scale={scale} />}
-        {step === 3 && <NeedleStep onDone={finish} scale={scale} />}
+        {/* 08/12: age, what you do, when you listen — each page skippable */}
+        {step === 1 && <AboutStep onBack={() => setStep(0)} onNext={() => setStep(2)} scale={scale} />}
+        {step === 2 && <InsideStep onBack={() => setStep(1)} onNext={() => setStep(3)} scale={scale} />}
+        {step === 3 && <LookStep look={look} setLook={setLook} onBack={() => setStep(2)} onNext={() => setStep(4)} scale={scale} />}
+        {step === 4 && <NeedleStep onDone={finish} scale={scale} />}
       </Animated.View>
     </WelcomeFrame>
   );
