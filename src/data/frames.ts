@@ -7,10 +7,11 @@
 // The choice is kept on this phone (other people do not see it yet — that needs a column on the server).
 import { useSyncExternalStore } from 'react';
 import { kvGet, kvSet } from './db';
+import { WHITE_ROSE_LAYERS, type LayeredFrame } from './frameLayers';
 
-export type FrameId = 'rose_ribbon' | 'midnight_butterfly' | 'golden_laurel' | 'sakura_breeze' | 'christmas';
+export type FrameId = 'rose_ribbon' | 'midnight_butterfly' | 'golden_laurel' | 'sakura_breeze' | 'christmas' | 'white_rose';
 export const FREE_FRAMES: FrameId[] = ['rose_ribbon', 'midnight_butterfly', 'golden_laurel', 'sakura_breeze'];
-export const PREMIUM_FRAMES: FrameId[] = ['christmas'];
+export const PREMIUM_FRAMES: FrameId[] = ['christmas', 'white_rose'];
 export const FRAME_IDS: FrameId[] = [...PREMIUM_FRAMES, ...FREE_FRAMES];
 export const isPremiumFrame = (id: FrameId | null | undefined) => !!id && PREMIUM_FRAMES.includes(id);
 // frame picture width / avatar width
@@ -19,6 +20,7 @@ export const frameScale = (id: FrameId) => (isPremiumFrame(id) ? 1.8 : 1.6);
 /* eslint-disable @typescript-eslint/no-require-imports */
 const IMG: Record<FrameId, { s: number; l: number }> = {
   christmas: { s: require('../../assets/frames/christmas_216.webp'), l: require('../../assets/frames/christmas_486.webp') },
+  white_rose: { s: require('../../assets/frames/white_rose_216.webp'), l: require('../../assets/frames/white_rose_486.webp') },
   rose_ribbon: { s: require('../../assets/frames/rose_ribbon_192.webp'), l: require('../../assets/frames/rose_ribbon_432.webp') },
   midnight_butterfly: { s: require('../../assets/frames/midnight_butterfly_192.webp'), l: require('../../assets/frames/midnight_butterfly_432.webp') },
   golden_laurel: { s: require('../../assets/frames/golden_laurel_192.webp'), l: require('../../assets/frames/golden_laurel_432.webp') },
@@ -59,7 +61,11 @@ export type FrameFx = {
   flakes?: { x: number; phase: number; s: number }[]; // snow falling through the frame (soft white dots)
   sleigh?: { a: number; R: number; s: number }; // the reindeer sleigh galloping in place; s = sprite width
 };
+// Frames whose parts sway (09/12): on a large avatar the still picture is replaced by its layers (data/frameLayers.ts),
+// each swinging on its own point, and loose petals drift down inside the avatar. Small avatars keep the still picture.
+export const LAYERED_FRAMES: Partial<Record<FrameId, LayeredFrame>> = { white_rose: WHITE_ROSE_LAYERS };
 export const FRAME_FX: Record<FrameId, FrameFx> = {
+  white_rose: {}, // all its motion is in its layers
   christmas: {
     tint: '#FFE9A8', // the garland's lights
     twinkles: [{ a: 100, R: 1.24, s: 0.07 }, { a: 142, R: 1.02, s: 0.06 }, { a: 198, R: 1.24, s: 0.07 }, { a: 240, R: 1.02, s: 0.06 }, { a: 300, R: 1.24, s: 0.07 }, { a: 338, R: 1.02, s: 0.06 }, { a: 12, R: 1.24, s: 0.07 }, { a: 20, R: 1.56, s: 0.08 }],

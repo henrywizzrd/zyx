@@ -1079,6 +1079,7 @@ export const vi = {
   "frame.sakura_breeze": "Gió anh đào",
   "frame.christmas": "Giáng sinh",
   "frame.premium": "Premium",
+  "frame.white_rose": "Hồng trắng",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2141,4 +2142,5 @@ export const en: Record<StringKey, string> = {
   "frame.sakura_breeze": "Sakura breeze",
   "frame.christmas": "Christmas",
   "frame.premium": "Premium",
+  "frame.white_rose": "White rose",
 };

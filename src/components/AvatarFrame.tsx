@@ -6,12 +6,14 @@
 //    per frame. Only where it is asked for (Home's avatar, the profile card, the picker); lists stay still.
 //    Off with Reduce Motion, and paused while the tab it sits in is hidden.
 //  - premium frames (08/12) are denser and spill further (data/frames.ts frameScale); Christmas adds falling snow and
+//    White rose (09/12) is drawn in layers on large avatars: leaves, flowers and buds sway, petals drift inside the avatar.
 //    a reindeer sleigh galloping at the top-left, hidden on avatars under 56 pt (the Home header avatar is 44 pt: there it would be a speck and would spill over the header).
 import React from 'react';
 import { View } from 'react-native';
 import { Image } from 'expo-image';
 import Animated, { useAnimatedStyle, useReducedMotion, type SharedValue } from 'react-native-reanimated';
-import { FRAME_FX, frameImage, frameScale, FX_SPRITES, type FrameId } from '../data/frames';
+import { FRAME_FX, frameImage, frameScale, FX_SPRITES, LAYERED_FRAMES, type FrameId } from '../data/frames';
+import type { FrameLayer, LayeredFrame } from '../data/frameLayers';
 import { useFxClock } from './fxClock';
 
 const PERIOD = 4800; // one turn of the effects clock, ms; every effect is a whole number of cycles of it, so it loops cleanly
@@ -112,10 +114,84 @@ function FrameFx({ id, size, live }: { id: FrameId; size: number; live: boolean 
   );
 }
 
+// ---- layered frames (09/12, White rose): the leaves, flowers and buds sway as in a light wind, the vine stays still.
+const SWAY_PERIOD = 12000; // one turn of this clock; every motion below is a whole number of cycles of it
+// one part of the frame, swinging on its own point. k = points per pixel of the render, ox/oy = the canvas's corner
+function SwayLayer({ c, l, k, ox, oy, mid }: { c: SharedValue<number>; l: FrameLayer; k: number; ox: number; oy: number; mid: number }) {
+  const [x, y, w, h] = l.box;
+  // where the part sits round the avatar sets its phase, so the gust travels round the frame
+  const phase = Math.atan2(mid - l.pivot[1], l.pivot[0] - mid) / TAU;
+  const flower = l.kind === 'rose' || l.kind === 'bud';
+  const amp = l.kind === 'leaf' ? 3.2 * (0.8 + 0.5 * (w / 160)) : l.kind === 'bud' ? 6 : l.kind === 'rose' ? 4.2 : 0;
+  // a flower sits on a short stalk, so turning alone barely moves it: it also nods sideways and dips a little
+  const nod = flower ? w * k * 0.035 : 0;
+  const st = useAnimatedStyle(() => {
+    if (!amp) return {};
+    const s = Math.sin(TAU * (4 * c.value + phase));
+    return { transform: [{ translateX: nod * s }, { translateY: nod * 0.25 * (1 + s) }, { rotate: `${amp * s}deg` }] };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: ox + x * k, top: oy + y * k, width: w * k, height: h * k, transformOrigin: [(l.pivot[0] - x) * k, (l.pivot[1] - y) * k, 0] }, st]}>
+      <Image source={l.src} contentFit="fill" style={{ width: w * k, height: h * k }} />
+    </Animated.View>
+  );
+}
+// loose petals drifting down INSIDE the avatar (clipped to its circle, under the frame): each slides down on a slant,
+// rocks from side to side, tilts with the rocking and turns over as it falls.
+// x: start across the avatar (0..1), ph: phase, d: size (of a 100 pt avatar), img: which sprite, drift: slant, turns: falls per clock turn
+const INNER_PETALS = [
+  { x: 0.06, ph: 0.0, d: 15, img: 0, drift: 0.34, turns: 2, axis: 'x' }, { x: 0.38, ph: 0.37, d: 11, img: 4, drift: 0.26, turns: 2, axis: 'y' }, { x: 0.62, ph: 0.68, d: 13, img: 2, drift: 0.3, turns: 2, axis: 'x' },
+  { x: 0.2, ph: 0.28, d: 9, img: 3, drift: 0.4, turns: 1, axis: 'y' }, { x: 0.74, ph: 0.08, d: 10, img: 1, drift: 0.18, turns: 1, axis: 'x' }, { x: 0.5, ph: 0.62, d: 8, img: 5, drift: 0.3, turns: 1, axis: 'y' },
+] as const;
+function InnerPetal({ c, size, p, src }: { c: SharedValue<number>; size: number; p: (typeof INNER_PETALS)[number]; src: number }) {
+  const d = Math.max(5, (p.d * size) / 100) * 1.25;
+  const st = useAnimatedStyle(() => {
+    const t = (c.value * p.turns + p.ph) % 1;
+    const rock = Math.sin(TAU * (4 * c.value + p.ph * 0.7));
+    const flip = `${360 * ((2 * c.value + p.ph * 1.3) % 1)}deg`;
+    return {
+      transform: [
+        { translateX: p.x * size + p.drift * size * t + size * 0.07 * rock },
+        { translateY: -0.16 * size + 1.3 * size * t },
+        { rotate: `${25 * rock}deg` },
+        { perspective: 300 },
+        p.axis === 'x' ? { rotateX: flip } : { rotateY: flip },
+      ],
+    };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: 0, top: 0, width: d, height: d }, st]}>
+      <Image source={src} style={{ width: d, height: d }} />
+    </Animated.View>
+  );
+}
+function LayeredFrameView({ frame, size, scale }: { frame: LayeredFrame; size: number; scale: number }) {
+  const c = useFxClock(SWAY_PERIOD, true);
+  const w = size * scale;
+  const k = w / frame.size;
+  const o = (size - w) / 2;
+  const petals = size >= 90 ? INNER_PETALS : INNER_PETALS.slice(0, 4);
+  return (
+    <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ position: 'absolute', left: 0, top: 0, width: size, height: size }}>
+      <View style={{ position: 'absolute', left: 0, top: 0, width: size, height: size, borderRadius: size / 2, overflow: 'hidden' }}>
+        {petals.map((p, i) => (
+          <InnerPetal key={i} c={c} size={size} p={p} src={frame.petals[p.img % frame.petals.length]} />
+        ))}
+      </View>
+      {frame.layers.map((l, i) => (
+        <SwayLayer key={i} c={c} l={l} k={k} ox={o} oy={o} mid={frame.size / 2} />
+      ))}
+    </View>
+  );
+}
+
 export function AvatarFrame({ id, size, animated }: { id: FrameId; size: number; animated?: boolean }) {
   const reduced = useReducedMotion();
   const w = size * frameScale(id);
   const live = !!animated && !reduced;
+  const layered = LAYERED_FRAMES[id];
+  // a frame with swaying parts: its layers replace the still picture where there is room to see them move
+  if (layered && live && size >= 60) return <LayeredFrameView frame={layered} size={size} scale={frameScale(id)} />;
   return (
     <>
       <Image
