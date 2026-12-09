@@ -921,8 +921,12 @@ export function HomeScreen() {
     lastHomeTab = v;
     setTabState(v);
   };
+  const glassLayer = useGlassLayer();
   useLayoutEffect(() => {
     if (!tabChanged.current) return; // first show: no motion
+    // the cards of both pages just changed place (one tucked away, one brought back): every glass looks right now
+    // instead of at its next slow check (a still glass only looks every 8th frame), so no refraction is left behind
+    if (glassLayer) glassLayer.wake.value = glassLayer.wake.value + 1;
     // runs after the new page is committed, so the fade starts once it is really there
     if (reduceSwap) return;
     swapX.value = tabDir.current * 48;
@@ -1203,6 +1207,9 @@ const styles = StyleSheet.create({
   popBox: { alignItems: 'center', justifyContent: 'center' },
 });
 
+// the page's refraction layer (Skia: never loaded on web, same guard as App.tsx)
+const useGlassLayer: () => { wake: { value: number } } | null =
+  Platform.OS === 'web' ? () => null : require('../components/glass/GlassLayer').useGlassLayer;
 const KEEP_POSTS = 4; // posts that stay built (hidden) while Song is showing: what fills the first screen of Feed
 const noRefresh = () => {};
 // How Home hides the page that is not chosen (Song or Feed), 08/12. NOT display: none any more.

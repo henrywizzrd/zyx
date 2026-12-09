@@ -173,7 +173,11 @@ export function Lens({ image, soft, scale, radius, look, floating = false }: { i
     const l = last.value; // last measured place (box only follows it while the glass is on screen)
     if (Math.abs(m.pageX - l[0]) > 0.25 || Math.abs(m.pageY - l[1]) > 0.25 || m.width !== l[2] || m.height !== l[3]) {
       last.value = [m.pageX, m.pageY, m.width, m.height];
-      if (show(m.pageX, m.pageY, m.width, m.height) || b[2] === 0) box.value = [m.pageX, m.pageY, m.width, m.height];
+      // 09/12 fix (Song -> Feed left grey ghosts of the Song cards behind the posts): a glass that LEAVES the screen
+      // in one step (Home tucks the page that is not chosen far off to the side) kept its old place, because only a
+      // place on screen was taken over — so the layer went on drawing its refraction where the card had been. The
+      // move out is taken over too (the layer skips a glass that is off screen); further moves off screen are not.
+      if (show(m.pageX, m.pageY, m.width, m.height) || show(b[0], b[1], b[2], b[3]) || b[2] === 0) box.value = [m.pageX, m.pageY, m.width, m.height];
       idle.value = 0;
     } else if (b[0] !== l[0] || b[1] !== l[1] || b[2] !== l[2] || b[3] !== l[3]) {
       // scrolled back on screen after the picture was left behind
