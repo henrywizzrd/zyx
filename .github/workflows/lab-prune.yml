@@ -1,0 +1,27 @@
+# One-off clean-up of old ZYX Lab update files in Supabase Storage (scripts/ci/lab-prune.js).
+# Runs when this branch is pushed, or by hand. After the branch is merged into `lab`, the Lab update workflow
+# (lab.yml) prunes after every publish and this file can be removed.
+name: ZYX Lab storage clean-up
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [lab-storage-cleanup]
+    paths: ['scripts/ci/lab-prune.js', '.github/workflows/lab-prune.yml']
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Remove Lab update files no update uses (dry run)
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          DRY_RUN: '1'
+        run: node scripts/ci/lab-prune.js

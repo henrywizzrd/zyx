@@ -59,9 +59,25 @@ function findAll(node: any, key: string, out: any[] = []): any[] {
 }
 const runsText = (t: any): string => (t?.runs ?? []).map((r: any) => r?.text ?? '').join('');
 
+// what an answer is made of, for ?probe: its size, top-level keys, and how often each "...Renderer" key occurs
+function summary(data: any) {
+  const count: Record<string, number> = {};
+  const walk = (n: any) => {
+    if (!n || typeof n !== 'object') return;
+    if (Array.isArray(n)) return n.forEach(walk);
+    for (const k of Object.keys(n)) {
+      if (/Renderer$|ViewModel$/.test(k)) count[k] = (count[k] ?? 0) + 1;
+      walk(n[k]);
+    }
+  };
+  walk(data);
+  const text = JSON.stringify(data);
+  return { bytes: text.length, top: Object.keys(data ?? {}), renderers: Object.fromEntries(Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 40)), start: text.slice(0, 500) };
+}
+
 type Cand = { id: string; title: string; sub: string; shelf: string; score: number };
 // the chart playlists on a country's Charts page, best "songs" chart first (same scoring as the app, data/homeData.ts)
-async function chartPlaylists(country: string): Promise<{ cands: Cand[]; shelves: string[] }> {
+async function chartPlaylists(country: string): Promise<{ cands: Cand[]; shelves: string[]; data: any }> {
   const data = await browse({ browseId: 'FEmusic_charts', formData: { selectedValues: [country] } });
   const cands: Cand[] = [];
   const shelves: string[] = [];
@@ -79,7 +95,7 @@ async function chartPlaylists(country: string): Promise<{ cands: Cand[]; shelves
     }
   }
   cands.sort((a, b) => b.score - a.score);
-  return { cands, shelves };
+  return { cands, shelves, data };
 }
 
 type Row = { video_id: string; title: string; artist: string | null; thumb: string | null; rank: number; views: null };
@@ -103,10 +119,10 @@ async function playlistSongs(browseId: string): Promise<Row[]> {
 }
 
 async function readCountry(country: string) {
-  const { cands, shelves } = await chartPlaylists(country);
+  const { cands, shelves, data } = await chartPlaylists(country);
   const pick = cands.find((c) => c.score > 0) ?? cands.find((c) => !/video|live|performance/i.test(`${c.title} ${c.shelf}`));
-  if (!pick) return { cands, shelves, pick: null, rows: [] as Row[] };
-  return { cands, shelves, pick, rows: await playlistSongs(pick.id) };
+  if (!pick) return { cands, shelves, pick: null, rows: [] as Row[], data };
+  return { cands, shelves, pick, rows: await playlistSongs(pick.id), data };
 }
 
 Deno.serve(async (req) => {
@@ -117,7 +133,7 @@ Deno.serve(async (req) => {
   if (probe) {
     try {
       const r = await readCountry(probe.toUpperCase());
-      return json({ country: probe.toUpperCase(), shelves: r.shelves, playlists: r.cands.slice(0, 12), chosen: r.pick, songs: r.rows.length, first: r.rows.slice(0, 5) });
+      return json({ country: probe.toUpperCase(), shelves: r.shelves, playlists: r.cands.slice(0, 12), chosen: r.pick, songs: r.rows.length, first: r.rows.slice(0, 5), page: summary(r.data) });
     } catch (e) {
       return json({ country: probe.toUpperCase(), error: String(e) });
     }
