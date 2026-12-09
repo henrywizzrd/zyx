@@ -26,6 +26,8 @@ import { EASE_OUT } from '../theme/motion';
 import { useT, type StringKey } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useProfile } from '../data/profile';
+import { useStreak } from '../data/streak';
+import { Count } from './Count';
 import { useAlexSay } from '../data/alexBrain';
 import { ytmusic, toTrack } from '../music/lazy';
 import { usePlayerPick } from '../player/PlayerProvider';
@@ -210,6 +212,7 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
   const soft = pop ? popMode.ink : neon ? 'rgba(255,255,255,0.66)' : theme.colors.textSecondary;
   const name = me.name.split(' ').slice(-1)[0] || me.name; // Vietnamese given name comes last
   const asleep = phase === 'asleep';
+  const streak = useStreak(); // 09/12: the 🔥 streak moved here from under the Home avatar: end of the greeting's row
   const line = t(`alexSay.${phase}` as StringKey, { name });
 
   const open = () => {
@@ -250,9 +253,16 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
             }
           }}
         >
-          <Text numberOfLines={2} style={[styles.line, { color: asleep ? soft : ink }]}>
-            {line}
-          </Text>
+          <View style={{ flexDirection: 'row', alignItems: 'flex-start', gap: 10 }}>
+            <Text numberOfLines={2} style={[styles.line, { flex: asleep ? undefined : 1, color: asleep ? soft : ink }]}>
+              {line}
+            </Text>
+            {!asleep && streak.current > 0 && (
+              <View accessible accessibilityLabel={`🔥 ${streak.current}`} style={[styles.streak, { borderColor: streak.listenedToday ? '#FF9500' : soft, backgroundColor: pop ? '#FFFFFF' : dark || neon ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
+                <Count value={streak.current} prefix="🔥 " style={{ color: ink, fontSize: 12.5, fontWeight: '800', opacity: streak.listenedToday ? 1 : 0.7 }} />
+              </View>
+            )}
+          </View>
           {card && (
             <Tap kind="row" radius={14} onPress={open} accessibilityLabel={card.title} style={[styles.row, { backgroundColor: pop ? 'rgba(17,17,17,0.06)' : dark || neon ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
               {card.thumb ? <SmartImage url={card.thumb} size={120} style={styles.cover} /> : <View style={[styles.cover, { backgroundColor: theme.colors.skeleton }]} />}
@@ -281,6 +291,7 @@ const styles = StyleSheet.create({
   body: { paddingTop: 11, paddingBottom: 10, paddingLeft: 14, paddingRight: 12, minWidth: 150 },
   bodySmall: { paddingTop: 10, paddingBottom: 10, paddingRight: 16, minWidth: 0 },
   line: { fontSize: 15, lineHeight: 20, fontWeight: '500' },
+  streak: { height: 22, paddingHorizontal: 8, borderRadius: 11, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center', marginTop: -1 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 9, marginLeft: -6, padding: 6, paddingRight: 8, borderRadius: 14 },
   cover: { width: 34, height: 34, borderRadius: 9 },
   play: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },

@@ -19,24 +19,13 @@ import { GlassFill, glassShadow } from '../Glass';
 import { popMode } from '../../theme/pop';
 import { useTheme } from '../../theme/ThemeProvider';
 import { onImagePill, onImageText } from './pill';
+import { notchPath } from './notch';
 
 type Icon = keyof typeof Ionicons.glyphMap;
 const MaskView = RNMaskedView as unknown as React.ComponentType<{ style?: object; maskElement: React.ReactElement; children?: React.ReactNode }>;
 const CUT_W = 196; // the notch: this wide, cut from the bottom-right corner
 const NR = 22; // its corners
 const RO = 32; // the card's own corners
-// The card's outline with the notch really cut out (the page shows through it). Clockwise from the top-left; the
-// notch's inner corner is the only one that turns the other way.
-function notchPath(w: number, h: number, cut: number, CUT_W: number, NR: number) {
-  return [
-    `M0 ${RO} A${RO} ${RO} 0 0 1 ${RO} 0`,
-    `H${w - RO} A${RO} ${RO} 0 0 1 ${w} ${RO}`,
-    `V${h - cut - NR} A${NR} ${NR} 0 0 1 ${w - NR} ${h - cut}`,
-    `H${w - CUT_W + NR} A${NR} ${NR} 0 0 0 ${w - CUT_W} ${h - cut + NR}`,
-    `V${h - NR} A${NR} ${NR} 0 0 1 ${w - CUT_W - NR} ${h}`,
-    `H${RO} A${RO} ${RO} 0 0 1 0 ${h - RO} Z`,
-  ].join(' ');
-}
 export type ProfileStat = { value: string; label: string };
 export type ProfileRound = { icon: Icon; label: string; onPress: () => void };
 
@@ -111,7 +100,7 @@ export function ProfileHeroCard({
         if (!notch) return face;
         if (!shown) return null; // one frame, until the card knows its size
         return (
-          <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h, cut, cutW, nr)} fill="#000" /></Svg>}>
+          <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h, RO, { cutW, cut, nr })} fill="#000" /></Svg>}>
             {face}
           </MaskView>
         );
@@ -196,7 +185,7 @@ export function ProfileHeroCard({
           ))}
         </View>
       )}
-      {cardFrame && frame && <CardFrameOverlay id={frame} width={box.w} height={box.h} radius={pop ? 29.5 : 32} />}
+      {cardFrame && frame && <CardFrameOverlay id={frame} width={box.w} height={box.h} radius={pop ? 29.5 : 32} notch={notch ? { cutW, cut, nr } : undefined} />}
     </View>
   );
 }

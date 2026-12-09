@@ -55,7 +55,8 @@ export function RingAvatar({ size, ring, uri, color, initial, frame, animated }:
   );
 }
 
-export function StreakAvatar({ size = 44 }: { size?: number }) {
+// badge: false on Home (09/12), where the streak is shown in Alex's bubble instead
+export function StreakAvatar({ size = 44, badge = true }: { size?: number; badge?: boolean }) {
   const t = useT();
   const { theme } = useTheme();
   const profile = useProfile();
@@ -66,7 +67,7 @@ export function StreakAvatar({ size = 44 }: { size?: number }) {
   return (
     <Tap kind="button" radius={size / 2} onPress={openAccountDrawer} hitSlop={6} accessibilityLabel={t('lib.account')} style={{ width: size, height: size }}>
       <RingAvatar size={size} ring={s.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
-      {s.current > 0 && (
+      {badge && s.current > 0 && (
         <View style={[styles.badge, { backgroundColor: theme.colors.bg, borderColor: s.listenedToday ? '#FF9500' : theme.colors.textSecondary }]}>
           <Count value={s.current} prefix="🔥" style={[styles.badgeText, { color: theme.colors.text, opacity: s.listenedToday ? 1 : 0.7 }]} />
         </View>

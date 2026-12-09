@@ -12,6 +12,21 @@ import Animated, { useAnimatedStyle, useReducedMotion, type SharedValue } from '
 import { CARD_FRAMES, FX_SPRITES, LAYERED_CARDS, type FrameId } from '../data/frames';
 import type { LayeredCard } from '../data/frameLayers';
 import { SwayLayer, SwingPart } from './AvatarFrame';
+import RNMaskedView from '@react-native-masked-view/masked-view';
+import Svg, { Path } from 'react-native-svg';
+import { notchPath, type Notch } from './kit/notch';
+
+const MaskView = RNMaskedView as unknown as React.ComponentType<{ style?: object; pointerEvents?: 'none'; maskElement: React.ReactElement; children?: React.ReactNode }>;
+// What falls inside the card (snow, petals) is cut to the card's own outline: a plain rounded rectangle, or — when the
+// card has a notch (09/12) — that outline, so nothing drifts over the followers / following pill in the notch
+function Inside({ width, height, radius, notch, children }: { width: number; height: number; radius: number; notch?: Notch; children: React.ReactNode }) {
+  if (!notch) return <View style={[StyleSheet.absoluteFill, { borderRadius: radius, overflow: 'hidden' }]}>{children}</View>;
+  return (
+    <MaskView pointerEvents="none" style={StyleSheet.absoluteFill} maskElement={<Svg width={width} height={height}><Path d={notchPath(width, height, radius, notch)} fill="#000" /></Svg>}>
+      <View style={StyleSheet.absoluteFill}>{children}</View>
+    </MaskView>
+  );
+}
 import { useFxClock } from './fxClock';
 
 const PERIOD = 12000;
@@ -83,18 +98,18 @@ function CardPetal({ c, w, h, p, src }: { c: SharedValue<number>; w: number; h: 
     </Animated.View>
   );
 }
-function LayeredCardView({ f, width, height, radius, live }: { f: LayeredCard; width: number; height: number; radius: number; live: boolean }) {
+function LayeredCardView({ f, width, height, radius, live, notch }: { f: LayeredCard; width: number; height: number; radius: number; live: boolean; notch?: Notch }) {
   const c = useFxClock(PERIOD, live);
   const [cx, cy, cw, ch] = f.card;
   const k = width / cw; // points per pixel of the render
   return (
     <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={StyleSheet.absoluteFill}>
       {live && (
-        <View style={[StyleSheet.absoluteFill, { borderRadius: radius, overflow: 'hidden' }]}>
+        <Inside width={width} height={height} radius={radius} notch={notch}>
           {CARD_PETALS.map((p, i) => (
             <CardPetal key={i} c={c} w={width} h={height} p={p} src={f.petals[p.img % f.petals.length]} />
           ))}
-        </View>
+        </Inside>
       )}
       {f.layers.map((l, i) => {
         // the top-right spray keeps its distance from the card's top and right edges, the bottom-left one from its
@@ -107,13 +122,13 @@ function LayeredCardView({ f, width, height, radius, live }: { f: LayeredCard; w
   );
 }
 
-export function CardFrameOverlay({ id, width, height, radius, animated = true }: { id: FrameId; width: number; height: number; radius: number; animated?: boolean }) {
+export function CardFrameOverlay({ id, width, height, radius, animated = true, notch }: { id: FrameId; width: number; height: number; radius: number; animated?: boolean; notch?: Notch }) {
   const f = CARD_FRAMES[id];
   const layered = LAYERED_CARDS[id];
   const reduced = useReducedMotion();
   const live = !!f && animated && !reduced && width > 0;
   const c = useFxClock(PERIOD, live);
-  if (layered && width > 0 && height > 0) return <LayeredCardView f={layered} width={width} height={height} radius={radius} live={animated && !reduced} />;
+  if (layered && width > 0 && height > 0) return <LayeredCardView f={layered} width={width} height={height} radius={radius} live={animated && !reduced} notch={notch} />;
   if (!f || width <= 0 || height <= 0) return null;
   const k = width / f.cardW; // points per pixel of the render
   const cw = f.w * k;
@@ -125,11 +140,11 @@ export function CardFrameOverlay({ id, width, height, radius, animated = true }:
   return (
     <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={StyleSheet.absoluteFill}>
       {live && f.snow && (
-        <View style={[StyleSheet.absoluteFill, { borderRadius: radius, overflow: 'hidden' }]}>
+        <Inside width={width} height={height} radius={radius} notch={notch}>
           {FLAKES.map((s, i) => (
             <Flake key={i} c={c} w={width} h={height} i={i} {...s} />
           ))}
-        </View>
+        </Inside>
       )}
       {/* the bands overlap the strip by half a point so no hairline shows between them */}
       {midH > 0 && <Image source={f.mid} contentFit="fill" style={{ position: 'absolute', left, top: topH - padY - 0.5, width: cw, height: midH + 1 }} />}

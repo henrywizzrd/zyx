@@ -1072,7 +1072,7 @@ export function HomeScreen() {
         }
         right={<Animated.View key={tab} entering={switchEnter()} style={{ paddingTop: CLUSTER_H + 12 }}>{community ? <CommunityInline /> : rooms ? <RoomsPanel /> : blocks(rightList, 'right', 0)}</Animated.View>}
       />
-      <TabHeader top={pad.top + 2} center={<View />} right={<StreakAvatar />} />
+      <TabHeader top={pad.top + 2} center={<View />} right={<StreakAvatar badge={false} />} />
       </View>
     );
   }
@@ -1135,7 +1135,7 @@ export function HomeScreen() {
       <AlexBubble y={homeY} top={rowTop + SWITCH_H + 10} width={winW - 32} onHeight={setBubbleH} />
       <Prof id="Home.bar">{pill}</Prof>
       {/* 08/12 header: Alex left, the Song / Feed switch (pill above) centred, avatar with streak right */}
-      <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar />} />
+      <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar badge={false} />} />
     </View>
   );
 }
