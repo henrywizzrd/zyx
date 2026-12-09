@@ -8,7 +8,9 @@ import React from 'react';
 import { StyleSheet, View } from 'react-native';
 import { Image } from 'expo-image';
 import Animated, { useAnimatedStyle, useReducedMotion, type SharedValue } from 'react-native-reanimated';
-import { CARD_FRAMES, FX_SPRITES, type FrameId } from '../data/frames';
+import { CARD_FRAMES, FX_SPRITES, LAYERED_CARDS, type FrameId } from '../data/frames';
+import type { LayeredCard } from '../data/frameLayers';
+import { SwayLayer } from './AvatarFrame';
 import { useFxClock } from './fxClock';
 
 const PERIOD = 12000;
@@ -41,11 +43,63 @@ function FlyingSleigh({ c, w }: { c: SharedValue<number>; w: number }) {
   );
 }
 
+// ---- a layered card frame (09/12, White rose): two sprays hung on the top-right and bottom-left corners, drawn in
+// the same swaying layers as the avatar frame, with loose petals drifting down inside the card.
+const CARD_PETALS = [
+  { x: 0.08, ph: 0.0, d: 15, img: 0, drift: 0.3 }, { x: 0.3, ph: 0.2, d: 11, img: 4, drift: 0.22 }, { x: 0.52, ph: 0.45, d: 13, img: 2, drift: 0.28 }, { x: 0.72, ph: 0.7, d: 10, img: 3, drift: 0.2 },
+  { x: 0.18, ph: 0.55, d: 9, img: 1, drift: 0.34 }, { x: 0.62, ph: 0.1, d: 12, img: 5, drift: 0.18 }, { x: 0.42, ph: 0.82, d: 9, img: 0, drift: 0.26 }, { x: 0.86, ph: 0.35, d: 10, img: 3, drift: 0.12 },
+] as const;
+function CardPetal({ c, w, h, p, src }: { c: SharedValue<number>; w: number; h: number; p: (typeof CARD_PETALS)[number]; src: number }) {
+  const st = useAnimatedStyle(() => {
+    const t = (c.value + p.ph) % 1;
+    const rock = Math.sin(TAU * (4 * c.value + p.ph * 0.7));
+    return {
+      transform: [
+        { translateX: (p.x + p.drift * t) * w + 9 * rock },
+        { translateY: -24 + (h + 44) * t },
+        { rotate: `${25 * rock}deg` },
+        { perspective: 300 },
+        p.img % 2 ? { rotateY: `${360 * ((2 * c.value + p.ph * 1.3) % 1)}deg` } : { rotateX: `${360 * ((2 * c.value + p.ph * 1.3) % 1)}deg` },
+      ],
+    };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: 0, top: 0, width: p.d, height: p.d }, st]}>
+      <Image source={src} style={{ width: p.d, height: p.d }} />
+    </Animated.View>
+  );
+}
+function LayeredCardView({ f, width, height, radius, live }: { f: LayeredCard; width: number; height: number; radius: number; live: boolean }) {
+  const c = useFxClock(PERIOD, live);
+  const [cx, cy, cw, ch] = f.card;
+  const k = width / cw; // points per pixel of the render
+  return (
+    <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={StyleSheet.absoluteFill}>
+      {live && (
+        <View style={[StyleSheet.absoluteFill, { borderRadius: radius, overflow: 'hidden' }]}>
+          {CARD_PETALS.map((p, i) => (
+            <CardPetal key={i} c={c} w={width} h={height} p={p} src={f.petals[p.img % f.petals.length]} />
+          ))}
+        </View>
+      )}
+      {f.layers.map((l, i) => {
+        // the top-right spray keeps its distance from the card's top and right edges, the bottom-left one from its
+        // bottom and left edges — whatever the card's height
+        const left = (l.box[0] - cx) * k;
+        const top = l.corner === 'bl' ? height - (cy + ch - l.box[1]) * k : (l.box[1] - cy) * k;
+        return <SwayLayer key={i} c={c} l={l} k={k} left={left} top={top} phase={(l.pivot[0] / cw) * 0.8 + (l.pivot[1] / ch) * 0.6} still={!live} />;
+      })}
+    </View>
+  );
+}
+
 export function CardFrameOverlay({ id, width, height, radius, animated = true }: { id: FrameId; width: number; height: number; radius: number; animated?: boolean }) {
   const f = CARD_FRAMES[id];
+  const layered = LAYERED_CARDS[id];
   const reduced = useReducedMotion();
   const live = !!f && animated && !reduced && width > 0;
   const c = useFxClock(PERIOD, live);
+  if (layered && width > 0 && height > 0) return <LayeredCardView f={layered} width={width} height={height} radius={radius} live={animated && !reduced} />;
   if (!f || width <= 0 || height <= 0) return null;
   const k = width / f.cardW; // points per pixel of the render
   const cw = f.w * k;

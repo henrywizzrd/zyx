@@ -117,23 +117,24 @@ function FrameFx({ id, size, live }: { id: FrameId; size: number; live: boolean 
 // ---- layered frames (09/12, White rose): the leaves, flowers and buds sway as in a light wind, the vine stays still.
 const SWAY_PERIOD = 12000; // one turn of this clock; every motion below is a whole number of cycles of it
 // one part of the frame, swinging on its own point. k = points per pixel of the render, ox/oy = the canvas's corner
-function SwayLayer({ c, l, k, ox, oy, mid }: { c: SharedValue<number>; l: FrameLayer; k: number; ox: number; oy: number; mid: number }) {
+// left/top: where the part's box goes, in points; phase: its place in the gust (0..1); still: no motion at all
+export function SwayLayer({ c, l, k, left, top, phase, still }: { c: SharedValue<number>; l: FrameLayer; k: number; left: number; top: number; phase: number; still?: boolean }) {
   const [x, y, w, h] = l.box;
-  // where the part sits round the avatar sets its phase, so the gust travels round the frame
-  const phase = Math.atan2(mid - l.pivot[1], l.pivot[0] - mid) / TAU;
-  const flower = l.kind === 'rose' || l.kind === 'bud';
-  // A flower's picture is itself a loop in which every petal moves on its own (frameLayers.ts `anim`), so the flower
-  // as a whole only leans a little on its stalk; without that loop it would just be a picture rocking from side to side
-  const amp = l.kind === 'leaf' ? 3.2 * (0.8 + 0.5 * (w / 160)) : l.kind === 'bud' ? 3.5 : l.kind === 'rose' ? 2 : 0;
+  const flower = l.kind === 'rose' || l.kind === 'bud' || l.kind === 'hero';
+  // A flower whose picture is itself a loop (frameLayers.ts `anim`: every petal moves on its own) only leans a little
+  // on its stalk as a whole. The small flowers of a card frame have no loop, so they lean a bit more — slowly, with a
+  // sideways nod, so they read as flowers on a stem and not as stickers rocking.
+  const amp = still ? 0 : l.kind === 'leaf' ? 3.2 * (0.8 + 0.5 * Math.min(1.5, w / 160)) : l.kind === 'bud' ? (l.anim ? 3.5 : 4) : l.kind === 'rose' ? (l.anim ? 2 : 2.6) : l.kind === 'hero' ? 1.6 : 0;
   const nod = flower ? w * k * 0.018 : 0;
+  const cycles = l.kind === 'leaf' || l.kind === 'bud' ? 4 : 2; // leaves and buds flick (3 s), open flowers lean slowly (6 s)
   const st = useAnimatedStyle(() => {
     if (!amp) return {};
-    const s = Math.sin(TAU * ((flower ? 2 : 4) * c.value + phase)); // flowers lean slowly (6 s), leaves flick faster (3 s)
+    const s = Math.sin(TAU * (cycles * c.value + phase));
     return { transform: [{ translateX: nod * s }, { translateY: nod * 0.25 * (1 + s) }, { rotate: `${amp * s}deg` }] };
   });
   return (
-    <Animated.View style={[{ position: 'absolute', left: ox + x * k, top: oy + y * k, width: w * k, height: h * k, transformOrigin: [(l.pivot[0] - x) * k, (l.pivot[1] - y) * k, 0] }, st]}>
-      <Image source={l.src} autoplay={!!l.anim} contentFit="fill" style={{ width: w * k, height: h * k }} />
+    <Animated.View style={[{ position: 'absolute', left, top, width: w * k, height: h * k, transformOrigin: [(l.pivot[0] - x) * k, (l.pivot[1] - y) * k, 0] }, st]}>
+      <Image source={l.src} autoplay={!!l.anim && !still} contentFit="fill" style={{ width: w * k, height: h * k }} />
     </Animated.View>
   );
 }
@@ -180,7 +181,8 @@ function LayeredFrameView({ frame, size, scale }: { frame: LayeredFrame; size: n
         ))}
       </View>
       {frame.layers.map((l, i) => (
-        <SwayLayer key={i} c={c} l={l} k={k} ox={o} oy={o} mid={frame.size / 2} />
+        // where the part sits round the avatar sets its phase, so the gust travels round the frame
+        <SwayLayer key={i} c={c} l={l} k={k} left={o + l.box[0] * k} top={o + l.box[1] * k} phase={Math.atan2(frame.size / 2 - l.pivot[1], l.pivot[0] - frame.size / 2) / TAU} />
       ))}
     </View>
   );

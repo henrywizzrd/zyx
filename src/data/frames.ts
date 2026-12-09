@@ -7,7 +7,7 @@
 // The choice is kept on this phone (other people do not see it yet — that needs a column on the server).
 import { useSyncExternalStore } from 'react';
 import { kvGet, kvSet } from './db';
-import { WHITE_ROSE_LAYERS, type LayeredFrame } from './frameLayers';
+import { WHITE_ROSE_CARD, WHITE_ROSE_LAYERS, type LayeredCard, type LayeredFrame } from './frameLayers';
 
 export type FrameId = 'rose_ribbon' | 'midnight_butterfly' | 'golden_laurel' | 'sakura_breeze' | 'christmas' | 'white_rose';
 export const FREE_FRAMES: FrameId[] = ['rose_ribbon', 'midnight_butterfly', 'golden_laurel', 'sakura_breeze'];
@@ -64,6 +64,9 @@ export type FrameFx = {
 // Frames whose parts sway (09/12): on a large avatar the still picture is replaced by its layers (data/frameLayers.ts),
 // each swinging on its own point, and loose petals drift down inside the avatar. Small avatars keep the still picture.
 export const LAYERED_FRAMES: Partial<Record<FrameId, LayeredFrame>> = { white_rose: WHITE_ROSE_LAYERS };
+// …and the card frame that goes with it: two corner sprays drawn in the same layers (components/CardFrame.tsx)
+export const LAYERED_CARDS: Partial<Record<FrameId, LayeredCard>> = { white_rose: WHITE_ROSE_CARD };
+export const hasCardFrame = (id: FrameId | null | undefined) => !!id && (!!CARD_FRAMES[id] || !!LAYERED_CARDS[id]);
 export const FRAME_FX: Record<FrameId, FrameFx> = {
   white_rose: {}, // all its motion is in its layers
   christmas: {

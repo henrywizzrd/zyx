@@ -3,7 +3,7 @@
 // "Listening now" line, three numbers in a box, and a row of buttons (a wide one and round ones).
 import { AvatarFrame } from '../AvatarFrame';
 import { CardFrameOverlay } from '../CardFrame';
-import { CARD_FRAMES, isPremiumFrame, type FrameId } from '../../data/frames';
+import { hasCardFrame, isPremiumFrame, LAYERED_CARDS, type FrameId } from '../../data/frames';
 import React, { useState } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -43,7 +43,9 @@ export function ProfileHeroCard({
   // a premium avatar frame spills further below the avatar, so the name sits lower; a card frame has ornaments on the
   // bottom corners, so the buttons move in and up a little
   const premium = isPremiumFrame(frame);
-  const cardFrame = !!frame && !!CARD_FRAMES[frame];
+  const cardFrame = hasCardFrame(frame);
+  // a card frame with a spray of flowers on the top-right corner would sit on the change-cover button: it moves to the top-left
+  const coverLeft = !!frame && !!LAYERED_CARDS[frame];
   const [box, setBox] = useState({ w: 0, h: 0 });
   const avatarEl = (
     <View style={[styles.avatar, { backgroundColor: avatarColor }, frame ? { borderWidth: 0 } : pop ? { borderWidth: 2.5, borderColor: ink } : { borderWidth: 3, borderColor: 'rgba(255,255,255,0.9)' }]}>
@@ -70,7 +72,7 @@ export function ProfileHeroCard({
       </View>
       <View style={{ height: 110 }}>
         {onCover && (
-          <Tap kind="button" radius={18} onPress={onCover} hitSlop={8} accessibilityLabel="Cover" style={[styles.coverBtn, onImagePill()]}>
+          <Tap kind="button" radius={18} onPress={onCover} hitSlop={8} accessibilityLabel="Cover" style={[styles.coverBtn, onImagePill(), coverLeft && { right: undefined, left: 12 }]}>
             <Ionicons name="camera-outline" size={17} color={onImageText()} />
           </Tap>
         )}
