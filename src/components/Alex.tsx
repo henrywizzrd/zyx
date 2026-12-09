@@ -12,7 +12,7 @@ import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyl
 import { Canvas, Fill, ImageShader, Shader, Skia, useImage } from '@shopify/react-native-skia';
 import { alexScroll, useAlexReaction, type AlexReaction } from '../data/alexEyes';
 import { TabFadeCtx } from './tabFade';
-import { ALEX_GLOW, alexLayers, effectiveLook, useAlexLook, type AlexLook, type AlexMood } from '../data/alex';
+import { alexGlow, alexLayers, effectiveLook, useAlexLook, type AlexLook, type AlexMood } from '../data/alex';
 
 const FRAME = 1 / 0.5556; // frame size / orb diameter
 const ORB_INSET = 0.19565; // the smoke loop covers the middle 60.87 % of the frame
@@ -32,6 +32,7 @@ uniform float pitch;
 uniform float blink;
 uniform float ra;
 uniform float pop;
+uniform float wake;
 half4 main(float2 xy) {
   float2 mid = float2(W * 0.5);
   float2 p = (xy - mid) / R;
@@ -48,7 +49,7 @@ half4 main(float2 xy) {
   float sb = max(0.3, 1.0 - 0.6 * ra);
   half4 base = mix(a.eval(q / sb + mid), b.eval(q / sb + mid), half(blink));
   half4 re = c.eval(q / max(pop, 0.3) + mid);
-  return (base * half(1.0 - ra) + re * half(ra)) * half(clamp(z0 * 3.2, 0.0, 1.0));
+  return (base * half(1.0 - ra) + re * half(ra)) * half(clamp(z0 * 3.2, 0.0, 1.0) + wake * 0.0);
 }`);
 const YAW = 0.66; // 38°: as far as he turns his eyes sideways
 const PITCH = 0.52; // 30°: up and down
@@ -94,8 +95,12 @@ export function Alex({
   const pop = useSharedValue(1);
   const hop = useSharedValue(0);
   const live = useSharedValue(0); // 1 while his tab is on screen
+  // 09/12 fix (Alex had no eyes in Library after switching tabs): a Skia canvas that comes back from a hidden tab shows
+  // nothing until it is drawn again, and still eyes are never redrawn. `wake` changes on the first frames after his tab
+  // shows, only to make the canvas draw.
+  const wake = useSharedValue(0);
   // the watching itself: plain numbers kept between frames (one object, changed in place)
-  const st = useSharedValue({ on: 0, vx: 0, vy: 0, tx: 0, ty: 0, last: 0, phase: 0, still: 0, hold: 0, next: 7000, glance: 0 });
+  const st = useSharedValue({ wakeLeft: 0, on: 0, vx: 0, vy: 0, tx: 0, ty: 0, last: 0, phase: 0, still: 0, hold: 0, next: 7000, glance: 0 });
   useFrameCallback((f) => {
     'worklet';
     const s = st.value;
@@ -106,6 +111,11 @@ export function Alex({
     if (!s.on) {
       s.on = 1;
       s.last = alexScroll.value; // whatever was scrolled while he was away is not his business
+      s.wakeLeft = 12;
+    }
+    if (s.wakeLeft > 0) {
+      s.wakeLeft -= 1;
+      wake.value = wake.value + 1;
     }
     const dt = Math.min(50, f.timeSincePreviousFrame ?? 16);
     const pos = alexScroll.value;
@@ -221,12 +231,12 @@ export function Alex({
   }, [canFloat, canBlink, dy]); // eslint-disable-line react-hooks/exhaustive-deps
   const floatStyle = useAnimatedStyle(() => ({ transform: [{ translateY: y.value + hop.value }] }));
   const W_ = size * FRAME;
-  const uniforms = useDerivedValue(() => ({ W: W_, R: size / 2, yaw: gx.value * YAW, pitch: gy.value * PITCH, blink: blink.value, ra: ra.value, pop: pop.value }));
+  const uniforms = useDerivedValue(() => ({ W: W_, R: size / 2, yaw: gx.value * YAW, pitch: gy.value * PITCH, blink: blink.value, ra: ra.value, pop: pop.value, wake: wake.value }));
   const openStyle = useAnimatedStyle(() => ({ opacity: 1 - blink.value }));
   const blinkStyle = useAnimatedStyle(() => ({ opacity: blink.value }));
 
   const fill = StyleSheet.absoluteFill;
-  const glow = ALEX_GLOW[look.palette];
+  const glow = alexGlow(look);
   return (
     <View pointerEvents="none" style={[{ width: size, height: size }, style]}>
       <Animated.View style={[{ position: 'absolute', left: (size - W) / 2, top: (size - W) / 2, width: W, height: W }, floatStyle]}>

@@ -114,7 +114,8 @@ export async function findArtist(name: string): Promise<ArtistRef | null> {
   if (hit) return hit.value;
   if (!musicSupported) return null;
   const res = await ytmusic().searchMusic(name, 'artist');
-  const a = res.artists[0];
+  // 09/12: small channels are often missing from the artist-only search but show up in the general one
+  const a = res.artists[0] ?? (await ytmusic().searchMusic(name, 'all').catch(() => null))?.artists[0];
   if (!a) return null;
   const ref = { id: a.id, thumb: a.thumb };
   cacheSet(artistRefKey(name), ref);

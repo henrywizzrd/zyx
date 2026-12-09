@@ -557,9 +557,23 @@ export function RegionPicker({ open, anchor, region, onPick, onClose }: {
 
 // Trending on Home (redesign 07/12): the title with "···" (opens the Trending page, where the country and Week /
 // Month / Year are picked) and the top 10 as tall cover cards
+// Open an artist's page from just their name (a song's artist line): look the artist up, say so when there is no page
+function useOpenArtist() {
+  const { push } = useNav();
+  const sheet = useHomeSheet();
+  const t = useT();
+  return async (full: string) => {
+    const name = full.split(',')[0].trim();
+    const ref = await findArtist(name).catch(() => null);
+    if (!ref) return sheet.toast(t('home.artistNotFound', { name }));
+    push({ type: 'artist', id: ref.id, name, thumb: ref.thumb });
+  };
+}
+
 function Trending() {
   const { theme } = useTheme();
   const t = useT();
+  const openArtist = useOpenArtist();
   const { track, playTrack } = usePlayerPick('track', 'playTrack');
   const songMenu = useSongMenu();
   const { push } = useNav();
@@ -592,6 +606,7 @@ function Trending() {
               count={`#${i + 1}`}
               thumb={s.thumb}
               onPress={() => playTrack(s, data.songs, ctx!)}
+              onTop={() => openArtist(s.artist)}
               onLongPress={() => songMenu(s)}
             />
           ))}
@@ -643,6 +658,7 @@ function TopArtists() {
   const dbv = useDbVersion();
   const { push } = useNav();
   const { startMix } = useOpenContext();
+  const sheet = useHomeSheet();
   const tops = useMemo(() => getTopArtists(30, 8), [dbv]);
   const [refs, setRefs] = useState<Record<string, ArtistRef>>(() => {
     const out: Record<string, ArtistRef> = {};
@@ -676,7 +692,8 @@ function TopArtists() {
   if (!tops.length) return null;
   const withRef = async (full: string, run: (ref: ArtistRef) => void) => {
     const ref = refs[full] ?? (await findArtist(full.split(',')[0]).catch(() => null));
-    if (!ref) return;
+    // 09/12: this used to do nothing at all when the artist has no page (Follow and the card both looked dead)
+    if (!ref) return sheet.toast(t('home.artistNotFound', { name: full.split(',')[0] }));
     if (!refs[full]) setRefs((m) => ({ ...m, [full]: ref }));
     run(ref);
   };

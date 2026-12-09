@@ -13,7 +13,8 @@ export const MEDIA_W = 210;
 const H = 270;
 const R = 26;
 
-export function MediaCard({ title, top, topSub, count, thumb, dot, onPress, onLongPress, testID }: {
+export function MediaCard({ title, top, topSub, count, thumb, dot, onPress, onTop, onLongPress, testID }: {
+  onTop?: () => void; // tapping the pill (the artist) does this instead of the card's own action
   title: string;
   top: string; // pill line 1 (owner / artist)
   topSub?: string; // pill line 2
@@ -35,13 +36,24 @@ export function MediaCard({ title, top, topSub, count, thumb, dot, onPress, onLo
           </View>
         )}
         <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.62)']} locations={[0.45, 1]} style={StyleSheet.absoluteFill} pointerEvents="none" />
-        <View style={[styles.pill, onImagePill()]}>
-          {(dot || thumb) ? <SmartImage url={(dot || thumb)!} size={80} style={styles.dot} /> : <View style={[styles.dot, { backgroundColor: theme.colors.skeleton }]} />}
-          <View style={{ flex: 1, minWidth: 0 }}>
-            <Text numberOfLines={1} style={[styles.pillTitle, { color: ink }]}>{top}</Text>
-            {!!topSub && <Text numberOfLines={1} style={[styles.pillSub, { color: ink }]}>{topSub}</Text>}
-          </View>
-        </View>
+        {(() => {
+          const inner = (
+            <>
+              {(dot || thumb) ? <SmartImage url={(dot || thumb)!} size={80} style={styles.dot} /> : <View style={[styles.dot, { backgroundColor: theme.colors.skeleton }]} />}
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text numberOfLines={1} style={[styles.pillTitle, { color: ink }]}>{top}</Text>
+                {!!topSub && <Text numberOfLines={1} style={[styles.pillSub, { color: ink }]}>{topSub}</Text>}
+              </View>
+            </>
+          );
+          return onTop ? (
+            <Tap kind="button" radius={20} onPress={onTop} hitSlop={6} accessibilityRole="button" accessibilityLabel={top} style={[styles.pill, onImagePill()]}>
+              {inner}
+            </Tap>
+          ) : (
+            <View style={[styles.pill, onImagePill()]}>{inner}</View>
+          );
+        })()}
         <View style={styles.bottom} pointerEvents="none">
           {!!count && <Text numberOfLines={1} style={styles.count}>{count}</Text>}
           <Text numberOfLines={2} style={styles.title}>{title}</Text>

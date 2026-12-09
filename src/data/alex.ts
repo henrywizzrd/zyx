@@ -6,6 +6,9 @@ import { kvGet, kvSet } from './db';
 
 export type AlexPalette = 'violet' | 'noel' | 'ocean' | 'sunset';
 export type AlexAccessory = 'none' | 'hat' | 'phones';
+// 09/12: the solid ball comes in plain colours of its own (it used to be violet only)
+export type AlexSolid = 'violet' | 'blue' | 'teal' | 'green' | 'gold' | 'orange' | 'red' | 'pink' | 'graphite';
+export const ALEX_SOLIDS: AlexSolid[] = ['violet', 'blue', 'teal', 'green', 'gold', 'orange', 'red', 'pink', 'graphite'];
 export type AlexMood = 'open' | 'blink' | 'happy' | 'sleepy' | 'sad' | 'asleep'; // sad: listening little; asleep: after midnight
 export const ALEX_PALETTES: AlexPalette[] = ['violet', 'noel', 'ocean', 'sunset'];
 export const ALEX_ACCESSORIES: AlexAccessory[] = ['none', 'hat', 'phones'];
@@ -18,17 +21,33 @@ export const ALEX_GLOW: Record<AlexPalette, string> = {
   sunset: 'rgb(255,130,70)',
 };
 
+const SOLID_GLOW: Record<AlexSolid, string> = {
+  violet: 'rgb(140,100,255)', blue: 'rgb(88,150,242)', teal: 'rgb(94,237,229)', green: 'rgb(98,230,135)', gold: 'rgb(255,222,103)',
+  orange: 'rgb(254,160,92)', red: 'rgb(242,88,102)', pink: 'rgb(255,118,193)', graphite: 'rgb(138,139,150)',
+};
+// the glow of the look as worn: the solid colour's when the ball is solid, the smoke palette's otherwise
+export const alexGlow = (l: AlexLook) => (l.solid ? SOLID_GLOW[l.solidColor ?? 'violet'] : ALEX_GLOW[l.palette]);
+
 export interface AlexLook {
   palette: AlexPalette;
   solid: boolean;
+  solidColor?: AlexSolid;
   accessory: AlexAccessory;
-  seasonal: boolean; // dress up by season (December: Santa hat + red smoke)
+  seasonal: boolean; // (until 09/12) dress up by season; now always false — the Santa hat is an accessory like any other
   name: string;
 }
 const KEY = 'alex.look';
-const DEFAULT: AlexLook = { palette: 'violet', solid: false, accessory: 'none', seasonal: true, name: 'Alex' };
+const DEFAULT: AlexLook = { palette: 'violet', solid: false, solidColor: 'violet', accessory: 'none', seasonal: false, name: 'Alex' };
 
 let look: AlexLook = { ...DEFAULT, ...(kvGet<Partial<AlexLook>>(KEY) ?? {}) };
+// 09/12: "dress up for the season" is gone (Tyson: the hat is an item, wear it with anything). Whoever still had it on
+// keeps what they were seeing this December — red smoke and the hat — as an ordinary look they can now change freely.
+if (look.seasonal) {
+  look = new Date().getMonth() === 11 ? { ...look, palette: 'noel', solid: false, accessory: 'hat', seasonal: false } : { ...look, seasonal: false };
+  try {
+    kvSet(KEY, look);
+  } catch {}
+}
 const subs = new Set<() => void>();
 export function setAlexLook(patch: Partial<AlexLook>) {
   look = { ...look, ...patch };
@@ -45,8 +64,8 @@ export const getAlexLook = () => look;
 
 // What is actually shown: the seasonal dress overrides the user's pick while the season lasts
 export function effectiveLook(l: AlexLook, now = new Date()): AlexLook {
-  if (l.seasonal && now.getMonth() === 11) return { ...l, palette: 'noel', solid: false, accessory: 'hat' };
-  return l;
+  void now;
+  return l; // nothing overrides the user's pick any more (kept so callers need not change)
 }
 
 // ---------- layers ----------
@@ -59,7 +78,17 @@ const ORB = {
   ocean: { s: require('../../assets/alex/orb_ocean_126.webp'), l: require('../../assets/alex/orb_ocean_510.webp') },
   sunset: { s: require('../../assets/alex/orb_sunset_126.webp'), l: require('../../assets/alex/orb_sunset_510.webp') },
 };
-const SOLID = require('../../assets/alex/orb_violet_solid_510.webp');
+const SOLID: Record<AlexSolid, number> = {
+  violet: require('../../assets/alex/orb_violet_solid_510.webp'),
+  blue: require('../../assets/alex/orb_blue_solid_510.webp'),
+  teal: require('../../assets/alex/orb_teal_solid_510.webp'),
+  green: require('../../assets/alex/orb_green_solid_510.webp'),
+  gold: require('../../assets/alex/orb_gold_solid_510.webp'),
+  orange: require('../../assets/alex/orb_orange_solid_510.webp'),
+  red: require('../../assets/alex/orb_red_solid_510.webp'),
+  pink: require('../../assets/alex/orb_pink_solid_510.webp'),
+  graphite: require('../../assets/alex/orb_graphite_solid_510.webp'),
+};
 const EYES = {
   open: { s: require('../../assets/alex/eyes_open_126.png'), l: require('../../assets/alex/eyes_open_510.png') },
   blink: { s: require('../../assets/alex/eyes_blink_126.png'), l: require('../../assets/alex/eyes_blink_510.png') },
@@ -92,7 +121,7 @@ export function alexLayers(l: AlexLook, size: number) {
   const big = size > 60;
   const k = big ? 'l' : 's';
   return {
-    orb: l.solid ? SOLID : ORB[l.palette][k],
+    orb: l.solid ? SOLID[l.solidColor ?? 'violet'] : ORB[l.palette][k],
     eyes: (m: AlexMood | 'heart' | 'repost' | 'note') => EYES[m][k],
     acc: l.accessory === 'none' ? null : ACC[l.accessory][k],
     shadow: l.accessory === 'none' ? null : ACC[l.accessory][big ? 'shL' : 'shS'],

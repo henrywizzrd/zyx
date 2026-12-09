@@ -2,7 +2,7 @@
 // Colour (smoke / solid, palette, seasonal auto-dress), Accessories (owned + locked by streak) and Moods (preview).
 // Opened by tapping Alex in any tab header.
 import React, { useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, Switch, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
@@ -16,14 +16,16 @@ import { Alex } from '../components/Alex';
 import { useActionSheet } from '../components/ActionSheet';
 import {
   ALEX_ACCESSORIES,
-  ALEX_GLOW,
   ALEX_PALETTES,
+  ALEX_SOLIDS,
+  alexGlow,
   effectiveLook,
   setAlexLook,
   useAlexLook,
   type AlexAccessory,
   type AlexMood,
   type AlexPalette,
+  type AlexSolid,
 } from '../data/alex';
 import { useStreak } from '../data/streak';
 import type { StringKey } from '../i18n';
@@ -51,14 +53,12 @@ export function AlexScreen() {
   const [mood, setMood] = useState<AlexMood>('open');
   const { text, textSecondary } = theme.colors;
   const dark = theme.colors.glassTint === 'dark';
-  const seasonOn = saved.seasonal && new Date().getMonth() === 11;
 
   const line = useMemo(() => {
-    if (seasonOn) return t('alex.say.noel');
     if (shown.accessory === 'phones') return t('alex.say.phones');
     if (shown.accessory === 'hat') return t('alex.say.hat');
     return t((shown.palette === 'noel' ? 'alex.say.noel2' : `alex.say.${shown.palette}`) as StringKey);
-  }, [seasonOn, shown.accessory, shown.palette, t]);
+  }, [shown.accessory, shown.palette, t]);
 
   const circle = (icon: React.ComponentProps<typeof Ionicons>['name'], label: string, onPress: () => void) => (
     <Tap kind="button" radius={21} onPress={onPress} hitSlop={8} accessibilityLabel={label} style={[styles.circle, glassShadow(0.6, !dark)]}>
@@ -66,7 +66,7 @@ export function AlexScreen() {
       <Ionicons name={icon} size={21} color={text} />
     </Tap>
   );
-  const pick = (patch: Parameters<typeof setAlexLook>[0]) => setAlexLook({ ...patch, seasonal: patch.seasonal ?? (seasonOn ? false : saved.seasonal) });
+  const pick = (patch: Parameters<typeof setAlexLook>[0]) => setAlexLook(patch);
   const rename = () =>
     openInput({
       title: t('alex.rename'),
@@ -89,9 +89,8 @@ export function AlexScreen() {
         <View style={{ width: 42 }} />
       </View>
 
-      {/* stage: Alex, a soft floor light in his colour, the line he says */}
+      {/* stage: Alex and the line he says (09/12: the coloured floor light under him is gone — it read as a hard bar) */}
       <View style={styles.stage}>
-        <View style={[styles.floor, { backgroundColor: ALEX_GLOW[shown.palette], shadowColor: ALEX_GLOW[shown.palette] }]} />
         <Alex size={150} mood={tab === 2 ? mood : 'open'} />
       </View>
       <View style={[styles.say, glassShadow(0.4, !dark)]}>
@@ -107,23 +106,32 @@ export function AlexScreen() {
         <View>
           <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.style')}</Text>
           <SegmentSwitch options={[t('alex.smoke'), t('alex.solid')]} index={saved.solid ? 1 : 0} onChange={(i) => pick({ solid: i === 1 })} />
-          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.colors')}</Text>
-          <View style={styles.swatches}>
-            {ALEX_PALETTES.map((p: AlexPalette) => {
-              const on = !saved.solid && shown.palette === p;
-              return (
-                <Tap key={p} kind="button" radius={30} onPress={() => pick({ palette: p, solid: false })} accessibilityLabel={p} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
-                  <Alex size={44} float={false} halo={false} look={{ ...saved, palette: p, solid: false, accessory: 'none' }} />
-                </Tap>
-              );
-            })}
-          </View>
-          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.seasonal')}</Text>
-          <View style={[styles.rowCard, glassShadow(0.4, !dark)]}>
-            <GlassFill radius={18} solid={0.45} slab />
-            <Text style={{ flex: 1, color: text, fontSize: 13.5 }}>{t('alex.seasonalHint')}</Text>
-            <Switch value={saved.seasonal} onValueChange={(v) => setAlexLook({ seasonal: v })} trackColor={{ true: theme.colors.accent }} />
-          </View>
+          {/* 09/12: Smoke shows the smoke colours, Solid its own plain colours. The Santa hat is an accessory (next tab):
+              the "dress up for the season" switch that forced hat + red smoke is gone */}
+          <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t(saved.solid ? 'alex.solidColors' : 'alex.colors')}</Text>
+          {saved.solid ? (
+            <View style={styles.swatches}>
+              {ALEX_SOLIDS.map((c: AlexSolid) => {
+                const on = (saved.solidColor ?? 'violet') === c;
+                return (
+                  <Tap key={c} kind="button" radius={30} onPress={() => pick({ solidColor: c, solid: true })} accessibilityLabel={c} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
+                    <Alex size={44} float={false} halo={false} look={{ ...saved, solid: true, solidColor: c, accessory: 'none' }} />
+                  </Tap>
+                );
+              })}
+            </View>
+          ) : (
+            <View style={styles.swatches}>
+              {ALEX_PALETTES.map((p: AlexPalette) => {
+                const on = shown.palette === p;
+                return (
+                  <Tap key={p} kind="button" radius={30} onPress={() => pick({ palette: p, solid: false })} accessibilityLabel={p} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
+                    <Alex size={44} float={false} halo={false} look={{ ...saved, palette: p, solid: false, accessory: 'none' }} />
+                  </Tap>
+                );
+              })}
+            </View>
+          )}
         </View>
       )}
 
@@ -134,7 +142,7 @@ export function AlexScreen() {
             {ALEX_ACCESSORIES.map((a: AlexAccessory) => {
               const on = shown.accessory === a;
               return (
-                <Tap key={a} kind="card" radius={20} onPress={() => pick({ accessory: a })} accessibilityState={{ selected: on }} style={[styles.tile, on && { borderColor: ALEX_GLOW[shown.palette], borderWidth: 1.5 }]}>
+                <Tap key={a} kind="card" radius={20} onPress={() => pick({ accessory: a })} accessibilityState={{ selected: on }} style={[styles.tile, on && { borderColor: alexGlow(shown), borderWidth: 1.5 }]}>
                   <GlassFill radius={20} solid={0.4} slab />
                   <Alex size={46} float={false} halo={false} look={{ ...shown, accessory: a }} />
                   <Text style={{ color: text, fontSize: 12, fontWeight: '600', marginTop: 10 }}>{t(`alex.acc.${a}` as StringKey)}</Text>
@@ -159,7 +167,7 @@ export function AlexScreen() {
       {tab === 2 && (
         <View style={[styles.grid, { marginTop: 14 }]}>
           {MOODS.map((m) => (
-            <Tap key={m} kind="card" radius={20} onPress={() => setMood(m)} style={[styles.tile, mood === m && { borderColor: ALEX_GLOW[shown.palette], borderWidth: 1.5 }]}>
+            <Tap key={m} kind="card" radius={20} onPress={() => setMood(m)} style={[styles.tile, mood === m && { borderColor: alexGlow(shown), borderWidth: 1.5 }]}>
               <GlassFill radius={20} solid={0.4} slab />
               <Alex size={46} float={false} halo={false} mood={m} />
               <Text style={{ color: text, fontSize: 12, fontWeight: '600', marginTop: 10 }}>{t(`alex.mood.${m}` as StringKey)}</Text>
