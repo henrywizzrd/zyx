@@ -7,7 +7,7 @@
 // and shows the two numbers in a box inside the card.
 import { AvatarFrame } from '../AvatarFrame';
 import { CardFrameOverlay } from '../CardFrame';
-import { hasCardFrame, isPremiumFrame, LAYERED_CARDS, type FrameId } from '../../data/frames';
+import { CARD_FRAMES, hasCardFrame, isPremiumFrame, LAYERED_CARDS, type FrameId } from '../../data/frames';
 import React, { useState } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 import RNMaskedView from '@react-native-masked-view/masked-view';
@@ -27,7 +27,7 @@ const NR = 22; // its corners
 const RO = 32; // the card's own corners
 // The card's outline with the notch really cut out (the page shows through it). Clockwise from the top-left; the
 // notch's inner corner is the only one that turns the other way.
-function notchPath(w: number, h: number, cut: number) {
+function notchPath(w: number, h: number, cut: number, CUT_W: number, NR: number) {
   return [
     `M0 ${RO} A${RO} ${RO} 0 0 1 ${RO} 0`,
     `H${w - RO} A${RO} ${RO} 0 0 1 ${w} ${RO}`,
@@ -72,7 +72,13 @@ export function ProfileHeroCard({
   const [box, setBox] = useState({ w: 0, h: 0 });
   const notch = !pop;
   // a card frame lays ornaments along the bottom edge (a garland, a spray): the notch is taller and the pill sits above them
-  const cut = cardFrame ? 78 : 60;
+  // …unless the frame's own art steps round the notch (Christmas): then the notch is cut to the frame's measure, scaled to
+  // this card's width like the frame itself, so rail and notch meet on any phone
+  const art = frame ? CARD_FRAMES[frame] : undefined;
+  const ak = art?.notch && box.w > 0 ? box.w / art.cardW : 0;
+  const cutW = ak ? art!.notch!.w * ak : CUT_W;
+  const nr = ak ? art!.notch!.r * ak : NR;
+  const cut = ak ? art!.notch!.h * ak : cardFrame ? 78 : 60;
   const hasBtns = !!main || rounds.length > 0;
   const shown = box.w > 0 && box.h > 0;
   const avatarEl = (
@@ -105,7 +111,7 @@ export function ProfileHeroCard({
         if (!notch) return face;
         if (!shown) return null; // one frame, until the card knows its size
         return (
-          <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h, cut)} fill="#000" /></Svg>}>
+          <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h, cut, cutW, nr)} fill="#000" /></Svg>}>
             {face}
           </MaskView>
         );
@@ -117,7 +123,7 @@ export function ProfileHeroCard({
           </Tap>
         )}
       </View>
-      <View style={[styles.body, notch ? { paddingBottom: cut + (hasBtns ? 14 : 8) } : cardFrame && { paddingBottom: 40 }]}>
+      <View style={[styles.body, notch ? { paddingBottom: cut + (hasBtns ? 14 : 8) + (ak ? 26 : 0) } : cardFrame && { paddingBottom: 40 }]}>
         {onAvatar ? (
           <Tap kind="button" radius={48} onPress={onAvatar} accessibilityLabel={name}>
             {avatarEl}
@@ -180,7 +186,7 @@ export function ProfileHeroCard({
       </View>
       {/* in the notch, on the page itself: followers and following on a glass pill */}
       {notch && shown && (
-        <View style={[styles.notchPill, { height: 52, bottom: cut - 60 }, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+        <View style={[styles.notchPill, ak ? { height: Math.min(52, cut - 8), bottom: 0, width: cutW - 8 } : { height: 52, bottom: cut - 60 }, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
           <GlassFill radius={26} solid={0.4} slab />
           {stats.map((s) => (
             <View key={s.label} style={{ flex: 1, alignItems: 'center' }}>

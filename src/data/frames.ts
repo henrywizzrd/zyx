@@ -41,13 +41,16 @@ export const FX_SPRITES = {
 // cycles = swings per turn of the clock that drives it, phase = where in the swing it starts (0..1).
 export type Swing = { src: number; box: [number, number, number, number]; pivot: [number, number]; amp: number; cycles: number; phase: number };
 // swings sit in the top band. lights: the garland's bulbs in the bottom band (pixels from that band's left and top), which glow in turn.
-export type CardFrame = { top: number; mid: number; bottom: number; w: number; h: number; cardW: number; padY: number; topH: number; bottomH: number; snow?: boolean; sleigh?: boolean; swings?: Swing[]; lights?: [number, number][] };
+export type CardFrame = { top: number; mid: number; bottom: number; w: number; h: number; cardW: number; padY: number; topH: number; bottomH: number; snow?: boolean; sleigh?: boolean; swings?: Swing[]; lights?: [number, number][]; notch?: { w: number; h: number; r: number } };
+// notch (09/12): the frame's rail steps round the notch cut from the profile card's bottom-right corner — its width, height
+// and corner radius in pixels of the render. The card cuts its notch to these (scaled to its width), so the two always meet.
 export const CARD_FRAMES: Partial<Record<FrameId, CardFrame>> = {
   christmas: {
     top: require('../../assets/frames/christmas_card_top.webp'),
     mid: require('../../assets/frames/christmas_card_mid.webp'),
     bottom: require('../../assets/frames/christmas_card_bottom.webp'),
-    w: 759, h: 962, cardW: 759 * (4.98 / 5.68), padY: 962 * (0.6 / 7.2), topH: 347, bottomH: 307,
+    w: 759, h: 962, cardW: 759 * (4.98 / 5.68), padY: 962 * (0.6 / 7.2), topH: 347, bottomH: 367,
+    notch: { w: 363.8, h: 111.3, r: 40.8 },
     snow: true,
     sleigh: true,
     // the stocking swings slowly on its loop, the two bells under the bow ring against each other
@@ -56,7 +59,7 @@ export const CARD_FRAMES: Partial<Record<FrameId, CardFrame>> = {
       { src: require('../../assets/frames/christmas_card_bell0.webp'), box: [45, 124, 48, 56], pivot: [79.8, 125.6], amp: 7, cycles: 6, phase: 0.1 },
       { src: require('../../assets/frames/christmas_card_bell1.webp'), box: [91, 124, 49, 56], pivot: [104.6, 125.6], amp: 7, cycles: 6, phase: 0.45 },
     ],
-    lights: [[113.6, 205.5], [152.3, 245.5], [191.1, 205.5], [229.8, 245.5], [268.6, 205.5], [307.3, 245.5], [346.1, 205.5], [384.8, 245.5], [423.6, 205.5], [462.3, 245.5], [501.1, 205.5], [539.9, 245.5], [578.6, 205.5], [617.4, 245.5]],
+    lights: [[113.6, 265.5], [152.3, 305.5], [191.1, 265.5], [229.8, 305.5], [268.6, 265.5], [377.9, 159.5], [416.6, 148.8], [455.4, 159.5], [494.1, 148.8], [532.9, 159.5], [571.6, 148.8], [610.4, 159.5], [649.1, 148.8]],
   },
 };
 // The same for avatar frames, in pixels of the 640 px render. Only on avatars over 56 pt, where the large picture is used:
