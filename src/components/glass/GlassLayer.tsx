@@ -15,6 +15,8 @@ export const LAYER_SLOTS = 48; // a glass that finds the layer full draws itself
 
 export type LayerSlot = {
   child: SkShader;
+  soft: SkShader; // the softened background the bent band reads near the rim
+  pillow: number; // 1 = the cushion edge (ColorOS 17)
   r: number;
   strength: number;
   bezel: number | 'dome';
@@ -142,7 +144,7 @@ export function GlassLayer({
         const B = Math.max(1, sl.bezel === 'dome' ? half : Math.min(sl.bezel, half));
         const r = Math.min(sl.r, half);
         const paint = Skia.Paint();
-        paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, sl.strength, sl.chroma, sl.mag, sl.scale, LENS_PEAK], [sl.child]));
+        paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, sl.strength, sl.chroma, sl.mag, sl.scale, LENS_PEAK, sl.pillow], [sl.child, sl.soft]));
         cv.save();
         cv.translate(x - ox, y - oy);
         cv.drawRRect(Skia.RRectXY(Skia.XYWHRect(0, 0, w, h), r, r), paint);

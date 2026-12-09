@@ -110,6 +110,13 @@ export function solidShadow(lift = 1, light = false) {
 
 // Góc bo liền mạch kiểu icon iPhone (squircle) cho mọi tấm kính
 export const SQUIRCLE = { borderCurve: 'continuous' as const };
+// The self-drawn glass itself has plain circular corners (09/12, "the glass edge is jagged / not one continuous line"):
+// its edge light is an inset box-shadow and its refraction is a Skia shape, and React Native draws both with circular
+// corners whatever borderCurve says (RCTBoxShadow builds its paths with RCTPathCreateWithRoundedRect) — while the view
+// that clipped them had iOS's "continuous" corners. The two curves differ by a fraction of a point round every corner,
+// so the hair-thin rim was shaved thinner and thicker along the bend and the bent picture showed past the tint.
+// With one curve for clip, rim, refraction and shadow, the rim is one even line.
+const EDGE = { borderCurve: 'circular' as const };
 
 // dark: luôn là kính tối (bảng mở từ trong player, chữ trắng) bất kể theme
 // noRim: tắt ánh sáng ở viền (vệt sáng mép trên, bóng tối mép dưới, viền bắt sáng) — tuỳ chọn của dock.
@@ -229,7 +236,7 @@ export function GlassFill({
     const col = theme.glass.neon || theme.colors.accent;
     return (
       <>
-        <View pointerEvents="none" style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, overflow: 'hidden' }]}>
+        <View pointerEvents="none" style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, overflow: 'hidden' }]}>
           {real && <BlurView intensity={Math.round(10 + 30 * g.level)} tint="dark" style={StyleSheet.absoluteFill} />}
           <View style={[StyleSheet.absoluteFill, { backgroundColor: `rgba(8,8,20,${(0.22 + 0.4 * g.level + solid * 0.1 + (Platform.OS === 'android' ? 0.15 : 0)).toFixed(2)})` }]} />
         </View>
@@ -237,7 +244,7 @@ export function GlassFill({
           pointerEvents="none"
           style={[
             StyleSheet.absoluteFill,
-            SQUIRCLE,
+            EDGE,
             { borderRadius: radius, borderWidth: 1.2, borderColor: col, boxShadow: `0px 0px 12px ${col}99, inset 0px 0px 9px ${col}40` },
           ]}
         />
@@ -277,22 +284,26 @@ export function GlassFill({
   const frost = look.frost + 6 * g.level;
   const canLens = real && lens && !noLens && theme.glass.lens !== false && !!backdrop.image;
   const img = canLens && LensMod?.lensAvailable() ? backdrop.blurred(frost) : null;
+  // what the bent edge band reads near the rim: the same background a few points softer (Lens.tsx)
+  const softImg = img ? backdrop.blurred(frost + (look.pillow ? 6 : 5)) ?? img : null;
   const ios = Platform.OS === 'ios';
   return (
-    <View pointerEvents="none" style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, overflow: 'hidden' }]}>
-      {img && Lens ? (
-        <Lens image={img} scale={backdrop.scale} radius={radius} look={look} floating={dock || chrome} />
+    <View pointerEvents="none" style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, overflow: 'hidden' }]}>
+      {img && softImg && Lens ? (
+        <Lens image={img} soft={softImg} scale={backdrop.scale} radius={radius} look={look} floating={dock || chrome} />
       ) : (
         // 07/12: refraction switched off on Android (weak-phone mode) = clear glass with no live blur either (Android's
         // blur re-renders every frame); iOS keeps its blur, which the system draws cheaply
         real && !(theme.glass.lens === false && !ios) && <BlurView intensity={Math.round(Math.min(100, (ios ? 10 : 6) + frost * 7))} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
       )}
       <View style={[StyleSheet.absoluteFill, { backgroundColor: real ? (dark ? look.tintDark : look.tintLight) : theme.colors.surface }]} />
+      {/* ColorOS 17: the sheet is a touch lighter towards the bottom */}
+      {look.pillow && <LinearGradient colors={['rgba(255,255,255,0)', dark ? 'rgba(255,255,255,0.05)' : 'rgba(255,255,255,0.14)']} style={StyleSheet.absoluteFill} />}
       {/* solid: things that must stay readable over anything (dock, mini player, popups) get a little more of the theme colour */}
       {solid > 0 && <View style={[StyleSheet.absoluteFill, { backgroundColor: `rgba(${glassRgb},${(solid * (img ? 0.16 : 0.3) + (Platform.OS === 'android' && !img ? 0.15 : 0)).toFixed(2)})` }]} />}
-      {!!rimShadow(look.rim, dark) && <View style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, boxShadow: rimShadow(look.rim, dark) }]} />}
+      {!!rimShadow(look.rim, dark) && <View style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, boxShadow: rimShadow(look.rim, dark) }]} />}
       {/* Increase Contrast: a little more of the theme colour under the text and a clear edge */}
-      {a11y.moreContrast && <View style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, backgroundColor: `rgba(${glassRgb},0.35)`, borderWidth: 1, borderColor: dark ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.4)' }]} />}
+      {a11y.moreContrast && <View style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, backgroundColor: `rgba(${glassRgb},0.35)`, borderWidth: 1, borderColor: dark ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.4)' }]} />}
     </View>
   );
 }

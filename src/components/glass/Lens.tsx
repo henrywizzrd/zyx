@@ -12,6 +12,7 @@ import { useGlassScroll } from './scrollContext';
 // band shows the background pulled in from outside. Optional colour split (blue bends more) and a slight centre zoom.
 const SKSL = `
 uniform shader image;
+uniform shader soft;
 uniform float2 size;
 uniform float radius;
 uniform float2 origin;
@@ -21,6 +22,7 @@ uniform float chroma;
 uniform float mag;
 uniform float K;
 uniform float peak;
+uniform float pillow;
 
 float sdr(float2 p, float2 b, float r) {
   float2 q = abs(p) - b + float2(r);
@@ -62,16 +64,21 @@ half4 main(float2 xy) {
   float gl = length(g);
   float2 n = gl > 0.0001 ? g / gl : float2(0.0);
   float s = clamp(-d / bezel, 0.0001, 1.0);
-  float v = s >= 1.0 ? 0.0 : prof(s);
+  float v = s >= 1.0 ? 0.0 : (pillow > 0.5 ? pow(1.0 - s, 2.2) : prof(s));
+  // 09/12 fix ("the glass edge looks jagged, like 480p"): right at the rim the bend squeezes a wide strip of background
+  // into a few pixels — neighbouring pixels read places far apart, and a detailed background (a photo) turned into
+  // comb-like streaks and stair-steps along every glass edge. Where the squeeze is strong the band now reads a softened copy of the
+  // background, blended in towards the rim: the rim is smooth, the middle of the glass is as sharp as before.
+  float w = pillow > 0.5 ? pow(1.0 - s, 0.8) : smoothstep(1.0, 0.3, s);
   float2 off = -n * v * strength;
   if (mag > 1.0) { off += -(p / max(c.x, c.y)) * (1.0 - 1.0 / mag) * 0.6 * strength; }
   if (chroma > 0.0) {
     half r = image.eval((at + off * (1.0 - 0.15 * chroma)) * K).r;
     half4 m = image.eval((at + off) * K);
     half b = image.eval((at + off * (1.0 + 0.21 * chroma)) * K).b;
-    return half4(r, m.g, b, 1.0);
+    return mix(half4(r, m.g, b, 1.0), soft.eval((at + off) * K), half(w));
   }
-  return image.eval((at + off) * K);
+  return mix(image.eval((at + off) * K), soft.eval((at + off) * K), half(w));
 }`;
 
 let effect: ReturnType<typeof Skia.RuntimeEffect.Make> | undefined;
@@ -90,7 +97,8 @@ export const lensAvailable = () => !!getEffect();
 
 // floating: glass that floats over other content (dock, mini player, top buttons) draws its own canvas; any other glass
 // inside a tab or page hands its place to that page's GlassLayer, which draws all of them in one canvas
-export function Lens({ image, scale, radius, look, floating = false }: { image: SkImage; scale: number; radius: number; look: LensLook; floating?: boolean }) {
+// soft: the same background, blurred a few points more — what the bent band reads near the rim (see the shader)
+export function Lens({ image, soft, scale, radius, look, floating = false }: { image: SkImage; soft: SkImage; scale: number; radius: number; look: LensLook; floating?: boolean }) {
   const fx = getEffect();
   const layerCtx = useGlassLayer();
   const slotRef = useRef<number | null>(null);
@@ -173,11 +181,13 @@ export function Lens({ image, scale, radius, look, floating = false }: { image: 
     } else if (idle.value <= 20) idle.value += 1;
   });
   const child = useMemo(() => image.makeShaderOptions(TileMode.Clamp, TileMode.Clamp, FilterMode.Linear, MipmapMode.None), [image]);
+  const softChild = useMemo(() => soft.makeShaderOptions(TileMode.Clamp, TileMode.Clamp, FilterMode.Linear, MipmapMode.None), [soft]);
   const { strength, bezel, chroma, mag } = look;
+  const pillow = look.pillow ? 1 : 0;
   // layer mode: tell the layer how to draw this glass, and hand it every new place
   useEffect(() => {
-    layer?.setSlot(slot, { child, r: radius, strength, bezel, chroma, mag, scale });
-  }, [layer, slot, child, radius, strength, bezel, chroma, mag, scale]);
+    layer?.setSlot(slot, { child, soft: softChild, pillow, r: radius, strength, bezel, chroma, mag, scale });
+  }, [layer, slot, child, softChild, pillow, radius, strength, bezel, chroma, mag, scale]);
   useEffect(() => () => layer?.give(slot), [layer, slot]);
   const lpos = layer?.pos;
   const ldirty = layer?.dirty;
@@ -205,7 +215,7 @@ export function Lens({ image, scale, radius, look, floating = false }: { image: 
       const B = Math.max(1, bezel === 'dome' ? half : Math.min(bezel, half));
       const r = Math.min(radius, half);
       const paint = Skia.Paint();
-      paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, strength, chroma, mag, scale, PEAK], [child]));
+      paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, strength, chroma, mag, scale, PEAK, pillow], [child, softChild]));
       cv.drawRect(Skia.XYWHRect(0, 0, w, h), paint);
     }
     return rec.finishRecordingAsPicture();
