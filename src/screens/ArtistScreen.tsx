@@ -345,7 +345,7 @@ const styles = StyleSheet.create({
   mineThumb: { width: 52, height: 52, borderRadius: 14 },
   minePlay: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   section: { fontSize: 20, fontWeight: '800', marginTop: 22, marginBottom: 10 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 5 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 4 },
   thumb: { width: 48, height: 48, borderRadius: 10 },
   bar: { position: 'absolute', left: 0, right: 0, top: 0, zIndex: 2 },
   barName: { position: 'absolute', left: 70, right: 70, textAlign: 'center', fontSize: 17, fontWeight: '700' },

@@ -292,7 +292,7 @@ const styles = StyleSheet.create({
   avWrap: { width: 44, height: 44 },
   av: { width: 44, height: 44, borderRadius: 22, overflow: 'hidden' },
   badge: { position: 'absolute', right: -3, bottom: -3, width: 20, height: 20, borderRadius: 10, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
-  unread: { position: 'absolute', left: -2, top: -2, width: 13, height: 13, borderRadius: 7, borderWidth: 2, borderColor: '#000000' },
+  unread: { position: 'absolute', left: -2, top: -2, width: 13, height: 13, borderRadius: 8, borderWidth: 2, borderColor: '#000000' },
   pill: { height: 30, paddingHorizontal: 12, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
   empty: { alignItems: 'center', marginTop: 90 },
   bell: { width: 84, height: 84, borderRadius: 42, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },

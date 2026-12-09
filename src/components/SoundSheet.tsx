@@ -47,10 +47,10 @@ function SoundSheetBody({ close, colors }: { close: () => void; dark: boolean; c
   const segment = (on: boolean, label: string, run: () => void) => (
     <Tap
       kind="button"
-      radius={10}
+      radius={12}
       haptic="select"
       onPress={run}
-      style={{ flex: 1, height: 36, borderRadius: 10, alignItems: 'center', justifyContent: 'center', backgroundColor: on ? colors.accent : 'transparent' }}
+      style={{ flex: 1, height: 36, borderRadius: 12, alignItems: 'center', justifyContent: 'center', backgroundColor: on ? colors.accent : 'transparent' }}
     >
       <Text style={{ color: on ? colors.onAccent : colors.text, fontSize: 14, fontWeight: '700' }}>{label}</Text>
     </Tap>

@@ -140,7 +140,7 @@ function PlayerItem({
           borderColor: active ? theme.colors.accent : 'transparent',
         }}
       >
-        <Cover track={track} style={{ flex: 1, borderRadius: 9 }}>
+        <Cover track={track} style={{ flex: 1, borderRadius: 8 }}>
           <Ionicons name="musical-notes" size={16} color="#FFFFFF" />
         </Cover>
       </Animated.View>

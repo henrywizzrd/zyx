@@ -288,11 +288,11 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
 const styles = StyleSheet.create({
   wrap: { position: 'absolute', zIndex: 19 },
   shadow: { position: 'absolute', left: 0, right: 0, bottom: 0, borderRadius: R, boxShadow: '0px 8px 22px rgba(0,0,0,0.28)' },
-  body: { paddingTop: 11, paddingBottom: 10, paddingLeft: 14, paddingRight: 12, minWidth: 150 },
+  body: { paddingTop: 12, paddingBottom: 10, paddingLeft: 14, paddingRight: 12, minWidth: 150 },
   bodySmall: { paddingTop: 10, paddingBottom: 10, paddingRight: 16, minWidth: 0 },
   line: { fontSize: 15, lineHeight: 20, fontWeight: '500' },
   streak: { height: 22, paddingHorizontal: 8, borderRadius: 11, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center', marginTop: -1 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 9, marginLeft: -6, padding: 6, paddingRight: 8, borderRadius: 14 },
-  cover: { width: 34, height: 34, borderRadius: 9 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 8, marginLeft: -6, padding: 6, paddingRight: 8, borderRadius: 14 },
+  cover: { width: 34, height: 34, borderRadius: 8 },
   play: { width: 32, height: 32, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
 });

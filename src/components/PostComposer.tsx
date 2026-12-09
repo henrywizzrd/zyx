@@ -243,7 +243,7 @@ function AttachPicker({ onPick }: { onPick: (a: Attachment) => void }) {
     return (
       <Tap
         kind="button"
-        radius={9}
+        radius={8}
         onPress={() => {
           setTab(id);
           setQ('');
@@ -301,13 +301,13 @@ function AttachPicker({ onPick }: { onPick: (a: Attachment) => void }) {
 
 const styles = StyleSheet.create({
   top: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 16, paddingBottom: 12, borderBottomWidth: StyleSheet.hairlineWidth },
-  postBtn: { paddingHorizontal: 16, paddingVertical: 7, borderRadius: 16 },
+  postBtn: { paddingHorizontal: 16, paddingVertical: 8, borderRadius: 16 },
   avatar: { width: 38, height: 38, borderRadius: 19, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   attachBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16, marginTop: 12 },
   bottom: { flexDirection: 'row', justifyContent: 'space-between', paddingHorizontal: 16, paddingTop: 10, borderTopWidth: StyleSheet.hairlineWidth },
   tabs: { flexDirection: 'row', borderRadius: 12, padding: 4, marginHorizontal: 16, marginTop: 14, gap: 4 },
-  tab: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 9, borderRadius: 9 },
-  search: { flexDirection: 'row', alignItems: 'center', borderRadius: 10, paddingHorizontal: 12, margin: 16, marginTop: 10, marginBottom: 4 },
+  tab: { flex: 1, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, paddingVertical: 8, borderRadius: 8 },
+  search: { flexDirection: 'row', alignItems: 'center', borderRadius: 12, paddingHorizontal: 12, margin: 16, marginTop: 10, marginBottom: 4 },
   section: { fontSize: 15, fontWeight: '800', marginTop: 18, marginBottom: 4 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 8 },
 });

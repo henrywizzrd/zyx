@@ -143,7 +143,7 @@ export function LogCalendar({ days, label, onOpen, onSend }: Props) {
         </View>
         <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 14, marginTop: 8 }}>
           {[[CRASH, t('log.legendCrash')], [ERROR, t('log.legendErrors')], [textSecondary, t('log.legendNormal')]].map(([c, l]) => (
-            <View key={l} style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }}>
+            <View key={l} style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
               <View style={[styles.dot, { backgroundColor: c }]} />
               <Text style={{ color: textSecondary, fontSize: 11 }}>{l}</Text>
             </View>
@@ -186,8 +186,8 @@ const styles = StyleSheet.create({
   toggle: { flexDirection: 'row', height: 38, width: 90, borderRadius: 19, borderWidth: StyleSheet.hairlineWidth, padding: 2, alignItems: 'center' },
   knob: { position: 'absolute', left: 2, top: 2, width: 42, height: 32, borderRadius: 16 },
   seg: { width: 44, height: 34, alignItems: 'center', justifyContent: 'center' },
-  card: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 14, borderRadius: 18, borderWidth: StyleSheet.hairlineWidth },
-  banner: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 18, borderWidth: 1, backgroundColor: 'rgba(229,72,77,0.12)' },
+  card: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 14, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth },
+  banner: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 20, borderWidth: 1, backgroundColor: 'rgba(229,72,77,0.12)' },
   sendBtn: { width: 44, height: 44, borderWidth: StyleSheet.hairlineWidth, alignItems: 'center', justifyContent: 'center' },
   badge: { fontSize: 11, fontWeight: '700', paddingHorizontal: 8, paddingVertical: 3, borderRadius: 99, borderWidth: StyleSheet.hairlineWidth, overflow: 'hidden' },
   calBox: { padding: 14, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth },

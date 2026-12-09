@@ -80,7 +80,7 @@ export function StreakAvatar({ size = 44, badge = true }: { size?: number; badge
 }
 
 const styles = StyleSheet.create({
-  badge: { position: 'absolute', bottom: -6, alignSelf: 'center', paddingHorizontal: 5, height: 18, borderRadius: 9, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
+  badge: { position: 'absolute', bottom: -6, alignSelf: 'center', paddingHorizontal: 4, height: 18, borderRadius: 9, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   badgeText: { fontSize: 10.5, fontWeight: '800' },
   dot: { position: 'absolute', top: -1, right: -1, width: 12, height: 12, borderRadius: 6, borderWidth: 2, backgroundColor: '#E5484D' },
 });

@@ -458,7 +458,7 @@ function KindSwitch() {
         key={kind}
         onPress={() => setStyle(kind)}
         style={[
-          { flex: 1, alignItems: 'center', paddingVertical: 11, borderRadius: 12, borderCurve: 'continuous' },
+          { flex: 1, alignItems: 'center', paddingVertical: 12, borderRadius: 12, borderCurve: 'continuous' },
           on && { backgroundColor: accent },
           on && pop && { borderWidth: 2, borderColor: border },
         ]}
@@ -469,7 +469,7 @@ function KindSwitch() {
   };
   return (
     <>
-      <View style={[{ flexDirection: 'row', gap: 5, padding: 5, marginTop: 18, borderRadius: 16, borderCurve: 'continuous' }, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
+      <View style={[{ flexDirection: 'row', gap: 4, padding: 4, marginTop: 18, borderRadius: 16, borderCurve: 'continuous' }, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
         <GlassFill radius={16} solid={0.5} slab />
         {item('glass', t('studio.kind.default'))}
         {item('pop', t('studio.kind.pop'))}

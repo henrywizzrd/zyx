@@ -40,7 +40,8 @@ import { PopButton, PopCard, PopInput } from '../components/PopKit';
 import { CreateRoomPopup } from '../components/CreateRoomPopup';
 import { currentAccount } from '../data/auth';
 import { ProfileHeroCard } from '../components/kit/ProfileHeroCard';
-import { openMyQr } from '../components/QrSheet';
+import { openMyQr, scanQr } from '../components/QrSheet';
+import { CenterMenu } from '../components/CenterMenu';
 import { getMyFollowingCount, useShowListening } from '../data/presence';
 import { getMyFollowers } from '../data/community';
 import { userLink } from '../data/shareLink';
@@ -120,6 +121,7 @@ export function LibraryScreen() {
   // Cuối dải ảnh bìa: nền màu thì hoà vào màu nền, nền ảnh/video thì mờ hẳn để lộ nền chung
   const [cropImg, setCropImg] = useState<PickedImage | null>(null); // ảnh bìa đang chờ cắt
   const [editOpen, setEditOpen] = useState(false); // popup sửa tên / hashtag
+  const [meOpen, setMeOpen] = useState(false); // the avatar's centre menu
   const cropping = useRef(false);
   // Đóng màn cắt ảnh bìa: mở lại tự xoay
   useEffect(() => {
@@ -379,7 +381,7 @@ export function LibraryScreen() {
         it.id === NEW_ID ? (
           <Tap kind="row" radius={12} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
             <View style={styles.listRow}>
-              <View style={[{ width: 56, height: 56, borderRadius: 10 }, dashed]}>
+              <View style={[{ width: 56, height: 56, borderRadius: 12 }, dashed]}>
                 <Ionicons name="add" size={24} color={text} />
               </View>
               <View style={{ flex: 1 }}>
@@ -628,6 +630,16 @@ export function LibraryScreen() {
           }}
         />
       )}
+      <CenterMenu
+        visible={meOpen}
+        title={profile.tag ? `${profile.name} #${profile.tag}` : profile.name}
+        onClose={() => setMeOpen(false)}
+        items={[
+          { icon: 'create-outline', label: t('profile.editProfile'), run: () => push({ type: 'editProfile' }) },
+          { icon: 'share-outline', label: t('profile.share'), run: () => void setTimeout(shareMine, Platform.OS === 'ios' ? 350 : 0) },
+          { icon: 'qr-code-outline', label: t('profile.scanQr'), run: () => void setTimeout(() => { if (!scanQr()) openMyQr(); }, 250) },
+        ]}
+      />
       <ProfileEditSheet
         visible={editOpen}
         name={profile.name}
@@ -809,13 +821,9 @@ export function LibraryScreen() {
               // 09/12: Edit profile left the card — tapping the avatar offers it (and the photo); it is in Settings too.
               // My QR and Share are in Home's side panel (AccountDrawer)
               rounds={[]}
-              onAvatar={() =>
-                sheet(t, profile.name, undefined, [
-                  { label: t('profile.editProfile'), run: () => setTimeout(() => setEditOpen(true), Platform.OS === 'ios' ? 350 : 0) },
-                  { label: t('profile.avatar'), run: () => setTimeout(() => editImage('avatar'), Platform.OS === 'ios' ? 350 : 0) },
-                ])
-              }
-              onCover={() => editImage('cover')}
+              // 09/12: the avatar opens a small menu in the middle of the screen (Edit profile / Share / Scan QR); the
+              // camera button on the cover is gone — pictures change on the Edit profile page
+              onAvatar={() => setMeOpen(true)}
               frame={avatarFrame}
             />
           </View>
@@ -875,7 +883,7 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.45)', alignItems: 'center', justifyContent: 'center',
   },
   landCard: { borderRadius: 22, overflow: 'hidden', padding: 16, paddingTop: 22 },
-  menuRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14, paddingVertical: 13, borderRadius: 14 },
+  menuRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14, paddingVertical: 12, borderRadius: 14 },
   followersRow: { flexDirection: 'row', alignItems: 'center', marginTop: 12 },
   plusBtn: { width: 30, height: 30, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
   follower: { width: 28, height: 28, borderRadius: 14, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },

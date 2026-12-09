@@ -395,5 +395,5 @@ const styles = StyleSheet.create({
   supportTrack: { height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.3)', overflow: 'hidden', marginTop: 14 },
   title: { fontSize: 30, fontWeight: '700' },
   avatar: { width: 52, height: 52, borderRadius: 26 },
-  signOut: { marginTop: 26, paddingVertical: 15, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center' },
+  signOut: { marginTop: 26, paddingVertical: 16, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center' },
 });

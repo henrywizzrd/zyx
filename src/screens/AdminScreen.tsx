@@ -147,7 +147,7 @@ export function AdminScreen() {
 
       <View style={[styles.search, { backgroundColor: surface }, popEdge()]}>
         <Ionicons name="search" size={16} color={textSecondary} />
-        <TextInput value={q} onChangeText={setQ} placeholder="Model, OS or version" placeholderTextColor={textSecondary} style={{ flex: 1, color: text, paddingVertical: 9 }} />
+        <TextInput value={q} onChangeText={setQ} placeholder="Model, OS or version" placeholderTextColor={textSecondary} style={{ flex: 1, color: text, paddingVertical: 8 }} />
       </View>
       <View style={{ flexDirection: 'row', gap: 8, marginTop: 12, flexWrap: 'wrap' }}>
         {(['all', 'red', 'yellow', 'green'] as const).map((f) => (
@@ -328,6 +328,6 @@ export function AdminDeviceScreen({ id }: { id: string }) {
 
 const styles = StyleSheet.create({
   search: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 12, paddingHorizontal: 12, marginTop: 14 },
-  chip: { paddingHorizontal: 12, paddingVertical: 7, borderRadius: 14 },
-  btn: { paddingHorizontal: 10, paddingVertical: 7, borderRadius: 10 },
+  chip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: 14 },
+  btn: { paddingHorizontal: 10, paddingVertical: 8, borderRadius: 12 },
 });

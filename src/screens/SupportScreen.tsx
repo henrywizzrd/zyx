@@ -145,11 +145,11 @@ export function SupportScreen() {
     return (
       <Tap
         kind="button"
-        radius={18}
+        radius={20}
         onPress={() => setWay(id)}
         style={[styles.wayTile, skin(18), on ? { borderWidth: pop ? popMode.line + 1 : 2, borderColor: pop ? popMode.ink : accent } : null, pop && on ? { backgroundColor: POP_ACCENTS.yellow } : null]}
       >
-        {!pop && <GlassFill radius={18} solid={0.5} slab />}
+        {!pop && <GlassFill radius={20} solid={0.5} slab />}
         <Ionicons name={icon} size={24} color={pop ? '#111111' : on ? accent : text} />
         <Text style={{ color: pop ? '#111111' : text, fontSize: 15.5, fontWeight: '700', marginTop: 10 }}>{label}</Text>
         <Text style={{ color: pop ? '#111111' : textSecondary, fontSize: 12.5, marginTop: 2 }}>{sub}</Text>
@@ -290,7 +290,7 @@ export function SupportScreen() {
 
 const styles = StyleSheet.create({
   track: { height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.3)', overflow: 'hidden', marginTop: 14 },
-  wayTile: { flex: 1, padding: 14, borderRadius: 18, borderCurve: 'continuous', minHeight: 112 },
+  wayTile: { flex: 1, padding: 14, borderRadius: 20, borderCurve: 'continuous', minHeight: 112 },
   topTile: { flex: 1, padding: 12, borderRadius: 16, borderCurve: 'continuous', alignItems: 'center' },
   rank: { width: 28, height: 28, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
 });

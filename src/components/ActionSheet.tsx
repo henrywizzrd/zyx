@@ -423,7 +423,7 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
               style={[styles.card, { marginBottom: Math.max(8, insets.bottom - 26) }, landscape && { width: Math.min(winW - 32, 560), alignSelf: 'center', marginHorizontal: 0 }, cardStyle]}
             >
               {/* Tấm kính (Liquid Glass trên iOS 26+): mở trong player thì kính tối, chữ trắng; bảng chứa chữ nên giữ lớp màu đủ đọc */}
-              <GlassFill radius={34} solid={0.8} slab dark={dark} lens={false} />
+              <GlassFill radius={32} solid={0.8} slab dark={dark} lens={false} />
 
               {/* Phần đầu: thanh kéo + bài / album đang thao tác. Vuốt xuống ở đây để đóng */}
               <GestureDetector gesture={drag}>
@@ -492,8 +492,8 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
 
 const styles = StyleSheet.create({
   kav: { position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, justifyContent: 'flex-end' },
-  card: { marginHorizontal: 8, borderRadius: 34, borderCurve: 'continuous', paddingBottom: 10, boxShadow: '0px 2px 4px rgba(0,0,0,0.35), 0px 14px 36px rgba(0,0,0,0.3)' },
-  edge: { borderRadius: 34, borderWidth: StyleSheet.hairlineWidth },
+  card: { marginHorizontal: 8, borderRadius: 32, borderCurve: 'continuous', paddingBottom: 10, boxShadow: '0px 2px 4px rgba(0,0,0,0.35), 0px 14px 36px rgba(0,0,0,0.3)' },
+  edge: { borderRadius: 32, borderWidth: StyleSheet.hairlineWidth },
   grab: { alignSelf: 'center', width: 40, height: 5, borderRadius: 3, opacity: 0.5, marginTop: 8, marginBottom: 10 },
   header: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingHorizontal: 20, paddingBottom: 14, borderBottomWidth: StyleSheet.hairlineWidth },
   titleBar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingBottom: 10 },
@@ -509,7 +509,7 @@ const styles = StyleSheet.create({
   input: { height: 50, borderRadius: 14, borderWidth: StyleSheet.hairlineWidth, paddingHorizontal: 16, fontSize: 17, fontWeight: '600' },
   btn: { flex: 1, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
   toast: {
-    position: 'absolute', alignSelf: 'center', zIndex: 400, paddingHorizontal: 18, paddingVertical: 11, borderRadius: 22,
+    position: 'absolute', alignSelf: 'center', zIndex: 400, paddingHorizontal: 18, paddingVertical: 12, borderRadius: 22,
     backgroundColor: 'rgba(30,30,30,0.92)',
   },
   // no message: nothing to show, and no padding box left on screen

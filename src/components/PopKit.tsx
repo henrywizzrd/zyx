@@ -117,7 +117,7 @@ export function PopButton({
           flexDirection: 'row',
           alignItems: 'center',
           justifyContent: 'center',
-          gap: 7,
+          gap: 8,
           paddingHorizontal: square ? 0 : 14,
           opacity: disabled ? 0.4 : 1,
         },
@@ -389,7 +389,7 @@ function CloseIcon() {
 }
 
 const styles = StyleSheet.create({
-  badge: { minWidth: 20, height: 20, paddingHorizontal: 5, borderRadius: 8, backgroundColor: '#E5484D', borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
+  badge: { minWidth: 20, height: 20, paddingHorizontal: 4, borderRadius: 8, backgroundColor: '#E5484D', borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
   star: { position: 'absolute', top: -6, right: -6, width: 16, height: 16, borderRadius: 6, backgroundColor: POP_ACCENTS.yellow, borderWidth: 2, alignItems: 'center', justifyContent: 'center' },
   head: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, paddingVertical: 12, borderBottomWidth: 1.5, borderStyle: 'dashed' },
 });

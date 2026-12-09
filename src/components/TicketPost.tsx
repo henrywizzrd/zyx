@@ -106,7 +106,7 @@ export function TicketShell({ torn, onBodyPress, stubColor, stub, children }: { 
       <Animated.View style={[{ flex: 1 }, bodyStyle]} onLayout={onB}>
         {bs.w > 0 && <PieceSvg side="body" w={bs.w} h={bs.h} look={look.body} torn={torn} />}
         {/* the ticket's paper shape is drawn by the SVG behind: a soft highlight on press, no movement (the tear animates it) */}
-        <Tap kind="row" radius={10} onPress={onBodyPress} style={styles.body}>
+        <Tap kind="row" radius={12} onPress={onBodyPress} style={styles.body}>
           {children}
         </Tap>
       </Animated.View>

@@ -106,7 +106,7 @@ export function StatsScreen() {
                 onPress={() => setRange(r)}
                 style={[styles.range, on && { backgroundColor: accent }, popMode.on && !on && { backgroundColor: theme.colors.surface }, popEdge(true)]}
               >
-                {!on && !popMode.on && <GlassFill radius={18} solid={0.35} slab />}
+                {!on && !popMode.on && <GlassFill radius={20} solid={0.35} slab />}
                 <Text style={{ color: on ? onAccent : text, fontWeight: '700', fontSize: 14 }}>{t(`stats.${r}` as any)}</Text>
               </Tap>
             );
@@ -247,14 +247,14 @@ const styles = StyleSheet.create({
   circle: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 20, fontWeight: '800' },
   ranges: { flexDirection: 'row', gap: 8, marginTop: 18, marginBottom: 6 },
-  range: { paddingHorizontal: 16, paddingVertical: 8, borderRadius: 18, ...SQUIRCLE },
+  range: { paddingHorizontal: 16, paddingVertical: 8, borderRadius: 20, ...SQUIRCLE },
   card: { marginTop: 14, padding: 16, borderRadius: R, ...SQUIRCLE },
   cardTitle: { fontSize: 17, fontWeight: '800' },
   bars: { flexDirection: 'row', alignItems: 'flex-end', height: 120, marginTop: 16, gap: 4 },
   barCol: { flex: 1, height: '100%', alignItems: 'center' },
   barTrack: { flex: 1, width: '100%', justifyContent: 'flex-end' },
   bar: { width: '100%' },
-  barLabel: { fontSize: 10, fontWeight: '600', marginTop: 5 },
+  barLabel: { fontSize: 10, fontWeight: '600', marginTop: 4 },
   hourAxis: { flexDirection: 'row', justifyContent: 'space-between' },
   songRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 6 },
   rank: { width: 18, fontSize: 15, fontWeight: '800', textAlign: 'center' },

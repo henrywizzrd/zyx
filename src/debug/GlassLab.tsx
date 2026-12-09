@@ -38,7 +38,7 @@ function Busy() {
 function Card({ material, dock, title }: { material: GlassMaterial; dock: boolean; title: string }) {
   return (
     <View style={styles.card}>
-      <GlassFill radius={18} slab material={material} dock={dock} liquid={dock} />
+      <GlassFill radius={20} slab material={material} dock={dock} liquid={dock} />
       <Text style={styles.cardText}>{title}</Text>
     </View>
   );
@@ -86,7 +86,7 @@ function RimTest({ text, sub }: { text: string; sub: string }) {
         <View key={c} style={[styles.sample, { height: 96 }]}>
           <Busy />
           <CroppedGlass crop={c} label={`crop ${c}`} />
-          <View style={{ width: '46%', height: 64, borderRadius: 18, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', backgroundColor: '#000' }}>
+          <View style={{ width: '46%', height: 64, borderRadius: 20, overflow: 'hidden', alignItems: 'center', justifyContent: 'center', backgroundColor: '#000' }}>
             <View style={{ position: 'absolute', left: 0, right: 0, top: 18, height: 28, backgroundColor: '#ffd166' }} />
             <CroppedGlass crop={c} label="on black" height={48} />
           </View>
@@ -129,6 +129,6 @@ export function GlassLab({ text, sub }: { text: string; sub: string }) {
 const styles = StyleSheet.create({
   sample: { height: 110, borderRadius: 20, overflow: 'hidden', flexDirection: 'row', alignItems: 'center', justifyContent: 'space-evenly', padding: 12 },
   busyText: { position: 'absolute', left: 6, right: 6, color: '#111', fontWeight: '800', fontSize: 13, opacity: 0.55 },
-  card: { width: '44%', height: 80, borderRadius: 18, alignItems: 'center', justifyContent: 'center', overflow: 'visible' },
+  card: { width: '44%', height: 80, borderRadius: 20, alignItems: 'center', justifyContent: 'center', overflow: 'visible' },
   cardText: { color: '#fff', fontWeight: '800', fontSize: 15, textShadowColor: 'rgba(0,0,0,0.5)', textShadowRadius: 4 },
 });

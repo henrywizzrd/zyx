@@ -200,6 +200,6 @@ const styles = StyleSheet.create({
   sleeve: { position: 'absolute', bottom: 0, width: SLEEVE, height: SLEEVE },
   sleeveFace: { flex: 1, borderRadius: 14, backgroundColor: OB.acc, borderWidth: 3, borderColor: OB.ink, justifyContent: 'flex-end', padding: 12 },
   sleeveText: { fontFamily: CONDENSED_FONT, fontWeight: 'normal', fontSize: 26, lineHeight: 25, color: OB.ink, textTransform: 'uppercase', includeFontPadding: false },
-  hint: { position: 'absolute', backgroundColor: OB.ink, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 7 },
+  hint: { position: 'absolute', backgroundColor: OB.ink, borderRadius: 999, paddingHorizontal: 10, paddingVertical: 8 },
   hintText: { color: OB.acc, fontWeight: '900', fontSize: 13 },
 });

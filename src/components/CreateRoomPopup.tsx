@@ -173,7 +173,7 @@ export function CreateRoomPopup({ onClose }: { onClose: () => void }) {
               list.map((p, i) => {
                 const on = picked.includes(p.id);
                 return (
-                  <Animated.View key={p.id} entering={i < 12 ? FadeInDown.delay(reduced ? 0 : i * 30).duration(reduced ? 80 : 220) : undefined} style={{ marginBottom: 9 }}>
+                  <Animated.View key={p.id} entering={i < 12 ? FadeInDown.delay(reduced ? 0 : i * 30).duration(reduced ? 80 : 220) : undefined} style={{ marginBottom: 8 }}>
                     <PopCard radius={16} onPress={() => toggle(p.id)} fill={on ? POP_ACCENTS.yellow : undefined} innerStyle={{ flexDirection: 'row', alignItems: 'center', gap: 10, padding: 8 }}>
                       <View style={{ width: 42, height: 42, borderRadius: 10, overflow: 'hidden', backgroundColor: 'rgba(127,127,127,0.3)', borderWidth: pop ? 2 : 0, borderColor: popMode.ink, alignItems: 'center', justifyContent: 'center' }}>
                         {p.thumb ? <Image source={{ uri: p.thumb }} style={{ width: '100%', height: '100%' }} /> : <Ionicons name={p.id === 'liked' ? 'heart' : 'musical-notes'} size={20} color={textSecondary} />}

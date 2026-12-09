@@ -296,7 +296,7 @@ export function RoomScreen({ id }: { id: string }) {
   );
   const endedCard = ended && (
     <Animated.View entering={FadeIn.duration(reduced ? 80 : 200)}>
-      <PopCard radius={18} fill={POP_ACCENTS.yellow} innerStyle={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+      <PopCard radius={20} fill={POP_ACCENTS.yellow} innerStyle={{ padding: 12, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
         <Ionicons name="stop-circle" size={22} color={pop ? '#111111' : text} />
         <View style={{ flex: 1 }}>
           <Text style={{ color: pop ? '#111111' : text, fontSize: 15, fontWeight: '900' }}>{t('room.ended')}</Text>
@@ -341,7 +341,7 @@ export function RoomScreen({ id }: { id: string }) {
             <HostChip room={room} following={followsHost} onFollowed={() => setFollowsHost(true)} />
           </View>
           <Animated.View style={bumpStyle}>
-            <Tap kind="button" radius={18} onPress={() => setPopup('people')} accessibilityLabel={t('room.listening')} style={[styles.pillBtn, glassBtn]}>
+            <Tap kind="button" radius={20} onPress={() => setPopup('people')} accessibilityLabel={t('room.listening')} style={[styles.pillBtn, glassBtn]}>
               <Ionicons name="headset" size={15} color={W} />
               <RollingNumber value={room.listenerCount} size={14} color={W} />
             </Tap>
@@ -361,7 +361,7 @@ export function RoomScreen({ id }: { id: string }) {
           </View>
           {/* the cover in a glass card, like the Recently played deck (Tyson 07/12); tap it for the room's queue */}
           <Animated.View entering={reduced ? undefined : FadeInDown.duration(280)} style={{ alignItems: 'center', marginTop: 6 }}>
-            <Tap kind="card" radius={34} onPress={() => setPopup('queue')} accessibilityLabel={t('room.queueShort')} style={[styles.glassCard, { width: cardW }]}>
+            <Tap kind="card" radius={32} onPress={() => setPopup('queue')} accessibilityLabel={t('room.queueShort')} style={[styles.glassCard, { width: cardW }]}>
               <View style={[styles.cardArt, { width: cardW - 28, height: cardW - 28 }]}>
                 {np?.track.thumb ? (
                   <SmartImage url={np.track.thumb} size={Math.round((cardW - 28) * 3)} style={StyleSheet.absoluteFill} />
@@ -519,8 +519,8 @@ export function RoomScreen({ id }: { id: string }) {
 const styles = StyleSheet.create({
   round: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center' },
   round46: { width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center' },
-  pillBtn: { height: 34, paddingHorizontal: 11, borderRadius: 17, flexDirection: 'row', alignItems: 'center', gap: 5 },
-  glassCard: { padding: 14, paddingBottom: 16, borderRadius: 34, borderCurve: 'continuous', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.3)', boxShadow: '0px 20px 40px rgba(0,0,0,0.45)' },
+  pillBtn: { height: 34, paddingHorizontal: 12, borderRadius: 17, flexDirection: 'row', alignItems: 'center', gap: 4 },
+  glassCard: { padding: 14, paddingBottom: 16, borderRadius: 32, borderCurve: 'continuous', backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.3)', boxShadow: '0px 20px 40px rgba(0,0,0,0.45)' },
   cardArt: { borderRadius: 24, borderCurve: 'continuous', overflow: 'hidden' },
   track: { height: 4, borderRadius: 2, backgroundColor: 'rgba(255,255,255,0.22)', overflow: 'hidden' },
   trackFill: { height: 4, borderRadius: 2, backgroundColor: '#FFFFFF' },
@@ -529,5 +529,5 @@ const styles = StyleSheet.create({
   np: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 6, paddingRight: 14, borderRadius: 24, alignSelf: 'flex-start', maxWidth: '100%' },
   joined: { flexDirection: 'row', alignItems: 'center', gap: 6, alignSelf: 'flex-start', paddingVertical: 4, paddingLeft: 4, paddingRight: 12, borderRadius: 16, backgroundColor: 'rgba(255,255,255,0.18)' },
   input: { flex: 1, height: 46, borderRadius: 23, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, gap: 10 },
-  unread: { position: 'absolute', top: -2, right: -2, width: 9, height: 9, borderRadius: 5, backgroundColor: '#E5484D' },
+  unread: { position: 'absolute', top: -2, right: -2, width: 9, height: 9, borderRadius: 6, backgroundColor: '#E5484D' },
 });

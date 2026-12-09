@@ -114,7 +114,7 @@ export function MuseumScreen() {
       <Tap
         key={k}
         kind="card"
-        radius={9}
+        radius={8}
         disabled={!info}
         onPress={() => {
           setPlaying(undefined);
@@ -308,7 +308,7 @@ const styles = StyleSheet.create({
   monthNav: { flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 28, marginTop: 16 },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   wd: { height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center' },
-  cell: { height: 58, borderRadius: 9, overflow: 'hidden', borderCurve: 'continuous' },
+  cell: { height: 58, borderRadius: 8, overflow: 'hidden', borderCurve: 'continuous' },
   chip: { position: 'absolute', right: 3, bottom: 3, borderRadius: 6, paddingHorizontal: 4, paddingTop: 2, paddingBottom: 1, alignItems: 'flex-end' },
   foot: { flexDirection: 'row', alignItems: 'center', gap: 14, marginTop: 14 },
   board: { marginTop: 16, borderTopLeftRadius: 28, borderTopRightRadius: 28, borderBottomLeftRadius: 28, borderBottomRightRadius: 28, padding: 16, marginHorizontal: 8 },
@@ -316,7 +316,7 @@ const styles = StyleSheet.create({
   streak: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12 },
   todayCard: { marginTop: 12, height: 168, borderCurve: 'continuous' },
   todayPill: { position: 'absolute', top: 10, height: 26, paddingHorizontal: 10, borderRadius: 13, justifyContent: 'center' },
-  todayBar: { position: 'absolute', left: 8, right: 8, bottom: 8, flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 8, paddingLeft: 14, paddingRight: 8, borderRadius: 18 },
+  todayBar: { position: 'absolute', left: 8, right: 8, bottom: 8, flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 8, paddingLeft: 14, paddingRight: 8, borderRadius: 20 },
   todayPlay: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
   dayBtns: { flexDirection: 'row', gap: 10, marginTop: 18 },
   dayBtn: { height: 40, paddingHorizontal: 16, borderRadius: 20, flexDirection: 'row', alignItems: 'center', gap: 8 },

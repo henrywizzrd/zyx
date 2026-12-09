@@ -178,12 +178,12 @@ export function ProfileFeed({ tab: tabProp, hideTabs }: { tab?: Tab; hideTabs?: 
 const styles = StyleSheet.create({
   tabs: { flexDirection: 'row' },
   tab: { flex: 1, alignItems: 'center', paddingVertical: 12, borderBottomWidth: 1.5 },
-  popTabs: { gap: 5, padding: 5, borderRadius: 16, marginTop: 4 },
-  popTab: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 10, borderRadius: 11 },
+  popTabs: { gap: 4, padding: 4, borderRadius: 16, marginTop: 4 },
+  popTab: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 10, borderRadius: 12 },
   popCompose: { borderBottomWidth: 2, borderRadius: 16, paddingHorizontal: 12, marginTop: 14, marginBottom: 14 },
   compose: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 14, borderBottomWidth: StyleSheet.hairlineWidth },
   avatar: { width: 38, height: 38, borderRadius: 19, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
-  postPill: { paddingHorizontal: 14, paddingVertical: 7, borderRadius: 16 },
+  postPill: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 16 },
   empty: { alignItems: 'center', paddingVertical: 40, paddingHorizontal: 24 },
   repostLabel: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 14, marginLeft: 50 },
 });

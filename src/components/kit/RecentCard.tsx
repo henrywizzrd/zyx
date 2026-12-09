@@ -43,7 +43,7 @@ export function RecentCard({ title, subtitle, pill, thumb, icon, iconBg, onPress
 
 const styles = StyleSheet.create({
   art: { width: W, height: H, borderCurve: 'continuous' },
-  pill: { position: 'absolute', left: 8, bottom: 8, maxWidth: W - 16, height: 26, flexDirection: 'row', alignItems: 'center', gap: 5, paddingHorizontal: 10, borderRadius: 13 },
+  pill: { position: 'absolute', left: 8, bottom: 8, maxWidth: W - 16, height: 26, flexDirection: 'row', alignItems: 'center', gap: 4, paddingHorizontal: 10, borderRadius: 13 },
   pillText: { fontSize: 11, fontWeight: '700', flexShrink: 1 },
   title: { fontSize: 13, fontWeight: '700', marginTop: 8, paddingHorizontal: 4 },
   sub: { fontSize: 11, marginTop: 1, paddingHorizontal: 4 },

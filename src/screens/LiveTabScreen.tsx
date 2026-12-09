@@ -152,7 +152,7 @@ export function LiveTabScreen() {
                         {r.hostAvatar ? <Image source={{ uri: r.hostAvatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '800' }}>{r.hostName.slice(0, 1).toUpperCase()}</Text>}
                       </View>
                     </View>
-                    <View style={{ marginTop: -9 }}>
+                    <View style={{ marginTop: -8 }}>
                       <LiveBadge small />
                     </View>
                     <Text numberOfLines={1} style={{ color: text, fontSize: 12, marginTop: 4 }}>{r.hostName}</Text>

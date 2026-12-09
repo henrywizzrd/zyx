@@ -296,7 +296,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
       ) : (
         <View style={styles.textCard}>
           <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-            <Tap kind="button" radius={17} onPress={() => openUser(author?.id)}>{face(34)}</Tap>
+            <Tap kind="button" radius={16} onPress={() => openUser(author?.id)}>{face(34)}</Tap>
             <View style={{ flex: 1 }}>{head}</View>
           </View>
           {!!post.text && <Text style={{ color: text, fontSize: 17, lineHeight: 24, marginTop: 10 }}>{post.text}</Text>}
@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
   img: { height: IMG_H, borderRadius: 26, borderCurve: 'continuous' },
   top: { position: 'absolute', top: 12, left: 12, right: 12, flexDirection: 'row', alignItems: 'center', gap: 10 },
   ring: { width: 40, height: 40, borderRadius: 20, padding: 2, alignItems: 'center', justifyContent: 'center' },
-  ringIn: { borderRadius: 18, borderWidth: 2, borderColor: '#FFFFFF', overflow: 'hidden' },
+  ringIn: { borderRadius: 20, borderWidth: 2, borderColor: '#FFFFFF', overflow: 'hidden' },
   face: { overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   topName: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
   topSong: { color: '#FFFFFF', fontSize: 11, opacity: 0.9, textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },

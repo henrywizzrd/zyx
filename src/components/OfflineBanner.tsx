@@ -33,5 +33,5 @@ export function OfflineBanner() {
 }
 
 const styles = StyleSheet.create({
-  pill: { position: 'absolute', alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 7, paddingHorizontal: 14, height: 32, borderRadius: 16, borderCurve: 'continuous' },
+  pill: { position: 'absolute', alignSelf: 'center', flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, height: 32, borderRadius: 16, borderCurve: 'continuous' },
 });

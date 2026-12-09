@@ -289,8 +289,8 @@ function Hero({ m }: { m: Model }) {
   const edge = coverEdge(30);
   const ink = popMode.ink;
   return (
-    <Tap kind="card" radius={30} onPress={first.onPress} accessibilityLabel={first.title} style={[styles.hero, edge]}>
-      <View style={[StyleSheet.absoluteFill, { borderRadius: 30 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
+    <Tap kind="card" radius={32} onPress={first.onPress} accessibilityLabel={first.title} style={[styles.hero, edge]}>
+      <View style={[StyleSheet.absoluteFill, { borderRadius: 32 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
         {first.thumb ? <SmartImage url={first.thumb} size={Math.round(400 * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
         <LinearGradient colors={['rgba(0,0,0,0.55)', 'rgba(0,0,0,0.05)', 'rgba(0,0,0,0.6)']} locations={[0, 0.45, 1]} style={StyleSheet.absoluteFill} pointerEvents="none" />
         <View style={[styles.sticker, pop && { borderWidth: 2, borderColor: ink }]} pointerEvents="none">

@@ -537,7 +537,7 @@ export function SearchScreen() {
                 return (
                   <Tap
                     kind="button"
-                    radius={18}
+                    radius={20}
                     haptic="select"
                     shadow="self"
                     key={k}
@@ -553,7 +553,7 @@ export function SearchScreen() {
                 );
               })}
               {/* Người dùng: chỉ khi bấm vào mục này mới tìm các tài khoản khớp với từ khoá */}
-              <Tap kind="button" radius={18} haptic="select" onPress={() => !userMode && runUsers(query)} style={[styles.chip, { backgroundColor: userMode ? accent : theme.colors.surface }]}>
+              <Tap kind="button" radius={20} haptic="select" onPress={() => !userMode && runUsers(query)} style={[styles.chip, { backgroundColor: userMode ? accent : theme.colors.surface }]}>
                 <Text style={{ color: userMode ? theme.colors.onAccent : text, fontWeight: '700', fontSize: 13 }}>{tr('search.filter.users')}</Text>
               </Tap>
             </ScrollView>
@@ -603,7 +603,7 @@ export function SearchScreen() {
       {history.map((h, i) => (
         // từng dòng lịch sử trượt xuống từ ô tìm kiếm, nối đuôi nhau (dòng sau trễ hơn dòng trước một chút)
         <RAnimated.View key={h} entering={searchAnim.current ? FadeInDown.duration(240).delay(70 + Math.min(i, 8) * 28).easing(EASE_OUT) : undefined}>
-        <Tap kind="row" radius={12} onPress={() => runSearch(h)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 11 }}>
+        <Tap kind="row" radius={12} onPress={() => runSearch(h)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12 }}>
           <Ionicons name="time-outline" size={20} color={textSecondary} />
           <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 16 }}>{h}</Text>
           <Tap kind="button" radius={12} onPress={() => removeHistory(h)} hitSlop={10}>
@@ -959,8 +959,8 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.22)',
     transform: [{ rotate: '25deg' }],
   },
-  queryRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 11 },
-  chip: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 18 },
+  queryRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 12 },
+  chip: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 20 },
   sectionHead: { fontSize: 17, fontWeight: '700', marginTop: 14, marginBottom: 4 },
   topCard: { minHeight: 176, padding: 16, borderRadius: 28, borderCurve: 'continuous', overflow: 'hidden', marginBottom: 14 },
   topArt: { position: 'absolute', right: -18, top: -18, width: 150, height: 150 },

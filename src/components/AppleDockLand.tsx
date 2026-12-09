@@ -192,7 +192,7 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
 const styles = StyleSheet.create({
   abs: { position: 'absolute' },
   center: { alignItems: 'center', justifyContent: 'center' },
-  miniRow: { flex: 1, flexDirection: 'row', alignItems: 'center', paddingLeft: 11, paddingRight: 6, gap: 10 },
-  miniArt: { width: 36, height: 36, borderRadius: 9, overflow: 'hidden' },
+  miniRow: { flex: 1, flexDirection: 'row', alignItems: 'center', paddingLeft: 12, paddingRight: 6, gap: 10 },
+  miniArt: { width: 36, height: 36, borderRadius: 8, overflow: 'hidden' },
   miniBtn: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center' },
 });

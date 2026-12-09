@@ -236,6 +236,6 @@ const styles = StyleSheet.create({
   // no glass behind the list (08/12): it sits straight on the page like the YouTube results
   panel: { marginTop: 22, paddingBottom: 18 },
   panelLabel: { width: 160, textAlign: 'center', fontSize: 13.5, fontWeight: '700', transform: [{ rotate: '-90deg' }], marginTop: 70 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 7 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 8 },
   rowCover: { width: 56, height: 56, borderRadius: 14, borderCurve: 'continuous', overflow: 'hidden' },
 });

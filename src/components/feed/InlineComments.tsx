@@ -107,12 +107,12 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
             <Text style={{ color: text, fontSize: 14, lineHeight: 19, marginTop: 2 }}>{c.text}</Text>
             <View style={styles.cActions}>
               {data?.threads && (
-                <Tap kind="button" radius={10} haptic="select" onPress={() => like(c)} hitSlop={8} style={styles.cAct}>
+                <Tap kind="button" radius={12} haptic="select" onPress={() => like(c)} hitSlop={8} style={styles.cAct}>
                   <Ionicons name={c.liked ? 'heart' : 'heart-outline'} size={14} color={c.liked ? '#E5484D' : textSecondary} />
                   {c.likes > 0 && <Text style={{ color: textSecondary, fontSize: 12, fontWeight: '700' }}>{c.likes}</Text>}
                 </Tap>
               )}
-              <Tap kind="button" radius={10} onPress={() => { setReplyTo(c); input.current?.focus(); }} hitSlop={8}>
+              <Tap kind="button" radius={12} onPress={() => { setReplyTo(c); input.current?.focus(); }} hitSlop={8}>
                 <Text style={{ color: textSecondary, fontSize: 12, fontWeight: '700' }}>{t('cm.reply')}</Text>
               </Tap>
             </View>
@@ -130,7 +130,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
       {replyTo && (
         <View style={[styles.replyBar, { backgroundColor: surface }]}>
           <Text numberOfLines={1} style={{ flex: 1, color: textSecondary, fontSize: 12, fontWeight: '600' }}>{t('cm.replyingTo', { name: replyTo.author.name })}</Text>
-          <Tap kind="button" radius={10} onPress={() => setReplyTo(null)} hitSlop={8}>
+          <Tap kind="button" radius={12} onPress={() => setReplyTo(null)} hitSlop={8}>
             <Ionicons name="close" size={14} color={textSecondary} />
           </Tap>
         </View>
@@ -157,17 +157,17 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
       {roots.length > 2 && (
         <View style={styles.more}>
           {shown < roots.length && (
-            <Tap kind="button" radius={10} onPress={() => setShown((n) => n + STEP)} hitSlop={6}>
+            <Tap kind="button" radius={12} onPress={() => setShown((n) => n + STEP)} hitSlop={6}>
               <Text style={{ color: accentText, fontSize: 13, fontWeight: '700' }}>{t('sec.showMore')}</Text>
             </Tap>
           )}
           {shown < roots.length && (
-            <Tap kind="button" radius={10} onPress={() => setShown(Number.MAX_SAFE_INTEGER)} hitSlop={6}>
+            <Tap kind="button" radius={12} onPress={() => setShown(Number.MAX_SAFE_INTEGER)} hitSlop={6}>
               <Text style={{ color: accentText, fontSize: 13, fontWeight: '700' }}>{t('cm.showAll', { n: total })}</Text>
             </Tap>
           )}
           {shown > 2 && (
-            <Tap kind="button" radius={10} onPress={() => setShown(2)} hitSlop={6}>
+            <Tap kind="button" radius={12} onPress={() => setShown(2)} hitSlop={6}>
               <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '700' }}>{t('sec.showLess')}</Text>
             </Tap>
           )}
@@ -178,9 +178,9 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
 }
 
 const styles = StyleSheet.create({
-  bar: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 20, paddingLeft: 14, paddingRight: 5, minHeight: 40 },
+  bar: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 20, paddingLeft: 14, paddingRight: 4, minHeight: 40 },
   send: { width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center' },
-  replyBar: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 5, marginBottom: 6, alignSelf: 'flex-start', maxWidth: '100%' },
+  replyBar: { flexDirection: 'row', alignItems: 'center', gap: 8, borderRadius: 12, paddingHorizontal: 10, paddingVertical: 4, marginBottom: 6, alignSelf: 'flex-start', maxWidth: '100%' },
   comment: { flexDirection: 'row', gap: 8, marginTop: 10 },
   avatar: { width: 26, height: 26, borderRadius: 13, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   replyChip: { alignSelf: 'flex-start', borderRadius: 8, paddingHorizontal: 6, paddingVertical: 1, marginTop: 2 },

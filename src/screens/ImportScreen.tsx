@@ -143,7 +143,7 @@ export function ImportScreen() {
               keyboardType="url"
               returnKeyType="go"
               onSubmitEditing={start}
-              style={{ color: text, fontSize: 15, paddingHorizontal: 12, paddingVertical: 11, borderRadius: 12, borderWidth: pop ? 2 : 1, borderColor: pop ? '#111111' : border, backgroundColor: surface }}
+              style={{ color: text, fontSize: 15, paddingHorizontal: 12, paddingVertical: 12, borderRadius: 12, borderWidth: pop ? 2 : 1, borderColor: pop ? '#111111' : border, backgroundColor: surface }}
             />
             <Tap
               kind="button"

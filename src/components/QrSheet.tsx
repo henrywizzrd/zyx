@@ -22,6 +22,12 @@ const set = (v: boolean) => {
   subs.forEach((f) => f());
 };
 export const openMyQr = () => set(true);
+// straight to the camera scanner (Library's avatar menu); false when this build has no camera module
+export const scanQr = () => {
+  if (!onScan) return false;
+  onScan();
+  return true;
+};
 // the camera scanner registers itself here once it exists in the build
 export const setQrScanner = (fn: (() => void) | null) => {
   onScan = fn;

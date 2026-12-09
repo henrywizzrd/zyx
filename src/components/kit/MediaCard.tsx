@@ -65,7 +65,7 @@ export function MediaCard({ title, top, topSub, count, thumb, dot, onPress, onTo
 
 const styles = StyleSheet.create({
   card: { width: MEDIA_W, height: H, borderCurve: 'continuous' },
-  pill: { position: 'absolute', top: 10, left: 10, right: 10, flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 5, paddingLeft: 5, paddingRight: 10, borderRadius: 20 },
+  pill: { position: 'absolute', top: 10, left: 10, right: 10, flexDirection: 'row', alignItems: 'center', gap: 8, paddingVertical: 4, paddingLeft: 4, paddingRight: 10, borderRadius: 20 },
   dot: { width: 26, height: 26, borderRadius: 13 },
   pillTitle: { fontSize: 12, fontWeight: '700' },
   pillSub: { fontSize: 10, opacity: 0.75 },

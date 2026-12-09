@@ -108,7 +108,7 @@ function RoomCard({ room, following, onFollowed, onOpen }: { room: Room; followi
         )}
       </View>
       <View style={{ position: 'absolute', left: 14, right: 14, bottom: 14, gap: 6 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
           <Ionicons name="headset" size={14} color="#FFFFFF" />
           <Text style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '700' }}>{fmtCount(room.listenerCount)}</Text>
         </View>
@@ -211,12 +211,12 @@ export function RoomsPanel() {
         {section(t('room.friends'), t('room.liveNow'))}
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingRight: 8 }} style={{ marginHorizontal: -4, paddingHorizontal: 4 }}>
           {pop && !active && (
-            <Tap kind="button" radius={18} onPress={() => requestTab('live')} accessibilityLabel={t('room.createBtn')} style={[styles.face, { backgroundColor: 'rgba(127,127,127,0.2)', alignItems: 'center', justifyContent: 'center' }]}>
+            <Tap kind="button" radius={20} onPress={() => requestTab('live')} accessibilityLabel={t('room.createBtn')} style={[styles.face, { backgroundColor: 'rgba(127,127,127,0.2)', alignItems: 'center', justifyContent: 'center' }]}>
               <Ionicons name="add" size={28} color={text} />
             </Tap>
           )}
           {friends.map((r) => (
-            <Tap key={r.id} kind="button" radius={18} onPress={() => openRoom(r)} accessibilityLabel={r.hostName}>
+            <Tap key={r.id} kind="button" radius={20} onPress={() => openRoom(r)} accessibilityLabel={r.hostName}>
               <View style={[styles.face, { overflow: 'hidden', backgroundColor: '#444' }]}>
                 {r.hostAvatar ? <Image source={{ uri: r.hostAvatar }} style={StyleSheet.absoluteFill} /> : <Avatar name={r.hostName} size={60} />}
               </View>
@@ -355,12 +355,12 @@ export function RoomsPanel() {
 }
 
 const styles = StyleSheet.create({
-  chip: { flexDirection: 'row', alignItems: 'center', gap: 8, padding: 5, paddingRight: 6, borderRadius: 22, alignSelf: 'flex-start', maxWidth: '100%' },
+  chip: { flexDirection: 'row', alignItems: 'center', gap: 8, padding: 4, paddingRight: 6, borderRadius: 22, alignSelf: 'flex-start', maxWidth: '100%' },
   follow: { paddingHorizontal: 12, height: 28, borderRadius: 14, alignItems: 'center', justifyContent: 'center', backgroundColor: LIVE_RED },
   card: { width: CARD_W, height: CARD_H, borderRadius: 26, borderCurve: 'continuous', overflow: 'hidden' },
   cardTitle: { color: '#FFFFFF', fontSize: 26, fontWeight: '900', lineHeight: 28, letterSpacing: -0.4, textShadowColor: 'rgba(0,0,0,0.35)', textShadowRadius: 8 },
   meta: { color: 'rgba(255,255,255,0.85)', fontSize: 12, fontWeight: '700' },
-  face: { width: 60, height: 60, borderRadius: 18, borderCurve: 'continuous' },
+  face: { width: 60, height: 60, borderRadius: 20, borderCurve: 'continuous' },
   dot: { position: 'absolute', right: -3, bottom: -3, width: 16, height: 16, borderRadius: 8, borderWidth: 3, backgroundColor: '#3BD16F' },
   popCard: { width: POP_W, height: 128, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden' },
   codeField: { flex: 1, height: 42, borderRadius: 21, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14 },
@@ -370,5 +370,5 @@ const styles = StyleSheet.create({
   hero: { borderRadius: 26, borderCurve: 'continuous', overflow: 'hidden', padding: 18 },
   heroBtn: { marginTop: 14, height: 46, borderRadius: 23, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   join: { height: 48, paddingHorizontal: 20, borderRadius: 21, backgroundColor: LIVE_RED, alignItems: 'center', justifyContent: 'center' },
-  tag: { position: 'absolute', top: -10, left: 8, flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: '#3D7BE0', paddingHorizontal: 9, paddingVertical: 3, borderRadius: 99 },
+  tag: { position: 'absolute', top: -10, left: 8, flexDirection: 'row', alignItems: 'center', gap: 4, backgroundColor: '#3D7BE0', paddingHorizontal: 8, paddingVertical: 3, borderRadius: 99 },
 });

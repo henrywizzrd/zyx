@@ -239,5 +239,5 @@ const styles = StyleSheet.create({
   bubble: { flex: 1, flexDirection: 'row', gap: 8, borderRadius: 16, borderCurve: 'circular', paddingHorizontal: 12, paddingVertical: 8 },
   note: { borderRadius: 16, borderCurve: 'circular', padding: 16, marginTop: 4 },
   inputRow: { flexDirection: 'row', alignItems: 'flex-end', gap: 10 },
-  input: { flex: 1, minHeight: 44, maxHeight: 110, borderRadius: 14, borderCurve: 'circular', paddingHorizontal: 14, paddingTop: 11, paddingBottom: 11, fontSize: 15 },
+  input: { flex: 1, minHeight: 44, maxHeight: 110, borderRadius: 14, borderCurve: 'circular', paddingHorizontal: 14, paddingTop: 12, paddingBottom: 12, fontSize: 15 },
 });

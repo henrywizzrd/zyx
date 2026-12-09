@@ -136,7 +136,7 @@ const styles = StyleSheet.create({
   thumb: { position: 'absolute', top: INSET, left: INSET, bottom: INSET, borderRadius: (TRACK_H - INSET * 2) / 2, borderWidth: 1 },
   seg: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   segText: { fontSize: 14 },
-  pill: { height: PILL_H, borderRadius: PILL_H / 2, flexDirection: 'row', alignItems: 'center', paddingLeft: 8, paddingRight: 5, gap: 4, overflow: 'visible' },
+  pill: { height: PILL_H, borderRadius: PILL_H / 2, flexDirection: 'row', alignItems: 'center', paddingLeft: 8, paddingRight: 4, gap: 4, overflow: 'visible' },
   filterBtn: { width: 40, height: 36, alignItems: 'center', justifyContent: 'center' },
   avWrap: { width: AV, height: AV },
   av: { width: AV, height: AV, borderRadius: AV / 2, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },

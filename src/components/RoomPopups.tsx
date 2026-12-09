@@ -199,7 +199,7 @@ function PlaylistRow({ roomId, p, open, onToggle, index }: { roomId: string; p: 
   }, [open, tracks, roomId, p.id]);
 
   return (
-    <Animated.View entering={index < 12 ? FadeInDown.delay(reduced ? 0 : index * 30).duration(reduced ? 80 : 220) : undefined} layout={reduced ? undefined : LinearTransition.duration(200)} style={{ marginBottom: 9 }}>
+    <Animated.View entering={index < 12 ? FadeInDown.delay(reduced ? 0 : index * 30).duration(reduced ? 80 : 220) : undefined} layout={reduced ? undefined : LinearTransition.duration(200)} style={{ marginBottom: 8 }}>
       <PopCard radius={16} onPress={onToggle} fill={open ? POP_ACCENTS.yellow : undefined} innerStyle={{ flexDirection: 'row', alignItems: 'center', gap: 10, padding: 8 }}>
         <CoverBox uri={p.thumb} size={42} icon={p.id === 'liked' ? 'heart' : 'musical-notes'} />
         <View style={{ flex: 1 }}>
@@ -315,7 +315,7 @@ export function PeoplePopup({ members, myId, onOpenUser, onClose }: { members: R
           <PopupHeader title={t('room.peopleTitle', { n: members.length })} onClose={close} />
           <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ padding: 14 }}>
             {members.map((m, i) => (
-              <Animated.View key={m.userId} entering={i < 12 ? FadeInDown.delay(reduced ? 0 : i * 30).duration(reduced ? 80 : 220) : undefined} style={{ marginBottom: 9 }}>
+              <Animated.View key={m.userId} entering={i < 12 ? FadeInDown.delay(reduced ? 0 : i * 30).duration(reduced ? 80 : 220) : undefined} style={{ marginBottom: 8 }}>
                 <PopCard
                   radius={16}
                   onPress={() => {

@@ -99,7 +99,7 @@ export function Vinyl({ size, spin = 0, label = 'ZYX', labelColor = OB.acc, bord
               {label}
             </Text>
           )}
-          <View style={{ position: 'absolute', width: Math.max(5, lab * 0.1), height: Math.max(5, lab * 0.1), borderRadius: 10, backgroundColor: OB.ink }} />
+          <View style={{ position: 'absolute', width: Math.max(5, lab * 0.1), height: Math.max(5, lab * 0.1), borderRadius: 12, backgroundColor: OB.ink }} />
         </View>
       </Animated.View>
       <LinearGradient

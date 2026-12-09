@@ -95,9 +95,9 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 14, paddingVertical: 14, paddingHorizontal: 6 },
   tile: { width: SIZE + 8, alignItems: 'center' },
   frame: { padding: 2, borderWidth: 2.5, borderRadius: 22, borderCurve: 'continuous' },
-  icon: { width: SIZE - 6, height: SIZE - 6, borderRadius: 17, borderCurve: 'continuous' },
+  icon: { width: SIZE - 6, height: SIZE - 6, borderRadius: 16, borderCurve: 'continuous' },
   check: { position: 'absolute', right: -4, bottom: -4, width: 22, height: 22, borderRadius: 11, alignItems: 'center', justifyContent: 'center' },
   label: { marginTop: 6, fontSize: 12.5, fontWeight: '700' },
-  pending: { marginTop: 14, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, paddingVertical: 11, borderRadius: 14, borderCurve: 'continuous' },
+  pending: { marginTop: 14, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 14, paddingVertical: 12, borderRadius: 14, borderCurve: 'continuous' },
   note: { marginTop: 12, marginHorizontal: 4, fontSize: 12.5, lineHeight: 17 },
 });

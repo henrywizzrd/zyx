@@ -44,7 +44,7 @@ function Preview({ look }: { look: LookChoice }) {
         <View style={{ position: 'absolute', left: 12, right: 12, bottom: 12, flexDirection: 'row', gap: 8 }}>
           <View style={[{ flex: 1, height: 42, borderRadius: 21, flexDirection: 'row', justifyContent: 'space-around', alignItems: 'center' }, chrome]}>
             {[0, 1, 2, 3].map((k) => (
-              <View key={k} style={{ width: 16, height: 16, borderRadius: 5, backgroundColor: k ? (pop ? '#111' : p.text) : p.accent, opacity: k ? 0.45 : 1 }} />
+              <View key={k} style={{ width: 16, height: 16, borderRadius: 6, backgroundColor: k ? (pop ? '#111' : p.text) : p.accent, opacity: k ? 0.45 : 1 }} />
             ))}
           </View>
           <View style={[{ width: 42, height: 42, borderRadius: 21 }, chrome]} />

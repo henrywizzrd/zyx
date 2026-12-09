@@ -406,7 +406,7 @@ const styles = StyleSheet.create({
   pill: { position: 'absolute', left: 4, top: 4, bottom: 4, borderRadius: 999 },
   lens: { position: 'absolute', top: -5, borderRadius: 999, overflow: 'hidden', borderWidth: StyleSheet.hairlineWidth, shadowColor: '#000', shadowOpacity: 0.14, shadowRadius: 10, shadowOffset: { width: 0, height: 5 } },
   // ảnh bìa lùi vào trong: mép trái viên thuốc là nửa vòng tròn, sát quá thì góc ảnh chạm vào đường cong
-  miniRow: { flex: 1, flexDirection: 'row', alignItems: 'center', paddingLeft: 11, paddingRight: 6, gap: 10 },
-  miniArt: { width: 36, height: 36, borderRadius: 9, overflow: 'hidden' },
+  miniRow: { flex: 1, flexDirection: 'row', alignItems: 'center', paddingLeft: 12, paddingRight: 6, gap: 10 },
+  miniArt: { width: 36, height: 36, borderRadius: 8, overflow: 'hidden' },
   miniBtn: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center' },
 });

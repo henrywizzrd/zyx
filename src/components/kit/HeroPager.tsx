@@ -83,6 +83,6 @@ const styles = StyleSheet.create({
   thumb: { flex: 1, height: 96, borderRadius: 16 },
   play: { position: 'absolute', alignSelf: 'center', bottom: 14, height: 34, paddingHorizontal: 18, borderRadius: 17, flexDirection: 'row', alignItems: 'center', gap: 6 },
   playText: { color: '#111111', fontSize: 13, fontWeight: '800' },
-  dots: { flexDirection: 'row', justifyContent: 'center', gap: 5, marginTop: 10 },
+  dots: { flexDirection: 'row', justifyContent: 'center', gap: 4, marginTop: 10 },
   dot: { height: 6, borderRadius: 3 },
 });

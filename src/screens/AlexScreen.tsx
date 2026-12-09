@@ -114,7 +114,7 @@ export function AlexScreen() {
               {ALEX_SOLIDS.map((c: AlexSolid) => {
                 const on = (saved.solidColor ?? 'violet') === c;
                 return (
-                  <Tap key={c} kind="button" radius={30} onPress={() => pick({ solidColor: c, solid: true })} accessibilityLabel={c} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
+                  <Tap key={c} kind="button" radius={32} onPress={() => pick({ solidColor: c, solid: true })} accessibilityLabel={c} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
                     <Alex size={44} float={false} halo={false} look={{ ...saved, solid: true, solidColor: c, accessory: 'none' }} />
                   </Tap>
                 );
@@ -125,7 +125,7 @@ export function AlexScreen() {
               {ALEX_PALETTES.map((p: AlexPalette) => {
                 const on = shown.palette === p;
                 return (
-                  <Tap key={p} kind="button" radius={30} onPress={() => pick({ palette: p, solid: false })} accessibilityLabel={p} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
+                  <Tap key={p} kind="button" radius={32} onPress={() => pick({ palette: p, solid: false })} accessibilityLabel={p} accessibilityState={{ selected: on }} style={[styles.swatch, on && { borderColor: text }]}>
                     <Alex size={44} float={false} halo={false} look={{ ...saved, palette: p, solid: false, accessory: 'none' }} />
                   </Tap>
                 );
@@ -185,11 +185,11 @@ const styles = StyleSheet.create({
   nameBtn: { flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 10, paddingVertical: 6 },
   stage: { height: 230, alignItems: 'center', justifyContent: 'center', marginTop: 6 },
   floor: { position: 'absolute', bottom: 18, width: 130, height: 18, borderRadius: 65, opacity: 0.35, shadowOpacity: 1, shadowRadius: 18, shadowOffset: { width: 0, height: 0 } },
-  say: { alignSelf: 'center', paddingHorizontal: 12, paddingVertical: 7, borderRadius: 16, overflow: 'hidden' },
+  say: { alignSelf: 'center', paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16, overflow: 'hidden' },
   label: { fontSize: 12.5, fontWeight: '700', marginTop: 16, marginBottom: 8, marginHorizontal: 2 },
   swatches: { flexDirection: 'row', gap: 12, flexWrap: 'wrap' },
   swatch: { width: 58, height: 58, borderRadius: 29, borderWidth: 2.5, borderColor: 'transparent', alignItems: 'center', justifyContent: 'center' },
-  rowCard: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 18, overflow: 'hidden' },
+  rowCard: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 20, overflow: 'hidden' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   tile: { width: '31%', minWidth: 96, flexGrow: 1, paddingVertical: 14, alignItems: 'center', borderRadius: 20, overflow: 'hidden', borderWidth: 1.5, borderColor: 'transparent' },
 });

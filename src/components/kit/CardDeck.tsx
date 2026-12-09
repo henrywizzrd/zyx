@@ -250,7 +250,7 @@ function DeckCard({ slot, pos, z, item, playing, playingLabel, onPress }: {
         </View>
         <Text numberOfLines={1} style={[styles.cardTitle, { color: fg }]}>{item.title}</Text>
         {!!item.sub && <Text numberOfLines={1} style={[styles.cardSub, { color: fg }]}>{item.sub}</Text>}
-        <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 34, backgroundColor: '#000000' }, dim]} />
+        <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 32, backgroundColor: '#000000' }, dim]} />
       </Tap>
     </Animated.View>
   );

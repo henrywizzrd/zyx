@@ -159,7 +159,7 @@ function PersonPopup({ person, onClose }: { person: Person | null; onClose: () =
 
 const styles = StyleSheet.create({
   tile: { width: W, height: H, borderRadius: 20 },
-  compose: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 7, paddingLeft: 7, borderRadius: 24, marginBottom: 20 },
+  compose: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 8, paddingLeft: 8, borderRadius: 24, marginBottom: 20 },
   me: { width: 34, height: 34, borderRadius: 17, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   postPill: { height: 32, paddingHorizontal: 14, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },
   inner: { flex: 1, borderRadius: 17, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },

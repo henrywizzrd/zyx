@@ -236,7 +236,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
       <GestureDetector gesture={bodyPan}>
       <Animated.View style={[styles.sheet, { height: sheetH, width: Math.min(box.width - 16, 520) }, sheetStyle]}>
         {/* Kính trong suốt, mờ nhẹ phần player phía sau */}
-        <GlassFill radius={34} solid={0.6} slab dark={!POP} lens={false} />
+        <GlassFill radius={32} solid={0.6} slab dark={!POP} lens={false} />
         {/* Thanh trên: kéo lên / xuống */}
         <GestureDetector gesture={headerPan}>
         <View collapsable={false} style={{ paddingHorizontal: PAD, paddingBottom: 8 }}>
@@ -335,7 +335,7 @@ const styles = StyleSheet.create({
     position: 'absolute',
     bottom: 8,
     alignSelf: 'center',
-    borderRadius: 34,
+    borderRadius: 32,
     borderCurve: 'continuous',
     overflow: 'hidden',
   },
@@ -353,5 +353,5 @@ const styles = StyleSheet.create({
   grab: { alignSelf: 'center', width: 44, height: 5, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.3)', marginTop: 8, marginBottom: 12 },
   section: { color: SOFT, fontSize: 11, fontWeight: '800', textTransform: 'uppercase', letterSpacing: 0.5, marginBottom: 6, paddingHorizontal: 8, paddingTop: 2 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
-  why: { height: 24, paddingHorizontal: 9, borderRadius: 12, justifyContent: 'center' },
+  why: { height: 24, paddingHorizontal: 8, borderRadius: 12, justifyContent: 'center' },
 });

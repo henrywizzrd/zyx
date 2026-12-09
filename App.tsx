@@ -91,6 +91,7 @@ const SupportScreen = lazyScreen(() => (require('./src/screens/SupportScreen') a
 const ImportScreen = lazyScreen(() => (require('./src/screens/ImportScreen') as typeof import('./src/screens/ImportScreen')).ImportScreen);
 const AlexScreen = lazyScreen(() => (require('./src/screens/AlexScreen') as typeof import('./src/screens/AlexScreen')).AlexScreen);
 const BordersScreen = lazyScreen(() => (require('./src/screens/BordersScreen') as typeof import('./src/screens/BordersScreen')).BordersScreen);
+const EditProfileScreen = lazyScreen(() => (require('./src/screens/EditProfileScreen') as typeof import('./src/screens/EditProfileScreen')).EditProfileScreen);
 const DockSettingsScreen = lazyScreen(() => (require('./src/screens/DockSettingsScreen') as typeof import('./src/screens/DockSettingsScreen')).DockSettingsScreen);
 const RoomScreen = lazyScreen(() => (require('./src/screens/RoomScreen') as typeof import('./src/screens/RoomScreen')).RoomScreen);
 
@@ -560,6 +561,8 @@ function Root() {
                   <NotificationsScreen />
                 ) : pg.type === 'alex' ? (
                   <AlexScreen />
+                ) : pg.type === 'editProfile' ? (
+                  <EditProfileScreen />
                 ) : pg.type === 'borders' ? (
                   <BordersScreen />
                 ) : pg.type === 'goLive' ? (

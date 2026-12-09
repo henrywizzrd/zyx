@@ -28,7 +28,7 @@ export function Group({ label, color, children, style }: { label: string; color:
         <Text style={[styles.glassLabel, { color: theme.colors.textSecondary }]}>{label}</Text>
       )}
       <View style={[styles.card, gs]}>
-        <GlassFill radius={18} solid={0.5} slab />
+        <GlassFill radius={20} solid={0.5} slab />
         <View style={{ paddingTop: pop ? 8 : 0 }}>{children}</View>
       </View>
     </View>
@@ -165,10 +165,10 @@ const styles = StyleSheet.create({
   tag: { position: 'absolute', top: -13, left: 12, zIndex: 2, borderRadius: 9, paddingHorizontal: 10, paddingVertical: 2 },
   tagText: { color: '#111111', fontWeight: '900', fontSize: 13 },
   glassLabel: { fontSize: 13, fontWeight: '700', marginBottom: 8, marginLeft: 4 },
-  card: { borderRadius: 18, borderCurve: 'continuous', paddingHorizontal: 14, paddingVertical: 2 },
-  row: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-end', alignItems: 'center', gap: 12, paddingVertical: 13, minHeight: 52 },
+  card: { borderRadius: 20, borderCurve: 'continuous', paddingHorizontal: 14, paddingVertical: 2 },
+  row: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-end', alignItems: 'center', gap: 12, paddingVertical: 12, minHeight: 52 },
   seg: { flexDirection: 'row', overflow: 'hidden' },
-  segItem: { paddingHorizontal: 11, paddingVertical: 6 },
+  segItem: { paddingHorizontal: 12, paddingVertical: 6 },
   segFill: { position: 'absolute', top: 0, bottom: 0, left: 0 },
 });
 

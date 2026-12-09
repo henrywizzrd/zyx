@@ -209,5 +209,5 @@ const styles = StyleSheet.create({
   title: { fontSize: 19, fontWeight: '800', textAlign: 'center' },
   body: { fontSize: 14, lineHeight: 20, textAlign: 'center', marginTop: 6 },
   btn: { height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
-  dot: { position: 'absolute', right: -1, top: -1, width: 13, height: 13, borderRadius: 7, backgroundColor: '#E5484D', borderWidth: 2, borderColor: '#000000' },
+  dot: { position: 'absolute', right: -1, top: -1, width: 13, height: 13, borderRadius: 8, backgroundColor: '#E5484D', borderWidth: 2, borderColor: '#000000' },
 });
