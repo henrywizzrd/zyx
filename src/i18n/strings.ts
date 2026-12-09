@@ -1114,6 +1114,13 @@ export const vi = {
   "country.search": "Tìm quốc gia",
   "country.auto": "Theo điện thoại",
   "country.none": "Không tìm thấy quốc gia nào",
+  "appIcon.shape": "Kiểu chữ",
+  "appIcon.colour": "Màu",
+  "appIcon.seasonal": "Theo mùa",
+  "appIcon.classic": "Cổ điển",
+  "appIcon.light": "Sáng",
+  "appIcon.dark": "Tối",
+  "appIcon.clear": "Trong suốt",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2211,4 +2218,11 @@ export const en: Record<StringKey, string> = {
   "country.search": "Search countries",
   "country.auto": "Same as this phone",
   "country.none": "No country found",
+  "appIcon.shape": "Shape",
+  "appIcon.colour": "Colour",
+  "appIcon.seasonal": "Seasonal",
+  "appIcon.classic": "Classic",
+  "appIcon.light": "Light",
+  "appIcon.dark": "Dark",
+  "appIcon.clear": "Clear",
 };

@@ -247,6 +247,158 @@
               "foregroundImage": "./assets/app-icons/christmas-android-fg.png",
               "backgroundColor": "#C46085"
             }
+          },
+          {
+            "name": "ZyxIndigo",
+            "ios": {
+              "light": "./assets/app-icons/zyx-indigo.png",
+              "dark": "./assets/app-icons/zyx-indigo-dark.png",
+              "tinted": "./assets/app-icons/zyx-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zyx-indigo-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZyxViolet",
+            "ios": {
+              "light": "./assets/app-icons/zyx-violet.png",
+              "dark": "./assets/app-icons/zyx-violet-dark.png",
+              "tinted": "./assets/app-icons/zyx-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zyx-violet-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZyxTeal",
+            "ios": {
+              "light": "./assets/app-icons/zyx-teal.png",
+              "dark": "./assets/app-icons/zyx-teal-dark.png",
+              "tinted": "./assets/app-icons/zyx-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zyx-teal-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZyxRose",
+            "ios": {
+              "light": "./assets/app-icons/zyx-rose.png",
+              "dark": "./assets/app-icons/zyx-rose-dark.png",
+              "tinted": "./assets/app-icons/zyx-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zyx-rose-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZyxEmber",
+            "ios": {
+              "light": "./assets/app-icons/zyx-ember.png",
+              "dark": "./assets/app-icons/zyx-ember-dark.png",
+              "tinted": "./assets/app-icons/zyx-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zyx-ember-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZyxMoss",
+            "ios": {
+              "light": "./assets/app-icons/zyx-moss.png",
+              "dark": "./assets/app-icons/zyx-moss-dark.png",
+              "tinted": "./assets/app-icons/zyx-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zyx-moss-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalIndigo",
+            "ios": {
+              "light": "./assets/app-icons/zxal-indigo.png",
+              "dark": "./assets/app-icons/zxal-indigo-dark.png",
+              "tinted": "./assets/app-icons/zxal-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-indigo-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalViolet",
+            "ios": {
+              "light": "./assets/app-icons/zxal-violet.png",
+              "dark": "./assets/app-icons/zxal-violet-dark.png",
+              "tinted": "./assets/app-icons/zxal-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-violet-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalTeal",
+            "ios": {
+              "light": "./assets/app-icons/zxal-teal.png",
+              "dark": "./assets/app-icons/zxal-teal-dark.png",
+              "tinted": "./assets/app-icons/zxal-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-teal-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalRose",
+            "ios": {
+              "light": "./assets/app-icons/zxal-rose.png",
+              "dark": "./assets/app-icons/zxal-rose-dark.png",
+              "tinted": "./assets/app-icons/zxal-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-rose-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalEmber",
+            "ios": {
+              "light": "./assets/app-icons/zxal-ember.png",
+              "dark": "./assets/app-icons/zxal-ember-dark.png",
+              "tinted": "./assets/app-icons/zxal-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-ember-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalMoss",
+            "ios": {
+              "light": "./assets/app-icons/zxal-moss.png",
+              "dark": "./assets/app-icons/zxal-moss-dark.png",
+              "tinted": "./assets/app-icons/zxal-tinted.png"
+            },
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-moss-android-fg.png",
+              "backgroundColor": "#F2E7C9"
+            }
+          },
+          {
+            "name": "ZxalChristmas",
+            "ios": "./assets/app-icons/zxal-christmas.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/zxal-christmas-android-fg.png",
+              "backgroundColor": "#C61D47"
+            }
           }
         ]
       ],
