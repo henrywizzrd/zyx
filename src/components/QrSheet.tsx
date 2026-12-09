@@ -1,8 +1,11 @@
 // My QR code (Museum / profile card, redesign 07/12): a card with my avatar, Name #tag and a QR code of my profile
 // link (zyx://u/<id>). Another phone scans it with "Scan" (added with the camera in the next build) and gets
 // "Add friend" (= follow; following each other makes you friends) and then "Go to profile".
+// 10/12 (Tyson): the popup is the place to share now — under the code sits the profile link (tap it to copy) with a
+// Share button beside it; the Share tile in the account panel is gone.
 // Drawn with react-native-qrcode-svg (MIT, on top of react-native-svg which the app already has); no native code.
-import React, { useSyncExternalStore } from 'react';
+import React, { useEffect, useState, useSyncExternalStore } from 'react';
+import * as Clipboard from 'expo-clipboard';
 import { Image, Modal, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import QRCode from 'react-native-qrcode-svg';
 import { Ionicons } from '@expo/vector-icons';
@@ -53,6 +56,15 @@ function QrCard() {
   const ink = popMode.ink;
   const { text, textSecondary, accent, onAccent, surface } = theme.colors;
   const link = acc?.id ? userLink(acc.id) : '';
+  const [copied, setCopied] = useState(false);
+  useEffect(() => {
+    if (!copied) return;
+    const id = setTimeout(() => setCopied(false), 1800);
+    return () => clearTimeout(id);
+  }, [copied]);
+  const copy = () => {
+    Clipboard.setStringAsync(link).then(() => setCopied(true)).catch(() => {});
+  };
   return (
     <View style={StyleSheet.absoluteFill}>
       <Pressable style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(0,0,0,0.55)' }]} onPress={() => set(false)} accessibilityLabel={t('common.close')} />
@@ -73,20 +85,26 @@ function QrCard() {
             <Text style={{ color: textSecondary, fontSize: 14, textAlign: 'center', marginVertical: 30 }}>{t('community.needAccount')}</Text>
           )}
           <Text style={{ color: textSecondary, fontSize: 12.5, textAlign: 'center' }}>{t('qr.hint')}</Text>
-          <View style={styles.btns}>
-            {onScan && (
-              <Tap kind="button" radius={22} onPress={() => { set(false); setTimeout(() => onScan?.(), 250); }} style={[styles.btn, { backgroundColor: accent }, pop && { borderWidth: 2.5, borderColor: ink }]}>
-                <Ionicons name="scan-outline" size={17} color={onAccent} />
-                <Text style={{ color: onAccent, fontWeight: '700', fontSize: 15 }}>{t('qr.scan')}</Text>
+          {acc && (
+            <View style={styles.linkRow}>
+              <Tap kind="button" radius={24} onPress={copy} accessibilityLabel={`${link}. ${t('qr.copyHint')}`} style={[styles.link, { backgroundColor: pop ? '#FFFFFF' : theme.colors.bg }, pop && { borderWidth: 2.5, borderColor: ink }]}>
+                <Text numberOfLines={1} ellipsizeMode="middle" style={{ flex: 1, color: pop ? ink : text, fontSize: 14, fontWeight: '600' }}>{link}</Text>
+                <Ionicons name={copied ? 'checkmark' : 'copy-outline'} size={17} color={copied ? '#34C759' : textSecondary} />
               </Tap>
-            )}
-            {acc && (
-              <Tap kind="button" radius={22} onPress={() => Share.share({ message: t('profile.shareText', { name: profile.name, link }) }).catch(() => {})} style={[styles.btn, { backgroundColor: pop ? '#FFFFFF' : theme.colors.bg }, pop && { borderWidth: 2.5, borderColor: ink }]}>
-                <Ionicons name="share-outline" size={17} color={pop ? ink : text} />
-                <Text style={{ color: pop ? ink : text, fontWeight: '700', fontSize: 15 }}>{t('profile.share')}</Text>
+              <Tap kind="button" radius={24} onPress={() => Share.share({ message: t('profile.shareText', { name: profile.name, link }) }).catch(() => {})} accessibilityLabel={t('qr.share')} style={[styles.share, { backgroundColor: accent }, pop && { borderWidth: 2.5, borderColor: ink }]}>
+                <Ionicons name="share-outline" size={20} color={onAccent} />
               </Tap>
-            )}
-          </View>
+            </View>
+          )}
+          {acc && <Text style={{ color: textSecondary, fontSize: 12, textAlign: 'center', marginTop: 8 }}>{t(copied ? 'qr.copied' : 'qr.copyHint')}</Text>}
+          {onScan && (
+            <View style={styles.btns}>
+              <Tap kind="button" radius={22} onPress={() => { set(false); setTimeout(() => onScan?.(), 250); }} style={[styles.btn, { backgroundColor: pop ? '#FFFFFF' : theme.colors.bg }, pop && { borderWidth: 2.5, borderColor: ink }]}>
+                <Ionicons name="scan-outline" size={17} color={pop ? ink : text} />
+                <Text style={{ color: pop ? ink : text, fontWeight: '700', fontSize: 15 }}>{t('qr.scan')}</Text>
+              </Tap>
+            </View>
+          )}
         </View>
         <Tap kind="button" radius={22} onPress={() => set(false)} accessibilityLabel={t('common.close')} style={[styles.close, pop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.16)' }]}>
           <Ionicons name="close" size={22} color={pop ? ink : '#FFFFFF'} />
@@ -101,7 +119,10 @@ const styles = StyleSheet.create({
   card: { width: '100%', maxWidth: 340, borderRadius: 32, padding: 22, alignItems: 'center', borderCurve: 'continuous' },
   avatar: { width: 64, height: 64, borderRadius: 32, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   qr: { marginVertical: 18, padding: 14, borderRadius: 24, backgroundColor: '#FFFFFF' },
-  btns: { flexDirection: 'row', gap: 10, marginTop: 16, alignSelf: 'stretch' },
+  linkRow: { flexDirection: 'row', gap: 8, marginTop: 16, alignSelf: 'stretch' },
+  link: { flex: 1, height: 48, borderRadius: 24, flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 16 },
+  share: { width: 48, height: 48, borderRadius: 24, alignItems: 'center', justifyContent: 'center' },
+  btns: { flexDirection: 'row', gap: 10, marginTop: 12, alignSelf: 'stretch' },
   btn: { flex: 1, height: 46, borderRadius: 23, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   close: { marginTop: 18, width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
 });

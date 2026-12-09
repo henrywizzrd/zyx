@@ -90,6 +90,7 @@ const AppIconScreen = lazyScreen(() => (require('./src/screens/AppIconScreen') a
 const SupportScreen = lazyScreen(() => (require('./src/screens/SupportScreen') as typeof import('./src/screens/SupportScreen')).SupportScreen);
 const ImportScreen = lazyScreen(() => (require('./src/screens/ImportScreen') as typeof import('./src/screens/ImportScreen')).ImportScreen);
 const AlexScreen = lazyScreen(() => (require('./src/screens/AlexScreen') as typeof import('./src/screens/AlexScreen')).AlexScreen);
+const MyCollectionScreen = lazyScreen(() => (require('./src/screens/MyCollectionScreen') as typeof import('./src/screens/MyCollectionScreen')).MyCollectionScreen);
 const BordersScreen = lazyScreen(() => (require('./src/screens/BordersScreen') as typeof import('./src/screens/BordersScreen')).BordersScreen);
 const EditProfileScreen = lazyScreen(() => (require('./src/screens/EditProfileScreen') as typeof import('./src/screens/EditProfileScreen')).EditProfileScreen);
 const DockSettingsScreen = lazyScreen(() => (require('./src/screens/DockSettingsScreen') as typeof import('./src/screens/DockSettingsScreen')).DockSettingsScreen);
@@ -565,6 +566,8 @@ function Root() {
                   <EditProfileScreen />
                 ) : pg.type === 'borders' ? (
                   <BordersScreen />
+                ) : pg.type === 'myCollection' ? (
+                  <MyCollectionScreen />
                 ) : pg.type === 'goLive' ? (
                   <CreateRoomScreen asPage />
                 ) : pg.type === 'settings' ? (

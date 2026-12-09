@@ -1,3 +1,6 @@
+// 10/12 (Tyson): the panel is fixed now — nothing scrolls up or down, a swipe to the right still closes it — and its
+// rows are spread evenly over the height. The Share tile is gone (sharing lives in the QR popup), Streak took its
+// place, and the wide tile is My Collection.
 // 09/12 redesign (Tyson picked the tile mock, "clean"): no banner and no streak chip; the avatar (with its frame) and
 // the name sit in the middle of the panel; every entry is a glass tile in a two-column grid with a thin line icon and
 // a small second line, the streak tile is a wide warm one; Settings and Support are two pills at the bottom. The iOS
@@ -10,7 +13,8 @@
 // Motion: the panel slides in on a no-bounce spring (~300 ms); the rows fade in one after another; Reduce Motion
 // turns it into a plain fade.
 import React, { useEffect, useState } from 'react';
-import { Modal, Pressable, ScrollView, Share, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
@@ -22,11 +26,8 @@ import { SPRING_SETTLE } from '../theme/motion';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useProfile } from '../data/profile';
-import { currentAccount } from '../data/auth';
 import { useUnreadCount } from '../data/notifications';
 import { requestTab } from '../nav/homeEvents';
-import { userLink } from '../data/shareLink';
-import { useActionSheet } from './ActionSheet';
 import { openMyQr } from './QrSheet';
 import { Tap } from './Tap';
 import { RingAvatar } from './StreakAvatar';
@@ -36,6 +37,8 @@ import { useCountry } from '../data/country';
 import { LANGUAGES } from '../i18n';
 import { useStreak } from '../data/streak';
 import { useFrame } from '../data/frames';
+import { CAPACITY, useCollection } from '../data/collection';
+import { DockGlyph } from './DockIcons';
 
 // open from anywhere (the avatar in TopCluster)
 const subs = new Set<() => void>();
@@ -52,12 +55,12 @@ export function AccountDrawer() {
   const [langOpen, setLangOpen] = useState(false);
   const t = useT();
   const { push } = useNav();
-  const sheet = useActionSheet();
   const profile = useProfile();
   const unread = useUnreadCount();
   const reduced = useReducedMotion();
   const insets = useSafeAreaInsets();
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
+  const inCollection = useCollection().filter(Boolean).length;
   const W = Math.min(320, Math.round(width * 0.82)); // room for two tiles side by side
   const streak = useStreak();
   const frame = useFrame();
@@ -118,29 +121,26 @@ export function AccountDrawer() {
   const panelStyle = useAnimatedStyle(() => ({ transform: [{ translateX: x.get() }] }));
   const shadeStyle = useAnimatedStyle(() => ({ opacity: shade.get() }));
 
-  const shareMine = () => {
-    const acc = currentAccount();
-    if (!acc?.id) return sheet.toast(t('community.needAccount'));
-    Share.share({ message: t('profile.shareText', { name: profile.name, link: userLink(acc.id) }) }).catch(() => {});
-  };
-
   // 09/12, bento layout (the first version wrapped into one column on the phone: two half-width tiles plus the gap
   // came out a hair wider than the row, so every tile dropped to its own line). Rows are now built explicitly with
   // flex, no width maths: a tall Notifications tile beside History over My QR, the wide streak tile, then three small
   // squares.
-  type Tile = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; sub?: string; run: () => void; alert?: boolean; warm?: boolean };
-  const T: Record<'noti' | 'history' | 'qr' | 'share' | 'streak' | 'import' | 'settings', Tile> = {
+  type Tile = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; sub?: string; run: () => void; alert?: boolean; warm?: boolean; collection?: boolean };
+  const T: Record<'noti' | 'history' | 'qr' | 'collection' | 'streak' | 'import' | 'settings', Tile> = {
     noti: { icon: 'notifications-outline', label: t('noti.title'), sub: unread ? t('noti.newCount', { n: unread > 99 ? '99+' : String(unread) }) : t('drawer.sub.noti'), run: () => push({ type: 'notifications' }), alert: unread > 0 },
     history: { icon: 'time-outline', label: t('lib.history'), sub: t('drawer.sub.history'), run: () => push({ type: 'stats' }) },
     qr: { icon: 'qr-code-outline', label: t('profile.myQr'), sub: t('drawer.sub.qr'), run: () => setTimeout(openMyQr, 100) },
-    share: { icon: 'share-outline', label: t('drawer.share'), sub: t('drawer.sub.share'), run: shareMine },
-    streak: { icon: 'flame-outline', label: t('streak.borders'), sub: t('drawer.sub.streak', { n: String(streak.current) }), run: () => push({ type: 'borders' }), warm: true },
+    collection: { icon: 'albums-outline', label: t('drawer.collection'), sub: t('drawer.sub.collection', { n: String(inCollection), max: String(CAPACITY) }), run: () => push({ type: 'myCollection' }), collection: true },
+    streak: { icon: 'flame-outline', label: t('drawer.streak'), sub: t('drawer.sub.streak', { n: String(streak.current) }), run: () => push({ type: 'borders' }), warm: true },
     import: { icon: 'download-outline', label: t('drawer.import'), sub: t('drawer.sub.import'), run: () => push({ type: 'import' }) },
     settings: { icon: 'settings-outline', label: t('tab.settings'), sub: t('drawer.sub.settings'), run: () => push({ type: 'settings' }) },
   };
   const tileBg = dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.6)';
   const tileLine = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)';
   const GAP = 10;
+  // room for the tiles: the height minus the avatar block and the bottom controls
+  const small = height < 760;
+  const rowH = Math.max(64, Math.min(96, Math.floor((height - insets.top - insets.bottom - (small ? 150 : 180) - 190 - GAP * 3) / 4)));
   let order = 0;
   // one tile; `h` = its height, `big` = the tall one (larger icon and title), `small` = icon over a short label
   const tile = (r: Tile, h: number, kind: 'big' | 'std' | 'small' = 'std') => (
@@ -150,10 +150,11 @@ export function AccountDrawer() {
         radius={22}
         onPress={go(r.run)}
         accessibilityLabel={r.sub ? `${r.label}, ${r.sub}` : r.label}
-        style={[styles.tile, { height: h, backgroundColor: r.warm ? 'rgba(242,154,46,0.2)' : tileBg, borderColor: r.warm ? 'rgba(242,154,46,0.4)' : tileLine }, kind === 'small' && { padding: 12 }]}
+        style={[styles.tile, { height: h, backgroundColor: r.warm ? 'rgba(242,154,46,0.2)' : tileBg, borderColor: r.warm ? 'rgba(242,154,46,0.4)' : r.collection ? 'rgba(200,180,255,0.34)' : tileLine, overflow: 'hidden' }, kind === 'small' && { padding: 12 }]}
       >
+        {r.collection && <LinearGradient colors={['rgba(96,76,210,0.55)', 'rgba(204,74,146,0.42)', 'rgba(240,150,70,0.4)']} locations={[0, 0.6, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <View style={{ alignSelf: 'flex-start' }}>
-          <Ionicons name={r.icon} size={kind === 'big' ? 28 : 22} color={text} />
+          {r.collection ? <DockGlyph id="library" size={24} color={text} /> : <Ionicons name={r.icon} size={kind === 'big' ? 28 : 22} color={text} />}
           {r.alert && <View style={[styles.dot, { borderColor: dark ? '#2A2B33' : '#FFFFFF' }]} />}
         </View>
         <View>
@@ -181,10 +182,12 @@ export function AccountDrawer() {
             <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
             {/* a small handle on the left edge: the panel closes with a swipe to the right (no ✕, 08/12) */}
             <View style={[styles.handle, { backgroundColor: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.2)' }]} />
-            <ScrollView bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + 28, paddingHorizontal: 16, paddingBottom: 16 }}>
+            {/* 10/12: fixed, no scrolling. The avatar block, the four rows of tiles and the bottom controls share the
+                height; the tiles take what is left, between 64 and 96 points each. */}
+            <View style={{ flex: 1, paddingTop: insets.top + (small ? 16 : 28), paddingHorizontal: 16, justifyContent: 'space-between' }}>
               <Tap kind="card" radius={22} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name} style={styles.me}>
-                <RingAvatar size={84} ring={streak.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
-                <Text numberOfLines={1} style={{ color: text, fontSize: 21, fontWeight: '800', marginTop: 22, maxWidth: W - 48 }}>
+                <RingAvatar size={small ? 68 : 84} ring={streak.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
+                <Text numberOfLines={1} style={{ color: text, fontSize: 21, fontWeight: '800', marginTop: small ? 14 : 22, maxWidth: W - 48 }}>
                   {profile.name}
                   {profile.tag ? <Text style={{ color: soft, fontSize: 15, fontWeight: '600' }}>{`  #${profile.tag}`}</Text> : null}
                 </Text>
@@ -193,24 +196,24 @@ export function AccountDrawer() {
                   <Ionicons name="chevron-forward" size={13} color={theme.colors.accentText} />
                 </View>
               </Tap>
-              {/* 09/12, Tyson's order: Notifications | My QR, Import | Share, the wide streak tile, History | Settings.
-                  Every tile is the same size now; Edit Home moved to the bottom beside Support. */}
+              {/* 10/12, Tyson's order: Notifications | My QR, Import | Streak, the wide My Collection tile, History | Settings */}
               <View style={{ gap: GAP }}>
                 <View style={{ flexDirection: 'row', gap: GAP }}>
-                  {tile(T.noti, 88)}
-                  {tile(T.qr, 88)}
+                  {tile(T.noti, rowH)}
+                  {tile(T.qr, rowH)}
                 </View>
                 <View style={{ flexDirection: 'row', gap: GAP }}>
-                  {tile(T.import, 88)}
-                  {tile(T.share, 88)}
+                  {tile(T.import, rowH)}
+                  {tile(T.streak, rowH)}
                 </View>
-                <View style={{ height: 88 }}>{tile(T.streak, 88)}</View>
+                <View style={{ height: rowH }}>{tile(T.collection, rowH)}</View>
                 <View style={{ flexDirection: 'row', gap: GAP }}>
-                  {tile(T.history, 88)}
-                  {tile(T.settings, 88)}
+                  {tile(T.history, rowH)}
+                  {tile(T.settings, rowH)}
                 </View>
               </View>
-            </ScrollView>
+              <View />
+            </View>
             {/* 09/12 (Tyson): country on the left, app language on the right, in the gap above the two pills. Both show
                 their short code; Alex suggests music for the country (data/alexBrain.ts). */}
             <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8 }}>
@@ -252,7 +255,7 @@ export function AccountDrawer() {
 const styles = StyleSheet.create({
   panel: { position: 'absolute', top: 0, bottom: 0, right: 0, borderTopLeftRadius: 34, borderBottomLeftRadius: 34, borderCurve: 'continuous', borderLeftWidth: StyleSheet.hairlineWidth, overflow: 'hidden' },
   handle: { position: 'absolute', left: 7, top: '50%', marginTop: -22, width: 4, height: 44, borderRadius: 2 },
-  me: { alignItems: 'center', paddingTop: 14, paddingBottom: 6, marginBottom: 16 },
+  me: { alignItems: 'center', paddingTop: 8, paddingBottom: 6 },
   tile: { borderRadius: 22, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, padding: 14, justifyContent: 'space-between' },
   dot: { position: 'absolute', left: 15, top: -1, width: 10, height: 10, borderRadius: 5, backgroundColor: '#FF5A52', borderWidth: 2 },
   chip: { flex: 1, height: 40, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12 },

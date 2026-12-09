@@ -1,0 +1,345 @@
+// My Collection (10/12/2026, Tyson's idea and approved HTML prototype): a globe that fills the screen, covered in cards
+// for favourite songs and playlists. "+" opens the Library sheet: a tap on a playlist shows its songs to pick from,
+// holding a playlist puts the whole playlist on the globe as one card with a "Playlist" tag. A tap on an empty card adds
+// into that exact place. A tap on a filled card shows it large with Play / Move / Remove. Edit: tap an item, then tap
+// where it goes (two items swap). Private, kept on the device (data/collection.ts).
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Alert, FlatList, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Ionicons } from '@expo/vector-icons';
+import { BlurView } from 'expo-blur';
+import { Image } from 'expo-image';
+import type { SkImage } from '@shopify/react-native-skia';
+import Animated, { Easing, FadeIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useT } from '../i18n';
+import { useNav } from '../nav/Nav';
+import { useAnimatedBack } from '../nav/SwipeBack';
+import { usePlayerPick } from '../player/PlayerProvider';
+import { useLibrary, type LibraryEntry } from '../data/library';
+import { getLikedTracks, getPlaylistTracks } from '../data/db';
+import type { Track } from '../data/mock';
+import { CAPACITY, addToCollection, collectionHas, removeFromCollection, songOf, swapPlaces, trackOf, useCollection, type CollectionItem, type CollectionList } from '../data/collection';
+import { Globe, type GlobeHandle } from '../components/collection/Globe';
+import { GlobeTexture } from '../components/collection/globeTexture';
+import { Tap } from '../components/Tap';
+import { useContentInsets } from '../components/FloatingDock';
+import { hapticPress, hapticSnap, hapticTick } from '../components/haptics';
+import { showToast } from '../components/toastBridge';
+
+const INK = '#FFFFFF';
+const SOFT = 'rgba(255,255,255,0.62)';
+const GLASS = 'rgba(40,36,56,0.72)';
+
+const listOf = (e: LibraryEntry): CollectionList | null =>
+  e.kind === 'artist'
+    ? null
+    : { kind: 'list', source: e.kind === 'liked' ? 'liked' : e.kind === 'local' ? 'local' : 'yt', listKind: e.kind === 'album' ? 'album' : 'playlist', id: e.id, title: e.title, thumb: e.thumb, count: e.subtitle };
+
+function Thumb({ uri, title, size, radius }: { uri?: string; title: string; size: number; radius: number }) {
+  return (
+    <View style={{ width: size, height: size, borderRadius: radius, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: 'rgba(255,255,255,0.12)', alignItems: 'center', justifyContent: 'center' }}>
+      {uri ? <Image source={{ uri }} style={StyleSheet.absoluteFill} contentFit="cover" /> : <Text style={{ color: INK, fontSize: size * 0.4, fontWeight: '800' }}>{(title.trim()[0] ?? '♪').toUpperCase()}</Text>}
+    </View>
+  );
+}
+
+export function MyCollectionScreen() {
+  const t = useT();
+  const insets = useSafeAreaInsets();
+  const pad = useContentInsets(); // keeps the hint clear of the floating dock and mini player
+  const { pop: popPage, push } = useNav();
+  const goBack = useAnimatedBack() ?? popPage;
+  const { playTrack } = usePlayerPick('playTrack');
+  const items = useCollection();
+  const used = items.filter(Boolean).length;
+  const globe = useRef<GlobeHandle>(null);
+
+  // the flat picture of the surface; rebuilt in small steps as cards change and covers arrive
+  const tex = useRef<GlobeTexture | null>(null);
+  const [image, setImage] = useState<SkImage | null>(null);
+  useEffect(() => {
+    const g = new GlobeTexture();
+    tex.current = g;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const snap = () => {
+      timer = null;
+      setImage(g.image());
+    };
+    g.onChange = () => {
+      if (!timer) timer = setTimeout(snap, 220); // covers arrive in bursts: one new picture per burst
+    };
+    return () => {
+      if (timer) clearTimeout(timer);
+      g.dispose();
+      tex.current = null;
+    };
+  }, []);
+  useEffect(() => {
+    tex.current?.sync(items);
+  }, [items]);
+
+  const [editing, setEditing] = useState(false);
+  const [picked, setPicked] = useState<number | null>(null);
+  const [target, setTarget] = useState<number | null>(null); // the empty place a tap chose to fill
+  const [libOpen, setLibOpen] = useState(false);
+  const [detail, setDetail] = useState<number | null>(null);
+
+  // a cover that flies from the bottom of the screen into the globe when something is added
+  const fly = useSharedValue(0);
+  const [flying, setFlying] = useState<CollectionItem | null>(null);
+  const flyStyle = useAnimatedStyle(() => {
+    const p = fly.get();
+    return { opacity: p <= 0 || p >= 1 ? 0 : Math.min(1, p * 6, (1 - p) * 8), transform: [{ translateY: -p * 300 }, { translateX: Math.sin(p * Math.PI) * 26 }, { scale: 1.15 - p * 0.45 }] };
+  });
+
+  const add = (it: CollectionItem) => {
+    const at = addToCollection(it, target ?? undefined);
+    setTarget(null);
+    if (at === -2) return showToast('collection.already');
+    if (at === -1) {
+      Alert.alert(t('collection.fullTitle'), t('collection.fullMsg', { max: String(CAPACITY) }), [
+        { text: 'OK', style: 'cancel' },
+        { text: t('collection.edit'), onPress: () => { setLibOpen(false); setEditing(true); } },
+      ]);
+      return;
+    }
+    hapticSnap();
+    setLibOpen(false);
+    setFlying(it);
+    fly.set(0);
+    fly.set(withTiming(1, { duration: 900, easing: Easing.bezier(0.45, 0, 0.25, 1) }));
+    globe.current?.face(at, () => globe.current?.pop(at));
+  };
+
+  const onTap = (place: number) => {
+    const it = items[place];
+    if (editing) {
+      if (picked === null) {
+        if (!it) return;
+        hapticTick();
+        setPicked(place);
+        return;
+      }
+      if (picked !== place) {
+        swapPlaces(picked, place);
+        hapticSnap();
+        globe.current?.pop(place);
+      }
+      setPicked(null);
+      return;
+    }
+    hapticTick();
+    if (!it) {
+      setTarget(place);
+      globe.current?.face(place);
+      setTimeout(() => setLibOpen(true), 260);
+      return;
+    }
+    globe.current?.face(place);
+    setTimeout(() => setDetail(place), 320);
+  };
+
+  const shown = detail !== null ? items[detail] : null;
+  const play = () => {
+    if (!shown) return;
+    setDetail(null);
+    if (shown.kind === 'song') playTrack(trackOf(shown));
+    else push({ type: 'collection', source: shown.source, kind: shown.listKind, id: shown.id, title: shown.title, thumb: shown.thumb });
+  };
+
+  return (
+    <View style={{ flex: 1, backgroundColor: '#07060B' }}>
+      <Globe ref={globe} image={image} picked={editing ? picked : target} onTap={onTap} />
+      {/* top and bottom fade so the header and the hint stay readable over the cards */}
+      <View pointerEvents="none" style={[styles.fadeTop, { height: insets.top + 110 }]} />
+
+      <View pointerEvents="box-none" style={[styles.header, { paddingTop: insets.top + 8 }]}>
+        <Tap kind="button" radius={20} onPress={goBack} accessibilityLabel={t('common.close')} style={styles.round}>
+          <Ionicons name="chevron-back" size={22} color={INK} />
+        </Tap>
+        <View pointerEvents="none" style={{ flex: 1, marginLeft: 12 }}>
+          <Text numberOfLines={1} style={styles.title}>{t('collection.title')}</Text>
+          <Text style={styles.count}>{t('collection.count', { n: String(used), max: String(CAPACITY) })}</Text>
+        </View>
+        <Tap kind="button" radius={20} onPress={() => { setEditing((v) => !v); setPicked(null); setTarget(null); }} accessibilityLabel={t(editing ? 'collection.done' : 'collection.edit')} style={[styles.pill, editing && { backgroundColor: INK }]}>
+          <Text style={{ color: editing ? '#111111' : INK, fontSize: 15, fontWeight: '600' }}>{t(editing ? 'collection.done' : 'collection.edit')}</Text>
+        </Tap>
+        <Tap kind="button" radius={20} onPress={() => { setTarget(null); setLibOpen(true); }} accessibilityLabel={t('collection.add')} style={[styles.round, { backgroundColor: INK, marginLeft: 8 }]}>
+          <Ionicons name="add" size={26} color="#111111" />
+        </Tap>
+      </View>
+
+      <View pointerEvents="none" style={[styles.hint, { bottom: Math.max(insets.bottom + 24, pad.bottom + 12) }]}>
+        <Text numberOfLines={1} style={{ color: '#D6D3E2', fontSize: 12, fontWeight: '500' }}>{t(editing ? 'collection.hintEdit' : 'collection.hint')}</Text>
+      </View>
+
+      {flying && (
+        <Animated.View pointerEvents="none" style={[styles.fly, { bottom: Math.max(insets.bottom + 90, pad.bottom + 70) }, flyStyle]}>
+          <Thumb uri={flying.thumb} title={flying.title} size={72} radius={16} />
+        </Animated.View>
+      )}
+
+      <LibrarySheet visible={libOpen} forPlace={target !== null} onClose={() => { setLibOpen(false); setTarget(null); }} onAdd={add} />
+
+      {/* a filled card, large */}
+      <Modal visible={!!shown} transparent animationType="fade" statusBarTranslucent onRequestClose={() => setDetail(null)}>
+        <View style={styles.center}>
+          <BlurView intensity={22} tint="dark" style={StyleSheet.absoluteFill} />
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(5,4,10,0.5)' }]} />
+          <Pressable style={StyleSheet.absoluteFill} onPress={() => setDetail(null)} accessibilityLabel={t('common.close')} />
+          {shown && (
+            <Animated.View entering={FadeIn.duration(180)} style={styles.card}>
+              <Thumb uri={shown.thumb} title={shown.title} size={216} radius={32} />
+              <Text numberOfLines={2} style={{ color: INK, fontSize: 22, fontWeight: '800', marginTop: 16, alignSelf: 'stretch' }}>{shown.title}</Text>
+              <Text numberOfLines={1} style={{ color: '#C2BFD0', fontSize: 15, marginTop: 4, alignSelf: 'stretch' }}>
+                {shown.kind === 'song' ? shown.artist : shown.count && /^\d+$/.test(shown.count) ? t('sheet.songsCount', { n: shown.count }) : shown.count ?? ''}
+              </Text>
+              {shown.kind === 'list' && (
+                <View style={styles.tag}>
+                  <Text style={{ color: INK, fontSize: 12, fontWeight: '600' }}>{t(shown.listKind === 'album' ? 'collection.tagAlbum' : 'collection.tagPlaylist')}</Text>
+                </View>
+              )}
+              <View style={{ flexDirection: 'row', gap: 8, marginTop: 16, alignSelf: 'stretch' }}>
+                <Tap kind="button" radius={22} onPress={play} style={[styles.btn, { backgroundColor: INK }]}>
+                  <Text style={{ color: '#111111', fontSize: 14, fontWeight: '700' }}>{t(shown.kind === 'song' ? 'collection.play' : 'collection.open')}</Text>
+                </Tap>
+                <Tap kind="button" radius={22} onPress={() => { const at = detail; setDetail(null); setEditing(true); setPicked(at); }} style={[styles.btn, styles.ghost]}>
+                  <Text style={{ color: INK, fontSize: 14, fontWeight: '700' }}>{t('collection.move')}</Text>
+                </Tap>
+                <Tap kind="button" radius={22} onPress={() => { if (detail !== null) removeFromCollection(detail); hapticPress(); setDetail(null); }} style={[styles.btn, styles.ghost]}>
+                  <Text style={{ color: INK, fontSize: 14, fontWeight: '700' }}>{t('collection.remove')}</Text>
+                </Tap>
+              </View>
+            </Animated.View>
+          )}
+        </View>
+      </Modal>
+    </View>
+  );
+}
+
+// The Library as a sheet from the bottom. Rows: Liked Songs, my playlists, saved albums and playlists.
+function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean; forPlace: boolean; onClose: () => void; onAdd: (it: CollectionItem) => void }) {
+  const t = useT();
+  const insets = useSafeAreaInsets();
+  const library = useLibrary();
+  const collection = useCollection(); // so the "in Collection" marks stay current
+  const [inside, setInside] = useState<LibraryEntry | null>(null);
+  useEffect(() => {
+    if (!visible) setInside(null);
+  }, [visible]);
+  const lists = useMemo(() => library.filter((e) => e.kind !== 'artist'), [library]);
+  const tracks: Track[] = useMemo(() => {
+    if (!inside) return [];
+    return inside.kind === 'liked' ? getLikedTracks() : inside.kind === 'local' ? getPlaylistTracks(inside.id) : [];
+  }, [inside]);
+  const canOpen = (e: LibraryEntry) => e.kind === 'liked' || e.kind === 'local';
+  void collection;
+
+  return (
+    <Modal visible={visible} transparent animationType="slide" statusBarTranslucent onRequestClose={() => (inside ? setInside(null) : onClose())}>
+      <View style={{ flex: 1, justifyContent: 'flex-end' }}>
+        <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel={t('common.close')} />
+        <View style={styles.sheet}>
+          <BlurView intensity={60} tint="dark" style={StyleSheet.absoluteFill} />
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(30,27,42,0.86)' }]} />
+          <View style={styles.grab} />
+          <View style={styles.sheetTop}>
+            {inside && (
+              <Tap kind="button" radius={18} onPress={() => setInside(null)} accessibilityLabel={t('collection.library')} style={{ flexDirection: 'row', alignItems: 'center', height: 36, marginRight: 4 }}>
+                <Ionicons name="chevron-back" size={22} color={INK} />
+              </Tap>
+            )}
+            <Text numberOfLines={1} style={{ flex: 1, color: INK, fontSize: 22, fontWeight: '800' }}>{inside ? inside.title : t('collection.library')}</Text>
+            <Tap kind="button" radius={18} onPress={onClose} accessibilityLabel={t('common.close')} style={styles.close}>
+              <Ionicons name="close" size={18} color={INK} />
+            </Tap>
+          </View>
+          <Text style={{ color: SOFT, fontSize: 13, paddingHorizontal: 16, paddingBottom: 8 }}>
+            {inside ? t('collection.songs', { n: String(tracks.length) }) : t(forPlace ? 'collection.libSubPlace' : 'collection.libSub')}
+          </Text>
+          {inside ? (
+            <FlatList
+              data={tracks}
+              keyExtractor={(x, i) => `${x.id}:${i}`}
+              contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: insets.bottom + 16 }}
+              ListEmptyComponent={<Text style={{ color: SOFT, fontSize: 14, textAlign: 'center', marginTop: 40 }}>{t('collection.noSongs')}</Text>}
+              renderItem={({ item }) => {
+                const it = songOf(item);
+                const has = collectionHas(it);
+                return (
+                  <Pressable onPress={() => !has && onAdd(it)} style={({ pressed }) => [styles.row, pressed && { opacity: 0.7 }]} accessibilityLabel={`${item.title}, ${item.artist}`}>
+                    <Thumb uri={item.thumb} title={item.title} size={52} radius={10} />
+                    <View style={{ flex: 1, minWidth: 0 }}>
+                      <Text numberOfLines={1} style={styles.rowTitle}>{item.title}</Text>
+                      <Text numberOfLines={1} style={styles.rowSub}>{item.artist}</Text>
+                    </View>
+                    <View style={[styles.plus, has && { backgroundColor: '#34C759' }]}>
+                      <Ionicons name={has ? 'checkmark' : 'add'} size={18} color={INK} />
+                    </View>
+                  </Pressable>
+                );
+              }}
+            />
+          ) : (
+            <FlatList
+              data={lists}
+              keyExtractor={(x) => x.key}
+              contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: insets.bottom + 16 }}
+              renderItem={({ item }) => {
+                const it = listOf(item)!;
+                const has = collectionHas(it);
+                const n = /^\d+$/.test(item.subtitle) ? t('sheet.songsCount', { n: item.subtitle }) : item.subtitle;
+                return (
+                  <Pressable
+                    onPress={() => (canOpen(item) ? setInside(item) : showToast('collection.holdToAdd'))}
+                    onLongPress={() => { hapticPress(); onAdd(it); }}
+                    delayLongPress={450}
+                    style={({ pressed }) => [styles.row, pressed && { transform: [{ scale: 0.97 }], opacity: 0.85 }]}
+                    accessibilityLabel={item.title}
+                    accessibilityHint={t('collection.holdToAdd')}
+                  >
+                    <Thumb uri={item.thumb} title={item.title} size={52} radius={10} />
+                    <View style={{ flex: 1, minWidth: 0 }}>
+                      <Text numberOfLines={1} style={styles.rowTitle}>{item.kind === 'liked' ? t('lib.liked') : item.title}</Text>
+                      <Text numberOfLines={1} style={styles.rowSub}>
+                        {t(item.kind === 'album' ? 'collection.tagAlbum' : 'collection.tagPlaylist')}
+                        {n ? ` · ${n}` : ''}
+                        {has ? ` · ${t('collection.inCollection')}` : ''}
+                      </Text>
+                    </View>
+                    {canOpen(item) && <Ionicons name="chevron-forward" size={18} color="#6F6C7E" />}
+                  </Pressable>
+                );
+              }}
+            />
+          )}
+        </View>
+      </View>
+    </Modal>
+  );
+}
+
+const styles = StyleSheet.create({
+  fadeTop: { position: 'absolute', left: 0, right: 0, top: 0, experimental_backgroundImage: 'linear-gradient(180deg, rgba(7,6,11,0.92) 0%, rgba(7,6,11,0) 100%)' },
+  header: { position: 'absolute', left: 0, right: 0, top: 0, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center' },
+  title: { color: INK, fontSize: 26, fontWeight: '800', letterSpacing: -0.3 },
+  count: { color: '#A9A6B8', fontSize: 13, marginTop: 2, fontVariant: ['tabular-nums'] },
+  round: { width: 40, height: 40, borderRadius: 20, backgroundColor: GLASS, alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.14)' },
+  pill: { height: 40, paddingHorizontal: 16, borderRadius: 20, backgroundColor: GLASS, alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.14)' },
+  hint: { position: 'absolute', alignSelf: 'center', paddingHorizontal: 14, paddingVertical: 8, borderRadius: 16, backgroundColor: 'rgba(20,18,30,0.78)', maxWidth: '92%' },
+  fly: { position: 'absolute', alignSelf: 'center' },
+  center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  card: { width: 248, borderRadius: 44, borderCurve: 'continuous', padding: 16, backgroundColor: 'rgba(58,54,72,0.94)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.18)', alignItems: 'center' },
+  tag: { alignSelf: 'flex-start', marginTop: 8, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 10, backgroundColor: 'rgba(255,255,255,0.16)' },
+  btn: { flex: 1, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
+  ghost: { backgroundColor: 'rgba(255,255,255,0.14)' },
+  sheet: { height: '74%', borderTopLeftRadius: 28, borderTopRightRadius: 28, borderCurve: 'continuous', overflow: 'hidden' },
+  grab: { width: 36, height: 5, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.3)', alignSelf: 'center', marginTop: 8 },
+  sheetTop: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 12, paddingBottom: 8 },
+  close: { width: 36, height: 36, borderRadius: 18, backgroundColor: 'rgba(255,255,255,0.12)', alignItems: 'center', justifyContent: 'center' },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 8, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: 'rgba(255,255,255,0.08)' },
+  rowTitle: { color: INK, fontSize: 16, fontWeight: '600' },
+  rowSub: { color: '#A9A6B8', fontSize: 13, marginTop: 2 },
+  plus: { width: 32, height: 32, borderRadius: 16, backgroundColor: 'rgba(255,255,255,0.14)', alignItems: 'center', justifyContent: 'center' },
+});
