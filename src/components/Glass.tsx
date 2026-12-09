@@ -265,15 +265,18 @@ export function GlassFill({
   if (material === 'liquid' && LG && real && (dock || theme.glass.cardsIos === true)) {
     const crop = theme.glass.rim === false ? 4 : 0;
     const tint = g.level > 0.02 || solid > 0 ? `rgba(${glassRgb},${(0.22 * g.level + solid * 0.08).toFixed(2)})` : undefined;
+    // 09/12 ("the dock's rim is jagged"): circular corners here too. On a capsule (dock, mini player) iOS's "continuous"
+    // corner is a visibly different curve from the round end the glass draws its bright rim along, so the clip shaved
+    // the rim off round both ends: a line along the straight edges that broke up on the curves
     return (
-      <View pointerEvents="none" style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, overflow: crop ? 'hidden' : 'visible' }]}>
+      <View pointerEvents="none" style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, overflow: crop ? 'hidden' : 'visible' }]}>
         <LG.GlassView
           key={liquidEpoch}
           pointerEvents="none"
           glassEffectStyle="clear"
           tintColor={tint}
           colorScheme={dark ? 'dark' : 'light'}
-          style={[{ position: 'absolute', left: -crop, top: -crop, right: -crop, bottom: -crop, borderRadius: radius + crop, overflow: 'hidden' }, SQUIRCLE]}
+          style={[{ position: 'absolute', left: -crop, top: -crop, right: -crop, bottom: -crop, borderRadius: radius + crop, overflow: 'hidden' }, EDGE]}
         />
       </View>
     );
