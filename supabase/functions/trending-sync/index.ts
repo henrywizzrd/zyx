@@ -29,8 +29,8 @@ function weekStart(d: Date): string {
   return x.toISOString().slice(0, 10);
 }
 
-async function browse(body: Record<string, unknown>) {
-  const res = await fetch('https://music.youtube.com/youtubei/v1/browse?prettyPrint=false', {
+async function browse(body: Record<string, unknown>, endpoint = 'browse') {
+  const res = await fetch(`https://music.youtube.com/youtubei/v1/${endpoint}?prettyPrint=false`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -73,6 +73,22 @@ function summary(data: any) {
   walk(data);
   const text = JSON.stringify(data);
   return { bytes: text.length, top: Object.keys(data ?? {}), renderers: Object.fromEntries(Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 40)), start: text.slice(0, 500) };
+}
+
+// ?probe also tries the other way to a country's chart: searching for its "Top 100 Songs" playlist
+async function searchProbe(q: string) {
+  const data = await browse({ query: q }, 'search');
+  const hits: { id: string; title: string; sub: string }[] = [];
+  for (const it of [...findAll(data, 'musicCardShelfRenderer'), ...findAll(data, 'musicResponsiveListItemRenderer')]) {
+    const id: string = it?.navigationEndpoint?.browseEndpoint?.browseId ?? it?.title?.runs?.[0]?.navigationEndpoint?.browseEndpoint?.browseId ?? findAll(it?.flexColumns?.[0], 'browseEndpoint')[0]?.browseId ?? '';
+    const cols = (it?.flexColumns ?? []).map((c: any) => runsText(c?.musicResponsiveListItemFlexColumnRenderer?.text));
+    const title = runsText(it?.title) || cols[0] || '';
+    const sub = runsText(it?.subtitle) || cols[1] || '';
+    if (id.startsWith('VL')) hits.push({ id, title, sub });
+  }
+  const first = hits.find((h) => /top 100 songs/i.test(h.title)) ?? hits[0];
+  const songs = first ? await playlistSongs(first.id).catch((e) => String(e)) : [];
+  return { q, hits: hits.slice(0, 8), tried: first ?? null, songs: Array.isArray(songs) ? songs.length : songs, first: Array.isArray(songs) ? songs.slice(0, 3) : [], page: summary(data) };
 }
 
 type Cand = { id: string; title: string; sub: string; shelf: string; score: number };
@@ -133,7 +149,10 @@ Deno.serve(async (req) => {
   if (probe) {
     try {
       const r = await readCountry(probe.toUpperCase());
-      return json({ country: probe.toUpperCase(), shelves: r.shelves, playlists: r.cands.slice(0, 12), chosen: r.pick, songs: r.rows.length, first: r.rows.slice(0, 5), page: summary(r.data) });
+      // what the Charts page says when it has no charts (a notice with a button), and the search route
+      const notice = [...findAll(r.data, 'messageRenderer'), ...findAll(r.data, 'buttonRenderer')].map((m: any) => [runsText(m?.text), runsText(m?.subtext?.messageSubtextRenderer?.text), m?.navigationEndpoint?.urlEndpoint?.url ?? m?.navigationEndpoint?.browseEndpoint?.browseId].filter(Boolean).join(' | '));
+      const search = await searchProbe(url.searchParams.get('q') ?? 'Top 100 Songs Vietnam').catch((e) => ({ error: String(e) }));
+      return json({ country: probe.toUpperCase(), shelves: r.shelves, playlists: r.cands.slice(0, 12), chosen: r.pick, songs: r.rows.length, first: r.rows.slice(0, 5), notice, search, page: { ...summary(r.data), start: undefined } });
     } catch (e) {
       return json({ country: probe.toUpperCase(), error: String(e) });
     }
