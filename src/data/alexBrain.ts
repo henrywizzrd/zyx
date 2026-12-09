@@ -17,6 +17,7 @@ import { dayKey } from './streak';
 import type { AlexMood } from './alex';
 import { searchPlaylists, type Card } from '../music/ytmusic';
 import { log } from './applog';
+import { countryName, getCountry, useCountry } from './country';
 
 export type AlexPhase = 'morning' | 'busy' | 'lunch' | 'fun' | 'bed' | 'asleep';
 
@@ -72,35 +73,52 @@ export function useAlexNow() {
 
 // ---- the playlist he suggests
 const isStudent = () => ['school', 'uni'].includes(kvGet<string>('onboard.job') ?? '');
-const BASE: Record<Exclude<AlexPhase, 'asleep'>, () => string> = {
+// 09/12 (Tyson): the search follows the listener's country (data/country.ts). Vietnam keeps its Vietnamese searches;
+// every other country searches in English with the country's name added, so the playlists come from there
+// ("focus work music playlist Japan"). Countries where English is the everyday language get the plain English search.
+const BASE_VI: Record<Exclude<AlexPhase, 'asleep'>, () => string> = {
   morning: () => 'playlist nhạc buổi sáng năng lượng',
   busy: () => (isStudent() ? 'playlist nhạc học bài tập trung' : 'playlist nhạc làm việc tập trung'),
   lunch: () => 'playlist nhạc chill nghỉ trưa',
   fun: () => 'playlist nhạc giải trí sôi động',
   bed: () => 'playlist nhạc dễ ngủ',
 };
+const BASE_EN: Record<Exclude<AlexPhase, 'asleep'>, () => string> = {
+  morning: () => 'morning energy music playlist',
+  busy: () => (isStudent() ? 'study focus music playlist' : 'focus work music playlist'),
+  lunch: () => 'chill lunch break music playlist',
+  fun: () => 'upbeat feel good music playlist',
+  bed: () => 'sleep relaxing music playlist',
+};
+const ENGLISH_HOME = ['US', 'GB', 'AU', 'CA', 'NZ', 'IE'];
+function baseFor(phase: Exclude<AlexPhase, 'asleep'>, country: string): string {
+  if (country === 'VN') return BASE_VI[phase]();
+  const en = BASE_EN[phase]();
+  return !country || ENGLISH_HOME.includes(country) ? en : `${en} ${countryName(country)}`;
+}
 function taste(): string {
   const genres = kvGet<string[]>('zyx.favGenres') ?? [];
   if (genres.length) return genres[new Date().getDate() % genres.length]; // a different favourite each day
   return getTopArtists(30, 1)[0]?.artist ?? '';
 }
-const K_PICK = 'alex.pick'; // { day, phase, card }
+const K_PICK = 'alex.pick'; // { day, phase, country, card }
 const inflight = new Map<string, Promise<Card | null>>();
 async function pickFor(phase: Exclude<AlexPhase, 'asleep'>): Promise<Card | null> {
   const day = dayKey();
-  const saved = kvGet<{ day: string; phase: string; card: Card }>(K_PICK);
-  if (saved && saved.day === day && saved.phase === phase) return saved.card;
-  const key = `${day}:${phase}`;
+  const country = getCountry();
+  const saved = kvGet<{ day: string; phase: string; country?: string; card: Card }>(K_PICK);
+  if (saved && saved.day === day && saved.phase === phase && (saved.country ?? '') === country) return saved.card;
+  const key = `${day}:${phase}:${country}`;
   let p = inflight.get(key);
   if (!p) {
     p = (async () => {
-      const base = BASE[phase]();
+      const base = baseFor(phase, country);
       const tt = taste();
       let list = tt ? await searchPlaylists(`${base} ${tt}`).catch(() => [] as Card[]) : [];
       if (!list.length) list = await searchPlaylists(base).catch(() => [] as Card[]);
       const card = list.find((c) => c.thumb) ?? list[0] ?? null;
-      if (card) kvSet(K_PICK, { day, phase, card });
-      log('ui', `alex: ${phase} → ${card ? card.title : 'no playlist'}${tt ? ` (taste: ${tt})` : ''}`);
+      if (card) kvSet(K_PICK, { day, phase, country, card });
+      log('ui', `alex: ${phase} → ${card ? card.title : 'no playlist'} (country: ${country || '?'}${tt ? `, taste: ${tt}` : ''})`);
       return card;
     })();
     inflight.set(key, p);
@@ -112,9 +130,10 @@ async function pickFor(phase: Exclude<AlexPhase, 'asleep'>): Promise<Card | null
 // What the bubble says: the phase, his mood, and the playlist once it is known (null while loading / when asleep)
 export function useAlexSay(): { phase: AlexPhase; mood: AlexMood; card: Card | null } {
   const { phase, mood } = useAlexNow();
+  const country = useCountry();
   const [card, setCard] = useState<Card | null>(() => {
-    const s = kvGet<{ day: string; phase: string; card: Card }>(K_PICK);
-    return s && s.day === dayKey() && s.phase === phase ? s.card : null;
+    const s = kvGet<{ day: string; phase: string; country?: string; card: Card }>(K_PICK);
+    return s && s.day === dayKey() && s.phase === phase && (s.country ?? '') === country ? s.card : null;
   });
   useEffect(() => {
     if (phase === 'asleep') return setCard(null);
@@ -123,6 +142,6 @@ export function useAlexSay(): { phase: AlexPhase; mood: AlexMood; card: Card | n
     return () => {
       alive = false;
     };
-  }, [phase]);
+  }, [phase, country]);
   return { phase, mood, card: phase === 'asleep' ? null : card };
 }

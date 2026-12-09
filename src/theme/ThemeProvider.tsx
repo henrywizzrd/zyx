@@ -15,6 +15,8 @@ import { log as appLog } from '../data/applog';
 import { setAutoLensHandler, setAutoLensState } from '../components/glass/autoLens';
 import { Edge, HomeSection, LibraryLayout, MiniAnchor, Position, TabId, Theme, TrendingRange } from './types';
 import { deviceCountry, deviceTrendingRegion } from './deviceRegion';
+import { useCountry } from '../data/country';
+import type { TrendingRegion } from './types';
 
 const STORAGE_KEY = 'zyx:theme';
 
@@ -271,6 +273,15 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     derive({ ...defaultTheme, preset: systemPreset(Appearance.getColorScheme()), home: { ...defaultTheme.home, trendingRegion: deviceTrendingRegion() } })
   );
   const [ready, setReady] = useState(false);
+
+  // 09/12 (Tyson): Trending follows the listener's country (data/country.ts) — no region picker any more. Only the
+  // countries the ZYX server keeps a chart for have their own Trending; every other country shows the global chart.
+  const country = useCountry();
+  useEffect(() => {
+    if (!ready) return;
+    const region: TrendingRegion = (['VN', 'KR', 'US'] as string[]).includes(country) ? (country as TrendingRegion) : 'ZZ';
+    setThemeState((t) => (t.home.trendingRegion === region ? t : { ...t, home: { ...t.home, trendingRegion: region } }));
+  }, [country, ready]);
 
   // Đọc theme đã lưu khi mở app
   useEffect(() => {

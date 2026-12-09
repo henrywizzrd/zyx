@@ -137,7 +137,7 @@ export function SectionScreen({ page }: { page: SectionPage }) {
           <Ionicons name="chevron-back" size={20} color={text} />
         </RoundGlass>
         <Text numberOfLines={1} style={[styles.title, { color: text }, df]}>{m.title}</Text>
-        {page.section === 'trending' && <RegionButton />}
+        {/* 09/12: no region button — Trending follows the country picked in the account panel (data/country.ts) */}
       </View>
 
       <CardDeck

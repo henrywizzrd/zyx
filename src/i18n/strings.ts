@@ -1108,6 +1108,12 @@ export const vi = {
   "studio.tileVideo": "Video",
   "studio.recordVideo": "Quay video",
   "studio.fromFiles": "Chọn từ Tệp",
+  "country.title": "Quốc gia của bạn",
+  "country.short": "Quốc gia",
+  "country.hint": "Alex gợi ý nhạc hợp với nơi bạn sống",
+  "country.search": "Tìm quốc gia",
+  "country.auto": "Theo điện thoại",
+  "country.none": "Không tìm thấy quốc gia nào",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2199,4 +2205,10 @@ export const en: Record<StringKey, string> = {
   "studio.tileVideo": "Video",
   "studio.recordVideo": "Record video",
   "studio.fromFiles": "Import from Files",
+  "country.title": "Your country",
+  "country.short": "Country",
+  "country.hint": "Alex suggests music that fits where you live",
+  "country.search": "Search countries",
+  "country.auto": "Same as this phone",
+  "country.none": "No country found",
 };

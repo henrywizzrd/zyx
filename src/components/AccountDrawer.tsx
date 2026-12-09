@@ -30,6 +30,10 @@ import { useActionSheet } from './ActionSheet';
 import { openMyQr } from './QrSheet';
 import { Tap } from './Tap';
 import { RingAvatar } from './StreakAvatar';
+import { CenterMenu } from './CenterMenu';
+import { CountryPicker } from './CountryPicker';
+import { useCountry } from '../data/country';
+import { LANGUAGES } from '../i18n';
 import { useStreak } from '../data/streak';
 import { useFrame } from '../data/frames';
 
@@ -42,7 +46,10 @@ export function openAccountDrawer() {
 const SPRING = SPRING_SETTLE; // shared: comes to rest with no overshoot (theme/motion.ts)
 
 export function AccountDrawer() {
-  const { theme } = useTheme();
+  const { theme, setLanguage } = useTheme();
+  const country = useCountry();
+  const [countryOpen, setCountryOpen] = useState(false);
+  const [langOpen, setLangOpen] = useState(false);
   const t = useT();
   const { push } = useNav();
   const sheet = useActionSheet();
@@ -204,7 +211,21 @@ export function AccountDrawer() {
                 </View>
               </View>
             </ScrollView>
-            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8, paddingBottom: insets.bottom + 14 }}>
+            {/* 09/12 (Tyson): country on the left, app language on the right, in the gap above the two pills. Both show
+                their short code; Alex suggests music for the country (data/alexBrain.ts). */}
+            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8 }}>
+              <Tap kind="button" radius={20} onPress={() => setCountryOpen(true)} accessibilityLabel={`${t('country.title')}: ${country || t('country.auto')}`} style={[styles.chip, { backgroundColor: tileBg, borderColor: tileLine }]}>
+                <Ionicons name="earth-outline" size={16} color={soft} />
+                <Text numberOfLines={1} style={{ color: soft, fontSize: 13, fontWeight: '600' }}>{t('country.short')}</Text>
+                <Text style={{ color: text, fontSize: 13, fontWeight: '700', marginLeft: 'auto' }}>{country || '—'}</Text>
+              </Tap>
+              <Tap kind="button" radius={20} onPress={() => setLangOpen(true)} accessibilityLabel={`${t('settings.language')}: ${theme.language}`} style={[styles.chip, { backgroundColor: tileBg, borderColor: tileLine }]}>
+                <Ionicons name="language-outline" size={16} color={soft} />
+                <Text numberOfLines={1} style={{ color: soft, fontSize: 13, fontWeight: '600' }}>{t('settings.language')}</Text>
+                <Text style={{ color: text, fontSize: 13, fontWeight: '700', marginLeft: 'auto' }}>{theme.language === 'vi' ? 'VN' : 'EN'}</Text>
+              </Tap>
+            </View>
+            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: GAP, paddingBottom: insets.bottom + 14 }}>
               <Tap kind="button" radius={26} onPress={go(() => push({ type: 'homeEdit' }))} accessibilityLabel={t('home.edit.title')} style={[styles.pill, { backgroundColor: tileBg, borderColor: tileLine }]}>
                 <Ionicons name="options-outline" size={18} color={text} />
                 <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('home.edit.title')}</Text>
@@ -216,6 +237,13 @@ export function AccountDrawer() {
             </View>
           </Animated.View>
         </GestureDetector>
+        <CountryPicker visible={countryOpen} onClose={() => setCountryOpen(false)} />
+        <CenterMenu
+          visible={langOpen}
+          title={t('settings.language')}
+          onClose={() => setLangOpen(false)}
+          items={LANGUAGES.map((l) => ({ icon: theme.language === l.id ? ('checkmark-circle' as const) : ('ellipse-outline' as const), label: l.label, run: () => setLanguage(l.id) }))}
+        />
       </GestureHandlerRootView>
     </Modal>
   );
@@ -227,5 +255,6 @@ const styles = StyleSheet.create({
   me: { alignItems: 'center', paddingTop: 14, paddingBottom: 6, marginBottom: 16 },
   tile: { borderRadius: 22, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, padding: 14, justifyContent: 'space-between' },
   dot: { position: 'absolute', left: 15, top: -1, width: 10, height: 10, borderRadius: 5, backgroundColor: '#FF5A52', borderWidth: 2 },
+  chip: { flex: 1, height: 40, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12 },
   pill: { flex: 1, height: 52, borderRadius: 26, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
 });
