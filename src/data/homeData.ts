@@ -1,7 +1,7 @@
 // Data the Home blocks and the section pages (··· on a Home block) share: YouTube Music shelves loaded once and
 // kept for 30 minutes, the disk-cached loader hook, the Trending chart, and the artist lookup by name.
 import { useEffect, useState } from 'react';
-import { loadTrendingSummed, trendingId } from './trending';
+import { loadTrendingSummed, trendingId, loadTrendingWeek } from './trending';
 import { cacheGet, cacheSet } from './db';
 import { musicSupported, toTrack, ytmusic } from '../music/lazy';
 import type { TrendingRange, TrendingRegion } from '../theme/types';
@@ -74,9 +74,18 @@ export type TrendingData = { title: string; playlistId?: string; songs: Track[];
 export async function loadTrending(range: TrendingRange, region: TrendingRegion): Promise<TrendingData | null> {
   if (range === 'week' && region !== 'ZZ') {
     const own = await loadTrendingIn(range, region).catch(() => null);
-    return own?.songs.length ? own : loadTrendingIn(range, 'ZZ');
+    if (own?.songs.length) return own;
   }
-  return loadTrendingIn(range, region);
+  const fresh = await loadTrendingIn(range, range === 'week' ? 'ZZ' : region).catch(() => null);
+  if (fresh?.songs.length || range !== 'week') return fresh;
+  // 09/12, later: YouTube Music's Charts page now answers with a notice instead of charts, so "nothing newer" is the
+  // normal case until the server sync is repaired. An old week is better than an empty Trending row: the country's
+  // last stored week, else the global one.
+  for (const r of region === 'ZZ' ? ['ZZ'] : [region, 'ZZ']) {
+    const old = await loadTrendingWeek(r, 50, true).catch(() => null);
+    if (old?.songs.length) return { title: '', playlistId: trendingId(r, 'week'), songs: old.songs };
+  }
+  return null;
 }
 async function loadTrendingIn(range: TrendingRange, region: TrendingRegion): Promise<TrendingData | null> {
   if (range !== 'week') {
