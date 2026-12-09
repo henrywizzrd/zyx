@@ -42,7 +42,9 @@ export function BordersScreen() {
         <View style={{ width: 42 }} />
       </View>
 
-      <View style={[...card, { alignItems: 'center', paddingVertical: 22 }]}>
+      {/* 09/12: Alex's hat rises above his own box and was cut by the card's edge; the card leaves room for it, and the
+          bottom gets the same visual margin so the group sits in the middle */}
+      <View style={[...card, { alignItems: 'center', paddingTop: 48, paddingBottom: 28 }]}>
         <GlassFill radius={24} solid={0.7} />
         <Alex size={72} mood={s.listenedToday ? 'happy' : 'open'} />
         <Count value={s.current} prefix="🔥 " style={[styles.big, { color: text }]} />

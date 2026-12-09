@@ -1104,6 +1104,9 @@ export const vi = {
   "profile.ring": "Viền streak",
   "profile.withCard": "kèm khung thẻ",
   "drawer.sub.settings": "Ứng dụng và tài khoản",
+  "studio.tilePhoto": "Ảnh",
+  "studio.tileVideo": "Video",
+  "studio.recordVideo": "Quay video",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2191,4 +2194,7 @@ export const en: Record<StringKey, string> = {
   "profile.ring": "Streak ring",
   "profile.withCard": "with card frame",
   "drawer.sub.settings": "App and account",
+  "studio.tilePhoto": "Photo",
+  "studio.tileVideo": "Video",
+  "studio.recordVideo": "Record video",
 };

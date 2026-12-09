@@ -24,6 +24,8 @@ import { GlassFill, glassShadow } from '../components/Glass';
 import { POP_LINES, POP_PATTERNS, POP_SHADOW_COLORS, POP_SHADOWS, POP_THEME_NAMES, POP_THEME_ORDER, POP_THEMES, popSystemTheme, type PopThemeId } from '../theme/pop';
 import { Tap } from '../components/Tap';
 import { ThemeArt } from '../components/ThemeArt';
+import { CenterMenu } from '../components/CenterMenu';
+import { Image } from 'react-native';
 
 const PAD = 16;
 
@@ -87,6 +89,28 @@ function GlassTile({ id, selected, size, onPress }: { id: ThemePresetId | 'syste
   );
 }
 
+// Photo / Video tiles (09/12): your own picture or clip as the app's background sits among the themes, not in a
+// separate row further down. The photo tile shows the picture in use.
+function MediaTile({ kind, selected, size, uri, busy, onPress }: { kind: 'image' | 'video'; selected: boolean; size: number; uri?: string; busy: boolean; onPress: () => void }) {
+  const { theme } = useTheme();
+  const t = useT();
+  const label = t(kind === 'image' ? 'studio.tilePhoto' : 'studio.tileVideo');
+  return (
+    <Tap kind="button" radius={14} onPress={onPress} style={{ width: size, alignItems: 'center' }} accessibilityRole="radio" accessibilityState={{ selected }} accessibilityLabel={label}>
+      <View
+        style={[
+          { width: size, height: size, borderRadius: 16, borderCurve: 'continuous', overflow: 'hidden', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border, backgroundColor: '#16161C', alignItems: 'center', justifyContent: 'center' },
+          selected && { outlineWidth: 3, outlineColor: theme.colors.text, outlineOffset: 2 },
+        ]}
+      >
+        {selected && kind === 'image' && !!uri && <Image source={{ uri }} resizeMode="cover" style={[StyleSheet.absoluteFill, { opacity: 0.7 }]} />}
+        {busy ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name={kind === 'image' ? 'image-outline' : 'videocam-outline'} size={Math.round(size * 0.34)} color="#FFFFFF" />}
+      </View>
+      <Text numberOfLines={1} style={{ color: theme.colors.text, fontSize: 12, fontWeight: '800', marginTop: 6 }}>{label}</Text>
+    </Tap>
+  );
+}
+
 // Trang Giao diện: bộ màu, nền (màu / ảnh / GIF / video), độ tối nền, độ mờ kính
 // Màu đèn neon cho loại kính Neon ('' = theo màu nhấn của theme)
 const NEON_COLORS = ['', '#7EF0FF', '#FF5FD2', '#B78CFF', '#6CFF9E', '#FFD15C', '#FF8A3D', '#FF4D6D'];
@@ -101,6 +125,7 @@ export function ThemeStudioScreen() {
   const { pop } = useNav();
   const goBack = useAnimatedBack() ?? pop;
   const [picking, setPicking] = useState<BackgroundType | null>(null);
+  const [mediaMenu, setMediaMenu] = useState<'image' | 'video' | null>(null); // the Photo / Video tile's source menu
   const { text, textSecondary, accent, border } = theme.colors;
   const bg = theme.background;
   const hasMedia = bg.type !== 'preset' && !!bg.uri;
@@ -115,16 +140,23 @@ export function ThemeStudioScreen() {
   const tile = Math.floor((Math.min(width, 520) - PAD * 2 - 10 * 3) / 4); // 4 tiles a row, same as the Pop side
 
   // Chọn ảnh / GIF / video làm nền: chép vào thư mục của app, xoá file nền cũ
-  const pickBg = async (kind: 'image' | 'video') => {
+  const pickBg = async (kind: 'image' | 'video', source: 'library' | 'camera' = 'library') => {
     try {
       setPicking(kind);
       const ImagePicker = require('expo-image-picker') as typeof import('expo-image-picker');
-      const res = await ImagePicker.launchImageLibraryAsync({
-        mediaTypes: [kind === 'image' ? 'images' : 'videos'],
+      // iOS: the source menu has to be gone before the system picker opens
+      await new Promise((ok) => setTimeout(ok, 350));
+      if (source === 'camera') {
+        const perm = await ImagePicker.requestCameraPermissionsAsync();
+        if (!perm.granted) return Alert.alert(t('profile.takePhoto'), t('profile.cameraDenied'));
+      }
+      const options = {
+        mediaTypes: [kind === 'image' ? 'images' : 'videos'] as ('images' | 'videos')[],
         quality: 1, // giữ nguyên chất lượng (và giữ GIF chuyển động)
         allowsEditing: false,
         videoMaxDuration: 120,
-      });
+      };
+      const res = source === 'camera' ? await ImagePicker.launchCameraAsync(options) : await ImagePicker.launchImageLibraryAsync(options);
       if (res.canceled || !res.assets?.[0]) return;
       const uri = await copyIntoApp(res.assets[0].uri, 'background', kind);
       const old = bg.uri;
@@ -165,18 +197,26 @@ export function ThemeStudioScreen() {
           <GlassTile
             id="system"
             size={tile}
-            selected={theme.followSystem}
-            onPress={(e) => changePreset(systemPreset(scheme), { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY }, true)}
+            selected={!hasMedia && theme.followSystem}
+            onPress={(e) => {
+              if (hasMedia) setBackground({ type: 'preset' });
+              changePreset(systemPreset(scheme), { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY }, true);
+            }}
           />
           {PRESET_ORDER.map((id) => (
             <GlassTile
               key={id}
               id={id}
               size={tile}
-              selected={!theme.followSystem && theme.preset === id}
-              onPress={(e) => changePreset(id, { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY })}
+              selected={!hasMedia && !theme.followSystem && theme.preset === id}
+              onPress={(e) => {
+                if (hasMedia) setBackground({ type: 'preset' }); // a colour theme takes the place of your photo / video
+                changePreset(id, { x: e.nativeEvent.pageX, y: e.nativeEvent.pageY });
+              }}
             />
           ))}
+          <MediaTile kind="image" size={tile} selected={hasMedia && bg.type === 'image'} uri={bg.uri} busy={picking === 'image'} onPress={() => setMediaMenu('image')} />
+          <MediaTile kind="video" size={tile} selected={hasMedia && bg.type === 'video'} uri={bg.uri} busy={picking === 'video'} onPress={() => setMediaMenu('video')} />
         </View>
         {theme.preset === 'cover' && <Text style={{ color: textSecondary, fontSize: 12, marginTop: 10 }}>{t('studio.coverHint')}</Text>}
 
@@ -365,30 +405,11 @@ export function ThemeStudioScreen() {
           </View>
         </Group>
 
-        {/* Background: the theme's own, or your photo / GIF / video */}
+        {/* Background (09/12): choosing a photo / video moved up among the themes; what stays here are its adjustments */}
+        {hasMedia && (
         <Group label={t('studio.background')} color={GROUP_COLORS.sky}>
-          <Row
-            first
-            title={t('studio.background')}
-            hint={t('studio.bgHint')}
-            right={
-              picking ? (
-                <ActivityIndicator color={text} />
-              ) : (
-                <Seg
-                  options={['preset', 'image', 'video'] as const}
-                  value={hasMedia ? (bg.type as 'image' | 'video') : 'preset'}
-                  onSelect={(v) => (v === 'preset' ? setBackground({ type: 'preset' }) : pickBg(v))}
-                  labels={{ preset: t('studio.bgPreset'), image: t('studio.bgImage'), video: t('studio.bgVideo') }}
-                />
-              )
-            }
-          />
           {hasMedia && (
-            <Row title={t('studio.bgChange')} onPress={() => pickBg(bg.type as 'image' | 'video')} right={<Ionicons name="images-outline" size={18} color={textSecondary} />} />
-          )}
-          {hasMedia && (
-            <View style={[styles.block, { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: border }]}>
+            <View style={[styles.block]}>
               <View style={[styles.sliderHead, { marginTop: 0 }]}>
                 <Text style={[styles.label, { color: text }]}>{t('studio.dim')}</Text>
                 <Text style={{ color: textSecondary, fontSize: 13 }}>{Math.round((bg.dim / 0.8) * 100)}%</Text>
@@ -397,9 +418,20 @@ export function ThemeStudioScreen() {
             </View>
           )}
         </Group>
+        )}
         </>
         )}
       </ScrollView>
+      <CenterMenu
+        visible={!!mediaMenu}
+        title={t(mediaMenu === 'video' ? 'studio.tileVideo' : 'studio.tilePhoto')}
+        sub={t('profile.addFrom')}
+        onClose={() => setMediaMenu(null)}
+        items={[
+          { icon: 'camera-outline', label: t(mediaMenu === 'video' ? 'studio.recordVideo' : 'profile.takePhoto'), run: () => mediaMenu && pickBg(mediaMenu, 'camera') },
+          { icon: 'images-outline', label: t('profile.fromPhotos'), run: () => mediaMenu && pickBg(mediaMenu, 'library') },
+        ]}
+      />
     </View>
   );
 }
