@@ -1093,6 +1093,8 @@ export const vi = {
   "drawer.sub.import": "Từ ứng dụng khác",
   "drawer.sub.editHome": "Chọn các mục",
   "drawer.support": "Ủng hộ",
+  "drawer.share": "Chia sẻ",
+  "drawer.import": "Nhập playlist",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2169,4 +2171,6 @@ export const en: Record<StringKey, string> = {
   "drawer.sub.import": "From other apps",
   "drawer.sub.editHome": "Choose sections",
   "drawer.support": "Support",
+  "drawer.share": "Share",
+  "drawer.import": "Import",
 };

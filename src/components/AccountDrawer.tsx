@@ -117,21 +117,45 @@ export function AccountDrawer() {
     Share.share({ message: t('profile.shareText', { name: profile.name, link: userLink(acc.id) }) }).catch(() => {});
   };
 
-  // the tiles, in reading order; `wide` takes the whole row
-  type Tile = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; sub: string; run: () => void; wide?: boolean; alert?: boolean };
-  const tiles: Tile[] = [
-    { icon: 'notifications-outline', label: t('noti.title'), sub: unread ? t('noti.newCount', { n: unread > 99 ? '99+' : String(unread) }) : t('drawer.sub.noti'), run: () => push({ type: 'notifications' }), alert: unread > 0 },
-    { icon: 'time-outline', label: t('lib.history'), sub: t('drawer.sub.history'), run: () => push({ type: 'stats' }) },
-    { icon: 'qr-code-outline', label: t('profile.myQr'), sub: t('drawer.sub.qr'), run: () => setTimeout(openMyQr, 100) },
-    { icon: 'share-outline', label: t('profile.share'), sub: t('drawer.sub.share'), run: shareMine },
-    { icon: 'flame-outline', label: t('streak.borders'), sub: t('drawer.sub.streak', { n: String(streak.current) }), run: () => push({ type: 'borders' }), wide: true },
-    { icon: 'download-outline', label: t('import.title'), sub: t('drawer.sub.import'), run: () => push({ type: 'import' }) },
-    { icon: 'options-outline', label: t('home.edit.title'), sub: t('drawer.sub.editHome'), run: () => push({ type: 'homeEdit' }) },
-  ];
+  // 09/12, bento layout (the first version wrapped into one column on the phone: two half-width tiles plus the gap
+  // came out a hair wider than the row, so every tile dropped to its own line). Rows are now built explicitly with
+  // flex, no width maths: a tall Notifications tile beside History over My QR, the wide streak tile, then three small
+  // squares.
+  type Tile = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; sub?: string; run: () => void; alert?: boolean; warm?: boolean };
+  const T: Record<'noti' | 'history' | 'qr' | 'share' | 'streak' | 'import' | 'home', Tile> = {
+    noti: { icon: 'notifications-outline', label: t('noti.title'), sub: unread ? t('noti.newCount', { n: unread > 99 ? '99+' : String(unread) }) : t('drawer.sub.noti'), run: () => push({ type: 'notifications' }), alert: unread > 0 },
+    history: { icon: 'time-outline', label: t('lib.history'), sub: t('drawer.sub.history'), run: () => push({ type: 'stats' }) },
+    qr: { icon: 'qr-code-outline', label: t('profile.myQr'), sub: t('drawer.sub.qr'), run: () => setTimeout(openMyQr, 100) },
+    share: { icon: 'share-outline', label: t('drawer.share'), run: shareMine },
+    streak: { icon: 'flame-outline', label: t('streak.borders'), sub: t('drawer.sub.streak', { n: String(streak.current) }), run: () => push({ type: 'borders' }), warm: true },
+    import: { icon: 'download-outline', label: t('drawer.import'), run: () => push({ type: 'import' }) },
+    home: { icon: 'options-outline', label: t('home.edit.title'), run: () => push({ type: 'homeEdit' }) },
+  };
   const tileBg = dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.6)';
   const tileLine = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)';
   const GAP = 10;
-  const half = (W - 32 - GAP) / 2;
+  let order = 0;
+  // one tile; `h` = its height, `big` = the tall one (larger icon and title), `small` = icon over a short label
+  const tile = (r: Tile, h: number, kind: 'big' | 'std' | 'small' = 'std') => (
+    <Animated.View key={r.label} entering={reduced ? undefined : FadeIn.duration(220).delay(90 + order++ * 35)} style={{ flex: 1 }}>
+      <Tap
+        kind="card"
+        radius={22}
+        onPress={go(r.run)}
+        accessibilityLabel={r.sub ? `${r.label}, ${r.sub}` : r.label}
+        style={[styles.tile, { height: h, backgroundColor: r.warm ? 'rgba(242,154,46,0.2)' : tileBg, borderColor: r.warm ? 'rgba(242,154,46,0.4)' : tileLine }, kind === 'small' && { padding: 12 }]}
+      >
+        <View style={{ alignSelf: 'flex-start' }}>
+          <Ionicons name={r.icon} size={kind === 'big' ? 28 : 22} color={text} />
+          {r.alert && <View style={[styles.dot, { borderColor: dark ? '#2A2B33' : '#FFFFFF' }]} />}
+        </View>
+        <View>
+          <Text numberOfLines={2} style={{ color: text, fontSize: kind === 'big' ? 17 : kind === 'small' ? 12 : 14, fontWeight: '700', lineHeight: kind === 'big' ? 21 : kind === 'small' ? 15 : 17 }}>{r.label}</Text>
+          {r.sub ? <Text numberOfLines={1} style={{ color: r.alert ? '#FF6B63' : soft, fontSize: kind === 'big' ? 12 : 11, fontWeight: '600', marginTop: 2 }}>{r.sub}</Text> : null}
+        </View>
+      </Tap>
+    </Animated.View>
+  );
 
   if (!open) return null;
   return (
@@ -162,27 +186,20 @@ export function AccountDrawer() {
                   <Ionicons name="chevron-forward" size={13} color={theme.colors.accentText} />
                 </View>
               </Tap>
-              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: GAP }}>
-                {tiles.map((r, i) => (
-                  <Animated.View key={r.label} entering={reduced ? undefined : FadeIn.duration(220).delay(90 + i * 35)} style={{ width: r.wide ? W - 32 : half }}>
-                    <Tap
-                      kind="card"
-                      radius={22}
-                      onPress={go(r.run)}
-                      accessibilityLabel={`${r.label}, ${r.sub}`}
-                      style={[styles.tile, { backgroundColor: r.wide ? (dark ? 'rgba(242,154,46,0.2)' : 'rgba(242,154,46,0.22)') : tileBg, borderColor: r.wide ? 'rgba(242,154,46,0.4)' : tileLine }]}
-                    >
-                      <View>
-                        <Ionicons name={r.icon} size={22} color={text} />
-                        {r.alert && <View style={[styles.dot, { borderColor: dark ? '#2A2B33' : '#FFFFFF' }]} />}
-                      </View>
-                      <View>
-                        <Text numberOfLines={2} style={{ color: text, fontSize: 14, fontWeight: '700', lineHeight: 17 }}>{r.label}</Text>
-                        <Text numberOfLines={1} style={{ color: r.alert ? '#FF6B63' : soft, fontSize: 11, fontWeight: '600', marginTop: 2 }}>{r.sub}</Text>
-                      </View>
-                    </Tap>
-                  </Animated.View>
-                ))}
+              <View style={{ gap: GAP }}>
+                <View style={{ flexDirection: 'row', gap: GAP }}>
+                  {tile(T.noti, 88 * 2 + GAP, 'big')}
+                  <View style={{ flex: 1, gap: GAP }}>
+                    <View style={{ height: 88 }}>{tile(T.history, 88)}</View>
+                    <View style={{ height: 88 }}>{tile(T.qr, 88)}</View>
+                  </View>
+                </View>
+                <View style={{ height: 88 }}>{tile(T.streak, 88)}</View>
+                <View style={{ flexDirection: 'row', gap: GAP }}>
+                  {tile(T.share, 84, 'small')}
+                  {tile(T.import, 84, 'small')}
+                  {tile(T.home, 84, 'small')}
+                </View>
               </View>
             </ScrollView>
             <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8, paddingBottom: insets.bottom + 14 }}>
@@ -206,7 +223,7 @@ const styles = StyleSheet.create({
   panel: { position: 'absolute', top: 0, bottom: 0, right: 0, borderTopLeftRadius: 34, borderBottomLeftRadius: 34, borderCurve: 'continuous', borderLeftWidth: StyleSheet.hairlineWidth, overflow: 'hidden' },
   handle: { position: 'absolute', left: 7, top: '50%', marginTop: -22, width: 4, height: 44, borderRadius: 2 },
   me: { alignItems: 'center', paddingTop: 14, paddingBottom: 6, marginBottom: 16 },
-  tile: { height: 96, borderRadius: 22, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, padding: 14, justifyContent: 'space-between' },
+  tile: { borderRadius: 22, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, padding: 14, justifyContent: 'space-between' },
   dot: { position: 'absolute', left: 15, top: -1, width: 10, height: 10, borderRadius: 5, backgroundColor: '#FF5A52', borderWidth: 2 },
   pill: { flex: 1, height: 52, borderRadius: 26, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
 });
