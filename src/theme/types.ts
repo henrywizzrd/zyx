@@ -13,7 +13,9 @@ export type TabId = 'home' | 'search' | 'library' | 'settings' | 'player' | 'liv
 // 'feed' left Home's sections on 27/11: it is now Home's Community tab
 export type HomeSection = 'myPlaylists' | 'recent' | 'moments' | 'trending' | 'topArtists' | 'recommended' | 'playlistPicks';
 export type TrendingRange = 'week' | 'month' | 'year';
-export type TrendingRegion = 'ZZ' | 'VN' | 'KR' | 'US'; // ZZ = toàn cầu (mã YouTube Music)
+// ZZ = global; otherwise an ISO country code (09/12: any country, it follows data/country.ts). YouTube Music has a
+// chart for about 60 countries; a country without one falls back to the global chart (data/homeData.ts)
+export type TrendingRegion = string;
 export type LibraryLayout = 'list' | 'columns' | 'covers2' | 'covers3';
 // Dock dạng thanh hoặc kiểu Apple Music (dạng bubble góc dưới đã bỏ)
 export type DockMode = 'bar' | 'apple' | 'zyx'; // zyx: thanh tab bo góc vuông + bong bóng mini player cố định + thanh Search nhỏ phía trên

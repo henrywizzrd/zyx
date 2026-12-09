@@ -69,7 +69,16 @@ const RANGE_MATCH: Record<TrendingRange, RegExp> = {
   year: /year|năm|yearly|20\d\d/i,
 };
 export type TrendingData = { title: string; playlistId?: string; songs: Track[]; gathering?: { have: number; need: number } };
+// 09/12: the region is the listener's country. A country without a chart (YouTube Music has one for about 60
+// countries) answers with nothing or an error: the weekly chart then falls back to the global one.
 export async function loadTrending(range: TrendingRange, region: TrendingRegion): Promise<TrendingData | null> {
+  if (range === 'week' && region !== 'ZZ') {
+    const own = await loadTrendingIn(range, region).catch(() => null);
+    return own?.songs.length ? own : loadTrendingIn(range, 'ZZ');
+  }
+  return loadTrendingIn(range, region);
+}
+async function loadTrendingIn(range: TrendingRange, region: TrendingRegion): Promise<TrendingData | null> {
   if (range !== 'week') {
     const r = await loadTrendingSummed(range, region);
     return r && { title: '', playlistId: trendingId(region, range), ...r };

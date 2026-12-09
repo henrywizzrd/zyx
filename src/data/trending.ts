@@ -34,6 +34,10 @@ export async function loadTrendingWeek(region: TrendingRegion, limit = 50): Prom
   const rows = (data ?? []) as { week_start: string; video_id: string; title: string; artist: string | null; thumb: string | null }[];
   if (!rows.length) return null;
   const latest = rows[0].week_start;
+  // 09/12: the server's daily copy of YouTube Charts stopped on 17/11 (YouTube answers 403 to the sync function), and
+  // the app went on showing that old week as "this week". A week older than 18 days is not used: the caller then
+  // reads the chart straight from YouTube Music's own Charts page.
+  if (Date.now() - Date.parse(`${latest}T00:00:00Z`) > 18 * 864e5) return null;
   const songs: Track[] = rows
     .filter((r) => r.week_start === latest)
     .slice(0, limit)

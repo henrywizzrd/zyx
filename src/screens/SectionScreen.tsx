@@ -8,6 +8,7 @@
 //  - suggestions under it: 4 at first, Show more adds 4 (up to 16), Show less goes back to 4
 // Each section builds the same `Model` from its own data; the page only draws it.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { regionLabel } from '../data/country';
 import { ActivityIndicator, PixelRatio, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
@@ -247,7 +248,7 @@ function RegionButton() {
         kind="button"
         radius={21}
         shadow="fill"
-        accessibilityLabel={t(`home.region.${region}`)}
+        accessibilityLabel={regionLabel(t, region)}
         onPress={() =>
           open
             ? setOpen(false)

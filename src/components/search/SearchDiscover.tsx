@@ -19,7 +19,7 @@ import { Tap } from '../Tap';
 import { SmartImage } from '../Cover';
 import { SearchRail, RAIL_W } from './SearchRail';
 import { getRecent, getTopArtists, type RecentItem } from '../../data/db';
-import { loadTrendingWeek } from '../../data/trending';
+import { loadTrending } from '../../data/homeData';
 import { musicSupported, toTrack, ytmusic } from '../../music/lazy';
 import { useOpenContext } from '../../screens/openContext';
 import type { Track } from '../../data/mock';
@@ -71,8 +71,8 @@ export function SearchDiscover() {
       tab === 'taste'
         ? loadTaste((a) => t('search.because', { artist: a }))
         : tab === 'hot'
-          ? loadTrendingWeek(theme.home.trendingRegion, 20).then((r) =>
-              (r?.songs ?? []).map((s, i) => ({ key: `h:${s.id}`, title: s.title, sub: s.artist, thumb: s.thumb, track: s, tag: `#${i + 1}` }))
+          ? loadTrending('week', theme.home.trendingRegion).then((r) =>
+              (r?.songs ?? []).slice(0, 20).map((s, i) => ({ key: `h:${s.id}`, title: s.title, sub: s.artist, thumb: s.thumb, track: s, tag: `#${i + 1}` }))
             )
           : Promise.resolve(
               getRecent(20).map((r) => ({ key: `r:${r.kind}:${r.id}`, title: r.track?.title ?? r.title, sub: r.track?.artist ?? t(`search.ctx.${r.kind === 'search' ? 'song' : r.kind === 'artist' ? 'artist' : 'list'}`), thumb: r.track?.thumb ?? r.thumb, track: r.track, recent: r }))

@@ -49,3 +49,8 @@ export function setCountry(code: string | null) {
 export function useCountry(): string {
   return useSyncExternalStore((f) => (subs.add(f), () => subs.delete(f)), getCountry);
 }
+
+// A Trending region's name for the UI: Global and the three first regions are translated (home.region.*), any other
+// country shows its name from the list above
+export const OLD_REGIONS = ['ZZ', 'VN', 'KR', 'US'];
+export const regionLabel = (t: (k: any) => string, region: string): string => (OLD_REGIONS.includes(region) ? t(`home.region.${region}`) : countryName(region));

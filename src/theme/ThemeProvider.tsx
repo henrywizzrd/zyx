@@ -207,7 +207,7 @@ function sanitize(t: Theme): Theme {
       sections,
       hidden: t.home.hidden.filter((s) => SECTIONS.includes(s)),
       trendingRange: RANGES.includes(t.home.trendingRange) ? t.home.trendingRange : d.home.trendingRange,
-      trendingRegion: (['ZZ', 'VN', 'KR', 'US'] as const).includes(t.home.trendingRegion) ? t.home.trendingRegion : d.home.trendingRegion,
+      trendingRegion: /^[A-Z]{2}$/.test(t.home.trendingRegion ?? '') ? t.home.trendingRegion : d.home.trendingRegion,
     },
   });
 }
@@ -274,12 +274,12 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   );
   const [ready, setReady] = useState(false);
 
-  // 09/12 (Tyson): Trending follows the listener's country (data/country.ts) — no region picker any more. Only the
-  // countries the ZYX server keeps a chart for have their own Trending; every other country shows the global chart.
+  // 09/12 (Tyson): Trending follows the listener's country (data/country.ts) — no region picker any more. A country
+  // YouTube Music has no chart for shows the global chart (the loader falls back, data/homeData.ts).
   const country = useCountry();
   useEffect(() => {
     if (!ready) return;
-    const region: TrendingRegion = (['VN', 'KR', 'US'] as string[]).includes(country) ? (country as TrendingRegion) : 'ZZ';
+    const region: TrendingRegion = country || 'ZZ';
     setThemeState((t) => (t.home.trendingRegion === region ? t : { ...t, home: { ...t.home, trendingRegion: region } }));
   }, [country, ready]);
 
