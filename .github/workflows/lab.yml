@@ -34,3 +34,8 @@ jobs:
         env:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: node scripts/ci/lab-publish.js
+      # 09/12: files of older updates are removed right after publishing, so the bucket stays at one update's size
+      - name: Remove Lab update files no update uses
+        env:
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: node scripts/ci/lab-prune.js

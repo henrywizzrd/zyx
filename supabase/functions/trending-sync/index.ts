@@ -1,11 +1,12 @@
-// ZYX: stores each country's weekly "top songs" chart in the table trending_weekly. Runs once a day (pg_cron, file
+// ZYX: stores each country's weekly "Top 100 Songs" chart in the table trending_weekly. Runs once a day (pg_cron, file
 // 007_trending.sql). The app adds the stored weeks up for Top Month / Top Year, and shows the newest week as Trending.
 //
 // 09/12 rewrite. The first version read charts.youtube.com; since 17/11 that site answers 403 to this function, so
-// nothing was stored for three weeks. The chart now comes from YouTube Music's own Charts page (the page the app
-// itself reads): the page lists chart playlists per country, the "top songs" one is chosen and its songs are stored
-// by rank. That source has no view counts (views stay null; the app's sum falls back to rank points) and no past
-// weeks, so the old ?backfill mode is gone.
+// nothing was stored for three weeks. YouTube Music's Charts page is no way either: from the server it only says
+// "YouTube Music is only available to Premium members". What does work (checked with ?probe on 09/12): searching
+// YouTube Music for "Top 100 Songs <country>" finds the playlist YouTube Charts publishes for that country ("Chart •
+// YouTube Charts"), and the playlist's 100 songs can be read in order. That is what is stored, by rank.
+// No view counts come with it (views stay null; the app's sum falls back to rank points), and no past weeks.
 //
 //   ?force=1      ignore the "at most once every 6 hours" rule
 //   ?probe=VN     read one country and answer with what was found, WITHOUT storing anything (for checking)
@@ -15,10 +16,22 @@
 // SUPABASE_SERVICE_ROLE_KEY are given to the function by Supabase; no key is written in this file.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
-// ZZ = global. The rest: countries YouTube Music is believed to have a chart for. A country without one answers with
-// the global chart: that is noticed (same playlist as ZZ) and the country is skipped, so a wrong code does no harm.
-const COUNTRIES =
-  'ZZ VN KR US GB JP IN ID TH PH MY SG TW HK AU NZ CA FR DE ES IT NL BE SE NO DK FI PL PT IE AT CH CZ HU RO UA RU TR IL SA AE EG ZA NG KE TZ UG ZW BR MX AR CL CO PE EC BO PY UY CR PA GT HN NI SV DO EE IS LU RS'.split(' ');
+// code: the names the chart's title may use ("Top 100 Songs <name>"); the first one is searched for.
+// A country YouTube Charts has no chart for simply finds nothing and is skipped (see the run's report).
+const COUNTRIES: Record<string, string[]> = {
+  ZZ: ['Global'], VN: ['Vietnam'], KR: ['South Korea', 'Korea'], US: ['United States', 'USA'], GB: ['United Kingdom', 'UK'],
+  JP: ['Japan'], IN: ['India'], ID: ['Indonesia'], TH: ['Thailand'], PH: ['Philippines'], MY: ['Malaysia'], SG: ['Singapore'],
+  TW: ['Taiwan'], HK: ['Hong Kong'], AU: ['Australia'], NZ: ['New Zealand'], CA: ['Canada'], FR: ['France'], DE: ['Germany'],
+  ES: ['Spain'], IT: ['Italy'], NL: ['Netherlands'], BE: ['Belgium'], SE: ['Sweden'], NO: ['Norway'], DK: ['Denmark'],
+  FI: ['Finland'], PL: ['Poland'], PT: ['Portugal'], IE: ['Ireland'], AT: ['Austria'], CH: ['Switzerland'],
+  CZ: ['Czechia', 'Czech Republic'], HU: ['Hungary'], RO: ['Romania'], UA: ['Ukraine'], RU: ['Russia'],
+  TR: ['Turkey', 'Türkiye'], IL: ['Israel'], SA: ['Saudi Arabia'], AE: ['United Arab Emirates', 'UAE'], EG: ['Egypt'],
+  ZA: ['South Africa'], NG: ['Nigeria'], KE: ['Kenya'], TZ: ['Tanzania'], UG: ['Uganda'], ZW: ['Zimbabwe'], BR: ['Brazil'],
+  MX: ['Mexico'], AR: ['Argentina'], CL: ['Chile'], CO: ['Colombia'], PE: ['Peru'], EC: ['Ecuador'], BO: ['Bolivia'],
+  PY: ['Paraguay'], UY: ['Uruguay'], CR: ['Costa Rica'], PA: ['Panama'], GT: ['Guatemala'], HN: ['Honduras'],
+  NI: ['Nicaragua'], SV: ['El Salvador'], DO: ['Dominican Republic'], EE: ['Estonia'], IS: ['Iceland'], LU: ['Luxembourg'],
+  RS: ['Serbia'],
+};
 const MIN_HOURS_BETWEEN = 6;
 const BATCH = 6; // countries read at the same time
 
@@ -29,8 +42,8 @@ function weekStart(d: Date): string {
   return x.toISOString().slice(0, 10);
 }
 
-async function browse(body: Record<string, unknown>) {
-  const res = await fetch('https://music.youtube.com/youtubei/v1/browse?prettyPrint=false', {
+async function ytm(endpoint: 'browse' | 'search', body: Record<string, unknown>) {
+  const res = await fetch(`https://music.youtube.com/youtubei/v1/${endpoint}?prettyPrint=false`, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',
@@ -40,7 +53,7 @@ async function browse(body: Record<string, unknown>) {
     },
     body: JSON.stringify({ context: { client: { clientName: 'WEB_REMIX', clientVersion: '1.20241111.01.00', hl: 'en', gl: 'US' } }, ...body }),
   });
-  if (!res.ok) throw new Error(`YouTube Music ${res.status}`);
+  if (!res.ok) throw new Error(`YouTube Music ${endpoint} ${res.status}`);
   return res.json();
 }
 
@@ -59,32 +72,24 @@ function findAll(node: any, key: string, out: any[] = []): any[] {
 }
 const runsText = (t: any): string => (t?.runs ?? []).map((r: any) => r?.text ?? '').join('');
 
-type Cand = { id: string; title: string; sub: string; shelf: string; score: number };
-// the chart playlists on a country's Charts page, best "songs" chart first (same scoring as the app, data/homeData.ts)
-async function chartPlaylists(country: string): Promise<{ cands: Cand[]; shelves: string[] }> {
-  const data = await browse({ browseId: 'FEmusic_charts', formData: { selectedValues: [country] } });
-  const cands: Cand[] = [];
-  const shelves: string[] = [];
-  for (const shelf of findAll(data, 'musicCarouselShelfRenderer')) {
-    const name = runsText(shelf?.header?.musicCarouselShelfBasicHeaderRenderer?.title);
-    shelves.push(name);
-    for (const card of findAll(shelf?.contents, 'musicTwoRowItemRenderer')) {
-      const browseId: string = card?.navigationEndpoint?.browseEndpoint?.browseId ?? card?.title?.runs?.[0]?.navigationEndpoint?.browseEndpoint?.browseId ?? '';
-      if (!browseId.startsWith('VL')) continue;
-      const title = runsText(card?.title);
-      const sub = runsText(card?.subtitle);
-      const txt = `${title} ${sub} ${name}`;
-      const score = (/songs?|bài hát/i.test(txt) ? 3 : 0) + (/week|weekly|tuần/i.test(txt) ? 1 : 0) - (/video|live|performance|shorts?|trending/i.test(txt) ? 5 : 0);
-      cands.push({ id: browseId, title, sub, shelf: name, score });
-    }
+type Hit = { id: string; title: string; sub: string };
+// the playlists a search finds (the top card and the rows under it)
+async function searchPlaylists(q: string): Promise<Hit[]> {
+  const data = await ytm('search', { query: q });
+  const hits: Hit[] = [];
+  for (const it of [...findAll(data, 'musicCardShelfRenderer'), ...findAll(data, 'musicResponsiveListItemRenderer')]) {
+    const id: string = it?.navigationEndpoint?.browseEndpoint?.browseId ?? it?.title?.runs?.[0]?.navigationEndpoint?.browseEndpoint?.browseId ?? findAll(it?.flexColumns?.[0], 'browseEndpoint')[0]?.browseId ?? '';
+    const cols = (it?.flexColumns ?? []).map((c: any) => runsText(c?.musicResponsiveListItemFlexColumnRenderer?.text));
+    const title = runsText(it?.title) || cols[0] || '';
+    const sub = runsText(it?.subtitle) || cols[1] || '';
+    if (id.startsWith('VL') && !hits.some((h) => h.id === id)) hits.push({ id, title, sub });
   }
-  cands.sort((a, b) => b.score - a.score);
-  return { cands, shelves };
+  return hits;
 }
 
 type Row = { video_id: string; title: string; artist: string | null; thumb: string | null; rank: number; views: null };
 async function playlistSongs(browseId: string): Promise<Row[]> {
-  const data = await browse({ browseId });
+  const data = await ytm('browse', { browseId });
   const rows: Row[] = [];
   const seen = new Set<string>();
   for (const it of findAll(data, 'musicResponsiveListItemRenderer')) {
@@ -102,24 +107,32 @@ async function playlistSongs(browseId: string): Promise<Row[]> {
   return rows;
 }
 
-async function readCountry(country: string) {
-  const { cands, shelves } = await chartPlaylists(country);
-  const pick = cands.find((c) => c.score > 0) ?? cands.find((c) => !/video|live|performance/i.test(`${c.title} ${c.shelf}`));
-  if (!pick) return { cands, shelves, pick: null, rows: [] as Row[] };
-  return { cands, shelves, pick, rows: await playlistSongs(pick.id) };
+const norm = (s: string) => s.toLowerCase().replace(/\s+/g, ' ').trim();
+// a country's chart: the playlist published by YouTube Charts whose title is exactly "Top 100 Songs <one of its names>"
+async function readCountry(code: string) {
+  const names = COUNTRIES[code] ?? [];
+  let hits: Hit[] = [];
+  let pick: Hit | undefined;
+  for (const name of names) {
+    hits = await searchPlaylists(`Top 100 Songs ${name}`);
+    pick = hits.find((h) => /youtube charts/i.test(h.sub) && names.some((n) => norm(h.title) === norm(`Top 100 Songs ${n}`)));
+    if (pick) break;
+  }
+  return { hits, pick: pick ?? null, rows: pick ? await playlistSongs(pick.id) : ([] as Row[]) };
 }
 
 Deno.serve(async (req) => {
   const url = new URL(req.url);
   const json = (x: unknown) => new Response(JSON.stringify(x, null, 2), { headers: { 'Content-Type': 'application/json' } });
 
-  const probe = url.searchParams.get('probe');
+  const probe = url.searchParams.get('probe')?.toUpperCase();
   if (probe) {
     try {
-      const r = await readCountry(probe.toUpperCase());
-      return json({ country: probe.toUpperCase(), shelves: r.shelves, playlists: r.cands.slice(0, 12), chosen: r.pick, songs: r.rows.length, first: r.rows.slice(0, 5) });
+      if (!COUNTRIES[probe]) return json({ country: probe, error: 'not in the list of countries' });
+      const r = await readCountry(probe);
+      return json({ country: probe, chosen: r.pick, songs: r.rows.length, first: r.rows.slice(0, 5), found: r.hits.slice(0, 8) });
     } catch (e) {
-      return json({ country: probe.toUpperCase(), error: String(e) });
+      return json({ country: probe, error: String(e) });
     }
   }
 
@@ -132,27 +145,24 @@ Deno.serve(async (req) => {
 
   const week = weekStart(new Date());
   const now = new Date().toISOString();
-  const report: Record<string, unknown> = { week };
-  // the global chart first: a country that answers with the same playlist has no chart of its own
-  let globalId = '';
-  const store = async (country: string) => {
+  const stored: Record<string, unknown> = {};
+  const skipped: Record<string, unknown> = {};
+  const store = async (code: string) => {
     try {
-      const r = await readCountry(country);
-      if (!r.pick) return (report[country] = { error: 'no songs chart on the page', shelves: r.shelves });
-      if (country === 'ZZ') globalId = r.pick.id;
-      else if (r.pick.id === globalId) return (report[country] = 'no chart of its own (same as global)');
-      if (r.rows.length < 20) return (report[country] = { error: `only ${r.rows.length} songs read`, chosen: r.pick.title });
+      const r = await readCountry(code);
+      if (!r.pick) return (skipped[code] = 'no "Top 100 Songs" chart found');
+      if (r.rows.length < 20) return (skipped[code] = `only ${r.rows.length} songs read from ${r.pick.title}`);
       // one clean list per country and week: the day's chart replaces what was stored earlier this week
-      await db.from('trending_weekly').delete().eq('region', country).eq('week_start', week);
-      const { error } = await db.from('trending_weekly').insert(r.rows.map((x) => ({ ...x, region: country, week_start: week, fetched_at: now })));
-      report[country] = error ? { error: error.message } : { songs: r.rows.length, chart: r.pick.title, top1: r.rows[0]?.title };
+      await db.from('trending_weekly').delete().eq('region', code).eq('week_start', week);
+      const { error } = await db.from('trending_weekly').insert(r.rows.map((x) => ({ ...x, region: code, week_start: week, fetched_at: now })));
+      if (error) skipped[code] = error.message;
+      else stored[code] = `${r.rows.length} songs · ${r.pick.title} · #1 ${r.rows[0]?.title}`;
     } catch (e) {
-      report[country] = { error: String(e) };
+      skipped[code] = String(e);
     }
   };
-  const list = only.length ? COUNTRIES.filter((c) => c === 'ZZ' || only.includes(c)) : COUNTRIES;
-  await store('ZZ');
-  const rest = list.filter((c) => c !== 'ZZ');
-  for (let i = 0; i < rest.length; i += BATCH) await Promise.all(rest.slice(i, i + BATCH).map(store));
-  return json(report);
+  const all = Object.keys(COUNTRIES);
+  const list = only.length ? all.filter((c) => only.includes(c)) : all;
+  for (let i = 0; i < list.length; i += BATCH) await Promise.all(list.slice(i, i + BATCH).map(store));
+  return json({ week, stored: Object.keys(stored).length, skipped: Object.keys(skipped).length, details: { stored, skipped } });
 });
