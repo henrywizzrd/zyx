@@ -2,6 +2,13 @@ import { useEffect, useRef } from 'react';
 import { Alert, AppState, Platform } from 'react-native';
 import { useT } from '../i18n';
 import { flushLog, log } from '../data/applog';
+import { audio, musicSupported } from '../music/lazy';
+
+// A restart must never leave a song playing on its own, nor cut one that has just been asked for (music/audioPlayer.ts)
+const musicBusy = () => musicSupported && audio().audioBusy();
+const stopMusic = () => {
+  if (musicSupported) audio().releaseForReload();
+};
 
 const CHECK_EVERY = 30 * 60 * 1000; // quay lại app thì kiểm tra lại, nhưng không quá 30 phút một lần
 
@@ -36,7 +43,12 @@ export function AppUpdater() {
         const f = await Updates.fetchUpdateAsync();
         if (!f.isNew) return;
         if (lab) {
+          if (musicBusy()) {
+            log('ui', 'Lab: new update downloaded; music is playing or starting → it applies the next time the app opens');
+            return;
+          }
           log('ui', 'Lab: new update downloaded → restarting into it');
+          stopMusic();
           flushLog();
           await Updates.reloadAsync();
           return;
@@ -56,6 +68,7 @@ export function AppUpdater() {
             text: tt('update.now'),
             onPress: () => {
               log('ui', 'app → reload (update)'); // the black box must not take this restart for a crash
+              stopMusic();
               flushLog();
               Updates.reloadAsync().catch(() => {});
             },

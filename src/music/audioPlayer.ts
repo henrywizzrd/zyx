@@ -114,7 +114,35 @@ export function onTrackChange(cb: ((key: string) => void) | null) {
 
 // App chọn phát một bài. Nếu bài đó đang nằm ngay sau / ngay trước trong danh sách thì chỉ việc chuyển (nhanh, không tải lại).
 // Không thì làm lại danh sách: [bài trước (nếu có link sẵn)], bài này
+// ---- restarting the JS (an update) while there is sound (09/12)
+// A restart only replaces the JS: the native player it made keeps playing, and the new JS starts with its own
+// player, paused. That left a song playing that nothing on screen controlled ("the mini player shows another song,
+// paused, while music plays"): the Lab app restarted into a fresh update 360 ms after Play was pressed.
+let lastStartAt = 0;
+// true while a song is playing, loading, or was asked for in the last seconds: not the moment to restart the app
+export function audioBusy(): boolean {
+  try {
+    return (!!pl && (pl.playing || (pl as unknown as { isBuffering?: boolean }).isBuffering === true)) || Date.now() - lastStartAt < 15000;
+  } catch {
+    return false;
+  }
+}
+// just before the JS is restarted: stop and release every native player, so nothing is left playing on its own
+export function releaseForReload() {
+  endCrossfade();
+  const p = pl;
+  pl = null;
+  if (!p) return;
+  try {
+    p.pause();
+  } catch {}
+  try {
+    (p as unknown as { remove?: () => void }).remove?.();
+  } catch {}
+}
+
 export function startTrack(key: string, uri: string, prev?: { key: string; uri: string } | null) {
+  lastStartAt = Date.now();
   const p = getPlayer();
   const cur = p.currentIndex;
   currentKey = key;
