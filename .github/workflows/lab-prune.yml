@@ -20,6 +20,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # the Lab app's runtime version (the folder name in the bucket) is set by the Lab variant, as in lab.yml
+      - run: node scripts/ci/lab-variant.js
       - name: Remove Lab update files no update uses (dry run)
         env:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
