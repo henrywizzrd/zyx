@@ -1,6 +1,7 @@
 import { SplitPane } from '../components/SplitPane';
 import { GlassScroll } from '../components/glass/scrollContext';
-import { SESSION_EXPIRED, syncProfile, useProfile, useProfileSyncError } from '../data/profile';
+import { checkNameTag, SESSION_EXPIRED, syncProfile, updateProfile, useProfile, useProfileSyncError } from '../data/profile';
+import { ProfileEditSheet } from '../components/ProfileEditSheet';
 import { fxLogText } from '../player/fxEngine';
 import { setShowListening, useShowListening } from '../data/presence';
 import React from 'react';
@@ -122,6 +123,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const pad = useContentInsets();
   const session = useSession();
   const profile = useProfile();
+  const [editOpen, setEditOpen] = React.useState(false);
   const syncErr = useProfileSyncError();
   const crashReports = useCrashReports();
   const crossfade = useCrossfade();
@@ -170,10 +172,25 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </Tap>
   );
   // Profile not synced: why + retry, right under the account card
-  const syncRow = !!syncErr && (
-    <Group label={t('settings.group.account')} color={GROUP_COLORS.lime}>
-      <Row first title={t('settings.syncRetry')} hint={t('settings.syncError', { msg: syncErr === SESSION_EXPIRED ? t('profile.sessionExpired') : syncErr })} onPress={() => syncProfile()} right={<Chevron />} />
-    </Group>
+  // 09/12: Edit profile (name and #tag) lives here now, with the avatar tap in Library — it left the profile card
+  const syncRow = (
+    <>
+      <Group label={t('settings.group.account')} color={GROUP_COLORS.lime}>
+        <Row first left={<IconTile name="person-circle" color="#34C759" />} title={t('profile.editProfile')} hint={`${profile.name} #${profile.tag}`} onPress={() => setEditOpen(true)} right={<Chevron />} />
+        {!!syncErr && <Row title={t('settings.syncRetry')} hint={t('settings.syncError', { msg: syncErr === SESSION_EXPIRED ? t('profile.sessionExpired') : syncErr })} onPress={() => syncProfile()} right={<Chevron />} />}
+      </Group>
+      <ProfileEditSheet
+        visible={editOpen}
+        name={profile.name}
+        tag={profile.tag}
+        onClose={() => setEditOpen(false)}
+        onSave={async (name, tag) => {
+          if ((await checkNameTag(name, tag)) === 'taken') return Alert.alert(t('profile.nameTagTaken'));
+          updateProfile({ name, tag });
+          setEditOpen(false);
+        }}
+      />
+    </>
   );
 
   // 2. Support ZYX card: gradient, progress to the next milestone. Opens the Support page

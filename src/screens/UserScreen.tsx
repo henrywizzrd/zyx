@@ -112,8 +112,8 @@ export function UserScreen({ page }: { page: UserPage }) {
       stats={[
         { value: String(c.followers), label: t('community.followers') },
         { value: String(c.following), label: t('community.followingCount') },
-        isMe || mutuals === null ? { value: String(c.posts), label: t('community.postsCount') } : { value: String(mutuals), label: t('profile.mutuals') },
       ]}
+      sub={isMe || mutuals === null ? `${c.posts} ${t('community.postsCount').toLowerCase()}` : `${mutuals} ${t('profile.mutuals').toLowerCase()}`}
       main={
         isMe
           ? { label: t('profile.share'), icon: 'share-outline', onPress: shareProfile }

@@ -1,26 +1,49 @@
 // The profile card (Library and someone's profile, redesign 07/12): the cover photo fills the whole card and darkens
 // towards the bottom; on it the round avatar (green dot when the person is listening right now), Name #tag, the
-// "Listening now" line, three numbers in a box, and a row of buttons (a wide one and round ones).
+// "Listening now" line, one small line of extra info, and (other people's profiles) a row of buttons.
+// 09/12 (Tyson's sketch): a notch is cut out of the bottom-right corner, like the Feed post's, and followers / following
+// sit in it on a glass pill — on the page, not on the photo. Edit profile, My QR and Share left the card (avatar tap /
+// Settings, and Home's side panel). Pop keeps the whole rectangle (its outline and hard shadow cannot follow a notch)
+// and shows the two numbers in a box inside the card.
 import { AvatarFrame } from '../AvatarFrame';
 import { CardFrameOverlay } from '../CardFrame';
 import { hasCardFrame, isPremiumFrame, LAYERED_CARDS, type FrameId } from '../../data/frames';
 import React, { useState } from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
+import RNMaskedView from '@react-native-masked-view/masked-view';
+import Svg, { Path } from 'react-native-svg';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { Tap } from '../Tap';
-import { GlassFill } from '../Glass';
+import { GlassFill, glassShadow } from '../Glass';
 import { popMode } from '../../theme/pop';
 import { useTheme } from '../../theme/ThemeProvider';
 import { onImagePill, onImageText } from './pill';
 
 type Icon = keyof typeof Ionicons.glyphMap;
+const MaskView = RNMaskedView as unknown as React.ComponentType<{ style?: object; maskElement: React.ReactElement; children?: React.ReactNode }>;
+const CUT_W = 196; // the notch: this wide, cut from the bottom-right corner
+const NR = 22; // its corners
+const RO = 32; // the card's own corners
+// The card's outline with the notch really cut out (the page shows through it). Clockwise from the top-left; the
+// notch's inner corner is the only one that turns the other way.
+function notchPath(w: number, h: number, cut: number) {
+  return [
+    `M0 ${RO} A${RO} ${RO} 0 0 1 ${RO} 0`,
+    `H${w - RO} A${RO} ${RO} 0 0 1 ${w} ${RO}`,
+    `V${h - cut - NR} A${NR} ${NR} 0 0 1 ${w - NR} ${h - cut}`,
+    `H${w - CUT_W + NR} A${NR} ${NR} 0 0 0 ${w - CUT_W} ${h - cut + NR}`,
+    `V${h - NR} A${NR} ${NR} 0 0 1 ${w - CUT_W - NR} ${h}`,
+    `H${RO} A${RO} ${RO} 0 0 1 0 ${h - RO} Z`,
+  ].join(' ');
+}
 export type ProfileStat = { value: string; label: string };
 export type ProfileRound = { icon: Icon; label: string; onPress: () => void };
 
 export function ProfileHeroCard({
-  cover, wall, avatar, avatarColor, name, tag, status, online, stats, main, rounds, onAvatar, onCover, frame,
+  cover, wall, avatar, avatarColor, name, tag, status, online, sub, stats, main, rounds, onAvatar, onCover, frame,
 }: {
+  sub?: string; // one small line under the name ("31.3 hours this month")
   frame?: FrameId | null; // avatar frame worn (own profile only for now); a premium set also frames the whole card
   cover?: string;
   wall: string;
@@ -30,8 +53,8 @@ export function ProfileHeroCard({
   tag?: string;
   status?: string; // "Listening now · Ditto — NewJeans"
   online?: boolean;
-  stats: ProfileStat[];
-  main: { label: string; icon?: Icon; on?: boolean; onPress: () => void };
+  stats: ProfileStat[]; // followers, following: in the notch
+  main?: { label: string; icon?: Icon; on?: boolean; onPress: () => void };
   rounds: ProfileRound[];
   onAvatar?: () => void;
   onCover?: () => void;
@@ -39,7 +62,7 @@ export function ProfileHeroCard({
   const { theme } = useTheme();
   const pop = popMode.on;
   const ink = popMode.ink;
-  const { accent, onAccent } = theme.colors;
+  const { accent, onAccent, text, textSecondary } = theme.colors;
   // a premium avatar frame spills further below the avatar, so the name sits lower; a card frame has ornaments on the
   // bottom corners, so the buttons move in and up a little
   const premium = isPremiumFrame(frame);
@@ -47,6 +70,11 @@ export function ProfileHeroCard({
   // a card frame with a spray of flowers on the top-right corner would sit on the change-cover button: it moves to the top-left
   const coverLeft = !!frame && !!LAYERED_CARDS[frame];
   const [box, setBox] = useState({ w: 0, h: 0 });
+  const notch = !pop;
+  // a card frame lays ornaments along the bottom edge (a garland, a spray): the notch is taller and the pill sits above them
+  const cut = cardFrame ? 78 : 60;
+  const hasBtns = !!main || rounds.length > 0;
+  const shown = box.w > 0 && box.h > 0;
   const avatarEl = (
     <View style={[styles.avatar, { backgroundColor: avatarColor }, frame ? { borderWidth: 0 } : pop ? { borderWidth: 2.5, borderColor: ink } : { borderWidth: 3, borderColor: 'rgba(255,255,255,0.9)' }]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: 48, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }]}>
@@ -63,13 +91,25 @@ export function ProfileHeroCard({
   );
   return (
     <View
-      onLayout={cardFrame ? (e) => { const { width: w, height: h } = e.nativeEvent.layout; if (Math.abs(w - box.w) > 0.5 || Math.abs(h - box.h) > 0.5) setBox({ w, h }); } : undefined}
-      style={[styles.card, { backgroundColor: wall }, pop ? { borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { boxShadow: '0px 10px 28px rgba(0,0,0,0.3)' }]}
+      onLayout={(e) => { const { width: w, height: h } = e.nativeEvent.layout; if (Math.abs(w - box.w) > 0.5 || Math.abs(h - box.h) > 0.5) setBox({ w, h }); }}
+      // with the notch the card has no fill or shadow of its own: both would fill the notch (a box-shadow is a plain rectangle)
+      style={[styles.card, pop ? { backgroundColor: wall, borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : null]}
     >
-      <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 29.5 : 32, overflow: 'hidden' }]}>
-        {!!cover && <Image source={{ uri: cover }} resizeMode="cover" style={StyleSheet.absoluteFill} />}
-        <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.18)', 'rgba(0,0,0,0.62)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
-      </View>
+      {(() => {
+        const face = (
+          <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 29.5 : RO, overflow: 'hidden', backgroundColor: wall }]}>
+            {!!cover && <Image source={{ uri: cover }} resizeMode="cover" style={StyleSheet.absoluteFill} />}
+            <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.18)', 'rgba(0,0,0,0.62)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
+          </View>
+        );
+        if (!notch) return face;
+        if (!shown) return null; // one frame, until the card knows its size
+        return (
+          <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h, cut)} fill="#000" /></Svg>}>
+            {face}
+          </MaskView>
+        );
+      })()}
       <View style={{ height: 110 }}>
         {onCover && (
           <Tap kind="button" radius={18} onPress={onCover} hitSlop={8} accessibilityLabel="Cover" style={[styles.coverBtn, onImagePill(), coverLeft && { right: undefined, left: 12 }]}>
@@ -77,7 +117,7 @@ export function ProfileHeroCard({
           </Tap>
         )}
       </View>
-      <View style={[styles.body, cardFrame && { paddingBottom: 40 }]}>
+      <View style={[styles.body, notch ? { paddingBottom: cut + (hasBtns ? 14 : 8) } : cardFrame && { paddingBottom: 40 }]}>
         {onAvatar ? (
           <Tap kind="button" radius={48} onPress={onAvatar} accessibilityLabel={name}>
             {avatarEl}
@@ -95,15 +135,20 @@ export function ProfileHeroCard({
             <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, flexShrink: 1 }}>{status}</Text>
           </View>
         )}
-        <View style={[styles.stats, pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.12)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.25)' }]}>
-          {stats.map((s) => (
-            <View key={s.label} style={{ flex: 1, alignItems: 'center', gap: 2 }}>
-              <Text style={{ color: pop ? ink : '#FFFFFF', fontSize: 20, fontWeight: '800', letterSpacing: -0.4 }}>{s.value}</Text>
-              <Text numberOfLines={1} style={{ color: pop ? ink : '#FFFFFF', fontSize: 11.5, opacity: 0.65 }}>{s.label}</Text>
-            </View>
-          ))}
-        </View>
+        {!!sub && <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, opacity: 0.75, marginTop: 4 }}>{sub}</Text>}
+        {!notch && (
+          <View style={[styles.stats, { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink }]}>
+            {stats.map((s) => (
+              <View key={s.label} style={{ flex: 1, alignItems: 'center', gap: 2 }}>
+                <Text style={{ color: ink, fontSize: 20, fontWeight: '800', letterSpacing: -0.4 }}>{s.value}</Text>
+                <Text numberOfLines={1} style={{ color: ink, fontSize: 11.5, opacity: 0.65 }}>{s.label}</Text>
+              </View>
+            ))}
+          </View>
+        )}
+        {hasBtns && (
         <View style={[styles.btns, cardFrame && { marginHorizontal: 22 }]}>
+          {main && (
           <Tap
             kind="button"
             radius={25}
@@ -119,6 +164,7 @@ export function ProfileHeroCard({
             {main.icon && <Ionicons name={main.icon} size={17} color={main.on ? (pop ? ink : '#FFFFFF') : pop ? onAccent : '#111111'} />}
             <Text style={{ color: main.on ? (pop ? ink : '#FFFFFF') : pop ? onAccent : '#111111', fontSize: 15.5, fontWeight: '700' }}>{main.label}</Text>
           </Tap>
+          )}
           {rounds.map((r) => (
             <Tap key={r.label} kind="button" radius={25} shadow="fill" onPress={r.onPress} accessibilityLabel={r.label} style={[styles.round, pop && { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink }]}>
               {(p) => (
@@ -130,7 +176,20 @@ export function ProfileHeroCard({
             </Tap>
           ))}
         </View>
+        )}
       </View>
+      {/* in the notch, on the page itself: followers and following on a glass pill */}
+      {notch && shown && (
+        <View style={[styles.notchPill, { height: 52, bottom: cut - 60 }, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+          <GlassFill radius={26} solid={0.4} slab />
+          {stats.map((s) => (
+            <View key={s.label} style={{ flex: 1, alignItems: 'center' }}>
+              <Text style={{ color: text, fontSize: 17, fontWeight: '800', letterSpacing: -0.3 }}>{s.value}</Text>
+              <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 11.5 }}>{s.label}</Text>
+            </View>
+          ))}
+        </View>
+      )}
       {cardFrame && frame && <CardFrameOverlay id={frame} width={box.w} height={box.h} radius={pop ? 29.5 : 32} />}
     </View>
   );
@@ -145,6 +204,7 @@ const styles = StyleSheet.create({
   name: { color: '#FFFFFF', fontSize: 24, fontWeight: '800', letterSpacing: -0.5, marginTop: 10, textAlign: 'center' },
   status: { flexDirection: 'row', alignItems: 'center', gap: 6, marginTop: 4, opacity: 0.75, maxWidth: '100%' },
   stats: { flexDirection: 'row', alignSelf: 'stretch', marginTop: 16, paddingVertical: 12, paddingHorizontal: 4, borderRadius: 20 },
+  notchPill: { position: 'absolute', right: 0, width: CUT_W - 8, borderRadius: 26, flexDirection: 'row', alignItems: 'center', paddingHorizontal: 6 },
   btns: { flexDirection: 'row', gap: 10, alignSelf: 'stretch', marginTop: 14 },
   main: { flex: 1, height: 50, borderRadius: 25, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   round: { width: 50, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center' },

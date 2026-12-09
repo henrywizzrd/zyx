@@ -1082,6 +1082,7 @@ export const vi = {
   "frame.white_rose": "Hồng trắng",
   "studio.material.coloros": "ColorOS 17",
   "studio.material.coloros.hint": "Kính trong kiểu ColorOS 17 cho toàn app: mép phồng mềm kéo màu nền vào, viền mảnh, không có vệt sáng gắt.",
+  "profile.hoursMonthLine": "{n} giờ nghe tháng này",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2147,4 +2148,5 @@ export const en: Record<StringKey, string> = {
   "frame.white_rose": "White rose",
   "studio.material.coloros": "ColorOS 17",
   "studio.material.coloros.hint": "Clear ColorOS 17-style glass for the whole app: a soft cushioned edge that pulls the background's colours in, a hair-thin rim, no hard highlight.",
+  "profile.hoursMonthLine": "{n} hours this month",
 };

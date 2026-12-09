@@ -804,14 +804,17 @@ export function LibraryScreen() {
               stats={[
                 { value: myFollowers == null ? '–' : String(myFollowers), label: t('community.followers') },
                 { value: myFollowing == null ? '–' : String(myFollowing), label: t('community.followingCount') },
-                { value: String(hoursMonth), label: t('profile.hoursMonth') },
               ]}
-              main={{ label: t('profile.editProfile'), icon: 'pencil-outline', onPress: () => setEditOpen(true) }}
-              rounds={[
-                { icon: 'qr-code-outline', label: t('profile.myQr'), onPress: () => openMyQr() },
-                { icon: 'share-outline', label: t('profile.share'), onPress: shareMine },
-              ]}
-              onAvatar={() => editImage('avatar')}
+              sub={t('profile.hoursMonthLine', { n: String(hoursMonth) })}
+              // 09/12: Edit profile left the card — tapping the avatar offers it (and the photo); it is in Settings too.
+              // My QR and Share are in Home's side panel (AccountDrawer)
+              rounds={[]}
+              onAvatar={() =>
+                sheet(t, profile.name, undefined, [
+                  { label: t('profile.editProfile'), run: () => setTimeout(() => setEditOpen(true), Platform.OS === 'ios' ? 350 : 0) },
+                  { label: t('profile.avatar'), run: () => setTimeout(() => editImage('avatar'), Platform.OS === 'ios' ? 350 : 0) },
+                ])
+              }
               onCover={() => editImage('cover')}
               frame={avatarFrame}
             />
