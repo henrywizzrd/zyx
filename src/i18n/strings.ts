@@ -1107,6 +1107,7 @@ export const vi = {
   "studio.tilePhoto": "Ảnh",
   "studio.tileVideo": "Video",
   "studio.recordVideo": "Quay video",
+  "studio.fromFiles": "Chọn từ Tệp",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2197,4 +2198,5 @@ export const en: Record<StringKey, string> = {
   "studio.tilePhoto": "Photo",
   "studio.tileVideo": "Video",
   "studio.recordVideo": "Record video",
+  "studio.fromFiles": "Import from Files",
 };

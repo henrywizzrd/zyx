@@ -25,6 +25,11 @@ import { POP_LINES, POP_PATTERNS, POP_SHADOW_COLORS, POP_SHADOWS, POP_THEME_NAME
 import { Tap } from '../components/Tap';
 import { ThemeArt } from '../components/ThemeArt';
 import { CenterMenu } from '../components/CenterMenu';
+import { requireOptionalNativeModule } from 'expo-modules-core';
+
+// Files as a source for the Photo / Video background (09/12): the picker is a native module added with that build;
+// an older build does not have it, so the menu entry only shows where the module exists
+const hasFiles = !!requireOptionalNativeModule('ExpoDocumentPicker');
 import { Image } from 'react-native';
 
 const PAD = 16;
@@ -140,7 +145,7 @@ export function ThemeStudioScreen() {
   const tile = Math.floor((Math.min(width, 520) - PAD * 2 - 10 * 3) / 4); // 4 tiles a row, same as the Pop side
 
   // Chọn ảnh / GIF / video làm nền: chép vào thư mục của app, xoá file nền cũ
-  const pickBg = async (kind: 'image' | 'video', source: 'library' | 'camera' = 'library') => {
+  const pickBg = async (kind: 'image' | 'video', source: 'library' | 'camera' | 'files' = 'library') => {
     try {
       setPicking(kind);
       const ImagePicker = require('expo-image-picker') as typeof import('expo-image-picker');
@@ -156,7 +161,12 @@ export function ThemeStudioScreen() {
         allowsEditing: false,
         videoMaxDuration: 120,
       };
-      const res = source === 'camera' ? await ImagePicker.launchCameraAsync(options) : await ImagePicker.launchImageLibraryAsync(options);
+      const res =
+        source === 'files'
+          ? await (require('expo-document-picker') as typeof import('expo-document-picker')).getDocumentAsync({ type: kind === 'image' ? 'image/*' : 'video/*', copyToCacheDirectory: true, multiple: false })
+          : source === 'camera'
+            ? await ImagePicker.launchCameraAsync(options)
+            : await ImagePicker.launchImageLibraryAsync(options);
       if (res.canceled || !res.assets?.[0]) return;
       const uri = await copyIntoApp(res.assets[0].uri, 'background', kind);
       const old = bg.uri;
@@ -430,6 +440,7 @@ export function ThemeStudioScreen() {
         items={[
           { icon: 'camera-outline', label: t(mediaMenu === 'video' ? 'studio.recordVideo' : 'profile.takePhoto'), run: () => mediaMenu && pickBg(mediaMenu, 'camera') },
           { icon: 'images-outline', label: t('profile.fromPhotos'), run: () => mediaMenu && pickBg(mediaMenu, 'library') },
+          ...(hasFiles ? [{ icon: 'folder-outline' as const, label: t('studio.fromFiles'), run: () => mediaMenu && pickBg(mediaMenu, 'files') }] : []),
         ]}
       />
     </View>
