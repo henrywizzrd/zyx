@@ -67,6 +67,10 @@ const EYES = {
   sleepy: { s: require('../../assets/alex/eyes_sleepy_126.png'), l: require('../../assets/alex/eyes_sleepy_510.png') },
   sad: { s: require('../../assets/alex/eyes_sad_126.png'), l: require('../../assets/alex/eyes_sad_510.png') },
   asleep: { s: require('../../assets/alex/eyes_asleep_126.png'), l: require('../../assets/alex/eyes_asleep_510.png') },
+  // reactions (09/12, data/alexEyes.ts): drawn in the same white with the same glow as the eyes
+  heart: { s: require('../../assets/alex/eyes_heart_126.png'), l: require('../../assets/alex/eyes_heart_510.png') },
+  repost: { s: require('../../assets/alex/eyes_repost_126.png'), l: require('../../assets/alex/eyes_repost_510.png') },
+  note: { s: require('../../assets/alex/eyes_note_126.png'), l: require('../../assets/alex/eyes_note_510.png') },
 };
 const ACC = {
   hat: {
@@ -89,7 +93,7 @@ export function alexLayers(l: AlexLook, size: number) {
   const k = big ? 'l' : 's';
   return {
     orb: l.solid ? SOLID : ORB[l.palette][k],
-    eyes: (m: AlexMood) => EYES[m][k],
+    eyes: (m: AlexMood | 'heart' | 'repost' | 'note') => EYES[m][k],
     acc: l.accessory === 'none' ? null : ACC[l.accessory][k],
     shadow: l.accessory === 'none' ? null : ACC[l.accessory][big ? 'shL' : 'shS'],
   };

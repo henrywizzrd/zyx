@@ -1,5 +1,6 @@
 // Cộng đồng: tìm người dùng, hồ sơ người khác, theo dõi, thích, bình luận, bảng tin.
 // Tất cả nằm trên Supabase (supabase/004_community.sql). Khách xem được, muốn thích / bình luận / theo dõi thì cần tài khoản
+import { alexReact } from './alexEyes';
 import { currentAccount } from './auth';
 import type { Attachment, Post } from './social';
 
@@ -79,6 +80,7 @@ export async function getProfileCard(id: string): Promise<ProfileCard | null> {
 }
 
 export async function setFollow(userId: string, follow: boolean) {
+  if (follow) alexReact('happy');
   const acc = requireAccount();
   if (follow) {
     const { error } = await sb().from('follows').insert({ followee: userId });
@@ -123,6 +125,7 @@ export async function fetchPosts(userId: string | null, before?: number, mode?: 
 }
 
 export async function setLike(postId: string, like: boolean) {
+  if (like) alexReact('heart');
   const acc = requireAccount();
   if (like) {
     const { error } = await sb().from('post_likes').insert({ post_id: postId });
@@ -134,6 +137,7 @@ export async function setLike(postId: string, like: boolean) {
 }
 
 export async function setRepost(postId: string, on: boolean) {
+  if (on) alexReact('repost');
   const acc = requireAccount();
   if (on) {
     const { error } = await sb().from('reposts').insert({ post_id: postId });

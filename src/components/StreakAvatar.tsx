@@ -8,6 +8,7 @@ import { useT } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
 import { useProfile } from '../data/profile';
 import { useStreak, type BorderId } from '../data/streak';
+import { noteStreak } from '../data/alexEyes';
 import { startNotificationWatch, useUnreadCount } from '../data/notifications';
 import { openAccountDrawer } from './AccountDrawer';
 import { Tap } from './Tap';
@@ -64,6 +65,7 @@ export function StreakAvatar({ size = 44, badge = true }: { size?: number; badge
   const frame = useFrame();
   const unread = useUnreadCount();
   React.useEffect(() => startNotificationWatch(), []);
+  React.useEffect(() => noteStreak(s.current), [s.current]); // the streak grew: Alex is pleased (data/alexEyes.ts)
   return (
     <Tap kind="button" radius={size / 2} onPress={openAccountDrawer} hitSlop={6} accessibilityLabel={t('lib.account')} style={{ width: size, height: size }}>
       <RingAvatar size={size} ring={s.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />

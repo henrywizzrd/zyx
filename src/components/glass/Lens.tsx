@@ -1,10 +1,11 @@
-import React, { useEffect, useMemo, useRef } from 'react';
+import React, { useContext, useEffect, useMemo, useRef } from 'react';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import { Canvas, FilterMode, MipmapMode, Picture, Skia, TileMode, type SkImage, type SkPicture } from '@shopify/react-native-skia';
 import Animated, { measure, useAnimatedReaction, useAnimatedRef, useDerivedValue, useFrameCallback, useSharedValue } from 'react-native-reanimated';
 import { useGlassLayer } from './GlassLayer';
 import { lensPeak, type LensLook } from './materials';
 import { useGlassScroll } from './scrollContext';
+import { PressScaleCtx } from '../pressScale';
 
 // The refracting part of the glass: the background image (backdrop.tsx), sampled at this glass's screen position and
 // bent at the edge. Optics from quickliquid's PHYSICS.md, as on the test page: a rounded-rect glass slab whose edge rolls
@@ -191,16 +192,22 @@ export function Lens({ image, soft, scale, radius, look, floating = false }: { i
   useEffect(() => () => layer?.give(slot), [layer, slot]);
   const lpos = layer?.pos;
   const ldirty = layer?.dirty;
+  // 09/12 fix (a pressed card showed a bigger ghost of its glass behind it): the card shrinks under the finger but its
+  // refraction is drawn by the page's layer, which only knew the card's resting size (measure does not see the press
+  // animation). The picture now shrinks with the card, about its centre, by the same amount.
+  const ps = useContext(PressScaleCtx);
   useAnimatedReaction(
-    () => box.value,
-    (b) => {
+    () => ({ b: box.value, k: ps && ps.shrink ? 1 - ps.shrink * ps.v.value : 1 }),
+    ({ b, k }) => {
       if (!lpos || !ldirty) return;
+      const w = b[2] * k;
+      const h = b[3] * k;
       lpos.modify((a) => {
         'worklet';
-        a[slot * 4] = b[0];
-        a[slot * 4 + 1] = b[1];
-        a[slot * 4 + 2] = b[2];
-        a[slot * 4 + 3] = b[3];
+        a[slot * 4] = b[0] + (b[2] - w) / 2;
+        a[slot * 4 + 1] = b[1] + (b[3] - h) / 2;
+        a[slot * 4 + 2] = w;
+        a[slot * 4 + 3] = h;
         return a;
       }, false);
       ldirty.value = 1;

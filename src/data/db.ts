@@ -1,3 +1,4 @@
+import { alexReact } from './alexEyes';
 import { Platform } from 'react-native';
 import { useEffect, useState } from 'react';
 import type { Track } from './mock';
@@ -404,6 +405,7 @@ export function getLikedIds(): Set<string> {
 }
 
 export function setLiked(t: Track, on: boolean) {
+  if (on) alexReact('heart');
   safe(undefined, (d) => {
     if (on) {
       saveTrack(d, t);
@@ -459,6 +461,7 @@ export function getPlaylist(id: string): LocalPlaylist | null {
 }
 
 export function createPlaylist(title: string): string {
+  alexReact('note');
   const id = newId();
   const now = Date.now();
   safe(undefined, (d) => d.runSync('INSERT INTO playlists (id, title, is_public, created_at, updated_at) VALUES (?, ?, 1, ?, ?)', [id, title.trim() || 'Playlist mới', now, now]));
@@ -498,6 +501,7 @@ export function deletePlaylist(id: string) {
 }
 
 export function addToPlaylist(id: string, t: Track) {
+  alexReact('note');
   safe(undefined, (d) =>
     d.withTransactionSync(() => {
       saveTrack(d, t);

@@ -3,6 +3,7 @@
 import { useSyncExternalStore } from 'react';
 import { AppState } from 'react-native';
 import { log } from './applog';
+import { alexReact } from './alexEyes';
 
 let offline = false;
 let probing: Promise<boolean> | null = null;
@@ -12,6 +13,7 @@ const listeners = new Set<() => void>();
 function set(v: boolean) {
   if (offline === v) return;
   offline = v;
+  if (v) alexReact('sad');
   log('ui', v ? 'mất mạng → chế độ offline (chỉ phát bài đã tải)' : 'có mạng lại');
   listeners.forEach((l) => l());
   schedule();

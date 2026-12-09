@@ -1,14 +1,58 @@
 // Alex on screen: the pre-rendered layers (data/alex.ts) stacked in one square frame, plus what is done in code:
 // the coloured halo, the gentle float and the blink (both on the UI thread). `size` is the orb's diameter in points.
-import React, { useContext, useEffect } from 'react';
+// 09/12: the eyes are no longer a flat picture laid on the orb. They are painted ON the ball: a small Skia shader wraps
+// the eye picture round a sphere and turns that sphere by two angles, so when Alex looks aside the far eye narrows and
+// bends round the edge like a real mark on a ball. Where he looks (a glance now and then, down while the page scrolls,
+// the lower right when it stops) and what his eyes turn into (heart, repost, note, happy, sad — data/alexEyes.ts) is
+// worked out here on the UI thread. With Reduce Motion, or until the pictures are decoded, the flat pictures are used.
+import React, { useContext, useEffect, useState } from 'react';
 import { StyleSheet, View, type ViewStyle } from 'react-native';
 import { Image } from 'expo-image';
-import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
+import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
+import { Canvas, Fill, ImageShader, Shader, Skia, useImage } from '@shopify/react-native-skia';
+import { alexScroll, useAlexReaction, type AlexReaction } from '../data/alexEyes';
 import { TabFadeCtx } from './tabFade';
 import { ALEX_GLOW, alexLayers, effectiveLook, useAlexLook, type AlexLook, type AlexMood } from '../data/alex';
 
 const FRAME = 1 / 0.5556; // frame size / orb diameter
 const ORB_INSET = 0.19565; // the smoke loop covers the middle 60.87 % of the frame
+
+// The eye picture as a decal on the front of a ball of radius R in the middle of a W-wide square, the ball turned by
+// yaw (to the right) and pitch (down), seen straight on. a = eyes, b = eyes shut (blink), c = what they turn into for a
+// reaction; ra = how much of the reaction shows (0..1), pop = its size as it springs out. The mark fades as it goes
+// round the edge of the ball.
+const EYES_FX = Skia.RuntimeEffect.Make(`
+uniform shader a;
+uniform shader b;
+uniform shader c;
+uniform float W;
+uniform float R;
+uniform float yaw;
+uniform float pitch;
+uniform float blink;
+uniform float ra;
+uniform float pop;
+half4 main(float2 xy) {
+  float2 mid = float2(W * 0.5);
+  float2 p = (xy - mid) / R;
+  float rr = dot(p, p);
+  if (rr >= 0.999) { return half4(0.0); }
+  float z = sqrt(1.0 - rr);
+  float cp = cos(pitch); float sp = sin(pitch); float cy = cos(yaw); float sy = sin(yaw);
+  float y1 = p.y * cp - z * sp;
+  float z1 = p.y * sp + z * cp;
+  float x0 = p.x * cy - z1 * sy;
+  float z0 = p.x * sy + z1 * cy;
+  if (z0 <= 0.02) { return half4(0.0); }
+  float2 q = float2(x0, y1) * R;
+  float sb = max(0.3, 1.0 - 0.6 * ra);
+  half4 base = mix(a.eval(q / sb + mid), b.eval(q / sb + mid), half(blink));
+  half4 re = c.eval(q / max(pop, 0.3) + mid);
+  return (base * half(1.0 - ra) + re * half(ra)) * half(clamp(z0 * 3.2, 0.0, 1.0));
+}`);
+const YAW = 0.66; // 38°: as far as he turns his eyes sideways
+const PITCH = 0.52; // 30°: up and down
+const HOLD: Record<AlexReaction, number> = { heart: 1500, repost: 1500, note: 1500, happy: 1200, sad: 1600 };
 
 export function Alex({
   size,
@@ -31,6 +75,118 @@ export function Alex({
   const W = size * FRAME;
   const reduced = useReducedMotion();
 
+  // ---- eyes on the ball
+  const awake = mood !== 'asleep' && mood !== 'sleepy'; // asleep or drowsy: he neither follows nor reacts
+  const reaction = useAlexReaction();
+  const [rk, setRk] = useState<AlexReaction | null>(null);
+  const imgA = useImage(L.eyes(mood));
+  const imgB = useImage(L.eyes(mood === 'open' ? 'blink' : mood));
+  const imgHeart = useImage(L.eyes('heart'));
+  const imgRepost = useImage(L.eyes('repost'));
+  const imgNote = useImage(L.eyes('note'));
+  const imgHappy = useImage(L.eyes('happy'));
+  const imgSad = useImage(L.eyes('sad'));
+  const imgC = rk === 'heart' ? imgHeart : rk === 'repost' ? imgRepost : rk === 'note' ? imgNote : rk === 'happy' ? imgHappy : rk === 'sad' ? imgSad : null;
+  const sphere = !reduced && !!EYES_FX && !!imgA && !!imgB;
+  const gx = useSharedValue(0); // where he looks: -1 left … 1 right
+  const gy = useSharedValue(0); // -1 up … 1 down
+  const ra = useSharedValue(0);
+  const pop = useSharedValue(1);
+  const hop = useSharedValue(0);
+  const live = useSharedValue(0); // 1 while his tab is on screen
+  // the watching itself: plain numbers kept between frames (one object, changed in place)
+  const st = useSharedValue({ on: 0, vx: 0, vy: 0, tx: 0, ty: 0, last: 0, phase: 0, still: 0, hold: 0, next: 7000, glance: 0 });
+  useFrameCallback((f) => {
+    'worklet';
+    const s = st.value;
+    if (!live.value || !sphere) {
+      s.on = 0;
+      return;
+    }
+    if (!s.on) {
+      s.on = 1;
+      s.last = alexScroll.value; // whatever was scrolled while he was away is not his business
+    }
+    const dt = Math.min(50, f.timeSincePreviousFrame ?? 16);
+    const pos = alexScroll.value;
+    const d = pos - s.last;
+    s.last = pos;
+    if (!awake) {
+      s.tx = 0;
+      s.ty = 0;
+    } else if (Math.abs(d) > 0.6) {
+      // the page is moving: he watches it go — down when the user scrolls down, a little up when they scroll back
+      s.phase = 1;
+      s.still = 0;
+      s.glance = 0;
+      s.tx = 0;
+      s.ty = d > 0 ? 1 : -0.7;
+    } else if (s.phase === 1) {
+      s.still += dt;
+      if (s.still > 300) {
+        // it stopped: he looks at the lower right, at what the user is reading, for a while
+        s.phase = 2;
+        s.hold = 2600;
+        s.tx = 0.85;
+        s.ty = 0.75;
+      }
+    } else if (s.phase === 2) {
+      s.hold -= dt;
+      if (s.hold <= 0) {
+        s.phase = 0;
+        s.tx = 0;
+        s.ty = 0;
+        s.next = 6000 + Math.random() * 6000;
+      }
+    } else if (s.glance > 0) {
+      s.glance -= dt;
+      if (s.glance <= 0) {
+        s.tx = 0;
+        s.ty = 0;
+      }
+    } else {
+      // nothing going on: every 6 to 12 seconds a glance to the right, or up to the top right, and back
+      s.next -= dt;
+      if (s.next <= 0) {
+        s.next = 6000 + Math.random() * 6000;
+        s.glance = 1100;
+        if (Math.random() < 0.5) {
+          s.tx = 1;
+          s.ty = 0;
+        } else {
+          s.tx = 0.85;
+          s.ty = -0.75;
+        }
+      }
+    }
+    // a spring towards where he wants to look; once there the values stop changing, so nothing is redrawn
+    const x = gx.value;
+    const yv = gy.value;
+    if (Math.abs(s.tx - x) < 0.002 && Math.abs(s.ty - yv) < 0.002 && Math.abs(s.vx) < 0.002 && Math.abs(s.vy) < 0.002) {
+      if (x !== s.tx) gx.value = s.tx;
+      if (yv !== s.ty) gy.value = s.ty;
+      return;
+    }
+    const h = dt / 1000;
+    s.vx += ((s.tx - x) * 170 - s.vx * 20) * h;
+    s.vy += ((s.ty - yv) * 170 - s.vy * 20) * h;
+    gx.value = x + s.vx * h;
+    gy.value = yv + s.vy * h;
+  });
+  // a reaction: the eyes shrink away, the new ones spring out, hold, and the eyes come back
+  const seen = React.useRef(reaction?.id ?? 0);
+  useEffect(() => {
+    if (!reaction || reaction.id === seen.current) return;
+    seen.current = reaction.id;
+    if (!awake || !live.value) return;
+    setRk(reaction.kind);
+    const hold = HOLD[reaction.kind];
+    ra.value = withSequence(withTiming(1, { duration: 150, easing: Easing.out(Easing.quad) }), withDelay(hold, withTiming(0, { duration: 220, easing: Easing.out(Easing.quad) })));
+    pop.value = 0.35;
+    pop.value = withSpring(1, { duration: 420, dampingRatio: 0.55 });
+    if (reaction.kind === 'happy' && !reduced) hop.value = withSequence(withTiming(-size * 0.2, { duration: 150, easing: Easing.out(Easing.quad) }), withSpring(0, { duration: 420, dampingRatio: 0.6 }));
+  }, [reaction]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const y = useSharedValue(0);
   const blink = useSharedValue(0);
   const dy = -size * 0.06;
@@ -43,6 +199,7 @@ export function Alex({
     cancelAnimation(blink);
     y.value = 0;
     blink.value = 0;
+    live.value = on ? 1 : 0;
     if (!on) return;
     if (canFloat) y.value = withRepeat(withTiming(dy, { duration: 1600, easing: Easing.inOut(Easing.sin) }), -1, true);
     if (canBlink) blink.value = withRepeat(withSequence(withDelay(4300, withTiming(1, { duration: 0 })), withDelay(140, withTiming(0, { duration: 0 }))), -1);
@@ -62,7 +219,9 @@ export function Alex({
     run(fade ? fade.value >= 0.99 : true);
     return () => run(false);
   }, [canFloat, canBlink, dy]); // eslint-disable-line react-hooks/exhaustive-deps
-  const floatStyle = useAnimatedStyle(() => ({ transform: [{ translateY: y.value }] }));
+  const floatStyle = useAnimatedStyle(() => ({ transform: [{ translateY: y.value + hop.value }] }));
+  const W_ = size * FRAME;
+  const uniforms = useDerivedValue(() => ({ W: W_, R: size / 2, yaw: gx.value * YAW, pitch: gy.value * PITCH, blink: blink.value, ra: ra.value, pop: pop.value }));
   const openStyle = useAnimatedStyle(() => ({ opacity: 1 - blink.value }));
   const blinkStyle = useAnimatedStyle(() => ({ opacity: blink.value }));
 
@@ -91,7 +250,17 @@ export function Alex({
         )}
         <Image source={L.orb} style={{ position: 'absolute', left: W * ORB_INSET, top: W * ORB_INSET, width: W * (1 - 2 * ORB_INSET), height: W * (1 - 2 * ORB_INSET) }} autoplay contentFit="fill" />
         {L.shadow && <Image source={L.shadow} style={fill} contentFit="fill" />}
-        {mood === 'open' ? (
+        {sphere && EYES_FX ? (
+          <Canvas style={fill}>
+            <Fill>
+              <Shader source={EYES_FX} uniforms={uniforms}>
+                <ImageShader image={imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
+                <ImageShader image={imgB} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
+                <ImageShader image={imgC ?? imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
+              </Shader>
+            </Fill>
+          </Canvas>
+        ) : mood === 'open' ? (
           <>
             <Animated.View style={[fill, openStyle]}>
               <Image source={L.eyes('open')} style={fill} contentFit="fill" />

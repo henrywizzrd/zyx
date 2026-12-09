@@ -14,6 +14,7 @@
 // Reduced motion: no movement, the soft highlight instead (never touches opacity, so disabled looks stay). Haptics fire on commit (onPress), never on press-in.
 // Everything runs on the UI thread; the press never re-renders React.
 import React from 'react';
+import { PressScaleCtx } from './pressScale';
 import { Pressable, StyleSheet, type PressableProps, type StyleProp, View, type ViewStyle } from 'react-native';
 import { hapticPress, hapticSnap, hapticTick } from './haptics';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -69,6 +70,7 @@ export function Tap({ kind = 'button', radius = 14, shadow = 'none', haptic: hk 
     return {};
   });
   const highlight = useAnimatedStyle(() => ({ opacity: p.get() }));
+  const pressScale = React.useMemo(() => ({ v: p, shrink: reduced || sink ? 0 : shrink }), [p, reduced, sink, shrink]);
 
   return (
     <APressable
@@ -99,7 +101,7 @@ export function Tap({ kind = 'button', radius = 14, shadow = 'none', haptic: hk 
       {...rest}
     >
       {(kind === 'row' || reduced) && <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: radius, backgroundColor: pop ? 'rgba(17,17,17,0.07)' : 'rgba(127,127,127,0.14)' }, highlight]} />}
-      {typeof children === 'function' ? children(p) : children}
+      <PressScaleCtx.Provider value={pressScale}>{typeof children === 'function' ? children(p) : children}</PressScaleCtx.Provider>
     </APressable>
   );
 }
