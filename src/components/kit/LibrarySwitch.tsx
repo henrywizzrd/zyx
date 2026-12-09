@@ -27,7 +27,11 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
   const { text, textSecondary } = theme.colors;
   const light = isLightBg(theme.colors.bg);
   const [w, setW] = useState(0);
-  const segW = w > 0 ? (w - INSET * 2) / options.length : 0;
+  // 09/12 fix (the chosen pill ran right up to the track's right end): the track also has a border, and the pill is
+  // placed inside it — so the room for the pills is the width minus the inset AND the border on both sides. Without the
+  // border the pill sat 4 pt from the left end but only 2 pt from the right one.
+  const edge = INSET + (pop ? popMode.line : 1);
+  const segW = w > 0 ? (w - edge * 2) / options.length : 0;
   const x = useSharedValue(0);
   useEffect(() => {
     if (segW > 0) x.set(withTiming(index * segW, { duration: 200, easing: EASE_OUT }));
@@ -40,7 +44,7 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
         const nw = e.nativeEvent.layout.width;
         if (nw !== w) {
           setW(nw);
-          x.set(index * ((nw - INSET * 2) / options.length)); // first layout: no slide
+          x.set(index * ((nw - edge * 2) / options.length)); // first layout: no slide
         }
       }}
       style={[
