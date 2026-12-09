@@ -2,7 +2,8 @@
 // card, with the card's measured size: it lays three pictures over the card's edge — a top band and a bottom band that
 // hold every ornament, and between them a strip with only the two plain rails, stretched to the card's height — so one
 // render fits a card of any height. It spills about 25 pt sideways and 43 pt above and below the card.
-// Christmas adds snow falling inside the card and a reindeer sleigh crossing over the top edge. Both run on the UI
+// Christmas adds snow falling inside the card, a reindeer sleigh crossing over the top edge, a stocking and two bells
+// that swing, and garland bulbs that glow in turn (09/12). All run on the UI
 // thread from one clock, stop while the tab is hidden, and are off with Reduce Motion.
 import React from 'react';
 import { StyleSheet, View } from 'react-native';
@@ -10,7 +11,7 @@ import { Image } from 'expo-image';
 import Animated, { useAnimatedStyle, useReducedMotion, type SharedValue } from 'react-native-reanimated';
 import { CARD_FRAMES, FX_SPRITES, LAYERED_CARDS, type FrameId } from '../data/frames';
 import type { LayeredCard } from '../data/frameLayers';
-import { SwayLayer } from './AvatarFrame';
+import { SwayLayer, SwingPart } from './AvatarFrame';
 import { useFxClock } from './fxClock';
 
 const PERIOD = 12000;
@@ -28,6 +29,19 @@ function Flake({ c, w, h, x, phase, turns, d, i }: { c: SharedValue<number>; w: 
     return { transform: [{ translateX: x * w + 12 * Math.sin(TAU * (t * 2 + i * 0.37)) + 18 * t }, { translateY: -8 + (h + 16) * t }] };
   });
   return <Animated.View style={[{ position: 'absolute', left: 0, top: 0, width: d, height: d, borderRadius: d / 2, backgroundColor: '#FFFFFF', opacity: 0.85 }, st]} />;
+}
+// one bulb of the garland: a warm glow that swells and fades; each bulb a little after its neighbour, so the light runs along
+function Bulb({ c, x, y, i, n }: { c: SharedValue<number>; x: number; y: number; i: number; n: number }) {
+  const d = 16;
+  const st = useAnimatedStyle(() => {
+    const k = 0.5 - 0.5 * Math.cos(TAU * (4 * c.value - i / n));
+    return { opacity: 0.1 + 0.85 * k * k, transform: [{ scale: 0.6 + 0.5 * k }] };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: x - d / 2, top: y - d / 2, width: d, height: d }, st]}>
+      <Image source={FX_SPRITES.glow} tintColor={i % 3 ? '#FFE7A6' : '#FF8A7A'} style={{ width: d, height: d }} />
+    </Animated.View>
+  );
 }
 // right to left over the top edge, climbing a little; out of sight for the last part of the turn
 function FlyingSleigh({ c, w }: { c: SharedValue<number>; w: number }) {
@@ -121,6 +135,8 @@ export function CardFrameOverlay({ id, width, height, radius, animated = true }:
       {midH > 0 && <Image source={f.mid} contentFit="fill" style={{ position: 'absolute', left, top: topH - padY - 0.5, width: cw, height: midH + 1 }} />}
       <Image source={f.top} contentFit="fill" style={{ position: 'absolute', left, top: -padY, width: cw, height: topH }} />
       <Image source={f.bottom} contentFit="fill" style={{ position: 'absolute', left, bottom: -padY, width: cw, height: bottomH }} />
+      {live && f.lights?.map(([x, y], i, all) => <Bulb key={`l${i}`} c={c} x={left + x * k} y={height + padY - bottomH + y * k} i={i} n={all.length} />)}
+      {f.swings?.map((s, i) => <SwingPart key={`w${i}`} c={c} s={s} k={k} left={left} top={-padY} still={!live} />)}
       {live && f.sleigh && <FlyingSleigh c={c} w={width} />}
     </View>
   );

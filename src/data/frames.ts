@@ -36,7 +36,12 @@ export const FX_SPRITES = {
 // The frame round the profile card that comes with a premium set: one render cut in three bands — the top and bottom
 // ones hold every ornament and keep their size, the middle one is only the two plain rails and stretches with the card.
 // Numbers are in pixels of that render: the whole canvas, the card's own box inside it, and the two band heights.
-export type CardFrame = { top: number; mid: number; bottom: number; w: number; h: number; cardW: number; padY: number; topH: number; bottomH: number; snow?: boolean; sleigh?: boolean };
+// A part that hangs and swings (09/12): its own small picture, left out of the base picture. Numbers are pixels of the
+// render it was cut from: box = left, top, width, height; pivot = the point it hangs from. amp = degrees to each side,
+// cycles = swings per turn of the clock that drives it, phase = where in the swing it starts (0..1).
+export type Swing = { src: number; box: [number, number, number, number]; pivot: [number, number]; amp: number; cycles: number; phase: number };
+// swings sit in the top band. lights: the garland's bulbs in the bottom band (pixels from that band's left and top), which glow in turn.
+export type CardFrame = { top: number; mid: number; bottom: number; w: number; h: number; cardW: number; padY: number; topH: number; bottomH: number; snow?: boolean; sleigh?: boolean; swings?: Swing[]; lights?: [number, number][] };
 export const CARD_FRAMES: Partial<Record<FrameId, CardFrame>> = {
   christmas: {
     top: require('../../assets/frames/christmas_card_top.webp'),
@@ -45,6 +50,24 @@ export const CARD_FRAMES: Partial<Record<FrameId, CardFrame>> = {
     w: 759, h: 962, cardW: 759 * (4.98 / 5.68), padY: 962 * (0.6 / 7.2), topH: 347, bottomH: 307,
     snow: true,
     sleigh: true,
+    // the stocking swings slowly on its loop, the two bells under the bow ring against each other
+    swings: [
+      { src: require('../../assets/frames/christmas_card_sock.webp'), box: [537, 46, 200, 187], pivot: [730.1, 54.8], amp: 3.2, cycles: 4, phase: 0 },
+      { src: require('../../assets/frames/christmas_card_bell0.webp'), box: [45, 124, 48, 56], pivot: [79.8, 125.6], amp: 7, cycles: 6, phase: 0.1 },
+      { src: require('../../assets/frames/christmas_card_bell1.webp'), box: [91, 124, 49, 56], pivot: [104.6, 125.6], amp: 7, cycles: 6, phase: 0.45 },
+    ],
+    lights: [[113.6, 205.5], [152.3, 245.5], [191.1, 205.5], [229.8, 245.5], [268.6, 205.5], [307.3, 245.5], [346.1, 205.5], [384.8, 245.5], [423.6, 205.5], [462.3, 245.5], [501.1, 205.5], [539.9, 245.5], [578.6, 205.5], [617.4, 245.5]],
+  },
+};
+// The same for avatar frames, in pixels of the 640 px render. Only on avatars over 56 pt, where the large picture is used:
+// that picture leaves these parts out; the small one still has them painted in.
+export const FRAME_SWINGS: Partial<Record<FrameId, { size: number; swings: Swing[] }>> = {
+  christmas: {
+    size: 640,
+    swings: [
+      { src: require('../../assets/frames/christmas_bell0.webp'), box: [265, 546, 55, 64], pivot: [305.8, 546.7], amp: 7, cycles: 2, phase: 0.1 },
+      { src: require('../../assets/frames/christmas_bell1.webp'), box: [319, 545, 55, 65], pivot: [334.2, 546.7], amp: 7, cycles: 2, phase: 0.45 },
+    ],
   },
 };
 /* eslint-enable @typescript-eslint/no-require-imports */
@@ -100,7 +123,8 @@ export const FRAME_FX: Record<FrameId, FrameFx> = {
   },
 };
 // avatarSize in points: the small picture is enough up to a 40 pt avatar at 3x
-export const frameImage = (id: FrameId, avatarSize: number) => (avatarSize > 56 ? IMG[id].l : IMG[id].s);
+export const usesLargeFrame = (avatarSize: number) => avatarSize > 56;
+export const frameImage = (id: FrameId, avatarSize: number) => (usesLargeFrame(avatarSize) ? IMG[id].l : IMG[id].s);
 
 const KEY = 'avatar.frame';
 let current: FrameId | null = (() => {

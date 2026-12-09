@@ -12,7 +12,7 @@ import React from 'react';
 import { View } from 'react-native';
 import { Image } from 'expo-image';
 import Animated, { useAnimatedStyle, useReducedMotion, type SharedValue } from 'react-native-reanimated';
-import { FRAME_FX, frameImage, frameScale, FX_SPRITES, LAYERED_FRAMES, type FrameId } from '../data/frames';
+import { FRAME_FX, FRAME_SWINGS, frameImage, frameScale, FX_SPRITES, LAYERED_FRAMES, usesLargeFrame, type FrameId, type Swing } from '../data/frames';
 import type { FrameLayer, LayeredFrame } from '../data/frameLayers';
 import { useFxClock } from './fxClock';
 
@@ -114,6 +114,35 @@ function FrameFx({ id, size, live }: { id: FrameId; size: number; live: boolean 
   );
 }
 
+// ---- hanging parts (09/12, Christmas): a bell, a stocking — each its own picture, swinging on the point it hangs from like
+// a small pendulum, with a faster, weaker second swing on top so it never looks mechanical. k = points per pixel of the
+// render, left/top = where the render's corner is. Still (but still drawn: the base picture leaves it out) when not live.
+export function SwingPart({ c, s, k, left, top, still }: { c: SharedValue<number>; s: Swing; k: number; left: number; top: number; still?: boolean }) {
+  const [x, y, w, h] = s.box;
+  const st = useAnimatedStyle(() => {
+    if (still) return {};
+    const a = s.amp * (Math.sin(TAU * (s.cycles * c.value + s.phase)) + 0.25 * Math.sin(TAU * (2 * s.cycles * c.value + s.phase * 1.7)));
+    return { transform: [{ rotate: `${a}deg` }] };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: left + x * k, top: top + y * k, width: w * k, height: h * k, transformOrigin: [(s.pivot[0] - x) * k, (s.pivot[1] - y) * k, 0] }, st]}>
+      <Image source={s.src} contentFit="fill" style={{ width: w * k, height: h * k }} />
+    </Animated.View>
+  );
+}
+function FrameSwings({ id, size, live }: { id: FrameId; size: number; live: boolean }) {
+  const f = FRAME_SWINGS[id]!;
+  const c = useFxClock(PERIOD, live);
+  const w = size * frameScale(id);
+  return (
+    <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ position: 'absolute', left: 0, top: 0, width: size, height: size }}>
+      {f.swings.map((s, i) => (
+        <SwingPart key={i} c={c} s={s} k={w / f.size} left={(size - w) / 2} top={(size - w) / 2} still={!live} />
+      ))}
+    </View>
+  );
+}
+
 // ---- layered frames (09/12, White rose): the leaves, flowers and buds sway as in a light wind, the vine stays still.
 const SWAY_PERIOD = 12000; // one turn of this clock; every motion below is a whole number of cycles of it
 // one part of the frame, swinging on its own point. k = points per pixel of the render, ox/oy = the canvas's corner
@@ -205,6 +234,7 @@ export function AvatarFrame({ id, size, animated }: { id: FrameId; size: number;
         contentFit="fill"
         style={{ position: 'absolute', left: (size - w) / 2, top: (size - w) / 2, width: w, height: w }}
       />
+      {FRAME_SWINGS[id] && usesLargeFrame(size) && <FrameSwings id={id} size={size} live={live} />}
       <FrameFx id={id} size={size} live={live} />
     </>
   );
