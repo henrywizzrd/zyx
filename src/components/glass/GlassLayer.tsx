@@ -141,10 +141,10 @@ export function GlassLayer({
         if (w < 1 || h < 1) continue;
         if (y + h < -40 || y > SH + 40 || x + w < -40 || x > SW + 40) continue; // off screen
         const half = Math.min(w, h) / 2;
-        const B = Math.max(1, sl.bezel === 'dome' ? half : Math.min(sl.bezel, half));
+        const B = Math.max(1, sl.bezel === 'dome' ? half : Math.min(sl.bezel, sl.pillow ? half * 0.7 : half)); // small glass: a narrower cushion (Lens.tsx)
         const r = Math.min(sl.r, half);
         const paint = Skia.Paint();
-        paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, sl.strength, sl.chroma, sl.mag, sl.scale, LENS_PEAK, sl.pillow], [sl.child, sl.soft]));
+        paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, sl.pillow ? Math.min(sl.strength, B) : sl.strength, sl.chroma, sl.mag, sl.scale, LENS_PEAK, sl.pillow], [sl.child, sl.soft]));
         cv.save();
         cv.translate(x - ox, y - oy);
         cv.drawRRect(Skia.RRectXY(Skia.XYWHRect(0, 0, w, h), r, r), paint);

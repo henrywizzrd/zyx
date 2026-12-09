@@ -282,11 +282,16 @@ export function GlassFill({
   // Liquid: cards (and everything when iOS glass is unavailable) use the look picked for cards
   const look = LENS[isLens(material) ? material : material === 'liquid' ? theme.glass.cardLook ?? 'ios' : 'glow'];
   const frost = look.frost + 6 * g.level;
-  const canLens = real && lens && !noLens && theme.glass.lens !== false && !!backdrop.image;
+  const ios = Platform.OS === 'ios';
+  // ColorOS 17 on floating controls (dock, mini player, top bars and buttons), 09/12: these float over lists, and the
+  // refraction only knows the app background — the dock looked like a solid lid. On iOS they are see-through instead:
+  // the system's live blur of whatever is really behind (cheap there), kept light, under the same wash and soft rim.
+  // Android keeps the refracted background (its live blur is redrawn every frame).
+  const seeThrough = !!look.pillow && (dock || chrome) && ios && real;
+  const canLens = real && lens && !noLens && !seeThrough && theme.glass.lens !== false && !!backdrop.image;
   const img = canLens && LensMod?.lensAvailable() ? backdrop.blurred(frost) : null;
   // what the bent edge band reads near the rim: the same background a few points softer (Lens.tsx)
   const softImg = img ? backdrop.blurred(frost + (look.pillow ? 6 : 5)) ?? img : null;
-  const ios = Platform.OS === 'ios';
   return (
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, overflow: 'hidden' }]}>
       {img && softImg && Lens ? (
@@ -294,13 +299,13 @@ export function GlassFill({
       ) : (
         // 07/12: refraction switched off on Android (weak-phone mode) = clear glass with no live blur either (Android's
         // blur re-renders every frame); iOS keeps its blur, which the system draws cheaply
-        real && !(theme.glass.lens === false && !ios) && <BlurView intensity={Math.round(Math.min(100, (ios ? 10 : 6) + frost * 7))} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
+        real && !(theme.glass.lens === false && !ios) && <BlurView intensity={seeThrough ? Math.round(10 + 16 * g.level) : Math.round(Math.min(100, (ios ? 10 : 6) + frost * 7))} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
       )}
       <View style={[StyleSheet.absoluteFill, { backgroundColor: real ? (dark ? look.tintDark : look.tintLight) : theme.colors.surface }]} />
       {/* ColorOS 17: the sheet is a touch lighter towards the bottom */}
       {look.pillow && <LinearGradient colors={['rgba(255,255,255,0)', dark ? 'rgba(255,255,255,0.05)' : 'rgba(255,255,255,0.14)']} style={StyleSheet.absoluteFill} />}
       {/* solid: things that must stay readable over anything (dock, mini player, popups) get a little more of the theme colour */}
-      {solid > 0 && <View style={[StyleSheet.absoluteFill, { backgroundColor: `rgba(${glassRgb},${(solid * (img ? 0.16 : 0.3) + (Platform.OS === 'android' && !img ? 0.15 : 0)).toFixed(2)})` }]} />}
+      {solid > 0 && <View style={[StyleSheet.absoluteFill, { backgroundColor: `rgba(${glassRgb},${(solid * (seeThrough ? 0.1 : img ? 0.16 : 0.3) + (Platform.OS === 'android' && !img ? 0.15 : 0)).toFixed(2)})` }]} />}
       {!!rimShadow(look.rim, dark) && <View style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, boxShadow: rimShadow(look.rim, dark) }]} />}
       {/* Increase Contrast: a little more of the theme colour under the text and a clear edge */}
       {a11y.moreContrast && <View style={[StyleSheet.absoluteFill, EDGE, { borderRadius: radius, backgroundColor: `rgba(${glassRgb},0.35)`, borderWidth: 1, borderColor: dark ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.4)' }]} />}

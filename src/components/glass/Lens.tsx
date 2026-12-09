@@ -212,10 +212,12 @@ export function Lens({ image, soft, scale, radius, look, floating = false }: { i
     const cv = rec.beginRecording(Skia.XYWHRect(0, 0, Math.max(w, 1), Math.max(h, 1)));
     if (fx && w >= 1 && h >= 1) {
       const half = Math.min(w, h) / 2;
-      const B = Math.max(1, bezel === 'dome' ? half : Math.min(bezel, half));
+      // cushion edge (ColorOS 17): on a small glass (a 40 pt switch, a chip) a full-size cushion covered the whole of it and
+      // smeared the background into blotches — there the cushion is narrower and bends less, in step with the glass's size
+      const B = Math.max(1, bezel === 'dome' ? half : Math.min(bezel, pillow ? half * 0.7 : half));
       const r = Math.min(radius, half);
       const paint = Skia.Paint();
-      paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, strength, chroma, mag, scale, PEAK, pillow], [child, softChild]));
+      paint.setShader(fx.makeShaderWithChildren([w, h, r, x, y, B, pillow ? Math.min(strength, B) : strength, chroma, mag, scale, PEAK, pillow], [child, softChild]));
       cv.drawRect(Skia.XYWHRect(0, 0, w, h), paint);
     }
     return rec.finishRecordingAsPicture();

@@ -127,7 +127,8 @@ const PILL_H = 46;
 const AV = 36;
 
 const styles = StyleSheet.create({
-  track: { height: TRACK_H, borderRadius: TRACK_H / 2, borderCurve: 'continuous', borderWidth: 1, flexDirection: 'row', padding: INSET, overflow: 'hidden' },
+  // circular, like the glass inside it (Glass.tsx EDGE): a continuous capsule clipped the glass's rim at both ends
+  track: { height: TRACK_H, borderRadius: TRACK_H / 2, borderCurve: 'circular', borderWidth: 1, flexDirection: 'row', padding: INSET, overflow: 'hidden' },
   thumb: { position: 'absolute', top: INSET, left: INSET, bottom: INSET, borderRadius: (TRACK_H - INSET * 2) / 2, borderWidth: 1 },
   seg: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   segText: { fontSize: 14 },
