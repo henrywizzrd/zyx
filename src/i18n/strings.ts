@@ -1103,6 +1103,7 @@ export const vi = {
   "profile.fromPhotos": "Chọn từ Ảnh",
   "profile.ring": "Viền streak",
   "profile.withCard": "kèm khung thẻ",
+  "drawer.sub.settings": "Ứng dụng và tài khoản",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2189,4 +2190,5 @@ export const en: Record<StringKey, string> = {
   "profile.fromPhotos": "Import from Photos",
   "profile.ring": "Streak ring",
   "profile.withCard": "with card frame",
+  "drawer.sub.settings": "App and account",
 };

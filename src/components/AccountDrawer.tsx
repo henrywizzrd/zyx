@@ -122,14 +122,14 @@ export function AccountDrawer() {
   // flex, no width maths: a tall Notifications tile beside History over My QR, the wide streak tile, then three small
   // squares.
   type Tile = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; sub?: string; run: () => void; alert?: boolean; warm?: boolean };
-  const T: Record<'noti' | 'history' | 'qr' | 'share' | 'streak' | 'import' | 'home', Tile> = {
+  const T: Record<'noti' | 'history' | 'qr' | 'share' | 'streak' | 'import' | 'settings', Tile> = {
     noti: { icon: 'notifications-outline', label: t('noti.title'), sub: unread ? t('noti.newCount', { n: unread > 99 ? '99+' : String(unread) }) : t('drawer.sub.noti'), run: () => push({ type: 'notifications' }), alert: unread > 0 },
     history: { icon: 'time-outline', label: t('lib.history'), sub: t('drawer.sub.history'), run: () => push({ type: 'stats' }) },
     qr: { icon: 'qr-code-outline', label: t('profile.myQr'), sub: t('drawer.sub.qr'), run: () => setTimeout(openMyQr, 100) },
-    share: { icon: 'share-outline', label: t('drawer.share'), run: shareMine },
+    share: { icon: 'share-outline', label: t('drawer.share'), sub: t('drawer.sub.share'), run: shareMine },
     streak: { icon: 'flame-outline', label: t('streak.borders'), sub: t('drawer.sub.streak', { n: String(streak.current) }), run: () => push({ type: 'borders' }), warm: true },
-    import: { icon: 'download-outline', label: t('drawer.import'), run: () => push({ type: 'import' }) },
-    home: { icon: 'options-outline', label: t('home.edit.title'), run: () => push({ type: 'homeEdit' }) },
+    import: { icon: 'download-outline', label: t('drawer.import'), sub: t('drawer.sub.import'), run: () => push({ type: 'import' }) },
+    settings: { icon: 'settings-outline', label: t('tab.settings'), sub: t('drawer.sub.settings'), run: () => push({ type: 'settings' }) },
   };
   const tileBg = dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.6)';
   const tileLine = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)';
@@ -150,7 +150,7 @@ export function AccountDrawer() {
           {r.alert && <View style={[styles.dot, { borderColor: dark ? '#2A2B33' : '#FFFFFF' }]} />}
         </View>
         <View>
-          <Text numberOfLines={2} style={{ color: text, fontSize: kind === 'big' ? 17 : kind === 'small' ? 12 : 14, fontWeight: '700', lineHeight: kind === 'big' ? 21 : kind === 'small' ? 15 : 17 }}>{r.label}</Text>
+          <Text numberOfLines={kind === 'std' ? 1 : 2} adjustsFontSizeToFit={kind === 'std'} minimumFontScale={0.85} style={{ color: text, fontSize: kind === 'big' ? 17 : kind === 'small' ? 12 : 14, fontWeight: '700', lineHeight: kind === 'big' ? 21 : kind === 'small' ? 15 : 17 }}>{r.label}</Text>
           {r.sub ? <Text numberOfLines={1} style={{ color: r.alert ? '#FF6B63' : soft, fontSize: kind === 'big' ? 12 : 11, fontWeight: '600', marginTop: 2 }}>{r.sub}</Text> : null}
         </View>
       </Tap>
@@ -186,26 +186,28 @@ export function AccountDrawer() {
                   <Ionicons name="chevron-forward" size={13} color={theme.colors.accentText} />
                 </View>
               </Tap>
+              {/* 09/12, Tyson's order: Notifications | My QR, Import | Share, the wide streak tile, History | Settings.
+                  Every tile is the same size now; Edit Home moved to the bottom beside Support. */}
               <View style={{ gap: GAP }}>
                 <View style={{ flexDirection: 'row', gap: GAP }}>
-                  {tile(T.noti, 88 * 2 + GAP, 'big')}
-                  <View style={{ flex: 1, gap: GAP }}>
-                    <View style={{ height: 88 }}>{tile(T.history, 88)}</View>
-                    <View style={{ height: 88 }}>{tile(T.qr, 88)}</View>
-                  </View>
+                  {tile(T.noti, 88)}
+                  {tile(T.qr, 88)}
+                </View>
+                <View style={{ flexDirection: 'row', gap: GAP }}>
+                  {tile(T.import, 88)}
+                  {tile(T.share, 88)}
                 </View>
                 <View style={{ height: 88 }}>{tile(T.streak, 88)}</View>
                 <View style={{ flexDirection: 'row', gap: GAP }}>
-                  {tile(T.share, 84, 'small')}
-                  {tile(T.import, 84, 'small')}
-                  {tile(T.home, 84, 'small')}
+                  {tile(T.history, 88)}
+                  {tile(T.settings, 88)}
                 </View>
               </View>
             </ScrollView>
             <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8, paddingBottom: insets.bottom + 14 }}>
-              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'settings' }))} accessibilityLabel={t('tab.settings')} style={[styles.pill, { backgroundColor: tileBg, borderColor: tileLine }]}>
-                <Ionicons name="settings-outline" size={18} color={text} />
-                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('tab.settings')}</Text>
+              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'homeEdit' }))} accessibilityLabel={t('home.edit.title')} style={[styles.pill, { backgroundColor: tileBg, borderColor: tileLine }]}>
+                <Ionicons name="options-outline" size={18} color={text} />
+                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('home.edit.title')}</Text>
               </Tap>
               <Tap kind="button" radius={26} onPress={go(() => push({ type: 'support' }))} accessibilityLabel={t('settings.support')} style={[styles.pill, { backgroundColor: dark ? 'rgba(240,106,168,0.22)' : 'rgba(240,106,168,0.2)', borderColor: 'rgba(240,106,168,0.4)' }]}>
                 <Ionicons name="heart" size={18} color="#FF8FB4" />
