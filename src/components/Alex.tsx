@@ -234,6 +234,10 @@ export function Alex({
   const uniforms = useDerivedValue(() => ({ W: W_, R: size / 2, yaw: gx.value * YAW, pitch: gy.value * PITCH, blink: blink.value, ra: ra.value, pop: pop.value, wake: wake.value }));
   const openStyle = useAnimatedStyle(() => ({ opacity: 1 - blink.value }));
   const blinkStyle = useAnimatedStyle(() => ({ opacity: blink.value }));
+  // 1 while he looks somewhere other than straight ahead, or shows a reaction: the canvas takes over from the pictures
+  const moving = useDerivedValue(() => (sphere && (Math.abs(gx.value) > 0.002 || Math.abs(gy.value) > 0.002 || ra.value > 0.002) ? 1 : 0));
+  const restStyle = useAnimatedStyle(() => ({ opacity: 1 - moving.value }));
+  const moveStyle = useAnimatedStyle(() => ({ opacity: moving.value }));
 
   const fill = StyleSheet.absoluteFill;
   const glow = alexGlow(look);
@@ -260,27 +264,35 @@ export function Alex({
         )}
         <Image source={L.orb} style={{ position: 'absolute', left: W * ORB_INSET, top: W * ORB_INSET, width: W * (1 - 2 * ORB_INSET), height: W * (1 - 2 * ORB_INSET) }} autoplay contentFit="fill" />
         {L.shadow && <Image source={L.shadow} style={fill} contentFit="fill" />}
-        {sphere && EYES_FX ? (
-          <Canvas style={fill}>
-            <Fill>
-              <Shader source={EYES_FX} uniforms={uniforms}>
-                <ImageShader image={imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
-                <ImageShader image={imgB} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
-                <ImageShader image={imgC ?? imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
-              </Shader>
-            </Fill>
-          </Canvas>
-        ) : mood === 'open' ? (
-          <>
-            <Animated.View style={[fill, openStyle]}>
-              <Image source={L.eyes('open')} style={fill} contentFit="fill" />
-            </Animated.View>
-            <Animated.View style={[fill, blinkStyle]}>
-              <Image source={L.eyes('blink')} style={fill} contentFit="fill" />
-            </Animated.View>
-          </>
-        ) : (
-          <Image source={L.eyes(mood)} style={fill} contentFit="fill" />
+        {/* 09/12, second fix (Alex still had no eyes in Library): the eyes at rest are plain pictures again, which a
+            tab switch cannot blank. The canvas only shows while he looks somewhere or reacts — then it is drawn every
+            frame anyway — and facing straight ahead it draws exactly these pictures, so the hand-over is not seen. */}
+        <Animated.View style={[fill, restStyle]}>
+          {mood === 'open' ? (
+            <>
+              <Animated.View style={[fill, openStyle]}>
+                <Image source={L.eyes('open')} style={fill} contentFit="fill" />
+              </Animated.View>
+              <Animated.View style={[fill, blinkStyle]}>
+                <Image source={L.eyes('blink')} style={fill} contentFit="fill" />
+              </Animated.View>
+            </>
+          ) : (
+            <Image source={L.eyes(mood)} style={fill} contentFit="fill" />
+          )}
+        </Animated.View>
+        {sphere && EYES_FX && (
+          <Animated.View style={[fill, moveStyle]}>
+            <Canvas style={fill}>
+              <Fill>
+                <Shader source={EYES_FX} uniforms={uniforms}>
+                  <ImageShader image={imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
+                  <ImageShader image={imgB} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
+                  <ImageShader image={imgC ?? imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />
+                </Shader>
+              </Fill>
+            </Canvas>
+          </Animated.View>
         )}
         {L.acc && <Image source={L.acc} style={fill} contentFit="fill" />}
       </Animated.View>
