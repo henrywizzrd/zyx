@@ -1085,6 +1085,14 @@ export const vi = {
   "profile.hoursMonthLine": "{n} giờ nghe tháng này",
   "alex.solidColors": "Màu đơn sắc",
   "home.artistNotFound": "Chưa tìm thấy trang của {name}",
+  "drawer.sub.noti": "Chưa có gì mới",
+  "drawer.sub.history": "Những gì cậu đã nghe",
+  "drawer.sub.qr": "Đưa bạn bè quét",
+  "drawer.sub.share": "Gửi link hồ sơ",
+  "drawer.sub.streak": "Chuỗi {n} ngày",
+  "drawer.sub.import": "Từ ứng dụng khác",
+  "drawer.sub.editHome": "Chọn các mục",
+  "drawer.support": "Ủng hộ",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2153,4 +2161,12 @@ export const en: Record<StringKey, string> = {
   "profile.hoursMonthLine": "{n} hours this month",
   "alex.solidColors": "Solid colour",
   "home.artistNotFound": "Couldn't find a page for {name}",
+  "drawer.sub.noti": "Nothing new",
+  "drawer.sub.history": "What you played",
+  "drawer.sub.qr": "Show to a friend",
+  "drawer.sub.share": "Send your link",
+  "drawer.sub.streak": "{n}-day streak",
+  "drawer.sub.import": "From other apps",
+  "drawer.sub.editHome": "Choose sections",
+  "drawer.support": "Support",
 };

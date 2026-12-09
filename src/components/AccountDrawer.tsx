@@ -1,3 +1,7 @@
+// 09/12 redesign (Tyson picked the tile mock, "clean"): no banner and no streak chip; the avatar (with its frame) and
+// the name sit in the middle of the panel; every entry is a glass tile in a two-column grid with a thin line icon and
+// a small second line, the streak tile is a wide warm one; Settings and Support are two pills at the bottom. The iOS
+// Settings look (coloured icon squares in grouped lists) is gone, and the panel is wider so no label is cut short.
 // Account drawer (08/12, Tyson's sketch + approved mockup): tapping the avatar in the top-right capsule slides a
 // frosted glass panel in from the right edge, a little over half the screen wide, full height, rounded on its left
 // corners. Behind it the page blurs and dims. Inside: my avatar, name, #tag and followers (tap = my profile), then
@@ -6,7 +10,7 @@
 // Motion: the panel slides in on a no-bounce spring (~300 ms); the rows fade in one after another; Reduce Motion
 // turns it into a plain fade.
 import React, { useEffect, useState } from 'react';
-import { Image, Modal, Pressable, Share, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { Modal, Pressable, ScrollView, Share, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
@@ -25,6 +29,9 @@ import { userLink } from '../data/shareLink';
 import { useActionSheet } from './ActionSheet';
 import { openMyQr } from './QrSheet';
 import { Tap } from './Tap';
+import { RingAvatar } from './StreakAvatar';
+import { useStreak } from '../data/streak';
+import { useFrame } from '../data/frames';
 
 // open from anywhere (the avatar in TopCluster)
 const subs = new Set<() => void>();
@@ -44,7 +51,9 @@ export function AccountDrawer() {
   const reduced = useReducedMotion();
   const insets = useSafeAreaInsets();
   const { width } = useWindowDimensions();
-  const W = Math.min(300, Math.max(210, Math.round(width * 0.58)));
+  const W = Math.min(320, Math.round(width * 0.82)); // room for two tiles side by side
+  const streak = useStreak();
+  const frame = useFrame();
   const dark = theme.colors.glassTint === 'dark';
   const text = dark ? '#F2F3F5' : '#15171B';
   const soft = dark ? 'rgba(255,255,255,0.65)' : 'rgba(0,0,0,0.55)';
@@ -108,24 +117,21 @@ export function AccountDrawer() {
     Share.share({ message: t('profile.shareText', { name: profile.name, link: userLink(acc.id) }) }).catch(() => {});
   };
 
-  // two groups, each in its own frosted card; coloured icon squares like iOS Settings (UI UX Pro Max: one clear
-  // hierarchy, grouped actions, 44 pt+ rows)
-  type Row = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; run: () => void; color: string; badge?: number };
-  const groups: Row[][] = [
-    [
-      { icon: 'notifications', label: t('noti.title'), run: () => push({ type: 'notifications' }), color: '#FF3B30', badge: unread },
-      { icon: 'calendar', label: t('lib.history'), run: () => push({ type: 'stats' }), color: '#FF9500' },
-      { icon: 'qr-code', label: t('profile.myQr'), run: () => setTimeout(openMyQr, 100), color: '#5856D6' },
-      { icon: 'share-social', label: t('profile.share'), run: shareMine, color: '#007AFF' },
-      { icon: 'download', label: t('import.title'), run: () => push({ type: 'import' }), color: '#34C759' },
-    ],
-    [
-      { icon: 'options', label: t('home.edit.title'), run: () => push({ type: 'homeEdit' }), color: '#AF52DE' }, // the Home filter moved here (08/12 header)
-      { icon: 'flame', label: t('streak.borders'), run: () => push({ type: 'borders' }), color: '#FF9500' },
-      { icon: 'settings', label: t('tab.settings'), run: () => push({ type: 'settings' }), color: '#8E8E93' },
-      { icon: 'heart', label: t('settings.support'), run: () => push({ type: 'support' }), color: '#FF2D55' },
-    ],
+  // the tiles, in reading order; `wide` takes the whole row
+  type Tile = { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; sub: string; run: () => void; wide?: boolean; alert?: boolean };
+  const tiles: Tile[] = [
+    { icon: 'notifications-outline', label: t('noti.title'), sub: unread ? t('noti.newCount', { n: unread > 99 ? '99+' : String(unread) }) : t('drawer.sub.noti'), run: () => push({ type: 'notifications' }), alert: unread > 0 },
+    { icon: 'time-outline', label: t('lib.history'), sub: t('drawer.sub.history'), run: () => push({ type: 'stats' }) },
+    { icon: 'qr-code-outline', label: t('profile.myQr'), sub: t('drawer.sub.qr'), run: () => setTimeout(openMyQr, 100) },
+    { icon: 'share-outline', label: t('profile.share'), sub: t('drawer.sub.share'), run: shareMine },
+    { icon: 'flame-outline', label: t('streak.borders'), sub: t('drawer.sub.streak', { n: String(streak.current) }), run: () => push({ type: 'borders' }), wide: true },
+    { icon: 'download-outline', label: t('import.title'), sub: t('drawer.sub.import'), run: () => push({ type: 'import' }) },
+    { icon: 'options-outline', label: t('home.edit.title'), sub: t('drawer.sub.editHome'), run: () => push({ type: 'homeEdit' }) },
   ];
+  const tileBg = dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.6)';
+  const tileLine = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)';
+  const GAP = 10;
+  const half = (W - 32 - GAP) / 2;
 
   if (!open) return null;
   return (
@@ -144,40 +150,50 @@ export function AccountDrawer() {
             <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
             {/* a small handle on the left edge: the panel closes with a swipe to the right (no ✕, 08/12) */}
             <View style={[styles.handle, { backgroundColor: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.2)' }]} />
-            {/* everything sits in the middle of the panel's height (08/12: it was stuck near the top) */}
-            <View style={{ flex: 1, justifyContent: 'center', paddingTop: insets.top, paddingBottom: insets.bottom, paddingHorizontal: 16 }}>
+            <ScrollView bounces={false} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + 28, paddingHorizontal: 16, paddingBottom: 16 }}>
               <Tap kind="card" radius={22} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name} style={styles.me}>
-                <View style={[styles.av, { backgroundColor: profile.avatarColor }]}>
-                  {profile.avatar ? <Image source={{ uri: profile.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 24, fontWeight: '700' }}>{profile.name.slice(0, 1).toUpperCase()}</Text>}
-                </View>
-                <Text numberOfLines={1} style={{ color: text, fontSize: 19, fontWeight: '700', marginTop: 12 }}>{profile.name}</Text>
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, marginTop: 3 }}>
-                  <Text numberOfLines={1} style={{ color: soft, fontSize: 13 }}>{profile.tag ? `#${profile.tag} · ` : ''}{t('drawer.viewProfile')}</Text>
-                  <Ionicons name="chevron-forward" size={13} color={soft} />
+                <RingAvatar size={84} ring={streak.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
+                <Text numberOfLines={1} style={{ color: text, fontSize: 21, fontWeight: '800', marginTop: 22, maxWidth: W - 48 }}>
+                  {profile.name}
+                  {profile.tag ? <Text style={{ color: soft, fontSize: 15, fontWeight: '600' }}>{`  #${profile.tag}`}</Text> : null}
+                </Text>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 2, marginTop: 4 }}>
+                  <Text numberOfLines={1} style={{ color: theme.colors.accentText, fontSize: 13, fontWeight: '600' }}>{t('drawer.viewProfile')}</Text>
+                  <Ionicons name="chevron-forward" size={13} color={theme.colors.accentText} />
                 </View>
               </Tap>
-              {groups.map((g, gi) => (
-                <View key={gi} style={[styles.group, { backgroundColor: dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.55)', borderColor: dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)' }]}>
-                  {g.map((r, i) => (
-                    <Animated.View key={r.label} entering={reduced ? undefined : FadeIn.duration(220).delay(90 + (gi * 5 + i) * 35)}>
-                      {i > 0 && <View style={[styles.sep, { backgroundColor: dark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.07)' }]} />}
-                      <Tap kind="row" radius={14} onPress={go(r.run)} accessibilityLabel={r.label} style={styles.row}>
-                        <View style={[styles.ic, { backgroundColor: r.color }]}>
-                          <Ionicons name={r.icon} size={16} color="#FFFFFF" />
-                        </View>
-                        <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 15, fontWeight: '600' }}>{r.label}</Text>
-                        {r.badge ? (
-                          <View style={styles.badge}>
-                            <Text style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '700' }}>{r.badge > 99 ? '99+' : r.badge}</Text>
-                          </View>
-                        ) : (
-                          <Ionicons name="chevron-forward" size={15} color={soft} />
-                        )}
-                      </Tap>
-                    </Animated.View>
-                  ))}
-                </View>
-              ))}
+              <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: GAP }}>
+                {tiles.map((r, i) => (
+                  <Animated.View key={r.label} entering={reduced ? undefined : FadeIn.duration(220).delay(90 + i * 35)} style={{ width: r.wide ? W - 32 : half }}>
+                    <Tap
+                      kind="card"
+                      radius={22}
+                      onPress={go(r.run)}
+                      accessibilityLabel={`${r.label}, ${r.sub}`}
+                      style={[styles.tile, { backgroundColor: r.wide ? (dark ? 'rgba(242,154,46,0.2)' : 'rgba(242,154,46,0.22)') : tileBg, borderColor: r.wide ? 'rgba(242,154,46,0.4)' : tileLine }]}
+                    >
+                      <View>
+                        <Ionicons name={r.icon} size={22} color={text} />
+                        {r.alert && <View style={[styles.dot, { borderColor: dark ? '#2A2B33' : '#FFFFFF' }]} />}
+                      </View>
+                      <View>
+                        <Text numberOfLines={2} style={{ color: text, fontSize: 14, fontWeight: '700', lineHeight: 17 }}>{r.label}</Text>
+                        <Text numberOfLines={1} style={{ color: r.alert ? '#FF6B63' : soft, fontSize: 11, fontWeight: '600', marginTop: 2 }}>{r.sub}</Text>
+                      </View>
+                    </Tap>
+                  </Animated.View>
+                ))}
+              </View>
+            </ScrollView>
+            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8, paddingBottom: insets.bottom + 14 }}>
+              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'settings' }))} accessibilityLabel={t('tab.settings')} style={[styles.pill, { backgroundColor: tileBg, borderColor: tileLine }]}>
+                <Ionicons name="settings-outline" size={18} color={text} />
+                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('tab.settings')}</Text>
+              </Tap>
+              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'support' }))} accessibilityLabel={t('settings.support')} style={[styles.pill, { backgroundColor: dark ? 'rgba(240,106,168,0.22)' : 'rgba(240,106,168,0.2)', borderColor: 'rgba(240,106,168,0.4)' }]}>
+                <Ionicons name="heart" size={18} color="#FF8FB4" />
+                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('drawer.support')}</Text>
+              </Tap>
             </View>
           </Animated.View>
         </GestureDetector>
@@ -189,11 +205,8 @@ export function AccountDrawer() {
 const styles = StyleSheet.create({
   panel: { position: 'absolute', top: 0, bottom: 0, right: 0, borderTopLeftRadius: 34, borderBottomLeftRadius: 34, borderCurve: 'continuous', borderLeftWidth: StyleSheet.hairlineWidth, overflow: 'hidden' },
   handle: { position: 'absolute', left: 7, top: '50%', marginTop: -22, width: 4, height: 44, borderRadius: 2 },
-  me: { alignItems: 'flex-start', paddingHorizontal: 4, marginBottom: 18 },
-  av: { width: 64, height: 64, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
-  group: { borderRadius: 20, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, paddingHorizontal: 10, marginBottom: 12 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 11, height: 48 },
-  ic: { width: 30, height: 30, borderRadius: 9, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
-  sep: { height: StyleSheet.hairlineWidth, marginLeft: 41 },
-  badge: { minWidth: 20, height: 20, borderRadius: 10, backgroundColor: '#E5484D', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 5 },
+  me: { alignItems: 'center', paddingTop: 14, paddingBottom: 6, marginBottom: 16 },
+  tile: { height: 96, borderRadius: 22, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, padding: 14, justifyContent: 'space-between' },
+  dot: { position: 'absolute', left: 15, top: -1, width: 10, height: 10, borderRadius: 5, backgroundColor: '#FF5A52', borderWidth: 2 },
+  pill: { flex: 1, height: 52, borderRadius: 26, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
 });
