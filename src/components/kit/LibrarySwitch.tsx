@@ -22,7 +22,8 @@ const INSET = 3;
 // "#RRGGBB" + alpha
 const alpha = (hex: string, a: number) => hex.slice(0, 7) + Math.round(a * 255).toString(16).padStart(2, '0');
 
-export function SegmentSwitch({ options, index, onChange }: { options: string[]; index: number; onChange: (i: number) => void }) {
+// icons (11/12): draw an icon in each segment instead of its label (the label stays as the accessibility name)
+export function SegmentSwitch({ options, index, onChange, icons }: { options: string[]; index: number; onChange: (i: number) => void; icons?: ((color: string) => React.ReactNode)[] }) {
   const { theme } = useTheme();
   const pop = popMode.on;
   const { text, textSecondary } = theme.colors;
@@ -82,9 +83,13 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
             accessibilityLabel={label}
             style={styles.seg}
           >
+            {icons?.[i] ? (
+              icons[i](on ? (pop ? '#111111' : text) : textSecondary)
+            ) : (
             <Text numberOfLines={1} style={[styles.segText, { color: on ? (pop ? '#111111' : text) : textSecondary, fontWeight: on ? '700' : '600' }]}>
               {label}
             </Text>
+            )}
           </Tap>
         );
       })}

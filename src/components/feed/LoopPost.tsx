@@ -58,7 +58,7 @@ function notchPath(w: number, h: number) {
 // rounded corner and runs left to a solid arrowhead. Only those two corners are rounded.
 const REPOST_LINES = 'M5 13.5V9.5A3 3 0 0 1 8 6.5H16.5M19 10.5V14.5A3 3 0 0 1 16 17.5H7.5';
 const REPOST_HEADS = 'M16 3L20.5 6.5L16 10ZM8 14L3.5 17.5L8 21Z';
-function RepostIcon({ size, color }: { size: number; color: string }) {
+export function RepostIcon({ size, color }: { size: number; color: string }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24">
       <Path d={REPOST_LINES} stroke={color} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" fill="none" />
@@ -71,8 +71,8 @@ function RepostIcon({ size, color }: { size: number; color: string }) {
 // no fold line down its middle.
 const HEART_D = 'M12 20.3C10.6 19.4 4.4 15.4 3.2 11.2 2.2 7.8 4.3 4.6 7.5 4.6c1.9 0 3.4 1 4.5 2.6 1.1-1.6 2.6-2.6 4.5-2.6 3.2 0 5.3 3.2 4.3 6.6-1.2 4.2-7.4 8.2-8.8 9.1Z';
 const BUBBLE_D = 'M12 3.8a8.2 8.2 0 0 0-7.1 12.3L3.8 20.2l4.1-1.1A8.2 8.2 0 1 0 12 3.8Z';
-const PLANE_D = 'M20.6 3.4 3.4 10.2l7.1 3.3 3.3 7.1 6.8-17.2Z';
-function BoldIcon({ d, size, color, filled }: { d: string; size: number; color: string; filled?: boolean }) {
+export const PLANE_D = 'M20.6 3.4 3.4 10.2l7.1 3.3 3.3 7.1 6.8-17.2Z';
+export function BoldIcon({ d, size, color, filled }: { d: string; size: number; color: string; filled?: boolean }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 24 24">
       <Path d={d} stroke={color} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" fill={filled ? color : 'none'} />

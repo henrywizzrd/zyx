@@ -34,6 +34,8 @@ import { useDockCollapse } from '../components/dockCollapse';
 import { useRenderProbe } from '../components/JankMonitor';
 import { GlassFill, glassShadow, solidShadow, squareRadius } from '../components/Glass';
 import { FrostFill } from '../components/kit/FrostFill';
+import { FeedIcon } from '../components/ZyxIcons';
+import { BoldIcon, PLANE_D, RepostIcon } from '../components/feed/LoopPost';
 import { Tap } from '../components/Tap';
 import { useDisplayFont } from '../theme/fonts';
 import { POP_ACCENTS, popEdge, popMode, popRow, popThumb } from '../theme/pop';
@@ -337,6 +339,19 @@ export function LibraryScreen() {
             ],
           },
         ]));
+  // 11/12 (Tyson): Profile's Posts / Reposts / Share moved from the header's filter button to a frosted icon bar under
+  // the Profile / Playlists switch: the Feed icon, then the Feed's own repost and share icons
+  const PROFILE_TABS: ProfileTab[] = ['home', 'reposts', 'share'];
+  const profileBar = (
+    <View style={{ marginBottom: 12 }}>
+      <SegmentSwitch
+        options={[t('social.tabHome'), t('social.tabReposts'), t('social.tabShare')]}
+        icons={[(c) => <FeedIcon size={22} color={c} />, (c) => <RepostIcon size={22} color={c} />, (c) => <BoldIcon d={PLANE_D} size={21} color={c} />]}
+        index={PROFILE_TABS.indexOf(profileTab)}
+        onChange={(i) => setProfileTab(PROFILE_TABS[i])}
+      />
+    </View>
+  );
   const filtered = filter === 'profile' ? profileTab !== 'home' : (filter !== 'all' && filter !== 'playlist') || sort !== 'recents';
   // 11/12 (Tyson): the list's view is one round button between "downloaded only" and the layout button. Each tap moves
   // on: your own order (top to bottom) → A–Z → albums → artists → back. The button keeps its size, only its icon changes
@@ -778,7 +793,10 @@ export function LibraryScreen() {
           <ReorderableScrollView bounces contentContainerStyle={{ paddingTop: pad.top + 4 + CLUSTER_H + 8, paddingBottom: pad.bottom + pad.endPadding }}>
             {filter === 'profile' ? (
               <View style={{ paddingHorizontal: H_PAD, marginTop: 8 }}>
+                <>
+                {profileBar}
                 <ProfileFeed tab={profileTab} hideTabs />
+                </>
               </View>
             ) : (
               <>
@@ -790,7 +808,7 @@ export function LibraryScreen() {
           </ReorderableScrollView>
         </Animated.View>
         {overlays}
-        <TabHeader top={pad.top + 4} title={t('tab.library')} right={filter === 'profile' ? <HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} /> : undefined} />
+        <TabHeader top={pad.top + 4} title={t('tab.library')} right={undefined} />
       </View>
     );
   }
@@ -840,7 +858,10 @@ export function LibraryScreen() {
         {/* Mục Profile: bài đăng / đăng lại / share thay cho danh sách thư viện */}
         {filter === 'profile' ? (
           <View style={{ paddingHorizontal: H_PAD, marginTop: 12 }}>
-            <ProfileFeed tab={profileTab} hideTabs />
+            <>
+                {profileBar}
+                <ProfileFeed tab={profileTab} hideTabs />
+                </>
           </View>
         ) : (
         <>
@@ -856,7 +877,7 @@ export function LibraryScreen() {
       {overlays}
     </ReorderableScrollView>
     </GlassScroll>
-    <TabHeader top={pad.top + HEADER_GAP} title={t('tab.library')} y={scrollY} right={filter === 'profile' ? <HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} /> : undefined} />
+    <TabHeader top={pad.top + HEADER_GAP} title={t('tab.library')} y={scrollY} right={undefined} />
     </View>
   );
 }
