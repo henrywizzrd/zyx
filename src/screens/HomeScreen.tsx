@@ -225,7 +225,7 @@ function MoreButton({ onPress, label }: { onPress: () => void; label: string }) 
 
 type PlEntry = { key: string; title: string; sub: string; thumb?: string; icon: keyof typeof Ionicons.glyphMap; iconBg?: string; open: () => void };
 
-function MyPlaylists({ row }: { row?: boolean }) {
+function MyPlaylists({ row, side }: { row?: boolean; side?: boolean }) {
   const { theme } = useTheme();
   const t = useT();
   const { push } = useNav();
@@ -276,6 +276,36 @@ function MyPlaylists({ row }: { row?: boolean }) {
   const many = row && all.length > 5;
   const shown = row ? all.slice(0, 5) : all.slice(0, 8);
   const plainBg = popMode.on ? '#FFFFFF' : theme.colors.surface;
+  // Sideways (Home C, 10/12): the left column lists every playlist as a plain row, then "Create playlist"
+  if (side) {
+    const sideRow = (key: string, title: string, sub: string | undefined, onPress: () => void, c: React.ReactNode) => (
+      <Tap key={key} kind="row" radius={10} onPress={onPress} accessibilityLabel={title} style={styles.sideRow}>
+        {c}
+        <View style={{ flex: 1, minWidth: 0 }}>
+          <Text numberOfLines={1} style={{ color: theme.colors.text, fontSize: 14, fontWeight: '500' }}>{title}</Text>
+          {!!sub && <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 12, marginTop: 1 }}>{sub}</Text>}
+        </View>
+      </Tap>
+    );
+    const small = (e: PlEntry) =>
+      e.thumb ? (
+        <SmartImage url={e.thumb} size={110} style={[styles.sideCover, popThumb(7)]} />
+      ) : (
+        <View style={[styles.sideCover, { backgroundColor: e.iconBg ?? theme.colors.skeleton, alignItems: 'center', justifyContent: 'center' }, popThumb(7)]}>
+          <Ionicons name={e.icon} size={18} color={e.iconBg ? '#FFFFFF' : theme.colors.textSecondary} />
+        </View>
+      );
+    return (
+      <View>
+        {all.map((e) => sideRow(e.key, e.title, e.sub, e.open, small(e)))}
+        {sideRow('new', t('home.createPlaylist'), undefined, create, (
+          <View style={[styles.sideCover, { backgroundColor: theme.colors.accent, alignItems: 'center', justifyContent: 'center' }, popThumb(7)]}>
+            <Ionicons name="add" size={20} color={theme.colors.onAccent} />
+          </View>
+        ))}
+      </View>
+    );
+  }
   return (
     <>
       <View style={styles.grid}>
@@ -1019,7 +1049,7 @@ export function HomeScreen() {
       case 'myPlaylists':
         return <MyPlaylists row={!landscape} />;
       case 'recent':
-        return <Recent list={landscape} />;
+        return <Recent /* Home C sideways (10/12): a shelf on the wide right side, like upright */ />;
       case 'moments':
         return <MomentsSection Title={SectionTitle} />;
       case 'trending':
@@ -1074,25 +1104,35 @@ export function HomeScreen() {
       </Animated.View>
     ));
 
-  // Màn hình ngang: trái = lời chào + Playlist của tôi + Nghe gần đây (xếp dọc), phải = các mục còn lại. Mỗi bên cuộn riêng
+  // Sideways = Home C (10/12): a fixed left column (Alex, the Live / Song / Feed bar, every playlist of mine as a list)
+  // and the other sections scrolling on the right. Each side scrolls on its own
   if (landscape) {
-    const LEFT: HomeSection[] = ['myPlaylists', 'recent'];
-    const leftList = visible.filter((s) => LEFT.includes(s));
-    const rightList = visible.filter((s) => !LEFT.includes(s));
+    const rightList = visible.filter((s) => s !== 'myPlaylists');
+    const mineShown = visible.includes('myPlaylists');
     return (
       <View style={{ flex: 1 }}>
       <SplitPane
         noEnter
-        ratio={0.46}
+        leftWidth={Math.round(Math.min(250, Math.max(210, winW * 0.26)))}
+        divider
         left={
           <>
             {header('left')}
             {offline && <Downloaded />}
-            {!community && !rooms && blocks(leftList, 'left')}
-            {visible.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
+            {mineShown && (
+              <>
+                <Text style={{ color: theme.colors.textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 6, marginLeft: 2 }}>{t('home.section.myPlaylists')}</Text>
+                <MyPlaylists side />
+              </>
+            )}
           </>
         }
-        right={<Animated.View key={tab} entering={switchEnter()} style={{ paddingTop: CLUSTER_H + 12 }}>{community ? <CommunityInline /> : rooms ? <RoomsPanel /> : blocks(rightList, 'right', 0)}</Animated.View>}
+        right={
+          <Animated.View key={tab} entering={switchEnter()} style={{ paddingTop: CLUSTER_H + 12 }}>
+            {community ? <CommunityInline /> : rooms ? <RoomsPanel /> : blocks(rightList, 'right', 0)}
+            {!community && !rooms && visible.length === 0 && <Text style={{ color: theme.colors.textSecondary, fontSize: 14 }}>{t('home.allHidden')}</Text>}
+          </Animated.View>
+        }
       />
       <TabHeader top={pad.top + 2} center={<View />} right={<StreakAvatar badge={false} />} />
       </View>
@@ -1192,6 +1232,8 @@ const styles = StyleSheet.create({
   // Ô playlist = tấm kính nhỏ (giống dock): ảnh bìa nằm lọt bên trong, cách mép kính 6px
   chipRow: { width: 160, marginVertical: 2 },
   chip: { width: '48.8%', height: 62, borderRadius: CHIP_R, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', padding: 6 },
+  sideRow: { flexDirection: 'row', alignItems: 'center', gap: 10, height: 50 },
+  sideCover: { width: 38, height: 38, borderRadius: 7, borderCurve: 'continuous', overflow: 'hidden' },
   chipCover: { width: 50, height: 50, borderRadius: CHIP_R - 6, borderCurve: 'continuous', overflow: 'hidden' },
   chipTitle: { flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '700' },
   pill: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 14 },

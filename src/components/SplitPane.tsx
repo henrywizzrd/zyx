@@ -1,5 +1,6 @@
 import React from 'react';
-import { ScrollView, StyleProp, View, ViewStyle } from 'react-native';
+import { ScrollView, StyleProp, StyleSheet, View, ViewStyle } from 'react-native';
+import { useTheme } from '../theme/ThemeProvider';
 import Animated from 'react-native-reanimated';
 import { useContentInsets } from './FloatingDock';
 import { useRotateEnter } from './rotateEnter';
@@ -18,6 +19,8 @@ export function SplitPane({
   leftStyle,
   topExtra = 12,
   noEnter,
+  leftWidth,
+  divider,
 }: {
   left: React.ReactNode;
   right: React.ReactNode;
@@ -28,23 +31,30 @@ export function SplitPane({
   leftStyle?: StyleProp<ViewStyle>;
   topExtra?: number;
   noEnter?: boolean;
+  // 10/12 (Home C sideways): a fixed-width left column instead of a share of the width, and a hairline between them
+  leftWidth?: number;
+  divider?: boolean;
 }) {
   const insets = useContentInsets();
   // vừa xoay sang ngang: cột trái trượt vào từ trái, cột phải từ phải (trễ hơn một nhịp)
   const enter = useRotateEnter();
   const inL = noEnter ? undefined : enter(0, 'left');
   const inR = noEnter ? undefined : enter(1, 'right');
+  const { theme } = useTheme();
+  const leftBox = leftWidth
+    ? [{ width: leftWidth, flexGrow: 0 }, divider ? { borderRightWidth: StyleSheet.hairlineWidth, borderRightColor: theme.colors.border } : null]
+    : { flex: ratio };
   const content = { paddingTop: insets.top + topExtra, paddingBottom: insets.bottom + insets.endPadding, paddingHorizontal: pad };
   return (
     <View style={{ flex: 1, flexDirection: 'row', gap }}>
       {leftFixed ? (
-        <Animated.View entering={inL} style={[{ flex: ratio }, leftStyle]}>{left}</Animated.View>
+        <Animated.View entering={inL} style={[leftBox, leftStyle]}>{left}</Animated.View>
       ) : (
-        <ScrollView style={[{ flex: ratio }, leftStyle]} contentContainerStyle={content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+        <ScrollView style={[leftBox, leftStyle]} contentContainerStyle={content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
           <Animated.View entering={inL}>{left}</Animated.View>
         </ScrollView>
       )}
-      <ScrollView style={{ flex: 1 - ratio }} contentContainerStyle={content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+      <ScrollView style={leftWidth ? { flex: 1 } : { flex: 1 - ratio }} contentContainerStyle={content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
         <Animated.View entering={inR}>{right}</Animated.View>
       </ScrollView>
     </View>
