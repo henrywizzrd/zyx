@@ -8,7 +8,7 @@
 // The swipe runs on the UI thread (shared value `pos` = which card is in front, as a float). React only re-renders
 // when a swipe settles. Tap the front card to pick it, tap a side card to bring it to the front.
 import React, { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Modal, PixelRatio, Pressable, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Modal, PixelRatio, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import Animated, { SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
@@ -48,6 +48,7 @@ type Props = {
 };
 
 const CARD_GAP = 16;
+const STAGE_H = 440;
 const CARD_W = 280; // bigger and in the middle of the screen, easier to swipe (Tyson 07/12)
 const ART = 248;
 const STEP = CARD_W + CARD_GAP; // a straight row (Tyson 07/12: no fan), the cards side by side with a gap
@@ -68,6 +69,10 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
   const { theme } = useTheme();
   const pop = popMode.on;
   const n = items.length;
+  // sideways the screen is shorter than the 440 pt stage (10/12: the cards ran off the top and bottom): the whole
+  // stage shrinks to fit, cards and gaps alike
+  const win = useWindowDimensions();
+  const fit = win.width > win.height ? Math.min(1, (win.height - 120) / STAGE_H) : 1;
   const loop = !lazy && n >= 3;
   const [idx, setIdx] = useState(0);
   const pos = useSharedValue(0);
@@ -157,7 +162,8 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
         <Text style={[styles.title, { color: fg }]}>{title}</Text>
         {!!meta && <Text style={[styles.meta, { color: fg }]}>{meta}</Text>}
         <GestureDetector gesture={pan}>
-          <View style={styles.stage}>
+          <View style={[styles.stage, fit < 1 && { height: STAGE_H * fit, marginTop: 12 }]}>
+          <View style={fit < 1 ? { width: `${100 / fit}%`, height: STAGE_H, alignSelf: 'center', transform: [{ scale: fit }], marginTop: (STAGE_H * fit - STAGE_H) / 2 } : StyleSheet.absoluteFill}>
             {slots.map((s) => {
               const it = items[loop ? mod(s, n) : s];
               if (!it) return null;
@@ -178,6 +184,7 @@ function Deck({ onClose, title, meta, hint, items, onPick, playingKey, playingLa
                 />
               );
             })}
+          </View>
           </View>
         </GestureDetector>
         {!lazy && n > 1 && n <= 12 && (
@@ -256,7 +263,7 @@ const styles = StyleSheet.create({
   wrap: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 17, fontWeight: '700' },
   meta: { fontSize: 12.5, opacity: 0.6, marginTop: 4 },
-  stage: { width: '100%', height: 440, marginTop: 24 },
+  stage: { width: '100%', height: STAGE_H, marginTop: 24 },
   // cards sit at the bottom of the stage, just above the dots (07/12: they floated ~90 pt too high, empty space below)
   cardPos: { position: 'absolute', left: '50%', bottom: 24, width: CARD_W, marginLeft: -CARD_W / 2 },
   card: { width: CARD_W, padding: 16, paddingBottom: 18, borderRadius: 36, borderCurve: 'continuous' },

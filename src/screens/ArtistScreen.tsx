@@ -141,7 +141,7 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
   // (white text); sideways they sit on the page, so they take the theme's colours
   const actionsEl = (onPhoto: boolean) => (
             <View style={styles.actions}>
-              <Tap kind="button" radius={23} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} accessibilityLabel={t('home.play')} style={[styles.pillBtn, { backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
+              <Tap kind="button" radius={23} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} accessibilityLabel={t('home.play')} style={[styles.pillBtn, !onPhoto && styles.pillFit, { backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
                 <Ionicons name="play" size={16} color={onAccent} />
                 <Text style={{ color: onAccent, fontWeight: '600', fontSize: 15 }}>{t('home.play')}</Text>
               </Tap>
@@ -150,7 +150,7 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
                 radius={23}
                 haptic="light"
                 onPress={toggleFollow}
-                style={[styles.pillBtn, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : !onPhoto ? { backgroundColor: following ? theme.colors.border : 'transparent', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border } : following ? { backgroundColor: 'rgba(255,255,255,0.28)' } : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.4)' }]}
+                style={[styles.pillBtn, !onPhoto && styles.pillFit, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : !onPhoto ? { backgroundColor: following ? theme.colors.border : 'transparent', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border } : following ? { backgroundColor: 'rgba(255,255,255,0.28)' } : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.4)' }]}
               >
                 {following && <Ionicons name="checkmark" size={16} color={isPop ? ink : (onPhoto ? '#FFFFFF' : text)} />}
                 <Text style={{ color: isPop ? ink : (onPhoto ? '#FFFFFF' : text), fontWeight: '600', fontSize: 15 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
@@ -239,7 +239,7 @@ mine.top && (
   // Sideways (approved mock, 10/12): a fixed left column with the round photo, the name, what you played, the buttons
   // and "Your most played"; the songs and the shelves scroll on the right
   if (landscape) {
-    const leftW = Math.round(Math.min(300, Math.max(250, width * 0.34)));
+    const leftW = Math.round(Math.min(330, Math.max(280, width * 0.38)));
     const photo = Math.min(116, Math.max(80, height - pad.top - pad.bottom - 270));
     return (
       <View style={[StyleSheet.absoluteFill, { flexDirection: 'row' }]}>
@@ -399,6 +399,8 @@ const styles = StyleSheet.create({
   name: { fontSize: 34, fontWeight: '700', letterSpacing: -0.6, lineHeight: 38 },
   heroSub: { fontSize: 13, marginTop: 4, opacity: 0.75 },
   actions: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 16 },
+  // sideways the buttons share the left column's width instead of overflowing it (10/12)
+  pillFit: { flex: 1, paddingHorizontal: 10 },
   pillBtn: { height: 46, borderRadius: 23, paddingHorizontal: 22, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
   roundBtn: { width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center' },
   mineRow: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 12, borderRadius: 20, marginTop: 6 },

@@ -8,6 +8,9 @@
 //  - suggestions under it: 4 at first, Show more adds 4 (up to 16), Show less goes back to 4
 // Each section builds the same `Model` from its own data; the page only draws it.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { landDockStrip } from '../components/layout';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useScreenSize } from '../components/ScreenSize';
 import { regionLabel } from '../data/country';
 import { ActivityIndicator, PixelRatio, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -79,8 +82,70 @@ export function SectionScreen({ page }: { page: SectionPage }) {
   const isPop = popMode.on;
 
   const topH = insets.top + 62;
+  const { width: pageW, height: pageH } = useScreenSize();
+  const landscape = pageW > pageH;
+  // sideways the top fade reaches under the notch strip and the dock column too, so it has no hard edge (10/12)
+  const safe = useSafeAreaInsets();
+  const leftW = Math.round(Math.min(380, Math.max(300, pageW * 0.44)));
+  const heroH = Math.max(240, pageH - topH - insets.bottom - 24);
   return (
     <View style={StyleSheet.absoluteFill}>
+      {landscape ? (
+        // Sideways (10/12): the #1 card on the left at the screen's height, the rest of the list scrolling on the right
+        <View style={{ flex: 1, flexDirection: 'row', gap: 20, paddingHorizontal: PAD }}>
+          <ScrollView style={{ width: leftW, flexGrow: 0 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: topH + 4, paddingBottom: insets.bottom + insets.endPadding + 16 }}>
+        {page.section === 'trending' ? <RangeChips /> : !!m.intro && <Text style={[styles.intro, { color: textSecondary }]}>{m.intro}</Text>}
+        {m.status === 'loading' && !m.items.length && <ActivityIndicator color={theme.colors.accentText} style={{ marginTop: 60 }} />}
+        {m.status === 'error' && !m.items.length && (
+          <Tap kind="button" radius={12} onPress={() => m.retry?.()} style={{ paddingVertical: 20, alignItems: 'center' }}>
+            <Text style={{ color: textSecondary }}>{t('common.loadFailed')}</Text>
+          </Tap>
+        )}
+        {m.status === 'done' && !m.items.length && <Text style={[styles.intro, { color: textSecondary, marginTop: 30 }]}>{t('sec.empty')}</Text>}
+            {!!m.items.length && <Hero m={m} height={heroH} />}
+          </ScrollView>
+          <ScrollView style={{ flex: 1 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: topH - 18, paddingBottom: insets.bottom + insets.endPadding + 24 }}>
+        {m.items.length > 1 && (
+          <>
+            <Text style={[styles.h2, { color: text }, df]}>{m.grid}</Text>
+            <View style={styles.grid}>
+              {m.items.slice(1, 8).map((it, i) => (
+                <GridTile key={it.key} item={it} rank={i + 2} />
+              ))}
+              {rest.length > 0 && (
+                <MoreTile
+                  label={m.more}
+                  faces={rest.slice(0, 3).map((x) => x.thumb)}
+                  round={m.round}
+                  onPress={() => {
+                    setLoaded(PAGE);
+                    setPlayingKey(undefined);
+                    setDeck(true);
+                  }}
+                />
+              )}
+            </View>
+          </>
+        )}
+        {m.items.length > 0 && m.likes !== null && m.likes.length > 0 && (
+          <>
+            <Text style={[styles.h2, { color: text, marginTop: 26, marginBottom: 4 }, df]}>{m.likeTitle}</Text>
+            <Text style={[styles.intro, { color: textSecondary }]}>{m.likeIntro}</Text>
+            <View style={{ gap: 10 }}>
+              {m.likes.slice(0, likeN).map((l) => (
+                <LikeRow key={l.key} like={l} />
+              ))}
+            </View>
+            <View style={styles.likeBtns}>
+              {likeN < Math.min(LIKES_MAX, m.likes.length) && <PillButton label={t('sec.showMore')} onPress={() => setLikeN((n) => Math.min(LIKES_MAX, n + LIKES_STEP))} />}
+              {likeN > LIKES_STEP && <PillButton label={t('sec.showLess')} onPress={() => setLikeN(LIKES_STEP)} />}
+            </View>
+          </>
+        )}
+        {m.items.length > 0 && m.likes === null && <ActivityIndicator color={textSecondary} style={{ marginTop: 26 }} />}
+          </ScrollView>
+        </View>
+      ) : (
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: topH + 8, paddingHorizontal: PAD, paddingBottom: insets.bottom + insets.endPadding + 24 }}>
         {page.section === 'trending' ? <RangeChips /> : !!m.intro && <Text style={[styles.intro, { color: textSecondary }]}>{m.intro}</Text>}
         {m.status === 'loading' && !m.items.length && <ActivityIndicator color={theme.colors.accentText} style={{ marginTop: 60 }} />}
@@ -130,9 +195,10 @@ export function SectionScreen({ page }: { page: SectionPage }) {
         )}
         {m.items.length > 0 && m.likes === null && <ActivityIndicator color={textSecondary} style={{ marginTop: 26 }} />}
       </ScrollView>
+      )}
 
       {/* top bar over a fade of the page colour, so the list scrolls away under it */}
-      <LinearGradient pointerEvents="none" colors={[bg, bg + (isPop ? 'EE' : 'CC'), bg + '00']} locations={[0, 0.6, 1]} style={[styles.topFade, { height: topH + 40 }]} />
+      <LinearGradient pointerEvents="none" colors={[bg, bg + (isPop ? 'EE' : 'CC'), bg + '00']} locations={[0, 0.6, 1]} style={[styles.topFade, { height: topH + 40 }, landscape && { left: -safe.left, right: -(safe.right + landDockStrip(theme.dock.mode) + theme.dock.style.margin * 2) }]} />
       <View style={[styles.topBar, { top: insets.top + 8 }]}>
         <RoundGlass onPress={goBack} label={t('common.back')}>
           <Ionicons name="chevron-back" size={20} color={text} />
@@ -282,7 +348,7 @@ function RegionButton() {
   );
 }
 
-function Hero({ m }: { m: Model }) {
+function Hero({ m, height }: { m: Model; height?: number }) {
   const { theme } = useTheme();
   const pop = popMode.on;
   const first = m.items[0];
@@ -290,7 +356,7 @@ function Hero({ m }: { m: Model }) {
   const edge = coverEdge(30);
   const ink = popMode.ink;
   return (
-    <Tap kind="card" radius={32} onPress={first.onPress} accessibilityLabel={first.title} style={[styles.hero, edge]}>
+    <Tap kind="card" radius={32} onPress={first.onPress} accessibilityLabel={first.title} style={[styles.hero, height ? { height } : null, edge]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: 32 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
         {first.thumb ? <SmartImage url={first.thumb} size={Math.round(400 * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
         <LinearGradient colors={['rgba(0,0,0,0.55)', 'rgba(0,0,0,0.05)', 'rgba(0,0,0,0.6)']} locations={[0, 0.45, 1]} style={StyleSheet.absoluteFill} pointerEvents="none" />
