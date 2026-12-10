@@ -1,4 +1,10 @@
-// The Live tab (07/12, Tyson's approved mockup): starting a live room is a page of its own, not a popup.
+// Opening a room (redesign 10/12, Tyson's approved mock): one page, no steps.
+//   - the room's name (30 characters; it shows on the Live lobby cards, not inside the room)
+//   - the room's cover: a square, taken from a playlist, a saved album, a song, the phone's photos or the Files app
+//   - who can join (everyone / code only); the 4-digit code is always shown, with copy
+//   - the playlists to play from, as a grid of square covers
+//   - the red Start button floats at the bottom; sideways the page is two columns
+// Earlier note (07/12): starting a live room is a page of its own, not a popup.
 //   - a preview of the room card exactly as others will see it on Home (cover of the first picked playlist, your name,
 //     LIVE); the room name is typed right on the card
 //   - who can join (everyone / code only), the 4-digit room code with copy, the playlists to play as a 2-column grid
@@ -6,7 +12,7 @@
 // While you are already in a live room (one per person) the page offers to go back to it instead.
 import { GlassFill } from '../components/Glass';
 import React, { useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, Modal, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, KeyboardAvoidingView, Modal, Platform, ScrollView, StyleSheet, Text, TextInput, View, useWindowDimensions } from 'react-native';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -19,7 +25,8 @@ import { useContentInsets } from '../components/FloatingDock';
 import { useActionSheet } from '../components/ActionSheet';
 import { useProfile } from '../data/profile';
 import { createRoom, reserveRoomCode, setRoomCover, useActiveRoom, type RoomPrivacy } from '../data/rooms';
-import { RoomCoverPicker } from '../components/RoomCoverPicker';
+import { RoomCoverPicker, pickRoomFile, pickRoomPhoto } from '../components/RoomCoverPicker';
+import { popMode } from '../theme/pop';
 import { kvGet, kvSet } from '../data/db';
 import { deleteAppFile, saveToApp } from '../data/images';
 import { myPlaylists } from '../components/CreateRoomPopup';
@@ -40,6 +47,7 @@ const countIn = () => {
 };
 
 const PAD = 16;
+const NAME_MAX = 30;
 const BG_KEY = 'room.cover';
 
 // 08/12: opened as a page from the Live tab's red "Go live" button (asPage adds a back button); after the room is
@@ -57,7 +65,7 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
   const active = useActiveRoom();
   const { text, textSecondary } = theme.colors;
   const list = useMemo(myPlaylists, []);
-  const [name, setName] = useState(() => t('room.defaultName', { name: profile.name }));
+  const [name, setName] = useState(() => t('room.defaultName', { name: profile.name }).slice(0, NAME_MAX));
   const [privacy, setPrivacy] = useState<RoomPrivacy>('public');
   const [code, setCode] = useState('');
   const [codeFailed, setCodeFailed] = useState(false);
@@ -77,7 +85,10 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
     kvSet(BG_KEY, keep);
     setBgPickState(keep);
   };
-  const [bgOpen, setBgOpen] = useState(false);
+  // which list of the cover picker is open (songs, playlists, saved albums); null = closed
+  const [bgOpen, setBgOpen] = useState<null | 'songs' | 'playlists' | 'albums'>(null);
+  const { width, height } = useWindowDimensions();
+  const landscape = width > height;
 
   // a fresh code each time there is no room (after a live ends, the next one gets a new code)
   useEffect(() => {
@@ -143,10 +154,15 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
   };
 
   const cover = list.find((p) => p.id === picked[0])?.thumb;
+  const shownCover = bgPick ?? cover;
+  const { accent, onAccent, surface, bg } = theme.colors;
+  const pop = popMode.on;
+  const popEdge = pop ? { borderWidth: 2, borderColor: popMode.ink } : null;
+  const fieldBg = pop ? { backgroundColor: surface, borderWidth: 2, borderColor: popMode.ink } : { backgroundColor: theme.colors.glassTint === 'dark' ? 'rgba(255,255,255,0.09)' : 'rgba(0,0,0,0.06)' };
   const label = (s: string, right?: string) => (
     <View style={styles.labelRow}>
       <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '600' }}>{s}</Text>
-      {!!right && <Text style={{ color: text, fontSize: 13, fontWeight: '700' }}>{right}</Text>}
+      {!!right && <Text style={{ color: textSecondary, fontSize: 13 }}>{right}</Text>}
     </View>
   );
 
@@ -156,135 +172,162 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
         <View style={[styles.liveDisc, { backgroundColor: LIVE_RED }]}>
           <Ionicons name="radio" size={34} color="#FFFFFF" />
         </View>
-        <Text style={{ color: text, fontSize: 20, fontWeight: '700' }}>{t('room.youreLive')}</Text>
-        <Tap kind="button" radius={24} onPress={() => push({ type: 'room', id: active.id })} accessibilityLabel={t('room.openRoom')} style={[styles.goLive, { alignSelf: 'stretch', marginTop: 8 }]}>
+        <Text style={{ color: text, fontSize: 20, fontWeight: '600' }}>{t('room.youreLive')}</Text>
+        <Tap kind="button" radius={18} onPress={() => push({ type: 'room', id: active.id })} accessibilityLabel={t('room.openRoom')} style={[styles.goLive, { alignSelf: 'stretch', marginTop: 8 }]}>
           <Text style={styles.goLiveText}>{t('room.openRoom')}</Text>
         </Tap>
       </View>
     );
   }
 
-  return (
-    <ScrollView
-      showsVerticalScrollIndicator={false}
-      keyboardShouldPersistTaps="handled"
-      contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding + 8, paddingHorizontal: PAD, width: '100%', maxWidth: 560, alignSelf: 'center' }}
-    >
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-        {asPage && (
-          <Tap kind="button" radius={21} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back')} style={styles.back}>
-            <GlassFill radius={21} solid={0.5} slab dock />
-            <Ionicons name="chevron-back" size={22} color={text} />
+  const pickPhoto = async () => {
+    const uri = await pickRoomPhoto();
+    if (uri) setBgPick(uri);
+  };
+  const pickFile = async () => {
+    const uri = await pickRoomFile();
+    if (uri) setBgPick(uri);
+  };
+  const sources: { icon: React.ComponentProps<typeof Ionicons>['name']; label: string; run: () => void }[] = [
+    { icon: 'list', label: t('room.src.playlist'), run: () => setBgOpen('playlists') },
+    { icon: 'disc-outline', label: t('room.src.album'), run: () => setBgOpen('albums') },
+    { icon: 'musical-note-outline', label: t('room.src.song'), run: () => setBgOpen('songs') },
+    { icon: 'image-outline', label: t('room.src.photo'), run: pickPhoto },
+    { icon: 'folder-outline', label: t('room.src.file'), run: pickFile },
+  ];
+
+  const header = (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+      {asPage && (
+        <Tap kind="button" radius={18} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={styles.back}>
+          <Ionicons name="close" size={24} color={text} />
+        </Tap>
+      )}
+      <Text style={{ color: text, fontSize: 22, fontWeight: '700', letterSpacing: -0.3 }}>{t('live.open')}</Text>
+    </View>
+  );
+  const nameField = (
+    <View>
+      {label(t('room.name'))}
+      <View style={[styles.field, fieldBg]}>
+        <TextInput
+          value={name}
+          onChangeText={setName}
+          placeholder={t('room.name')}
+          placeholderTextColor={textSecondary}
+          maxLength={NAME_MAX}
+          returnKeyType="done"
+          accessibilityLabel={t('room.name')}
+          style={{ flex: 1, color: text, fontSize: 15, paddingVertical: 0 }}
+        />
+        <Text style={{ color: textSecondary, fontSize: 12, fontVariant: ['tabular-nums'], marginLeft: 8 }}>{`${name.length}/${NAME_MAX}`}</Text>
+      </View>
+    </View>
+  );
+  const coverField = (
+    <View>
+      {label(t('room.coverLabel'))}
+      <View style={{ flexDirection: 'row', gap: 10, alignItems: 'center' }}>
+        <View style={[styles.coverBox, { backgroundColor: surface }, popEdge]}>
+          {shownCover ? (
+            <Animated.View key={shownCover} entering={reduced ? undefined : FadeIn.duration(220)} style={StyleSheet.absoluteFill}>
+              <SmartImage url={shownCover} size={220} style={StyleSheet.absoluteFill} />
+            </Animated.View>
+          ) : (
+            <Ionicons name="image-outline" size={22} color={textSecondary} />
+          )}
+          {!!bgPick && (
+            <Tap kind="button" radius={11} onPress={() => setBgPick(null)} hitSlop={8} accessibilityLabel={t('room.cover.reset')} style={styles.coverClear}>
+              <Ionicons name="close" size={13} color="#FFFFFF" />
+            </Tap>
+          )}
+        </View>
+        <View style={{ flex: 1, flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
+          {sources.map((sc) => (
+            <Tap key={sc.label} kind="button" radius={10} haptic="light" onPress={sc.run} accessibilityLabel={sc.label} style={[styles.srcChip, fieldBg]}>
+              <Ionicons name={sc.icon} size={15} color={text} />
+              <Text style={{ color: text, fontSize: 12.5 }}>{sc.label}</Text>
+            </Tap>
+          ))}
+        </View>
+      </View>
+    </View>
+  );
+  const whoField = (
+    <View>
+      {label(t('room.privacy'))}
+      <SegmentSwitch options={[t('room.who.all'), t('room.who.code')]} index={privacy === 'public' ? 0 : 1} onChange={(i) => setPrivacy(i === 0 ? 'public' : 'private')} />
+    </View>
+  );
+  const codeField = (
+    <View>
+      {label(t('room.code'))}
+      <View style={{ flexDirection: 'row', gap: 6, alignItems: 'center' }}>
+        {[0, 1, 2, 3].map((i) => (
+          <View key={i} style={[styles.digit, fieldBg]}>
+            {code ? <Text style={{ color: text, fontSize: 20, fontWeight: '600', fontVariant: ['tabular-nums'] }}>{code[i]}</Text> : codeFailed ? <Text style={{ color: textSecondary, fontSize: 18 }}>-</Text> : <ActivityIndicator color={textSecondary} />}
+          </View>
+        ))}
+        <View style={{ flex: 1 }} />
+        {canCopy() && (
+          <Tap kind="button" radius={14} onPress={copyCode} disabled={!code} hitSlop={6} accessibilityLabel={t('room.copy')} style={[styles.digit, fieldBg]}>
+            <Ionicons name="copy-outline" size={18} color={text} />
           </Tap>
         )}
-        <Text style={{ color: text, fontSize: asPage ? 24 : 30, fontWeight: '700', letterSpacing: -0.6 }}>{t('room.newLive')}</Text>
       </View>
-
-      {/* preview: the card as it will look on Home; the name is edited right on it */}
-      <Animated.View entering={reduced ? undefined : FadeInDown.duration(260)} style={styles.preview}>
-        {/* a new background fades in over the old one (keyed by the picture) */}
-        <Animated.View key={bgPick ?? cover ?? 'none'} entering={reduced ? undefined : FadeIn.duration(280)} exiting={reduced ? undefined : FadeOut.duration(280)} style={StyleSheet.absoluteFill}>
-          <LiveArt uri={bgPick ?? cover} />
-        </Animated.View>
-        <LinearGradient colors={['rgba(0,0,0,0.25)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.75)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
-        {/* top right: choose the room's background (song / playlist cover, or a photo) */}
-        <Tap kind="button" radius={20} haptic="light" onPress={() => setBgOpen(true)} accessibilityLabel={t('room.cover.title')} style={styles.bgBtn}>
-          <GlassFill radius={20} solid={0.3} dark />
-          <Ionicons name="image-outline" size={20} color="#FFFFFF" />
-        </Tap>
-        <View style={styles.hostChip}>
-          <Avatar name={profile.name} uri={profile.avatar} size={28} />
-          <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '700' }}>{profile.name}</Text>
-        </View>
-        <View style={{ position: 'absolute', left: 14, right: 14, bottom: 14, gap: 8 }}>
-          <TextInput
-            value={name}
-            onChangeText={setName}
-            maxLength={40}
-            placeholder={t('room.name')}
-            placeholderTextColor="rgba(255,255,255,0.6)"
-            selectionColor={LIVE_RED}
-            multiline
-            blurOnSubmit
-            returnKeyType="done"
-            accessibilityLabel={t('room.name')}
-            style={styles.nameInput}
-          />
-          <Text style={{ color: 'rgba(255,255,255,0.75)', fontSize: 11.5, fontWeight: '600' }}>{t('room.tapName')}</Text>
-          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-            <LiveBadge />
-            <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 12, fontWeight: '600' }}>{t('room.preview')}</Text>
-          </View>
-        </View>
-      </Animated.View>
-      <Text style={{ color: textSecondary, fontSize: 12, textAlign: 'center', marginTop: 8 }}>{t('room.previewHint')}</Text>
-
-      {label(t('room.privacy'))}
-      <SegmentSwitch options={[t('room.public'), t('room.private')]} index={privacy === 'public' ? 0 : 1} onChange={(i) => setPrivacy(i === 0 ? 'public' : 'private')} />
-      <Text style={{ color: textSecondary, fontSize: 12.5, lineHeight: 17, marginTop: 6, marginHorizontal: 4 }}>{t(privacy === 'public' ? 'room.hint.public' : 'room.hint.private')}</Text>
-
-      {label(t('room.playlistsToPlay'), t('room.selected', { n: picked.length }))}
+    </View>
+  );
+  const colW = landscape ? (width - (pad.left ?? 0) - (pad.right ?? 0) - 2 * PAD - 20) / 2 : Math.min(width, 560) - 2 * PAD;
+  const plCols = landscape ? Math.max(3, Math.floor(colW / 96)) : 3;
+  const plW = Math.floor((colW - 10 * (plCols - 1)) / plCols);
+  const playlists = (
+    <View>
+      {label(t('room.playFrom'), t('room.selected', { n: picked.length }))}
       {list.length === 0 ? (
         <Text style={{ color: textSecondary, fontSize: 13 }}>{t('room.noPlaylists')}</Text>
       ) : (
-        <View style={{ gap: 6 }}>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10, rowGap: 14 }}>
           {list.map((p) => {
             const on = picked.includes(p.id);
             return (
-              <Tap key={p.id} kind="row" radius={16} onPress={() => toggle(p.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={p.title} style={[styles.plRow, on && { borderColor: LIVE_RED }]}>
-                <GlassFill radius={16} solid={0.45} slab />
-                <View style={styles.plThumb}>
-                  {p.id === 'liked' ? (
-                    <View style={[StyleSheet.absoluteFill, { backgroundColor: '#5B3FD0', alignItems: 'center', justifyContent: 'center' }]}>
-                      <Ionicons name="heart" size={20} color="#FFFFFF" />
-                    </View>
-                  ) : p.thumb ? (
-                    <SmartImage url={p.thumb} size={150} style={StyleSheet.absoluteFill} />
-                  ) : (
-                    <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
-                      <Ionicons name="musical-notes" size={20} color={textSecondary} />
-                    </View>
-                  )}
+              <Tap key={p.id} kind="card" radius={14} onPress={() => toggle(p.id)} accessibilityRole="checkbox" accessibilityState={{ checked: on }} accessibilityLabel={p.title} style={{ width: plW }}>
+                <View style={[{ width: plW, height: plW, borderRadius: 14, borderCurve: 'continuous', padding: on ? 3 : 0, borderWidth: on ? 2 : 0, borderColor: text }]}>
+                  <View style={{ flex: 1, borderRadius: on ? 10 : 14, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: surface, opacity: on ? 1 : 0.6, alignItems: 'center', justifyContent: 'center' }}>
+                    {p.id === 'liked' ? (
+                      <Ionicons name="heart" size={26} color={textSecondary} />
+                    ) : p.thumb ? (
+                      <SmartImage url={p.thumb} size={Math.round(plW * 2.5)} style={StyleSheet.absoluteFill} />
+                    ) : (
+                      <Ionicons name="musical-notes" size={22} color={textSecondary} />
+                    )}
+                  </View>
+                  <View style={[styles.tick, on ? { backgroundColor: text } : { backgroundColor: 'rgba(0,0,0,0.25)', borderWidth: 1.5, borderColor: 'rgba(255,255,255,0.8)' }]}>
+                    {on && <Ionicons name="checkmark" size={13} color={bg} />}
+                  </View>
                 </View>
-                <View style={{ flex: 1, minWidth: 0 }}>
-                  <Text numberOfLines={1} style={{ color: text, fontSize: 14.5, fontWeight: '700' }}>{p.id === 'liked' ? t('lib.liked') : p.title}</Text>
-                  <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, fontWeight: '600', marginTop: 1 }}>{t('col.songs', { n: p.count })}</Text>
-                </View>
-                <View style={[styles.checkRow, on ? { backgroundColor: LIVE_RED, borderColor: LIVE_RED } : { borderColor: textSecondary }]}>
-                  {on && <Ionicons name="checkmark" size={14} color="#FFFFFF" />}
-                </View>
+                <Text numberOfLines={1} style={{ color: text, fontSize: 12.5, fontWeight: '500', marginTop: 6 }}>{p.id === 'liked' ? t('lib.liked') : p.title}</Text>
+                <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 11.5 }}>{t('col.songs', { n: p.count })}</Text>
               </Tap>
             );
           })}
         </View>
       )}
-
-      {/* the room code on one line, copy next to it */}
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 18, marginHorizontal: 4 }}>
-        <Text style={{ color: textSecondary, fontSize: 13, fontWeight: '600' }}>{t('room.code')}</Text>
-        {code ? (
-          <Text style={{ color: text, fontSize: 17, fontWeight: '700', letterSpacing: 3 }}>{code}</Text>
-        ) : codeFailed ? (
-          <Text style={{ color: textSecondary, fontSize: 13 }}>—</Text>
-        ) : (
-          <ActivityIndicator color={textSecondary} />
-        )}
-        {!!code && canCopy() && (
-          <Tap kind="button" radius={14} onPress={copyCode} hitSlop={8} accessibilityLabel={t('room.copy')}>
-            <Ionicons name="copy-outline" size={17} color={textSecondary} />
-          </Tap>
-        )}
-      </View>
-
-      <View>
-        <Animated.View pointerEvents="none" style={[styles.wave, waveStyle]} />
-        <Tap kind="button" radius={28} disabled={!ready} onPress={goLive} accessibilityLabel={t('room.goLive')} style={[styles.goLive, { opacity: ready ? 1 : 0.45 }]}>
-          {busy ? <ActivityIndicator color="#FFFFFF" /> : <Ionicons name="radio" size={20} color="#FFFFFF" />}
-          <Text style={styles.goLiveText}>{t('room.goLive')}</Text>
-        </Tap>
-      </View>
-      <RoomCoverPicker visible={bgOpen} hasCustom={!!bgPick} onClose={() => setBgOpen(false)} onPick={setBgPick} />
-      <Modal visible={count > 0} transparent animationType="fade" statusBarTranslucent>
+    </View>
+  );
+  const start = (
+    <View>
+      <Animated.View pointerEvents="none" style={[styles.wave, waveStyle]} />
+      <Tap kind="button" radius={18} disabled={!ready} onPress={goLive} accessibilityLabel={t('room.start')} style={[styles.goLive, { opacity: ready ? 1 : 0.45 }, popEdge]}>
+        {busy ? <ActivityIndicator color="#FFFFFF" /> : <View style={styles.startDot} />}
+        <Text style={styles.goLiveText}>{t('room.start')}</Text>
+      </Tap>
+    </View>
+  );
+  const bottomPad = pad.bottom + pad.endPadding;
+  const overlays = (
+    <>
+      <RoomCoverPicker visible={bgOpen !== null} initial={bgOpen ?? undefined} hasCustom={!!bgPick} onClose={() => setBgOpen(null)} onPick={setBgPick} />
+      <Modal visible={count > 0} transparent animationType="fade" statusBarTranslucent supportedOrientations={['portrait', 'landscape']}>
         <View style={styles.countWrap}>
           <Animated.Text key={count} entering={countIn} style={styles.countText}>
             {count}
@@ -292,29 +335,64 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
           <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 15, fontWeight: '600', marginTop: 8 }}>{t('room.startingLive')}</Text>
         </View>
       </Modal>
-    </ScrollView>
+    </>
+  );
+
+  if (landscape) {
+    return (
+      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, flexDirection: 'row', gap: 20, paddingTop: pad.top + 8, paddingLeft: (pad.left ?? 0) + PAD, paddingRight: (pad.right ?? 0) + PAD }}>
+        <ScrollView style={{ flex: 1 }} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingBottom: bottomPad + 12 }}>
+          {header}
+          {nameField}
+          {whoField}
+          {codeField}
+        </ScrollView>
+        <View style={{ flex: 1 }}>
+          <ScrollView style={{ flex: 1 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: 12 }}>
+            {coverField}
+            {playlists}
+          </ScrollView>
+          <View style={{ paddingTop: 8, paddingBottom: Math.max(bottomPad, 10) }}>{start}</View>
+        </View>
+        {overlays}
+      </KeyboardAvoidingView>
+    );
+  }
+  return (
+    <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
+      <ScrollView
+        showsVerticalScrollIndicator={false}
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: bottomPad + 84, paddingHorizontal: PAD, width: '100%', maxWidth: 560, alignSelf: 'center' }}
+      >
+        {header}
+        {nameField}
+        {coverField}
+        {whoField}
+        {codeField}
+        {playlists}
+      </ScrollView>
+      {/* the Start button floats over the end of the page */}
+      <View pointerEvents="box-none" style={{ position: 'absolute', left: PAD, right: PAD, bottom: bottomPad + 12, maxWidth: 560 - 2 * PAD, alignSelf: 'center' }}>{start}</View>
+      {overlays}
+    </KeyboardAvoidingView>
   );
 }
 
 const styles = StyleSheet.create({
-  labelRow: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', marginTop: 22, marginBottom: 8, marginHorizontal: 2 },
-  preview: { alignSelf: 'center', width: 260, height: 300, borderRadius: 28, borderCurve: 'continuous', overflow: 'hidden', marginTop: 16 },
-  bgBtn: { position: 'absolute', top: 12, right: 12, width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
-  hostChip: { position: 'absolute', top: 10, left: 10, flexDirection: 'row', alignItems: 'center', gap: 8, padding: 4, paddingRight: 12, borderRadius: 20, backgroundColor: 'rgba(0,0,0,0.38)', maxWidth: 220 },
-  nameInput: { color: '#FFFFFF', fontSize: 26, fontWeight: '700', letterSpacing: -0.3, paddingVertical: 2, borderBottomWidth: 1.5, borderStyle: 'dashed', borderBottomColor: 'rgba(255,255,255,0.5)' },
-  digit: { flex: 1, height: 54, borderRadius: 16, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
-  grid: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
-  pl: { flexBasis: '47%', flexGrow: 1, borderRadius: 20, borderCurve: 'continuous', padding: 8, borderWidth: 2, borderColor: 'transparent' },
-  plCover: { aspectRatio: 1, borderRadius: 12, overflow: 'hidden' },
-  plRow: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 6, paddingRight: 14, borderRadius: 16, borderCurve: 'continuous', borderWidth: 2, borderColor: 'transparent' },
-  plThumb: { width: 46, height: 46, borderRadius: 11, overflow: 'hidden' },
-  checkRow: { width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
-  check: { position: 'absolute', top: 14, right: 14, width: 24, height: 24, borderRadius: 12, borderWidth: 1.5, alignItems: 'center', justifyContent: 'center' },
-  back: { width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' },
+  labelRow: { flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between', marginTop: 18, marginBottom: 8, marginHorizontal: 2 },
+  back: { width: 36, height: 36, marginLeft: -8, alignItems: 'center', justifyContent: 'center' },
+  field: { height: 46, borderRadius: 14, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', paddingHorizontal: 14 },
+  coverBox: { width: 72, height: 72, borderRadius: 14, borderCurve: 'continuous', overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
+  coverClear: { position: 'absolute', top: 4, right: 4, width: 22, height: 22, borderRadius: 11, backgroundColor: 'rgba(0,0,0,0.55)', alignItems: 'center', justifyContent: 'center' },
+  srcChip: { height: 32, paddingHorizontal: 10, borderRadius: 10, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', gap: 6 },
+  digit: { width: 46, height: 46, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
+  tick: { position: 'absolute', top: 8, right: 8, width: 22, height: 22, borderRadius: 11, alignItems: 'center', justifyContent: 'center' },
   countWrap: { flex: 1, backgroundColor: 'rgba(20,4,8,0.88)', alignItems: 'center', justifyContent: 'center' },
   countText: { color: '#FFFFFF', fontSize: 120, fontWeight: '900', textShadowColor: LIVE_RED, textShadowRadius: 40 },
-  goLive: { marginTop: 24, height: 56, borderRadius: 28, backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
-  wave: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 56, borderRadius: 28, borderWidth: 3, borderColor: LIVE_RED },
-  goLiveText: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
+  goLive: { height: 52, borderRadius: 18, borderCurve: 'continuous', backgroundColor: LIVE_RED, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 10 },
+  wave: { position: 'absolute', left: 0, right: 0, bottom: 0, height: 52, borderRadius: 18, borderWidth: 3, borderColor: LIVE_RED },
+  startDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: '#FFFFFF' },
+  goLiveText: { color: '#FFFFFF', fontSize: 15, fontWeight: '600' },
   liveDisc: { width: 76, height: 76, borderRadius: 38, alignItems: 'center', justifyContent: 'center' },
 });

@@ -91,7 +91,7 @@ export function CreateRoomPopup({ onClose }: { onClose: () => void }) {
           <PopupHeader title={t('room.createTitle')} onClose={close} />
           <ScrollView showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: 14, paddingBottom: 16 }}>
             {label(t('room.name'))}
-            <PopInput value={name} onChangeText={setName} maxLength={40} returnKeyType="done" />
+            <PopInput value={name} onChangeText={setName} maxLength={30} returnKeyType="done" />
 
             {label(t('room.privacy'))}
             <View style={{ flexDirection: 'row', gap: 10 }}>

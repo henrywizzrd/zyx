@@ -14,10 +14,31 @@ import { GlassFill } from './Glass';
 import { SmartImage } from './Cover';
 import { Tap } from './Tap';
 import { popMode } from '../theme/pop';
-import { getLikedTracks, getPlaylists, getPlaylistTracks } from '../data/db';
+import { getLikedTracks, getPlaylists, getPlaylistTracks, getSaved } from '../data/db';
 
 type Item = { id: string; title: string; sub: string; thumb: string };
-type Step = 'menu' | 'songs' | 'playlists';
+type Step = 'menu' | 'songs' | 'playlists' | 'albums';
+
+// A picture from the phone's photos, cropped square (the room's cover is a square since 10/12). null = cancelled
+export async function pickRoomPhoto(): Promise<string | null> {
+  try {
+    const ImagePicker = require('expo-image-picker') as typeof import('expo-image-picker');
+    const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.85, allowsEditing: true, aspect: [1, 1] });
+    return !res.canceled && res.assets?.[0] ? res.assets[0].uri : null;
+  } catch {
+    return null;
+  }
+}
+// A picture chosen in the Files app. null = cancelled
+export async function pickRoomFile(): Promise<string | null> {
+  try {
+    const DocumentPicker = require('expo-document-picker') as typeof import('expo-document-picker');
+    const res = await DocumentPicker.getDocumentAsync({ type: 'image/*', copyToCacheDirectory: true, multiple: false });
+    return !res.canceled && res.assets?.[0] ? res.assets[0].uri : null;
+  } catch {
+    return null;
+  }
+}
 
 const CARD_IN = new Keyframe({
   0: { opacity: 0, transform: [{ scale: 0.96 }] },
@@ -50,12 +71,23 @@ function playlistItems(): Item[] {
   }
 }
 
+// albums saved to the library that have a cover
+function albumItems(): Item[] {
+  try {
+    return getSaved().filter((x) => x.kind === 'album' && x.thumb).map((x) => ({ id: x.id, title: x.title, sub: x.subtitle, thumb: x.thumb! }));
+  } catch {
+    return [];
+  }
+}
+
 export function RoomCoverPicker({
   visible,
   hasCustom,
   onClose,
   onPick,
+  initial,
 }: {
+  initial?: Exclude<Step, 'menu'>; // open straight on one list (the create page's source buttons)
   visible: boolean;
   hasCustom: boolean; // a picture is already chosen: offer going back to the playing song's cover
   onClose: () => void;
@@ -67,11 +99,14 @@ export function RoomCoverPicker({
   const { height } = useWindowDimensions();
   const { text, textSecondary } = theme.colors;
   const pop = popMode.on;
-  const [step, setStep] = useState<Step>('menu');
+  const [stepState, setStep] = useState<Step>('menu');
+  // opened on a list from outside: that list is the first thing shown, and its back arrow closes the popup
+  const step: Step = stepState === 'menu' && initial ? initial : stepState;
   const [q, setQ] = useState('');
   const songs = useMemo(() => (visible && step === 'songs' ? songItems() : []), [visible, step]);
   const lists = useMemo(() => (visible && step === 'playlists' ? playlistItems() : []), [visible, step]);
-  const source = step === 'songs' ? songs : lists;
+  const albums = useMemo(() => (visible && step === 'albums' ? albumItems() : []), [visible, step]);
+  const source = step === 'songs' ? songs : step === 'albums' ? albums : lists;
   const shown = useMemo(() => {
     const k = q.trim().toLowerCase();
     return k ? source.filter((i) => i.title.toLowerCase().includes(k) || i.sub.toLowerCase().includes(k)) : source;
@@ -87,11 +122,12 @@ export function RoomCoverPicker({
     close();
   };
   const fromPhone = async () => {
-    try {
-      const ImagePicker = require('expo-image-picker') as typeof import('expo-image-picker');
-      const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.85, allowsEditing: true, aspect: [3, 4] });
-      if (!res.canceled && res.assets?.[0]) pick(res.assets[0].uri);
-    } catch {}
+    const uri = await pickRoomPhoto();
+    if (uri) pick(uri);
+  };
+  const fromFile = async () => {
+    const uri = await pickRoomFile();
+    if (uri) pick(uri);
   };
 
   const option = (icon: React.ComponentProps<typeof Ionicons>['name'], label: string, onPress: () => void, color = text) => (
@@ -109,7 +145,9 @@ export function RoomCoverPicker({
       <Text style={[styles.title, { color: text }]}>{t('room.cover.title')}</Text>
       {option('musical-note', t('room.cover.song'), () => setStep('songs'))}
       {option('albums', t('room.cover.playlist'), () => setStep('playlists'))}
+      {option('disc', t('room.cover.album'), () => setStep('albums'))}
       {option('image', t('room.cover.photo'), fromPhone)}
+      {option('folder-open', t('room.cover.file'), fromFile)}
       {hasCustom && option('refresh', t('room.cover.reset'), () => pick(null), '#E5484D')}
       <Tap kind="button" radius={22} onPress={close} accessibilityLabel={t('common.cancel')} style={[styles.cancel, { backgroundColor: pop ? '#FFFFFF' : 'rgba(127,127,127,0.16)' }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
         <Text style={{ color: text, fontSize: 16, fontWeight: '700' }}>{t('common.cancel')}</Text>
@@ -120,10 +158,10 @@ export function RoomCoverPicker({
   const list = (
     <Animated.View key={step} entering={reduced ? undefined : FadeIn.duration(160)} style={{ maxHeight: height * 0.68 }}>
       <View style={styles.listHead}>
-        <Tap kind="button" radius={18} hitSlop={8} onPress={() => (setStep('menu'), setQ(''))} accessibilityLabel="back" style={styles.back}>
+        <Tap kind="button" radius={18} hitSlop={8} onPress={() => (initial ? close() : (setStep('menu'), setQ('')))} accessibilityLabel="back" style={styles.back}>
           <Ionicons name="chevron-back" size={22} color={text} />
         </Tap>
-        <Text style={[styles.title, { color: text, marginBottom: 0, flex: 1 }]}>{step === 'songs' ? t('room.cover.song') : t('room.cover.playlist')}</Text>
+        <Text style={[styles.title, { color: text, marginBottom: 0, flex: 1 }]}>{step === 'songs' ? t('room.cover.song') : step === 'albums' ? t('room.cover.album') : t('room.cover.playlist')}</Text>
       </View>
       <View style={[styles.search, { backgroundColor: pop ? '#FFFFFF' : 'rgba(127,127,127,0.16)' }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
         <Ionicons name="search" size={17} color={textSecondary} />
