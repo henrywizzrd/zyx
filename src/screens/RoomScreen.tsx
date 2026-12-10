@@ -23,6 +23,8 @@ import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { DOCK_THICKNESS } from '../components/layout';
 import { useActionSheet } from '../components/ActionSheet';
 import { popMode, POP_ACCENTS } from '../theme/pop';
 import { currentAccount } from '../data/auth';
@@ -133,6 +135,7 @@ export function RoomScreen({ id }: { id: string }) {
   const goBack = useAnimatedBack() ?? popPage;
   const sheet = useActionSheet();
   const insets = useContentInsets();
+  const safe = useSafeAreaInsets();
   const { width, height } = useWindowDimensions();
   const landscape = width > height;
   const { room, members, messages, status } = useRoom(id);
@@ -253,8 +256,12 @@ export function RoomScreen({ id }: { id: string }) {
   const padL = 16 + (insets.left ?? 0);
   const padR = 16 + (insets.right ?? 0);
 
+  // Sideways the page sits between the notch strip and the dock column (App.tsx ContentArea); the room's art reaches
+  // past both edges so the whole screen is the room (10/12: the sides showed the app background)
+  const bleedL = landscape ? safe.left : 0;
+  const bleedR = landscape ? safe.right + DOCK_THICKNESS + theme.dock.style.margin * 2 : 0;
   const background = (
-    <View style={StyleSheet.absoluteFill} pointerEvents="none">
+    <View style={{ position: 'absolute', top: 0, bottom: 0, left: -bleedL, right: -bleedR }} pointerEvents="none">
       {pop ? (
         <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg }]} />
       ) : (
