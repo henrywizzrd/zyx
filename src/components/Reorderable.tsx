@@ -65,7 +65,8 @@ interface Props<T extends { id: string }> {
   windowed?: boolean;
   // How the lifted row looks (10/12, Live room queue): its own fill and edge, and how much it grows. Default = the
   // theme's surface with an accent edge, grown 5%
-  lift?: { color: string; border: string; scale: number };
+  // shadow: false drops the drop shadow (a shadow cut off by the scroll area's sides showed as two lines, 10/12)
+  lift?: { color: string; border: string; scale: number; shadow?: boolean };
 }
 
 // windowed: rows are mounted in chunks around the first visible row
@@ -75,6 +76,7 @@ const WIN_AFTER = 24; // real rows kept below the screen
 const WIN_PLACEHOLDER = 40; // placeholder rows beyond the real ones, on each side
 
 interface CellProps {
+  noShadow?: boolean;
   id: string;
   fallbackIndex: number;
   width: number;
@@ -87,7 +89,7 @@ interface CellProps {
   children: React.ReactNode;
 }
 
-function Cell({ id, fallbackIndex, width, enabled, accent, cardColor, sh, begin, onMeasure, children }: CellProps) {
+function Cell({ id, fallbackIndex, width, enabled, accent, cardColor, noShadow, sh, begin, onMeasure, children }: CellProps) {
   const { hypOrder, layout, dragId, activeId, dragX, dragY, scale, lift, animate } = sh;
   const { manual } = useReorderContext();
   const px = useSharedValue(0);
@@ -149,7 +151,7 @@ function Cell({ id, fallbackIndex, width, enabled, accent, cardColor, sh, begin,
       onLayout={(e) => onMeasure(id, e.nativeEvent.layout.height)}
       style={[styles.cell, { width }, style]}
     >
-      <Animated.View pointerEvents="none" style={[styles.card, { borderColor: accent, backgroundColor: cardColor }, cardStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.card, { borderColor: accent, backgroundColor: cardColor }, noShadow && styles.flat, cardStyle]} />
       <GestureDetector gesture={press}>
         <View collapsable={false}>{children}</View>
       </GestureDetector>
@@ -309,7 +311,8 @@ export function Reorderable<T extends { id: string }>({
       if (cur === null || id === null) return;
       const dx = cur.fx - startFX.value;
       const dy = cur.fy - startFY.value + (cur.sy - scrollStart.value);
-      dragX.value = originX.value + dx;
+      // a one-column list only moves up and down: the held row never slides sideways (10/12)
+      dragX.value = geomSV.value.columns === 1 ? originX.value : originX.value + dx;
       dragY.value = originY.value + dy;
 
       // Ô đích là ô có tâm gần tâm của thẻ đang kéo nhất
@@ -383,6 +386,7 @@ export function Reorderable<T extends { id: string }>({
       enabled={enabled}
       accent={liftLook?.border ?? theme.colors.accent}
       cardColor={liftLook?.color ?? theme.colors.surface}
+      noShadow={liftLook?.shadow === false}
       sh={sh}
       begin={begin}
       onMeasure={onMeasure}
@@ -485,4 +489,5 @@ const styles = StyleSheet.create({
     shadowOffset: { width: 0, height: 10 },
     elevation: 16,
   },
+  flat: { shadowOpacity: 0, elevation: 0 },
 });
