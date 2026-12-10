@@ -9,6 +9,7 @@ import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow } from '../components/Glass';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { Tap } from '../components/Tap';
@@ -61,8 +62,9 @@ export function AlexScreen() {
   }, [shown.accessory, shown.palette, t]);
 
   const circle = (icon: React.ComponentProps<typeof Ionicons>['name'], label: string, onPress: () => void) => (
-    <Tap kind="button" radius={21} onPress={onPress} hitSlop={8} accessibilityLabel={label} style={[styles.circle, glassShadow(0.6, !dark)]}>
-      <GlassFill radius={21} solid={0.5} slab dock />
+    <Tap kind="button" radius={21} onPress={onPress} hitSlop={8} accessibilityLabel={label} style={styles.circle}>
+      {/* 11/12 (Tyson): light frost (was glass) */}
+      <FrostFill radius={21} />
       <Ionicons name={icon} size={21} color={text} />
     </Tap>
   );
@@ -93,8 +95,8 @@ export function AlexScreen() {
       <View style={styles.stage}>
         <Alex size={150} mood={tab === 2 ? mood : 'open'} />
       </View>
-      <View style={[styles.say, glassShadow(0.4, !dark)]}>
-        <GlassFill radius={16} solid={0.45} slab />
+      <View style={styles.say}>
+        <FrostFill radius={16} />
         <Text style={{ color: text, fontSize: 13 }}>{line}</Text>
       </View>
 
