@@ -29,6 +29,8 @@ import { RoomCoverPicker, pickRoomFile, pickRoomPhoto } from '../components/Room
 import { popMode } from '../theme/pop';
 import { kvGet, kvSet } from '../data/db';
 import { deleteAppFile, saveToApp } from '../data/images';
+import { rebaseAppFile } from '../data/files';
+import { log } from '../data/applog';
 import { myPlaylists } from '../components/CreateRoomPopup';
 import { LIVE_RED, LiveArt, LiveBadge } from '../components/RoomsPanel';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
@@ -74,7 +76,11 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
   // the room's background (07/12): null = the playing song's cover; else a cover link or a photo on this phone
   // kept until another one is picked (08/12): a photo is copied into the app's own folder, and once it has been
   // uploaded for a live, its web link is kept instead so it is not uploaded again
-  const [bgPick, setBgPickState] = useState<string | null>(() => kvGet<string>(BG_KEY) ?? null);
+  const [bgPick, setBgPickState] = useState<string | null>(() => {
+    // a photo kept in the app's folder: its full path changes when the app is installed again
+    const v = kvGet<string>(BG_KEY) ?? null;
+    return v && v.startsWith('file:') ? rebaseAppFile(v) : v;
+  });
   const setBgPick = (uri: string | null) => {
     let keep = uri;
     try {
@@ -133,7 +139,11 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
               setBgPickState(url);
             }
           })
-          .catch(() => sheet.toast(t('room.cover.fail')));
+          .catch((e: any) => {
+            // say why in the log (10/12: it failed right after a room was made and the log had no reason)
+            log('ui', `phòng nhạc: đặt ảnh bìa phòng lỗi: ${e?.message ?? e} · ${bgPick.startsWith('https://') ? 'link' : 'ảnh trong máy'}`);
+            sheet.toast(t('room.cover.fail'));
+          });
       if (reduced) push({ type: 'room', id: room.id });
       else {
         for (const n of [3, 2, 1]) {
