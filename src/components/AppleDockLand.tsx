@@ -56,7 +56,10 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
   const room = H - insets.top - 8 - bottom - (hasSearch ? COL + GAP : 0) - (track ? COL + GAP : 0) - PAD * 2;
   const cellH = Math.max(48, Math.min(labels ? 62 : 56, Math.floor(room / Math.max(1, tabs.length))));
   const colH = tabs.length * cellH + PAD * 2;
-  const colBottom = bottom + (track ? COL + GAP : 0);
+  // 10/12: the whole stack (Search, tabs, mini bubble) sits in the vertical middle of the screen, not on the bottom edge
+  const stackH = (hasSearch ? COL + GAP : 0) + colH + (track ? GAP + COL : 0);
+  const base = Math.max(bottom, Math.round((H - stackH) / 2));
+  const colBottom = base + (track ? COL + GAP : 0);
   const idx = tabs.indexOf(active as Tab);
 
   // ---- vệt chọn trượt dọc
@@ -115,7 +118,7 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
       {track && (
         <Animated.View
           ref={pillRef}
-          style={[styles.abs, { right, bottom, width: COL, height: COL, borderRadius: colR, borderCurve: 'continuous' }, glassShadow(1, light), barsOut, miniStyle, miniOut]}
+          style={[styles.abs, { right, bottom: base, width: COL, height: COL, borderRadius: colR, borderCurve: 'continuous' }, glassShadow(1, light), barsOut, miniStyle, miniOut]}
         >
           <GlassFill radius={colR} solid={0.5} slab dock chrome noRim={noRim} />
           <Pressable
