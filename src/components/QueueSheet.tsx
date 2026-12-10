@@ -351,7 +351,7 @@ const styles = StyleSheet.create({
     borderColor: 'rgba(255,255,255,0.18)',
   },
   grab: { alignSelf: 'center', width: 44, height: 5, borderRadius: 3, backgroundColor: 'rgba(255,255,255,0.3)', marginTop: 8, marginBottom: 12 },
-  section: { color: SOFT, fontSize: 11, fontWeight: '800', textTransform: 'uppercase', letterSpacing: 0.5, marginBottom: 6, paddingHorizontal: 8, paddingTop: 2 },
+  section: { color: SOFT, fontSize: 12, fontWeight: '600', marginBottom: 6, paddingHorizontal: 8, paddingTop: 2 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
   why: { height: 24, paddingHorizontal: 8, borderRadius: 12, justifyContent: 'center' },
 });

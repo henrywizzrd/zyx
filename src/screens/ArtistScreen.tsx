@@ -21,7 +21,7 @@ import { BlurView } from 'expo-blur';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import { GlassFill } from '../components/Glass';
 import { popMode } from '../theme/pop';
-import { MediaCard } from '../components/kit/MediaCard';
+import { PickCard } from '../components/kit/PickCard';
 import { RecentCard } from '../components/kit/RecentCard';
 import { coverEdge, onImagePill, onImageText } from '../components/kit/pill';
 import { StretchyBg, useStretchScroll } from '../components/Stretchy';
@@ -167,26 +167,29 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
             <Text numberOfLines={1} style={[styles.heroSub, { color: isPop ? textSecondary : '#FFFFFF' }]}>
               {mine.plays ? t('artist.playedTimes', { n: mine.plays }) : t('kind.artist')}
             </Text>
+            {/* design 10 (10/12): Play with its label, Follow beside it, shuffle as a round button; all left-aligned */}
             <View style={styles.actions}>
+              <Tap kind="button" radius={23} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} accessibilityLabel={t('home.play')} style={[styles.pillBtn, { backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
+                <Ionicons name="play" size={16} color={onAccent} />
+                <Text style={{ color: onAccent, fontWeight: '600', fontSize: 15 }}>{t('home.play')}</Text>
+              </Tap>
               <Tap
                 kind="button"
-                radius={25}
+                radius={23}
                 haptic="light"
                 onPress={toggleFollow}
-                style={[styles.follow, following ? (isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.4)' }) : isPop ? { backgroundColor: accent, borderWidth: 2.5, borderColor: ink } : { backgroundColor: '#FFFFFF' }]}
+                style={[styles.pillBtn, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : following ? { backgroundColor: 'rgba(255,255,255,0.28)' } : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.4)' }]}
               >
-                <Text style={{ color: following ? (isPop ? ink : '#FFFFFF') : isPop ? onAccent : '#111111', fontWeight: '700', fontSize: 16 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
+                {following && <Ionicons name="checkmark" size={16} color={isPop ? ink : '#FFFFFF'} />}
+                <Text style={{ color: isPop ? ink : '#FFFFFF', fontWeight: '600', fontSize: 15 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
               </Tap>
-              <Tap kind="button" radius={25} shadow="fill" haptic="select" onPress={() => playAll(true)} disabled={!songs.length} accessibilityLabel={t('artist.shuffle')} style={styles.roundBtn}>
+              <Tap kind="button" radius={23} shadow="fill" haptic="select" onPress={() => playAll(true)} disabled={!songs.length} accessibilityLabel={t('artist.shuffle')} style={styles.roundBtn}>
                 {(p) => (
                   <>
-                    <GlassFill radius={25} solid={0.35} slab press={p} />
-                    <Ionicons name="shuffle" size={21} color={shuffle ? accentText : isPop ? text : '#FFFFFF'} />
+                    <GlassFill radius={23} solid={0.35} slab press={p} />
+                    <Ionicons name="shuffle" size={20} color={shuffle ? accentText : isPop ? text : '#FFFFFF'} />
                   </>
                 )}
-              </Tap>
-              <Tap kind="button" radius={25} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} accessibilityLabel={t('home.play')} style={[styles.roundBtn, { backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
-                <Ionicons name="play" size={20} color={onAccent} style={{ marginLeft: 2 }} />
               </Tap>
             </View>
           </View>
@@ -223,14 +226,14 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
           {songs.length > 0 && <Text style={[styles.section, { color: text }]}>{t('artist.topSongs')}</Text>}
           {songs.map((s, i) => (
             <Tap kind="row" radius={16} key={s.id} onPress={() => playTrack(s, songs, ctx)} onLongPress={() => songMenu(s)} style={styles.row}>
-              <Text style={{ width: 20, color: text, fontSize: 15, fontWeight: '800', textAlign: 'center', opacity: s.id === track.id ? 1 : 0.5 }}>{i + 1}</Text>
+              <Text style={{ width: 20, color: s.id === track.id ? accentText : text, fontSize: 14, fontWeight: '500', fontVariant: ['tabular-nums'], textAlign: 'center', opacity: s.id === track.id ? 1 : 0.55 }}>{i + 1}</Text>
               {s.thumb ? (
                 <SmartImage url={s.thumb} size={150} style={[styles.thumb, { backgroundColor: surface }, isPop && { borderWidth: 2, borderColor: ink }]} />
               ) : (
                 <View style={[styles.thumb, { backgroundColor: surface }]} />
               )}
               <View style={{ flex: 1 }}>
-                <Text numberOfLines={1} style={{ color: s.id === track.id ? accentText : text, fontSize: 15, fontWeight: '700' }}>{s.title}</Text>
+                <Text numberOfLines={1} style={{ color: s.id === track.id ? accentText : text, fontSize: 15, fontWeight: '500' }}>{s.title}</Text>
                 <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12, marginTop: 1 }}>{s.album || s.artist}</Text>
               </View>
               <Tap kind="button" radius={12} onPress={() => songMenu(s)} hitSlop={10}>
@@ -255,7 +258,7 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
               >
                 {shelf.cards.map((c) =>
                   kind === 'albums' ? (
-                    <MediaCard key={`${c.kind}:${c.id}`} title={c.title} thumb={c.thumb} onPress={() => openCard(c)} />
+                    <PickCard key={`${c.kind}:${c.id}`} width={132} title={c.title} thumb={c.thumb} onPress={() => openCard(c)} />
                   ) : kind === 'singles' || kind === 'other' ? (
                     <RecentCard key={`${c.kind}:${c.id}`} title={c.title} subtitle={c.subtitle} thumb={c.thumb} onPress={() => openCard(c)} />
                   ) : kind === 'videos' ? (
@@ -335,18 +338,18 @@ const styles = StyleSheet.create({
     backgroundColor: 'rgba(0,0,0,0.35)', alignItems: 'center', justifyContent: 'center',
   },
   heroBlur: { position: 'absolute', left: 0, right: 0, bottom: 0, height: Math.round(HERO_H * 0.46) },
-  heroBottom: { position: 'absolute', left: PAD, right: PAD, bottom: 18, alignItems: 'center' },
-  name: { fontSize: 40, fontWeight: '800', letterSpacing: -1.2, lineHeight: 42, textAlign: 'center' },
-  heroSub: { fontSize: 14, marginTop: 6, opacity: 0.75 },
-  actions: { flexDirection: 'row', gap: 10, alignSelf: 'stretch', marginTop: 18 },
-  follow: { flex: 1, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center' },
-  roundBtn: { width: 50, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center' },
+  heroBottom: { position: 'absolute', left: PAD + 4, right: PAD + 4, bottom: 16 },
+  name: { fontSize: 34, fontWeight: '700', letterSpacing: -0.6, lineHeight: 38 },
+  heroSub: { fontSize: 13, marginTop: 4, opacity: 0.75 },
+  actions: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 16 },
+  pillBtn: { height: 46, borderRadius: 23, paddingHorizontal: 22, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
+  roundBtn: { width: 46, height: 46, borderRadius: 23, alignItems: 'center', justifyContent: 'center' },
   mineRow: { flexDirection: 'row', alignItems: 'center', gap: 10, padding: 12, borderRadius: 20, marginTop: 6 },
   mineThumb: { width: 52, height: 52, borderRadius: 14 },
   minePlay: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
-  section: { fontSize: 20, fontWeight: '800', marginTop: 22, marginBottom: 10 },
-  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 4 },
-  thumb: { width: 48, height: 48, borderRadius: 10 },
+  section: { fontSize: 19, fontWeight: '700', marginTop: 24, marginBottom: 8 },
+  row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },
+  thumb: { width: 44, height: 44, borderRadius: 8 },
   bar: { position: 'absolute', left: 0, right: 0, top: 0, zIndex: 2 },
   barName: { position: 'absolute', left: 70, right: 70, textAlign: 'center', fontSize: 17, fontWeight: '700' },
   videoPlay: { position: 'absolute', left: '50%', top: '50%', width: 44, height: 44, marginLeft: -22, marginTop: -22, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },

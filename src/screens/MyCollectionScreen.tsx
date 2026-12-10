@@ -4,7 +4,7 @@
 // into that exact place. A tap on a filled card shows it large with Play / Move / Remove. Edit: tap an item, then tap
 // where it goes (two items swap). Private, kept on the device (data/collection.ts).
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Alert, FlatList, Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Alert, FlatList, Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
 import type { SkImage } from '@shopify/react-native-skia';
@@ -17,6 +17,7 @@ import { usePlayerPick } from '../player/PlayerProvider';
 import { useLibrary, type LibraryEntry } from '../data/library';
 import { getLikedTracks, getPlaylistTracks } from '../data/db';
 import type { Track } from '../data/mock';
+import { musicSupported, toTrack, ytmusic } from '../music/lazy';
 import { CAPACITY, addToCollection, collectionHas, getCollection, itemKey, removeFromCollection, songOf, swapPlaces, trackOf, useCollection, type CollectionItem, type CollectionList } from '../data/collection';
 import { Globe, type GlobeHandle } from '../components/collection/Globe';
 import { GlobeTexture } from '../components/collection/globeTexture';
@@ -99,6 +100,7 @@ export function MyCollectionScreen() {
   const [target, setTarget] = useState<number | null>(null); // the empty place a tap chose to fill
   const [libOpen, setLibOpen] = useState(false);
   const [detail, setDetail] = useState<number | null>(null);
+  const [listPop, setListPop] = useState<CollectionList | null>(null);
 
   // 10/12 (Tyson): the Library sheet stays open so several songs can be picked in a row; "+" turns into a green tick.
   // The globe does not move: a free card right where the user is looking (the strip above the sheet) rises, fades to
@@ -165,6 +167,15 @@ export function MyCollectionScreen() {
     setTimeout(() => setDetail(place), 320);
   };
 
+  // holding a playlist or album: its songs open in a popup in the middle of the screen (Tyson 10/12)
+  const onHold = (place: number) => {
+    const it = items[place];
+    if (editing || !it || it.kind !== 'list') return;
+    hapticPress();
+    globe.current?.face(place);
+    setListPop(it);
+  };
+
   const shown = detail !== null ? items[detail] : null;
   const play = () => {
     if (!shown) return;
@@ -175,7 +186,7 @@ export function MyCollectionScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: '#07060B' }}>
-      <Globe ref={globe} image={image} picked={editing ? picked : target} onTap={onTap} />
+      <Globe ref={globe} image={image} picked={editing ? picked : target} onTap={onTap} onHold={onHold} />
       {/* a fade at the top so the header and the hint (10/12: moved up here, the dock covered it at the bottom) stay
           readable over the cards */}
       <View pointerEvents="none" style={[styles.fadeTop, { height: insets.top + 150 }]} />
@@ -204,6 +215,8 @@ export function MyCollectionScreen() {
       )}
 
       <LibrarySheet visible={libOpen} forPlace={target !== null} onClose={() => { setLibOpen(false); setTarget(null); }} onAdd={add} />
+
+      <ListPopup item={listPop} onClose={() => setListPop(null)} />
 
       {/* a filled card, large */}
       <Modal visible={!!shown} transparent animationType="fade" statusBarTranslucent onRequestClose={() => setDetail(null)}>
@@ -342,6 +355,89 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
   );
 }
 
+// A playlist or album from the collection, opened by holding its card: the cover, the name and its songs; tapping a
+// song plays it with the rest of the list queued after it
+function ListPopup({ item, onClose }: { item: CollectionList | null; onClose: () => void }) {
+  const t = useT();
+  const { height } = useWindowDimensions();
+  const { track, playTrack } = usePlayerPick('track', 'playTrack');
+  const [songs, setSongs] = useState<Track[]>([]);
+  const [status, setStatus] = useState<'loading' | 'done' | 'error'>('loading');
+  useEffect(() => {
+    if (!item) return;
+    if (item.source !== 'yt') {
+      setSongs(item.source === 'liked' ? getLikedTracks() : getPlaylistTracks(item.id));
+      setStatus('done');
+      return;
+    }
+    if (!musicSupported) return setStatus('error');
+    let dead = false;
+    setSongs([]);
+    setStatus('loading');
+    ytmusic()
+      .getCollection(item.listKind, item.id)
+      .then((c) => {
+        if (dead) return;
+        setSongs(c.songs.map(toTrack));
+        setStatus('done');
+      })
+      .catch(() => !dead && setStatus('error'));
+    return () => {
+      dead = true;
+    };
+  }, [item?.source, item?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const play = (tr: Track) => {
+    playTrack(tr, songs);
+    onClose();
+  };
+  return (
+    <Modal visible={!!item} transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
+      <View style={styles.center}>
+        <BlurView intensity={22} tint="dark" style={StyleSheet.absoluteFill} />
+        <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(5,4,10,0.5)' }]} />
+        <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel={t('common.close')} />
+        {item && (
+          <Animated.View entering={FadeIn.duration(180)} style={[styles.listCard, { maxHeight: Math.round(height * 0.68) }]}>
+            <View style={styles.listHead}>
+              <Thumb uri={item.thumb} title={item.title} size={64} radius={14} />
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text numberOfLines={2} style={{ color: INK, fontSize: 18, fontWeight: '600' }}>{item.title}</Text>
+                <Text numberOfLines={1} style={{ color: '#C2BFD0', fontSize: 13, marginTop: 2 }}>
+                  {status === 'done' ? t('sheet.songsCount', { n: String(songs.length) }) : t(item.listKind === 'album' ? 'collection.tagAlbum' : 'collection.tagPlaylist')}
+                </Text>
+              </View>
+              <Tap kind="button" radius={22} haptic="light" disabled={!songs.length} onPress={() => songs[0] && play(songs[0])} accessibilityLabel={t('collection.play')} style={[styles.listPlay, { opacity: songs.length ? 1 : 0.4 }]}>
+                <Ionicons name="play" size={18} color="#111111" style={{ marginLeft: 2 }} />
+              </Tap>
+            </View>
+            {status === 'loading' && <ActivityIndicator color={INK} style={{ marginVertical: 28 }} />}
+            {status === 'error' && <Text style={{ color: '#C2BFD0', fontSize: 14, textAlign: 'center', marginVertical: 28 }}>{t('common.loadFailed')}</Text>}
+            {status === 'done' && !songs.length && <Text style={{ color: '#C2BFD0', fontSize: 14, textAlign: 'center', marginVertical: 28 }}>{t('collection.listEmpty')}</Text>}
+            {status === 'done' && songs.length > 0 && (
+              <FlatList
+                data={songs}
+                keyExtractor={(s, i) => `${s.id}:${i}`}
+                showsVerticalScrollIndicator={false}
+                initialNumToRender={10}
+                contentContainerStyle={{ paddingBottom: 8 }}
+                renderItem={({ item: s }) => (
+                  <Tap kind="row" radius={12} onPress={() => play(s)} style={styles.listRow}>
+                    <SmartImage url={s.thumb ?? ''} size={120} style={styles.listThumb} />
+                    <View style={{ flex: 1, minWidth: 0 }}>
+                      <Text numberOfLines={1} style={{ color: s.id === track.id ? '#8BE0A4' : INK, fontSize: 15, fontWeight: '500' }}>{s.title}</Text>
+                      <Text numberOfLines={1} style={{ color: '#C2BFD0', fontSize: 12, marginTop: 1 }}>{s.artist}</Text>
+                    </View>
+                  </Tap>
+                )}
+              />
+            )}
+          </Animated.View>
+        )}
+      </View>
+    </Modal>
+  );
+}
+
 const styles = StyleSheet.create({
   fadeTop: { position: 'absolute', left: 0, right: 0, top: 0, experimental_backgroundImage: 'linear-gradient(180deg, rgba(7,6,11,0.92) 0%, rgba(7,6,11,0) 100%)' },
   header: { position: 'absolute', left: 0, right: 0, top: 0, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center' },
@@ -351,6 +447,11 @@ const styles = StyleSheet.create({
   pill: { height: 40, paddingHorizontal: 16, borderRadius: 20, backgroundColor: GLASS, alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.14)' },
   hint: { position: 'absolute', alignSelf: 'center', paddingHorizontal: 14, paddingVertical: 8, borderRadius: 16, backgroundColor: 'rgba(20,18,30,0.78)', maxWidth: '92%' },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
+  listCard: { width: '86%', maxWidth: 420, borderRadius: 32, borderCurve: 'continuous', paddingTop: 16, paddingHorizontal: 12, backgroundColor: 'rgba(58,54,72,0.96)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.16)', overflow: 'hidden' },
+  listHead: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 4, paddingBottom: 12 },
+  listPlay: { width: 44, height: 44, borderRadius: 22, backgroundColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center' },
+  listRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6, paddingHorizontal: 4 },
+  listThumb: { width: 44, height: 44, borderRadius: 8, backgroundColor: 'rgba(255,255,255,0.08)' },
   card: { width: 248, borderRadius: 44, borderCurve: 'continuous', padding: 16, backgroundColor: 'rgba(58,54,72,0.94)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.18)', alignItems: 'center' },
   btn: { flex: 1, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   ghost: { backgroundColor: 'rgba(255,255,255,0.14)' },

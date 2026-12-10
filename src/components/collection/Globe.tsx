@@ -8,7 +8,7 @@ import React, { forwardRef, useImperativeHandle, useMemo, useRef } from 'react';
 import { StyleSheet, useWindowDimensions } from 'react-native';
 import { Canvas, FilterMode, MipmapMode, Picture, Skia, TileMode, type SkImage, type SkPicture } from '@shopify/react-native-skia';
 import Animated, { Easing, cancelAnimation, useDerivedValue, useFrameCallback, useSharedValue, withDelay, withSequence, withTiming, type SharedValue } from 'react-native-reanimated';
-import { GestureDetector, usePanGesture, usePinchGesture, useSimultaneousGestures, useTapGesture } from 'react-native-gesture-handler';
+import { GestureDetector, usePanGesture, useLongPressGesture, usePinchGesture, useSimultaneousGestures, useTapGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
 import { PLACES, PLACE_GAP, SURF_H, SURF_W } from '../../data/collection';
 import { TEX_SCALE } from './globeTexture';
@@ -86,9 +86,9 @@ export type GlobeHandle = {
   pop: (place: number) => void;
 };
 
-type Props = { image: SkImage | null; picked: number | null; onTap: (place: number) => void };
+type Props = { image: SkImage | null; picked: number | null; onTap: (place: number) => void; onHold?: (place: number) => void };
 
-export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, picked, onTap }, ref) {
+export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, picked, onTap, onHold }, ref) {
   const { width: W, height: H } = useWindowDimensions();
   const R = Math.max(W, H) * 0.64;
   const camX = useSharedValue(SURF_W / 2);
@@ -237,38 +237,61 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, pick
     },
   });
   // a tap: the same bend as the shader, backwards, to find which place is under the finger
+  const placeAt = (ex: number, ey: number) => {
+    'worklet';
+    const x = (ex - W / 2) / zoom.value;
+    const y = (ey - H / 2) / zoom.value;
+    const r = Math.hypot(x, y);
+    if (r >= R) return -1;
+    const d = R * Math.asin(r / R);
+    const k = r > 0.001 ? d / r : 0;
+    const qx = (((camX.value + x * k) % SURF_W) + SURF_W) % SURF_W;
+    const qy = (((camY.value + y * k) % SURF_H) + SURF_H) % SURF_H;
+    for (let i = 0; i < N; i++) {
+      const px = RECTS[i * 4];
+      const py = RECTS[i * 4 + 1];
+      const pw = RECTS[i * 4 + 2];
+      const ph = RECTS[i * 4 + 3];
+      if (qx < px || qx >= px + pw) continue;
+      if ((qy >= py && qy < py + ph) || (qy + SURF_H >= py && qy + SURF_H < py + ph)) return i;
+    }
+    return -1;
+  };
+  const stopAt = () => {
+    'worklet';
+    cancelAnimation(camX);
+    cancelAnimation(camY);
+    vx.value = 0;
+    vy.value = 0;
+    idleAt.value = now.value;
+  };
+  // shorter than the hold below, so one press is never both a tap and a hold
   const tap = useTapGesture({
     maxDistance: 10,
+    maxDuration: 350,
     onDeactivate: (e) => {
       'worklet';
       if (e.canceled) return;
-      const x = (e.x - W / 2) / zoom.value;
-      const y = (e.y - H / 2) / zoom.value;
-      const r = Math.hypot(x, y);
-      if (r >= R) return;
-      const d = R * Math.asin(r / R);
-      const k = r > 0.001 ? d / r : 0;
-      const qx = (((camX.value + x * k) % SURF_W) + SURF_W) % SURF_W;
-      const qy = (((camY.value + y * k) % SURF_H) + SURF_H) % SURF_H;
-      for (let i = 0; i < N; i++) {
-        const px = RECTS[i * 4];
-        const py = RECTS[i * 4 + 1];
-        const pw = RECTS[i * 4 + 2];
-        const ph = RECTS[i * 4 + 3];
-        if (qx < px || qx >= px + pw) continue;
-        if ((qy >= py && qy < py + ph) || (qy + SURF_H >= py && qy + SURF_H < py + ph)) {
-          cancelAnimation(camX);
-          cancelAnimation(camY);
-          vx.value = 0;
-          vy.value = 0;
-          idleAt.value = now.value;
-          scheduleOnRN(onTap, i);
-          return;
-        }
-      }
+      const i = placeAt(e.x, e.y);
+      if (i < 0) return;
+      stopAt();
+      scheduleOnRN(onTap, i);
     },
   });
-  const gesture = useSimultaneousGestures(pan, pinch, tap);
+  // holding a card (10/12): a playlist opens as a list of its songs
+  const hold = useLongPressGesture({
+    minDuration: 420,
+    maxDistance: 10,
+    onActivate: (e) => {
+      'worklet';
+      if (!onHold) return;
+      const i = placeAt(e.x, e.y);
+      if (i < 0) return;
+      stopAt();
+      scheduleOnRN(onHold, i);
+    },
+  });
+  const gesture = useSimultaneousGestures(pan, pinch, tap, hold);
 
   const pickedAt = picked ?? -1;
   const picture = useDerivedValue<SkPicture>(() => {
