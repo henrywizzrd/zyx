@@ -57,8 +57,9 @@ const ZMIN = 0.85;
 const ZMAX = 1.9;
 
 export type GlobeHandle = {
-  // glide so that this place sits in the middle of the screen
-  face: (place: number, done?: () => void) => void;
+  // glide so that this place sits in the middle of the screen; `lift` (points) puts it that much above the middle,
+  // for when a sheet covers the lower part of the screen
+  face: (place: number, done?: () => void, lift?: number) => void;
   // a short glow on a card that just received something
   pop: (place: number) => void;
 };
@@ -84,7 +85,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, pick
   const eff = fx();
 
   useImperativeHandle(ref, () => ({
-    face: (place, done) => {
+    face: (place, done, lift = 0) => {
       const p = PLACES[place];
       if (!p) return;
       const wrap = (d: number, m: number) => (((d % m) + m * 1.5) % m) - m / 2;
@@ -93,7 +94,7 @@ export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, pick
       vy.value = 0;
       gliding.value = true;
       camX.value = withTiming(camX.value + wrap(p.cx - camX.value, SURF_W), cfg);
-      camY.value = withTiming(camY.value + wrap(p.cy - camY.value, SURF_H), cfg, (fin) => {
+      camY.value = withTiming(camY.value + wrap(p.cy + lift / zoom.value - camY.value, SURF_H), cfg, (fin) => {
         'worklet';
         gliding.value = false;
         if (fin && done) scheduleOnRN(done);

@@ -4,11 +4,11 @@
 // into that exact place. A tap on a filled card shows it large with Play / Move / Remove. Edit: tap an item, then tap
 // where it goes (two items swap). Private, kept on the device (data/collection.ts).
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Alert, FlatList, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Alert, FlatList, Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
 import type { SkImage } from '@shopify/react-native-skia';
-import Animated, { Easing, FadeIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
@@ -17,7 +17,7 @@ import { usePlayerPick } from '../player/PlayerProvider';
 import { useLibrary, type LibraryEntry } from '../data/library';
 import { getLikedTracks, getPlaylistTracks } from '../data/db';
 import type { Track } from '../data/mock';
-import { CAPACITY, addToCollection, collectionHas, removeFromCollection, songOf, swapPlaces, trackOf, useCollection, type CollectionItem, type CollectionList } from '../data/collection';
+import { CAPACITY, addToCollection, collectionHas, getCollection, itemKey, removeFromCollection, songOf, swapPlaces, trackOf, useCollection, type CollectionItem, type CollectionList } from '../data/collection';
 import { Globe, type GlobeHandle } from '../components/collection/Globe';
 import { GlobeTexture } from '../components/collection/globeTexture';
 import { Tap } from '../components/Tap';
@@ -87,18 +87,19 @@ export function MyCollectionScreen() {
   const [libOpen, setLibOpen] = useState(false);
   const [detail, setDetail] = useState<number | null>(null);
 
-  // a cover that flies from the bottom of the screen into the globe when something is added
-  const fly = useSharedValue(0);
-  const [flying, setFlying] = useState<CollectionItem | null>(null);
-  const flyStyle = useAnimatedStyle(() => {
-    const p = fly.get();
-    return { opacity: p <= 0 || p >= 1 ? 0 : Math.min(1, p * 6, (1 - p) * 8), transform: [{ translateY: -p * 300 }, { translateX: Math.sin(p * Math.PI) * 26 }, { scale: 1.15 - p * 0.45 }] };
-  });
-
+  // 10/12 (Tyson): the Library sheet stays open so several songs can be picked in a row. "+" turns into a green tick
+  // and the song shows up on the globe, which glides so the new card lands in the strip above the sheet. Tapping a
+  // tick takes the song out again.
+  const { height: screenH } = useWindowDimensions();
   const add = (it: CollectionItem) => {
+    const has = getCollection().findIndex((s) => s && itemKey(s) === itemKey(it));
+    if (has >= 0) {
+      removeFromCollection(has);
+      hapticTick();
+      return;
+    }
     const at = addToCollection(it, target ?? undefined);
     setTarget(null);
-    if (at === -2) return showToast('collection.already');
     if (at === -1) {
       Alert.alert(t('collection.fullTitle'), t('collection.fullMsg', { max: String(CAPACITY) }), [
         { text: 'OK', style: 'cancel' },
@@ -106,12 +107,9 @@ export function MyCollectionScreen() {
       ]);
       return;
     }
+    if (at < 0) return;
     hapticSnap();
-    setLibOpen(false);
-    setFlying(it);
-    fly.set(0);
-    fly.set(withTiming(1, { duration: 900, easing: Easing.bezier(0.45, 0, 0.25, 1) }));
-    globe.current?.face(at, () => globe.current?.pop(at));
+    globe.current?.face(at, () => globe.current?.pop(at), screenH * 0.3);
   };
 
   const onTap = (place: number) => {
@@ -173,14 +171,11 @@ export function MyCollectionScreen() {
         </Tap>
       </View>
 
-      <View pointerEvents="none" style={[styles.hint, { top: insets.top + 74 }]}>
-        <Text numberOfLines={1} style={{ color: '#D6D3E2', fontSize: 12, fontWeight: '500' }}>{t(editing ? 'collection.hintEdit' : 'collection.hint')}</Text>
-      </View>
-
-      {flying && (
-        <Animated.View pointerEvents="none" style={[styles.fly, { bottom: insets.bottom + 190 }, flyStyle]}>
-          <Thumb uri={flying.thumb} title={flying.title} size={72} radius={16} />
-        </Animated.View>
+      {/* 10/12 (Tyson): no "Drag to explore" line any more; only Edit explains itself */}
+      {editing && (
+        <View pointerEvents="none" style={[styles.hint, { top: insets.top + 74 }]}>
+          <Text numberOfLines={1} style={{ color: '#D6D3E2', fontSize: 12, fontWeight: '500' }}>{t('collection.hintEdit')}</Text>
+        </View>
       )}
 
       <LibrarySheet visible={libOpen} forPlace={target !== null} onClose={() => { setLibOpen(false); setTarget(null); }} onAdd={add} />
@@ -238,7 +233,6 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
     return inside.kind === 'liked' ? getLikedTracks() : inside.kind === 'local' ? getPlaylistTracks(inside.id) : [];
   }, [inside]);
   const canOpen = (e: LibraryEntry) => e.kind === 'liked' || e.kind === 'local';
-  void collection;
 
   return (
     <Modal visible={visible} transparent animationType="slide" statusBarTranslucent onRequestClose={() => (inside ? setInside(null) : onClose())}>
@@ -265,6 +259,7 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
           {inside ? (
             <FlatList
               data={tracks}
+              extraData={collection}
               keyExtractor={(x, i) => `${x.id}:${i}`}
               contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: insets.bottom + 16 }}
               ListEmptyComponent={<Text style={{ color: SOFT, fontSize: 14, textAlign: 'center', marginTop: 40 }}>{t('collection.noSongs')}</Text>}
@@ -272,7 +267,7 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
                 const it = songOf(item);
                 const has = collectionHas(it);
                 return (
-                  <Pressable onPress={() => !has && onAdd(it)} style={({ pressed }) => [styles.row, pressed && { opacity: 0.7 }]} accessibilityLabel={`${item.title}, ${item.artist}`}>
+                  <Pressable onPress={() => onAdd(it)} style={({ pressed }) => [styles.row, pressed && { opacity: 0.7 }]} accessibilityLabel={`${item.title}, ${item.artist}`}>
                     <Thumb uri={item.thumb} title={item.title} size={52} radius={10} />
                     <View style={{ flex: 1, minWidth: 0 }}>
                       <Text numberOfLines={1} style={styles.rowTitle}>{item.title}</Text>
@@ -288,6 +283,7 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
           ) : (
             <FlatList
               data={lists}
+              extraData={collection}
               keyExtractor={(x) => x.key}
               contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: insets.bottom + 16 }}
               renderItem={({ item }) => {
@@ -332,7 +328,6 @@ const styles = StyleSheet.create({
   round: { width: 40, height: 40, borderRadius: 20, backgroundColor: GLASS, alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.14)' },
   pill: { height: 40, paddingHorizontal: 16, borderRadius: 20, backgroundColor: GLASS, alignItems: 'center', justifyContent: 'center', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.14)' },
   hint: { position: 'absolute', alignSelf: 'center', paddingHorizontal: 14, paddingVertical: 8, borderRadius: 16, backgroundColor: 'rgba(20,18,30,0.78)', maxWidth: '92%' },
-  fly: { position: 'absolute', alignSelf: 'center' },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   card: { width: 248, borderRadius: 44, borderCurve: 'continuous', padding: 16, backgroundColor: 'rgba(58,54,72,0.94)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.18)', alignItems: 'center' },
   tag: { alignSelf: 'flex-start', marginTop: 8, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 10, backgroundColor: 'rgba(255,255,255,0.16)' },
