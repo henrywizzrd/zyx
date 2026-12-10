@@ -2,7 +2,7 @@
 // A ring = something I haven't seen yet; it goes once I open them. Tapping opens a floating card over a blurred
 // screen with their last-24-hours posts in the Loop layout (header fades to blur, bottom fades out), with Profile and
 // close buttons. The first tile writes a new post.
-import { GlassFill, glassShadow } from '../Glass';
+import { FrostFill } from '../kit/FrostFill';
 import React, { useEffect, useState } from 'react';
 import { Image, Modal, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { BlurView } from 'expo-blur';
@@ -54,8 +54,9 @@ export const FollowRow = React.memo(function FollowRow() {
     <View style={{ marginBottom: 18 }}>
       {/* direction A (07/12): post from the top of the Feed — a glass "What's new?" field with a Post pill */}
       {!pop && (
-        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={[styles.compose, glassShadow(0.6, !light)]}>
-          <GlassFill radius={24} solid={0.45} />
+        <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={styles.compose}>
+          {/* light frost like the posts (11/12, Tyson) */}
+          <FrostFill radius={24} />
           <View style={[styles.me, { backgroundColor: me.avatarColor }]}>
             {me.avatar ? <Image source={{ uri: me.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{me.name.slice(0, 1).toUpperCase()}</Text>}
           </View>

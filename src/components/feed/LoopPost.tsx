@@ -23,7 +23,7 @@ import { getPlaylist } from '../../data/db';
 import { Post, timeAgo } from '../../data/social';
 import { useActionSheet } from '../ActionSheet';
 import { SmartImage } from '../Cover';
-import { GlassFill, glassShadow } from '../Glass';
+import { FrostFill } from '../kit/FrostFill';
 import { Tap } from '../Tap';
 import { useOpenAttachment } from '../PostCard';
 import { InlineComments, InlineHandle } from './InlineComments';
@@ -209,9 +209,9 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
 
   return (
     // sideways (10/12, Tyson): the post is 2/3 of its column's width and its picture 2/3 as tall, centred
-    <View style={[styles.post, landscape && { width: '66%', alignSelf: 'center' }, !pop && glassShadow(0.4, theme.colors.glassTint !== 'dark')]}>
-      {/* the post's own frame: glass in the glass themes, an outlined card in Pop (GlassFill draws both) */}
-      <GlassFill radius={FRAME_R} solid={0.45} slab />
+    <View style={[styles.post, landscape && { width: '66%', alignSelf: 'center' }]}>
+      {/* the post's own frame (11/12, Tyson): a light frost, no glass and no shadow, so a long Feed scrolls light; Pop keeps its outlined card */}
+      <FrostFill radius={FRAME_R} />
       {post.repostedBy && (
         <Text numberOfLines={1} style={[styles.repost, { color: textSecondary }]}>
           <Ionicons name="repeat" size={13} color={textSecondary} /> {t('community.xReposted', { name: post.repostedBy.name })}
