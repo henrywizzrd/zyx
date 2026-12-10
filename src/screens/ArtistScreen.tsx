@@ -18,6 +18,7 @@ import { getArtistListening, isSaved, PlayContext, setSaved, useDbVersion } from
 import { useScreenSize } from '../components/ScreenSize';
 import Animated, { interpolate, useAnimatedStyle } from 'react-native-reanimated';
 import { BlurView } from 'expo-blur';
+import { FrostFill } from '../components/kit/FrostFill';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import { GlassFill } from '../components/Glass';
 import { popMode } from '../theme/pop';
@@ -150,15 +151,18 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
                 radius={23}
                 haptic="light"
                 onPress={toggleFollow}
-                style={[styles.pillBtn, !onPhoto && styles.pillFit, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : !onPhoto ? { backgroundColor: following ? theme.colors.border : 'transparent', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border } : following ? { backgroundColor: 'rgba(255,255,255,0.28)' } : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.4)' }]}
+                style={[styles.pillBtn, !onPhoto && styles.pillFit, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : !onPhoto ? { backgroundColor: following ? theme.colors.border : 'transparent', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border } : { overflow: 'hidden' }]}
               >
+                {/* 11/12 (Tyson): on the photo Follow is a dark frost (a lighter wash once followed) */}
+                {!isPop && onPhoto && <FrostFill radius={23} dark wash={following ? 0.08 : 0.2} />}
                 {following && <Ionicons name="checkmark" size={16} color={isPop ? ink : (onPhoto ? '#FFFFFF' : text)} />}
                 <Text style={{ color: isPop ? ink : (onPhoto ? '#FFFFFF' : text), fontWeight: '600', fontSize: 15 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
               </Tap>
               <Tap kind="button" radius={23} shadow="fill" haptic="select" onPress={() => playAll(true)} disabled={!songs.length} accessibilityLabel={t('artist.shuffle')} style={styles.roundBtn}>
                 {(p) => (
                   <>
-                    <GlassFill radius={23} solid={0.35} slab press={p} />
+                    {/* 11/12 (Tyson): light frost (was glass); dark on the photo */}
+                    {isPop ? <GlassFill radius={23} solid={0.35} slab press={p} /> : <FrostFill radius={23} dark={onPhoto} wash={onPhoto ? 0.2 : undefined} />}
                     <Ionicons name="shuffle" size={20} color={shuffle ? accentText : isPop || !onPhoto ? text : '#FFFFFF'} />
                   </>
                 )}
@@ -342,10 +346,12 @@ mine.top && (
         )}
         <Text numberOfLines={1} style={[styles.barName, { top: pad.top + 18, color: text }]}>{name}</Text>
       </Animated.View>
-      <Tap kind="button" radius={BACK_R} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, left: PAD }]}>
+      <Tap kind="button" radius={BACK_R} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, left: PAD }, !isPop && styles.backFrost]}>
+        {!isPop && <FrostFill radius={BACK_R} dark wash={0.2} />}
         <Ionicons name="chevron-back" size={22} color="#FFFFFF" />
       </Tap>
-      <Tap kind="button" radius={BACK_R} onPress={openMore} hitSlop={10} accessibilityLabel={t('home.more')} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, right: PAD }]}>
+      <Tap kind="button" radius={BACK_R} onPress={openMore} hitSlop={10} accessibilityLabel={t('home.more')} style={[styles.back, { borderRadius: BACK_R, top: pad.top + 8, right: PAD }, !isPop && styles.backFrost]}>
+        {!isPop && <FrostFill radius={BACK_R} dark wash={0.2} />}
         <Ionicons name="ellipsis-horizontal" size={20} color="#FFFFFF" />
       </Tap>
     </View>
@@ -394,6 +400,7 @@ const styles = StyleSheet.create({
     position: 'absolute', zIndex: 3, width: 42, height: 42,
     backgroundColor: 'rgba(0,0,0,0.35)', alignItems: 'center', justifyContent: 'center',
   },
+  backFrost: { backgroundColor: 'transparent', overflow: 'hidden' }, // 11/12: back / ··· are a dark frost
   heroBlur: { position: 'absolute', left: 0, right: 0, bottom: 0, height: Math.round(HERO_H * 0.46) },
   heroBottom: { position: 'absolute', left: PAD + 4, right: PAD + 4, bottom: 16 },
   name: { fontSize: 34, fontWeight: '700', letterSpacing: -0.6, lineHeight: 38 },
