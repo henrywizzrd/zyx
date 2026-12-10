@@ -95,7 +95,7 @@ const BURST_IN = new Keyframe({
 // memo (08/12 log): switching Song / Live / Feed re-rendered every post (14–40 ms each) though none had changed
 export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
   const t = useT();
-  const { theme } = useTheme();
+  const { theme, landscape } = useTheme();
   const sheet = useActionSheet();
   const { push } = useNav();
   const openAttach = useOpenAttachment();
@@ -208,7 +208,8 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
   );
 
   return (
-    <View style={[styles.post, !pop && glassShadow(0.4, theme.colors.glassTint !== 'dark')]}>
+    // sideways (10/12, Tyson): the post is 2/3 of its column's width and its picture 2/3 as tall, centred
+    <View style={[styles.post, landscape && { width: '66%', alignSelf: 'center' }, !pop && glassShadow(0.4, theme.colors.glassTint !== 'dark')]}>
       {/* the post's own frame: glass in the glass themes, an outlined card in Pop (GlassFill draws both) */}
       <GlassFill radius={FRAME_R} solid={0.45} slab />
       {post.repostedBy && (
@@ -218,7 +219,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
       )}
       {cover ? (
         pop ? (
-        <View style={[styles.img, { borderWidth: 2.5, borderColor: ink }]}>
+        <View style={[styles.img, landscape && { height: Math.round(IMG_H * 2 / 3) }, { borderWidth: 2.5, borderColor: ink }]}>
           <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
             {/* no shrink on press: only this layer would shrink and show the card's edge behind it (Tyson 07/12) */}
             <Pressable onPress={onCoverTap} style={StyleSheet.absoluteFill} accessibilityRole="button" accessibilityLabel={a?.title}>
@@ -256,7 +257,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
           </View>
         </View>
         ) : (
-        <View style={styles.img} onLayout={(e) => { const { width, height } = e.nativeEvent.layout; if (width !== box.w || height !== box.h) setBox({ w: width, h: height }); }}>
+        <View style={[styles.img, landscape && { height: Math.round(IMG_H * 2 / 3) }]} onLayout={(e) => { const { width, height } = e.nativeEvent.layout; if (width !== box.w || height !== box.h) setBox({ w: width, h: height }); }}>
           {box.w > 0 ? (
             <MaskView style={StyleSheet.absoluteFill} maskElement={<Svg width={box.w} height={box.h}><Path d={notchPath(box.w, box.h)} fill="#000" /></Svg>}>
             <View style={[StyleSheet.absoluteFill, { borderRadius: pop ? 23.5 : 26, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
