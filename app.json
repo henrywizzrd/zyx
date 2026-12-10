@@ -15,11 +15,16 @@
         ],
         "ITSAppUsesNonExemptEncryption": false,
         "CADisableMinimumFrameDurationOnPhone": true
+      },
+      "icon": {
+        "light": "./assets/icon.png",
+        "dark": "./assets/app-icons/zxal-teal-dark.png",
+        "tinted": "./assets/app-icons/zxal-tinted.png"
       }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#089AFC",
+        "backgroundColor": "#F2E7C9",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
@@ -48,6 +53,14 @@
       [
         "expo-alternate-app-icons",
         [
+          {
+            "name": "Blue",
+            "ios": "./assets/app-icons/blue.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/blue-android-fg.png",
+              "backgroundColor": "#089AFC"
+            }
+          },
           {
             "name": "Aurora",
             "ios": "./assets/app-icons/aurora.png",

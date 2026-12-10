@@ -96,7 +96,7 @@ export function AppIconScreen() {
           <View style={styles.shapes}>
             {WORD_SHAPES.map((sh) => {
               const on = word?.shape === sh.key;
-              const preview = WORD_PREVIEWS[wordIconId(sh.key, word?.color ?? 'Indigo')].light;
+              const preview = WORD_PREVIEWS[wordIconId(sh.key, word?.color ?? 'Indigo') ?? 'ZxalTeal'].light;
               return (
                 <Tap
                   kind="row"

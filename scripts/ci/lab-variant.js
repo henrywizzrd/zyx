@@ -11,6 +11,8 @@ e.name = 'ZYX Lab';
 e.runtimeVersion = RUNTIME;
 e.scheme = 'zyx-lab';
 e.icon = './assets/beta/icon.png';
+// iOS takes its three looks from ios.icon, so the test app's badge has to be set there too
+e.ios.icon = { light: './assets/beta/icon.png', dark: './assets/beta/icon-dark.png', tinted: './assets/app-icons/zxal-tinted.png' };
 e.ios.bundleIdentifier = 'com.henrywizzrd.zyx.lab';
 e.android.package = 'com.henrywizzrd.zyx.lab';
 e.android.adaptiveIcon.foregroundImage = './assets/beta/android-icon-foreground.png';

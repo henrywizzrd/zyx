@@ -14,6 +14,7 @@ import { log } from './applog';
 export type AppIcon = { id: string | null; label: string; labelKey?: StringKey; preview: ImageSourcePropType };
 export const APP_ICONS: AppIcon[] = [
   { id: null, label: 'Default', labelKey: 'appIcon.default', preview: require('../../assets/app-icons/previews/default.png') },
+  { id: 'Blue', label: 'Blue', preview: require('../../assets/app-icons/previews/blue.png') },
   { id: 'Aurora', label: 'Aurora', preview: require('../../assets/app-icons/previews/aurora.png') },
   { id: 'Berry', label: 'Berry', preview: require('../../assets/app-icons/previews/berry.png') },
   { id: 'Coral', label: 'Coral', preview: require('../../assets/app-icons/previews/coral.png') },
@@ -73,9 +74,10 @@ export const WORD_PREVIEWS: Record<string, { light: ImageSourcePropType; dark: I
   ZxalEmber: { light: require('../../assets/app-icons/previews/zxal-ember.png'), dark: require('../../assets/app-icons/previews/zxal-ember-dark.png') },
   ZxalMoss: { light: require('../../assets/app-icons/previews/zxal-moss.png'), dark: require('../../assets/app-icons/previews/zxal-moss-dark.png') },
 };
-export const wordIconId = (shape: WordShape, color: WordColor) => `${shape}${color}`;
+export const wordIconId = (shape: WordShape, color: WordColor): string | null => (shape === 'Zxal' && color === 'Teal' ? null : `${shape}${color}`);
 export function parseWordIcon(id: string | null): { shape: WordShape; color: WordColor } | null {
-  if (!id || !WORD_PREVIEWS[id]) return null;
+  if (id === null) return { shape: 'Zxal', color: 'Teal' }; // the app's own icon is ZX / AL in Teal (10/12)
+  if (!WORD_PREVIEWS[id]) return null;
   const shape: WordShape = id.startsWith('Zxal') ? 'Zxal' : 'Zyx';
   return { shape, color: id.slice(shape.length) as WordColor };
 }
