@@ -183,8 +183,8 @@ export function ProfileHeroCard({
       </View>
       {/* in the notch, on the page itself: followers and following on a glass pill */}
       {notch && shown && stats.length > 0 && (
-        <View style={[styles.notchPill, ak ? { height: Math.min(52, cut - 8), bottom: 0, width: cutW - 8 } : { height: 52, bottom: cut - 60 }, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-          <GlassFill radius={26} solid={0.4} slab />
+        // 11/12 (Tyson): no glass pill any more — the two numbers sit straight on the page in the notch
+        <View style={[styles.notchPill, ak ? { height: Math.min(52, cut - 8), bottom: 0, width: cutW - 8 } : { height: 52, bottom: cut - 60 }]}>
           {stats.map((s) => (
             <View key={s.label} style={{ flex: 1, alignItems: 'center' }}>
               <Text style={{ color: text, fontSize: 17, fontWeight: '800', letterSpacing: -0.3 }}>{s.value}</Text>

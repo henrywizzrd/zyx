@@ -79,6 +79,9 @@ const LAYOUT_ICON: Record<LibraryLayout, keyof typeof Ionicons.glyphMap> = {
 type Filter = 'all' | 'profile' | 'playlist' | 'album' | 'artist';
 type Item = LibraryEntry & { id: string }; // Reorderable cần trường id: dùng key của mục
 type Sort = 'recents' | 'alpha';
+type ViewMode = 'custom' | 'az' | 'album' | 'artist';
+const VIEW_ORDER: ViewMode[] = ['custom', 'az', 'album', 'artist'];
+const VIEW_ICON: Record<Exclude<ViewMode, 'az'>, keyof typeof Ionicons.glyphMap> = { custom: 'reorder-four-outline', album: 'disc-outline', artist: 'mic-outline' };
 
 // Ảnh của một mục trong thư viện: ảnh thật nếu có; Liked Songs là ô tím có trái tim; nghệ sĩ thì ảnh tròn
 // Pop folder tab colour: picked from the Pop accents by the item's id, so a playlist keeps its colour
@@ -334,6 +337,22 @@ export function LibraryScreen() {
           },
         ]));
   const filtered = filter === 'profile' ? profileTab !== 'home' : (filter !== 'all' && filter !== 'playlist') || sort !== 'recents';
+  // 11/12 (Tyson): the list's view is one round button between "downloaded only" and the layout button. Each tap moves
+  // on: your own order (top to bottom) → A–Z → albums → artists → back. The button keeps its size, only its icon changes
+  const viewMode: ViewMode = filter === 'album' ? 'album' : filter === 'artist' ? 'artist' : sort === 'alpha' ? 'az' : 'custom';
+  const cycleView = () => {
+    const next = VIEW_ORDER[(VIEW_ORDER.indexOf(viewMode) + 1) % VIEW_ORDER.length];
+    setHoldH(listH.current);
+    setFilter(next === 'album' ? 'album' : next === 'artist' ? 'artist' : 'playlist');
+    setSort(next === 'az' ? 'alpha' : 'recents');
+  };
+  const viewLabel = { custom: t('lib.customOrder'), az: t('lib.az'), album: t('lib.albums'), artist: t('lib.artists') }[viewMode];
+  const viewIcon = (color: string) =>
+    viewMode === 'az' ? (
+      <Text style={{ color, fontSize: 13, fontWeight: '800', letterSpacing: -0.3 }}>A–Z</Text>
+    ) : (
+      <Ionicons name={VIEW_ICON[viewMode]} size={22} color={color} />
+    );
   const openAddMenu = () =>
     actions.openActions({ title: t('lib.addTitle'), icon: 'add' }, [
       { label: t('lib.create'), icon: 'add-circle-outline', run: newPlaylist },
@@ -558,6 +577,7 @@ export function LibraryScreen() {
               onPress={() => setOnlyDownloaded(!onlyDl)}
               icon={<Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={23} color={onlyDl && popMode.on ? '#111111' : text} />}
             />
+            <PopButton height={48} square onPress={cycleView} accessibilityLabel={viewLabel} icon={viewIcon(text)} />
             <PopButton height={48} square onPress={cycleLayout} accessibilityLabel="layout" icon={<Ionicons name={LAYOUT_ICON[layout]} size={21} color={text} />} />
               </>
             ) : (
@@ -584,6 +604,10 @@ export function LibraryScreen() {
                 <Tap kind="button" radius={22} onPress={() => setOnlyDownloaded(!onlyDl)} accessibilityLabel={t('lib.onlyDownloaded')} accessibilityState={{ selected: onlyDl }} style={styles.iconBtn}>
                   <GlassFill radius={22} solid={0.4} />
                   <Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={25} color={onlyDl ? theme.colors.accentText : text} />
+                </Tap>
+                <Tap kind="button" radius={22} haptic="select" onPress={cycleView} accessibilityLabel={viewLabel} style={styles.iconBtn}>
+                  <GlassFill radius={22} solid={0.4} />
+                  {viewIcon(text)}
                 </Tap>
                 <Tap kind="button" radius={22} onPress={cycleLayout} accessibilityLabel="layout" style={styles.iconBtn}>
                   <GlassFill radius={22} solid={0.4} />
@@ -764,7 +788,7 @@ export function LibraryScreen() {
           </ReorderableScrollView>
         </Animated.View>
         {overlays}
-        <TabHeader top={pad.top + 4} title={t('tab.library')} right={<HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} />} />
+        <TabHeader top={pad.top + 4} title={t('tab.library')} right={filter === 'profile' ? <HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} /> : undefined} />
       </View>
     );
   }
@@ -830,7 +854,7 @@ export function LibraryScreen() {
       {overlays}
     </ReorderableScrollView>
     </GlassScroll>
-    <TabHeader top={pad.top + HEADER_GAP} title={t('tab.library')} y={scrollY} right={<HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} />} />
+    <TabHeader top={pad.top + HEADER_GAP} title={t('tab.library')} y={scrollY} right={filter === 'profile' ? <HeaderCircle icon="filter" label={t('lib.filter')} onPress={openFilterMenu} active={filtered} /> : undefined} />
     </View>
   );
 }
