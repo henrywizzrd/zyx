@@ -1,5 +1,5 @@
 // The Live tab (redesign 10/12, Tyson's approved direction B "a lobby to pick a room"):
-//  - header: "Live", a key button (enter a room code) and "Open a room" (or "Your room" while you are on air)
+//  - header: "Live", then two round buttons: a key (enter a room code) and a plus (open a room; red while on air)
 //  - friends on air: a row of avatars with a red ring
 //  - everyone: a grid of room cards (the room's cover as a square with a red dot, the room's name on up to two
 //    lines, the song playing, the host and the listener count); two columns upright, more columns sideways
@@ -107,9 +107,9 @@ export function LiveTabScreen() {
       <Tap kind="button" radius={18} onPress={askCode} hitSlop={6} accessibilityLabel={t('live.joinCode')} style={[styles.keyBtn, { backgroundColor: surface }, popEdge]}>
         {busy ? <ActivityIndicator color={textSecondary} /> : <Ionicons name="key-outline" size={17} color={text} />}
       </Tap>
-      <Tap kind="button" radius={18} haptic="light" onPress={goLive} accessibilityLabel={active ? t('live.myRoom') : t('live.open')} style={[styles.openBtn, { backgroundColor: accent }, popEdge]}>
-        <Ionicons name={active ? 'radio' : 'add'} size={17} color={onAccent} />
-        <Text numberOfLines={1} style={{ color: onAccent, fontSize: 13, fontWeight: '600' }}>{active ? t('live.myRoom') : t('live.open')}</Text>
+      {/* icon only (10/12): with its label the button reached the title in the middle of the header */}
+      <Tap kind="button" radius={18} haptic="light" onPress={goLive} hitSlop={6} accessibilityLabel={active ? t('live.myRoom') : t('live.open')} style={[styles.keyBtn, { backgroundColor: active ? LIVE_RED : accent }, popEdge]}>
+        <Ionicons name={active ? 'radio' : 'add'} size={20} color={active ? '#FFFFFF' : onAccent} />
       </Tap>
     </View>
   );
@@ -203,7 +203,6 @@ export function LiveTabScreen() {
 const styles = StyleSheet.create({
   section: { fontSize: 13, fontWeight: '600', marginBottom: 10, paddingHorizontal: PAD },
   keyBtn: { width: 36, height: 36, borderRadius: 18, alignItems: 'center', justifyContent: 'center' },
-  openBtn: { height: 36, paddingLeft: 10, paddingRight: 14, flexShrink: 0, borderRadius: 18, flexDirection: 'row', alignItems: 'center', gap: 5 },
   friendRing: { width: 56, height: 56, borderRadius: 28, borderWidth: 2, borderColor: LIVE_RED, alignItems: 'center', justifyContent: 'center' },
   friendAv: { width: 46, height: 46, borderRadius: 23, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
   liveDot: { position: 'absolute', left: 9, top: 9, width: 9, height: 9, borderRadius: 5, backgroundColor: LIVE_RED, boxShadow: '0px 0px 0px 2px rgba(0,0,0,0.35)' },
