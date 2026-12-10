@@ -603,7 +603,7 @@ function Trending() {
               testID={`trending-${i}`}
               title={s.title}
               top={s.artist}
-              topSub={s.id === track.id ? t('queue.nowPlaying') : undefined}
+              playing={s.id === track.id}
               count={`#${i + 1}`}
               thumb={s.thumb}
               onPress={() => playTrack(s, data.songs, ctx!)}

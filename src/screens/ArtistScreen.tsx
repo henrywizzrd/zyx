@@ -255,7 +255,7 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
               >
                 {shelf.cards.map((c) =>
                   kind === 'albums' ? (
-                    <MediaCard key={`${c.kind}:${c.id}`} title={c.title} top={c.subtitle || t('kind.album')} count={t('kind.album')} thumb={c.thumb} onPress={() => openCard(c)} />
+                    <MediaCard key={`${c.kind}:${c.id}`} title={c.title} thumb={c.thumb} onPress={() => openCard(c)} />
                   ) : kind === 'singles' || kind === 'other' ? (
                     <RecentCard key={`${c.kind}:${c.id}`} title={c.title} subtitle={c.subtitle} pill={t('home.play')} thumb={c.thumb} onPress={() => openCard(c)} />
                   ) : kind === 'videos' ? (
