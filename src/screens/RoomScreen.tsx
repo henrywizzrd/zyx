@@ -23,6 +23,7 @@ import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
+import { useScreenSize } from '../components/ScreenSize';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { DOCK_THICKNESS } from '../components/layout';
 import { useActionSheet } from '../components/ActionSheet';
@@ -137,6 +138,8 @@ export function RoomScreen({ id }: { id: string }) {
   const insets = useContentInsets();
   const safe = useSafeAreaInsets();
   const { width, height } = useWindowDimensions();
+  // the page's own width: sideways it is narrower than the window (notch strip + dock column, App.tsx ContentArea)
+  const pageW = useScreenSize().width;
   const landscape = width > height;
   const { room, members, messages, status } = useRoom(id);
   const myId = currentAccount()?.id ?? 'me';
@@ -198,9 +201,9 @@ export function RoomScreen({ id }: { id: string }) {
     () =>
       onReaction(id, (emoji) => {
         const k = ++floatKey.current;
-        setFloats((f) => [...f.slice(-14), { k, emoji, x: width - 64 - (insets.right ?? 0) + Math.random() * 22 }]);
+        setFloats((f) => [...f.slice(-14), { k, emoji, x: pageW - 64 - (insets.right ?? 0) + Math.random() * 22 }]);
       }),
-    [id, width, insets.right],
+    [id, pageW, insets.right],
   );
 
   const textCount = messages.filter((m) => m.kind === 'text').length;
