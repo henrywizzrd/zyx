@@ -24,9 +24,10 @@ export function MediaCard({ title, top, playing, count, thumb, onPress, onTop, o
   onLongPress?: () => void;
   testID?: string;
 }) {
-  const { theme } = useTheme();
+  const { theme, landscape } = useTheme();
   return (
-    <Tap kind="card" radius={R} onPress={onPress} onLongPress={onLongPress} testID={testID} style={[styles.card, coverEdge(R)]}>
+    // sideways: a smaller card (10/12, 270 pt was more than half of the short side)
+    <Tap kind="card" radius={R} onPress={onPress} onLongPress={onLongPress} testID={testID} style={[styles.card, landscape && { width: 156, height: 200 }, coverEdge(R)]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: R - (coverEdge(R).borderWidth ?? 0), overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
         {thumb ? <SmartImage url={thumb} size={Math.round(H * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : (
           <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>

@@ -4,6 +4,7 @@
 // playlists for that moment (YouTube Music playlist search), each showing its own cover; tap opens the playlist.
 // Results are kept for the day per moment, so Home does not search again on every visit.
 import React, { useEffect, useState } from 'react';
+import { EdgeFade } from './kit/EdgeFade';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { FadeIn } from 'react-native-reanimated';
@@ -76,7 +77,7 @@ const GRADS: [string, string][] = [
 
 export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: string; right?: React.ReactNode }> }) {
   const t = useT();
-  const { theme } = useTheme();
+  const { theme, landscape } = useTheme();
   const { push } = useNav();
   const [slot] = useState(() => slotNow());
   const [cards, setCards] = useState<Card[] | null>(() => {
@@ -109,7 +110,8 @@ export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: 
     <View>
       <Title title={t('home.section.moments')} />
       <Text style={[styles.moment, { color: theme.colors.textSecondary }]}>{t(`moment.${slot.key}` as StringKey)}</Text>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingHorizontal: 16 }} style={{ marginHorizontal: -16 }}>
+      <EdgeFade on={landscape} style={{ marginHorizontal: -16 }}>
+      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 12, paddingHorizontal: 16 }} style={landscape ? undefined : { marginHorizontal: -16 }}>
         {cards === null
           ? (
             <Pulse style={{ flexDirection: 'row', gap: 12 }}>
@@ -120,7 +122,7 @@ export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: 
           )
           : cards.map((c, i) => (
               <Animated.View key={c.id} entering={FadeIn.duration(220)}>
-              <Tap kind="card" radius={20} onPress={() => open(c)} accessibilityLabel={c.title} style={styles.card}>
+              <Tap kind="card" radius={20} onPress={() => open(c)} accessibilityLabel={c.title} style={[styles.card, landscape && styles.land]}>
                 <LinearGradient colors={GRADS[i % GRADS.length]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
                 <SmartImage url={c.thumb!} size={300} style={StyleSheet.absoluteFill} />
                 <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.15)', 'rgba(0,0,0,0.78)']} locations={[0, 0.45, 1]} style={StyleSheet.absoluteFill} />
@@ -131,12 +133,14 @@ export function MomentsSection({ Title }: { Title: React.ComponentType<{ title: 
               </Animated.View>
             ))}
       </ScrollView>
+      </EdgeFade>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   moment: { fontSize: 14, fontWeight: '600', marginTop: -6, marginBottom: 12 },
+  land: { width: 128, height: 146 },
   card: { width: 150, height: 170, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden', padding: 12 },
   name: { color: '#FFFFFF', fontSize: 15, fontWeight: '800', lineHeight: 19 },
   sub: { color: 'rgba(255,255,255,0.8)', fontSize: 11.5, marginTop: 3 },

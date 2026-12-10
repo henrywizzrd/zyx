@@ -4,6 +4,8 @@
 // into that exact place. A tap on a filled card shows it large with Play / Move / Remove. Edit: tap an item, then tap
 // where it goes (two items swap). Private, kept on the device (data/collection.ts).
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useTheme } from '../theme/ThemeProvider';
+import { landDockStrip } from '../components/layout';
 import { useScreenSize } from '../components/ScreenSize';
 import { ActivityIndicator, Alert, FlatList, Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -47,6 +49,10 @@ function Thumb({ uri, title, size, radius }: { uri?: string; title: string; size
 export function MyCollectionScreen() {
   const t = useT();
   const insets = useSafeAreaInsets();
+  const { theme: lookTheme, landscape } = useTheme();
+  const pageSize = useScreenSize();
+  const bleedL = landscape ? insets.left : 0;
+  const bleedR = landscape ? insets.right + landDockStrip(lookTheme.dock.mode) + lookTheme.dock.style.margin * 2 : 0;
   const { pop: popPage, push } = useNav();
   const goBack = useAnimatedBack() ?? popPage;
   const { playTrack } = usePlayerPick('playTrack');
@@ -186,13 +192,15 @@ export function MyCollectionScreen() {
   };
 
   return (
-    <View style={{ flex: 1, backgroundColor: '#07060B' }}>
-      <Globe ref={globe} image={image} picked={editing ? picked : target} onTap={onTap} onHold={onHold} />
+    // Sideways the page sits between the notch strip and the dock column; the dark room and the globe reach past both
+    // edges so the whole screen is the collection (10/12), while the header stays inside the page
+    <View style={{ position: 'absolute', top: 0, bottom: 0, left: -bleedL, right: -bleedR, backgroundColor: '#07060B' }}>
+      <Globe ref={globe} image={image} picked={editing ? picked : target} onTap={onTap} onHold={onHold} size={{ width: pageSize.width + bleedL + bleedR, height: pageSize.height }} />
       {/* a fade at the top so the header and the hint (10/12: moved up here, the dock covered it at the bottom) stay
           readable over the cards */}
       <View pointerEvents="none" style={[styles.fadeTop, { height: insets.top + 150 }]} />
 
-      <View pointerEvents="box-none" style={[styles.header, { paddingTop: insets.top + 8 }]}>
+      <View pointerEvents="box-none" style={[styles.header, { paddingTop: insets.top + 8, marginLeft: bleedL, marginRight: bleedR }]}>
         <Tap kind="button" radius={20} onPress={goBack} accessibilityLabel={t('common.close')} style={styles.round}>
           <Ionicons name="chevron-back" size={22} color={INK} />
         </Tap>

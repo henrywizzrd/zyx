@@ -741,6 +741,7 @@ export function LibraryScreen() {
               rounds={[]}
               onAvatar={() => setMeOpen(true)}
               frame={avatarFrame}
+              compact
             />
             <View style={{ marginTop: 14 }}>
               <SegmentSwitch options={[t('lib.profile'), t('lib.playlists')]} index={filter === 'profile' ? 0 : 1} onChange={showSection} />

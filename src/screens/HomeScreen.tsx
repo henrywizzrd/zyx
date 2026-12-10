@@ -1,4 +1,5 @@
 import { useRenderProbe } from '../components/JankMonitor';
+import { EdgeFade } from '../components/kit/EdgeFade';
 import { regionLabel } from '../data/country';
 import { GlassScroll } from '../components/glass/scrollContext';
 import { SplitPane } from '../components/SplitPane';
@@ -122,6 +123,18 @@ function SectionTitle({ title, right }: { title: string; right?: React.ReactNode
 }
 
 function HRow({ children, scrollRef }: { children: React.ReactNode; scrollRef?: React.RefObject<ScrollViewRef | null> }) {
+  const { landscape } = useTheme();
+  const bleed = { marginHorizontal: -PAD, marginTop: -ROW_BLEED_TOP, marginBottom: -ROW_BLEED_BOTTOM };
+  // Sideways the row ends inside the screen (the right column): it fades out at both edges instead of a hard cut
+  // (10/12). The fade wraps the row, so the row itself takes no margins there
+  if (landscape)
+    return (
+      <EdgeFade on style={bleed}>
+        <ScrollView ref={scrollRef} horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 14, paddingHorizontal: PAD, paddingTop: ROW_BLEED_TOP, paddingBottom: ROW_BLEED_BOTTOM }}>
+          {children}
+        </ScrollView>
+      </EdgeFade>
+    );
   return (
     // A sideways ScrollView clips what it draws to its own box, so a card's soft shadow was cut off in a straight line
     // just under the cards (Tyson 07/12: "a border at the bottom left"). The row now has room above and below for the
@@ -249,8 +262,8 @@ function MyPlaylists({ row, side }: { row?: boolean; side?: boolean }) {
     const id = createPlaylist(name);
     push({ type: 'collection', source: 'local', kind: 'playlist', id, title: name });
   };
-  const tile = (key: string, title: string, sub: string | undefined, onPress: () => void, cover: React.ReactNode) => (
-    <Tap key={key} kind="card" radius={CHIP_R} shadow="fill" onPress={onPress} accessibilityLabel={title} style={[styles.chip, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
+  const tile = (key: string, title: string, sub: string | undefined, onPress: () => void, cover: React.ReactNode, wide?: boolean) => (
+    <Tap key={key} kind="card" radius={CHIP_R} shadow="fill" onPress={onPress} accessibilityLabel={title} style={[styles.chip, wide && styles.chipWide, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
       {(p) => (
         <>
           <GlassFill radius={CHIP_R} solid={0.5} slab press={p} />
@@ -276,33 +289,13 @@ function MyPlaylists({ row, side }: { row?: boolean; side?: boolean }) {
   const many = row && all.length > 5;
   const shown = row ? all.slice(0, 5) : all.slice(0, 8);
   const plainBg = popMode.on ? '#FFFFFF' : theme.colors.surface;
-  // Sideways (Home C, 10/12): the left column lists every playlist as a plain row, then "Create playlist"
+  // Sideways (Home C, 10/12): the left column lists every playlist as a glass card the column's width (the same card
+  // as upright, one per row), then "Create playlist"
   if (side) {
-    const sideRow = (key: string, title: string, sub: string | undefined, onPress: () => void, c: React.ReactNode) => (
-      <Tap key={key} kind="row" radius={10} onPress={onPress} accessibilityLabel={title} style={styles.sideRow}>
-        {c}
-        <View style={{ flex: 1, minWidth: 0 }}>
-          <Text numberOfLines={1} style={{ color: theme.colors.text, fontSize: 14, fontWeight: '500' }}>{title}</Text>
-          {!!sub && <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 12, marginTop: 1 }}>{sub}</Text>}
-        </View>
-      </Tap>
-    );
-    const small = (e: PlEntry) =>
-      e.thumb ? (
-        <SmartImage url={e.thumb} size={110} style={[styles.sideCover, popThumb(7)]} />
-      ) : (
-        <View style={[styles.sideCover, { backgroundColor: e.iconBg ?? theme.colors.skeleton, alignItems: 'center', justifyContent: 'center' }, popThumb(7)]}>
-          <Ionicons name={e.icon} size={18} color={e.iconBg ? '#FFFFFF' : theme.colors.textSecondary} />
-        </View>
-      );
     return (
-      <View>
-        {all.map((e) => sideRow(e.key, e.title, e.sub, e.open, small(e)))}
-        {sideRow('new', t('home.createPlaylist'), undefined, create, (
-          <View style={[styles.sideCover, { backgroundColor: theme.colors.accent, alignItems: 'center', justifyContent: 'center' }, popThumb(7)]}>
-            <Ionicons name="add" size={20} color={theme.colors.onAccent} />
-          </View>
-        ))}
+      <View style={{ gap: 8 }}>
+        {all.map((e) => tile(e.key, e.title, e.sub, e.open, cover(e), true))}
+        {tile('new', t('home.createPlaylist'), undefined, create, iconCover('add', theme.colors.accent, theme.colors.onAccent), true)}
       </View>
     );
   }
@@ -1119,12 +1112,7 @@ export function HomeScreen() {
           <>
             {header('left')}
             {offline && <Downloaded />}
-            {mineShown && (
-              <>
-                <Text style={{ color: theme.colors.textSecondary, fontSize: 13, fontWeight: '600', marginBottom: 6, marginLeft: 2 }}>{t('home.section.myPlaylists')}</Text>
-                <MyPlaylists side />
-              </>
-            )}
+            {mineShown && <MyPlaylists side />}
           </>
         }
         right={
@@ -1232,8 +1220,7 @@ const styles = StyleSheet.create({
   // Ô playlist = tấm kính nhỏ (giống dock): ảnh bìa nằm lọt bên trong, cách mép kính 6px
   chipRow: { width: 160, marginVertical: 2 },
   chip: { width: '48.8%', height: 62, borderRadius: CHIP_R, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', padding: 6 },
-  sideRow: { flexDirection: 'row', alignItems: 'center', gap: 10, height: 50 },
-  sideCover: { width: 38, height: 38, borderRadius: 7, borderCurve: 'continuous', overflow: 'hidden' },
+  chipWide: { width: '100%', height: 58 },
   chipCover: { width: 50, height: 50, borderRadius: CHIP_R - 6, borderCurve: 'continuous', overflow: 'hidden' },
   chipTitle: { flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '700' },
   pill: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 14 },

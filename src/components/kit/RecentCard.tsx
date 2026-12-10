@@ -11,6 +11,8 @@ import { coverEdge } from './pill';
 const W = 132;
 const H = 150;
 const R = 22;
+const LAND_W = 108;
+const LAND_H = 122;
 
 export function RecentCard({ title, subtitle, pill, thumb, icon, iconBg, onPress, onLongPress }: {
   title: string;
@@ -22,11 +24,14 @@ export function RecentCard({ title, subtitle, pill, thumb, icon, iconBg, onPress
   onPress: () => void;
   onLongPress?: () => void;
 }) {
-  const { theme } = useTheme();
+  const { theme, landscape } = useTheme();
   const edge = coverEdge(R);
+  // sideways the screen is short: a smaller card (10/12, the upright size took a third of the height)
+  const w = landscape ? LAND_W : W;
+  const h = landscape ? LAND_H : H;
   return (
-    <Tap kind="card" radius={R} onPress={onPress} onLongPress={onLongPress} style={{ width: W }}>
-      <View style={[styles.art, edge]}>
+    <Tap kind="card" radius={R} onPress={onPress} onLongPress={onLongPress} style={{ width: w }}>
+      <View style={[styles.art, { width: w, height: h }, edge]}>
         <View style={[StyleSheet.absoluteFill, { borderRadius: R - (edge.borderWidth ?? 0), overflow: 'hidden', backgroundColor: iconBg ?? theme.colors.surface, alignItems: 'center', justifyContent: 'center' }]}>
           {thumb ? <SmartImage url={thumb} size={Math.round(H * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : <Ionicons name={icon ?? 'musical-notes'} size={40} color={iconBg ? '#FFFFFF' : theme.colors.textSecondary} />}
         </View>

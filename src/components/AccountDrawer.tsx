@@ -61,7 +61,9 @@ export function AccountDrawer() {
   const insets = useSafeAreaInsets();
   const { width, height } = useWindowDimensions();
   const inCollection = useCollection().filter(Boolean).length;
-  const W = Math.min(320, Math.round(width * 0.82)); // room for two tiles side by side
+  // sideways (10/12): a wider panel split in two columns; upright: room for two tiles side by side
+  const land = width > height;
+  const W = land ? Math.min(620, Math.round(width * 0.64)) : Math.min(320, Math.round(width * 0.82));
   const streak = useStreak();
   const frame = useFrame();
   const dark = theme.colors.glassTint === 'dark';
@@ -140,7 +142,9 @@ export function AccountDrawer() {
   const GAP = 10;
   // room for the tiles: the height minus the avatar block and the bottom controls
   const small = height < 760;
-  const rowH = Math.max(64, Math.min(96, Math.floor((height - insets.top - insets.bottom - (small ? 150 : 180) - 190 - GAP * 3) / 4)));
+  const rowH = land
+    ? Math.max(56, Math.min(88, Math.floor((height - insets.top - insets.bottom - 30 - GAP * 3) / 4)))
+    : Math.max(64, Math.min(96, Math.floor((height - insets.top - insets.bottom - (small ? 150 : 180) - 190 - GAP * 3) / 4)));
   let order = 0;
   // one tile; `h` = its height, `big` = the tall one (larger icon and title), `small` = icon over a short label
   const tile = (r: Tile, h: number, kind: 'big' | 'std' | 'small' = 'std') => (
@@ -166,25 +170,7 @@ export function AccountDrawer() {
   );
 
   if (!open) return null;
-  return (
-    <Modal visible transparent animationType="none" statusBarTranslucent onRequestClose={() => close()} supportedOrientations={['portrait', 'landscape-left', 'landscape-right']}>
-      <GestureHandlerRootView style={{ flex: 1 }}>
-        {/* the page behind: blurred and dimmed; tap to close (the blur's strength never animates, only its opacity) */}
-        <Animated.View style={[StyleSheet.absoluteFill, shadeStyle]}>
-          <BlurView intensity={18} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
-          <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(0,0,0,0.28)' : 'rgba(0,0,0,0.12)' }]} />
-          <Pressable style={StyleSheet.absoluteFill} onPress={() => close()} accessibilityLabel={t('common.cancel')} />
-        </Animated.View>
-
-        <GestureDetector gesture={drag}>
-          <Animated.View style={[styles.panel, { width: W, borderColor: dark ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.1)' }, panelStyle]}>
-            <BlurView intensity={70} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
-            <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
-            {/* a small handle on the left edge: the panel closes with a swipe to the right (no ✕, 08/12) */}
-            <View style={[styles.handle, { backgroundColor: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.2)' }]} />
-            {/* 10/12: fixed, no scrolling. The avatar block, the four rows of tiles and the bottom controls share the
-                height; the tiles take what is left, between 64 and 96 points each. */}
-            <View style={{ flex: 1, paddingTop: insets.top + (small ? 16 : 28), paddingHorizontal: 16, justifyContent: 'space-between' }}>
+  const meEl = (
               <Tap kind="card" radius={22} onPress={go(() => requestTab('library'))} accessibilityLabel={profile.name} style={styles.me}>
                 <RingAvatar size={small ? 68 : 84} ring={streak.border} frame={frame} animated uri={profile.avatar} color={profile.avatarColor} initial={profile.name.slice(0, 1).toUpperCase()} />
                 <Text numberOfLines={1} style={{ color: text, fontSize: 21, fontWeight: '800', marginTop: small ? 14 : 22, maxWidth: W - 48 }}>
@@ -196,6 +182,9 @@ export function AccountDrawer() {
                   <Ionicons name="chevron-forward" size={13} color={theme.colors.accentText} />
                 </View>
               </Tap>
+  );
+  const tilesEl = (
+    <>
               {/* 10/12, Tyson's order: Notifications | My QR, Import | Streak, the wide My Collection tile, History | Settings */}
               <View style={{ gap: GAP }}>
                 <View style={{ flexDirection: 'row', gap: GAP }}>
@@ -212,10 +201,9 @@ export function AccountDrawer() {
                   {tile(T.settings, rowH)}
                 </View>
               </View>
-              <View />
-            </View>
-            {/* 09/12 (Tyson): country on the left, app language on the right, in the gap above the two pills. Both show
-                their short code; Alex suggests music for the country (data/alexBrain.ts). */}
+    </>
+  );
+  const chipsEl = (
             <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8 }}>
               <Tap kind="button" radius={20} onPress={() => setCountryOpen(true)} accessibilityLabel={`${t('country.title')}: ${country || t('country.auto')}`} style={[styles.chip, { backgroundColor: tileBg, borderColor: tileLine }]}>
                 <Ionicons name="earth-outline" size={16} color={soft} />
@@ -228,7 +216,9 @@ export function AccountDrawer() {
                 <Text style={{ color: text, fontSize: 13, fontWeight: '700', marginLeft: 'auto' }}>{theme.language === 'vi' ? 'VN' : 'EN'}</Text>
               </Tap>
             </View>
-            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: GAP, paddingBottom: insets.bottom + 14 }}>
+  );
+  const pillsEl = (
+            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: GAP, paddingBottom: land ? 0 : insets.bottom + 14 }}>
               <Tap kind="button" radius={26} onPress={go(() => push({ type: 'homeEdit' }))} accessibilityLabel={t('home.edit.title')} style={[styles.pill, { backgroundColor: tileBg, borderColor: tileLine }]}>
                 <Ionicons name="options-outline" size={18} color={text} />
                 <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('home.edit.title')}</Text>
@@ -238,6 +228,52 @@ export function AccountDrawer() {
                 <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('drawer.support')}</Text>
               </Tap>
             </View>
+  );
+
+  return (
+    <Modal visible transparent animationType="none" statusBarTranslucent onRequestClose={() => close()} supportedOrientations={['portrait', 'landscape-left', 'landscape-right']}>
+      <GestureHandlerRootView style={{ flex: 1 }}>
+        {/* the page behind: blurred and dimmed; tap to close (the blur's strength never animates, only its opacity) */}
+        <Animated.View style={[StyleSheet.absoluteFill, shadeStyle]}>
+          <BlurView intensity={18} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(0,0,0,0.28)' : 'rgba(0,0,0,0.12)' }]} />
+          <Pressable style={StyleSheet.absoluteFill} onPress={() => close()} accessibilityLabel={t('common.cancel')} />
+        </Animated.View>
+
+        <GestureDetector gesture={drag}>
+          <Animated.View style={[styles.panel, { width: W, borderColor: dark ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.1)' }, panelStyle]}>
+            <BlurView intensity={70} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
+            <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
+            {/* a small handle on the left edge: the panel closes with a swipe to the right (no ✕, 08/12) */}
+            <View style={[styles.handle, { backgroundColor: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.2)' }]} />
+            {land ? (
+              // Sideways (10/12): the panel is wider and splits in two, so nothing has to squeeze into the short height:
+              // left = me, country / language, Edit Home / Support; right = the tiles
+              <View style={{ flex: 1, flexDirection: 'row', paddingTop: insets.top + 14, paddingBottom: insets.bottom + 12, paddingLeft: 20, paddingRight: 16 + insets.right, gap: 16 }}>
+                <View style={{ flex: 0.42, justifyContent: 'space-between' }}>
+                  {meEl}
+                  <View style={{ marginHorizontal: -16 }}>
+                    {chipsEl}
+                    {pillsEl}
+                  </View>
+                </View>
+                <View style={{ flex: 0.58, justifyContent: 'center' }}>{tilesEl}</View>
+              </View>
+            ) : (
+              <>
+            {/* 10/12: fixed, no scrolling. The avatar block, the four rows of tiles and the bottom controls share the
+                height; the tiles take what is left, between 64 and 96 points each. */}
+            <View style={{ flex: 1, paddingTop: insets.top + (small ? 16 : 28), paddingHorizontal: 16, justifyContent: 'space-between' }}>
+              {meEl}
+              {tilesEl}
+              <View />
+            </View>
+            {/* 09/12 (Tyson): country on the left, app language on the right, in the gap above the two pills. Both show
+                their short code; Alex suggests music for the country (data/alexBrain.ts). */}
+            {chipsEl}
+            {pillsEl}
+              </>
+            )}
           </Animated.View>
         </GestureDetector>
         <CountryPicker visible={countryOpen} onClose={() => setCountryOpen(false)} />

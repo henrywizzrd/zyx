@@ -30,8 +30,11 @@ export type ProfileStat = { value: string; label: string };
 export type ProfileRound = { icon: Icon; label: string; onPress: () => void };
 
 export function ProfileHeroCard({
-  cover, wall, avatar, avatarColor, name, tag, status, online, sub, stats, main, rounds, onAvatar, onCover, frame,
+  cover, wall, avatar, avatarColor, name, tag, status, online, sub, stats, main, rounds, onAvatar, onCover, frame, compact,
 }: {
+  // compact (Library sideways, 10/12): no tall cover strip on top and no notch; followers / following become one line
+  // under the name, and the card frame's ornaments are left out (the avatar frame stays). The card fits a short screen
+  compact?: boolean;
   sub?: string; // one small line under the name ("31.3 hours this month")
   frame?: FrameId | null; // avatar frame worn (own profile only for now); a premium set also frames the whole card
   cover?: string;
@@ -55,11 +58,11 @@ export function ProfileHeroCard({
   // a premium avatar frame spills further below the avatar, so the name sits lower; a card frame has ornaments on the
   // bottom corners, so the buttons move in and up a little
   const premium = isPremiumFrame(frame);
-  const cardFrame = hasCardFrame(frame);
+  const cardFrame = !compact && hasCardFrame(frame);
   // a card frame with a spray of flowers on the top-right corner would sit on the change-cover button: it moves to the top-left
   const coverLeft = !!frame && !!LAYERED_CARDS[frame];
   const [box, setBox] = useState({ w: 0, h: 0 });
-  const notch = !pop;
+  const notch = !pop && !compact;
   // a card frame lays ornaments along the bottom edge (a garland, a spray): the notch is taller and the pill sits above them
   // …unless the frame's own art steps round the notch (Christmas): then the notch is cut to the frame's measure, scaled to
   // this card's width like the frame itself, so rail and notch meet on any phone
@@ -105,7 +108,7 @@ export function ProfileHeroCard({
           </MaskView>
         );
       })()}
-      <View style={{ height: 110 }}>
+      <View style={{ height: compact ? 26 : 110 }}>
         {onCover && (
           <Tap kind="button" radius={18} onPress={onCover} hitSlop={8} accessibilityLabel="Cover" style={[styles.coverBtn, onImagePill(), coverLeft && { right: undefined, left: 12 }]}>
             <Ionicons name="camera-outline" size={17} color={onImageText()} />
@@ -131,7 +134,12 @@ export function ProfileHeroCard({
           </View>
         )}
         {!!sub && <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, opacity: 0.75, marginTop: 4 }}>{sub}</Text>}
-        {!notch && (
+        {compact && !pop && stats.length > 0 && (
+          <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 13, opacity: 0.85, marginTop: 6 }}>
+            {stats.map((x) => `${x.value} ${x.label}`).join('  ·  ')}
+          </Text>
+        )}
+        {!notch && (pop || !compact) && (
           <View style={[styles.stats, { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink }]}>
             {stats.map((s) => (
               <View key={s.label} style={{ flex: 1, alignItems: 'center', gap: 2 }}>

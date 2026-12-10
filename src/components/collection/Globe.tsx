@@ -87,12 +87,15 @@ export type GlobeHandle = {
   pop: (place: number) => void;
 };
 
-type Props = { image: SkImage | null; picked: number | null; onTap: (place: number) => void; onHold?: (place: number) => void };
+// size: the canvas's own size when it is not the page's (My Collection sideways reaches under the notch strip and the
+// dock column, 10/12)
+type Props = { image: SkImage | null; picked: number | null; onTap: (place: number) => void; onHold?: (place: number) => void; size?: { width: number; height: number } };
 
-export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, picked, onTap, onHold }, ref) {
+export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, picked, onTap, onHold, size }, ref) {
   // the page's own size (10/12): sideways the page is narrower than the window (notch strip + dock column), and the
   // globe's centre and taps are measured in the page
-  const { width: W, height: H } = useScreenSize();
+  const page = useScreenSize();
+  const { width: W, height: H } = size ?? page;
   const R = Math.max(W, H) * 0.64;
   const camX = useSharedValue(SURF_W / 2);
   const camY = useSharedValue(SURF_H / 2);
