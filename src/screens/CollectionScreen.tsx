@@ -404,7 +404,8 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       </View>
     </>
   );
-  const actionsBlock = lux ? luxActions : (
+  // 10/12: sideways uses the same style-1 buttons (Play + Shuffle, A–Z / Downloaded chips) as upright, outside Pop
+  const actionsBlock = lux || (landscape && !popMode.on) ? luxActions : (
     <>
       {/* Phát (trái) | A–Z, Tải, Trộn bài (phải). Lưu / Đổi tên nằm trong menu "…" */}
       <View style={[styles.actions, landscape && { gap: 12 }]}>
@@ -624,9 +625,10 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   // ================= Màn hình ngang =================
   // Trái: ảnh bìa vuông + tên + nút Phát / Trộn / Lưu (cuộn riêng nếu dài). Phải: danh sách bài cuộn riêng
   if (landscape) {
-    const leftW = Math.round(width * 0.42);
+    // a fixed left column (approved sideways mock, 10/12): the rest of the width is the song list
+    const leftW = Math.round(Math.min(300, Math.max(250, width * 0.36)));
     // Ảnh vừa đủ để tên + các nút Phát / Trộn / Lưu bên dưới vẫn nằm trong màn hình
-    const art = Math.max(110, Math.min(leftW - 64, 220, height - pad.top - pad.bottom - 260));
+    const art = Math.max(110, Math.min(leftW - 96, 170, height - pad.top - pad.bottom - 250));
     return (
       <View style={[StyleSheet.absoluteFill, { flexDirection: 'row' }]}>
         <ScrollView style={{ width: leftW, flexGrow: 0 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}>

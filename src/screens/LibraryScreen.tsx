@@ -110,6 +110,9 @@ function CoverBox({ item, size, radius }: { item: LibraryEntry; size: number; ra
   );
 }
 
+// Sideways: width of the fixed profile column on the left (10/12)
+const LAND_LEFT = (w: number) => Math.round(Math.min(290, Math.max(240, w * 0.33)));
+
 export function LibraryScreen() {
   const SMALL_R = squareRadius(34); // computed while rendering so Theme Studio → Button shape applies
   const PLUS_R = squareRadius(30);
@@ -188,7 +191,8 @@ export function LibraryScreen() {
   const [query, setQuery] = useState('');
 
   const layout = theme.library.layout;
-  const innerW = (landscape ? width * 0.6 : width) - H_PAD * 2; // ngang: danh sách nằm ở cột phải 
+  // sideways: the grid lives in the right column, beside the fixed profile column (10/12)
+  const innerW = (landscape ? width - LAND_LEFT(width) : width) - H_PAD * 2;
   const { text, textSecondary, accent, accentText, surface } = theme.colors;
 
   // Màu chữ trên ảnh bìa: tự đổi theo độ sáng của ảnh (ảnh tối → chữ trắng, ảnh sáng → chữ đậm).
@@ -710,65 +714,37 @@ export function LibraryScreen() {
   // Trái: thẻ hồ sơ (ảnh bìa làm nền, phủ kính mờ) với avatar, tên, #tag, người theo dõi; bên dưới là các mục
   // (Hồ sơ, Playlist, Album, Nghệ sĩ) xếp dọc. Phải: nội dung của mục đang chọn. Mỗi bên cuộn riêng
   if (landscape) {
-    const leftW = Math.round(width * 0.4);
-    const menu: { id: Exclude<Filter, 'all'>; label: string; icon: React.ComponentProps<typeof Ionicons>['name'] }[] = [
-      { id: 'profile', label: t('lib.profile'), icon: 'person-circle-outline' },
-      { id: 'playlist', label: t('lib.playlists'), icon: 'list-outline' },
-    ];
-    const lightText = '#FFFFFF'; // thẻ luôn có lớp tối phủ lên nên chữ trắng
+    // 10/12 (approved sideways mock): left = the same profile card as upright + the Profile / Playlists switch, in a
+    // fixed column with a hairline; right = search row + the grid, each side scrolling on its own
     return (
       <View style={{ flex: 1, flexDirection: 'row' }}>
-        <ScrollView style={{ width: leftW, flexGrow: 0 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 12, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: H_PAD }}>
-          {/* vừa xoay sang ngang: cột trái trượt vào từ trái, cột phải từ phải (rotateEnter.ts) */}
+        <ScrollView
+          style={{ width: LAND_LEFT(width), flexGrow: 0, borderRightWidth: StyleSheet.hairlineWidth, borderRightColor: theme.colors.border }}
+          showsVerticalScrollIndicator={false}
+          contentContainerStyle={{ paddingTop: pad.top + 4 + CLUSTER_H + 8, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: H_PAD }}
+        >
           <Animated.View entering={enter(0, 'left')}>
-          <View style={[styles.landCard, pop && solidShadow(1), { backgroundColor: profile.wallColor }, pop && { borderWidth: popMode.line, borderColor: theme.colors.border }]}>
-            {profile.cover ? (
-              <>
-                {/* Ảnh bìa: rõ ở nửa trên, mờ dần xuống dưới (bản mờ chồng lên, lộ dần theo dải chuyển từ trong suốt → đặc) */}
-                <Image source={{ uri: profile.cover }} resizeMode="cover" style={StyleSheet.absoluteFill} />
-                <MaskedView
-                  style={StyleSheet.absoluteFill}
-                  maskElement={<LinearGradient colors={['transparent', '#000']} locations={[0.3, 0.75]} style={{ flex: 1 }} />}
-                >
-                  <Image source={{ uri: profile.cover }} resizeMode="cover" blurRadius={22} style={StyleSheet.absoluteFill} />
-                </MaskedView>
-              </>
-            ) : null}
-            <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.5)']} locations={[0.35, 1]} style={StyleSheet.absoluteFill} />
-            <Tap kind="button" radius={SMALL_R} onPress={() => editImage('cover')} hitSlop={8} style={[styles.coverBtn, { borderRadius: SMALL_R, top: 10, right: 10 }]}>
-              <Ionicons name="camera-outline" size={18} color="#FFFFFF" />
-            </Tap>
-            <Tap kind="button" radius={14} onPress={() => editImage('avatar')} style={[styles.avatar, { width: 84, height: 84, backgroundColor: profile.avatarColor }]}>
-              {profile.avatar ? (
-                <Image source={{ uri: profile.avatar }} resizeMode="cover" style={StyleSheet.absoluteFill} />
-              ) : (
-                <Ionicons name="person" size={40} color="rgba(255,255,255,0.85)" />
-              )}
-            </Tap>
-            <Text numberOfLines={1} style={{ color: lightText, fontSize: 24, fontWeight: '800', marginTop: 12 }}>
-              {profile.name}
-              <Text style={{ color: 'rgba(255,255,255,0.75)', fontWeight: '600' }}> #{profile.tag}</Text>
-            </Text>
-            <View style={styles.followersRow}>
-              <FollowerStack size={28} ring="rgba(0,0,0,0.3)" />
-              <View style={{ flex: 1 }} />
-              <Tap kind="button" radius={SMALL_R} onPress={() => setEditOpen(true)} hitSlop={8} style={[styles.penBtn, { borderRadius: SMALL_R }]}>
-                <Ionicons name="pencil-outline" size={18} color="#FFFFFF" />
-              </Tap>
+            <ProfileHeroCard
+              cover={profile.cover}
+              wall={profile.wallColor}
+              avatar={profile.avatar}
+              avatarColor={profile.avatarColor}
+              name={profile.name}
+              tag={profile.tag}
+              status={myListening ? t('profile.listeningNow', { title: myListening.title, artist: myListening.artist }) : undefined}
+              online={!!myListening}
+              stats={[
+                { value: myFollowers == null ? '–' : String(myFollowers), label: t('community.followers') },
+                { value: myFollowing == null ? '–' : String(myFollowing), label: t('community.followingCount') },
+              ]}
+              sub={t('profile.hoursMonthLine', { n: String(hoursMonth) })}
+              rounds={[]}
+              onAvatar={() => setMeOpen(true)}
+              frame={avatarFrame}
+            />
+            <View style={{ marginTop: 14 }}>
+              <SegmentSwitch options={[t('lib.profile'), t('lib.playlists')]} index={filter === 'profile' ? 0 : 1} onChange={showSection} />
             </View>
-          </View>
-          <View style={{ marginTop: 14, gap: 4 }}>
-            {menu.map((m) => {
-              const on = m.id === 'profile' ? filter === 'profile' : filter !== 'profile';
-              return (
-                <PopCard key={m.id} radius={14} onPress={() => showSection(m.id === 'profile' ? 0 : 1)} fill={on ? (pop ? POP_ACCENTS.yellow : theme.colors.accent) : undefined} style={{ marginBottom: 6 }} innerStyle={styles.menuRow} accessibilityLabel={m.label}>
-                  <Ionicons name={m.icon} size={22} color={on && pop ? '#111111' : text} />
-                  <Text style={{ flex: 1, color: on && pop ? '#111111' : text, fontSize: 16, fontWeight: '700' }}>{m.label}</Text>
-                  <Ionicons name="chevron-forward" size={18} color={on && pop ? '#111111' : textSecondary} />
-                </PopCard>
-              );
-            })}
-          </View>
           </Animated.View>
         </ScrollView>
         <Animated.View entering={enter(1, 'right')} style={{ flex: 1 }}>
