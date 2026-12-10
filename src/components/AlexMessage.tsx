@@ -16,7 +16,7 @@ import { useT, type StringKey } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
 import { Alex } from './Alex';
 import { Tap } from './Tap';
-import { GlassFill } from './Glass';
+import { FrostFill } from './kit/FrostFill';
 import { useNav } from '../nav/Nav';
 import { getStreak, markUnlockSeen, spendFreeze, wearBorder, dayKey, BORDERS, type BorderId } from '../data/streak';
 import { kvGet, kvSet } from '../data/db';
@@ -149,7 +149,7 @@ function AlexPopup({ m }: { m: Msg }) {
       <View pointerEvents="box-none" style={styles.center}>
         <Animated.View style={[styles.card, card]} accessibilityViewIsModal>
           {/* over a Modal, not on the app background: no refraction */}
-          <GlassFill radius={32} solid={0.85} slab dark lens={false} />
+          <FrostFill radius={32} wash={0.75} dark />
           <View style={styles.alex}>
             <Alex size={104} mood={mood} />
           </View>
@@ -163,7 +163,7 @@ function AlexPopup({ m }: { m: Msg }) {
                 radius={24}
                 haptic="light"
                 onPress={b.onPress}
-                style={[styles.btn, b.primary ? { backgroundColor: theme.colors.accent } : { backgroundColor: 'rgba(255,255,255,0.14)' }]}
+                style={[styles.btn, b.primary ? { backgroundColor: theme.colors.accent } : { backgroundColor: 'rgba(255,255,255,0.2)' }]}
               >
                 <Text style={{ color: b.primary ? theme.colors.onAccent : text, fontSize: 15, fontWeight: '700' }}>{b.label}</Text>
               </Tap>

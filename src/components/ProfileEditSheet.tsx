@@ -3,7 +3,8 @@ import { Animated, Easing, KeyboardAvoidingView, Modal, Platform, Pressable, Sty
 import { BlurView } from 'expo-blur';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
-import { GlassFill } from './Glass';
+import { FrostFill } from './kit/FrostFill';
+import { popupFill } from './kit/popupFill';
 import { useT } from '../i18n';
 import { Tap } from './Tap';
 
@@ -87,12 +88,12 @@ export function ProfileEditSheet({
             { marginBottom: Math.max(insets.bottom, 12) + 4, transform: [{ translateY }] },
           ]}
         >
-          <GlassFill radius={24} solid={0.85} slab lens={false} />
+          <FrostFill radius={24} wash={0.75} />
           <Text style={[styles.title, { color: text }]}>{t('profile.edit')}</Text>
 
           <View style={styles.row}>
             {/* Tên */}
-            <View style={[styles.box, { flex: 1.25, borderColor: border, backgroundColor: skeleton }]}>
+            <View style={[styles.box, { flex: 1.25, borderColor: border, backgroundColor: popupFill(glassTint !== 'dark') }]}>
               <TextInput
                 value={nameV}
                 onChangeText={(v) => setNameV(v.slice(0, NAME_MAX))}
@@ -105,7 +106,7 @@ export function ProfileEditSheet({
             </View>
 
             {/* Hashtag: dấu # xám cố định sát trái, người dùng gõ phần còn lại */}
-            <View style={[styles.box, { flex: 1, borderColor: border, backgroundColor: skeleton, flexDirection: 'row', alignItems: 'center' }]}>
+            <View style={[styles.box, { flex: 1, borderColor: border, backgroundColor: popupFill(glassTint !== 'dark'), flexDirection: 'row', alignItems: 'center' }]}>
               <Text style={[styles.hash, { color: textSecondary }]}>#</Text>
               <TextInput
                 value={tagV}

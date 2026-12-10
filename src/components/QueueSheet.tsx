@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Modal, Platform, Pressable, StyleSheet, Switch, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { GlassFill } from './Glass';
+import { FrostFill } from './kit/FrostFill';
+import { popupFill } from './kit/popupFill';
 import { BlurView } from 'expo-blur';
 import { LinearGradient } from 'expo-linear-gradient';
 import RNMaskedView from '@react-native-masked-view/masked-view';
@@ -221,7 +222,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
   );
 
   const current = queue[index] as QueueItem | undefined;
-  const tileSkin = POP ? { backgroundColor: theme.colors.surface, borderWidth: 2.5, borderColor: theme.colors.border } : { backgroundColor: 'rgba(255,255,255,0.08)' };
+  const tileSkin = POP ? { backgroundColor: theme.colors.surface, borderWidth: 2.5, borderColor: theme.colors.border } : { backgroundColor: popupFill(false) };
   if (!armed && !inModal) return <View pointerEvents="none" style={StyleSheet.absoluteFill} onLayout={(e) => setBox(e.nativeEvent.layout)} />;
   if (inModal && !visible && !glass) return null;
 
@@ -236,7 +237,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
       <GestureDetector gesture={bodyPan}>
       <Animated.View style={[styles.sheet, { height: sheetH, width: Math.min(box.width - 16, 520) }, sheetStyle]}>
         {/* Kính trong suốt, mờ nhẹ phần player phía sau */}
-        <GlassFill radius={32} solid={0.6} slab dark={!POP} lens={false} />
+        <FrostFill radius={32} wash={0.72} dark={!POP} /> {/* 11/12 (Tyson): frosted (was glass) */}
         {/* Thanh trên: kéo lên / xuống */}
         <GestureDetector gesture={headerPan}>
         <View collapsable={false} style={{ paddingHorizontal: PAD, paddingBottom: 8 }}>
@@ -286,7 +287,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
                   <Tap kind="row" radius={12} style={{ flex: 1 }} onPress={() => jumpTo(item.qid)}>
                     {row(item, false)}
                   </Tap>
-                  <Tap kind="button" radius={16} onPress={() => removeFromQueue(item.qid)} hitSlop={8} accessibilityLabel={t('queue.remove')} style={[styles.x, POP ? { borderWidth: 2, borderColor: theme.colors.border } : { backgroundColor: 'rgba(255,255,255,0.12)' }]}>
+                  <Tap kind="button" radius={16} onPress={() => removeFromQueue(item.qid)} hitSlop={8} accessibilityLabel={t('queue.remove')} style={[styles.x, POP ? { borderWidth: 2, borderColor: theme.colors.border } : { backgroundColor: 'rgba(255,255,255,0.2)' }]}>
                     <Ionicons name="close" size={14} color={FG} />
                   </Tap>
                 </View>

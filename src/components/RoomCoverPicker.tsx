@@ -10,7 +10,8 @@ import { Ionicons } from '@expo/vector-icons';
 import Animated, { FadeIn, FadeOut, Keyframe, useReducedMotion } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
-import { GlassFill } from './Glass';
+import { FrostFill } from './kit/FrostFill';
+import { popupFill } from './kit/popupFill';
 import { SmartImage } from './Cover';
 import { Tap } from './Tap';
 import { popMode } from '../theme/pop';
@@ -132,7 +133,7 @@ export function RoomCoverPicker({
 
   const option = (icon: React.ComponentProps<typeof Ionicons>['name'], label: string, onPress: () => void, color = text) => (
     <Tap kind="row" radius={16} onPress={onPress} accessibilityLabel={label} style={styles.option}>
-      <View style={[styles.optionIcon, { backgroundColor: pop ? '#FFFFFF' : 'rgba(127,127,127,0.16)' }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
+      <View style={[styles.optionIcon, { backgroundColor: pop ? '#FFFFFF' : popupFill(theme.colors.glassTint !== 'dark') }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
         <Ionicons name={icon} size={20} color={color} />
       </View>
       <Text style={{ flex: 1, color, fontSize: 16, fontWeight: '700' }}>{label}</Text>
@@ -149,7 +150,7 @@ export function RoomCoverPicker({
       {option('image', t('room.cover.photo'), fromPhone)}
       {option('folder-open', t('room.cover.file'), fromFile)}
       {hasCustom && option('refresh', t('room.cover.reset'), () => pick(null), '#E5484D')}
-      <Tap kind="button" radius={22} onPress={close} accessibilityLabel={t('common.cancel')} style={[styles.cancel, { backgroundColor: pop ? '#FFFFFF' : 'rgba(127,127,127,0.16)' }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
+      <Tap kind="button" radius={22} onPress={close} accessibilityLabel={t('common.cancel')} style={[styles.cancel, { backgroundColor: pop ? '#FFFFFF' : popupFill(theme.colors.glassTint !== 'dark') }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
         <Text style={{ color: text, fontSize: 16, fontWeight: '700' }}>{t('common.cancel')}</Text>
       </Tap>
     </Animated.View>
@@ -163,7 +164,7 @@ export function RoomCoverPicker({
         </Tap>
         <Text style={[styles.title, { color: text, marginBottom: 0, flex: 1 }]}>{step === 'songs' ? t('room.cover.song') : step === 'albums' ? t('room.cover.album') : t('room.cover.playlist')}</Text>
       </View>
-      <View style={[styles.search, { backgroundColor: pop ? '#FFFFFF' : 'rgba(127,127,127,0.16)' }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
+      <View style={[styles.search, { backgroundColor: pop ? '#FFFFFF' : popupFill(theme.colors.glassTint !== 'dark') }, pop && { borderWidth: 2, borderColor: popMode.ink }]}>
         <Ionicons name="search" size={17} color={textSecondary} />
         <TextInput
           value={q}
@@ -209,7 +210,7 @@ export function RoomCoverPicker({
           entering={reduced ? FadeIn.duration(150) : CARD_IN}
           style={[styles.card, pop && { backgroundColor: popMode.fill, borderWidth: popMode.line, borderColor: popMode.ink, boxShadow: `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` }]}
         >
-          {!pop && <GlassFill radius={28} solid={0.85} lens={false} />}
+          {!pop && <FrostFill radius={28} wash={0.75} />}
           {step === 'menu' ? menu : list}
         </Animated.View>
       </View>

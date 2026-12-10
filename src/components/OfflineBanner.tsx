@@ -7,7 +7,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useOffline } from '../data/net';
-import { GlassFill, glassShadow } from './Glass';
+import { glassShadow } from './Glass';
+import { FrostFill } from './kit/FrostFill';
 
 import { EASE_OUT as EASE } from '../theme/motion';
 
@@ -24,7 +25,7 @@ export function OfflineBanner() {
   return (
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, { zIndex: 40 }]}>
       <Animated.View style={[styles.pill, { top: insets.top + 6 }, glassShadow(0.8, theme.colors.glassTint !== 'dark'), st]}>
-        <GlassFill radius={16} solid={0.75} slab />
+        <FrostFill radius={16} wash={0.75} />
         <Ionicons name="cloud-offline-outline" size={15} color={theme.colors.text} />
         <Text style={{ color: theme.colors.text, fontSize: 13, fontWeight: '600' }}>{t('offline.banner')}</Text>
       </Animated.View>

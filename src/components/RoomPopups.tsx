@@ -11,7 +11,7 @@ import type { Track } from '../data/mock';
 import { roomPlaylistTracks, sendMessage, type Room, type RoomMember, type RoomMessage, type RoomPlaylist } from '../data/rooms';
 import { getProfileCard, setFollow } from '../data/community';
 import { currentAccount } from '../data/auth';
-import { GlassFill } from './Glass';
+import { FrostFill } from './kit/FrostFill';
 import { useActionSheet } from './ActionSheet';
 import { Avatar, CoverBox, FloatPopup, PopButton, PopCard, PopInput, PopupHeader, alpha } from './PopKit';
 
@@ -118,7 +118,7 @@ export function ChatPanel({ roomId, members, messages }: { roomId: string; membe
               item.id.startsWith('tmp:') ? { opacity: 0.65 } : null, // still on its way to the server
             ]}
           >
-            {!mine && !pop && <GlassFill radius={R} solid={0.5} slab lens={false} />}
+            {!mine && !pop && <FrostFill radius={R} />}
             <Text style={{ color: ink, fontSize: 15, lineHeight: 20 }}>{item.text}</Text>
             <Text style={{ color: ink, opacity: 0.6, fontSize: 11, fontWeight: '700', alignSelf: 'flex-end', marginTop: 2 }}>{hhmm(item.at)}</Text>
           </View>

@@ -23,6 +23,7 @@ import { musicSupported, ytmusic } from '../music/lazy';
 import { useScreenSize } from './ScreenSize';
 import { GlassFill } from './Glass';
 import { FrostFill } from './kit/FrostFill';
+import { popupFill } from './kit/popupFill';
 import { playerProgress } from './PlayerTransition';
 const ORIENTATIONS = ['portrait', 'landscape-left', 'landscape-right'] as const;
 import { openComposer } from './PostComposer';
@@ -425,7 +426,8 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
               style={[styles.card, { marginBottom: Math.max(8, insets.bottom - 26) }, landscape && { width: Math.min(winW - 32, 560), alignSelf: 'center', marginHorizontal: 0 }, cardStyle]}
             >
               {/* Tấm kính (Liquid Glass trên iOS 26+): mở trong player thì kính tối, chữ trắng; bảng chứa chữ nên giữ lớp màu đủ đọc */}
-              {header?.frost ? <FrostFill radius={32} wash={0.72} dark={dark} /> : <GlassFill radius={32} solid={0.8} slab dark={dark} lens={false} />}
+              {/* 11/12 (Tyson): every menu is a frosted panel now (was glass) */}
+              <FrostFill radius={32} wash={0.72} dark={dark} />
 
               {/* Phần đầu: thanh kéo + bài / album đang thao tác. Vuốt xuống ở đây để đóng */}
               <GestureDetector gesture={drag}>
@@ -544,7 +546,7 @@ function ChipsRow({ a, colors, onClose }: { a: SheetAction; colors: Colors; onCl
                 c.run();
                 if (a.closeOnPick) onClose();
               }}
-              style={{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16, backgroundColor: on ? colors.accent : colors.surface }}
+              style={{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16, backgroundColor: on ? colors.accent : popupFill(isLightBg(colors.bg)) }}
             >
               <Text style={{ color: on ? colors.onAccent : colors.text, fontWeight: '700', fontSize: 13 }}>{c.label}</Text>
             </Tap>
@@ -556,7 +558,7 @@ function ChipsRow({ a, colors, onClose }: { a: SheetAction; colors: Colors; onCl
 }
 
 function BentoTile({ a, colors, onClose, wide, dark }: { a: SheetAction; colors: Colors; onClose: () => void; wide: boolean; dark: boolean }) {
-  const fill = dark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)';
+  const fill = popupFill(!dark && isLightBg(colors.bg)); // lighter than the frosted panel (11/12)
   if (a.chips) {
     return (
       <View style={[styles.tile, styles.tileWide, { backgroundColor: fill, paddingHorizontal: 0, paddingVertical: 4, height: undefined }]}>
