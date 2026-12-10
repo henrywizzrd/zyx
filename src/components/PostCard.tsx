@@ -58,13 +58,15 @@ export function useOpenAttachment() {
   const { playTrack } = usePlayerPick('playTrack');
   const { toast } = useActionSheet();
   const t = useT();
-  return (a: Attachment) => {
+  // theirs: the post is someone else's (their Liked Songs is not on this phone)
+  return (a: Attachment, theirs = false) => {
     if (a.id === 'demo') return toast(t('social.demo'));
     if (a.kind === 'song') {
       if (a.track) playTrack(a.track);
       return;
     }
     if (a.kind === 'artist') return push({ type: 'artist', id: a.id, name: a.title, thumb: a.thumb });
+    if (a.source === 'liked' && theirs) return toast(t('community.playlistPrivate'));
     if (a.source === 'liked') return push({ type: 'collection', source: 'liked', kind: 'playlist', id: 'liked', title: a.title });
     if (a.source === 'shared') return push({ type: 'collection', source: 'shared', kind: 'playlist', id: a.id, title: a.title, thumb: a.thumb });
     if (a.source === 'local') {
@@ -188,7 +190,7 @@ export function PostCard({ post, inPopup = false }: { post: Post; showDivider?: 
     ? withAlpha(accent, 0.22)
     : !a ? POP_ACCENTS.pink : a.kind === 'song' ? POP_ACCENTS.yellow : a.kind === 'playlist' ? POP_ACCENTS.coral : a.kind === 'album' ? POP_ACCENTS.lilac : POP_ACCENTS.mint;
   const stub = a ? (
-    <SquareBox fill={pop ? popMode.fill : 'rgba(255,255,255,0.28)'} label={a.kind === 'song' ? t('social.kindSong') : a.title} onPress={() => openAttach(a)}>
+    <SquareBox fill={pop ? popMode.fill : 'rgba(255,255,255,0.28)'} label={a.kind === 'song' ? t('social.kindSong') : a.title} onPress={() => openAttach(a, !mine && post.author?.id !== myId)}>
       <Ionicons name={a.kind === 'song' ? 'play' : 'chevron-forward'} size={a.kind === 'song' ? 20 : 22} color={pop ? popMode.ink : text} style={a.kind === 'song' ? { marginLeft: 2 } : undefined} />
     </SquareBox>
   ) : (
@@ -230,7 +232,7 @@ export function PostCard({ post, inPopup = false }: { post: Post; showDivider?: 
         {!!post.text && <Text style={{ color: text, fontSize: 15, lineHeight: 21, marginTop: 8 }}>{post.text}</Text>}
         {a && (
           <View style={{ marginTop: 10 }}>
-            <AttachmentCard a={a} onPress={() => openAttach(a)} />
+            <AttachmentCard a={a} onPress={() => openAttach(a, !mine && post.author?.id !== myId)} />
           </View>
         )}
         <View style={styles.actions}>

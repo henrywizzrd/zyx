@@ -175,7 +175,9 @@ function AttachPicker({ onPick }: { onPick: (a: Attachment) => void }) {
 
   const query = q.trim().toLowerCase();
   const has = (s: string) => s.toLowerCase().includes(query);
+  // Liked Songs can't be attached (10/12): it lives on the poster's phone only, so others saw a post with nothing in it
   const libItems = library
+    .filter((e) => e.kind !== 'liked')
     .map((e) => entryToAttach(e, t('lib.liked')))
     .filter((a) => !query || has(a.title));
   const songItems = mine.filter((tr) => !query || has(tr.title) || has(tr.artist)).slice(0, query ? 30 : 15).map(trackToAttach);

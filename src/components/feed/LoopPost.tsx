@@ -166,7 +166,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
     lastTap.current = now;
     openTimer.current = setTimeout(() => {
       openTimer.current = null;
-      if (a) openAttach(a);
+      if (a) openAttach(a, !mine);
     }, DOUBLE_TAP_MS);
   };
   const shareNow = () => Share.share({ message: [post.text, a ? `♪ ${a.title}${a.subtitle ? ' — ' + a.subtitle : ''}` : ''].filter(Boolean).join('\n') }).catch(() => {});
@@ -300,7 +300,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
           </View>
           {!!post.text && <Text style={{ color: text, fontSize: 17, lineHeight: 24, marginTop: 10 }}>{post.text}</Text>}
           {a && (
-            <Tap kind="row" radius={12} onPress={() => openAttach(a)} style={{ marginTop: 8 }}>
+            <Tap kind="row" radius={12} onPress={() => openAttach(a, !mine)} style={{ marginTop: 8 }}>
               <Text numberOfLines={1} style={{ color: theme.colors.accentText, fontSize: 13, fontWeight: '700' }}>{`♪ ${a.title}`}</Text>
             </Tap>
           )}
