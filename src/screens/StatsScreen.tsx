@@ -8,6 +8,7 @@ import { useContentInsets } from '../components/FloatingDock';
 import { useNav } from '../nav/Nav';
 import { useAnimatedBack, useEntered } from '../nav/SwipeBack';
 import { useT } from '../i18n';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow, squareRadius, SQUIRCLE } from '../components/Glass';
 import { SmartImage } from '../components/Cover';
 import { usePlayerPick } from '../player/PlayerProvider';
@@ -61,8 +62,9 @@ export function StatsScreen() {
   };
 
   const card = (children: React.ReactNode, style?: object) => (
-    <View style={[styles.card, glassShadow(0.9, light), style]}>
-      <GlassFill radius={R} solid={0.45} slab />
+    // 11/12 (Tyson): the whole page is a light frost — cards, back button and range pills, no glass and no shadow
+    <View style={[styles.card, style]}>
+      <FrostFill radius={R} />
       {children}
     </View>
   );
@@ -86,7 +88,7 @@ export function StatsScreen() {
           <Tap kind="button" radius={CIRCLE_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.circle, { borderRadius: CIRCLE_R }]}>
             {(p) => (
               <>
-                <GlassFill radius={CIRCLE_R} solid={0.35} slab press={p} />
+                <FrostFill radius={CIRCLE_R} />
                 <Ionicons name="chevron-back" size={24} color={text} />
               </>
             )}
@@ -106,7 +108,7 @@ export function StatsScreen() {
                 onPress={() => setRange(r)}
                 style={[styles.range, on && { backgroundColor: accent }, popMode.on && !on && { backgroundColor: theme.colors.surface }, popEdge(true)]}
               >
-                {!on && !popMode.on && <GlassFill radius={20} solid={0.35} slab />}
+                {!on && !popMode.on && <FrostFill radius={20} />}
                 <Text style={{ color: on ? onAccent : text, fontWeight: '700', fontSize: 14 }}>{t(`stats.${r}` as any)}</Text>
               </Tap>
             );
