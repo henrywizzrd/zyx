@@ -23,6 +23,7 @@ import { useContentInsets } from '../components/FloatingDock';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { SmartImage } from '../components/Cover';
 import { Tap } from '../components/Tap';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill } from '../components/Glass';
 import { CardDeck, DeckItem } from '../components/kit/CardDeck';
 import { coverEdge, onImagePill, onImageText } from '../components/kit/pill';
@@ -251,7 +252,8 @@ function RoundGlass({ children, onPress, label, style }: { children: React.React
     <Tap kind="button" radius={21} shadow="fill" onPress={onPress} hitSlop={8} accessibilityLabel={label} style={[styles.round, style]}>
       {(p) => (
         <>
-          <GlassFill radius={21} solid={0.4} slab press={p} />
+          {/* 11/12 (Tyson): light frost (was glass) */}
+          <FrostFill radius={21} />
           {children}
         </>
       )}
@@ -381,7 +383,9 @@ function Hero({ m, height }: { m: Model; height?: number }) {
             {m.main.icon && <Ionicons name={m.main.icon} size={14} color="#111111" />}
             <Text style={styles.heroMainText}>{m.main.label}</Text>
           </Tap>
-          <Tap kind="button" radius={20} onPress={m.second.onPress} style={[styles.heroSecond, onImagePill()]}>
+          {/* 11/12 (Tyson): the second button is a dark frost on the photo; Pop keeps its white pill */}
+          <Tap kind="button" radius={20} onPress={m.second.onPress} style={[styles.heroSecond, pop ? onImagePill() : { overflow: 'hidden' }]}>
+            {!pop && <FrostFill radius={20} dark wash={0.2} />}
             {m.second.icon && <Ionicons name={m.second.icon} size={13} color={onImageText()} />}
             <Text style={{ color: onImageText(), fontSize: 13, fontWeight: '700' }}>{m.second.label}</Text>
           </Tap>
