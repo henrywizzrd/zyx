@@ -648,7 +648,9 @@ function InputBody({ c, onDone, colors, cancel }: { c: Extract<Content, { kind: 
         placeholder={c.placeholder}
         placeholderTextColor={colors.textSecondary}
         onSubmitEditing={submit}
-        returnKeyType="done"
+        // a number pad with a return key type makes iOS add its own "Done" bar over the keyboard; the sheet
+        // already has a Done button, so the number pad gets none (10/12)
+        returnKeyType={c.numeric ? undefined : 'done'}
         keyboardType={c.numeric ? 'number-pad' : 'default'}
         selectionColor={colors.accent}
         style={[styles.input, { color: colors.text, borderColor: colors.border, backgroundColor: colors.border }]}

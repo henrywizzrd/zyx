@@ -28,7 +28,7 @@ import { popMode, POP_ACCENTS } from '../theme/pop';
 import { currentAccount } from '../data/auth';
 import { endLive, hostControl, leaveRoom, onReaction, roomPlaylistTracks, sendMessage, useRoom, type Room, type RoomPlaylist } from '../data/rooms';
 import type { Track } from '../data/mock';
-import { usePlayerPick } from '../player/PlayerProvider';
+import { playClock, usePlayerPick } from '../player/PlayerProvider';
 import { useLyrics } from '../music/lyrics';
 import { LyricsView } from '../components/LyricsView';
 import { ReactButton } from '../components/ReactButton';
@@ -159,7 +159,7 @@ export function RoomScreen({ id }: { id: string }) {
   const [pane, setPane] = useState<Pane>('chat');
   const [people, setPeople] = useState(false);
   const [confirmEnd, setConfirmEnd] = useState(false);
-  const { track: playerTrack, duration: playerDuration, seekTo } = usePlayerPick('track', 'duration', 'seekTo');
+  const { track: playerTrack, duration: playerDuration, seekTo, isPlaying } = usePlayerPick('track', 'duration', 'seekTo', 'isPlaying');
   const lyr = useLyrics(playerTrack, pane === 'lyrics', playerDuration);
 
   const [seen, setSeen] = useState(0); // chat messages already read
@@ -240,9 +240,15 @@ export function RoomScreen({ id }: { id: string }) {
   }
 
   const np = room.nowPlaying;
-  const pos = np ? np.positionMs + (np.paused ? 0 : now - np.at) : 0;
-  // the room's song length, or this phone's player when the room didn't send one
-  const durMs = (np ? np.track.duration * 1000 : 0) || (playerDuration ? playerDuration * 1000 : 0);
+  // The host's page reads this phone's own player (10/12): the room row only changes after the server has it, so the
+  // button and the line lagged behind the mini player, and "play" pressed on a stale "paused" did nothing.
+  // Listeners read the room.
+  const mine = isHost && playerTrack.id !== 'none';
+  const shownTrack = mine ? playerTrack : np?.track;
+  const paused = mine ? !isPlaying : !!np?.paused;
+  const pos = mine ? (playClock.t + (playClock.playing ? (now - playClock.at) / 1000 : 0)) * 1000 : np ? np.positionMs + (np.paused ? 0 : now - np.at) : 0;
+  // the song's length: this phone's player for the host, the room's song otherwise
+  const durMs = mine ? (playerDuration || playerTrack.duration || 0) * 1000 : (np ? np.track.duration * 1000 : 0) || (playerDuration ? playerDuration * 1000 : 0);
   const frac = durMs ? Math.min(1, pos / durMs) : 0;
   const padL = 16 + (insets.left ?? 0);
   const padR = 16 + (insets.right ?? 0);
@@ -253,7 +259,7 @@ export function RoomScreen({ id }: { id: string }) {
         <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg }]} />
       ) : (
         <>
-          <LiveArt uri={np?.track.thumb ?? room.coverUrl} color={np?.track.color ?? '#1C1C24'} blurOnly />
+          <LiveArt uri={(isHost && playerTrack.id !== 'none' ? playerTrack.thumb : np?.track.thumb) ?? room.coverUrl} color={np?.track.color ?? '#1C1C24'} blurOnly />
           {onDark ? (
             <LinearGradient colors={['rgba(0,0,0,0.5)', 'rgba(0,0,0,0.3)', 'rgba(0,0,0,0.72)']} locations={[0, 0.4, 1]} style={StyleSheet.absoluteFill} />
           ) : (
@@ -313,8 +319,8 @@ export function RoomScreen({ id }: { id: string }) {
   );
   const song = (small: boolean) => (
     <View style={{ alignItems: 'center', marginTop: small ? 8 : 12, alignSelf: 'stretch' }}>
-      <Text numberOfLines={1} style={{ color: skin.ink, fontSize: small ? 15 : 18, fontWeight: '600', letterSpacing: -0.2 }}>{np?.track.title ?? '—'}</Text>
-      <Text numberOfLines={1} style={{ color: skin.soft, fontSize: small ? 12 : 13, marginTop: 1 }}>{np?.track.artist ?? room.hostName}</Text>
+      <Text numberOfLines={1} style={{ color: skin.ink, fontSize: small ? 15 : 18, fontWeight: '600', letterSpacing: -0.2 }}>{shownTrack?.title ?? '—'}</Text>
+      <Text numberOfLines={1} style={{ color: skin.soft, fontSize: small ? 12 : 13, marginTop: 1 }}>{shownTrack?.artist ?? room.hostName}</Text>
     </View>
   );
   const hostTiles = (h: number) =>
@@ -323,8 +329,8 @@ export function RoomScreen({ id }: { id: string }) {
         <Tap kind="button" radius={Math.round(h / 3)} onPress={() => control('prev')} accessibilityLabel="prev" style={[styles.tile, { height: h, width: h + 4, borderRadius: Math.round(h / 3) }, skin.tile]}>
           <Ionicons name="play-skip-back" size={h >= 50 ? 20 : 17} color={skin.onTile} />
         </Tap>
-        <Tap kind="button" radius={Math.round(h / 3)} onPress={() => control(np?.paused ? 'play' : 'pause')} accessibilityLabel={np?.paused ? 'play' : 'pause'} style={[styles.tile, { height: h, flex: 1, borderRadius: Math.round(h / 3) }, skin.tile]}>
-          <Ionicons name={np?.paused ? 'play' : 'pause'} size={h >= 50 ? 24 : 20} color={skin.onTile} />
+        <Tap kind="button" radius={Math.round(h / 3)} onPress={() => control(paused ? 'play' : 'pause')} accessibilityLabel={paused ? 'play' : 'pause'} style={[styles.tile, { height: h, flex: 1, borderRadius: Math.round(h / 3) }, skin.tile]}>
+          <Ionicons name={paused ? 'play' : 'pause'} size={h >= 50 ? 24 : 20} color={skin.onTile} />
         </Tap>
         <Tap kind="button" radius={Math.round(h / 3)} onPress={() => control('next')} accessibilityLabel="next" style={[styles.tile, { height: h, width: h + 4, borderRadius: Math.round(h / 3) }, skin.tile]}>
           <Ionicons name="play-skip-forward" size={h >= 50 ? 20 : 17} color={skin.onTile} />
@@ -403,7 +409,7 @@ export function RoomScreen({ id }: { id: string }) {
     <CoverRing
       size={size}
       radius={Math.round(size * 0.11)}
-      thumb={np?.track.thumb}
+      thumb={shownTrack?.thumb}
       frac={frac}
       posMs={pos}
       durMs={durMs}
@@ -434,15 +440,17 @@ export function RoomScreen({ id }: { id: string }) {
 
   // ------------------------------------------------------------------------------------------ landscape
   const leftW = Math.round(Math.min(width * 0.38, 340));
-  const coverL = Math.round(Math.max(84, Math.min(leftW - 70, height - insets.top - insets.bottom - (isHost ? 190 : 130))));
+  // everything stays above the mini player, which floats along the bottom sideways too (endPadding)
+  const roomH = height - insets.top - insets.bottom - insets.endPadding;
+  const coverL = Math.round(Math.max(72, Math.min(leftW - 70, roomH - (isHost ? 152 : 104))));
   const landscapeView = (
-    <View style={{ flex: 1, flexDirection: 'row', gap: 16, paddingTop: insets.top + 6, paddingBottom: Math.max(insets.bottom, 8), paddingLeft: padL, paddingRight: padR }}>
+    <View style={{ flex: 1, flexDirection: 'row', gap: 16, paddingTop: insets.top + 6, paddingBottom: insets.bottom + insets.endPadding, paddingLeft: padL, paddingRight: padR }}>
       <View style={{ width: leftW }}>
         {topLeft}
         <View style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
           {coverBlock(coverL)}
           {song(true)}
-          {hostTiles(40)}
+          {hostTiles(36)}
         </View>
       </View>
       <View style={{ flex: 1, minWidth: 0 }}>
@@ -588,8 +596,8 @@ function HostQueue({ skin }: { skin: Skin }) {
         </View>
       ) : (
         w > 0 && (
-          <ReorderableScrollView bounces contentContainerStyle={{ paddingTop: 4, paddingBottom: 12 }}>
-            <Text style={{ color: skin.soft, fontSize: 12, paddingVertical: 6 }}>{t('room.dragHint')}</Text>
+          <ReorderableScrollView bounces contentContainerStyle={{ paddingTop: 10, paddingBottom: 12 }}>
+            <Text style={{ color: skin.soft, fontSize: 12, paddingBottom: 8 }}>{t('room.dragHint')}</Text>
             <Reorderable
               key={`rq:${w}`}
               data={items}
