@@ -14,6 +14,7 @@ import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useContentInsets } from '../components/FloatingDock';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow } from '../components/Glass';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
 import { useAnimatedBack } from '../nav/SwipeBack';
@@ -210,8 +211,9 @@ export function NotificationsScreen() {
 
   const signedIn = !!currentAccount();
   const glassCircle = (icon: React.ComponentProps<typeof Ionicons>['name'], label: string, onPress: () => void) => (
-    <Tap kind="button" radius={21} onPress={onPress} hitSlop={8} accessibilityLabel={label} style={[styles.circle, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-      <GlassFill radius={21} solid={0.5} slab dock />
+    <Tap kind="button" radius={21} onPress={onPress} hitSlop={8} accessibilityLabel={label} style={styles.circle}>
+      {/* 11/12 (Tyson): light frost (was glass) */}
+      <FrostFill radius={21} />
       <Ionicons name={icon} size={21} color={text} />
     </Tap>
   );
@@ -237,8 +239,8 @@ export function NotificationsScreen() {
         </View>
       ) : groups.length === 0 ? (
         <Animated.View entering={reduced ? undefined : FadeIn.duration(240)} style={styles.empty}>
-          <View style={[styles.bell, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-            <GlassFill radius={42} solid={0.5} slab />
+          <View style={styles.bell}>
+            <FrostFill radius={42} />
             <Ionicons name={failed ? 'cloud-offline-outline' : 'notifications-outline'} size={36} color={text} />
           </View>
           <Text style={{ color: text, fontSize: 18, fontWeight: '700', marginTop: 16 }}>{t(failed ? 'noti.failed' : signedIn ? 'noti.empty' : 'community.needAccount')}</Text>
@@ -250,7 +252,7 @@ export function NotificationsScreen() {
                 <Text style={{ color: theme.colors.onAccent, fontSize: 14, fontWeight: '700' }}>{t('profile.share')}</Text>
               </Tap>
               <Tap kind="button" radius={20} haptic="light" onPress={findFriends} accessibilityLabel={t('noti.findFriends')} style={styles.bigPill}>
-                <GlassFill radius={20} solid={0.45} />
+                <FrostFill radius={20} />
                 <Ionicons name="person-add-outline" size={16} color={text} />
                 <Text style={{ color: text, fontSize: 14, fontWeight: '700' }}>{t('noti.findFriends')}</Text>
               </Tap>
@@ -258,7 +260,7 @@ export function NotificationsScreen() {
           )}
           {failed && (
             <Tap kind="button" radius={20} onPress={load} accessibilityLabel={t('donate.retry')} style={[styles.bigPill, { marginTop: 16 }]}>
-              <GlassFill radius={20} solid={0.45} />
+              <FrostFill radius={20} />
               <Text style={{ color: text, fontSize: 14, fontWeight: '700' }}>{t('noti.retry')}</Text>
             </Tap>
           )}
