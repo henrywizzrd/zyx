@@ -107,11 +107,12 @@ function BubbleSkin({ skin, w, h }: { skin: Skin; w: number; h: number }) {
   const liquid = material === 'liquid';
   const col = theme.glass.neon || theme.colors.accent;
   const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency;
-  const blur = neon ? Math.round(10 + 30 * g.level) : Math.round(Math.min(100, 10 + (look.frost + 6 * g.level) * 7));
+  // 11/12 (Tyson): Home's bubble is a light frost: a soft blur and a thinner wash, so it stays see-through
+  const blur = neon ? Math.round(10 + 30 * g.level) : Math.round(8 + 10 * g.level);
   // enough of the theme colour under the text to read it over anything that scrolls behind; clearer looks get more
   const wash = neon
     ? `rgba(8,8,20,${(canBlur ? 0.5 : 0.86) + 0.2 * g.level})`
-    : `rgba(${theme.colors.glassRgb},${Math.min(0.9, (look.frost >= 8 ? 0.22 : 0.36) + 0.3 * g.level + (a11y.moreContrast ? 0.25 : 0)).toFixed(2)})`;
+    : `rgba(${theme.colors.glassRgb},${Math.min(0.9, 0.2 + 0.25 * g.level + (a11y.moreContrast ? 0.25 : 0)).toFixed(2)})`;
   const edge = neon ? col : dark ? `rgba(255,255,255,${liquid && theme.glass.rim !== false ? 0.34 : 0.18})` : liquid && theme.glass.rim !== false ? 'rgba(255,255,255,0.85)' : 'rgba(0,0,0,0.1)';
   return (
     <>

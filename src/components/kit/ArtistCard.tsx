@@ -4,6 +4,7 @@
 import React from 'react';
 import { PixelRatio, StyleSheet, Text, View } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
+import { BlurView } from 'expo-blur';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';
 import { Tap } from '../Tap';
@@ -39,7 +40,7 @@ export function ArtistCard({ name, sub, thumb, following, followLabel, following
   const followText = pop ? (following ? ink : theme.colors.onAccent) : following ? '#FFFFFF' : '#111111';
   const roundStyle = pop
     ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink }
-    : { backgroundColor: 'rgba(255,255,255,0.16)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.35)' };
+    : { backgroundColor: 'rgba(255,255,255,0.10)', borderWidth: 1, borderColor: 'rgba(255,255,255,0.3)', overflow: 'hidden' as const };
   return (
     <Tap kind="card" radius={R} onPress={onPress} accessibilityLabel={name} style={[styles.card, edge]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: R - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
@@ -58,6 +59,8 @@ export function ArtistCard({ name, sub, thumb, following, followLabel, following
               <Text style={[styles.followText, { color: followText }]}>{following ? followingLabel : followLabel}</Text>
             </Tap>
             <Tap kind="button" radius={BTN / 2} onPress={onPlay} accessibilityLabel={`${name} mix`} style={[styles.round, roundStyle]}>
+              {/* 11/12 (Tyson): a light frosted disc, a little see-through (only this button gets a blur on the card) */}
+              {!pop && <BlurView intensity={14} tint="dark" style={[StyleSheet.absoluteFill, { borderRadius: BTN / 2, overflow: 'hidden' }]} />}
               <Ionicons name="play" size={18} color={pop ? ink : '#FFFFFF'} style={{ marginLeft: 2 }} />
             </Tap>
           </View>

@@ -46,7 +46,7 @@ import { useSession } from './src/data/auth';
 import { PlayerTransition } from './src/components/PlayerTransition';
 import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
-import { emitHomeReselect, onTabRequest } from './src/nav/homeEvents';
+import { emitHomeReselect, onTabRequest, emitTabShown } from './src/nav/homeEvents';
 import { Prof } from './src/components/JankMonitor';
 import { CreateRoomScreen } from './src/screens/CreateRoomScreen';
 import { getActiveRoom } from './src/data/rooms';
@@ -293,6 +293,7 @@ function CoverTintSync() {
 function Root() {
   const { theme, landscape } = useTheme();
   const [tab, setTab] = useState<TabId>('home');
+  useEffect(() => emitTabShown(tab), [tab]);
   const [lastTab, setLastTab] = useState<TabId>('home');
   // Player đang hiện (kể cả lúc đang thu nhỏ về bong bóng)
   const [playerUp, setPlayerUp] = useState(false);

@@ -32,14 +32,14 @@ import { ActivityIndicator, Image, LayoutChangeEvent, Modal, PixelRatio, Platfor
 import Animated, { Easing, FadeIn, FadeOut, SharedValue, useAnimatedReaction, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { setDockCollapsed, useDockCollapse } from '../components/dockCollapse';
 import { Prof } from '../components/JankMonitor';
-import { onHomeReselect } from '../nav/homeEvents';
+import { onHomeReselect, onTabShown } from '../nav/homeEvents';
 import { log } from '../data/applog';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useContentInsets } from '../components/FloatingDock';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { useSongMenu } from '../components/useSongMenu';
-import { useNav } from '../nav/Nav';
+import { useNav, useNavStack } from '../nav/Nav';
 import { musicSupported, toTrack, ytmusic } from '../music/lazy';
 import type { Card, Shelf } from '../music/ytmusic';
 import type { HomeSection, TrendingRange, TrendingRegion } from '../theme/types';
@@ -111,12 +111,20 @@ function CommunityInline() {
   );
 }
 
-function SectionTitle({ title, right }: { title: string; right?: React.ReactNode }) {
+// 11/12 (Tyson): no ··· / › buttons any more: tapping the section's title opens the whole list
+function SectionTitle({ title, right, onPress }: { title: string; right?: React.ReactNode; onPress?: () => void }) {
   const { theme } = useTheme();
   const df = useDisplayFont();
+  const text = <Text style={[styles.sectionTitle, { color: theme.colors.text }, df]}>{title}</Text>;
   return (
     <View style={styles.sectionHead}>
-      <Text style={[styles.sectionTitle, { color: theme.colors.text }, df]}>{title}</Text>
+      {onPress ? (
+        <Pressable onPress={onPress} hitSlop={10} accessibilityRole="button" accessibilityLabel={title} style={({ pressed }) => ({ opacity: pressed ? 0.55 : 1, flexShrink: 1 })}>
+          {text}
+        </Pressable>
+      ) : (
+        text
+      )}
       {right}
     </View>
   );
@@ -221,20 +229,6 @@ function Downloaded() {
 // Các khối
 // ---------------------------------------------------------------------------
 // "···" round button at the right of a block title (Home redesign 07/12): opens the block's deck or section page
-function MoreButton({ onPress, label }: { onPress: () => void; label: string }) {
-  const R = squareRadius(36);
-  const { theme } = useTheme();
-  return (
-    <Tap kind="button" radius={R} shadow="fill" onPress={onPress} hitSlop={10} accessibilityLabel={label} style={[styles.moreBtn, { borderRadius: R }]}>
-      {(p) => (
-        <>
-          <GlassFill radius={R} solid={0.35} slab press={p} />
-          <Ionicons name="ellipsis-horizontal" size={18} color={theme.colors.text} />
-        </>
-      )}
-    </Tap>
-  );
-}
 
 type PlEntry = { key: string; title: string; sub: string; thumb?: string; icon: keyof typeof Ionicons.glyphMap; iconBg?: string; open: () => void };
 
@@ -337,46 +331,32 @@ function Recent({ list }: { list?: boolean }) {
   const items = useMemo(() => getRecent(12), [ver]); // eslint-disable-line react-hooks/exhaustive-deps
   const latest = useMemo(() => getRecent(12), [dbv]);
   const sig = (l: RecentItem[]) => l.map((r) => `${r.kind}:${r.id}`).join('|');
-  const stale = sig(latest) !== sig(items);
   // Chưa có mục nào thì hiện ngay khi có (không bắt bấm ↻ cho lần đầu)
   useEffect(() => {
     if (!items.length && latest.length) setVer((v) => v + 1);
   }, [latest]); // eslint-disable-line react-hooks/exhaustive-deps
   const rowRef = useRef<ScrollViewRef>(null);
-  const spin = useSharedValue(0);
-  const spinStyle = useAnimatedStyle(() => ({ transform: [{ rotate: `${spin.value * 360}deg` }] }));
+  // 11/12 (Tyson): no ↻ button. The row stays put while you use Home (tapping an old item moves it to the top of the
+  // data, the row must not jump); it refreshes itself when you come back: Home's tab shown again, or a page on top of
+  // it closed. Leaving for Feed and back remounts it, which also refreshes it
   const reload = () => {
-    spin.value = 0;
-    spin.value = withTiming(1, { duration: 500 });
     setVer((v) => v + 1);
-    rowRef.current?.scrollTo({ x: 0, animated: true });
+    rowRef.current?.scrollTo({ x: 0, animated: false });
   };
+  const stack = useNavStack();
+  const depth = stack.length;
+  const lastDepth = useRef(depth);
+  useEffect(() => {
+    if (depth < lastDepth.current && depth === 0) reload();
+    lastDepth.current = depth;
+  }, [depth]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => onTabShown((tab) => tab === 'home' && reload()), []); // eslint-disable-line react-hooks/exhaustive-deps
   const { open } = useOpenContext();
   const [deck, setDeck] = useState(false);
   const [playingKey, setPlayingKey] = useState<string | undefined>();
   const deckList = useMemo(() => (deck ? getRecent(30) : []), [deck]);
   const head = (
-    <SectionTitle
-      title={t('home.section.recent')}
-      right={
-        items.length ? (
-          <View style={{ flexDirection: 'row', gap: 8 }}>
-          <Tap kind="button" radius={EDIT_R} shadow="fill" onPress={reload} hitSlop={10} style={[styles.editBtn, { borderRadius: EDIT_R }]}>
-            {(p) => (
-              <>
-                <GlassFill radius={EDIT_R} solid={0.35} slab press={p} />
-                <Animated.View style={spinStyle}>
-                  <Ionicons name="refresh" size={20} color={theme.colors.text} />
-                </Animated.View>
-                {stale && <View style={[styles.staleDot, { backgroundColor: theme.colors.accent }]} />}
-              </>
-            )}
-          </Tap>
-          <MoreButton label={t('home.more')} onPress={() => { setPlayingKey(undefined); setDeck(true); }} />
-          </View>
-        ) : undefined
-      }
-    />
+    <SectionTitle title={t('home.section.recent')} onPress={items.length ? () => { setPlayingKey(undefined); setDeck(true); } : undefined} />
   );
   if (!items.length) {
     return (
@@ -610,7 +590,7 @@ function Trending() {
   const ctx = data ? { kind: 'chart' as const, id: data.playlistId ?? 'chart', title: chartTitle } : null;
   return (
     <View>
-      <SectionTitle title={t('home.section.trending')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'trending' })} />} />
+      <SectionTitle title={t('home.section.trending')} onPress={() => push({ type: 'section', section: 'trending' })} />
       {r.status === 'loading' && <Skeleton />}
       {r.status === 'error' && <Failed onRetry={r.retry} />}
       {r.status === 'done' && !data && (
@@ -723,7 +703,7 @@ function TopArtists() {
   };
   return (
     <>
-      <SectionTitle title={t('home.section.topArtists')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'topArtists' })} />} />
+      <SectionTitle title={t('home.section.topArtists')} onPress={() => push({ type: 'section', section: 'topArtists' })} />
       <HRow>
         {tops.map((a) => {
           const name = a.artist.split(',')[0];
@@ -893,14 +873,14 @@ const SongSections = React.memo(function SongSections({ sections, landscape }: {
       case 'recommended':
         return (
           <>
-            <SectionTitle title={t('home.section.recommended')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'forYou' })} />} />
+            <SectionTitle title={t('home.section.recommended')} onPress={() => push({ type: 'section', section: 'forYou' })} />
             <Recommended />
           </>
         );
       case 'playlistPicks':
         return (
           <>
-            <SectionTitle title={t('home.section.playlistPicks')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'picks' })} />} />
+            <SectionTitle title={t('home.section.playlistPicks')} onPress={() => push({ type: 'section', section: 'picks' })} />
             <PlaylistPicks side={!landscape} />
           </>
         );
@@ -1052,14 +1032,14 @@ export function HomeScreen() {
       case 'recommended':
         return (
           <>
-            <SectionTitle title={t('home.section.recommended')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'forYou' })} />} />
+            <SectionTitle title={t('home.section.recommended')} onPress={() => push({ type: 'section', section: 'forYou' })} />
             <Recommended />
           </>
         );
       case 'playlistPicks':
         return (
           <>
-            <SectionTitle title={t('home.section.playlistPicks')} right={<MoreButton label={t('home.more')} onPress={() => push({ type: 'section', section: 'picks' })} />} />
+            <SectionTitle title={t('home.section.playlistPicks')} onPress={() => push({ type: 'section', section: 'picks' })} />
             <PlaylistPicks side={!landscape} />
           </>
         );
