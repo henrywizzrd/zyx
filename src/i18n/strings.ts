@@ -1150,6 +1150,9 @@ export const vi = {
   "qr.copied": "Đã chép link",
   "qr.copyHint": "Chạm vào link để chép",
   "qr.share": "Chia sẻ",
+  "col.shuffle": "Trộn bài",
+  "col.chipDl": "Tải về",
+  "col.chipDlDone": "Đã tải",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2283,4 +2286,7 @@ export const en: Record<StringKey, string> = {
   "qr.copied": "Link copied",
   "qr.copyHint": "Tap the link to copy it",
   "qr.share": "Share",
+  "col.shuffle": "Shuffle",
+  "col.chipDl": "Download",
+  "col.chipDlDone": "Downloaded",
 };

@@ -329,6 +329,12 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   };
 
   // ---- Phần đầu trang
+  // 10/12 redesign (Tyson picked mock "1A · Ambient"): a square cover in the middle with a deep shadow and its own
+  // colours glowing softly behind it (no colour wash over the user's background any more), the title and meta under
+  // it, Play and Shuffle as two equal buttons, then a row of small chips for A–Z and Download. Pop style and
+  // landscape keep their own layouts.
+  const lux = !popMode.on && !landscape;
+  const coverSide = Math.min(Math.round(width * 0.56), 240);
   const heroH = Math.min(Math.round(width * 1.05), 480);
   const { scrollY, onScroll } = useStretchScroll(); // ảnh bìa giãn ra khi kéo quá đầu trang
   useDockCollapse(scrollY); // dock Apple Music: cuộn xuống thì thu dock
@@ -338,8 +344,8 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   const infoBlock = (
     <>
       {/* Tên, nghệ sĩ, loại • năm: nằm đè lên phần ảnh đã tan vào nền */}
-      <View style={{ alignItems: 'center', marginTop: landscape ? 14 : -96, paddingHorizontal: 8 }}>
-        <Text numberOfLines={2} style={[styles.title, { color: text }]}>{info.title}</Text>
+      <View style={{ alignItems: 'center', marginTop: landscape ? 14 : lux ? 24 : -96, paddingHorizontal: 8 }}>
+        <Text numberOfLines={2} style={[styles.title, { color: text }, lux && { fontWeight: '600', letterSpacing: -0.3 }]}>{info.title}</Text>
         {!!info.owner && (
           <Tap kind="button" radius={12} onPress={openOwner} disabled={!info.owner.id} style={styles.owner}>
             {!!info.owner.thumb && <Image source={{ uri: info.owner.thumb }} style={styles.ownerThumb} />}
@@ -357,7 +363,48 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
 
     </>
   );
-  const actionsBlock = (
+  const chip = { height: 36, paddingHorizontal: 14, borderRadius: 18, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' } as const;
+  const luxActions = (
+    <>
+      <View style={{ flexDirection: 'row', gap: 8, marginTop: 20 }}>
+        <Tap kind="button" radius={14} haptic="light" onPress={() => playAll(false)} disabled={!rows.length} style={[styles.luxBtn, { backgroundColor: accent, opacity: rows.length ? 1 : 0.4 }]}>
+          <Ionicons name="play" size={18} color={theme.colors.onAccent} />
+          <Text style={{ color: theme.colors.onAccent, fontSize: 16, fontWeight: '600' }}>{t('col.play')}</Text>
+        </Tap>
+        <Tap kind="button" radius={14} shadow="fill" haptic="light" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel={t('artist.shuffle')} style={[styles.luxBtn, { opacity: rows.length ? 1 : 0.4 }]}>
+          {(p) => (
+            <>
+              <GlassFill radius={14} solid={0.45} slab press={p} />
+              <Ionicons name="shuffle" size={20} color={shuffle ? accentText : text} />
+              <Text style={{ color: shuffle ? accentText : text, fontSize: 16, fontWeight: '600' }}>{t('col.shuffle')}</Text>
+            </>
+          )}
+        </Tap>
+      </View>
+      <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 8, marginTop: 12, marginBottom: 12 }}>
+        <Tap kind="button" radius={18} shadow="fill" haptic="light" onPress={toggleAz} disabled={!allRows.length} accessibilityLabel={t('col.sortAz')} accessibilityState={{ selected: az }} style={[chip, { opacity: allRows.length ? 1 : 0.4 }]}>
+          {(p) => (
+            <>
+              <GlassFill radius={18} solid={0.45} slab press={p} />
+              <Ionicons name="swap-vertical" size={16} color={az ? accentText : textSecondary} />
+              <Text style={{ color: az ? accentText : text, fontSize: 13, fontWeight: '500' }}>A–Z</Text>
+            </>
+          )}
+        </Tap>
+        {/* Download the whole list: not yet → arrow; running → "done/total" (tap to stop); all in → green (tap to remove) */}
+        <Tap kind="button" radius={18} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={t(allDl ? 'col.dlDone' : batch ? 'col.dlStop' : 'col.dlAll')} style={[chip, { opacity: allRows.length ? 1 : 0.4 }]}>
+          {(p) => (
+            <>
+              <GlassFill radius={18} solid={0.45} slab press={p} />
+              {batch ? <ActivityIndicator size="small" color={accentText} /> : <Ionicons name={allDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={18} color={allDl ? DL_GREEN : textSecondary} />}
+              <Text style={{ color: text, fontSize: 13, fontWeight: '500', fontVariant: ['tabular-nums'] }}>{batch ? `${batch.done + batch.failed}/${batch.total}` : t(allDl ? 'col.chipDlDone' : 'col.chipDl')}</Text>
+            </>
+          )}
+        </Tap>
+      </View>
+    </>
+  );
+  const actionsBlock = lux ? luxActions : (
     <>
       {/* Phát (trái) | A–Z, Tải, Trộn bài (phải). Lưu / Đổi tên nằm trong menu "…" */}
       <View style={[styles.actions, landscape && { gap: 12 }]}>
@@ -462,6 +509,35 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
   );
   const Header = (
     <View>
+      {lux ? (
+        <View style={{ marginHorizontal: -(pad.left + 16), paddingTop: pad.top + 64, alignItems: 'center' }}>
+          {/* the cover's own colours, blurred and faded, glowing behind it */}
+          <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 64 + coverSide + 120, opacity: 0.5 }}>
+            <FadeBottom from={0.25}>
+              {info.thumb ? (
+                <SmartImage url={info.thumb} size={160} blurRadius={40} style={StyleSheet.absoluteFill} />
+              ) : page.source === 'liked' ? (
+                <LinearGradient colors={['#5B3CC4', '#8E6CF0']} style={StyleSheet.absoluteFill} />
+              ) : null}
+            </FadeBottom>
+          </View>
+          <View style={[styles.luxShadow, { width: coverSide, height: coverSide }]}>
+            <View style={{ width: coverSide, height: coverSide, borderRadius: 14, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: surface, borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.14)' }}>
+              {info.thumb ? (
+              <SmartImage url={info.thumb} size={Math.round(coverSide * PixelRatio.get())} style={StyleSheet.absoluteFill} />
+            ) : page.source === 'liked' ? (
+              <LinearGradient colors={['#5B3CC4', '#8E6CF0']} style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
+                <Ionicons name="heart" size={Math.round(coverSide * 0.46)} color="rgba(255,255,255,0.9)" />
+              </LinearGradient>
+            ) : (
+              <View style={[StyleSheet.absoluteFill, { backgroundColor: surface, alignItems: 'center', justifyContent: 'center' }]}>
+                <Ionicons name="musical-notes" size={Math.round(coverSide * 0.4)} color={textSecondary} />
+              </View>
+            )}
+            </View>
+          </View>
+        </View>
+      ) : (
       <View style={{ height: heroH, marginHorizontal: -(pad.left + 16) }}>
         <StretchyBg scrollY={scrollY} height={heroH}>
         <FadeBottom from={0.55}>
@@ -480,6 +556,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
         <LinearGradient colors={['rgba(0,0,0,0.3)', 'rgba(0,0,0,0)']} locations={[0, 0.35]} style={StyleSheet.absoluteFill} />
         </FadeBottom>
         </StretchyBg>
+      </View>
+      )}
+      <View style={{ position: 'absolute', left: -(pad.left + 16), right: -(pad.left + 16), top: 0, height: pad.top + 60 }} pointerEvents="box-none">
         <View style={[styles.topBar, { top: pad.top + 6, left: pad.left + 16, right: pad.right + 16 }]}>
           <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, glassShadow(0.5)]}>
             {(p) => (
@@ -762,6 +841,8 @@ const styles = StyleSheet.create({
     width: 42, height: 42, alignItems: 'center', justifyContent: 'center',
   },
   title: { fontSize: 28, fontWeight: '700', textAlign: 'center' },
+  luxBtn: { flex: 1, height: 48, borderRadius: 14, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8, overflow: 'hidden' },
+  luxShadow: { borderRadius: 14, shadowColor: '#000000', shadowOpacity: 0.5, shadowRadius: 28, shadowOffset: { width: 0, height: 20 }, elevation: 16 },
   owner: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 8 },
   ownerThumb: { width: 26, height: 26, borderRadius: 13 },
   actions: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 16, marginTop: 20, marginBottom: 14 },
