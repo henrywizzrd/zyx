@@ -55,6 +55,7 @@ export class GlobeTexture {
   private covers = new Map<string, 'loading' | 'done' | 'failed'>();
   private dead = false;
   onChange: (() => void) | null = null; // the picture changed (a card was drawn, a cover arrived)
+  onCover: ((place: number) => void) | null = null; // this place's cover is in (or there is none to wait for)
 
   constructor() {
     const w = SURF_W * TEX_SCALE;
@@ -69,6 +70,7 @@ export class GlobeTexture {
   dispose() {
     this.dead = true;
     this.onChange = null;
+    this.onCover = null;
     this.surface = null;
   }
   // the current picture as an image that does not live on this thread's GPU context
@@ -135,12 +137,14 @@ export class GlobeTexture {
           if (this.dead || this.drawn[i] !== key) return; // gone, or the place shows something else now
           if (!img) continue;
           this.card(p, it, img);
+          this.onCover?.(i);
           this.onChange?.();
           return;
         } catch {
           // try the next size; with no cover at all the card keeps its coloured tile with the first letter
         }
       }
+      if (!this.dead && this.drawn[i] === key) this.onCover?.(i);
     })();
   }
 
@@ -249,13 +253,9 @@ export class GlobeTexture {
     text(c, it.title, x + pad, ty, cw, titleSize, 700, '#FFFFFF');
     if (it.kind === 'song') text(c, it.artist, x + pad, ty + titleSize * 1.28, cw, subSize, 500, 'rgba(255,255,255,0.6)');
     else {
-      // the "Playlist" / "Album" tag
-      const label = it.listKind === 'album' ? 'Album' : 'Playlist';
-      const tagH = subSize * 1.45;
-      const tagW = Math.min(cw, subSize * (label.length * 0.62 + 1.2));
-      paint.setColor(Skia.Color('rgba(255,255,255,0.18)'));
-      c.drawRRect(Skia.RRectXY(Skia.XYWHRect(x + pad, ty + titleSize * 1.32, tagW, tagH), tagH * 0.42, tagH * 0.42), paint);
-      text(c, label, x + pad + subSize * 0.55, ty + titleSize * 1.32 + tagH * 0.12, tagW, subSize * 0.9, 600, '#FFFFFF');
+      // 10/12 (Tyson: the pill tag looked generated): a playlist or album says so in the plain second line, where a
+      // song has its artist
+      text(c, it.listKind === 'album' ? 'Album' : 'Playlist', x + pad, ty + titleSize * 1.28, cw, subSize, 500, 'rgba(255,255,255,0.6)');
     }
   }
 }

@@ -54,6 +54,8 @@ export function MyCollectionScreen() {
 
   // the flat picture of the surface; rebuilt in small steps as cards change and covers arrive
   const tex = useRef<GlobeTexture | null>(null);
+  // places that were just filled and are still raised, waiting for their cover
+  const pending = useRef(new Map<number, { at: number; ready: boolean }>());
   const [image, setImage] = useState<SkImage | null>(null);
   useEffect(() => {
     const g = new GlobeTexture();
@@ -62,6 +64,17 @@ export function MyCollectionScreen() {
     const snap = () => {
       timer = null;
       setImage(g.image());
+      // cards that were waiting for their new content: it is in the picture now, let them clear and sink back
+      const now = Date.now();
+      pending.current.forEach((p, place) => {
+        if (!p.ready) return;
+        pending.current.delete(place);
+        setTimeout(() => globe.current?.settle(place), Math.max(80, 460 - (now - p.at)));
+      });
+    };
+    g.onCover = (place) => {
+      const p = pending.current.get(place);
+      if (p) p.ready = true;
     };
     g.onChange = () => {
       if (!timer) timer = setTimeout(snap, 300); // covers arrive in bursts: one new picture per burst
@@ -87,18 +100,22 @@ export function MyCollectionScreen() {
   const [libOpen, setLibOpen] = useState(false);
   const [detail, setDetail] = useState<number | null>(null);
 
-  // 10/12 (Tyson): the Library sheet stays open so several songs can be picked in a row. "+" turns into a green tick
-  // and the song shows up on the globe, which glides so the new card lands in the strip above the sheet. Tapping a
-  // tick takes the song out again.
+  // 10/12 (Tyson): the Library sheet stays open so several songs can be picked in a row; "+" turns into a green tick.
+  // The globe does not move: a free card right where the user is looking (the strip above the sheet) rises, fades to
+  // a soft veil, turns into the picked song under it, then clears and sinks back. Tapping a tick takes the song out.
   const { height: screenH } = useWindowDimensions();
   const add = (it: CollectionItem) => {
-    const has = getCollection().findIndex((s) => s && itemKey(s) === itemKey(it));
+    const cur = getCollection();
+    const has = cur.findIndex((s) => s && itemKey(s) === itemKey(it));
     if (has >= 0) {
       removeFromCollection(has);
       hapticTick();
       return;
     }
-    const at = addToCollection(it, target ?? undefined);
+    const free: number[] = [];
+    cur.forEach((s, i) => !s && free.push(i));
+    const near = target !== null && !cur[target] ? target : globe.current?.nearest(free, libOpen ? screenH * 0.3 : 0) ?? -1;
+    const at = addToCollection(it, near >= 0 ? near : undefined);
     setTarget(null);
     if (at === -1) {
       Alert.alert(t('collection.fullTitle'), t('collection.fullMsg', { max: String(CAPACITY) }), [
@@ -109,7 +126,15 @@ export function MyCollectionScreen() {
     }
     if (at < 0) return;
     hapticSnap();
-    globe.current?.face(at, () => globe.current?.pop(at), screenH * 0.3);
+    globe.current?.raise(at);
+    pending.current.set(at, { at: Date.now(), ready: !it.thumb });
+    // a cover that never arrives must not leave the card raised
+    setTimeout(() => {
+      const p = pending.current.get(at);
+      if (!p) return;
+      pending.current.delete(at);
+      globe.current?.settle(at);
+    }, 2200);
   };
 
   const onTap = (place: number) => {
@@ -191,13 +216,10 @@ export function MyCollectionScreen() {
               <Thumb uri={shown.thumb} title={shown.title} size={216} radius={32} />
               <Text numberOfLines={2} style={{ color: INK, fontSize: 22, fontWeight: '800', marginTop: 16, alignSelf: 'stretch' }}>{shown.title}</Text>
               <Text numberOfLines={1} style={{ color: '#C2BFD0', fontSize: 15, marginTop: 4, alignSelf: 'stretch' }}>
-                {shown.kind === 'song' ? shown.artist : shown.count && /^\d+$/.test(shown.count) ? t('sheet.songsCount', { n: shown.count }) : shown.count ?? ''}
+                {shown.kind === 'song'
+                  ? shown.artist
+                  : [t(shown.listKind === 'album' ? 'collection.tagAlbum' : 'collection.tagPlaylist'), shown.count && /^\d+$/.test(shown.count) ? t('sheet.songsCount', { n: shown.count }) : shown.count].filter(Boolean).join(' · ')}
               </Text>
-              {shown.kind === 'list' && (
-                <View style={styles.tag}>
-                  <Text style={{ color: INK, fontSize: 12, fontWeight: '600' }}>{t(shown.listKind === 'album' ? 'collection.tagAlbum' : 'collection.tagPlaylist')}</Text>
-                </View>
-              )}
               <View style={{ flexDirection: 'row', gap: 8, marginTop: 16, alignSelf: 'stretch' }}>
                 <Tap kind="button" radius={22} onPress={play} style={[styles.btn, { backgroundColor: INK }]}>
                   <Text style={{ color: '#111111', fontSize: 14, fontWeight: '700' }}>{t(shown.kind === 'song' ? 'collection.play' : 'collection.open')}</Text>
@@ -330,7 +352,6 @@ const styles = StyleSheet.create({
   hint: { position: 'absolute', alignSelf: 'center', paddingHorizontal: 14, paddingVertical: 8, borderRadius: 16, backgroundColor: 'rgba(20,18,30,0.78)', maxWidth: '92%' },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center' },
   card: { width: 248, borderRadius: 44, borderCurve: 'continuous', padding: 16, backgroundColor: 'rgba(58,54,72,0.94)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.18)', alignItems: 'center' },
-  tag: { alignSelf: 'flex-start', marginTop: 8, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 10, backgroundColor: 'rgba(255,255,255,0.16)' },
   btn: { flex: 1, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   ghost: { backgroundColor: 'rgba(255,255,255,0.14)' },
   sheet: { height: '74%', borderTopLeftRadius: 28, borderTopRightRadius: 28, borderCurve: 'continuous', overflow: 'hidden' },
