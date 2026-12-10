@@ -16,6 +16,7 @@ import { setAutoLensHandler, setAutoLensState } from '../components/glass/autoLe
 import { Edge, HomeSection, LibraryLayout, MiniAnchor, Position, TabId, Theme, TrendingRange } from './types';
 import { deviceCountry, deviceTrendingRegion } from './deviceRegion';
 import { useCountry } from '../data/country';
+import { rebaseAppFile } from '../data/files';
 import type { TrendingRegion } from './types';
 
 const STORAGE_KEY = 'zyx:theme';
@@ -153,7 +154,7 @@ function sanitize(t: Theme): Theme {
     background: {
       ...t.background,
       type: (BG_TYPES as readonly string[]).includes(t.background.type) ? t.background.type : 'preset',
-      uri: typeof t.background.uri === 'string' ? t.background.uri : '',
+      uri: typeof t.background.uri === 'string' ? rebaseAppFile(t.background.uri) : '',
       dim: clampN(t.background.dim, 0, 0.8, d.background.dim),
     },
     style: t.style === 'pop' ? 'pop' : 'glass',

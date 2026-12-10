@@ -23,3 +23,19 @@ export function deleteAppFile(uri: string) {
     if (f.exists) f.delete();
   } catch {}
 }
+
+// A file the app saved earlier is remembered by its full path, and on iOS that path holds the app's container id, which
+// changes when a new build is installed. The file is still there, under the new container: point the saved path at the
+// current Documents folder. (10/12/2026: after installing a new Lab build the photo background was "no such file".)
+export function rebaseAppFile(uri: string): string {
+  if (Platform.OS === 'web' || !uri || !uri.startsWith('file://')) return uri;
+  try {
+    const { Paths } = require('expo-file-system') as typeof import('expo-file-system');
+    const root = Paths.document.uri.replace(/\/+$/, '');
+    if (uri.startsWith(root + '/')) return uri;
+    const at = uri.indexOf('/Documents/');
+    return at < 0 ? uri : root + uri.slice(at + '/Documents'.length);
+  } catch {
+    return uri;
+  }
+}

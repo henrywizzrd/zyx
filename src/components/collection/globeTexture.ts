@@ -78,19 +78,45 @@ export class GlobeTexture {
     return snap.makeNonTextureImage() ?? snap;
   }
 
-  // bring the picture in line with the collection: redraw only the places whose content changed
+  // bring the picture in line with the collection: redraw only the places whose content changed. Many changes at once
+  // (the first build draws every card) are spread over several turns of the JS thread, a batch at a time, so opening
+  // the screen does not freeze the app.
+  private queue: number[] = [];
+  private items: (CollectionItem | null)[] = [];
+  private pumping = false;
   sync(items: (CollectionItem | null)[]) {
-    let changed = false;
-    PLACES.forEach((p, i) => {
+    this.items = items;
+    PLACES.forEach((_, i) => {
       const it = items[i] ?? null;
       const key = it ? itemKey(it) : null;
-      if (this.drawn[i] === key) return;
-      this.drawn[i] = key;
-      this.card(p, it, null);
-      changed = true;
-      if (it?.thumb) this.loadCover(i, it);
+      if (this.drawn[i] !== key && !this.queue.includes(i)) this.queue.push(i);
     });
-    if (changed) this.onChange?.();
+    if (this.queue.length <= 6) this.pump(6);
+    else if (!this.pumping) {
+      this.pumping = true;
+      const step = () => {
+        if (this.dead) return;
+        this.pump(14);
+        if (this.queue.length) setTimeout(step, 0);
+        else this.pumping = false;
+      };
+      setTimeout(step, 0);
+    }
+  }
+  private pump(max: number) {
+    let n = 0;
+    while (this.queue.length && n < max) {
+      const i = this.queue.shift()!;
+      const it = this.items[i] ?? null;
+      const key = it ? itemKey(it) : null;
+      if (this.drawn[i] === key) continue;
+      this.drawn[i] = key;
+      this.card(PLACES[i], it, null);
+      if (it?.thumb) this.loadCover(i, it);
+      n++;
+    }
+    // one picture when the batch run is over, not one per batch (taking the picture is the slow part)
+    if (n && !this.queue.length) this.onChange?.();
   }
 
   private loadCover(i: number, it: CollectionItem) {

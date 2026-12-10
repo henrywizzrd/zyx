@@ -22,7 +22,6 @@ import { CAPACITY, addToCollection, collectionHas, removeFromCollection, songOf,
 import { Globe, type GlobeHandle } from '../components/collection/Globe';
 import { GlobeTexture } from '../components/collection/globeTexture';
 import { Tap } from '../components/Tap';
-import { useContentInsets } from '../components/FloatingDock';
 import { hapticPress, hapticSnap, hapticTick } from '../components/haptics';
 import { showToast } from '../components/toastBridge';
 
@@ -46,7 +45,6 @@ function Thumb({ uri, title, size, radius }: { uri?: string; title: string; size
 export function MyCollectionScreen() {
   const t = useT();
   const insets = useSafeAreaInsets();
-  const pad = useContentInsets(); // keeps the hint clear of the floating dock and mini player
   const { pop: popPage, push } = useNav();
   const goBack = useAnimatedBack() ?? popPage;
   const { playTrack } = usePlayerPick('playTrack');
@@ -66,7 +64,7 @@ export function MyCollectionScreen() {
       setImage(g.image());
     };
     g.onChange = () => {
-      if (!timer) timer = setTimeout(snap, 220); // covers arrive in bursts: one new picture per burst
+      if (!timer) timer = setTimeout(snap, 300); // covers arrive in bursts: one new picture per burst
     };
     return () => {
       if (timer) clearTimeout(timer);
@@ -74,8 +72,13 @@ export function MyCollectionScreen() {
       tex.current = null;
     };
   }, []);
+  const first = useRef(true);
   useEffect(() => {
-    tex.current?.sync(items);
+    if (!first.current) return void tex.current?.sync(items);
+    // the first build waits for the page to finish sliding in, so the two do not fight for the JS thread
+    first.current = false;
+    const id = setTimeout(() => tex.current?.sync(items), 380);
+    return () => clearTimeout(id);
   }, [items]);
 
   const [editing, setEditing] = useState(false);
@@ -150,8 +153,9 @@ export function MyCollectionScreen() {
   return (
     <View style={{ flex: 1, backgroundColor: '#07060B' }}>
       <Globe ref={globe} image={image} picked={editing ? picked : target} onTap={onTap} />
-      {/* top and bottom fade so the header and the hint stay readable over the cards */}
-      <View pointerEvents="none" style={[styles.fadeTop, { height: insets.top + 110 }]} />
+      {/* a fade at the top so the header and the hint (10/12: moved up here, the dock covered it at the bottom) stay
+          readable over the cards */}
+      <View pointerEvents="none" style={[styles.fadeTop, { height: insets.top + 150 }]} />
 
       <View pointerEvents="box-none" style={[styles.header, { paddingTop: insets.top + 8 }]}>
         <Tap kind="button" radius={20} onPress={goBack} accessibilityLabel={t('common.close')} style={styles.round}>
@@ -169,12 +173,12 @@ export function MyCollectionScreen() {
         </Tap>
       </View>
 
-      <View pointerEvents="none" style={[styles.hint, { bottom: Math.max(insets.bottom + 24, pad.bottom + 12) }]}>
+      <View pointerEvents="none" style={[styles.hint, { top: insets.top + 74 }]}>
         <Text numberOfLines={1} style={{ color: '#D6D3E2', fontSize: 12, fontWeight: '500' }}>{t(editing ? 'collection.hintEdit' : 'collection.hint')}</Text>
       </View>
 
       {flying && (
-        <Animated.View pointerEvents="none" style={[styles.fly, { bottom: Math.max(insets.bottom + 90, pad.bottom + 70) }, flyStyle]}>
+        <Animated.View pointerEvents="none" style={[styles.fly, { bottom: insets.bottom + 190 }, flyStyle]}>
           <Thumb uri={flying.thumb} title={flying.title} size={72} radius={16} />
         </Animated.View>
       )}

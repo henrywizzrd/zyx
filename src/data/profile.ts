@@ -3,6 +3,7 @@ import { useMemo } from 'react';
 import { kvGet, kvSet, useDbVersion } from './db';
 import { profile as mockProfile } from './mock';
 import { currentAccount } from './auth';
+import { rebaseAppFile } from './files';
 
 // Hồ sơ RIÊNG của từng tài khoản (trước đây cả máy dùng chung một hồ sơ → 3 tài khoản cùng tên, cùng ảnh):
 //  - Khách: lưu trong máy như cũ
@@ -31,7 +32,10 @@ export function getProfile(): Profile {
   const acc = currentAccount();
   // Tài khoản mới chưa đặt tên: dùng username làm tên và #tag
   const base = acc ? { ...mockProfile, name: acc.username, tag: acc.username } : mockProfile;
-  return { ...base, ...(kvGet<Partial<Profile>>(key()) ?? {}) };
+  const saved = { ...(kvGet<Partial<Profile>>(key()) ?? {}) } as Record<string, unknown>;
+  // photos saved on the device: their path changes when a new build is installed (see rebaseAppFile)
+  for (const k of Object.keys(saved)) if (typeof saved[k] === 'string' && (saved[k] as string).startsWith('file://')) saved[k] = rebaseAppFile(saved[k] as string);
+  return { ...base, ...(saved as Partial<Profile>) };
 }
 
 function writeLocal(patch: Partial<Profile>) {
