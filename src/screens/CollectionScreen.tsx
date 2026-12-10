@@ -685,8 +685,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
 
   // User playlist: hold a song and drag it up/down to reorder. Only the rows near the screen are mounted
   // (Reorderable windowed, 30/11), so long playlists can be reordered too; above REORDER_MAX the plain list is kept.
-  // (not while A–Z is on: the shown order isn't the playlist's own order then)
-  if (!az && (local || page.source === 'liked') && rows.length > 0 && rows.length <= REORDER_MAX) {
+  // A–Z uses this same list with dragging off (10/12): switching to another list on each press re-mounted everything,
+  // which flashed and jumped back to the top; here the rows slide to their new places and the scroll stays put
+  if ((local || page.source === 'liked') && rows.length > 0 && rows.length <= REORDER_MAX) {
     // ids stay the same across a reorder (track id + nth copy of it), so rows don't re-mount when the order is saved
     const seen = new Map<string, number>();
     const items = rows.map((r, i) => {
@@ -703,7 +704,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           <Reorderable
             key={`reorder:${Math.round(width)}`}
             data={items}
-            enabled
+            enabled={!az}
             columns={1}
             cellWidth={width - 2 * (pad.left + 16)}
             gapX={0}
@@ -712,7 +713,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             windowed
             renderItem={(it) => (
               <View style={popMode.on ? null : { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: border }}>
-                <SongRow item={it.row} playing={it.row.id === track.id} isLiked={liked.has(it.row.id)} dl={downloadState(it.row.id)} dlProgress={downloadProgress(it.row.id)} showThumb handlers={handlers} colors={theme.colors} shape={theme.buttonShape} longPressMenu={false} />
+                <SongRow item={it.row} playing={it.row.id === track.id} isLiked={liked.has(it.row.id)} dl={downloadState(it.row.id)} dlProgress={downloadProgress(it.row.id)} showThumb handlers={handlers} colors={theme.colors} shape={theme.buttonShape} longPressMenu={az} />
               </View>
             )}
             onReorder={(ids) => (local ? reorderPlaylist(page.id, ids.map((id) => posOf.get(id)!)) : reorderLiked(ids.map((id) => trackOf.get(id)!)))}
