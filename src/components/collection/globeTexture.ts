@@ -4,7 +4,8 @@
 // Drawn with Skia off screen at 2x. Covers are downloaded one at a time, drawn in, and released (a decoded cover is
 // never kept), and the finished picture is handed out as a plain image the screen's canvas can use.
 import { Platform } from 'react-native';
-import { ClipOp, PaintStyle, Skia, TextAlign, TileMode, type SkCanvas, type SkImage, type SkSurface } from '@shopify/react-native-skia';
+import { ClipOp, FilterMode, MipmapMode, PaintStyle, Skia, TextAlign, TileMode, type SkCanvas, type SkImage, type SkSurface } from '@shopify/react-native-skia';
+import { thumbCandidates } from '../Cover';
 import { PLACES, PLACE_GAP, SURF_H, SURF_W, itemKey, type CollectionItem, type Place } from '../../data/collection';
 
 export const TEX_SCALE = 2;
@@ -123,14 +124,22 @@ export class GlobeTexture {
     const key = itemKey(it);
     const url = it.thumb!;
     (async () => {
-      try {
-        const data = await Skia.Data.fromURI(url);
-        const img = Skia.Image.MakeImageFromEncoded(data);
-        if (!img || this.dead || this.drawn[i] !== key) return; // gone, or the place shows something else now
-        this.card(PLACES[i], it, img);
-        this.onChange?.();
-      } catch {
-        // no cover: the card keeps its coloured tile with the first letter
+      // 10/12: the saved link is a small thumbnail (it looked blurry on a large card): ask for a big version first and
+      // fall back to smaller ones
+      const p = PLACES[i];
+      const want = Math.min(720, Math.round(p.w * TEX_SCALE * 1.2));
+      for (const u of thumbCandidates(url, want)) {
+        try {
+          const data = await Skia.Data.fromURI(u);
+          const img = Skia.Image.MakeImageFromEncoded(data);
+          if (this.dead || this.drawn[i] !== key) return; // gone, or the place shows something else now
+          if (!img) continue;
+          this.card(p, it, img);
+          this.onChange?.();
+          return;
+        } catch {
+          // try the next size; with no cover at all the card keeps its coloured tile with the first letter
+        }
       }
     })();
   }
@@ -166,9 +175,28 @@ export class GlobeTexture {
     const body = Skia.RRectXY(Skia.XYWHRect(x, y, w, h), r, r);
     const top = it ? hsl(hue, 0.4, 0.31) : Skia.Color('#3B3944');
     const bot = it ? hsl(hue, 0.46, 0.15) : Skia.Color('#222029');
-    paint.setShader(Skia.Shader.MakeLinearGradient({ x: 0, y }, { x: 0, y: y + h }, [top, bot], null, TileMode.Clamp));
-    c.drawRRect(body, paint);
-    paint.setShader(null);
+    if (cover) {
+      // 10/12 (Tyson): the card takes its colour from its own cover — the cover blown up and blurred behind
+      // everything, darkened towards the bottom so the title stays readable
+      const iw = cover.width();
+      const ih = cover.height();
+      const side = Math.min(iw, ih);
+      const sigma = w * 0.16;
+      const grow = sigma * 2.5; // drawn larger than the card so the blur's faded edge falls outside it
+      const blur = Skia.Paint();
+      blur.setImageFilter(Skia.ImageFilter.MakeBlur(sigma, sigma, TileMode.Clamp, null));
+      c.save();
+      c.clipRRect(body, ClipOp.Intersect, true);
+      c.drawImageRectOptions(cover, Skia.XYWHRect((iw - side) / 2, (ih - side) / 2, side, side), Skia.XYWHRect(x - grow, y - grow - (h - w) / 2, h + grow * 2, h + grow * 2), FilterMode.Linear, MipmapMode.None, blur);
+      paint.setShader(Skia.Shader.MakeLinearGradient({ x: 0, y }, { x: 0, y: y + h }, [Skia.Color('rgba(0,0,0,0.22)'), Skia.Color('rgba(0,0,0,0.58)')], null, TileMode.Clamp));
+      c.drawRect(Skia.XYWHRect(x, y, w, h), paint);
+      paint.setShader(null);
+      c.restore();
+    } else {
+      paint.setShader(Skia.Shader.MakeLinearGradient({ x: 0, y }, { x: 0, y: y + h }, [top, bot], null, TileMode.Clamp));
+      c.drawRRect(body, paint);
+      paint.setShader(null);
+    }
     const line = Skia.Paint();
     line.setAntiAlias(true);
     line.setStyle(PaintStyle.Stroke);
@@ -202,7 +230,7 @@ export class GlobeTexture {
       const iw = cover.width();
       const ih = cover.height();
       const side = Math.min(iw, ih);
-      c.drawImageRect(cover, Skia.XYWHRect((iw - side) / 2, (ih - side) / 2, side, side), box, paint);
+      c.drawImageRectOptions(cover, Skia.XYWHRect((iw - side) / 2, (ih - side) / 2, side, side), box, FilterMode.Linear, MipmapMode.None, paint);
     } else {
       paint.setShader(Skia.Shader.MakeLinearGradient({ x: box.x, y: box.y }, { x: box.x + cw, y: box.y + cw }, [hsl(hue, 0.72, 0.58), hsl((hue + 48) % 360, 0.7, 0.34)], null, TileMode.Clamp));
       c.drawRect(box, paint);

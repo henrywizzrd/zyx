@@ -7,7 +7,6 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Alert, FlatList, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
-import { Image } from 'expo-image';
 import type { SkImage } from '@shopify/react-native-skia';
 import Animated, { Easing, FadeIn, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -22,6 +21,7 @@ import { CAPACITY, addToCollection, collectionHas, removeFromCollection, songOf,
 import { Globe, type GlobeHandle } from '../components/collection/Globe';
 import { GlobeTexture } from '../components/collection/globeTexture';
 import { Tap } from '../components/Tap';
+import { SmartImage } from '../components/Cover';
 import { hapticPress, hapticSnap, hapticTick } from '../components/haptics';
 import { showToast } from '../components/toastBridge';
 
@@ -37,7 +37,7 @@ const listOf = (e: LibraryEntry): CollectionList | null =>
 function Thumb({ uri, title, size, radius }: { uri?: string; title: string; size: number; radius: number }) {
   return (
     <View style={{ width: size, height: size, borderRadius: radius, borderCurve: 'continuous', overflow: 'hidden', backgroundColor: 'rgba(255,255,255,0.12)', alignItems: 'center', justifyContent: 'center' }}>
-      {uri ? <Image source={{ uri }} style={StyleSheet.absoluteFill} contentFit="cover" /> : <Text style={{ color: INK, fontSize: size * 0.4, fontWeight: '800' }}>{(title.trim()[0] ?? '♪').toUpperCase()}</Text>}
+      {uri ? <SmartImage url={uri} size={size * 3} style={StyleSheet.absoluteFill} /> : <Text style={{ color: INK, fontSize: size * 0.4, fontWeight: '800' }}>{(title.trim()[0] ?? '♪').toUpperCase()}</Text>}
     </View>
   );
 }
