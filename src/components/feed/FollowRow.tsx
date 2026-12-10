@@ -116,7 +116,7 @@ function PersonPopup({ person, onClose }: { person: Person | null; onClose: () =
   useEffect(() => setPosts(person?.posts ?? []), [person]);
   useEffect(() => onPostPatch((p) => setPosts((l) => applyPatch(l, p))), []);
   return (
-    <Modal visible={!!person} transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={!!person} transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
       {person && (
         <View style={StyleSheet.absoluteFill}>
           <BlurView intensity={30} tint="dark" style={StyleSheet.absoluteFill} />

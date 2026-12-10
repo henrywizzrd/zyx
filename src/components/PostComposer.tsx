@@ -84,7 +84,7 @@ export function PostComposer({ visible, onClose, initial }: { visible: boolean; 
   const left = POST_MAX - body.length;
 
   return (
-    <Modal visible={visible} animationType="slide" presentationStyle="pageSheet" onRequestClose={onClose}>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={visible} animationType="slide" presentationStyle="pageSheet" onRequestClose={onClose}>
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, backgroundColor: bg }}>
         {/* Thanh trên: Huỷ | Bài mới | Đăng */}
         <View style={[styles.top, { borderBottomColor: border, paddingTop: Platform.OS === 'ios' ? 14 : insets.top + 10 }]}>

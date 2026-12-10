@@ -4,6 +4,7 @@
 // into that exact place. A tap on a filled card shows it large with Play / Move / Remove. Edit: tap an item, then tap
 // where it goes (two items swap). Private, kept on the device (data/collection.ts).
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { useScreenSize } from '../components/ScreenSize';
 import { ActivityIndicator, Alert, FlatList, Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
@@ -105,7 +106,7 @@ export function MyCollectionScreen() {
   // 10/12 (Tyson): the Library sheet stays open so several songs can be picked in a row; "+" turns into a green tick.
   // The globe does not move: a free card right where the user is looking (the strip above the sheet) rises, fades to
   // a soft veil, turns into the picked song under it, then clears and sinks back. Tapping a tick takes the song out.
-  const { height: screenH } = useWindowDimensions();
+  const { height: screenH } = useScreenSize();
   const add = (it: CollectionItem) => {
     const cur = getCollection();
     const has = cur.findIndex((s) => s && itemKey(s) === itemKey(it));
@@ -219,7 +220,7 @@ export function MyCollectionScreen() {
       <ListPopup item={listPop} onClose={() => setListPop(null)} />
 
       {/* a filled card, large */}
-      <Modal visible={!!shown} transparent animationType="fade" statusBarTranslucent onRequestClose={() => setDetail(null)}>
+      <Modal visible={!!shown} transparent animationType="fade" statusBarTranslucent supportedOrientations={['portrait', 'landscape']} onRequestClose={() => setDetail(null)}>
         <View style={styles.center}>
           <BlurView intensity={22} tint="dark" style={StyleSheet.absoluteFill} />
           <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(5,4,10,0.5)' }]} />
@@ -270,7 +271,7 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
   const canOpen = (e: LibraryEntry) => e.kind === 'liked' || e.kind === 'local';
 
   return (
-    <Modal visible={visible} transparent animationType="slide" statusBarTranslucent onRequestClose={() => (inside ? setInside(null) : onClose())}>
+    <Modal visible={visible} transparent animationType="slide" statusBarTranslucent supportedOrientations={['portrait', 'landscape']} onRequestClose={() => (inside ? setInside(null) : onClose())}>
       <View style={{ flex: 1, justifyContent: 'flex-end' }}>
         <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel={t('common.close')} />
         <View style={styles.sheet}>
@@ -391,7 +392,7 @@ function ListPopup({ item, onClose }: { item: CollectionList | null; onClose: ()
     onClose();
   };
   return (
-    <Modal visible={!!item} transparent animationType="fade" statusBarTranslucent onRequestClose={onClose}>
+    <Modal visible={!!item} transparent animationType="fade" statusBarTranslucent supportedOrientations={['portrait', 'landscape']} onRequestClose={onClose}>
       <View style={styles.center}>
         <BlurView intensity={22} tint="dark" style={StyleSheet.absoluteFill} />
         <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(5,4,10,0.5)' }]} />

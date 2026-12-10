@@ -41,7 +41,7 @@ const useOpen = () => useSyncExternalStore((f) => (subs.add(f), () => subs.delet
 export function QrSheetHost() {
   const shown = useOpen();
   return (
-    <Modal visible={shown} transparent animationType="fade" statusBarTranslucent onRequestClose={() => set(false)}>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible={shown} transparent animationType="fade" statusBarTranslucent onRequestClose={() => set(false)}>
       {shown && <QrCard />}
     </Modal>
   );

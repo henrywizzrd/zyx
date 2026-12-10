@@ -8,6 +8,7 @@
 //  - the QR button opens my QR code (scan from there to add a friend)
 // Everything comes from the play history on this phone (works offline).
 import React, { useMemo, useState } from 'react';
+import { useScreenSize } from '../components/ScreenSize';
 import { PixelRatio, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../i18n';
@@ -45,7 +46,10 @@ export function MuseumScreen() {
   const df = useDisplayFont();
   const sheet = useActionSheet();
   const dbv = useDbVersion();
-  const { width } = useWindowDimensions();
+  // the page's own size: sideways it is narrower than the window (notch strip + dock column)
+  const { width, height } = useScreenSize();
+  const landscape = width > height;
+  const leftW = Math.round(Math.min(290, Math.max(250, width * 0.34)));
   const { playTrack } = usePlayerPick('playTrack');
   const { open } = useOpenContext();
   const now = new Date();
@@ -73,7 +77,7 @@ export function MuseumScreen() {
   const days = new Date(ym.y, ym.m + 1, 0).getDate();
   const cells: (number | null)[] = [...Array(lead).fill(null), ...Array.from({ length: days }, (_, i) => i + 1)];
   while (cells.length % 7) cells.push(null);
-  const cellW = Math.floor((Math.min(width, 520) - PAD * 2 - 6 * 6) / 7);
+  const cellW = Math.floor(((landscape ? width - leftW : Math.min(width, 520)) - PAD * 2 - 6 * 6) / 7);
   const weekdays = Array.from({ length: 7 }, (_, i) => new Date(2024, 0, 1 + i).toLocaleDateString(locale, { weekday: 'short' }).toUpperCase());
 
   // the open day's deck: its playlist first, then its songs
@@ -150,10 +154,8 @@ export function MuseumScreen() {
   const edge = coverEdge(24);
   const deckTitle = openDay ? new Date(`${openDay}T12:00:00`).toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' }) : '';
 
-  return (
-    <View style={StyleSheet.absoluteFill}>
-      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding + 20 }}>
-        <View style={{ paddingHorizontal: PAD }}>
+  // Pieces shared by the upright page and the sideways one (10/12)
+  const headEl = (
           <View style={styles.head}>
             {glassBtn('chevron-back', t('common.back'), goBack)}
             <View style={{ flex: 1 }}>
@@ -162,7 +164,8 @@ export function MuseumScreen() {
             </View>
             {glassBtn('qr-code-outline', t('profile.myQr'), openMyQr)}
           </View>
-
+  );
+  const monthNavEl = (
           <View style={styles.monthNav}>
             <Tap kind="button" radius={16} onPress={() => setYm(({ y, m }) => (m === 0 ? { y: y - 1, m: 11 } : { y, m: m - 1 }))} hitSlop={10} accessibilityLabel={t('museum.prev')}>
               <Ionicons name="chevron-back" size={20} color={text} />
@@ -172,7 +175,9 @@ export function MuseumScreen() {
               <Ionicons name="chevron-forward" size={20} color={text} />
             </Tap>
           </View>
-
+  );
+  const calendarEl = (
+    <>
           <View style={[styles.grid, { marginTop: 14 }]}>
             {weekdays.map((w) => (
               <View key={w} style={[styles.wd, { width: cellW, backgroundColor: surface }, isPop && { borderWidth: 1.5, borderColor: ink }]}>
@@ -189,8 +194,10 @@ export function MuseumScreen() {
               <Text style={{ color: text, fontSize: 13, fontWeight: '700' }}>{t('museum.hours', { n: Math.round((total / 60) * 10) / 10 })}</Text>
             </View>
           </View>
-        </View>
-
+    </>
+  );
+  const boardEl = (
+    <>
         {/* Today's board */}
         <View style={[styles.board, { backgroundColor: surface }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
           <View style={styles.boardHead}>
@@ -230,7 +237,36 @@ export function MuseumScreen() {
             <Text style={{ color: textSecondary, fontSize: 14, marginTop: 12 }}>{t('museum.nothingToday')}</Text>
           )}
         </View>
+    </>
+  );
+
+  return (
+    <View style={StyleSheet.absoluteFill}>
+      {landscape ? (
+        // Sideways (approved mock, 10/12): left = title + Today's board, right = the month calendar; each scrolls alone
+        <View style={{ flex: 1, flexDirection: 'row' }}>
+          <ScrollView style={{ width: leftW, flexGrow: 0 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding + 20, paddingHorizontal: PAD - 8 }}>
+            <View style={{ paddingHorizontal: 8 }}>{headEl}</View>
+            {boardEl}
+          </ScrollView>
+          <ScrollView style={{ flex: 1 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + 4, paddingBottom: insets.bottom + insets.endPadding + 20, paddingHorizontal: PAD }}>
+            {monthNavEl}
+            {calendarEl}
+          </ScrollView>
+        </View>
+      ) : (
+      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: insets.top + 8, paddingBottom: insets.bottom + insets.endPadding + 20 }}>
+        <View style={{ paddingHorizontal: PAD }}>
+          {headEl}
+
+          {monthNavEl}
+
+          {calendarEl}
+        </View>
+
+        {boardEl}
       </ScrollView>
+      )}
 
       <CardDeck
         open={!!openDay}

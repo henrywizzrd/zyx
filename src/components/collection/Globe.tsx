@@ -5,7 +5,8 @@
 // Everything that moves (position, zoom, the glow on a card) is a shared value read on the UI thread; React does not
 // re-render while the globe is dragged.
 import React, { forwardRef, useImperativeHandle, useMemo, useRef } from 'react';
-import { StyleSheet, useWindowDimensions } from 'react-native';
+import { StyleSheet } from 'react-native';
+import { useScreenSize } from '../ScreenSize';
 import { Canvas, FilterMode, MipmapMode, Picture, Skia, TileMode, type SkImage, type SkPicture } from '@shopify/react-native-skia';
 import Animated, { Easing, cancelAnimation, useDerivedValue, useFrameCallback, useSharedValue, withDelay, withSequence, withTiming, type SharedValue } from 'react-native-reanimated';
 import { GestureDetector, usePanGesture, useLongPressGesture, usePinchGesture, useSimultaneousGestures, useTapGesture } from 'react-native-gesture-handler';
@@ -89,7 +90,9 @@ export type GlobeHandle = {
 type Props = { image: SkImage | null; picked: number | null; onTap: (place: number) => void; onHold?: (place: number) => void };
 
 export const Globe = forwardRef<GlobeHandle, Props>(function Globe({ image, picked, onTap, onHold }, ref) {
-  const { width: W, height: H } = useWindowDimensions();
+  // the page's own size (10/12): sideways the page is narrower than the window (notch strip + dock column), and the
+  // globe's centre and taps are measured in the page
+  const { width: W, height: H } = useScreenSize();
   const R = Math.max(W, H) * 0.64;
   const camX = useSharedValue(SURF_W / 2);
   const camY = useSharedValue(SURF_H / 2);

@@ -1,4 +1,5 @@
 import { SplitPane } from '../components/SplitPane';
+import { useScreenSize } from '../components/ScreenSize';
 import { GlassScroll } from '../components/glass/scrollContext';
 import { checkNameTag, SESSION_EXPIRED, syncProfile, updateProfile, useProfile, useProfileSyncError } from '../data/profile';
 import { ProfileEditSheet } from '../components/ProfileEditSheet';
@@ -107,6 +108,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     scrollY.value = e.contentOffset.y;
   });
   const pad = useContentInsets();
+  const { width: winW } = useScreenSize(); // sideways: the page's width, for the fixed left column (10/12)
   const session = useSession();
   const profile = useProfile();
   const [editOpen, setEditOpen] = React.useState(false);
@@ -287,7 +289,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   if (landscape) {
     return (
       <SplitPane
-        ratio={0.55}
+        leftWidth={Math.round(Math.min(320, Math.max(280, winW * 0.38)))}
         left={
           <>
             {title}

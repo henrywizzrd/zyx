@@ -73,7 +73,7 @@ export function ProfileEditSheet({
   const translateY = show.interpolate({ inputRange: [0, 1], outputRange: [420, 0] });
 
   return (
-    <Modal visible transparent animationType="none" onRequestClose={onClose} statusBarTranslucent>
+    <Modal supportedOrientations={['portrait', 'landscape']} visible transparent animationType="none" onRequestClose={onClose} statusBarTranslucent>
       {/* Nền mờ nhẹ, bấm ra ngoài để đóng */}
       <Animated.View style={[StyleSheet.absoluteFill, { opacity: show }]}>
         <BlurView intensity={25} tint={glassTint} style={StyleSheet.absoluteFill} />

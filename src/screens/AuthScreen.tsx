@@ -323,7 +323,7 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
       </KeyboardAvoidingView>
 
       {/* Popup: username does not exist yet → create a new account? */}
-      <Modal visible={askCreate} transparent animationType="fade" onRequestClose={() => setAskCreate(false)}>
+      <Modal supportedOrientations={['portrait', 'landscape']} visible={askCreate} transparent animationType="fade" onRequestClose={() => setAskCreate(false)}>
         <View style={styles.backdrop}>
           <Hard radius={22} offset={6} style={styles.dialog}>
             <Ionicons name="alert-circle-outline" size={34} color={OB.ink} />
