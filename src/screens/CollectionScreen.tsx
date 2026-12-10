@@ -7,6 +7,7 @@ import { Stagger } from '../components/Stagger';
 import { loadTrendingSummed, parseTrendingId } from '../data/trending';
 import { FadeBottom } from '../components/FadeBottom';
 import { ActivityIndicator, Image, PixelRatio, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow, squareRadius } from '../components/Glass';
 import { Tap } from '../components/Tap';
 import { Ionicons } from '@expo/vector-icons';
@@ -323,7 +324,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       actions.push({ label: t('col.deleteAction'), icon: 'trash-outline', destructive: true, keepOpen: true, run: confirmDelete });
     }
     sheet.openActions(
-      { title: info.title, subtitle: info.owner?.name || info.subtitle, thumb: info.thumb, icon: page.source === 'liked' ? 'heart' : 'musical-notes' },
+      { title: info.title, subtitle: info.owner?.name || info.subtitle, thumb: info.thumb, icon: page.source === 'liked' ? 'heart' : 'musical-notes', frost: true },
       actions
     );
   };
@@ -363,6 +364,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
 
     </>
   );
+  const plainEdge = { borderWidth: 1, borderColor: textSecondary + '66' };
   const chip = { height: 36, paddingHorizontal: 14, borderRadius: 18, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' } as const;
   const luxActions = (
     <>
@@ -371,10 +373,10 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           <Ionicons name="play" size={18} color={theme.colors.onAccent} />
           <Text style={{ color: theme.colors.onAccent, fontSize: 16, fontWeight: '600' }}>{t('col.play')}</Text>
         </Tap>
-        <Tap kind="button" radius={14} shadow="fill" haptic="light" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel={t('artist.shuffle')} style={[styles.luxBtn, { opacity: rows.length ? 1 : 0.4 }]}>
-          {(p) => (
+        <Tap kind="button" radius={14} shadow="fill" haptic="light" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel={t('artist.shuffle')} style={[styles.luxBtn, plainEdge, { opacity: rows.length ? 1 : 0.4 }]}>
+          {() => (
             <>
-              <GlassFill radius={14} solid={0.45} slab press={p} />
+              {/* 11/12 (Tyson): no glass, a thin outline */}
               <Ionicons name="shuffle" size={20} color={shuffle ? accentText : text} />
               <Text style={{ color: shuffle ? accentText : text, fontSize: 16, fontWeight: '600' }}>{t('col.shuffle')}</Text>
             </>
@@ -382,20 +384,18 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
         </Tap>
       </View>
       <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 8, marginTop: 12, marginBottom: 12 }}>
-        <Tap kind="button" radius={18} shadow="fill" haptic="light" onPress={toggleAz} disabled={!allRows.length} accessibilityLabel={t('col.sortAz')} accessibilityState={{ selected: az }} style={[chip, { opacity: allRows.length ? 1 : 0.4 }]}>
-          {(p) => (
+        <Tap kind="button" radius={18} shadow="fill" haptic="light" onPress={toggleAz} disabled={!allRows.length} accessibilityLabel={t('col.sortAz')} accessibilityState={{ selected: az }} style={[chip, plainEdge, { opacity: allRows.length ? 1 : 0.4 }]}>
+          {() => (
             <>
-              <GlassFill radius={18} solid={0.45} slab press={p} />
               <Ionicons name="swap-vertical" size={16} color={az ? accentText : textSecondary} />
               <Text style={{ color: az ? accentText : text, fontSize: 13, fontWeight: '500' }}>A–Z</Text>
             </>
           )}
         </Tap>
         {/* Download the whole list: not yet → arrow; running → "done/total" (tap to stop); all in → green (tap to remove) */}
-        <Tap kind="button" radius={18} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={t(allDl ? 'col.dlDone' : batch ? 'col.dlStop' : 'col.dlAll')} style={[chip, { opacity: allRows.length ? 1 : 0.4 }]}>
-          {(p) => (
+        <Tap kind="button" radius={18} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={t(allDl ? 'col.dlDone' : batch ? 'col.dlStop' : 'col.dlAll')} style={[chip, plainEdge, { opacity: allRows.length ? 1 : 0.4 }]}>
+          {() => (
             <>
-              <GlassFill radius={18} solid={0.45} slab press={p} />
               {batch ? <ActivityIndicator size="small" color={accentText} /> : <Ionicons name={allDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={18} color={allDl ? DL_GREEN : textSecondary} />}
               <Text style={{ color: text, fontSize: 13, fontWeight: '500', fontVariant: ['tabular-nums'] }}>{batch ? `${batch.done + batch.failed}/${batch.total}` : t(allDl ? 'col.chipDlDone' : 'col.chipDl')}</Text>
             </>
@@ -562,18 +562,18 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       )}
       <View style={{ position: 'absolute', left: -(pad.left + 16), right: -(pad.left + 16), top: 0, height: pad.top + 60 }} pointerEvents="box-none">
         <View style={[styles.topBar, { top: pad.top + 6, left: pad.left + 16, right: pad.right + 16 }]}>
-          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, glassShadow(0.5)]}>
+          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
             {(p) => (
               <>
-                <GlassFill radius={TOP_R} dark press={p} dock />
+                <FrostFill radius={TOP_R} dark wash={0.22} />
                 <Ionicons name="chevron-back" size={24} color="#FFFFFF" />
               </>
             )}
           </Tap>
-          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={openMore} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, glassShadow(0.5)]}>
+          <Tap kind="button" radius={TOP_R} shadow="fill" onPress={openMore} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
             {(p) => (
               <>
-                <GlassFill radius={TOP_R} dark press={p} dock />
+                <FrostFill radius={TOP_R} dark wash={0.22} />
                 <Ionicons name="ellipsis-horizontal" size={22} color="#FFFFFF" />
               </>
             )}
@@ -633,18 +633,18 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       <View style={[StyleSheet.absoluteFill, { flexDirection: 'row' }]}>
         <ScrollView style={{ width: leftW, flexGrow: 0 }} showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 10, paddingBottom: pad.bottom + pad.endPadding, paddingHorizontal: 16 }}>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
-            <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, gs]}>
+            <Tap kind="button" radius={TOP_R} shadow="fill" onPress={goBack} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
               {(p) => (
                 <>
-                  <GlassFill radius={TOP_R} solid={0.45} slab press={p} dock />
+                  <FrostFill radius={TOP_R} />
                   <Ionicons name="chevron-back" size={24} color={text} />
                 </>
               )}
             </Tap>
-            <Tap kind="button" radius={TOP_R} shadow="fill" onPress={openMore} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }, gs]}>
+            <Tap kind="button" radius={TOP_R} shadow="fill" onPress={openMore} hitSlop={10} style={[styles.glassBtn, { borderRadius: TOP_R }]}>
               {(p) => (
                 <>
-                  <GlassFill radius={TOP_R} solid={0.45} slab press={p} dock />
+                  <FrostFill radius={TOP_R} />
                   <Ionicons name="ellipsis-horizontal" size={22} color={text} />
                 </>
               )}

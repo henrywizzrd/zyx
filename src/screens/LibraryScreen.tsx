@@ -33,6 +33,7 @@ import { useRotateEnter } from '../components/rotateEnter';
 import { useDockCollapse } from '../components/dockCollapse';
 import { useRenderProbe } from '../components/JankMonitor';
 import { GlassFill, glassShadow, solidShadow, squareRadius } from '../components/Glass';
+import { FrostFill } from '../components/kit/FrostFill';
 import { Tap } from '../components/Tap';
 import { useDisplayFont } from '../theme/fonts';
 import { POP_ACCENTS, popEdge, popMode, popRow, popThumb } from '../theme/pop';
@@ -583,8 +584,9 @@ export function LibraryScreen() {
             ) : (
               <>
                 {/* glass search field + two round glass buttons (07/12: flat ones disappeared over photo backgrounds) */}
-                <View style={[styles.flatField, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-                  <GlassFill radius={21} solid={0.4} />
+                {/* 11/12 (Tyson): search field and the three round buttons are a light frost (were glass) */}
+                <View style={styles.flatField}>
+                  <FrostFill radius={21} />
                   <Ionicons name="search" size={17} color={textSecondary} />
                   <TextInput
                     value={query}
@@ -602,15 +604,15 @@ export function LibraryScreen() {
                   )}
                 </View>
                 <Tap kind="button" radius={22} onPress={() => setOnlyDownloaded(!onlyDl)} accessibilityLabel={t('lib.onlyDownloaded')} accessibilityState={{ selected: onlyDl }} style={styles.iconBtn}>
-                  <GlassFill radius={22} solid={0.4} />
+                  <FrostFill radius={22} />
                   <Ionicons name={onlyDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={25} color={onlyDl ? theme.colors.accentText : text} />
                 </Tap>
                 <Tap kind="button" radius={22} haptic="select" onPress={cycleView} accessibilityLabel={viewLabel} style={styles.iconBtn}>
-                  <GlassFill radius={22} solid={0.4} />
+                  <FrostFill radius={22} />
                   {viewIcon(text)}
                 </Tap>
                 <Tap kind="button" radius={22} onPress={cycleLayout} accessibilityLabel="layout" style={styles.iconBtn}>
-                  <GlassFill radius={22} solid={0.4} />
+                  <FrostFill radius={22} />
                   <Ionicons name={LAYOUT_ICON[layout]} size={22} color={text} />
                 </Tap>
               </>

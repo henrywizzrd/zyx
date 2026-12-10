@@ -9,6 +9,7 @@ import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from '
 import { Ionicons } from '@expo/vector-icons';
 import { Tap } from '../Tap';
 import { GlassFill, glassShadow } from '../Glass';
+import { FrostFill } from './FrostFill';
 import { useTheme } from '../../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../../theme/pop';
 import { isLightBg } from '../../theme/accents';
@@ -53,8 +54,8 @@ export function SegmentSwitch({ options, index, onChange }: { options: string[];
         pop && { borderWidth: popMode.line, borderColor: popMode.ink },
       ]}
     >
-      {/* glass track on every style (07/12: the flat track vanished over photo backgrounds) */}
-      {!pop && <GlassFill radius={TRACK_H / 2} solid={0.4} />}
+      {/* 11/12 (Tyson): a light frosted track (was glass) */}
+      {!pop && <FrostFill radius={TRACK_H / 2} />}
       {segW > 0 && (
         <Animated.View
           pointerEvents="none"

@@ -22,6 +22,7 @@ import { download, removeDownload, useDownloads } from '../data/downloads';
 import { musicSupported, ytmusic } from '../music/lazy';
 import { useScreenSize } from './ScreenSize';
 import { GlassFill } from './Glass';
+import { FrostFill } from './kit/FrostFill';
 import { playerProgress } from './PlayerTransition';
 const ORIENTATIONS = ['portrait', 'landscape-left', 'landscape-right'] as const;
 import { openComposer } from './PostComposer';
@@ -48,7 +49,8 @@ export type SheetAction = {
 };
 // Giữ tương thích với chỗ cũ truyền thêm lựa chọn riêng (ví dụ "Xoá khỏi playlist")
 export type ExtraAction = { label: string; run: () => void; destructive?: boolean; icon?: IconName; on?: boolean };
-type Header = { title: string; subtitle?: string; thumb?: string; icon?: IconName; round?: boolean };
+// frost (11/12, Tyson): draw the panel as a light frost instead of glass (the playlist page's ··· menu)
+type Header = { title: string; subtitle?: string; thumb?: string; icon?: IconName; round?: boolean; frost?: boolean };
 // Free-form body for sheets that are not a list of rows (e.g. the sound sheet). Render a component that reads its own
 // state with hooks: the sheet does not redraw when that state changes. colors follow the sheet (dark glass inside the player)
 export type SheetColors = ReturnType<typeof useTheme>['theme']['colors'];
@@ -423,7 +425,7 @@ export function ActionSheetProvider({ children, closePlayer }: { children: React
               style={[styles.card, { marginBottom: Math.max(8, insets.bottom - 26) }, landscape && { width: Math.min(winW - 32, 560), alignSelf: 'center', marginHorizontal: 0 }, cardStyle]}
             >
               {/* Tấm kính (Liquid Glass trên iOS 26+): mở trong player thì kính tối, chữ trắng; bảng chứa chữ nên giữ lớp màu đủ đọc */}
-              <GlassFill radius={32} solid={0.8} slab dark={dark} lens={false} />
+              {header?.frost ? <FrostFill radius={32} wash={0.72} dark={dark} /> : <GlassFill radius={32} solid={0.8} slab dark={dark} lens={false} />}
 
               {/* Phần đầu: thanh kéo + bài / album đang thao tác. Vuốt xuống ở đây để đóng */}
               <GestureDetector gesture={drag}>
