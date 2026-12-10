@@ -512,8 +512,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
       {lux ? (
         <View style={{ marginHorizontal: -(pad.left + 16), paddingTop: pad.top + 64, alignItems: 'center' }}>
           {/* the cover's own colours, blurred and faded, glowing behind it */}
-          <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 64 + coverSide + 120, opacity: 0.5 }}>
-            <FadeBottom from={0.25}>
+          {/* it starts far above the page so pulling the list down past the top never shows its upper edge (10/12) */}
+          <View pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: -600, height: 600 + pad.top + 64 + coverSide + 120, opacity: 0.5 }}>
+            <FadeBottom from={0.72}>
               {info.thumb ? (
                 <SmartImage url={info.thumb} size={160} blurRadius={40} style={StyleSheet.absoluteFill} />
               ) : page.source === 'liked' ? (
