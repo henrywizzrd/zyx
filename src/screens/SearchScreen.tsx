@@ -1,4 +1,5 @@
 import { EASE_IN_OUT } from '../theme/motion';
+import { FrostFill } from '../components/kit/FrostFill';
 import { EASE_OUT } from '../theme/motion';
 import { SplitPane } from '../components/SplitPane';
 import { HEADER_GAP, HEADER_H, TabHeader } from '../components/TabHeader';
@@ -373,9 +374,9 @@ export function SearchScreen() {
         onPress={() => (top.song ? playTrack(toTrack(top.song), [toTrack(top.song)]) : openCard(top))}
         onLongPress={top.song ? () => songMenu(toTrack(top.song!)) : undefined}
         accessibilityLabel={top.title}
-        style={[styles.topCard, glassShadow(0.7, theme.colors.glassTint !== 'dark')]}
+        style={styles.topCard} // 11/12 (Tyson): frosted, no shadow
       >
-        <GlassFill radius={28} solid={0.5} slab />
+        <FrostFill radius={28} />
         {top.thumb ? (
           <Image source={{ uri: top.thumb }} style={[styles.topArt, { borderRadius: round ? 80 : 22 }]} />
         ) : (
@@ -392,7 +393,7 @@ export function SearchScreen() {
             </Tap>
             {list.length > 1 && (
               <Tap kind="button" radius={19} haptic="light" onPress={() => play(true)} accessibilityLabel={tr('artist.shuffle')} style={styles.topBtn}>
-                <GlassFill radius={19} solid={0.35} />
+                <FrostFill radius={19} />
                 <Ionicons name="shuffle" size={16} color={text} />
                 <Text style={{ color: text, fontSize: 13.5, fontWeight: '700' }}>{tr('search.shuffle')}</Text>
               </Tap>
@@ -406,9 +407,9 @@ export function SearchScreen() {
   const searchBox = (
     <>
         {/* Ô tìm kiếm: kính mờ, viền màu nhấn của theme, chữ theo màu theme (hợp với mọi nền: trời sao, hoa rơi, ảnh...) */}
-        <View style={[styles.searchBox, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
+        <View style={styles.searchBox}>
           {/* tấm kính + viền màu nhấn của theme */}
-          <GlassFill radius={16} solid={0.3} slab />
+          <FrostFill radius={16} />
           <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 16, borderCurve: 'continuous', borderWidth: 1.4, borderColor: focused ? accent : accent.slice(0, 7) + '88' }]} />
           <Ionicons name="search" size={20} color={text} />
           <TextInput

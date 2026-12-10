@@ -4,6 +4,7 @@
 // the name is saved with Save (the Name#tag pair must be free).
 // Not here yet: the Workshop (shared banners / avatars) and ready-made colour banners — both need new data on the server.
 // Look (unslop pass): one accent for "selected", hairlines, weights up to 700, spacing on the 4 pt grid.
+import { FrostFill } from '../components/kit/FrostFill';
 import React, { useEffect, useRef, useState } from 'react';
 import { Alert, Image, Platform, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -100,8 +101,8 @@ export function EditProfileScreen() {
     <>
       <ScrollView keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding + 24, paddingHorizontal: 16 }}>
         <View style={styles.head}>
-          <Tap kind="button" radius={22} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back')} style={[styles.circle, glassShadow(0.6, !dark)]}>
-            <GlassFill radius={22} solid={0.5} slab dock />
+          <Tap kind="button" radius={22} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back')} style={styles.circle}>
+            <FrostFill radius={22} />
             <Ionicons name="chevron-back" size={22} color={text} />
           </Tap>
           <Text style={{ color: text, fontSize: 20, fontWeight: '700' }}>{t('profile.editProfile')}</Text>

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { FrostFill } from '../components/kit/FrostFill';
 import { ActivityIndicator, Image, Platform, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -128,8 +129,8 @@ export function UserScreen({ page }: { page: UserPage }) {
 
   // a round glass back button, like Library's buttons (08/12)
   const backBtn = (
-    <Tap kind="button" radius={22} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={[styles.roundBtn, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-      <GlassFill radius={22} solid={0.5} slab dock />
+    <Tap kind="button" radius={22} onPress={goBack} hitSlop={10} accessibilityLabel={t('common.back')} style={styles.roundBtn}>
+      <FrostFill radius={22} />
       <Ionicons name="chevron-back" size={24} color={text} />
     </Tap>
   );

@@ -7,6 +7,7 @@
 //  - Today's board: the playlist (or song) played most today, how long you listened, the streak of days
 //  - the QR button opens my QR code (scan from there to add a friend)
 // Everything comes from the play history on this phone (works offline).
+import { FrostFill } from '../components/kit/FrostFill';
 import React, { useMemo, useState } from 'react';
 import { useScreenSize } from '../components/ScreenSize';
 import { PixelRatio, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
@@ -141,7 +142,7 @@ export function MuseumScreen() {
     <Tap kind="button" radius={21} shadow="fill" onPress={onPress} accessibilityLabel={label} style={styles.round}>
       {(p) => (
         <>
-          <GlassFill radius={21} solid={0.4} slab press={p} />
+          <FrostFill radius={21} />
           <Ionicons name={icon} size={19} color={text} />
         </>
       )}

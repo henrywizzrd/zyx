@@ -3,6 +3,7 @@
 // 07/12 redesign: gradient hero, Vietnam / worldwide tiles, milestone checklist, top-3 tiles, latest donations.
 // 04/12: funding progress toward the next milestone, milestones, top donors and the public statement (read-only data
 // from Supabase, see data/donations.ts).
+import { FrostFill } from '../components/kit/FrostFill';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Image, Linking, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
@@ -104,7 +105,7 @@ export function SupportScreen() {
   const skin = (r: number) =>
     pop
       ? { backgroundColor: popMode.fill, borderWidth: popMode.line, borderColor: popMode.ink, boxShadow: `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` }
-      : glassShadow(0.8, !dark);
+      : {}; // 11/12 (Tyson): frosted tiles, no shadow
   const left = next ? Math.max(0, next.amountUsd - total) : 0;
   // the bar runs from 0 to the total once, when the page opens (07/12); later changes move it from where it is
   const reduced = useReducedMotion();
@@ -149,7 +150,7 @@ export function SupportScreen() {
         onPress={() => setWay(id)}
         style={[styles.wayTile, skin(18), on ? { borderWidth: pop ? popMode.line + 1 : 2, borderColor: pop ? popMode.ink : accent } : null, pop && on ? { backgroundColor: POP_ACCENTS.yellow } : null]}
       >
-        {!pop && <GlassFill radius={20} solid={0.5} slab />}
+        {!pop && <FrostFill radius={20} />}
         <Ionicons name={icon} size={24} color={pop ? '#111111' : on ? accent : text} />
         <Text style={{ color: pop ? '#111111' : text, fontSize: 15.5, fontWeight: '700', marginTop: 10 }}>{label}</Text>
         <Text style={{ color: pop ? '#111111' : textSecondary, fontSize: 12.5, marginTop: 2 }}>{sub}</Text>

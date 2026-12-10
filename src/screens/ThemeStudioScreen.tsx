@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import { FrostFill } from '../components/kit/FrostFill';
 import { hasLiquidGlass } from '../components/Glass';
 import { GLASS_MATERIALS, GLASS_TYPES, type LensMaterial } from '../components/glass/materials';
 import { ActivityIndicator, Alert, GestureResponderEvent, ScrollView, StyleSheet, Text, useColorScheme, View } from 'react-native';
@@ -512,8 +513,8 @@ function KindSwitch() {
   };
   return (
     <>
-      <View style={[{ flexDirection: 'row', gap: 4, padding: 4, marginTop: 18, borderRadius: 16, borderCurve: 'continuous' }, glassShadow(0.8, theme.colors.glassTint !== 'dark')]}>
-        <GlassFill radius={16} solid={0.5} slab />
+      <View style={[{ flexDirection: 'row', gap: 4, padding: 4, marginTop: 18, borderRadius: 16, borderCurve: 'continuous' }]}>
+        <FrostFill radius={16} />
         {item('glass', t('studio.kind.default'))}
         {item('pop', t('studio.kind.pop'))}
       </View>

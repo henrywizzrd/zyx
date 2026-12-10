@@ -448,8 +448,8 @@ export function LibraryScreen() {
       renderItem = (it) =>
         it.id === NEW_ID ? (
           <Tap kind="card" radius={14} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
-            <View style={[styles.chipRow, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-              <GlassFill radius={14} solid={0.5} slab />
+            <View style={styles.chipRow}>
+              <FrostFill radius={14} />
               <View style={[{ width: 48, height: 48, borderRadius: 9 }, dashed]}>
                 <Ionicons name="add" size={22} color={text} />
               </View>
@@ -458,8 +458,8 @@ export function LibraryScreen() {
           </Tap>
         ) : tap(
           it,
-          <View style={[styles.chipRow, glassShadow(0.6, theme.colors.glassTint !== 'dark')]}>
-            <GlassFill radius={14} solid={0.5} slab />
+          <View style={styles.chipRow}>
+            <FrostFill radius={14} />
             <CoverBox item={it} size={48} radius={9} />
             <Text numberOfLines={2} style={{ color: text, flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '600' }}>
               {titleOf(it)}

@@ -5,6 +5,7 @@
 // sit in it on a glass pill — on the page, not on the photo. Edit profile, My QR and Share left the card (avatar tap /
 // Settings, and Home's side panel). Pop keeps the whole rectangle (its outline and hard shadow cannot follow a notch)
 // and shows the two numbers in a box inside the card.
+import { FrostFill } from './FrostFill';
 import { AvatarFrame } from '../AvatarFrame';
 import { CardFrameOverlay } from '../CardFrame';
 import { CARD_FRAMES, hasCardFrame, isPremiumFrame, LAYERED_CARDS, type FrameId } from '../../data/frames';
@@ -172,7 +173,7 @@ export function ProfileHeroCard({
             <Tap key={r.label} kind="button" radius={25} shadow="fill" onPress={r.onPress} accessibilityLabel={r.label} style={[styles.round, pop && { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink }]}>
               {(p) => (
                 <>
-                  {!pop && <GlassFill radius={25} solid={0.3} slab press={p} />}
+                  {!pop && <FrostFill radius={25} dark wash={0.2} />}
                   <Ionicons name={r.icon} size={20} color={pop ? ink : '#FFFFFF'} />
                 </>
               )}
