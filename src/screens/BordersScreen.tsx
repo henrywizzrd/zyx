@@ -8,6 +8,7 @@ import { useT, type StringKey } from '../i18n';
 import { useNav } from '../nav/Nav';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow } from '../components/Glass';
 import { Tap } from '../components/Tap';
 import { Count } from '../components/Count';
@@ -29,13 +30,13 @@ export function BordersScreen() {
   const { text, textSecondary, accent, onAccent } = theme.colors;
   const dark = theme.colors.glassTint === 'dark';
   const initial = profile.name.slice(0, 1).toUpperCase();
-  const card = [styles.card, glassShadow(0.4, !dark)];
+  const card = [styles.card]; // 11/12 (Tyson): every card here is a light frost, no glass and no shadow
 
   return (
     <ScrollView contentContainerStyle={{ paddingTop: pad.top + 8, paddingBottom: pad.bottom + pad.endPadding + 24, paddingHorizontal: 16 }}>
       <View style={styles.head}>
-        <Tap kind="button" radius={21} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back' as StringKey)} style={[styles.circle, glassShadow(0.6, !dark)]}>
-          <GlassFill radius={21} solid={0.5} slab dock />
+        <Tap kind="button" radius={21} onPress={goBack} hitSlop={8} accessibilityLabel={t('common.back' as StringKey)} style={styles.circle}>
+          <FrostFill radius={21} />
           <Ionicons name="chevron-back" size={22} color={text} />
         </Tap>
         <Text style={[styles.title, { color: text }]}>{t('streak.borders')}</Text>
@@ -45,7 +46,7 @@ export function BordersScreen() {
       {/* 09/12: Alex's hat rises above his own box and was cut by the card's edge; the card leaves room for it, and the
           bottom gets the same visual margin so the group sits in the middle */}
       <View style={[...card, { alignItems: 'center', paddingTop: 48, paddingBottom: 28 }]}>
-        <GlassFill radius={24} solid={0.7} />
+        <FrostFill radius={24} />
         <Alex size={72} mood={s.listenedToday ? 'happy' : 'open'} />
         <Count value={s.current} prefix="🔥 " style={[styles.big, { color: text }]} />
         <Text style={{ color: text, opacity: 0.8, fontSize: 14 }}>{t('streak.days', { best: s.best })}</Text>
@@ -63,7 +64,7 @@ export function BordersScreen() {
       <Text style={[styles.section, { color: text }]}>{t('streak.pick')}</Text>
       <View style={styles.grid}>
         <Tap kind="button" radius={20} onPress={() => wearBorder(null)} style={[...card, styles.tile, s.border === null && { borderColor: accent, borderWidth: 2 }]}>
-          <GlassFill radius={20} solid={0.7} />
+          <FrostFill radius={20} />
           <RingAvatar size={64} ring={null} uri={profile.avatar} color={profile.avatarColor} initial={initial} />
           <Text style={[styles.tileName, { color: text }]}>{t('alex.acc.none')}</Text>
         </Tap>
@@ -80,7 +81,7 @@ export function BordersScreen() {
               accessibilityState={{ selected: on, disabled: !have }}
               style={[...card, styles.tile, on && { borderColor: accent, borderWidth: 2 }]}
             >
-              <GlassFill radius={20} solid={0.7} />
+              <FrostFill radius={20} />
               <View style={{ opacity: have ? 1 : 0.35 }}>
                 <RingAvatar size={64} ring={b.id} uri={profile.avatar} color={profile.avatarColor} initial={initial} />
               </View>
@@ -101,7 +102,7 @@ export function BordersScreen() {
               const on = frame === id;
               return (
                 <Tap key={id ?? 'none'} kind="button" radius={20} onPress={() => wearFrame(id)} accessibilityState={{ selected: on }} style={[...card, styles.frameTile, on && { borderColor: accent, borderWidth: 2 }]}>
-                  <GlassFill radius={20} solid={0.7} />
+                  <FrostFill radius={20} />
                   <View style={{ height: 124, alignItems: 'center', justifyContent: 'center' }}>
                     <RingAvatar size={62} ring={null} frame={id} animated uri={profile.avatar} color={profile.avatarColor} initial={initial} />
                   </View>
