@@ -114,7 +114,9 @@ export class GlobeTexture {
       const key = it ? itemKey(it) : null;
       if (this.drawn[i] === key) continue;
       this.drawn[i] = key;
-      this.card(PLACES[i], it, null);
+      // a card whose cover is still on its way is drawn plain grey with its title; cover, colour and title then come
+      // in together (10/12, Tyson: a letter on an unrelated colour flashed first)
+      this.card(PLACES[i], it, null, !!it?.thumb);
       if (it?.thumb) this.loadCover(i, it);
       n++;
     }
@@ -136,7 +138,7 @@ export class GlobeTexture {
           const img = Skia.Image.MakeImageFromEncoded(data);
           if (this.dead || this.drawn[i] !== key) return; // gone, or the place shows something else now
           if (!img) continue;
-          this.card(p, it, img);
+          this.card(p, it, img, false);
           this.onCover?.(i);
           this.onChange?.();
           return;
@@ -144,12 +146,16 @@ export class GlobeTexture {
           // try the next size; with no cover at all the card keeps its coloured tile with the first letter
         }
       }
-      if (!this.dead && this.drawn[i] === key) this.onCover?.(i);
+      if (!this.dead && this.drawn[i] === key) {
+        this.card(p, it, null, false); // no cover exists: the coloured tile with the first letter
+        this.onCover?.(i);
+        this.onChange?.();
+      }
     })();
   }
 
   // one card, drawn at its place (and once more across the seam when it crosses the bottom edge)
-  private card(p: Place, it: CollectionItem | null, cover: SkImage | null) {
+  private card(p: Place, it: CollectionItem | null, cover: SkImage | null, waiting: boolean) {
     const c = this.surface?.getCanvas();
     if (!c) return;
     const offs = p.y + p.h > SURF_H ? [0, -SURF_H] : [0];
@@ -157,12 +163,12 @@ export class GlobeTexture {
       c.save();
       c.scale(TEX_SCALE, TEX_SCALE);
       c.clipRect(Skia.XYWHRect(p.x, p.y + oy, p.w, p.h), ClipOp.Intersect, false);
-      this.paintCard(c, p, oy, it, cover);
+      this.paintCard(c, p, oy, it, cover, waiting);
       c.restore();
     }
   }
 
-  private paintCard(c: SkCanvas, p: Place, oy: number, it: CollectionItem | null, cover: SkImage | null) {
+  private paintCard(c: SkCanvas, p: Place, oy: number, it: CollectionItem | null, cover: SkImage | null, waiting: boolean) {
     const x = p.x + PLACE_GAP / 2;
     const y = p.y + oy + PLACE_GAP / 2;
     const w = p.w - PLACE_GAP;
@@ -177,8 +183,8 @@ export class GlobeTexture {
 
     const hue = it ? hueOf(it.kind === 'song' ? it.color : undefined, itemKey(it)) : 0;
     const body = Skia.RRectXY(Skia.XYWHRect(x, y, w, h), r, r);
-    const top = it ? hsl(hue, 0.4, 0.31) : Skia.Color('#3B3944');
-    const bot = it ? hsl(hue, 0.46, 0.15) : Skia.Color('#222029');
+    const top = it && !waiting ? hsl(hue, 0.4, 0.31) : Skia.Color('#3B3944');
+    const bot = it && !waiting ? hsl(hue, 0.46, 0.15) : Skia.Color('#222029');
     if (cover) {
       // 10/12 (Tyson): the card takes its colour from its own cover — the cover blown up and blurred behind
       // everything, darkened towards the bottom so the title stays readable
@@ -235,6 +241,9 @@ export class GlobeTexture {
       const ih = cover.height();
       const side = Math.min(iw, ih);
       c.drawImageRectOptions(cover, Skia.XYWHRect((iw - side) / 2, (ih - side) / 2, side, side), box, FilterMode.Linear, MipmapMode.None, paint);
+    } else if (waiting) {
+      paint.setColor(Skia.Color('rgba(255,255,255,0.07)'));
+      c.drawRect(box, paint);
     } else {
       paint.setShader(Skia.Shader.MakeLinearGradient({ x: box.x, y: box.y }, { x: box.x + cw, y: box.y + cw }, [hsl(hue, 0.72, 0.58), hsl((hue + 48) % 360, 0.7, 0.34)], null, TileMode.Clamp));
       c.drawRect(box, paint);

@@ -54,7 +54,7 @@ half4 main(float2 xy) {
     else { shade *= 1.0 - 0.5 * l * (1.0 - smoothstep(0.0, 18.0, sd)); }
   }
   float3 col = tex.eval(mod(qs, size) * ts).rgb;
-  col = mix(col, float3(0.66, 0.64, 0.74), veil * 0.88);
+  col = mix(col, float3(0.6, 0.58, 0.68), veil);
   col *= shade * (1.0 + 0.12 * lift);
   float2 b = abs(near(q, pickR.xy));
   float m = max(b.x - pickR.z, b.y - pickR.w);
