@@ -407,7 +407,7 @@ export function RoomScreen({ id }: { id: string }) {
         <LyricsView scale={landscape ? 0.6 : 0.72} status={lyr.status} lyrics={lyr.lyrics} onSeek={isHost ? seekTo : () => {}} ink={onDark ? undefined : theme.colors.text} mark={pop ? '#D4F25A' : undefined} />
       </View>
     ) : isHost ? (
-      <HostQueue skin={skin} />
+      <HostQueue skin={skin} lift={pop ? { color: theme.colors.surface, border: popMode.ink, scale: 1.02 } : { color: onDark ? '#2C2C30' : '#FFFFFF', border: 'transparent', scale: 1.02 }} />
     ) : (
       <ListenerQueue room={room} skin={skin} />
     );
@@ -590,7 +590,10 @@ function CoverRing({ size, radius, thumb, frac, posMs, durMs, ink, soft, surface
 
 // Host: the songs coming up in this phone's player (the room plays what the host's player plays). Hold a song and
 // drag to change the order; tap one to jump to it.
-function HostQueue({ skin }: { skin: Skin }) {
+// The lifted row needs room on both sides (its card reaches 8 pt past the row and grows 2%): the scroll area reaches
+// PADX past the pane on each side and pads back in, so rows stay lined up and nothing is cut off while dragging (10/12)
+const PADX = 14;
+function HostQueue({ skin, lift }: { skin: Skin; lift: { color: string; border: string; scale: number } }) {
   const t = useT();
   const { queue, index, jumpTo, reorderUpNext } = usePlayerPick('queue', 'index', 'jumpTo', 'reorderUpNext');
   const [w, setW] = useState(0);
@@ -603,7 +606,7 @@ function HostQueue({ skin }: { skin: Skin }) {
         </View>
       ) : (
         w > 0 && (
-          <ReorderableScrollView bounces contentContainerStyle={{ paddingTop: 10, paddingBottom: 12 }}>
+          <ReorderableScrollView bounces style={{ marginHorizontal: -PADX }} contentContainerStyle={{ paddingTop: 10, paddingBottom: 12, paddingHorizontal: PADX }}>
             <Text style={{ color: skin.soft, fontSize: 12, paddingBottom: 8 }}>{t('room.dragHint')}</Text>
             <Reorderable
               key={`rq:${w}`}
@@ -611,6 +614,7 @@ function HostQueue({ skin }: { skin: Skin }) {
               enabled
               columns={1}
               cellWidth={w}
+              lift={lift}
               gapX={0}
               gapY={0}
               estimatedHeight={56}

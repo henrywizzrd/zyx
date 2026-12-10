@@ -63,6 +63,9 @@ interface Props<T extends { id: string }> {
   // touch and a slow open (user feedback 30/11). Rows outside the window are not mounted; cheap grey placeholder
   // rows cover a wider band so a fast fling shows "loading" rows instead of empty space.
   windowed?: boolean;
+  // How the lifted row looks (10/12, Live room queue): its own fill and edge, and how much it grows. Default = the
+  // theme's surface with an accent edge, grown 5%
+  lift?: { color: string; border: string; scale: number };
 }
 
 // windowed: rows are mounted in chunks around the first visible row
@@ -165,6 +168,7 @@ export function Reorderable<T extends { id: string }>({
   onReorder,
   estimatedHeight,
   windowed: windowedProp = false,
+  lift: liftLook,
 }: Props<T>) {
   const { theme } = useTheme();
   const { height: winHeight } = useScreenSize();
@@ -293,7 +297,7 @@ export function Reorderable<T extends { id: string }>({
     activeId.value = id;
     if (windowed) scheduleOnRN(setDragging, id); // keep this row mounted even when it is dragged far away
     lift.value = withTiming(1, { duration: 120 });
-    scale.value = withSpring(LIFT_SCALE, LIFT_SPRING);
+    scale.value = withSpring(liftLook?.scale ?? LIFT_SCALE, LIFT_SPRING);
   };
 
   // Mỗi khi ngón tay hoặc vị trí cuộn đổi: thẻ bám theo ngón tay và tính lại thứ tự giả định.
@@ -377,8 +381,8 @@ export function Reorderable<T extends { id: string }>({
       fallbackIndex={i}
       width={cellWidth}
       enabled={enabled}
-      accent={theme.colors.accent}
-      cardColor={theme.colors.surface}
+      accent={liftLook?.border ?? theme.colors.accent}
+      cardColor={liftLook?.color ?? theme.colors.surface}
       sh={sh}
       begin={begin}
       onMeasure={onMeasure}
