@@ -64,7 +64,9 @@ function contentInsets(insets: { top: number; bottom: number; left: number; righ
   // Màn hình ngang (dock dạng thanh): dock đứng dọc ở cạnh phải → chừa bên phải đúng bề dày dock, cuối danh sách chỉ cần chừa ít
   if (landscape) {
     return {
-      top: insets.top,
+      // sideways iOS has no status bar, so the top inset is 0 and Alex's hat / the avatar frame spilled off the top edge
+      // (10/12): every page keeps at least 14 pt above its header
+      top: Math.max(insets.top, 14),
       bottom: insets.bottom,
       // vùng nội dung đã chừa sẵn tai thỏ và dock (ContentArea trong App.tsx), các màn hình không phải chừa thêm
       left: 0,
