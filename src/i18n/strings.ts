@@ -1179,6 +1179,9 @@ export const vi = {
   "room.who.code": "Chỉ người có mã",
   "room.start": "Bắt đầu phát",
   "room.playFrom": "Phát từ playlist",
+  "settings.streakDays": "chuỗi {n} ngày",
+  "settings.tile.player": "Player",
+  "settings.tile.icon": "Icon",
 };
 
 export type StringKey = keyof typeof vi;
@@ -2341,4 +2344,7 @@ export const en: Record<StringKey, string> = {
   "room.who.code": "Code only",
   "room.start": "Start",
   "room.playFrom": "Play from",
+  "settings.streakDays": "{n}-day streak",
+  "settings.tile.player": "Player",
+  "settings.tile.icon": "Icon",
 };

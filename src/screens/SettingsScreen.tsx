@@ -25,36 +25,22 @@ import { deviceInfo } from '../data/logShare';
 import { appIconsAvailable } from '../data/appIcons';
 import { Tap } from '../components/Tap';
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import { LookTiles, ProfileHero, SupportCard } from '../components/SettingsLook';
+import { useStreak } from '../data/streak';
 import { fetchFunding, readFundingCache, type Funding } from '../data/donations';
 import { requestTab } from '../nav/homeEvents';
 import { popMode } from '../theme/pop';
 
-// Coloured icon square at the left of a settings row, like iOS Settings (redesign 07/12)
-function IconTile({ name, color }: { name: React.ComponentProps<typeof Ionicons>['name']; color: string }) {
+// One-colour line icon at the left of a settings row (design B, 10/12: the coloured squares read as a template).
+// Red only on the reset row.
+function IconTile({ name, danger }: { name: React.ComponentProps<typeof Ionicons>['name']; danger?: boolean }) {
+  const { theme } = useTheme();
   return (
-    <View style={[styles.tile, { backgroundColor: color }]}>
-      <Ionicons name={name} size={17} color="#FFFFFF" />
+    <View style={styles.tile}>
+      <Ionicons name={`${name}-outline` as React.ComponentProps<typeof Ionicons>['name']} size={20} color={danger ? '#E5484D' : theme.colors.textSecondary} />
     </View>
   );
 }
-const TILE = {
-  theme: '#AF52DE',
-  player: '#FF2D55',
-  dock: '#5856D6',
-  appIcon: '#FF9500',
-  language: '#007AFF',
-  crossfade: '#34C759',
-  history: '#FF9F0A',
-  spotify: '#1DB954',
-  listening: '#30B0C7',
-  crash: '#8E8E93',
-  log: '#636366',
-  audioLog: '#5AC8FA',
-  admin: '#FF3B30',
-  version: '#8E8E93',
-  reset: '#FF3B30',
-} as const;
 
 // Settings' Support card: progress toward the next milestone (cached copy first, then a quiet refresh)
 function useFunding(): Funding | null {
@@ -133,7 +119,6 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const pop = theme.style === 'pop';
   const { text, textSecondary } = theme.colors;
 
-  const themeValue = pop ? `Pop · ${POP_THEME_NAMES[theme.pop.theme]}` : `${t('studio.kind.default')} · ${t(`preset.${theme.preset}`)}`;
   const confirmReset = () =>
     Alert.alert(t('settings.reset'), t('settings.resetConfirm'), [
       { text: t('common.cancel'), style: 'cancel' },
@@ -155,30 +140,23 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const pct = next ? Math.min(1, total / next.amountUsd) : 0;
   const usd = (n: number) => `$${n.toLocaleString('en-US', { maximumFractionDigits: 0 })}`;
 
-  // 1. Account card at the top: avatar, name, sign-in state. Tap = my profile (Library tab)
-  const accountCard = (
-    <Tap kind="button" radius={20} onPress={() => requestTab('library')} style={[styles.card, cardSkin(theme, pop)]}>
-      {!pop && <GlassFill radius={20} solid={0.5} slab />}
-      {avatar}
-      <View style={{ flex: 1 }}>
-        <Text style={{ color: text, fontSize: 17, fontWeight: '700' }} numberOfLines={1}>
-          {profile.name || (session?.mode === 'account' ? session.username : t('settings.guestMode'))}
-        </Text>
-        <Text style={{ color: textSecondary, fontSize: 13, marginTop: 2 }} numberOfLines={1}>
-          {session?.mode === 'account' ? t('settings.signedInAs', { name: session.username }) : t('settings.guestMode')}
-        </Text>
-      </View>
-      <Ionicons name="chevron-forward" size={18} color={textSecondary} />
-    </Tap>
-  );
+  // 1. Profile at the top (design B, 10/12): avatar, name, #tag and the listening streak; Edit profile on the right.
+  // Tapping the avatar or name opens my profile (Library tab), like the old account card did.
+  const streak = useStreak();
+  const heroName = profile.name || (session?.mode === 'account' ? session.username : t('settings.guestMode'));
+  const heroSub = [session?.mode === 'account' ? `#${profile.tag}` : t('settings.guestMode'), streak.current > 0 ? t('settings.streakDays', { n: streak.current }) : '']
+    .filter(Boolean)
+    .join(', ');
+  const accountCard = <ProfileHero name={heroName} sub={heroSub} avatar={avatar} onOpen={() => requestTab('library')} onEdit={() => setEditOpen(true)} />;
   // Profile not synced: why + retry, right under the account card
-  // 09/12: Edit profile (name and #tag) lives here now, with the avatar tap in Library — it left the profile card
+  // 10/12: Edit profile moved into the hero; this group only shows when the profile did not sync
   const syncRow = (
     <>
-      <Group label={t('settings.group.account')} color={GROUP_COLORS.lime}>
-        <Row first left={<IconTile name="person-circle" color="#34C759" />} title={t('profile.editProfile')} hint={`${profile.name} #${profile.tag}`} onPress={() => setEditOpen(true)} right={<Chevron />} />
-        {!!syncErr && <Row title={t('settings.syncRetry')} hint={t('settings.syncError', { msg: syncErr === SESSION_EXPIRED ? t('profile.sessionExpired') : syncErr })} onPress={() => syncProfile()} right={<Chevron />} />}
-      </Group>
+      {!!syncErr && (
+        <Group label={t('settings.group.account')} color={GROUP_COLORS.lime}>
+          <Row first title={t('settings.syncRetry')} hint={t('settings.syncError', { msg: syncErr === SESSION_EXPIRED ? t('profile.sessionExpired') : syncErr })} onPress={() => syncProfile()} right={<Chevron />} />
+        </Group>
+      )}
       <ProfileEditSheet
         visible={editOpen}
         name={profile.name}
@@ -193,70 +171,52 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </>
   );
 
-  // 2. Support ZYX card: gradient, progress to the next milestone. Opens the Support page
+  // 2. Support ZYX: a plain card like the others (the pink–violet gradient is gone), thin bar toward the next milestone
   const supportCard = (
-    <Tap kind="button" radius={20} onPress={() => push({ type: 'support' })} style={[{ marginTop: 14, borderRadius: 20, borderCurve: 'continuous', overflow: 'hidden' }, pop ? { borderWidth: popMode.line, borderColor: popMode.ink, boxShadow: `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` } : null]}>
-      <LinearGradient colors={['#FF5E8A', '#8B5CF6']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />
-      <View style={{ padding: 16 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-          <View style={styles.heart}>
-            <Ionicons name="heart" size={18} color="#FFFFFF" />
-          </View>
-          <View style={{ flex: 1 }}>
-            <Text style={{ color: '#FFFFFF', fontSize: 17, fontWeight: '700' }}>{t('settings.support')}</Text>
-            <Text style={{ color: 'rgba(255,255,255,0.85)', fontSize: 13, marginTop: 1 }} numberOfLines={1}>
-              {next ? t('settings.supportNext', { name: theme.language === 'vi' ? next.titleVi : next.titleEn }) : t('settings.supportHint')}
-            </Text>
-          </View>
-          <Ionicons name="chevron-forward" size={18} color="#FFFFFF" />
-        </View>
-        {next && (
-          <>
-            <View style={styles.supportTrack}>
-              <View style={{ width: `${Math.round(pct * 100)}%`, height: '100%', borderRadius: 4, backgroundColor: '#FFFFFF' }} />
-            </View>
-            <Text style={{ color: 'rgba(255,255,255,0.9)', fontSize: 12.5, fontWeight: '700', marginTop: 6 }}>{`${usd(total)} / ${usd(next.amountUsd)}`}</Text>
-          </>
-        )}
-      </View>
-    </Tap>
+    <SupportCard
+      hint={next ? t('settings.supportNext', { name: theme.language === 'vi' ? next.titleVi : next.titleEn }) : t('settings.supportHint')}
+      pct={next ? pct : null}
+      amount={next ? `${usd(total)} / ${usd(next.amountUsd)}` : ''}
+      onPress={() => push({ type: 'support' })}
+    />
   );
 
+  // Appearance (design B): four live previews (theme, player, dock, icon), then Language as a plain row
   const appearance = (
-    <Group label={t('settings.group.appearance')} color={GROUP_COLORS.yellow}>
-      <Row first left={<IconTile name="color-palette" color={TILE.theme} />} title={t('settings.theme')} hint={themeValue} right={<Chevron />} onPress={() => push({ type: 'themeStudio' })} />
-      <Row
-        left={<IconTile name="disc" color={TILE.player} />}
-        title={t('settings.playerLook')}
-        right={
-          <Seg
-            options={['classic', 'vinyl'] as const}
-            value={theme.player.look ?? 'classic'}
-            onSelect={setPlayerLook}
-            labels={{ classic: t('settings.playerClassic'), vinyl: t('settings.playerVinyl') }}
-          />
-        }
+    <View style={{ marginTop: pop ? 30 : 26 }}>
+      {pop ? (
+        <View style={[styles.popTag, { backgroundColor: GROUP_COLORS.yellow, borderWidth: Math.min(popMode.line, 2.5) }]}>
+          <Text style={styles.popTagText}>{t('settings.group.appearance')}</Text>
+        </View>
+      ) : (
+        <Text style={[styles.groupLabel, { color: textSecondary }]}>{t('settings.group.appearance')}</Text>
+      )}
+      <LookTiles
+        onTheme={() => push({ type: 'themeStudio' })}
+        onPlayer={() => setPlayerLook(theme.player.look === 'vinyl' ? 'classic' : 'vinyl')}
+        onDock={() => push({ type: 'dock' })}
+        onIcon={() => push({ type: 'appIcon' })}
       />
-      <Row left={<IconTile name="apps" color={TILE.dock} />} title={t('settings.dock')} right={<Chevron />} onPress={() => push({ type: 'dock' })} />
-      {/* hidden on builds without the native icon module (older installs that got this code by OTA update) */}
-      {appIconsAvailable() && <Row left={<IconTile name="shapes" color={TILE.appIcon} />} title={t('settings.appIcon')} right={<Chevron />} onPress={() => push({ type: 'appIcon' })} />}
       {/* Language names are always written in their own language, so everyone can find theirs */}
-      <Row
-        left={<IconTile name="language" color={TILE.language} />}
-        title={t('settings.language')}
-        right={<Seg options={LANGUAGES.map((l) => l.id)} value={theme.language} onSelect={setLanguage} labels={Object.fromEntries(LANGUAGES.map((l) => [l.id, l.label]))} />}
-      />
-    </Group>
+      <Group label="" color={GROUP_COLORS.yellow} style={{ marginTop: 8 }} bare>
+        <Row
+          first
+          left={<IconTile name="language" />}
+          title={t('settings.language')}
+          right={<Seg options={LANGUAGES.map((l) => l.id)} value={theme.language} onSelect={setLanguage} labels={Object.fromEntries(LANGUAGES.map((l) => [l.id, l.label]))} />}
+        />
+      </Group>
+    </View>
   );
 
   // Listening: crossfade, listening history (museum), Spotify import
   const playback = (
     <Group label={t('settings.group.playback')} color={GROUP_COLORS.sky}>
       {/* Crossfade: the old song fades out while the next one fades in over 6 seconds */}
-      <Row first left={<IconTile name="shuffle" color={TILE.crossfade} />} title={t('settings.crossfade')} hint={t('settings.crossfadeHint')} right={<Toggle value={crossfade} onChange={setCrossfade} />} />
-      <Row left={<IconTile name="time" color={TILE.history} />} title={t('museum.rowTitle')} right={<Chevron />} onPress={() => push({ type: 'stats' })} />
+      <Row first left={<IconTile name="shuffle" />} title={t('settings.crossfade')} hint={t('settings.crossfadeHint')} right={<Toggle value={crossfade} onChange={setCrossfade} />} />
+      <Row left={<IconTile name="time" />} title={t('museum.rowTitle')} right={<Chevron />} onPress={() => push({ type: 'stats' })} />
       {/* Import playlists from other apps (28/11): Spotify first */}
-      <Row left={<IconTile name="download" color={TILE.spotify} />} title={t('settings.importSpotify')} right={<Chevron />} onPress={() => push({ type: 'import' })} />
+      <Row left={<IconTile name="download" />} title={t('settings.importSpotify')} right={<Chevron />} onPress={() => push({ type: 'import' })} />
     </Group>
   );
 
@@ -264,29 +224,29 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   const privacy = (
     <Group label={t('settings.group.privacy')} color={GROUP_COLORS.lime}>
       {/* Profile: let others see the song I'm playing (on by default) */}
-      <Row first left={<IconTile name="radio" color={TILE.listening} />} title={t('settings.showListening')} hint={t('settings.showListeningHint')} right={<Toggle value={showListening} onChange={setShowListening} />} />
+      <Row first left={<IconTile name="radio" />} title={t('settings.showListening')} hint={t('settings.showListeningHint')} right={<Toggle value={showListening} onChange={setShowListening} />} />
       {/* Crash reports (on by default): crash + black-box log go to the developer automatically */}
-      <Row left={<IconTile name="bug" color={TILE.crash} />} title={t('settings.crashReports')} hint={t('settings.crashReportsHint')} right={<Toggle value={crashReports} onChange={setCrashReports} />} />
+      <Row left={<IconTile name="bug" />} title={t('settings.crashReports')} hint={t('settings.crashReportsHint')} right={<Toggle value={crashReports} onChange={setCrashReports} />} />
     </Group>
   );
 
   const versionText = useVersionText();
   const help = (
     <Group label={t('settings.group.help')} color={GROUP_COLORS.pink}>
-      <Row first left={<IconTile name="document-text" color={TILE.log} />} title={t('settings.log')} hint={t('settings.logHint')} onPress={() => push({ type: 'log' })} right={<Chevron />} />
+      <Row first left={<IconTile name="document-text" />} title={t('settings.log')} hint={t('settings.logHint')} onPress={() => push({ type: 'log' })} right={<Chevron />} />
       {/* Audio mode's log: shares the 8D / speed engine log */}
-      <Row left={<IconTile name="pulse" color={TILE.audioLog} />} title={t('am.logTitle')} onPress={() => Share.share({ message: fxLogText() || '(empty)' }).catch(() => {})} right={<Ionicons name="share-outline" size={18} color={textSecondary} />} />
+      <Row left={<IconTile name="pulse" />} title={t('am.logTitle')} onPress={() => Share.share({ message: fxLogText() || '(empty)' }).catch(() => {})} right={<Ionicons name="share-outline" size={18} color={textSecondary} />} />
       {/* Only the admin account sees this (the server also refuses everyone else) */}
-      {isAdmin && <Row left={<IconTile name="shield-checkmark" color={TILE.admin} />} title="Admin" hint="Devices, health, logs" onPress={() => push({ type: 'admin' })} right={<Chevron />} />}
+      {isAdmin && <Row left={<IconTile name="shield-checkmark" />} title="Admin" hint="Devices, health, logs" onPress={() => push({ type: 'admin' })} right={<Chevron />} />}
       {/* Tap to share / copy it (handy when reporting a bug) */}
-      <Row left={<IconTile name="information-circle" color={TILE.version} />} title={t('settings.version')} hint={versionText || '…'} onPress={() => versionText && Share.share({ message: `ZYX ${versionText}` }).catch(() => {})} />
+      <Row left={<IconTile name="information-circle" />} title={t('settings.version')} hint={versionText || '…'} onPress={() => versionText && Share.share({ message: `ZYX ${versionText}` }).catch(() => {})} />
     </Group>
   );
 
   // Reset on its own at the bottom, in red
   const reset = (
     <Group label={t('settings.group.account')} color={GROUP_COLORS.coral}>
-      <Row first danger left={<IconTile name="refresh" color={TILE.reset} />} title={t('settings.reset')} hint={t('settings.resetHint')} onPress={confirmReset} />
+      <Row first danger left={<IconTile name="refresh" danger />} title={t('settings.reset')} hint={t('settings.resetHint')} onPress={confirmReset} />
     </Group>
   );
 
@@ -323,7 +283,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
     </>
   );
 
-  // Landscape: left = Appearance + Playback, right = Account + Help. Each side scrolls on its own
+  // Landscape (design B): left = profile + Appearance, right = Support, Playback, Privacy, Help. Each side scrolls on its own
   if (landscape) {
     return (
       <SplitPane
@@ -333,13 +293,13 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
             {title}
             {accountCard}
             {syncRow}
-            {supportCard}
             {appearance}
-            {playback}
           </>
         }
         right={
           <>
+            {supportCard}
+            {playback}
             {privacy}
             {help}
             {reset}
@@ -368,8 +328,8 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
         {title}
         {accountCard}
         {syncRow}
-        {supportCard}
         {appearance}
+        {supportCard}
         {playback}
         {privacy}
         {help}
@@ -381,19 +341,13 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
   );
 }
 
-// Account card skin: glass slab, or Pop's outlined card with a hard shadow
-function cardSkin(theme: ReturnType<typeof useTheme>['theme'], pop: boolean) {
-  return pop
-    ? { backgroundColor: popMode.fill, borderWidth: popMode.line, borderColor: popMode.ink, boxShadow: `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` }
-    : glassShadow(0.8, theme.colors.glassTint !== 'dark');
-}
-
 const styles = StyleSheet.create({
   card: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 14, borderRadius: 20, borderCurve: 'continuous' },
-  tile: { width: 30, height: 30, borderRadius: 8, borderCurve: 'continuous', alignItems: 'center', justifyContent: 'center' },
-  heart: { width: 34, height: 34, borderRadius: 17, backgroundColor: 'rgba(255,255,255,0.22)', alignItems: 'center', justifyContent: 'center' },
-  supportTrack: { height: 8, borderRadius: 4, backgroundColor: 'rgba(255,255,255,0.3)', overflow: 'hidden', marginTop: 14 },
+  tile: { width: 24, height: 24, alignItems: 'center', justifyContent: 'center' },
   title: { fontSize: 30, fontWeight: '700' },
-  avatar: { width: 52, height: 52, borderRadius: 26 },
+  avatar: { width: 56, height: 56, borderRadius: 28 },
+  groupLabel: { fontSize: 13, fontWeight: '600', marginBottom: 8, marginLeft: 4 },
+  popTag: { alignSelf: 'flex-start', marginLeft: 12, marginBottom: 8, borderRadius: 9, borderColor: '#111111', paddingHorizontal: 10, paddingVertical: 2 },
+  popTagText: { color: '#111111', fontWeight: '900', fontSize: 13 },
   signOut: { marginTop: 26, paddingVertical: 16, borderRadius: 14, borderCurve: 'continuous', alignItems: 'center' },
 });

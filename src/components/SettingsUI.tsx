@@ -14,13 +14,15 @@ import { Tap } from './Tap';
 
 export const GROUP_COLORS = POP_ACCENTS;
 
-export function Group({ label, color, children, style }: { label: string; color: string; children: React.ReactNode; style?: object }) {
+// bare: the card alone, without its label (a row that continues the group above it, like Language under the
+// Appearance tiles in Settings)
+export function Group({ label, color, children, style, bare }: { label: string; color: string; children: React.ReactNode; style?: object; bare?: boolean }) {
   const { theme } = useTheme();
   const pop = theme.style === 'pop';
   const gs = glassShadow(0.8, theme.colors.glassTint !== 'dark');
   return (
     <View style={[{ marginTop: pop ? 30 : 26 }, style]}>
-      {pop ? (
+      {bare ? null : pop ? (
         <View style={[styles.tag, { backgroundColor: color, borderColor: '#111111', borderWidth: Math.min(popMode.line, 2.5) }]}>
           <Text style={styles.tagText}>{label}</Text>
         </View>
@@ -29,7 +31,7 @@ export function Group({ label, color, children, style }: { label: string; color:
       )}
       <View style={[styles.card, gs]}>
         <GlassFill radius={20} solid={0.5} slab />
-        <View style={{ paddingTop: pop ? 8 : 0 }}>{children}</View>
+        <View style={{ paddingTop: pop && !bare ? 8 : 0 }}>{children}</View>
       </View>
     </View>
   );
@@ -62,7 +64,7 @@ export function Row({
       {/* with an icon square on the left (Settings, 07/12) the title only keeps ~76 pt, so a 2-option switch still fits
           beside it; without one it keeps 45% as before */}
       <View style={{ flex: 1, minWidth: left ? 76 : '45%' }}>
-        <Text style={{ color: danger ? '#E5484D' : theme.colors.text, fontSize: 15.5, fontWeight: '700' }}>{title}</Text>
+        <Text style={{ color: danger ? '#E5484D' : theme.colors.text, fontSize: 15.5, fontWeight: pop ? '700' : '500' }}>{title}</Text>
         {!!hint && <Text style={{ color: theme.colors.textSecondary, fontSize: 13, marginTop: 2, lineHeight: 17 }}>{hint}</Text>}
       </View>
       {right}
@@ -87,7 +89,7 @@ export function Chevron({ value }: { value?: string }) {
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, maxWidth: '50%' }}>
       {!!value && (
-        <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontWeight: '700', fontSize: 13.5, flexShrink: 1 }}>
+        <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 13.5, flexShrink: 1 }}>
           {value}
         </Text>
       )}
@@ -164,7 +166,7 @@ export function Toggle({ value, onChange }: { value: boolean; onChange: (v: bool
 const styles = StyleSheet.create({
   tag: { position: 'absolute', top: -13, left: 12, zIndex: 2, borderRadius: 9, paddingHorizontal: 10, paddingVertical: 2 },
   tagText: { color: '#111111', fontWeight: '900', fontSize: 13 },
-  glassLabel: { fontSize: 13, fontWeight: '700', marginBottom: 8, marginLeft: 4 },
+  glassLabel: { fontSize: 13, fontWeight: '600', marginBottom: 8, marginLeft: 4 },
   card: { borderRadius: 20, borderCurve: 'continuous', paddingHorizontal: 14, paddingVertical: 2 },
   row: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'flex-end', alignItems: 'center', gap: 12, paddingVertical: 12, minHeight: 52 },
   seg: { flexDirection: 'row', overflow: 'hidden' },
