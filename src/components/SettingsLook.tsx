@@ -7,6 +7,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { popMode, POP_THEME_NAMES } from '../theme/pop';
 import { useT } from '../i18n';
+import { FrostFill } from './kit/FrostFill';
 import { GlassFill, glassShadow } from './Glass';
 import { Tap } from './Tap';
 import { APP_ICONS, SEASONAL_ICONS, WORD_PREVIEWS, appIconsAvailable, currentAppIcon, parseWordIcon } from '../data/appIcons';
@@ -18,7 +19,7 @@ type ThemeT = ReturnType<typeof useTheme>['theme'];
 export function lookSkin(theme: ThemeT) {
   return theme.style === 'pop'
     ? { backgroundColor: popMode.fill, borderWidth: popMode.line, borderColor: popMode.ink, boxShadow: `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` }
-    : glassShadow(0.8, theme.colors.glassTint !== 'dark');
+    : {}; // 11/12 (Tyson): the Settings tiles are a light frost, no shadow
 }
 
 // Top of Settings: avatar + name + "#tag" (and the listening streak when there is one), "Edit profile" on the right.
@@ -54,7 +55,7 @@ export function ProfileHero({
         </View>
       </Tap>
       <Tap kind="button" radius={pop ? 10 : 16} onPress={onEdit} style={[styles.edit, { borderRadius: pop ? 10 : 16 }, lookSkin(theme)]}>
-        {!pop && <GlassFill radius={16} solid={0.5} slab />}
+        {!pop && <FrostFill radius={16} />}
         <Text style={{ color: text, fontSize: 13, fontWeight: '600' }}>{t('profile.editProfile')}</Text>
       </Tap>
     </View>
@@ -185,7 +186,7 @@ export function LookTiles({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =
           style={[styles.tile, { borderRadius: pop ? 12 : 16 }, lookSkin(theme)]}
           accessibilityLabel={`${x.title}: ${x.value}`}
         >
-          {!pop && <GlassFill radius={16} solid={0.5} slab />}
+          {!pop && <FrostFill radius={16} />}
           {x.preview}
           <Text numberOfLines={1} style={[styles.tileTitle, { color: theme.colors.text }]}>
             {x.title}
@@ -207,7 +208,7 @@ export function SupportCard({ hint, pct, amount, onPress }: { hint: string; pct:
   const { text, textSecondary } = theme.colors;
   return (
     <Tap kind="button" radius={pop ? 14 : 20} onPress={onPress} style={[styles.support, { borderRadius: pop ? 14 : 20 }, lookSkin(theme)]}>
-      {!pop && <GlassFill radius={20} solid={0.5} slab />}
+      {!pop && <FrostFill radius={20} />}
       <View style={styles.supportTop}>
         <Ionicons name="heart" size={20} color="#FF6B8B" />
         <View style={{ flex: 1, minWidth: 0 }}>

@@ -16,6 +16,7 @@ import { useNav } from '../nav/Nav';
 import { signOut, useSession } from '../data/auth';
 import { setCrossfade, useCrossfade } from '../player/crossfade';
 import { setCrashReports, useCrashReports } from '../data/crashReports';
+import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow, solidShadow } from '../components/Glass';
 import { useRenderProbe } from '../components/JankMonitor';
 import { useDisplayFont } from '../theme/fonts';
@@ -260,14 +261,14 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
       onPress={signOut}
       style={[
         styles.signOut,
-        pop ? solidShadow(1) : glassShadow(0.6, theme.colors.glassTint !== 'dark'),
+        pop ? solidShadow(1) : null, // 11/12 (Tyson): a light frost, no shadow
         pop ? { backgroundColor: GROUP_COLORS.coral } : null,
       ]}
     >
       {pop ? (
         <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 14, borderWidth: 2.5, borderColor: '#111111' }]} />
       ) : (
-        <GlassFill radius={14} solid={0.45} slab />
+        <FrostFill radius={14} />
       )}
       <Text style={{ color: pop ? '#111111' : '#E5484D', fontWeight: '700', fontSize: 15 }}>{t('settings.signOut')}</Text>
     </Tap>

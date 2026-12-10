@@ -5,6 +5,7 @@ import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, w
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../theme/pop';
+import { FrostFill } from './kit/FrostFill';
 import { GlassFill, glassShadow } from './Glass';
 import { Tap } from './Tap';
 
@@ -29,8 +30,9 @@ export function Group({ label, color, children, style, bare }: { label: string; 
       ) : (
         <Text style={[styles.glassLabel, { color: theme.colors.textSecondary }]}>{label}</Text>
       )}
-      <View style={[styles.card, gs]}>
-        <GlassFill radius={20} solid={0.5} slab />
+      {/* 11/12 (Tyson): every Settings group is a light frost (was glass + shadow) */}
+      <View style={styles.card}>
+        <FrostFill radius={20} />
         <View style={{ paddingTop: pop && !bare ? 8 : 0 }}>{children}</View>
       </View>
     </View>
@@ -193,10 +195,10 @@ export function PageHeader({ title }: { title: string }) {
         hitSlop={10}
         style={[
           { width: 42, height: 42, alignItems: 'center', justifyContent: 'center', borderRadius: pop ? 12 : 21, borderCurve: 'continuous' },
-          pop ? glassShadow(0.75) : { backgroundColor: theme.colors.surface },
+          pop ? glassShadow(0.75) : { overflow: 'hidden' },
         ]}
       >
-        {pop && <GlassFill radius={12} />}
+        {pop ? <GlassFill radius={12} /> : <FrostFill radius={21} />}
         <Ionicons name="chevron-back" size={24} color={theme.colors.text} />
       </Tap>
       <Text numberOfLines={1} style={[{ flex: 1, color: theme.colors.text, fontSize: 28, fontWeight: '800' }, df]}>{title}</Text>
