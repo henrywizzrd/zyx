@@ -8,6 +8,13 @@ on:
   push:
     branches: [lab]
 
+# 10/12: one publish at a time. Two pushes two minutes apart ran side by side: the first run's clean-up step removed
+# the JS bundle the second run had just uploaded but not yet listed, and the phone kept failing to download it.
+# A newer push now waits for the running one to finish instead of overlapping it.
+concurrency:
+  group: zyx-lab-update
+  cancel-in-progress: false
+
 jobs:
   publish:
     if: ${{ !contains(github.event.head_commit.message, '[build]') }}
