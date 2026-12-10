@@ -333,11 +333,11 @@ function GridTile({ item, rank }: { item: Item; rank: number }) {
       <View style={[StyleSheet.absoluteFill, { borderRadius: 24 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.surface }]}>
         {item.thumb ? <SmartImage url={item.thumb} size={Math.round(200 * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
         <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.65)']} style={styles.tileFade} pointerEvents="none" />
-        <View style={[styles.rankPill, onImagePill()]} pointerEvents="none">
-          <Text style={{ color: onImageText(), fontSize: 11, fontWeight: '800' }}>{`#${rank}`}</Text>
-        </View>
         <View style={styles.tileText} pointerEvents="none">
-          <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 11, opacity: 0.8 }}>{item.sub}</Text>
+          <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 11, opacity: 0.85 }}>
+            <Text style={{ fontWeight: '700' }}>{`#${rank}`}</Text>
+            {item.sub ? `  ${item.sub}` : ''}
+          </Text>
           <Text numberOfLines={2} style={{ color: '#FFFFFF', fontSize: 16, fontWeight: '800', lineHeight: 18.5 }}>{item.title}</Text>
         </View>
       </View>
@@ -688,7 +688,6 @@ const styles = StyleSheet.create({
   grid: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', rowGap: 12 },
   tile: { width: '48.2%', height: 220, borderCurve: 'continuous' },
   tileFade: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '60%' },
-  rankPill: { position: 'absolute', top: 10, left: 10, height: 26, paddingHorizontal: 10, borderRadius: 13, justifyContent: 'center' },
   tileText: { position: 'absolute', left: 12, right: 12, bottom: 12 },
   moreTile: { borderRadius: 24, alignItems: 'center', justifyContent: 'center', gap: 10 },
   face: { width: 46, height: 46, marginLeft: -14 },

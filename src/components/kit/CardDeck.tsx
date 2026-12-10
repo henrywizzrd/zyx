@@ -18,7 +18,6 @@ import { SmartImage } from '../Cover';
 import { Tap } from '../Tap';
 import { popMode } from '../../theme/pop';
 import { useTheme } from '../../theme/ThemeProvider';
-import { onImagePill, onImageText } from './pill';
 
 export type DeckItem = {
   key: string;
@@ -27,7 +26,7 @@ export type DeckItem = {
   thumb?: string;
   icon?: keyof typeof Ionicons.glyphMap; // shown when there is no cover (Liked songs, a new playlist)
   iconBg?: string;
-  rank?: number; // "#9" pill on the cover (section pages)
+  rank?: number; // "#9" in front of the title (section pages)
   round?: boolean; // artists: round cover
 };
 
@@ -237,19 +236,16 @@ function DeckCard({ slot, pos, z, item, playing, playingLabel, onPress }: {
           ) : (
             <Ionicons name={item.icon ?? 'musical-notes'} size={56} color={item.iconBg ? '#FFFFFF' : theme.colors.textSecondary} />
           )}
-          {item.rank != null && (
-            <View style={[styles.pill, { top: 10 }, onImagePill()]}>
-              <Text style={[styles.pillText, { color: onImageText() }]}>{`#${item.rank}`}</Text>
-            </View>
-          )}
-          {playing && (
-            <View style={[styles.pill, { bottom: 10 }, onImagePill()]}>
-              <Text style={[styles.pillText, { color: onImageText() }]}>{playingLabel}</Text>
-            </View>
-          )}
         </View>
-        <Text numberOfLines={1} style={[styles.cardTitle, { color: fg }]}>{item.title}</Text>
-        {!!item.sub && <Text numberOfLines={1} style={[styles.cardSub, { color: fg }]}>{item.sub}</Text>}
+        <Text numberOfLines={1} style={[styles.cardTitle, { color: fg }]}>
+          {item.rank != null && <Text style={{ opacity: 0.55, fontWeight: '500' }}>{`#${item.rank}  `}</Text>}
+          {item.title}
+        </Text>
+        {playing && !!playingLabel ? (
+          <Text numberOfLines={1} style={[styles.cardSub, { color: pop ? ink : theme.colors.accent, opacity: 1, fontWeight: '600' }]}>{playingLabel}</Text>
+        ) : (
+          !!item.sub && <Text numberOfLines={1} style={[styles.cardSub, { color: fg }]}>{item.sub}</Text>
+        )}
         <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 32, backgroundColor: '#000000' }, dim]} />
       </Tap>
     </Animated.View>
@@ -265,8 +261,6 @@ const styles = StyleSheet.create({
   cardPos: { position: 'absolute', left: '50%', bottom: 24, width: CARD_W, marginLeft: -CARD_W / 2 },
   card: { width: CARD_W, padding: 16, paddingBottom: 18, borderRadius: 36, borderCurve: 'continuous' },
   art: { width: ART, height: ART, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
-  pill: { position: 'absolute', left: 10, height: 26, paddingHorizontal: 10, borderRadius: 13, justifyContent: 'center' },
-  pillText: { fontSize: 11, fontWeight: '800' },
   cardTitle: { marginTop: 14, fontSize: 19, fontWeight: '700' },
   cardSub: { fontSize: 14, opacity: 0.6, marginTop: 2 },
   dots: { flexDirection: 'row', gap: 6, marginTop: 4 },

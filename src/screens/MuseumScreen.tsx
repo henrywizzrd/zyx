@@ -22,7 +22,8 @@ import { SmartImage } from '../components/Cover';
 import { Tap } from '../components/Tap';
 import { GlassFill } from '../components/Glass';
 import { CardDeck, DeckItem } from '../components/kit/CardDeck';
-import { coverEdge, onImagePill, onImageText } from '../components/kit/pill';
+import { coverEdge } from '../components/kit/pill';
+import { LinearGradient } from 'expo-linear-gradient';
 import { openMyQr } from '../components/QrSheet';
 import { pickSquareImage } from '../data/images';
 import { getListeningStreak, getMuseumDay, getMuseumMonth, kvGet, kvSet, useDbVersion } from '../data/db';
@@ -108,8 +109,8 @@ export function MuseumScreen() {
     const future = atNow && d > now.getDate();
     const pick = info ? pickFor(k) : null;
     const thumb = pick?.thumb ?? info?.thumb;
-    const chipSkin = thumb ? onImagePill() : isPop ? { backgroundColor: '#FFFFFF', borderWidth: 1.5, borderColor: ink } : { backgroundColor: 'transparent' };
-    const chipText = thumb ? onImageText() : text;
+    const chipSkin = thumb ? { backgroundColor: 'rgba(0,0,0,0.42)' } : isPop ? { backgroundColor: '#FFFFFF', borderWidth: 1.5, borderColor: ink } : { backgroundColor: 'transparent' };
+    const chipText = thumb ? '#FFFFFF' : text;
     return (
       <Tap
         key={k}
@@ -209,16 +210,15 @@ export function MuseumScreen() {
             >
               <View style={[StyleSheet.absoluteFill, { borderRadius: 24 - edge.borderWidth, overflow: 'hidden', backgroundColor: theme.colors.bg }]}>
                 {todayCover ? <SmartImage url={todayCover} size={Math.round(400 * PixelRatio.get())} style={StyleSheet.absoluteFill} /> : null}
-                <View style={[styles.todayPill, { left: 10 }, onImagePill()]}>
-                  <Text style={{ color: onImageText(), fontSize: 11, fontWeight: '600' }}>{t('museum.mostToday', { n: todayTimes })}</Text>
-                </View>
-                <View style={[styles.todayPill, { right: 10 }, onImagePill()]}>
-                  <Text style={{ color: onImageText(), fontSize: 11, fontWeight: '700' }}>{t('museum.minToday', { n: today.minutes })}</Text>
-                </View>
-                <View style={[styles.todayBar, onImagePill()]}>
+                <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.72)']} locations={[0.3, 1]} style={StyleSheet.absoluteFill} pointerEvents="none" />
+                <View style={styles.todayBar}>
                   <View style={{ flex: 1, minWidth: 0 }}>
-                    <Text numberOfLines={1} style={{ color: onImageText(), fontSize: 16, fontWeight: '800' }}>{todayTitle}</Text>
-                    <Text numberOfLines={1} style={{ color: onImageText(), fontSize: 11.5, opacity: 0.75 }}>{today.top ? t('kind.playlist') : today.tracks[0]?.track.artist}</Text>
+                    <View style={{ flexDirection: 'row', gap: 12 }}>
+                      <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 11, fontWeight: '600', opacity: 0.85, flexShrink: 1 }}>{t('museum.mostToday', { n: todayTimes })}</Text>
+                      <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 11, opacity: 0.7 }}>{t('museum.minToday', { n: today.minutes })}</Text>
+                    </View>
+                    <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 17, fontWeight: '700', marginTop: 2 }}>{todayTitle}</Text>
+                    <Text numberOfLines={1} style={{ color: '#FFFFFF', fontSize: 12, opacity: 0.75, marginTop: 1 }}>{today.top ? t('kind.playlist') : today.tracks[0]?.track.artist}</Text>
                   </View>
                   <View style={[styles.todayPlay, { backgroundColor: accent }, isPop && { borderWidth: 2, borderColor: ink }]}>
                     <Ionicons name="play" size={14} color={onAccent} style={{ marginLeft: 2 }} />
@@ -315,8 +315,7 @@ const styles = StyleSheet.create({
   boardHead: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   streak: { paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12 },
   todayCard: { marginTop: 12, height: 168, borderCurve: 'continuous' },
-  todayPill: { position: 'absolute', top: 10, height: 26, paddingHorizontal: 10, borderRadius: 13, justifyContent: 'center' },
-  todayBar: { position: 'absolute', left: 8, right: 8, bottom: 8, flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 8, paddingLeft: 14, paddingRight: 8, borderRadius: 20 },
+  todayBar: { position: 'absolute', left: 14, right: 12, bottom: 12, flexDirection: 'row', alignItems: 'flex-end', gap: 12 },
   todayPlay: { width: 40, height: 40, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
   dayBtns: { flexDirection: 'row', gap: 10, marginTop: 18 },
   dayBtn: { height: 40, paddingHorizontal: 16, borderRadius: 20, flexDirection: 'row', alignItems: 'center', gap: 8 },

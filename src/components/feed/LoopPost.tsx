@@ -1,5 +1,5 @@
 // A post in the Feed, Loop layout (redesign 07/12): the music cover fills a tall rounded image; on it the author
-// (avatar, name, the song), the "n liked" pill at the bottom right; at the bottom left a notch is cut out of the
+// (avatar, name, the song), the heart and "n liked" as plain text at the bottom right; at the bottom left a notch is cut out of the
 // image (page colour, with rounded inner corners drawn in SVG) holding like / comment / repost / share. Under the
 // image: the text, then the comments (InlineComments). A post without a cover is a glass card with the same parts.
 import { EASE_IN_OUT as EASE_IO } from '../../theme/motion';
@@ -26,7 +26,6 @@ import { SmartImage } from '../Cover';
 import { GlassFill, glassShadow } from '../Glass';
 import { Tap } from '../Tap';
 import { useOpenAttachment } from '../PostCard';
-import { onImagePill, onImageText } from '../kit/pill';
 import { InlineComments, InlineHandle } from './InlineComments';
 
 // 08/12 (Tyson): each post sits in its own frame, and the cover is a third shorter (was 380)
@@ -236,9 +235,9 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
               </View>
             </View>
             {post.likes > 0 && (
-              <View style={[styles.liked, onImagePill()]}>
-                <Ionicons name="heart" size={12} color={onImageText()} />
-                <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Animated.Text>
+              <View style={styles.liked}>
+                <Ionicons name="heart" size={13} color="#FFFFFF" />
+                <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={styles.likedText}>{t('cm.liked', { n: post.likes })}</Animated.Text>
               </View>
             )}
             {burst > 0 && (
@@ -276,9 +275,9 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
                 </View>
               </View>
               {post.likes > 0 && (
-                <View style={[styles.liked, onImagePill()]}>
-                  <Ionicons name="heart" size={12} color={onImageText()} />
-                  <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={{ color: onImageText(), fontSize: 11.5, fontWeight: '700' }}>{t('cm.liked', { n: post.likes })}</Animated.Text>
+                <View style={styles.liked}>
+                  <Ionicons name="heart" size={13} color="#FFFFFF" />
+                  <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={styles.likedText}>{t('cm.liked', { n: post.likes })}</Animated.Text>
                 </View>
               )}
               {burst > 0 && (
@@ -357,7 +356,8 @@ const styles = StyleSheet.create({
   topName: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
   topSong: { color: '#FFFFFF', fontSize: 11, opacity: 0.9, textShadowColor: 'rgba(0,0,0,0.4)', textShadowRadius: 6 },
   burst: { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, alignItems: 'center', justifyContent: 'center' },
-  liked: { position: 'absolute', right: 12, bottom: 10, height: 32, paddingHorizontal: 12, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
+  liked: { position: 'absolute', right: 14, bottom: 12, flexDirection: 'row', alignItems: 'center', gap: 6 },
+  likedText: { color: '#FFFFFF', fontSize: 12, fontWeight: '600', textShadowColor: 'rgba(0,0,0,0.45)', textShadowRadius: 6 },
   cut: { position: 'absolute', left: 0, bottom: 0, width: CUT_W, height: CUT_H, borderTopRightRadius: R, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 18 },
   textCard: { padding: 8, paddingBottom: 2 },
   actionsRow: { flexDirection: 'row', alignItems: 'center', gap: 16 },
