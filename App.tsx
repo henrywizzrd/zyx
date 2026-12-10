@@ -14,7 +14,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { ScreenSizeProvider } from './src/components/ScreenSize';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { DOCK_THICKNESS } from './src/components/layout';
+import { landDockStrip } from './src/components/layout';
 import { ThemeProvider, useTheme } from './src/theme/ThemeProvider';
 import { PlayerProvider, usePlayerPick } from './src/player/PlayerProvider';
 import { FloatingDock, useContentInsets } from './src/components/FloatingDock';
@@ -654,7 +654,7 @@ function ContentArea({ children }: { children: React.ReactNode }) {
   const insets = useSafeAreaInsets();
   const side = landscape;
   const padL = landscape ? insets.left : 0;
-  const padR = landscape ? insets.right + (side ? DOCK_THICKNESS + theme.dock.style.margin * 2 : 0) : 0;
+  const padR = landscape ? insets.right + (side ? landDockStrip(theme.dock.mode) + theme.dock.style.margin * 2 : 0) : 0;
   return (
     <View style={{ flex: 1, paddingLeft: padL, paddingRight: padR }}>
       <ScreenSizeProvider>{children}</ScreenSizeProvider>

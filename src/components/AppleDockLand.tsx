@@ -21,7 +21,7 @@ import { SmartImage } from './Cover';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
 import { playerOrigin, playerProgress, prewarmPlayer } from './PlayerTransition';
 import { AM, amBottom, Cell } from './AppleDock';
-import { DOCK_THICKNESS } from './layout';
+import { LAND_COL, landDockStrip } from './layout';
 import { hapticTick } from './haptics';
 import { ZX } from './ZyxDock';
 
@@ -29,10 +29,10 @@ type Tab = Exclude<TabId, 'player'>;
 const SNAP = { stiffness: 420, damping: 32, mass: 1 };
 const SQUISH = { stiffness: 600, damping: 28, mass: 1 };
 // bề ngang cột dock: gần bằng dải bên phải đã chừa cho dock (DOCK_THICKNESS 80). Bản đầu 62 → nhìn nhỏ, lệch với viên mini player (ảnh 20/11)
-const COL = DOCK_THICKNESS - 4;
-const ICON = 33; // icon tab (bản đầu 28)
-const PAD = 5; // khe trong viên kính quanh các ô
-const GAP = 12; // khe dock ↔ nút tìm kiếm
+const COL = LAND_COL; // 10/12: 64 (was 76, too big sideways)
+const ICON = 28; // tab icon (10/12: 33 was too big)
+const PAD = 4; // khe trong viên kính quanh các ô
+const GAP = 10; // gap between Search, the tabs and the mini bubble
 
 export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }: { active: TabId; onChange: (t: TabId) => void; onOpenPlayer: () => void; hidden: boolean; square?: boolean }) {
   const { theme } = useTheme();
@@ -46,7 +46,7 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
   const labels = theme.dock.labels;
   const bottom = amBottom(insets.bottom);
   // nằm giữa dải bên phải mà vùng nội dung đã chừa cho dock (ContentArea trong App.tsx)
-  const right = insets.right + theme.dock.style.margin + (DOCK_THICKNESS - COL) / 2;
+  const right = insets.right + theme.dock.style.margin + (landDockStrip(theme.dock.mode) - COL) / 2;
 
   const items = theme.dock.items.filter((i): i is Tab => i !== 'player');
   const tabs: Tab[] = items.filter((i) => i !== 'search');
@@ -54,7 +54,7 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
   const { track } = usePlayerPick('track');
   // the column holds Search (top), the tabs, and the mini bubble (bottom): squeeze the tab cells if it would not fit
   const room = H - insets.top - 8 - bottom - (hasSearch ? COL + GAP : 0) - (track ? COL + GAP : 0) - PAD * 2;
-  const cellH = Math.max(48, Math.min(labels ? 74 : 68, Math.floor(room / Math.max(1, tabs.length))));
+  const cellH = Math.max(48, Math.min(labels ? 62 : 56, Math.floor(room / Math.max(1, tabs.length))));
   const colH = tabs.length * cellH + PAD * 2;
   const colBottom = bottom + (track ? COL + GAP : 0);
   const idx = tabs.indexOf(active as Tab);
@@ -105,7 +105,7 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
   };
   // góc bo: Apple = viên thuốc / tròn; ZYX = góc vuông vức (ZX.R của dock ZYX dọc)
   const colR = square ? ZX.R : COL / 2;
-  const ART = COL - 12;
+  const ART = COL - 10;
   const artR = square ? ZX.R - 6 : ART / 2;
   const pillR = square ? ZX.R - PAD : 999;
 
@@ -177,7 +177,7 @@ export function AppleDockLand({ active, onChange, onOpenPlayer, hidden, square }
               {...squish(searchPress, 1.12)}
               style={[StyleSheet.absoluteFill, styles.center]}
             >
-              <DockGlyph id="search" size={32} color={active === 'search' ? theme.colors.accentText : theme.colors.text} />
+              <DockGlyph id="search" size={26} color={active === 'search' ? theme.colors.accentText : theme.colors.text} />
             </Pressable>
           </Animated.View>
         </Animated.View>

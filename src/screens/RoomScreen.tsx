@@ -25,7 +25,7 @@ import { useAnimatedBack } from '../nav/SwipeBack';
 import { useContentInsets } from '../components/FloatingDock';
 import { useScreenSize } from '../components/ScreenSize';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { DOCK_THICKNESS } from '../components/layout';
+import { landDockStrip } from '../components/layout';
 import { useActionSheet } from '../components/ActionSheet';
 import { popMode, POP_ACCENTS } from '../theme/pop';
 import { currentAccount } from '../data/auth';
@@ -262,7 +262,7 @@ export function RoomScreen({ id }: { id: string }) {
   // Sideways the page sits between the notch strip and the dock column (App.tsx ContentArea); the room's art reaches
   // past both edges so the whole screen is the room (10/12: the sides showed the app background)
   const bleedL = landscape ? safe.left : 0;
-  const bleedR = landscape ? safe.right + DOCK_THICKNESS + theme.dock.style.margin * 2 : 0;
+  const bleedR = landscape ? safe.right + landDockStrip(theme.dock.mode) + theme.dock.style.margin * 2 : 0;
   const background = (
     <View style={{ position: 'absolute', top: 0, bottom: 0, left: -bleedL, right: -bleedR }} pointerEvents="none">
       {pop ? (

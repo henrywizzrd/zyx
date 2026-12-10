@@ -30,6 +30,10 @@ const CARD_INSET = 8; // thẻ nổi lớn hơn ô gốc mỗi phía bấy nhiê
 const MOVE_SPRING = { damping: 20, stiffness: 220, mass: 1, overshootClamping: true }; // các ô trượt chừa chỗ / thẻ vừa thả bay vào ô
 const LIFT_SPRING = { damping: 14, stiffness: 220, mass: 1, overshootClamping: true };
 const LIFT_SCALE = 1.05;
+// One-column lists (10/12): the lifted row spans the page, so it grows less and reaches only 4 pt past the row, and
+// stays inside the page's 16 pt side margin instead of running off the screen
+const LIST_LIFT_SCALE = 1.02;
+const LIST_CARD_INSET = 4;
 const EPS = 0.5;
 
 // Các shared value dùng chung giữa Reorderable và từng ô
@@ -76,6 +80,7 @@ const WIN_AFTER = 24; // real rows kept below the screen
 const WIN_PLACEHOLDER = 40; // placeholder rows beyond the real ones, on each side
 
 interface CellProps {
+  single?: boolean;
   noShadow?: boolean;
   id: string;
   fallbackIndex: number;
@@ -89,7 +94,7 @@ interface CellProps {
   children: React.ReactNode;
 }
 
-function Cell({ id, fallbackIndex, width, enabled, accent, cardColor, noShadow, sh, begin, onMeasure, children }: CellProps) {
+function Cell({ id, fallbackIndex, width, enabled, accent, cardColor, noShadow, single, sh, begin, onMeasure, children }: CellProps) {
   const { hypOrder, layout, dragId, activeId, dragX, dragY, scale, lift, animate } = sh;
   const { manual } = useReorderContext();
   const px = useSharedValue(0);
@@ -151,7 +156,7 @@ function Cell({ id, fallbackIndex, width, enabled, accent, cardColor, noShadow, 
       onLayout={(e) => onMeasure(id, e.nativeEvent.layout.height)}
       style={[styles.cell, { width }, style]}
     >
-      <Animated.View pointerEvents="none" style={[styles.card, { borderColor: accent, backgroundColor: cardColor }, noShadow && styles.flat, cardStyle]} />
+      <Animated.View pointerEvents="none" style={[styles.card, { borderColor: accent, backgroundColor: cardColor }, single && styles.listCard, noShadow && styles.flat, cardStyle]} />
       <GestureDetector gesture={press}>
         <View collapsable={false}>{children}</View>
       </GestureDetector>
@@ -299,7 +304,7 @@ export function Reorderable<T extends { id: string }>({
     activeId.value = id;
     if (windowed) scheduleOnRN(setDragging, id); // keep this row mounted even when it is dragged far away
     lift.value = withTiming(1, { duration: 120 });
-    scale.value = withSpring(liftLook?.scale ?? LIFT_SCALE, LIFT_SPRING);
+    scale.value = withSpring(liftLook?.scale ?? (columns === 1 ? LIST_LIFT_SCALE : LIFT_SCALE), LIFT_SPRING);
   };
 
   // Mỗi khi ngón tay hoặc vị trí cuộn đổi: thẻ bám theo ngón tay và tính lại thứ tự giả định.
@@ -384,7 +389,8 @@ export function Reorderable<T extends { id: string }>({
       fallbackIndex={i}
       width={cellWidth}
       enabled={enabled}
-      accent={liftLook?.border ?? theme.colors.accent}
+      accent={liftLook?.border ?? (columns === 1 ? theme.colors.border : theme.colors.accent)}
+      single={columns === 1}
       cardColor={liftLook?.color ?? theme.colors.surface}
       noShadow={liftLook?.shadow === false}
       sh={sh}
@@ -490,4 +496,5 @@ const styles = StyleSheet.create({
     elevation: 16,
   },
   flat: { shadowOpacity: 0, elevation: 0 },
+  listCard: { top: -LIST_CARD_INSET, left: -LIST_CARD_INSET, right: -LIST_CARD_INSET, bottom: -LIST_CARD_INSET, borderWidth: 1 },
 });
