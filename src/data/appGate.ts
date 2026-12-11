@@ -4,7 +4,7 @@ import { supabase } from '../backend/supabase';
 import { kvGet, kvSet } from './db';
 import { log } from './applog';
 
-// Remote lock switch (app_gate table in Supabase, one row per update channel: "beta" / "production").
+// Remote lock switch (app_gate table in Supabase, one row per channel: "beta" / "production" / "lab").
 // When the row's min_build is higher than this install's own build number, the app shows a full-screen lock
 // (see AppGateLock). The owner locks or unlocks by editing min_build in the Supabase dashboard; no new build needed.
 //
@@ -39,11 +39,17 @@ export function appBuildNumber(): number | null {
   }
 }
 
+// 11/12 (Tyson): ZYX Lab goes out to the closed beta, so it gets a row of its own ("lab"). Lab takes its updates from
+// ZYX's own server and has no channel name; it is told apart by its app id (scripts/ci/lab-variant.js).
 function channelName(): string | null {
+  try {
+    const A = require('expo-application') as typeof import('expo-application');
+    if ((A.applicationId ?? '').endsWith('.zyx.lab')) return 'lab';
+  } catch {}
   try {
     const U = require('expo-updates') as typeof import('expo-updates');
     const c = U.channel;
-    return c === 'beta' || c === 'production' ? c : null; // test builds ("preview") have no row
+    return c === 'beta' || c === 'production' ? c : null; // other test builds ("preview") have no row
   } catch {
     return null;
   }
