@@ -18,6 +18,7 @@ import { currentAccount } from '../data/auth';
 import { useProfile } from '../data/profile';
 import { userLink } from '../data/shareLink';
 import { Tap } from './Tap';
+import { log } from '../data/applog';
 
 let open = false;
 let onScan: (() => void) | null = null;
@@ -26,7 +27,10 @@ const set = (v: boolean) => {
   open = v;
   subs.forEach((f) => f());
 };
-export const openMyQr = () => set(true);
+export const openMyQr = () => {
+  log('ui', 'my QR: open');
+  set(true);
+};
 // straight to the camera scanner (Library's avatar menu); false when this build has no camera module
 export const scanQr = () => {
   if (!onScan) return false;
@@ -46,6 +50,7 @@ export function QrSheetHost() {
   const shown = useOpen();
   useEffect(() => {
     if (!shown) return;
+    log('ui', 'my QR: on screen');
     const sub = BackHandler.addEventListener('hardwareBackPress', () => (set(false), true));
     return () => sub.remove();
   }, [shown]);
