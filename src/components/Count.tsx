@@ -3,7 +3,8 @@
 // keeps its width while counting.
 import React, { useEffect, useRef } from 'react';
 import { type StyleProp, type TextStyle } from 'react-native';
-import Animated, { Easing, useReducedMotion, withTiming } from 'react-native-reanimated';
+import { AText } from './T';
+import { Easing, useReducedMotion, withTiming } from 'react-native-reanimated';
 
 const rise = () => {
   'worklet';
@@ -21,10 +22,10 @@ export function Count({ value, style, prefix = '', suffix = '' }: { value: numbe
     first.current = false;
   }, []);
   return (
-    <Animated.Text key={String(value)} entering={first.current || reduced ? undefined : rise} style={[{ fontVariant: ['tabular-nums'] }, style]}>
+    <AText key={String(value)} entering={first.current || reduced ? undefined : rise} style={[{ fontVariant: ['tabular-nums'] }, style]}>
       {prefix}
       {value}
       {suffix}
-    </Animated.Text>
+    </AText>
   );
 }

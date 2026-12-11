@@ -7,7 +7,7 @@ import { EASE_IN_OUT as EASE_IO } from '../../theme/motion';
 import { EASE_OUT as EASE } from '../../theme/motion';
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, PixelRatio, Pressable, Share, StyleSheet, View } from 'react-native';
-import { Text } from '../T';
+import { AText, Text } from '../T';
 import Svg, { Path } from 'react-native-svg';
 import Animated, { Easing, FadeOut, Keyframe, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import * as Haptics from 'expo-haptics';
@@ -248,7 +248,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
             {post.likes > 0 && (
               <View style={styles.liked}>
                 <Ionicons name="heart" size={13} color="#FFFFFF" />
-                <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={styles.likedText}>{t('cm.liked', { n: post.likes })}</Animated.Text>
+                <AText key={post.likes} entering={reduced ? undefined : COUNT_IN} style={styles.likedText}>{t('cm.liked', { n: post.likes })}</AText>
               </View>
             )}
             {burst > 0 && (
@@ -288,7 +288,7 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
               {post.likes > 0 && (
                 <View style={styles.liked}>
                   <Ionicons name="heart" size={13} color="#FFFFFF" />
-                  <Animated.Text key={post.likes} entering={reduced ? undefined : COUNT_IN} style={styles.likedText}>{t('cm.liked', { n: post.likes })}</Animated.Text>
+                  <AText key={post.likes} entering={reduced ? undefined : COUNT_IN} style={styles.likedText}>{t('cm.liked', { n: post.likes })}</AText>
                 </View>
               )}
               {burst > 0 && (

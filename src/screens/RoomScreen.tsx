@@ -29,6 +29,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { landDockStrip } from '../components/layout';
 import { useActionSheet } from '../components/ActionSheet';
 import { popMode, POP_ACCENTS } from '../theme/pop';
+import { skinMode } from '../theme/skin';
 import { currentAccount } from '../data/auth';
 import { endLive, hostControl, leaveRoom, onReaction, roomPlaylistTracks, sendMessage, useRoom, type Room, type RoomPlaylist } from '../data/rooms';
 import type { Track } from '../data/mock';
@@ -150,17 +151,20 @@ export function RoomScreen({ id }: { id: string }) {
   // colours on light glass themes, outlined tiles on Pop
   const pop = popMode.on;
   const darkGlass = theme.colors.glassTint === 'dark';
-  const onDark = !pop && darkGlass;
+  // Dot / Material: the room lies on the palette's flat background (no blurred cover), with the palette's own ink
+  const flat = !!skinMode.id && !pop;
+  const mat = flat && skinMode.id === 'material';
+  const onDark = !pop && !flat && darkGlass;
   const skin: Skin = useMemo(
     () => ({
       pop,
       ink: onDark ? '#FFFFFF' : theme.colors.text,
       soft: onDark ? 'rgba(255,255,255,0.7)' : theme.colors.textSecondary,
-      tile: pop ? { backgroundColor: theme.colors.surface, borderWidth: 2, borderColor: popMode.ink } : { backgroundColor: onDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.06)' },
-      tileOn: pop ? { backgroundColor: POP_ACCENTS.lime, borderWidth: 2, borderColor: popMode.ink } : { backgroundColor: onDark ? 'rgba(255,255,255,0.2)' : 'rgba(0,0,0,0.13)' },
+      tile: pop ? { backgroundColor: theme.colors.surface, borderWidth: 2, borderColor: popMode.ink } : flat ? { backgroundColor: skinMode.look.dn } : { backgroundColor: onDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.06)' },
+      tileOn: pop ? { backgroundColor: POP_ACCENTS.lime, borderWidth: 2, borderColor: popMode.ink } : flat ? { backgroundColor: skinMode.look.knob } : { backgroundColor: onDark ? 'rgba(255,255,255,0.2)' : 'rgba(0,0,0,0.13)' },
       onTile: pop ? '#111111' : onDark ? '#FFFFFF' : theme.colors.text,
     }),
-    [pop, onDark, theme.colors.text, theme.colors.textSecondary, theme.colors.surface],
+    [pop, flat, onDark, theme.colors.text, theme.colors.textSecondary, theme.colors.surface, theme.colors.bg],
   );
 
   const [pane, setPane] = useState<Pane>('chat');
@@ -266,7 +270,7 @@ export function RoomScreen({ id }: { id: string }) {
   const bleedR = landscape ? safe.right + landDockStrip(theme.dock.mode) + theme.dock.style.margin * 2 : 0;
   const background = (
     <View style={{ position: 'absolute', top: 0, bottom: 0, left: -bleedL, right: -bleedR }} pointerEvents="none">
-      {pop ? (
+      {pop || flat ? (
         <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg }]} />
       ) : (
         <>
@@ -381,7 +385,7 @@ export function RoomScreen({ id }: { id: string }) {
               ) : (
                 <View style={{ flexDirection: 'row', gap: 8, alignItems: 'flex-start', paddingVertical: 5 }}>
                   <Avatar name={m.name} uri={m.avatar} size={24} />
-                  <Text style={{ flex: 1, color: skin.ink, fontSize: 14, lineHeight: 19 }}>
+                  <Text style={[{ flex: 1, color: skin.ink, fontSize: 14, lineHeight: 19 }, mat && { flex: 0, flexShrink: 1, backgroundColor: m.userId === myId ? skinMode.look.tint : skinMode.look.up, borderRadius: 16, borderTopLeftRadius: 6, overflow: 'hidden', paddingHorizontal: 12, paddingVertical: 8 }]}>
                     <Text style={{ color: skin.soft, fontSize: 12.5, fontWeight: '600' }}>{m.name}  </Text>
                     {m.text}
                   </Text>

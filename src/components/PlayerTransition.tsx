@@ -4,7 +4,7 @@ import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
 import { hapticSnap } from './haptics';
 import { beginMotion, endMotion } from './JankMonitor';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './kit/Blur';
 import Animated, { Easing, interpolate, makeMutable, runOnJS, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring, withTiming } from 'react-native-reanimated';
 import { usePlayerPick } from '../player/PlayerProvider';
 import { SmartImage } from './Cover';
@@ -471,7 +471,7 @@ export function PlayerTransition({ open, onClose, onClosed, onOpened, onReopen, 
                 mắt thấy chuyển động liền mạch hơn, che luôn những khung hình chưa kịp vẽ */}
             {Platform.OS === 'ios' && (
               <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, veil]}>
-                <BlurView intensity={40} tint={light ? "light" : "dark"} style={StyleSheet.absoluteFill} />
+                <BlurView flat="none" intensity={40} tint={light ? "light" : "dark"} style={StyleSheet.absoluteFill} />
               </Animated.View>
             )}
           </TransitionContext.Provider>

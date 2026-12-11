@@ -17,7 +17,7 @@ import { Modal, Pressable, StyleSheet, useWindowDimensions, View } from 'react-n
 import { Text } from './T';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './kit/Blur';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { FadeIn, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring, withTiming } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
@@ -243,7 +243,7 @@ export function AccountDrawer() {
 
         <GestureDetector gesture={drag}>
           <Animated.View style={[styles.panel, { width: W, borderColor: dark ? 'rgba(255,255,255,0.22)' : 'rgba(0,0,0,0.1)' }, panelStyle]}>
-            <BlurView intensity={70} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
+            <BlurView flat="panel" intensity={70} tint={dark ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />
             <View style={[StyleSheet.absoluteFill, { backgroundColor: dark ? 'rgba(40,44,54,0.35)' : 'rgba(255,255,255,0.35)' }]} />
             {/* a small handle on the left edge: the panel closes with a swipe to the right (no ✕, 08/12) */}
             <View style={[styles.handle, { backgroundColor: dark ? 'rgba(255,255,255,0.35)' : 'rgba(0,0,0,0.2)' }]} />

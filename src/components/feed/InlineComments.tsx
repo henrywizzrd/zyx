@@ -8,6 +8,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, StyleSheet, View } from 'react-native';
 import { Text, TextInput } from '../T';
 import { Ionicons } from '@expo/vector-icons';
+import { skinMode } from '../../theme/skin';
 import { useT } from '../../i18n';
 import { useTheme } from '../../theme/ThemeProvider';
 import { popMode } from '../../theme/pop';
@@ -149,7 +150,7 @@ export function InlineComments({ post, onOpenUser, handle }: { post: Post; onOpe
           returnKeyType="send"
         />
         {!!draft.trim() && (
-          <Tap kind="button" radius={15} onPress={send} disabled={sending} accessibilityLabel={t('cm.send')} style={[styles.send, { backgroundColor: accent }]}>
+          <Tap kind="button" radius={15} onPress={send} disabled={sending} accessibilityLabel={t('cm.send')} style={[styles.send, { backgroundColor: accent }, skinMode.id === 'material' && { borderRadius: 10 }]}>
             {sending ? <ActivityIndicator size="small" color={onAccent} /> : <Ionicons name="arrow-up" size={16} color={onAccent} />}
           </Tap>
         )}

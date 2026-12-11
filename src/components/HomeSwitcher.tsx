@@ -56,6 +56,8 @@ export function HomeSwitcher({
   const { theme } = useTheme();
   const t = useT();
   const pop = popMode.on;
+  // Material (11/12): no track behind the bar. Each option is its own block; the chosen one is the filled pill
+  const mat = skinMode.id === 'material';
   const ink = pop ? popMode.ink : theme.colors.text;
   const [labelW, setLabelW] = useState<Record<HomeTabId, number>>({ rooms: 40, forYou: 44, community: 40 });
   // top row (slot): a little tighter so the open bar fits between Donate and the capsule without scaling
@@ -158,12 +160,14 @@ export function HomeSwitcher({
   const hi = pop ? 'rgba(0,0,0,0.08)' : theme.colors.glassTint === 'dark' ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.07)';
   const shell = pop
     ? { backgroundColor: theme.colors.surface, borderWidth: Math.min(popMode.line, 2.5), borderColor: popMode.ink, boxShadow: popMode.offset ? `${popMode.offset}px ${popMode.offset}px 0px ${popMode.shadow}` : undefined }
-    : glassShadow(0.6, theme.colors.glassTint !== 'dark');
+    : mat
+      ? null
+      : glassShadow(0.6, theme.colors.glassTint !== 'dark');
 
   const bar = (
     <GestureDetector gesture={pan}>
       <Animated.View style={[styles.bar, shell, barStyle]}>
-        {!pop && (
+        {!pop && !mat && (
           <View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, overflow: 'hidden' }]}>
             <GlassFill radius={H / 2} solid={0.5} slab dock sunk />
           </View>
@@ -181,7 +185,7 @@ export function HomeSwitcher({
                     accessibilityLabel={t(KEY[id])}
                     accessibilityState={{ selected: on }}
                     onPress={() => (c.value > 0.5 ? expand() : pick(i))}
-                    style={[styles.tap, slot && { paddingHorizontal: segPad, gap: 6 }]}
+                    style={[styles.tap, slot && { paddingHorizontal: segPad, gap: 6 }, mat && !on && { backgroundColor: skinMode.look.up, borderRadius: 12, marginHorizontal: 2 }]}
                   >
                     <Icon id={id} color={ink} />
                     {on && (

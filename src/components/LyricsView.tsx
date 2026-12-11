@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Animated, Easing, Platform, Pressable, ScrollView, ScrollViewInstance, StyleSheet, View, AppState } from 'react-native';
-import { Text } from './T';
+import { KText, Text } from './T';
 import type { Lyrics } from '../music/lyrics';
 import { musicSupported } from '../music/lazy';
 import { getLiveRate } from '../player/fxEngine';
@@ -79,17 +79,17 @@ const LyricLine = React.memo(function LyricLine({ text, state, near, onWidth }: 
   const size = k === 1 ? null : { fontSize: Math.round(30 * k), lineHeight: Math.round(38 * k) };
   return (
     <View>
-      <Animated.Text
+      <KText
         style={[styles.line, size, base, { opacity: d }]}
         // widest wrapped line of this lyric: the Pop marker stretches to it
         onTextLayout={onWidth ? (e) => onWidth(Math.max(0, ...e.nativeEvent.lines.map((l) => l.width))) : undefined}
       >
         {text}
-      </Animated.Text>
+      </KText>
       {(near || lit) && (
-        <Animated.Text style={[styles.line, size, on, { position: 'absolute', left: 0, right: 0, top: 0, opacity: a }]}>
+        <KText style={[styles.line, size, on, { position: 'absolute', left: 0, right: 0, top: 0, opacity: a }]}>
           {text}
-        </Animated.Text>
+        </KText>
       )}
     </View>
   );

@@ -4,7 +4,8 @@
 // the style picks the file and fontWeight itself is reset (a bold weight on a custom family falls back to the system
 // font on Android). Text that already names a family (Pop display titles, icon fonts) is left alone.
 import React, { useSyncExternalStore } from 'react';
-import { StyleSheet, Text as RNText, TextInput as RNTextInput, type TextProps, type TextStyle } from 'react-native';
+import { Animated as RNAnimated, StyleSheet, Text as RNText, TextInput as RNTextInput, type TextProps, type TextStyle } from 'react-native';
+import Animated from 'react-native-reanimated';
 import { skinMode } from '../theme/skin';
 import { fontEpoch, fontsLoaded } from '../theme/fonts';
 
@@ -41,3 +42,8 @@ export function TextInput(props: React.ComponentProps<typeof RNTextInput>) {
   return extra ? <RNTextInput {...props} style={[props.style, extra]} /> : <RNTextInput {...props} />;
 }
 export type TextInput = React.ComponentRef<typeof RNTextInput>;
+
+// Animated text (entering animations, animated styles) with the same typeface rule
+export const AText = Animated.createAnimatedComponent(Text);
+// the same for React Native's own Animated (lyrics)
+export const KText = RNAnimated.createAnimatedComponent(Text);

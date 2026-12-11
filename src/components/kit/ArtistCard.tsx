@@ -32,6 +32,7 @@ export function ArtistCard({ name, sub, thumb, following, followLabel, following
 }) {
   const { theme } = useTheme();
   const pop = popMode.on;
+  const mat = skinMode.id === 'material';
   const edge = coverEdge(R);
   const ink = popMode.ink;
   const followStyle = pop
@@ -60,10 +61,10 @@ export function ArtistCard({ name, sub, thumb, following, followLabel, following
             <Tap kind="button" radius={BTN / 2} haptic="select" onPress={onFollow} accessibilityState={{ selected: following }} style={[styles.follow, followStyle]}>
               <Text style={[styles.followText, { color: followText }]}>{following ? followingLabel : followLabel}</Text>
             </Tap>
-            <Tap kind="button" radius={BTN / 2} onPress={onPlay} accessibilityLabel={`${name} mix`} style={[styles.round, roundStyle]}>
+            <Tap kind="button" radius={BTN / 2} onPress={onPlay} accessibilityLabel={`${name} mix`} style={[styles.round, roundStyle, mat && { borderRadius: 14, backgroundColor: theme.colors.accent }]}>
               {/* 11/12 (Tyson): a light frosted disc, a little see-through (only this button gets a blur on the card) */}
               {!pop && !skinMode.id && <BlurView intensity={14} tint="dark" style={[StyleSheet.absoluteFill, { borderRadius: BTN / 2, overflow: 'hidden' }]} />}
-              <Ionicons name="play" size={18} color={pop ? ink : '#FFFFFF'} style={{ marginLeft: 2 }} />
+              <Ionicons name="play" size={18} color={pop ? ink : mat ? theme.colors.onAccent : '#FFFFFF'} style={{ marginLeft: 2 }} />
             </Tap>
           </View>
         </View>

@@ -22,7 +22,7 @@ import { FxSpeed, setFxMode, setFxSpeed, useFxMode, useFxSpeed } from '../player
 import { cancelSleepTimer, sleepAtEndOfTrack, sleepMinutes, useSleepTimer } from '../player/sleepTimer';
 import { useActionSheet } from './ActionSheet';
 import { DetentSlider } from './DetentSlider';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './kit/Blur';
 import { liveSleepTimer, sleepLeftMinutes } from './sleepTimerSheet';
 import { Tap } from './Tap';
 

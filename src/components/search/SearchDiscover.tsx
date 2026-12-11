@@ -13,6 +13,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { Extrapolation, FadeIn, interpolate, useAnimatedScrollHandler, useAnimatedStyle, useReducedMotion, useSharedValue, type SharedValue } from 'react-native-reanimated';
 import { useTheme } from '../../theme/ThemeProvider';
+import { skinMode } from '../../theme/skin';
 import { useT } from '../../i18n';
 import { usePlayerPick } from '../../player/PlayerProvider';
 import { useSongMenu } from '../useSongMenu';
@@ -160,7 +161,7 @@ export function SearchDiscover() {
             </View>
             <View style={{ flex: 1, marginLeft: 12 }}>
               {rest.map((i) => (
-                <Tap key={i.key} kind="row" radius={14} onPress={() => go(i)} onLongPress={i.track ? () => songMenu(i.track!) : undefined} accessibilityLabel={i.title} style={styles.row}>
+                <Tap key={i.key} kind="row" radius={14} onPress={() => go(i)} onLongPress={i.track ? () => songMenu(i.track!) : undefined} accessibilityLabel={i.title} style={[styles.row, skinMode.id === 'material' && { backgroundColor: skinMode.look.up, borderRadius: 16, paddingHorizontal: 10, marginVertical: 1.5 }]}>
                   <View style={[styles.rowCover, { backgroundColor: theme.colors.skeleton }]}>{!!i.thumb && <Image source={{ uri: i.thumb }} style={StyleSheet.absoluteFill} />}</View>
                   <View style={{ flex: 1, minWidth: 0 }}>
                     <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{i.title}</Text>
@@ -178,6 +179,8 @@ export function SearchDiscover() {
 
 // One big cover card. The middle card is full size; cards to the sides shrink to 92% and dim, following the swipe
 function HeroCard({ item, index, x, step, w, h, reduced, onPlay, onLong }: { item: Item; index: number; x: SharedValue<number>; step: number; w: number; h: number; reduced: boolean; onPlay: () => void; onLong?: () => void }) {
+  const { theme } = useTheme();
+  const MAT = skinMode.id === 'material';
   const t = useT();
   const style = useAnimatedStyle(() => {
     if (reduced) return {};
@@ -219,8 +222,8 @@ function HeroCard({ item, index, x, step, w, h, reduced, onPlay, onLong }: { ite
           )}
           <Text numberOfLines={2} style={{ color: '#FFFFFF', fontSize: 22, fontWeight: '700', lineHeight: 26 }}>{item.title}</Text>
           <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.85)', fontSize: 14.5, marginTop: 2 }}>{item.sub}</Text>
-          <View style={styles.play} accessibilityLabel={t('col.play')}>
-            <Ionicons name={item.track ? 'play' : 'arrow-forward'} size={20} color="#FFFFFF" style={{ marginLeft: item.track ? 2 : 0 }} />
+          <View style={[styles.play, MAT && { borderWidth: 0, borderRadius: 14, backgroundColor: theme.colors.accent }]} accessibilityLabel={t('col.play')}>
+            <Ionicons name={item.track ? 'play' : 'arrow-forward'} size={20} color={MAT ? theme.colors.onAccent : '#FFFFFF'} style={{ marginLeft: item.track ? 2 : 0 }} />
           </View>
         </View>
       </Tap>

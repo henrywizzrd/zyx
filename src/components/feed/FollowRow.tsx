@@ -6,7 +6,7 @@ import { FrostFill } from '../kit/FrostFill';
 import React, { useEffect, useState } from 'react';
 import { Image, Modal, ScrollView, StyleSheet, View } from 'react-native';
 import { Text } from '../T';
-import { BlurView } from 'expo-blur';
+import { BlurView } from '../kit/Blur';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';

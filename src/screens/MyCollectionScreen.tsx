@@ -10,7 +10,7 @@ import { useScreenSize } from '../components/ScreenSize';
 import { ActivityIndicator, Alert, FlatList, Modal, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
-import { BlurView } from 'expo-blur';
+import { BlurView } from '../components/kit/Blur';
 import type { SkImage } from '@shopify/react-native-skia';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -284,7 +284,7 @@ function LibrarySheet({ visible, forPlace, onClose, onAdd }: { visible: boolean;
       <View style={{ flex: 1, justifyContent: 'flex-end' }}>
         <Pressable style={StyleSheet.absoluteFill} onPress={onClose} accessibilityLabel={t('common.close')} />
         <View style={styles.sheet}>
-          <BlurView intensity={60} tint="dark" style={StyleSheet.absoluteFill} />
+          <BlurView flat="panel" intensity={60} tint="dark" style={StyleSheet.absoluteFill} />
           <View style={[StyleSheet.absoluteFill, { backgroundColor: 'rgba(30,27,42,0.86)' }]} />
           <View style={styles.grab} />
           <View style={styles.sheetTop}>

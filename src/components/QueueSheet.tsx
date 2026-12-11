@@ -5,7 +5,7 @@ import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import { FrostFill } from './kit/FrostFill';
 import { popupFill } from './kit/popupFill';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './kit/Blur';
 import { LinearGradient } from 'expo-linear-gradient';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -315,7 +315,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
         {Platform.OS !== 'web' && (
           <Animated.View pointerEvents="none" style={[styles.edgeBlur, edgeStyle]}>
             <MaskedView style={StyleSheet.absoluteFill} maskElement={<LinearGradient colors={['#000', '#000', 'transparent']} locations={[0, 0.45, 1]} style={{ flex: 1 }} />}>
-              <BlurView intensity={28} tint={POP ? 'light' : 'dark'} style={StyleSheet.absoluteFill} />
+              <BlurView flat="none" intensity={28} tint={POP ? 'light' : 'dark'} style={StyleSheet.absoluteFill} />
             </MaskedView>
           </Animated.View>
         )}

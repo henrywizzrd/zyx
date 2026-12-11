@@ -8,7 +8,7 @@
 import React, { useEffect, useRef, useSyncExternalStore } from 'react';
 import { AppState, Modal, Pressable, StyleSheet, View } from 'react-native';
 import { Text } from './T';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './kit/Blur';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { EASE_OUT } from '../theme/motion';

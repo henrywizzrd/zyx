@@ -2,7 +2,7 @@
 // and the playlists to play (pick one or more). Opens from the Library; Create → the room page.
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Image, ScrollView, View } from 'react-native';
-import { Text } from './T';
+import { AText, Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { FadeIn, FadeInDown, useReducedMotion } from 'react-native-reanimated';
@@ -119,9 +119,9 @@ export function CreateRoomPopup({ onClose }: { onClose: () => void }) {
                 }}
               />
             </View>
-            <Animated.Text key={privacy} entering={FadeIn.duration(reduced ? 80 : 160)} style={{ color: textSecondary, fontSize: 12.5, lineHeight: 17, marginTop: 8 }}>
+            <AText key={privacy} entering={FadeIn.duration(reduced ? 80 : 160)} style={{ color: textSecondary, fontSize: 12.5, lineHeight: 17, marginTop: 8 }}>
               {t(privacy === 'public' ? 'room.hint.public' : 'room.hint.private')}
-            </Animated.Text>
+            </AText>
 
             {label(t('room.code'))}
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
@@ -143,9 +143,9 @@ export function CreateRoomPopup({ onClose }: { onClose: () => void }) {
                 {codeFailed && !code ? (
                   <Text style={{ color: textSecondary, fontSize: 22, fontWeight: '900', letterSpacing: 5 }}>----</Text>
                 ) : code ? (
-                  <Animated.Text entering={FadeIn.duration(reduced ? 80 : 220)} style={{ color: text, fontSize: 22, fontWeight: '900', letterSpacing: 5 }}>
+                  <AText entering={FadeIn.duration(reduced ? 80 : 220)} style={{ color: text, fontSize: 22, fontWeight: '900', letterSpacing: 5 }}>
                     {code}
-                  </Animated.Text>
+                  </AText>
                 ) : (
                   <ActivityIndicator color={textSecondary} />
                 )}

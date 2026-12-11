@@ -9,10 +9,10 @@
 //   copyText    clipboard + light haptic
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, Keyboard, KeyboardAvoidingView, Modal, Platform, Pressable, StyleSheet, TextInputProps, View } from 'react-native';
-import { Text, TextInput } from './T';
+import { AText, Text, TextInput } from './T';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './kit/Blur';
 import { requireOptionalNativeModule } from 'expo';
 import * as Haptics from 'expo-haptics';
 import Animated, { Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -286,8 +286,8 @@ function Digit({ ch, size, color }: { ch: string; size: number; color: string })
   const ts = { fontSize: size, lineHeight: h, color, fontWeight: '900' as const };
   return (
     <View style={{ height: h, overflow: 'hidden' }}>
-      <Animated.Text style={[ts, newStyle]}>{pair.cur}</Animated.Text>
-      <Animated.Text style={[ts, { position: 'absolute', left: 0, top: 0 }, oldStyle]}>{pair.old}</Animated.Text>
+      <AText style={[ts, newStyle]}>{pair.cur}</AText>
+      <AText style={[ts, { position: 'absolute', left: 0, top: 0 }, oldStyle]}>{pair.old}</AText>
     </View>
   );
 }

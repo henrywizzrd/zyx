@@ -13,7 +13,7 @@
 import { GlassFill } from '../components/Glass';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, KeyboardAvoidingView, Modal, Platform, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
-import { Text, TextInput } from '../components/T';
+import { AText, Text, TextInput } from '../components/T';
 import { useAnimatedBack } from '../nav/SwipeBack';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
@@ -335,9 +335,9 @@ export function CreateRoomScreen({ asPage }: { asPage?: boolean } = {}) {
       <RoomCoverPicker visible={bgOpen !== null} initial={bgOpen ?? undefined} hasCustom={!!bgPick} onClose={() => setBgOpen(null)} onPick={setBgPick} />
       <Modal visible={count > 0} transparent animationType="fade" statusBarTranslucent supportedOrientations={['portrait', 'landscape']}>
         <View style={styles.countWrap}>
-          <Animated.Text key={count} entering={countIn} style={styles.countText}>
+          <AText key={count} entering={countIn} style={styles.countText}>
             {count}
-          </Animated.Text>
+          </AText>
           <Text style={{ color: 'rgba(255,255,255,0.8)', fontSize: 15, fontWeight: '600', marginTop: 8 }}>{t('room.startingLive')}</Text>
         </View>
       </Modal>

@@ -13,7 +13,7 @@ import { Text } from '../T';
 import Animated, { SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
-import { BlurView } from 'expo-blur';
+import { BlurView } from './Blur';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';
 import { Tap } from '../Tap';
