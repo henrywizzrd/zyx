@@ -24,21 +24,27 @@ async function findAccount(login: string): Promise<{ id: string; email: string; 
   const l = login.trim().toLowerCase();
   let id: string | null = null;
   let username: string | null = null;
+  // A failed lookup is an error, never "no such account" (12/12: a missing grant on profiles answered 403 and every
+  // account was reported as not found)
   if (l.includes('@')) {
-    const { data } = await admin.rpc('user_id_by_email', { p_email: l });
+    const { data, error } = await admin.rpc('user_id_by_email', { p_email: l });
+    if (error) throw new Error(`user_id_by_email: ${error.message}`);
     id = (data as string | null) ?? null;
   } else {
     if (!/^[a-z0-9_.]{3,20}$/.test(l)) return null;
-    const { data } = await admin.from('profiles').select('id, username').eq('username', l).maybeSingle();
+    const { data, error } = await admin.from('profiles').select('id, username').eq('username', l).maybeSingle();
+    if (error) throw new Error(`profiles by username: ${error.message}`);
     id = data?.id ?? null;
     username = data?.username ?? null;
   }
   if (!id) return null;
-  const { data: u } = await admin.auth.admin.getUserById(id);
+  const { data: u, error: ue } = await admin.auth.admin.getUserById(id);
+  if (ue) throw new Error(`getUserById: ${ue.message}`);
   const user = u?.user;
   if (!user?.email) return null;
   if (!username) {
-    const { data } = await admin.from('profiles').select('username').eq('id', id).maybeSingle();
+    const { data, error } = await admin.from('profiles').select('username').eq('id', id).maybeSingle();
+    if (error) throw new Error(`profiles by id: ${error.message}`);
     username = data?.username ?? null;
   }
   const providers = (user.app_metadata?.providers as string[] | undefined) ?? [];
@@ -74,7 +80,8 @@ Deno.serve(async (req) => {
     const up = await admin.auth.admin.updateUserById(acc.id, { password });
     if (up.error) return json({ kind: 'error' });
     return json({ kind: 'ok', username: acc.username });
-  } catch {
+  } catch (e) {
+    console.error('reset-password', String((e as Error)?.message ?? e));
     return json({ kind: 'error' });
   }
 });
