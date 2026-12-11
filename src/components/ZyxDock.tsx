@@ -1,3 +1,6 @@
+// 11/12 (Tyson): the bar is redrawn after the Dot / Material mocks — a pill that holds every tab, Search included (the
+// small Search bar above it is gone). The chosen tab opens out: a filled pill with the tab's name sliding out beside
+// its glyph, the other tabs move aside. Only transforms and opacity change (nothing is resized), the bubble stays.
 // Dock kiểu ZYX (Cài đặt → Kiểu dock → ZYX), dựng theo trang thử "ZYX – Dock ZYX":
 //  - thanh tab kính bo góc vuông (không phải viên thuốc như Apple Music), vệt chọn trượt dưới tab đang mở
 //  - bên phải: bong bóng mini player cố định (ảnh bìa đúc trong khối kính — giống bong bóng của dock Bar)
@@ -9,7 +12,8 @@
 import React, { useEffect, useRef } from 'react';
 import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { Text } from './T';
-import Animated, { interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
+import Animated, { interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring, type SharedValue } from 'react-native-reanimated';
+import { skinMode } from '../theme/skin';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
@@ -25,7 +29,7 @@ import { requestSearchFocus } from '../screens/searchFocus';
 
 // M: lề hai bên · H: cao dock · R: bo góc dock · B: cỡ bong bóng · GAP: khe dock ↔ bong bóng
 // SH: cao thanh Search · SGAP: khe thanh Search ↔ dock
-export const ZX = { M: 14, H: 66, R: 24, B: 66, GAP: 10, SH: 34, SGAP: 16 };
+export const ZX = { M: 14, H: 66, R: 33, B: 66, GAP: 10, SH: 0, SGAP: 0 };
 export const zxBottom = (insetBottom: number) => Math.max(14, insetBottom - 8);
 // Phần cuối trang cần chừa để mục cuối kéo lên được khỏi dock + thanh Search
 export const zxEndPadding = (insetBottom: number) => zxBottom(insetBottom) + ZX.H + ZX.SGAP + ZX.SH + 12 - insetBottom;
@@ -50,21 +54,26 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
   const labels = theme.dock.labels;
   const { text, accent, accentText } = theme.colors;
 
-  const tabs = theme.dock.items.filter((i): i is Tab => i !== 'player' && i !== 'search');
+  const tabs = theme.dock.items.filter((i): i is Tab => i !== 'player');
   const n = Math.max(1, tabs.length);
   const dockW = W - M * 2 - GAP - B;
   const PAD = 6;
-  const tw = (dockW - PAD * 2) / n;
+  const inner = dockW - PAD * 2;
+  // ws: a closed tab (glyph only) · wa: the open one (glyph + name) takes what is left
+  const ws = Math.min(58, inner / (n + 1.2));
+  const wa = inner - ws * (n - 1);
+  const tw = ws;
   const idx = tabs.indexOf(active as Tab);
 
   // ---- vệt chọn trượt dưới tab đang mở (mở player / tìm kiếm thì giữ chỗ tab cũ)
   const lastIdx = useRef(Math.max(0, idx));
   if (idx >= 0) lastIdx.current = idx;
-  const pillX = useSharedValue(lastIdx.current * tw);
+  // sel: the open tab as a number that glides from the old tab to the new one; everything in the bar is placed from it
+  const sel = useSharedValue(lastIdx.current);
   useEffect(() => {
-    pillX.value = reduced ? lastIdx.current * tw : withSpring(lastIdx.current * tw, SNAP);
-  }, [idx, tw]); // eslint-disable-line react-hooks/exhaustive-deps
-  const pillStyle = useAnimatedStyle(() => ({ transform: [{ translateX: pillX.value }] }));
+    sel.value = reduced ? lastIdx.current : withSpring(lastIdx.current, SNAP);
+  }, [idx]); // eslint-disable-line react-hooks/exhaustive-deps
+  const pillStyle = useAnimatedStyle(() => ({ transform: [{ translateX: sel.value * tw }] }));
 
   // ---- nhấn: phản hồi ngay lúc chạm
   const bubblePress = useSharedValue(1);
@@ -124,53 +133,34 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
   return (
     <View pointerEvents={hidden ? 'none' : 'box-none'} style={StyleSheet.absoluteFill}>
       <View pointerEvents="box-none" style={[styles.abs, { left: 0, right: 0, bottom, height: H + SGAP + SH + 12 }]}>
-        {/* thanh Search nhỏ, giữa phía trên dock */}
-        <Animated.View pointerEvents="box-none" style={[styles.abs, { left: M, width: dockW, bottom: H + SGAP, height: SH, alignItems: 'center' }, barsOut]}>
-          <Animated.View style={[{ height: SH, borderRadius: SH / 2, borderCurve: 'continuous' }, glassShadow(0.6, light), searchStyle]}>
-            <GlassFill radius={SH / 2} solid={0.35} slab dock chrome noRim={noRim} />
-            <Pressable
-              testID="zyx-search"
-              accessibilityRole="search"
-              onPress={goSearch}
-              onPressIn={searchSq.in}
-              onPressOut={searchSq.out}
-              hitSlop={8}
-              style={styles.searchRow}
-            >
-              <Ionicons name="search" size={15} color={text} />
-              <Text style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('tab.search')}</Text>
-            </Pressable>
-          </Animated.View>
-        </Animated.View>
-
         {/* thanh tab bo góc vuông */}
         <Animated.View style={[styles.abs, { left: M, bottom: 0, width: dockW, height: H, borderRadius: R, borderCurve: 'continuous' }, glassShadow(1, light), barsOut]}>
           <GlassFill radius={R} solid={0.5} slab dock chrome noRim={noRim} />
-          {idx >= 0 && (
-            <Animated.View
-              pointerEvents="none"
-              style={[
-                styles.abs,
-                { left: PAD, top: PAD, width: tw, height: H - PAD * 2, borderRadius: R - PAD, borderCurve: 'continuous', backgroundColor: light ? 'rgba(0,0,0,0.065)' : 'rgba(255,255,255,0.12)' },
-                pillStyle,
-              ]}
-            />
-          )}
+          <Animated.View
+            pointerEvents="none"
+            style={[
+              styles.abs,
+              { left: PAD, top: PAD, width: wa, height: H - PAD * 2, borderRadius: (H - PAD * 2) / 2, borderCurve: 'circular', backgroundColor: skinMode.id ? skinMode.look.well : light ? 'rgba(0,0,0,0.075)' : 'rgba(255,255,255,0.14)' },
+              skinMode.id ? { boxShadow: skinMode.look.wellShadow } : null,
+              pillStyle,
+            ]}
+          />
           <View style={[styles.row, { left: PAD, right: PAD }]}>
-            {tabs.map((id) => {
-              const on = id === active;
-              const color = on ? accentText : text;
-              return (
-                <Pressable key={id} testID={`zyx-tab-${id}`} onPress={() => onChange(id)} style={[styles.cell, { width: tw }]}>
-                  <DockGlyph id={id} size={labels ? 26 : 28} color={color} />
-                  {labels && (
-                    <Text numberOfLines={1} style={{ color, fontSize: 10, fontWeight: '600', marginTop: 2 }}>
-                      {t(LABELS[id])}
-                    </Text>
-                  )}
-                </Pressable>
-              );
-            })}
+            {tabs.map((id, i) => (
+              <DockTab
+                key={id}
+                i={i}
+                sel={sel}
+                ws={ws}
+                wa={wa}
+                on={i === lastIdx.current}
+                label={t(LABELS[id])}
+                id={id}
+                color={text}
+                onColor={skinMode.id === 'material' ? theme.colors.onAccent : accentText}
+                onPress={() => onChange(id)}
+              />
+            ))}
           </View>
         </Animated.View>
 
@@ -208,6 +198,30 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
         </Animated.View>
       </View>
     </View>
+  );
+}
+
+// One tab of the bar. It is as wide as an open tab and placed by a transform: tabs after the open one are pushed right
+// by the extra width, and the name fades and slides out of the glyph as its tab opens
+function DockTab({ i, sel, ws, wa, on, label, id, color, onColor, onPress }: { i: number; sel: SharedValue<number>; ws: number; wa: number; on: boolean; label: string; id: Tab; color: string; onColor: string; onPress: () => void }) {
+  const place = useAnimatedStyle(() => ({ transform: [{ translateX: i * ws + (wa - ws) * Math.min(1, Math.max(0, i - sel.value)) }] }));
+  const name = useAnimatedStyle(() => {
+    const open = Math.min(1, Math.max(0, 1 - Math.abs(sel.value - i)));
+    return { opacity: open * open, transform: [{ translateX: (1 - open) * -14 }] };
+  });
+  return (
+    <Animated.View style={[{ position: 'absolute', left: 0, top: 0, bottom: 0, width: wa }, place]}>
+      <Pressable testID={`zyx-tab-${id}`} accessibilityRole="tab" accessibilityLabel={label} accessibilityState={{ selected: on }} onPress={onPress} style={{ flex: 1, flexDirection: 'row', alignItems: 'center' }}>
+        <View style={{ width: ws, alignItems: 'center' }}>
+          <DockGlyph id={id} size={25} color={on ? onColor : color} />
+        </View>
+        <Animated.View pointerEvents="none" style={[{ flex: 1, marginLeft: -6, paddingRight: 12 }, name]}>
+          <Text numberOfLines={1} style={{ color: onColor, fontSize: 15, fontWeight: '700' }}>
+            {label}
+          </Text>
+        </Animated.View>
+      </Pressable>
+    </Animated.View>
   );
 }
 

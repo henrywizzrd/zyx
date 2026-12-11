@@ -55,19 +55,6 @@ export function Cell({ id, on, labels, width, height = AM.H, icon }: { id: Tab; 
   const { theme } = useTheme();
   const t = useT();
   const color = on ? (skinMode.id === 'material' ? theme.colors.onAccent : theme.colors.accentText) : theme.colors.text;
-  // Material: the chosen tab is a filled pill with its name beside the glyph; the others are glyphs only
-  if (skinMode.id === 'material') {
-    return (
-      <View style={{ width, height, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
-        <DockGlyph id={id} size={on ? 22 : 25} color={color} />
-        {on && width >= 78 && (
-          <Text numberOfLines={1} style={{ color, fontSize: 13.5, fontWeight: '600', flexShrink: 1 }}>
-            {t(LABELS[id])}
-          </Text>
-        )}
-      </View>
-    );
-  }
   return (
     <View style={{ width, height, alignItems: 'center', justifyContent: 'center' }}>
       <DockGlyph id={id} size={icon ?? (labels ? 26 : 28)} color={color} />
@@ -94,10 +81,8 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
   const labels = theme.dock.labels;
 
   const items = theme.dock.items.filter((i): i is Tab => i !== 'player');
-  // Material (11/12, Tyson): one bar holds every tab, Search included — no separate round button
-  const oneBar = theme.style === 'material';
-  const tabs: Tab[] = oneBar ? items : items.filter((i) => i !== 'search');
-  const hasSearch = !oneBar && items.includes('search');
+  const tabs: Tab[] = items.filter((i) => i !== 'search');
+  const hasSearch = items.includes('search');
   const n = Math.max(1, tabs.length);
   const fullW = W - M * 2 - (hasSearch ? GAP + H : 0);
   const tw = (fullW - 8) / n;
