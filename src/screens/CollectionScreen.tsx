@@ -1,4 +1,5 @@
 import { skinMode } from '../theme/skin';
+import { DotMark } from '../components/kit/DotMark';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { GlassScroll } from '../components/glass/scrollContext';
 import { useOffline } from '../data/net';
@@ -833,6 +834,7 @@ const SongRow = React.memo(function SongRow({
   }
   return (
     <Tap kind="row" radius={12} onPress={() => handlers.current.play(item)} onLongPress={longPressMenu ? () => handlers.current.menu(item) : undefined} style={[styles.row, popRow(playing, colors.accent), skinMode.id === 'material' ? { backgroundColor: playing ? skinMode.look.tint : colors.surface, borderRadius: 14, paddingVertical: 8, paddingHorizontal: 10, marginVertical: 1.5 } : null]}>
+      <DotMark on={playing} size={6} style={{ left: -9, top: '50%', marginTop: -3 }} />
       {inner}
       {showHeart && (
         <Tap kind="button" radius={16} haptic="light" onPress={() => handlers.current.like(item)} hitSlop={10} style={styles.heart} accessibilityLabel={isLiked ? 'Unlike' : 'Like'} accessibilityState={{ selected: isLiked }}>

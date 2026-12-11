@@ -23,6 +23,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
 import { skinMode } from '../theme/skin';
+import { DotMark } from './kit/DotMark';
 import { useT } from '../i18n';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
 import { TabId } from '../theme/types';
@@ -253,7 +254,7 @@ export function FloatingDock({ active, onChange, hidden = false }: { active: Tab
                 );
               }
               // Material: the chosen tab lies on the accent-tinted well, so its glyph takes the on-accent colour
-              const color = isActive ? (skinMode.id === 'material' ? theme.colors.onAccent : theme.colors.accentText) : theme.colors.text;
+              const color = isActive ? (skinMode.id === 'material' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
               return (
                 <Pressable
                   key={id}
@@ -262,6 +263,7 @@ export function FloatingDock({ active, onChange, hidden = false }: { active: Tab
                   onPress={() => onChange(id)}
                   style={{ width: cellW, height: cellH, alignItems: 'center', justifyContent: 'center' }}
                 >
+                  <DotMark on={isActive} style={{ top: Math.max(3, cellH / 2 - 20), left: cellW / 2 + 12 }} />
                   <DockIcon active={isActive}>
                     <TabIcon id={id} size={labels ? 25 : 27} color={color} />
                   </DockIcon>

@@ -335,6 +335,20 @@ export function ArtSlab({ track, size, radius }: { track: Track; size: number; r
   const masks = Platform.OS !== 'web';
   const round = [StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius }];
   const ring = (w: number) => <View style={[StyleSheet.absoluteFill, SQUIRCLE, { borderRadius: radius, borderWidth: w, borderColor: '#000' }]} />;
+  // Dot / Material: the cover as it is — no gloss, no refracting rim (flat styles draw no glass)
+  if (skinMode.id) {
+    return (
+      <View style={{ width: size, height: size, borderRadius: radius, overflow: 'hidden', backgroundColor: track.color }}>
+        {track.thumb ? (
+          <SmartImage url={track.thumb} size={180} style={StyleSheet.absoluteFill} />
+        ) : (
+          <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
+            <Ionicons name="musical-notes" size={Math.round(size * 0.36)} color="rgba(255,255,255,0.85)" />
+          </View>
+        )}
+      </View>
+    );
+  }
   return (
     <View style={[{ width: size, height: size, borderRadius: radius, overflow: 'hidden', backgroundColor: track.color }, SQUIRCLE]}>
       {track.thumb ? (

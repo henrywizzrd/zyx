@@ -22,6 +22,7 @@ import { requestSearchFocus } from '../screens/searchFocus';
 import { DockGlyph } from './DockIcons';
 import { LABELS } from './FloatingDock';
 import { skinMode } from '../theme/skin';
+import { DotMark } from './kit/DotMark';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
 import { SmartImage } from './Cover';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
@@ -54,9 +55,10 @@ function BaseCell({ i, tw, lensX, lensOn, children }: { i: number; tw: number; l
 export function Cell({ id, on, labels, width, height = AM.H, icon }: { id: Tab; on: boolean; labels: boolean; width: number; height?: number; icon?: number }) {
   const { theme } = useTheme();
   const t = useT();
-  const color = on ? (skinMode.id === 'material' ? theme.colors.onAccent : theme.colors.accentText) : theme.colors.text;
+  const color = on ? (skinMode.id === 'material' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
   return (
     <View style={{ width, height, alignItems: 'center', justifyContent: 'center' }}>
+      <DotMark on={on} style={{ top: labels ? 5 : 8, left: width / 2 + 12 }} />
       <DockGlyph id={id} size={icon ?? (labels ? 26 : 28)} color={color} />
       {labels && (
         <Text numberOfLines={1} style={{ color, fontSize: icon ? 11 : 10, fontWeight: '600', marginTop: 2 }}>

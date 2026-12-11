@@ -144,6 +144,8 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
 
   // Pieces shared by the upright page and the sideways one (10/12). onPhoto: the buttons sit on the artist photo
   // (white text); sideways they sit on the page, so they take the theme's colours
+  // Material: Follow is the key block, Following an outlined pill with a tick
+  const matFollow = skinMode.id === 'material' && !isPop ? (following ? { backgroundColor: 'transparent', borderWidth: 1, borderColor: 'rgba(128,128,128,0.45)' } : { backgroundColor: theme.colors.accent, borderWidth: 0, borderRadius: 16 }) : null;
   const actionsEl = (onPhoto: boolean) => (
             <View style={styles.actions}>
               <Tap kind="button" radius={23} haptic="light" onPress={() => playAll(false)} disabled={!songs.length} accessibilityLabel={t('home.play')} style={[styles.pillBtn, !onPhoto && styles.pillFit, { backgroundColor: accent, opacity: songs.length ? 1 : 0.4 }, isPop && { borderWidth: 2.5, borderColor: ink }]}>
@@ -155,12 +157,12 @@ export function ArtistScreen({ page }: { page: ArtistNavPage }) {
                 radius={23}
                 haptic="light"
                 onPress={toggleFollow}
-                style={[styles.pillBtn, !onPhoto && styles.pillFit, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : !onPhoto ? { backgroundColor: following ? theme.colors.border : 'transparent', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border } : { overflow: 'hidden' }]}
+                style={[styles.pillBtn, !onPhoto && styles.pillFit, isPop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink } : !onPhoto ? { backgroundColor: following ? theme.colors.border : 'transparent', borderWidth: StyleSheet.hairlineWidth, borderColor: theme.colors.border } : { overflow: 'hidden' }, matFollow]}
               >
                 {/* 11/12 (Tyson): on the photo Follow is a dark frost (a lighter wash once followed) */}
                 {!isPop && onPhoto && <FrostFill radius={23} dark wash={following ? 0.08 : 0.2} />}
                 {following && <Ionicons name="checkmark" size={16} color={isPop ? ink : (onPhoto ? '#FFFFFF' : text)} />}
-                <Text style={{ color: isPop ? ink : (onPhoto ? '#FFFFFF' : text), fontWeight: '600', fontSize: 15 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
+                <Text style={{ color: isPop ? ink : matFollow && !following ? theme.colors.onAccent : (onPhoto ? '#FFFFFF' : text), fontWeight: '600', fontSize: 15 }}>{t(following ? 'artist.following' : 'artist.follow')}</Text>
               </Tap>
               <Tap kind="button" radius={23} shadow="fill" haptic="select" onPress={() => playAll(true)} disabled={!songs.length} accessibilityLabel={t('artist.shuffle')} style={styles.roundBtn}>
                 {(p) => (

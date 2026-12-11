@@ -1,5 +1,6 @@
 import React, { startTransition, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { ArtSlab, glassShadow, solidShadow } from './Glass';
+import { skinMode } from '../theme/skin';
 import { Animated, Easing, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GestureDetector } from 'react-native-gesture-handler';
@@ -187,6 +188,7 @@ export function MiniPlayer({ hidden, onOpen }: { hidden: boolean; onOpen: () => 
             style={[
               { width: S, height: S, borderRadius: bubbleRadius, borderCurve: 'continuous' },
               solidShadow(1.15, theme.colors.glassTint !== 'dark'),
+              skinMode.id ? { boxShadow: skinMode.look.floatShadow || undefined } : null,
               d.liftStyle,
             ]}
           >

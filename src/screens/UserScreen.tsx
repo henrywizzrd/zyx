@@ -3,6 +3,7 @@ import { FrostFill } from '../components/kit/FrostFill';
 import { ActivityIndicator, Image, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
+import { isMat } from '../theme/skin';
 import { LinearGradient } from 'expo-linear-gradient';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import { useTheme } from '../theme/ThemeProvider';
@@ -183,8 +184,9 @@ export function UserScreen({ page }: { page: UserPage }) {
           radius={20}
           haptic="light"
           onPress={toggleFollow}
-          style={[styles.followBtn, c.isFollowing ? { backgroundColor: 'transparent', borderColor: border, borderWidth: 1 } : { backgroundColor: accent }]}
+          style={[styles.followBtn, c.isFollowing ? { backgroundColor: 'transparent', borderColor: border, borderWidth: 1 } : { backgroundColor: accent }, isMat() && !c.isFollowing && { borderRadius: 16 }, isMat() && c.isFollowing && { borderColor: 'rgba(128,128,128,0.45)', flexDirection: 'row', gap: 6 }]}
         >
+          {isMat() && c.isFollowing && <Ionicons name="checkmark" size={16} color={text} />}
           <Text style={{ color: c.isFollowing ? text : onAccent, fontWeight: '800', fontSize: 15 }}>{t(c.isFollowing ? 'community.following' : 'community.follow')}</Text>
         </Tap>
       )}
