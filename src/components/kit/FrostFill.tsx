@@ -28,7 +28,11 @@ export function FrostFill({ radius, wash: washIn, dark, flat, sunk }: { radius: 
   const { theme } = useTheme();
   const a11y = useGlassA11y();
   const perf = usePerfFlags();
-  if (skinMode.id) return <SkinFill radius={radius} kind={sunk ? 'dn' : 'up'} dark={dark} />;
+  // a heavy wash means a whole panel (sheets, popups): it floats, and one that is always dark gets the solid dark panel
+  if (skinMode.id) {
+    const panel = (washIn ?? 0) >= 0.6;
+    return <SkinFill radius={radius} kind={sunk ? 'dn' : panel ? 'float' : 'up'} dark={dark && !panel} panelDark={dark && panel} />;
+  }
   if (popMode.on) return <GlassFill radius={radius} solid={0.45} slab />;
   const light = !dark && isLightBg(theme.colors.bg);
   const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency && perf.frostBlur && !flat; // perf: Lab fps hunt

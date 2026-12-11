@@ -19,6 +19,7 @@ export interface SkinLook {
   onImage: string; // a control lying on a photo
   well: string; // the chosen tab in the dock: pressed in (Dot) or tinted with the accent (Material)
   wellShadow?: string;
+  panelDark: string; // a sheet that is always dark whatever the theme (Queue, sound): solid, not see-through
   tint: string; // a card that leads the page (Home's greeting): the accent's container colour in Material
   tonal: string; // a secondary button
   knob: string; // the chosen side of a switch: a raised knob in the track (Dot) or the tonal fill (Material)
@@ -27,7 +28,7 @@ export interface SkinLook {
 export const skinMode: { id: SkinId | null; dark: boolean; look: SkinLook } = {
   id: null,
   dark: false,
-  look: { up: '#FFFFFF', dn: '#E0E0E0', float: '#FFFFFF', floatShadow: '', onImage: 'rgba(0,0,0,0.4)', well: '#E0E0E0', knob: '#FFFFFF', tint: '#FFFFFF', tonal: '#FFFFFF' },
+  look: { up: '#FFFFFF', dn: '#E0E0E0', float: '#FFFFFF', floatShadow: '', onImage: 'rgba(0,0,0,0.4)', well: '#E0E0E0', knob: '#FFFFFF', tint: '#FFFFFF', tonal: '#FFFFFF', panelDark: '#161616' },
 };
 
 const DOT_LIGHT: Palette = {
@@ -72,6 +73,7 @@ const DOT_LOOK_LIGHT: SkinLook = {
   float: '#FBFBFA',
   floatShadow: 'inset 0px 1px 0px #FFFFFF, 0px 1px 2px rgba(0,0,0,0.07), 0px 12px 26px rgba(0,0,0,0.16)',
   onImage: 'rgba(0,0,0,0.4)',
+  panelDark: '#161616',
   tint: '#FBFBFA',
   tonal: '#FBFBFA',
   knob: '#FBFBFA',
@@ -87,6 +89,7 @@ const DOT_LOOK_DARK: SkinLook = {
   float: '#1C1C1C',
   floatShadow: 'inset 0px 1px 0px rgba(255,255,255,0.10), 0px 0px 0px 1px rgba(0,0,0,0.6), 0px 12px 26px rgba(0,0,0,0.8)',
   onImage: 'rgba(0,0,0,0.5)',
+  panelDark: '#161616',
   tint: '#1A1A1A',
   tonal: '#1A1A1A',
   knob: '#242424',
@@ -132,6 +135,7 @@ function material(seed: string, dark: boolean) {
     well: c(M.primary),
     knob: c(M.secondaryContainer),
     tint: c(M.primaryContainer),
+    panelDark: dark ? container : hexFromArgb(M.surfaceContainer.getArgb(new SchemeTonalSpot(Hct.fromInt(argbFromHex(seed)), true, 0))),
     tonal: c(M.secondaryContainer),
   };
   const out = { colors, look };

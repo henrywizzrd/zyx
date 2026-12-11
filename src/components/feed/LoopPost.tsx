@@ -2,6 +2,7 @@
 // (avatar, name, the song), the heart and "n liked" as plain text at the bottom right; at the bottom left a notch is cut out of the
 // image (page colour, with rounded inner corners drawn in SVG) holding like / comment / repost / share. Under the
 // image: the text, then the comments (InlineComments). A post without a cover is a glass card with the same parts.
+import { skinMode } from '../../theme/skin';
 import { EASE_IN_OUT as EASE_IO } from '../../theme/motion';
 import { EASE_OUT as EASE } from '../../theme/motion';
 import React, { useEffect, useRef, useState } from 'react';
@@ -174,28 +175,36 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
 
   const ink = popMode.ink;
   const iconC = pop ? ink : text;
-  const actions = (
+  // Material: the four reactions are a button group — one block each, small corners between, the used one tinted and round
+  const mat = skinMode.id === 'material';
+  const grp = (i: number, on: boolean) => {
+    if (!mat) return null;
+    const out = (edge: boolean) => (edge || on ? 17 : 6);
+    return { width: 36, height: 34, alignItems: 'center' as const, justifyContent: 'center' as const, backgroundColor: on ? skinMode.look.tint : skinMode.look.dn, borderTopLeftRadius: out(i === 0), borderBottomLeftRadius: out(i === 0), borderTopRightRadius: out(i === 3), borderBottomRightRadius: out(i === 3) };
+  };
+  const actionsBare = (
     <>
-      <Tap kind="button" radius={16} haptic="light" onPress={like} hitSlop={6} accessibilityLabel={t('cm.like')}>
+      <Tap kind="button" radius={16} haptic="light" onPress={like} hitSlop={6} accessibilityLabel={t('cm.like')} style={grp(0, !!post.liked)}>
         <Animated.View style={heartStyle}>
-          <BoldIcon d={HEART_D} size={24} color={post.liked ? '#E5484D' : iconC} filled={post.liked} />
+          <BoldIcon d={HEART_D} size={mat ? 19 : 24} color={post.liked ? '#E5484D' : iconC} filled={post.liked} />
         </Animated.View>
       </Tap>
-      <Tap kind="button" radius={16} onPress={() => { comments.current?.showAll(); comments.current?.focus(); }} hitSlop={6} accessibilityLabel={t('community.comments')}>
-        <BoldIcon d={BUBBLE_D} size={23} color={iconC} />
+      <Tap kind="button" radius={16} onPress={() => { comments.current?.showAll(); comments.current?.focus(); }} hitSlop={6} accessibilityLabel={t('community.comments')} style={grp(1, false)}>
+        <BoldIcon d={BUBBLE_D} size={mat ? 19 : 23} color={iconC} />
       </Tap>
-      <Tap kind="button" radius={16} onPress={repost} disabled={mine} hitSlop={6} accessibilityLabel={t('community.reposted')} style={{ opacity: mine ? 0.35 : 1 }}>
+      <Tap kind="button" radius={16} onPress={repost} disabled={mine} hitSlop={6} accessibilityLabel={t('community.reposted')} style={[{ opacity: mine ? 0.35 : 1 }, grp(2, !!post.reposted)]}>
         <Animated.View style={spinStyle}>
-          <RepostIcon size={23} color={post.reposted ? theme.colors.accentText : iconC} />
+          <RepostIcon size={mat ? 19 : 23} color={post.reposted ? theme.colors.accentText : iconC} />
         </Animated.View>
       </Tap>
-      <Tap kind="button" radius={16} onPress={share} hitSlop={6} accessibilityLabel={t('sheet.share')}>
+      <Tap kind="button" radius={16} onPress={share} hitSlop={6} accessibilityLabel={t('sheet.share')} style={grp(3, false)}>
         <Animated.View style={nudgeStyle}>
-          <BoldIcon d={PLANE_D} size={23} color={iconC} />
+          <BoldIcon d={PLANE_D} size={mat ? 19 : 23} color={iconC} />
         </Animated.View>
       </Tap>
     </>
   );
+  const actions = mat ? <View style={{ flexDirection: 'row', gap: 3 }}>{actionsBare}</View> : actionsBare;
   const face = (size: number) => (
     <View style={[styles.face, { width: size, height: size, borderRadius: size / 2, backgroundColor: author?.color ?? theme.colors.surface }]}>
       {author?.avatar ? <Image source={{ uri: author.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#fff', fontWeight: '800', fontSize: size * 0.4 }}>{(author?.name ?? '?').slice(0, 1).toUpperCase()}</Text>}

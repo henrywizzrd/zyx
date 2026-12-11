@@ -747,6 +747,9 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
         renderItem={renderRow}
       />
       </GlassScroll>
+      {/* Dot / Material: no glass up here, so the title used to scroll into the clock and the battery. A fixed strip
+          of the page colour under the status bar, fading out below it */}
+      {!!skinMode.id && <LinearGradient pointerEvents="none" colors={[theme.colors.bg, theme.colors.bg, theme.colors.bg + '00']} locations={[0, 0.7, 1]} style={{ position: 'absolute', left: 0, right: 0, top: 0, height: pad.top + 20 }} />}
     </View>
   );
 }

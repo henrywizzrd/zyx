@@ -1,3 +1,4 @@
+import { skinMode } from '../theme/skin';
 import { EASE_IN_OUT } from '../theme/motion';
 import { FrostFill } from '../components/kit/FrostFill';
 import { EASE_OUT } from '../theme/motion';
@@ -574,7 +575,7 @@ export function SearchScreen() {
         <Text style={{ color: textSecondary, marginTop: 10 }}>{tr('community.noUsers')}</Text>
       ) : (
         users.map((u) => (
-          <Tap kind="row" radius={12} key={u.id} onPress={() => push({ type: 'user', id: u.id })} style={styles.row}>
+          <Tap kind="row" radius={12} key={u.id} onPress={() => push({ type: 'user', id: u.id })} style={[styles.row, matRow()]}>
             <View style={[styles.cover, { borderRadius: 28, backgroundColor: u.color, alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }]}>
               {u.avatar ? <Image source={{ uri: u.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#fff', fontWeight: '800', fontSize: 20 }}>{u.name.slice(0, 1).toUpperCase()}</Text>}
             </View>
@@ -634,7 +635,7 @@ export function SearchScreen() {
               // Khung chờ: giữ chỗ đúng hình dạng kết quả để màn hình không bị trống; nhịp sáng tối nhẹ (08/12)
               <Pulse>
               {Array.from({ length: 6 }).map((_, i) => (
-                <View key={`sk-${i}`} style={styles.row}>
+                <View key={`sk-${i}`} style={[styles.row, matRow()]}>
                   <View style={[styles.cover, { borderRadius: kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.skeleton }]} />
                   <View style={{ flex: 1, gap: 8 }}>
                     <View style={{ height: 12, width: '70%', borderRadius: 6, backgroundColor: theme.colors.skeleton }} />
@@ -650,7 +651,7 @@ export function SearchScreen() {
               if (!vids.length) return <Text style={{ color: textSecondary }}>{tr('search.nothing', { q: query.trim() })}</Text>;
               return vids.map((t, i) => (
                 <Stagger key={`ytv-${t.id}`} i={i}>
-                  <Tap kind="row" radius={12} onPress={() => playTrack(t, [t])} onLongPress={() => songMenu(t)} style={styles.row}>
+                  <Tap kind="row" radius={12} onPress={() => playTrack(t, [t])} onLongPress={() => songMenu(t)} style={[styles.row, matRow()]}>
                     <Image source={{ uri: t.thumb }} style={[styles.ytThumb, { backgroundColor: theme.colors.surface }]} />
                     <View style={{ flex: 1 }}>
                       <Text numberOfLines={2} style={{ color: t.id === track.id ? accentText : text, fontSize: 15, fontWeight: '600' }}>{t.title}</Text>
@@ -687,7 +688,7 @@ export function SearchScreen() {
               // Tiêu đề nhóm: ở Tất cả thì nhóm nào cũng có; ở Bài hát chỉ cần tiêu đề "Video" để tách khỏi bài hát
               const head = (label: string, force = false) => (all || force) && <Text style={[styles.sectionHead, { color: text }]}>{label}</Text>;
               const songRow = (t: Track, label: string) => (
-                <Tap kind="row" radius={12} key={`yt-${t.id}`} onPress={() => playTrack(t, [t])} onLongPress={() => songMenu(t)} style={styles.row}>
+                <Tap kind="row" radius={12} key={`yt-${t.id}`} onPress={() => playTrack(t, [t])} onLongPress={() => songMenu(t)} style={[styles.row, matRow()]}>
                   <Image source={{ uri: t.thumb }} style={[styles.cover, { backgroundColor: theme.colors.surface, borderRadius: 12 }]} />
                   <View style={{ flex: 1 }}>
                     <Text numberOfLines={1} style={{ color: t.id === track.id ? accentText : text, fontSize: 16, fontWeight: '600' }}>
@@ -704,7 +705,7 @@ export function SearchScreen() {
                 </Tap>
               );
               const cardRow = (c: Card) => (
-                <Tap kind="row" radius={12} key={`${c.kind}-${c.id}`} onPress={() => openCard(c)} style={styles.row}>
+                <Tap kind="row" radius={12} key={`${c.kind}-${c.id}`} onPress={() => openCard(c)} style={[styles.row, matRow()]}>
                   {c.thumb ? (
                     <Image source={{ uri: c.thumb }} style={[styles.cover, { borderRadius: c.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]} />
                   ) : (
@@ -742,7 +743,7 @@ export function SearchScreen() {
                   {albums.map(cardRow)}
                   {libs.length > 0 && head(tr('search.inLibrary'))}
                   {libs.map((r) => (
-                    <Tap kind="row" radius={12} key={`lib-${r.key}`} onPress={() => openLib(r)} style={styles.row}>
+                    <Tap kind="row" radius={12} key={`lib-${r.key}`} onPress={() => openLib(r)} style={[styles.row, matRow()]}>
                       {r.thumb ? (
                         <Image source={{ uri: r.thumb }} style={[styles.cover, { borderRadius: r.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]} />
                       ) : (
@@ -936,6 +937,9 @@ function GenreTile({ title, color, width, height, onPress }: { title: string; co
 }
 
 const TILE_R = 18;
+// Material: a result row is its own block (the list reads as separate blocks, 3 pt apart)
+const matRow = () => (skinMode.id === 'material' ? { backgroundColor: skinMode.look.up, borderRadius: 14, paddingHorizontal: 10, paddingVertical: 8, marginVertical: 1.5 } : null);
+
 const styles = StyleSheet.create({
   ytThumb: { width: 96, height: 54, borderRadius: 6 },
   searchBox: {

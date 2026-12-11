@@ -8,14 +8,15 @@ import { StyleSheet, View } from 'react-native';
 import { skinMode } from '../../theme/skin';
 
 export type SkinKind = 'up' | 'dn' | 'float';
-export function SkinFill({ radius, kind = 'up', dark }: { radius: number; kind?: SkinKind; dark?: boolean }) {
+// panelDark: a whole sheet that is dark in every theme — a solid dark surface
+export function SkinFill({ radius, kind = 'up', dark, panelDark }: { radius: number; kind?: SkinKind; dark?: boolean; panelDark?: boolean }) {
   const l = skinMode.look;
-  const backgroundColor = dark ? l.onImage : kind === 'dn' ? l.dn : kind === 'float' ? l.float : l.up;
-  const boxShadow = dark ? undefined : kind === 'dn' ? l.dnShadow : kind === 'float' ? l.floatShadow : l.upShadow;
+  const backgroundColor = panelDark ? l.panelDark : dark ? l.onImage : kind === 'dn' ? l.dn : kind === 'float' ? l.float : l.up;
+  const boxShadow = dark || panelDark ? undefined : kind === 'dn' ? l.dnShadow : kind === 'float' ? l.floatShadow : l.upShadow;
   // Material: a small round surface is an icon button, and those are tonal (the secondary container), where cards and
   // rows keep the plain container colour. The fill cannot know what it is used for, so it looks at its own size once
   const [round, setRound] = useState(false);
-  const watch = skinMode.id === 'material' && kind === 'up' && !dark && radius >= 14 && radius <= 32;
+  const watch = skinMode.id === 'material' && kind === 'up' && !dark && !panelDark && radius >= 14 && radius <= 32;
   return (
     <View
       pointerEvents="none"

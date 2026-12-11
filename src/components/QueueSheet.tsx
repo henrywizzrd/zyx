@@ -1,3 +1,4 @@
+import { skinMode } from '../theme/skin';
 import React, { useEffect, useMemo, useState } from 'react';
 import { ActivityIndicator, Modal, Platform, Pressable, StyleSheet, Switch, View } from 'react-native';
 import { Text } from './T';
@@ -193,7 +194,7 @@ export function QueueSheet({ visible, onClose, inModal }: { visible: boolean; on
   // Queue redesign 07/12 (same logic, new look): the song playing sits in its own tile, the songs after it in one
   // tile under it; rounder covers, the "why" of a suggested song as a pill, × as a small round button
   const row = (q: QueueItem, current: boolean) => (
-    <View style={[styles.row, current && { paddingVertical: 0 }]}>
+    <View style={[styles.row, current && { paddingVertical: 0 }, skinMode.id === 'material' && !current ? { backgroundColor: 'rgba(255,255,255,0.07)', borderRadius: 14, paddingHorizontal: 8, marginVertical: 1.5 } : null]}>
       <Cover track={q} style={[{ width: current ? 58 : 46, height: current ? 58 : 46, borderRadius: current ? 18 : 12 }, POP && { borderWidth: 2, borderColor: theme.colors.border }]}>
         <Ionicons name="musical-notes" size={18} color="rgba(255,255,255,0.8)" />
       </Cover>
