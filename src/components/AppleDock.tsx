@@ -21,6 +21,7 @@ import { TabId } from '../theme/types';
 import { requestSearchFocus } from '../screens/searchFocus';
 import { DockGlyph } from './DockIcons';
 import { LABELS } from './FloatingDock';
+import { skinMode } from '../theme/skin';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
 import { SmartImage } from './Cover';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
@@ -394,7 +395,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             <View testID="dock-bar" collapsable={false} style={[styles.abs, { left: 0, top: 0, height: H, width: collapsed ? H : fullW }]} />
           </GestureDetector>
           <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, rowFade]}>
-            <Animated.View style={[styles.pill, { width: tw, backgroundColor: light ? 'rgba(0,0,0,0.065)' : 'rgba(255,255,255,0.12)' }, pillStyle]} />
+            <Animated.View style={[styles.pill, { width: tw, backgroundColor: skinMode.id ? skinMode.look.well : light ? 'rgba(0,0,0,0.065)' : 'rgba(255,255,255,0.12)' }, skinMode.id ? { boxShadow: skinMode.look.wellShadow } : null, pillStyle]} />
             <View style={styles.row}>
               {tabs.map((id, i) => (
                 <BaseCell key={id} i={i} tw={tw} lensX={lensX} lensOn={lensOn}>

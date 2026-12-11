@@ -17,11 +17,13 @@ export interface SkinLook {
   float: string; // floating chrome: dock, mini player
   floatShadow: string;
   onImage: string; // a control lying on a photo
+  well: string; // the chosen tab in the dock: pressed in (Dot) or tinted with the accent (Material)
+  wellShadow?: string;
 }
 export const skinMode: { id: SkinId | null; dark: boolean; look: SkinLook } = {
   id: null,
   dark: false,
-  look: { up: '#FFFFFF', dn: '#E0E0E0', float: '#FFFFFF', floatShadow: '', onImage: 'rgba(0,0,0,0.4)' },
+  look: { up: '#FFFFFF', dn: '#E0E0E0', float: '#FFFFFF', floatShadow: '', onImage: 'rgba(0,0,0,0.4)', well: '#E0E0E0' },
 };
 
 const DOT_LIGHT: Palette = {
@@ -66,6 +68,8 @@ const DOT_LOOK_LIGHT: SkinLook = {
   float: '#FBFBFA',
   floatShadow: 'inset 0px 1px 0px #FFFFFF, 0px 1px 2px rgba(0,0,0,0.07), 0px 12px 26px rgba(0,0,0,0.16)',
   onImage: 'rgba(0,0,0,0.4)',
+  well: '#DFDFDC',
+  wellShadow: 'inset 0px 2px 5px rgba(0,0,0,0.14), inset 0px -1px 0px rgba(255,255,255,0.9)',
 };
 const DOT_LOOK_DARK: SkinLook = {
   up: '#1A1A1A',
@@ -75,6 +79,8 @@ const DOT_LOOK_DARK: SkinLook = {
   float: '#1C1C1C',
   floatShadow: 'inset 0px 1px 0px rgba(255,255,255,0.10), 0px 0px 0px 1px rgba(0,0,0,0.6), 0px 12px 26px rgba(0,0,0,0.8)',
   onImage: 'rgba(0,0,0,0.5)',
+  well: '#030303',
+  wellShadow: 'inset 0px 2px 6px #000000, inset 0px -1px 0px rgba(255,255,255,0.07)',
 };
 
 const rgb = (hex: string) => `${parseInt(hex.slice(1, 3), 16)},${parseInt(hex.slice(3, 5), 16)},${parseInt(hex.slice(5, 7), 16)}`;
@@ -111,6 +117,7 @@ function material(seed: string, dark: boolean) {
     float: highest,
     floatShadow: dark ? '0px 2px 6px rgba(0,0,0,0.5), 0px 8px 20px rgba(0,0,0,0.4)' : '0px 2px 6px rgba(0,0,0,0.16), 0px 8px 20px rgba(0,0,0,0.12)',
     onImage: 'rgba(0,0,0,0.4)',
+    well: c(M.primaryContainer),
   };
   const out = { colors, look };
   cache.set(key, out);
