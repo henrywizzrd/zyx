@@ -1,13 +1,14 @@
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, KeyboardAvoidingView, LayoutChangeEvent, Modal, Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { Text, TextInput } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
-import Animated, { FadeIn, FadeInDown, ZoomIn } from 'react-native-reanimated';
+import Animated, { FadeIn, FadeInDown } from 'react-native-reanimated';
 import { useT } from '../i18n';
 import { DISPLAY_FONT } from '../theme/fonts';
-import { Hard, Headline, OB, PopButton, Vinyl } from './onboarding/kit';
+import { Hard, Headline, OB, PopButton } from './onboarding/kit';
+import { Cta, FlowTop } from './onboarding/Flow';
 import { useWelcomeScale, WelcomeFrame } from './onboarding/Onboarding';
-import { chooseUsername, cleanUsername, continueAsGuest, EMAIL_RE, PASSWORD_MIN, resendCode, signIn, signInWithGoogle, signUp, USERNAME_RE, usernameExists, verifyCode } from '../data/auth';
+import { chooseUsername, cleanUsername, continueAsGuest, EMAIL_RE, PASSWORD_MIN, resendCode, resetFinish, resetStart, signIn, signInEmail, signInWithGoogle, signUp, USERNAME_RE, usernameExists, verifyCode } from '../data/auth';
 import { Tap } from '../components/Tap';
 
 // Sign-in screen (first launch, or after Sign out). 27/11: redesigned as the first welcome screen — Pop Lilac poster
@@ -21,14 +22,18 @@ const SUB = 'rgba(17,17,17,0.65)';
 const RED = '#B3261E';
 
 // verify: nhập mã 6 số gửi về Gmail. pick: đăng nhập Google lần đầu, chọn username
-type Step = 'choose' | 'username' | 'login' | 'signup' | 'verify' | 'pick';
+// forgot: the code sent to the account's email + a new password (11/12)
+type Step = 'choose' | 'username' | 'login' | 'signup' | 'verify' | 'pick' | 'forgot';
 
-export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: boolean }) {
+// onBack: back to the language step (first run only)
+export function AuthScreen({ onDone, preview, onBack }: { onDone: () => void; preview?: boolean; onBack?: () => void }) {
   const t = useT();
   const scale = useWelcomeScale();
-  const [block, setBlock] = useState<{ top: number; h: number } | null>(null); // logo + headline, for the record's size
 
   const [step, setStep] = useState<Step>('choose');
+  const [loginId, setLoginId] = useState(''); // the sign-in field: a username or an email
+  const [showPass, setShowPass] = useState(false);
+  const [resetHint, setResetHint] = useState(''); // masked email the reset code went to
   const [username, setUsername] = useState('');
   const [email, setEmail] = useState('');
   const [pass, setPass] = useState('');
@@ -121,6 +126,61 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
     } else setError(r === 'tooSoon' ? t('auth.tooSoon') : errText(r));
   };
 
+  // The sign-in screen itself: username or email + password
+  const quickSignIn = async () => {
+    if (preview) return onDone();
+    const l = loginId.trim();
+    if (!l) return setError(t('flow.signin.needLogin'));
+    if (!pass) return setError(t('auth.needPassword'));
+    setError(null);
+    setBusy(true);
+    const byMail = l.includes('@');
+    const name = cleanUsername(l);
+    const r = byMail ? await signInEmail(l, pass) : await signIn(name, pass);
+    setBusy(false);
+    if (r === 'ok') onDone();
+    else if (r === 'pickUsername') {
+      setUsername('');
+      setStep('pick');
+    } else if (typeof r === 'object') {
+      if (byMail) return setError(errText('unknown'));
+      setUsername(name);
+      goVerify(r.verify);
+    } else setError(r === 'wrong' ? t('flow.signin.wrong') : errText(r));
+  };
+  // Forgot password: the server sends a code to the account's own email
+  const forgot = async () => {
+    if (preview || busy) return;
+    const l = loginId.trim();
+    if (!l) return setError(t('flow.signin.needLogin'));
+    setError(null);
+    setBusy(true);
+    const r = await resetStart(l);
+    setBusy(false);
+    if (r.kind === 'sent') {
+      setResetHint(r.hint);
+      setCode('');
+      setPass('');
+      setStep('forgot');
+      setCooldown(60);
+    } else setError(r.kind === 'none' ? t('flow.reset.none') : r.kind === 'google' ? t('flow.reset.google') : r.kind === 'soon' ? t('flow.reset.soon') : errText(r.kind));
+  };
+  const changePassword = async () => {
+    if (!/^\d{6,8}$/.test(code)) return setError(t('auth.badCode'));
+    if (pass.length < PASSWORD_MIN) return setError(t('auth.shortPassword', { n: PASSWORD_MIN }));
+    setBusy(true);
+    const r = await resetFinish(loginId, code, pass);
+    setBusy(false);
+    if (r === 'ok') onDone();
+    else setError(r === 'wrong' ? t('auth.wrongCode') : r === 'weak' ? t('auth.shortPassword', { n: PASSWORD_MIN }) : errText(r));
+  };
+  const resendReset = async () => {
+    if (cooldown > 0) return;
+    const r = await resetStart(loginId);
+    if (r.kind === 'sent') setCooldown(60);
+    else setError(r.kind === 'soon' ? t('flow.reset.soon') : errText('unknown'));
+  };
+
   // Google
   const google = async () => {
     if (preview) return onDone();
@@ -134,7 +194,7 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
       setUsername('');
       setError(null);
       setStep('pick');
-    } else if (r !== 'cancelled') setNote(errText(r));
+    } else setNote(r === 'cancelled' ? t('flow.signin.googleFail') : errText(r)); // 11/12: a sign-in that never came back used to fail silently
   };
   const pick = async () => {
     if (!USERNAME_RE.test(username)) return setError(t('auth.badUsername'));
@@ -183,53 +243,83 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
   const mainButton = (label: string, onPress: () => void) =>
     busy ? <ActivityIndicator color={OB.ink} style={{ height: 58 }} /> : <PopButton kind="ink" label={label} onPress={onPress} style={{ marginTop: 6 }} />;
 
-  // The record spans the ZYX sticker and the 4 headline lines; only its rim shows at the right edge
-  const recSize = block ? block.h + 12 : 0;
 
   return (
     <WelcomeFrame>
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
         {step === 'choose' ? (
-          <View style={{ flex: 1 }}>
-            {block && (
-              <Animated.View entering={FadeIn.duration(500)} pointerEvents="none" style={{ position: 'absolute', top: block.top - 6, right: -22 - recSize + 84 * scale, zIndex: 0 }}>
-                <Vinyl size={recSize} spin={9000} border={3} label="" />
-              </Animated.View>
-            )}
-            <View onLayout={(e: LayoutChangeEvent) => setBlock({ top: e.nativeEvent.layout.y, h: e.nativeEvent.layout.height })} style={{ alignSelf: 'flex-start', marginTop: 8 }}>
-              <Hard radius={20} offset={5} outer={{ transform: [{ rotate: '-3deg' }] }} style={{ backgroundColor: OB.acc, borderRadius: 20, borderWidth: 3, paddingHorizontal: 16, paddingTop: 2, paddingBottom: 4 }}>
-                <Text allowFontScaling={false} style={{ fontFamily: DISPLAY_FONT, fontWeight: 'normal', fontSize: 56 * scale, color: OB.ink, includeFontPadding: false }}>
-                  ZYX
-                </Text>
-              </Hard>
-              <Headline size={84 * scale} style={{ marginTop: 18 }}>
-                {'Play\nwhat'}
-              </Headline>
-              <Animated.View entering={ZoomIn.delay(300).duration(450)} style={{ alignSelf: 'flex-start', marginVertical: 6, marginLeft: -4, transform: [{ rotate: '-2deg' }] }}>
-                <Hard radius={14} offset={5} style={{ backgroundColor: OB.acc, borderRadius: 14, borderWidth: 3, paddingHorizontal: 10, paddingTop: 6 * scale }}>
-                  <Headline size={84 * scale}>You</Headline>
-                </Hard>
-              </Animated.View>
-              <Headline size={84 * scale}>love</Headline>
-            </View>
+          <ScrollView showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
+            <Animated.View entering={FadeInDown.duration(360)} style={{ flex: 1 }}>
+              <FlowTop at={1} onBack={onBack} />
+              <Text allowFontScaling={false} style={{ fontFamily: DISPLAY_FONT, fontWeight: 'normal', fontSize: 30 * scale, color: OB.ink, includeFontPadding: false, marginBottom: 6 }}>
+                ZYX
+              </Text>
+              <Headline size={50 * scale}>{t('flow.signin.title')}</Headline>
+              <Text style={styles.sub}>{t('flow.signin.sub')}</Text>
 
-            <View style={{ flex: 1 }} />
-            <View style={{ gap: 12 }}>
-              <Animated.View entering={FadeInDown.delay(150).duration(420)}>
-                <PopButton label="Continue with Google" onPress={google} icon={<Ionicons name="logo-google" size={20} color={OB.ink} />} disabled={busy} />
-              </Animated.View>
-              <Animated.View entering={FadeInDown.delay(230).duration(420)}>
-                <PopButton kind="ink" label="Sign in with a ZYX account" onPress={() => (preview ? onDone() : reset('username'))} disabled={busy} />
-              </Animated.View>
-              <Animated.View entering={FadeInDown.delay(310).duration(420)}>
-                <Tap kind="button" radius={14} onPress={guest} hitSlop={8} style={{ alignSelf: 'center', paddingVertical: 8 }} accessibilityRole="button">
-                  <Text style={styles.guest}>Continue as guest</Text>
-                </Tap>
-              </Animated.View>
-              {busy && <ActivityIndicator color={OB.ink} />}
-              {note && <Text style={[styles.error, { color: SUB, textAlign: 'center' }]}>{note}</Text>}
-            </View>
-          </View>
+              <PopButton label={t('flow.signin.google')} onPress={google} icon={<Ionicons name="logo-google" size={20} color={OB.ink} />} disabled={busy} />
+              <View style={styles.or}>
+                <View style={styles.orLine} />
+                <Text style={{ color: OB.ink, fontSize: 12.5, fontWeight: '600' }}>{t('flow.signin.or')}</Text>
+                <View style={styles.orLine} />
+              </View>
+
+              <View style={styles.field}>
+                <TextInput
+                  value={loginId}
+                  onChangeText={(v) => {
+                    setLoginId(v.replace(/\s/g, ''));
+                    setError(null);
+                  }}
+                  placeholder={t('flow.signin.login')}
+                  placeholderTextColor="rgba(17,17,17,0.45)"
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  keyboardType="email-address"
+                  textContentType="username"
+                  returnKeyType="next"
+                  style={styles.input}
+                />
+              </View>
+              <View style={[styles.field, { marginTop: 9 }]}>
+                <TextInput
+                  value={pass}
+                  onChangeText={(v) => {
+                    setPass(v);
+                    setError(null);
+                  }}
+                  placeholder={t('auth.password')}
+                  placeholderTextColor="rgba(17,17,17,0.45)"
+                  secureTextEntry={!showPass}
+                  autoCapitalize="none"
+                  autoCorrect={false}
+                  textContentType="password"
+                  returnKeyType="go"
+                  onSubmitEditing={quickSignIn}
+                  style={styles.input}
+                />
+                <Pressable onPress={() => setShowPass((v) => !v)} hitSlop={10} accessibilityRole="button">
+                  <Text style={{ color: OB.ink, fontSize: 13, fontWeight: '700' }}>{t(showPass ? 'flow.signin.hide' : 'flow.signin.show')}</Text>
+                </Pressable>
+              </View>
+              <Pressable onPress={forgot} hitSlop={8} accessibilityRole="button" style={{ alignSelf: 'flex-end', marginTop: 10, marginBottom: 14 }}>
+                <Text style={styles.link}>{t('flow.signin.forgot')}</Text>
+              </Pressable>
+
+              {error && <Text style={[styles.error, { marginBottom: 10 }]}>{error}</Text>}
+              {note && <Text style={[styles.error, { color: SUB, marginBottom: 10 }]}>{note}</Text>}
+              <Cta label={t('auth.signIn')} onPress={quickSignIn} busy={busy} />
+
+              <View style={{ flexDirection: 'row', justifyContent: 'space-between', marginTop: 16, gap: 12 }}>
+                <Pressable onPress={() => (preview ? onDone() : reset('username'))} hitSlop={8} accessibilityRole="button">
+                  <Text style={styles.link}>{t('flow.signin.create')}</Text>
+                </Pressable>
+                <Pressable onPress={guest} hitSlop={8} accessibilityRole="button">
+                  <Text style={styles.link}>{t('flow.signin.guest')}</Text>
+                </Pressable>
+              </View>
+            </Animated.View>
+          </ScrollView>
         ) : (
           <ScrollView showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1 }}>
             <Animated.View entering={FadeIn.duration(250)} style={{ gap: 12 }}>
@@ -242,7 +332,9 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
                   ? t('auth.createTitle')
                   : step === 'login'
                     ? t('auth.welcomeBack')
-                    : step === 'verify'
+                    : step === 'forgot'
+                      ? t('flow.reset.title')
+                      : step === 'verify'
                       ? t('auth.verifyTitle')
                       : step === 'pick'
                         ? t('auth.pickTitle')
@@ -250,9 +342,9 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
               </Headline>
 
               {/* 6-digit code sent to Gmail */}
-              {step === 'verify' && (
+              {(step === 'verify' || step === 'forgot') && (
                 <>
-                  <Text style={styles.hint}>{t('auth.verifyBody', { email: pendingEmail })}</Text>
+                  <Text style={styles.hint}>{step === 'forgot' ? t('flow.reset.sent', { email: resetHint }) : t('auth.verifyBody', { email: pendingEmail })}</Text>
                   <View style={styles.field}>
                     <Ionicons name="keypad-outline" size={18} color={SUB} />
                     <TextInput
@@ -268,12 +360,15 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
                       autoComplete="one-time-code"
                       maxLength={8}
                       autoFocus
-                      onSubmitEditing={verify}
+                      onSubmitEditing={step === 'forgot' ? undefined : verify}
                       style={[styles.input, { letterSpacing: 8, fontSize: 20, fontWeight: '700' }]}
                     />
                   </View>
                 </>
               )}
+
+              {step === 'forgot' && field(pass, setPass, t('flow.reset.newPass'), 'lock-closed-outline', { secure: true, onSubmit: changePassword })}
+              {step === 'forgot' && <Text style={[styles.hint, { fontSize: 13, fontWeight: '500', opacity: 0.75 }]}>{t('flow.reset.google')}</Text>}
 
               {/* First Google sign-in: choose a username */}
               {step === 'pick' && <Text style={styles.hint}>{t('auth.pickBody')}</Text>}
@@ -308,6 +403,14 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
               {step === 'login' && mainButton(t('auth.signIn'), login)}
               {step === 'signup' && mainButton(t('auth.create'), create)}
               {step === 'verify' && mainButton(t('auth.verify'), verify)}
+              {step === 'forgot' && mainButton(t('flow.reset.change'), changePassword)}
+              {step === 'forgot' && (
+                <Tap kind="button" radius={14} onPress={resendReset} disabled={cooldown > 0} hitSlop={8} style={{ alignSelf: 'center', marginTop: 4 }}>
+                  <Text style={{ color: cooldown > 0 ? SUB : TEXT, fontWeight: '800', textDecorationLine: cooldown > 0 ? 'none' : 'underline' }}>
+                    {cooldown > 0 ? t('auth.resendIn', { n: cooldown }) : t('auth.resend')}
+                  </Text>
+                </Tap>
+              )}
               {step === 'verify' && (
                 <Tap kind="button" radius={14} onPress={resend} disabled={cooldown > 0} hitSlop={8} style={{ alignSelf: 'center', marginTop: 4 }}>
                   <Text style={{ color: cooldown > 0 ? SUB : TEXT, fontWeight: '800', textDecorationLine: cooldown > 0 ? 'none' : 'underline' }}>
@@ -350,7 +453,10 @@ export function AuthScreen({ onDone, preview }: { onDone: () => void; preview?: 
 }
 
 const styles = StyleSheet.create({
-  guest: { color: OB.ink, fontSize: 16, fontWeight: '800', textDecorationLine: 'underline' },
+  sub: { color: '#1D1730', fontSize: 13.5, lineHeight: 19, marginTop: 9, marginBottom: 16 },
+  or: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 18, marginBottom: 12 },
+  orLine: { flex: 1, height: 2, backgroundColor: 'rgba(17,17,17,0.3)' },
+  link: { color: OB.ink, fontSize: 13.5, fontWeight: '700', textDecorationLine: 'underline' },
   back: { flexDirection: 'row', alignItems: 'center', gap: 2, alignSelf: 'flex-start' },
   hint: { color: TEXT, fontSize: 15, lineHeight: 21, fontWeight: '600' },
   field: { flexDirection: 'row', alignItems: 'center', gap: 10, backgroundColor: OB.paper, borderRadius: 14, borderWidth: 2.5, borderColor: OB.ink, paddingHorizontal: 14, height: 54 },

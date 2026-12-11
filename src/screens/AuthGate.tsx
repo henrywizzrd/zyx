@@ -1,32 +1,44 @@
 import React, { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
-import Animated, { FadeIn, FadeOut } from 'react-native-reanimated';
+import Animated, { FadeIn } from 'react-native-reanimated';
 import { syncSession, useSession } from '../data/auth';
-import { kvSet } from '../data/db';
+import { kvGet, kvSet } from '../data/db';
 import { syncProfile } from '../data/profile';
 import { syncPosts } from '../data/social';
+import { pullAbout, pushAbout, useAboutDone } from '../data/about';
 import { AuthScreen } from './AuthScreen';
 import { OB } from './onboarding/kit';
-import { Onboarding, ONBOARDED_KEY } from './onboarding/Onboarding';
+import { AboutFlow, LanguageStep, WelcomeStep } from './onboarding/Flow';
 
-// Preview of the welcome screens from the admin screen (nothing is signed in/out or saved)
+// Preview of the first-run screens from the admin screen (nothing is signed in/out or saved)
 let openPreview: (() => void) | null = null;
 export function previewWelcome() {
   openPreview?.();
 }
 
-// Not signed in (first launch, or just signed out): sign-in screen first, then the app.
-// 27/11: every time someone signs in (or chooses guest) from the sign-in screen, the welcome screens follow
-// (genres, what's inside, pick your look, drop the needle). Opening the app while already signed in skips them.
+const INTRO_KEY = 'zyx.introSeen'; // this phone already went through Welcome and Language
+type Stage = 'welcome' | 'lang' | 'auth';
+
+// 11/12 (Tyson): the first-run flow is Welcome → Language → Sign in → Country → Age group → Occupation, then the app.
+//  - Welcome and Language show once per phone; after a sign-out the gate opens on Sign in.
+//  - The three questions are asked once: right after sign-in (accounts and guests), and once to everyone who was
+//    already using ZYX, the next time they open the app. An account that answered on another phone is not asked again.
+//  - The old welcome screens (genres, what's inside, pick your look, drop the needle) are gone: the app learns what
+//    you like from what you play.
 // "entered" covers the case where the session can't be saved (e.g. web without SQLite): still let them in this time.
 export function AuthGate({ children }: { children: React.ReactNode }) {
   const session = useSession();
+  const aboutDone = useAboutDone();
   const [entered, setEntered] = useState(false);
-  const [welcome, setWelcome] = useState(false); // showing the welcome screens after sign-in
-  const [preview, setPreview] = useState<'auth' | 'intro' | null>(null);
-  const [flash, setFlash] = useState(false); // lime flash fading out over the app after "drop the needle"
+  const [stage, setStage] = useState<Stage>(() => (kvGet<boolean>(INTRO_KEY) ? 'auth' : 'welcome'));
+  const [ask, setAsk] = useState(false); // the three questions are on screen
+  const [fresh, setFresh] = useState(false); // they follow a sign-in made in this run (the dashes carry on)
+  // an account's answers may already be on the server: until that is known nothing of the app is shown
+  const [checking, setChecking] = useState(() => !!session && session.mode === 'account' && !aboutDone);
+  const [preview, setPreview] = useState<Stage | 'about' | null>(null);
+
   useEffect(() => {
-    openPreview = () => setPreview('auth');
+    openPreview = () => setPreview('welcome');
     return () => {
       openPreview = null;
     };
@@ -34,16 +46,12 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (!session) setEntered(false); // just signed out
   }, [session]);
-  useEffect(() => {
-    if (!flash) return;
-    const id = setTimeout(() => setFlash(false), 80);
-    return () => clearTimeout(id);
-  }, [flash]);
   // App start: check the session with the server (expired / signed out elsewhere → back to the sign-in screen)
   useEffect(() => {
     syncSession().then(() => {
       syncProfile();
       syncPosts();
+      void pushAbout();
     });
   }, []);
   // Just signed in / switched account: fetch that account's profile and posts
@@ -52,37 +60,84 @@ export function AuthGate({ children }: { children: React.ReactNode }) {
     if (!accountId) return;
     syncProfile();
     syncPosts();
+    void pushAbout();
   }, [accountId]);
 
-  const endWelcome = () => {
-    if (welcome && !preview) kvSet(ONBOARDED_KEY, true);
-    setWelcome(false);
-    setPreview(null);
-    setFlash(true);
+  // Signed in (or a guest) and never asked on this phone: ask once
+  const mode = session?.mode;
+  useEffect(() => {
+    if (!mode || aboutDone) {
+      setChecking(false);
+      return;
+    }
+    if (mode === 'guest') {
+      setChecking(false);
+      setAsk(true);
+      return;
+    }
+    let alive = true;
+    const slow = new Promise<boolean>((r) => setTimeout(() => r(false), 2500));
+    Promise.race([pullAbout(), slow]).then((answered) => {
+      if (!alive) return;
+      setChecking(false);
+      if (!answered) setAsk(true);
+    });
+    return () => {
+      alive = false;
+    };
+  }, [mode, accountId, aboutDone, entered]);
+
+  const toAuth = () => {
+    kvSet(INTRO_KEY, true);
+    setStage('auth');
   };
 
-  if (!session && !entered)
-    return (
-      <AuthScreen
-        onDone={() => {
-          setEntered(true);
-          setWelcome(true);
-        }}
-      />
-    );
-  if (welcome) return <Onboarding onDone={endWelcome} />;
-  return (
-    <View style={{ flex: 1 }}>
+  let body: React.ReactNode;
+  if (!session && !entered) {
+    body =
+      stage === 'welcome' ? (
+        <WelcomeStep onNext={() => setStage('lang')} />
+      ) : stage === 'lang' ? (
+        <LanguageStep first onNext={toAuth} />
+      ) : (
+        <AuthScreen
+          onBack={() => setStage('lang')}
+          onDone={() => {
+            setFresh(true);
+            setChecking(true);
+            setEntered(true);
+          }}
+        />
+      );
+  } else if (checking) {
+    body = <View style={{ flex: 1, backgroundColor: OB.bg }} />;
+  } else if (ask && !aboutDone) {
+    body = <AboutFlow base={fresh ? 2 : 0} onDone={() => setAsk(false)} />;
+  } else {
+    body = (
       <Animated.View entering={FadeIn.duration(350)} style={{ flex: 1 }}>
         {children}
       </Animated.View>
+    );
+  }
+
+  return (
+    <View style={{ flex: 1 }}>
+      {body}
       {/* admin preview: drawn over the app so the app keeps its place underneath */}
       {preview && (
         <Animated.View entering={FadeIn.duration(250)} style={StyleSheet.absoluteFill}>
-          {preview === 'auth' ? <AuthScreen preview onDone={() => setPreview('intro')} /> : <Onboarding preview onDone={endWelcome} />}
+          {preview === 'welcome' ? (
+            <WelcomeStep onNext={() => setPreview('lang')} />
+          ) : preview === 'lang' ? (
+            <LanguageStep onNext={() => setPreview('auth')} />
+          ) : preview === 'auth' ? (
+            <AuthScreen preview onBack={() => setPreview('lang')} onDone={() => setPreview('about')} />
+          ) : (
+            <AboutFlow preview onDone={() => setPreview(null)} />
+          )}
         </Animated.View>
       )}
-      {flash && <Animated.View pointerEvents="none" exiting={FadeOut.duration(550)} style={[StyleSheet.absoluteFill, { backgroundColor: OB.acc }]} />}
     </View>
   );
 }

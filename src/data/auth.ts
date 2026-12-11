@@ -197,6 +197,53 @@ async function finishOAuth(): Promise<'ok' | 'pickUsername' | AuthError> {
   return 'pickUsername';
 }
 
+// Sign in with the account's email instead of its username (11/12: the sign-in field takes either)
+export async function signInEmail(email: string, password: string): Promise<'ok' | 'pickUsername' | 'wrong' | { verify: string } | AuthError> {
+  try {
+    const mail = email.trim().toLowerCase();
+    const r = await sb().auth.signInWithPassword({ email: mail, password });
+    if (r.error) {
+      if ((r.error as { code?: string }).code === 'email_not_confirmed' || /not confirmed/i.test(r.error.message)) {
+        await sb().auth.resend({ type: 'signup', email: mail }).catch(() => {});
+        return { verify: mail };
+      }
+      return isNetwork(r.error) ? 'network' : 'wrong';
+    }
+    return await finishOAuth();
+  } catch {
+    return 'network';
+  }
+}
+
+// ---- Forgot password (11/12): the server function `reset-password` sends the code to the account's own email and
+// sets the new password once the code is right; the app never learns the email of a username it does not own.
+export type ResetStart = { kind: 'sent'; hint: string } | { kind: 'none' | 'google' | 'soon' } | { kind: AuthError };
+async function callReset(body: Record<string, string>): Promise<{ kind: string; hint?: string; username?: string } | AuthError> {
+  try {
+    const { data, error } = await sb().functions.invoke('reset-password', { body });
+    if (error || !data) return error && isNetwork(error) ? 'network' : 'unknown';
+    return data as { kind: string; hint?: string; username?: string };
+  } catch {
+    return 'network';
+  }
+}
+export async function resetStart(login: string): Promise<ResetStart> {
+  const r = await callReset({ action: 'start', login: login.trim() });
+  if (typeof r === 'string') return { kind: r };
+  if (r.kind === 'sent') return { kind: 'sent', hint: r.hint ?? '' };
+  if (r.kind === 'none' || r.kind === 'google' || r.kind === 'soon') return { kind: r.kind };
+  return { kind: 'unknown' };
+}
+// Right code: the password is changed and the account is signed in with it
+export async function resetFinish(login: string, code: string, password: string): Promise<'ok' | 'wrong' | 'weak' | AuthError> {
+  const r = await callReset({ action: 'finish', login: login.trim(), code, password });
+  if (typeof r === 'string') return r;
+  if (r.kind === 'wrong' || r.kind === 'weak') return r.kind;
+  if (r.kind !== 'ok' || !r.username) return 'unknown';
+  const s = await signIn(r.username, password);
+  return s === 'ok' ? 'ok' : s === 'network' ? 'network' : 'unknown';
+}
+
 export async function chooseUsername(username: string): Promise<'ok' | 'taken' | 'invalid' | AuthError> {
   try {
     const { data, error } = await sb().rpc('set_username', { p_username: username });
