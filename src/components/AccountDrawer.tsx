@@ -138,8 +138,10 @@ export function AccountDrawer() {
     import: { icon: 'download-outline', label: t('drawer.import'), sub: t('drawer.sub.import'), run: () => push({ type: 'import' }) },
     settings: { icon: 'settings-outline', label: t('tab.settings'), sub: t('drawer.sub.settings'), run: () => push({ type: 'settings' }) },
   };
-  const tileBg = dark ? 'rgba(255,255,255,0.07)' : 'rgba(255,255,255,0.6)';
-  const tileLine = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.06)';
+  // 11/12: on a light panel the tiles were white on white (60% white fill, a 6% hairline) and could not be told apart;
+  // they are now a soft grey with a clearer edge, in every style
+  const tileBg = dark ? 'rgba(255,255,255,0.07)' : 'rgba(0,0,0,0.055)';
+  const tileLine = dark ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.11)';
   const GAP = 10;
   // room for the tiles: the height minus the avatar block and the bottom controls
   const small = height < 760;
