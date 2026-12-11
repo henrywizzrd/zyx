@@ -444,12 +444,14 @@ export function LibraryScreen() {
       const cols = Math.max(2, Math.floor(innerW / 220));
       const w = (innerW - 8 * (cols - 1)) / cols;
       grid = { columns: cols, cellWidth: w, gapX: 8, gapY: 8 };
-      // Glass cells on the Default style too (07/12: the flat cells looked unfinished over a photo background)
+      // Glass cells on the Default style too (07/12: the flat cells looked unfinished over a photo background).
+      // 11/12: flat frost (no live blur). Every cell is mounted and moves with the scroll, so each one was a live blur
+      // redrawn every frame (suspected cause: Library was the last page dropping to 60 fps on a 16 Pro Max)
       renderItem = (it) =>
         it.id === NEW_ID ? (
           <Tap kind="card" radius={14} onPress={openAddMenu} accessibilityLabel={t('lib.addTitle')}>
             <View style={styles.chipRow}>
-              <FrostFill radius={14} />
+              <FrostFill radius={14} flat />
               <View style={[{ width: 48, height: 48, borderRadius: 9 }, dashed]}>
                 <Ionicons name="add" size={22} color={text} />
               </View>
@@ -459,7 +461,7 @@ export function LibraryScreen() {
         ) : tap(
           it,
           <View style={styles.chipRow}>
-            <FrostFill radius={14} />
+            <FrostFill radius={14} flat />
             <CoverBox item={it} size={48} radius={9} />
             <Text numberOfLines={2} style={{ color: text, flex: 1, marginHorizontal: 10, fontSize: 13, fontWeight: '600' }}>
               {titleOf(it)}
