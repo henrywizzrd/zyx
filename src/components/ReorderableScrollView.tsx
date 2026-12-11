@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from 'react';
+import { registerBenchScroll } from '../debug/bench';
 import { StyleProp, ViewStyle } from 'react-native';
 import { GestureDetector, useManualGesture, useNativeGesture, useSimultaneousGestures } from 'react-native-gesture-handler';
 import Animated, {
@@ -69,13 +70,15 @@ interface Props {
   // Cử chỉ cuộn gốc của danh sách (tạo ở ngoài bằng useNativeGesture), để cử chỉ khác (kéo tấm Hàng đợi)
   // chạy song song với việc cuộn thay vì bị việc cuộn giành mất
   nativeGesture?: ReturnType<typeof useNativeGesture>;
+  benchName?: string; // Lab scroll benchmark (src/debug/bench.ts): lets it scroll this list by itself
   // Called once each time the list is scrolled to (near) the bottom, e.g. the Queue loads more songs
   onNearEnd?: () => void;
 }
 
-export function ReorderableScrollView({ children, contentContainerStyle, style, scrollEnabled: allowScroll = true, scrollYOut, reorderingOut, nativeGesture, bounces = false, onNearEnd }: Props) {
+export function ReorderableScrollView({ children, contentContainerStyle, style, scrollEnabled: allowScroll = true, scrollYOut, reorderingOut, nativeGesture, bounces = false, onNearEnd, benchName }: Props) {
   const nearEnd = useSharedValue(false);
   const scrollRef = useAnimatedRef<Animated.ScrollView>();
+  useEffect(() => (benchName ? registerBenchScroll(benchName, (y) => (scrollRef.current as any)?.scrollTo?.({ y, animated: false })) : undefined), [benchName]); // eslint-disable-line react-hooks/exhaustive-deps
   const { height: winHeight } = useScreenSize();
   const [scrollEnabled, setScrollEnabled] = useState(true);
 

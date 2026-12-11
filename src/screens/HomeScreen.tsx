@@ -1,4 +1,5 @@
 import { useRenderProbe } from '../components/JankMonitor';
+import { registerBenchScroll } from '../debug/bench';
 import { EdgeFade } from '../components/kit/EdgeFade';
 import { regionLabel } from '../data/country';
 import { GlassScroll } from '../components/glass/scrollContext';
@@ -945,6 +946,7 @@ export function HomeScreen() {
   useDockCollapse(homeY);
   const swAnchor = useSharedValue(0); // where the Live / Song / Feed bar's slot starts inside the scrolling content
   const listRef = useRef<any>(null); // the one portrait list (For You, Rooms and Community share it)
+  useEffect(() => registerBenchScroll('home', (y) => listRef.current?.scrollToOffset?.({ offset: y, animated: false })), []); // Lab scroll benchmark
   // Another tab: the list goes back to the top, so the stored offset (and the small pill) reset too
   useEffect(() => {
     listRef.current?.scrollToOffset?.({ offset: 0, animated: false });

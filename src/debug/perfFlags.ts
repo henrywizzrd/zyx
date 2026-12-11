@@ -49,6 +49,12 @@ export function resetPerfFlags() {
   save();
 }
 export const perfFlag = (k: PerfFlag) => flags[k];
+export const getPerfFlags = () => flags;
+// the benchmark flips switches many times: no log line per flip
+export function setPerfFlagsQuiet(next: Partial<Flags>) {
+  flags = { ...flags, ...next };
+  save();
+}
 // read on the UI thread (dockCollapse.ts): 1 = the dock may shrink while a page scrolls
 export const dockShrinkOn = makeMutable(flags.dockShrink ? 1 : 0);
 export function usePerfFlags(): Flags {

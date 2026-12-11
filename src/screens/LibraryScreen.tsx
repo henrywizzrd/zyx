@@ -816,7 +816,7 @@ export function LibraryScreen() {
   return (
     <View style={{ flex: 1 }}>
     <GlassScroll y={scrollY}>
-    <ReorderableScrollView bounces scrollYOut={scrollY} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
+    <ReorderableScrollView bounces benchName="library" scrollYOut={scrollY} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
       {/* vừa xoay về dọc: trượt từ dưới lên vào chỗ (rotateEnter.ts) */}
       <Animated.View entering={enter(0, 'up')} style={{ width: '100%' }}>
         {/* Profile card (redesign 07/12): the cover fills the card; Edit profile, my QR code, Share profile. The old

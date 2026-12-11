@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Alert, FlatList, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { resetVinylFlags, setVinylFlag, useVinylFlags, VINYL_FLAGS } from '../debug/vinylFlags';
 import { isStableBuild } from '../data/channel';
+import { runBench } from '../debug/bench';
 import { PERF_FLAGS, resetPerfFlags, setPerfFlag, usePerfFlags } from '../debug/perfFlags';
 import { GlassLab } from '../debug/GlassLab';
 import { blackBoxSnapshot } from '../data/blackbox';
@@ -191,6 +192,15 @@ export function LogScreen({ day = null }: { day?: string | null }) {
                 </View>
               </Tap>
             ))}
+            {/* automatic benchmark: scrolls the page by itself once per switch and shows a table in the meter */}
+            <Text style={{ color: textSecondary, fontSize: 12, marginTop: 8 }}>Đo tự động: bấm nút, trong 8 giây mở đúng trang đó rồi để yên khoảng 1 phút rưỡi. Bảng kết quả hiện ở ô fps.</Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 6 }}>
+              {([['library', 'Thư viện (Playlists)'], ['home', 'Home (Song hoặc Feed)']] as const).map(([k, name]) => (
+                <Tap kind="button" radius={14} key={k} onPress={() => runBench(k, name)} style={[styles.pill, { backgroundColor: accent, paddingHorizontal: 12, paddingVertical: 8 }]}>
+                  <Text style={{ color: onAccent, fontWeight: '800', fontSize: 12 }}>Đo {name}</Text>
+                </Tap>
+              ))}
+            </View>
             <Tap kind="button" radius={14} onPress={resetPerfFlags} style={{ alignSelf: 'flex-start', marginTop: 6 }}>
               <Text style={{ color: accentText, fontWeight: '700' }}>Bật lại tất cả</Text>
             </Tap>

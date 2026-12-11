@@ -6,11 +6,12 @@
 // GPU-only slowness (blur, masks) may not show in either number: compare with what the eye sees, or with the
 // iOS Graphics HUD (Settings → Developer → Graphics HUD), which counts the frames actually shown.
 import React, { useEffect, useRef, useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { useFrameCallback, useSharedValue } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { usePerfFlags } from './perfFlags';
+import { clearBench, lostFrames, useBench } from './bench';
 
 export function FpsMeter() {
   const { meter } = usePerfFlags();
@@ -34,7 +35,10 @@ function Meter() {
     n.value += 1;
     const gap = f.timeSincePreviousFrame ?? 0;
     if (gap > worst.value) worst.value = gap;
-    if (gap > 13 && gap < 1000) d.value += Math.round(gap / 8.34) - 1;
+    if (gap > 13 && gap < 1000) {
+      d.value += Math.round(gap / 8.34) - 1;
+      lostFrames.value = d.value;
+    }
     if (now - t0.value >= 500) {
       const fps = Math.round((n.value * 1000) / (now - t0.value));
       const w = worst.value > 0 ? Math.round(1000 / worst.value) : fps;
@@ -64,6 +68,21 @@ function Meter() {
     return () => cancelAnimationFrame(raf);
   }, []);
   const col = (v: number) => (v >= 100 ? '#3ddc84' : v >= 55 ? '#ffd84a' : '#ff5c5c');
+  const bench = useBench();
+  if (bench.phase !== 'idle') {
+    // the benchmark's own box: a countdown, then progress, then the table (tap it to close)
+    return (
+      <Pressable onPress={bench.phase === 'done' ? clearBench : undefined} style={[styles.box, styles.bench, { top: insets.top + 2 }]}>
+        <Text style={[styles.t, { color: '#FFFFFF' }]}>{bench.note}</Text>
+        {bench.rows.map((r) => (
+          <Text key={r.name} style={[styles.s, { color: r.pct < 1 ? '#3ddc84' : r.pct < 5 ? '#ffd84a' : '#ff5c5c', fontSize: 12 }]}>
+            {r.name}: rớt {r.lost} ({r.pct}%)
+          </Text>
+        ))}
+        {bench.phase === 'done' && <Text style={[styles.s, { color: '#AAAAAA', marginTop: 4 }]}>Chụp màn hình rồi chạm để đóng</Text>}
+      </Pressable>
+    );
+  }
   return (
     <View pointerEvents="none" style={[styles.box, { top: insets.top + 2 }]}>
       <Text style={[styles.t, { color: col(ui) }]}>UI {ui}</Text>
@@ -76,6 +95,7 @@ function Meter() {
 
 const styles = StyleSheet.create({
   box: { position: 'absolute', right: 8, zIndex: 9999, backgroundColor: 'rgba(0,0,0,0.72)', borderRadius: 8, paddingHorizontal: 7, paddingVertical: 4 },
+  bench: { left: 8, right: 8, paddingVertical: 8 },
   t: { fontSize: 12, fontWeight: '800', fontVariant: ['tabular-nums'] },
   s: { fontSize: 10, fontWeight: '700', fontVariant: ['tabular-nums'] },
 });
