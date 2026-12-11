@@ -14,6 +14,7 @@ import * as Haptics from 'expo-haptics';
 import { useTheme } from '../theme/ThemeProvider';
 import { popMode } from '../theme/pop';
 import { useT } from '../i18n';
+import { skinMode } from '../theme/skin';
 import { GlassFill, glassShadow } from './Glass';
 import { Tap } from './Tap';
 import { FeedIcon, ForYouIcon, RoomIcon } from './ZyxIcons';
@@ -164,11 +165,11 @@ export function HomeSwitcher({
       <Animated.View style={[styles.bar, shell, barStyle]}>
         {!pop && (
           <View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, overflow: 'hidden' }]}>
-            <GlassFill radius={H / 2} solid={0.5} slab dock />
+            <GlassFill radius={H / 2} solid={0.5} slab dock sunk />
           </View>
         )}
         <View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, overflow: 'hidden' }]} pointerEvents="box-none">
-          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: hi }, hiStyle]} />
+          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: skinMode.id ? skinMode.look.up : hi }, skinMode.id ? { boxShadow: skinMode.look.upShadow } : null, hiStyle]} />
           <Animated.View style={[styles.row, rowStyle]}>
             {ORDER.map((id, i) => {
               const on = i === sel;

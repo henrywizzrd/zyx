@@ -28,6 +28,7 @@ export type PlayerLook = 'classic' | 'vinyl';
 // Look of the whole app: glass (blur, the original ZYX look) or pop (neo-brutalism: flat colours, thick outlines, no blur)
 export type UiStyle = 'glass' | 'pop' | 'dot' | 'material'; // dot, material: flat styles (theme/skin.ts)
 
+import type { AccentId } from './accents';
 import type { Language } from '../i18n/strings';
 import type { AmbientPresetId, Palette, ThemePresetId } from './presets';
 import type { SmokeTone } from './smokeTones';
@@ -50,6 +51,7 @@ export interface Theme {
   colors: Palette; // tính tự động từ preset, không tự sửa
   style: UiStyle; // Theme Studio → Default (glass) / Pop
   pop: PopSettings; // Pop's own theme + look options (glass keeps preset / glass / effects)
+  material: { dark: boolean; accent: AccentId }; // Material's own light / dark and seed colour
   dot: { dark: boolean }; // Dot's own light / dark, not tied to the Default themes (11/12)
   glass: { blur: number; material?: GlassMaterial; neon?: string; lens?: boolean; rim?: boolean; cardsIos?: boolean; cardLook?: LensMaterial };
   // Liquid (iOS): iOS glass only on floating controls (dock, mini player, Live/Song/Feed, top buttons); cards in pages use

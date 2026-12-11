@@ -123,7 +123,7 @@ function MediaTile({ kind, selected, size, uri, busy, onPress }: { kind: 'image'
 const NEON_COLORS = ['', '#7EF0FF', '#FF5FD2', '#B78CFF', '#6CFF9E', '#FFD15C', '#FF8A3D', '#FF4D6D'];
 
 export function ThemeStudioScreen() {
-  const { theme, setDotDark, setAccent, setBackground, setGlassBlur, setGlassMaterial, setGlassLens, setGlassRim, setGlassCards, setGlassCardLook, setButtonShape, setGlassNeon, setAmbient, setMeteorLevel, setSmokeTone, setSmokeSpeed } = useTheme();
+  const { theme, setDotDark, setMaterial, setAccent, setBackground, setGlassBlur, setGlassMaterial, setGlassLens, setGlassRim, setGlassCards, setGlassCardLook, setButtonShape, setGlassNeon, setAmbient, setMeteorLevel, setSmokeTone, setSmokeSpeed } = useTheme();
   const { changePreset } = useThemeTransition();
   const scheme = useColorScheme();
   const t = useT();
@@ -205,6 +205,19 @@ export function ThemeStudioScreen() {
           // Dot has its own light / dark and nothing else to pick: no background, no glass, one red accent
           <View style={{ marginTop: 18 }}>
             <Row title="Dark" hint="Dot keeps its own light or dark look, apart from the Default themes" right={<Toggle value={theme.dot.dark} onChange={setDotDark} />} />
+          </View>
+        ) : theme.style === 'material' ? (
+          // Material is its own theme too: light or dark, and one colour the whole palette grows from
+          <View style={{ marginTop: 18 }}>
+            <Row title="Dark" hint="Material keeps its own light or dark look" right={<Toggle value={theme.material.dark} onChange={(dark) => setMaterial({ dark })} />} />
+            <Text style={[styles.section, { color: text, marginTop: 28 }]}>{t('studio.accent')}</Text>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 12, marginTop: 10 }}>
+              {ACCENT_IDS.map((id) => (
+                <Tap key={id} kind="button" radius={22} haptic="select" onPress={() => setMaterial({ accent: id })} accessibilityRole="radio" accessibilityState={{ selected: theme.material.accent === id }} accessibilityLabel={t(`studio.accent.${id}`)} style={[styles.accentDot, { borderColor: theme.material.accent === id ? text : 'transparent' }]}>
+                  <View style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: ACCENTS[id].dark.accent, borderWidth: StyleSheet.hairlineWidth, borderColor: border }} />
+                </Tap>
+              ))}
+            </View>
           </View>
         ) : (
         <>

@@ -11,11 +11,13 @@ import { fontEpoch, fontsLoaded } from '../theme/fonts';
 // Handjet is drawn small and narrow for its size: Dot text is set a step larger so it reads like the system font did
 const DOT_SCALE = 1.18;
 
-function face(style: TextProps['style']): TextStyle | null {
+function face(style: TextProps['style'], children?: unknown): TextStyle | null {
   const id = skinMode.id;
   if (!id || !fontsLoaded()) return null;
   const f = (StyleSheet.flatten(style) ?? {}) as TextStyle;
   if (f.fontFamily) return null;
+  // a lone symbol (▶ ••• ✓): the custom faces have no such glyph and iOS would swap in the colour emoji
+  if (typeof children === 'string' && !/[0-9A-Za-z\u00C0-\u1EF9]/.test(children)) return null;
   const w = f.fontWeight === 'bold' ? 700 : f.fontWeight === 'normal' || f.fontWeight == null ? 400 : Number(f.fontWeight) || 400;
   if (id === 'dot') {
     const size = (f.fontSize ?? 14) * DOT_SCALE;
@@ -26,7 +28,7 @@ function face(style: TextProps['style']): TextStyle | null {
 
 export function Text(props: React.ComponentProps<typeof RNText>) {
   useSyncExternalStore(fontEpoch.subscribe, fontEpoch.get);
-  const extra = face(props.style);
+  const extra = face(props.style, props.children);
   return extra ? <RNText {...props} style={[props.style, extra]} /> : <RNText {...props} />;
 }
 // so `useRef<Text>` and `typeof Text` in the screens keep meaning the native text
@@ -34,7 +36,7 @@ export type Text = React.ComponentRef<typeof RNText>;
 
 export function TextInput(props: React.ComponentProps<typeof RNTextInput>) {
   useSyncExternalStore(fontEpoch.subscribe, fontEpoch.get);
-  const extra = face(props.style);
+  const extra = face(props.style, props.children);
   return extra ? <RNTextInput {...props} style={[props.style, extra]} /> : <RNTextInput {...props} />;
 }
 export type TextInput = React.ComponentRef<typeof RNTextInput>;

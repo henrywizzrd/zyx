@@ -52,8 +52,8 @@ function derive(t: Theme): Theme {
   // Dot / Material: a flat palette too. Light or dark follows the Glass theme the user has; Material grows its whole
   // palette from the button colour picked in Appearance (green when a cover theme has no fixed colour)
   if (isSkin(t.style)) {
-    const seed = ACCENTS[isAccentId(t.accent) ? t.accent : 'green'].dark.accent;
-    const skin = skinPalette(t.style, t.style === 'dot' ? t.dot?.dark === true : !isLightBg(palette.bg), seed);
+    const seed = ACCENTS[isAccentId(t.material?.accent) ? t.material.accent : 'green'].dark.accent;
+    const skin = skinPalette(t.style, t.style === 'dot' ? t.dot?.dark === true : t.material?.dark === true, seed);
     return { ...t, preset, colors: skin.colors, background: { ...t.background, color: skin.colors.bg } };
   }
   const media = t.background.type !== 'preset' && !!t.background.uri;
@@ -169,6 +169,7 @@ function sanitize(t: Theme): Theme {
     style: t.style === 'pop' || isSkin(t.style) ? t.style : 'glass',
     pop: sanitizePop(t.pop),
     dot: { dark: t.dot?.dark === true },
+    material: { dark: t.material?.dark === true, accent: isAccentId(t.material?.accent) ? t.material.accent : 'green' },
     glass: {
       blur: clampN(t.glass.blur, 0, 100, d.glass.blur),
       // 27/11: 'matte' was renamed to 'frost', and 'smoke' was removed (moved to 'frost')
@@ -254,6 +255,7 @@ interface ThemeContextValue {
   setStyle: (s: Theme['style']) => void; // Glass or Pop
   setPop: (patch: Partial<PopSettings>) => void; // Pop theme / look options
   setDotDark: (dark: boolean) => void; // Dot: light or dark
+  setMaterial: (patch: Partial<Theme['material']>) => void; // Material: light / dark, seed colour
   setAmbient: (preset: AmbientPresetId, on: boolean) => void;
   setMeteorLevel: (level: number) => void;
   setSmokeTone: (tone: SmokeTone) => void;
@@ -387,7 +389,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     setPopMode(theme.style === 'pop', theme.colors, theme.pop);
     if (isSkin(theme.style)) {
       const dark = !isLightBg(theme.colors.bg);
-      setSkinMode(theme.style, dark, skinPalette(theme.style, dark, ACCENTS[isAccentId(theme.accent) ? theme.accent : 'green'].dark.accent).look);
+      setSkinMode(theme.style, dark, skinPalette(theme.style, dark, ACCENTS[theme.material.accent].dark.accent).look);
     } else setSkinMode(null, false, null);
     if (styleSeen.current !== theme.style) {
       styleSeen.current = theme.style;
@@ -430,6 +432,10 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       setGlassCardLook: (cardLook) => setThemeState((t) => ({ ...t, glass: { ...t.glass, cardLook } })),
       setButtonShape: (buttonShape) => setThemeState((t) => ({ ...t, buttonShape })),
       setGlassNeon: (neon) => setThemeState((t) => ({ ...t, glass: { ...t.glass, neon } })),
+      setMaterial: (patch) => {
+        appLog('ui', `material → ${JSON.stringify(patch)}`);
+        setThemeState((t) => derive({ ...t, material: { ...t.material, ...patch } }));
+      },
       setDotDark: (dark) => {
         appLog('ui', `dot → ${dark ? 'dark' : 'light'}`);
         setThemeState((t) => derive({ ...t, dot: { dark } }));

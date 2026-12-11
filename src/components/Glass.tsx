@@ -164,7 +164,7 @@ function PopPressFill({ press, radius, fill, ink }: { press: SharedValue<number>
   );
 }
 
-export function GlassFill({
+export function GlassFill({ sunk,
   radius = 0,
   solid = 0,
   dark: forceDark = false,
@@ -189,6 +189,7 @@ export function GlassFill({
   noRim?: boolean;
   material?: GlassMaterial;
   liquid?: boolean;
+  sunk?: boolean; // Dot / Material: a track or a field (pressed in)
 }) {
   const { theme } = useTheme();
   const noLens = useContext(NoLensCtx);
@@ -202,7 +203,7 @@ export function GlassFill({
   const dark = glassTint === 'dark';
   const real = Platform.OS !== 'web';
   // ---- Dot / Material: one solid surface (kit/SkinFill.tsx). The dock and mini player float, the rest is raised
-  if (skinMode.id && !forceMaterial) return <SkinFill radius={radius} kind={dock ? 'float' : 'up'} dark={forceDark} />;
+  if (skinMode.id && !forceMaterial) return <SkinFill radius={radius} kind={sunk ? 'dn' : dock ? 'float' : 'up'} dark={forceDark} />;
   // ---- Pop: a flat card with a thick ink outline (the hard shadow comes from glassShadow on the outer view).
   // Glass Lab passes an explicit material to compare glass types, so it keeps drawing glass
   if (theme.style === 'pop' && !forceMaterial) {
