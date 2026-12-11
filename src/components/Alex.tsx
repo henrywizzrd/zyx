@@ -63,9 +63,17 @@ const HOLD: Record<AlexReaction, number> = { heart: 1500, repost: 1500, note: 15
 export function Alex(props: Parameters<typeof AlexLive>[0]) {
   const perf = usePerfFlags();
   if (!perf.alex) return <View style={[{ width: props.size, height: props.size, borderRadius: props.size / 2, backgroundColor: '#C8352E' }, props.style]} />;
-  // Dot: the dot-grid Alex. Material: the flat one. Neither uses Skia, and neither floats or follows the page
+  // Dot: the dot-grid Alex. Material: the flat one, which looks about like the 3D ball. Neither uses Skia
   if (skinMode.id === 'dot') return <AlexPixel size={props.size} mood={props.mood} dark={skinMode.dark} style={props.style} />;
   if (skinMode.id === 'material') return <Alex2D size={props.size} mood={props.mood} style={props.style} />;
+  return <AlexChoice {...props} />;
+}
+
+// the user's own choice (Alex page): the flat 2D Alex in their Alex colour, or the 3D ball
+function AlexChoice(props: Parameters<typeof AlexLive>[0]) {
+  const saved = useAlexLook();
+  const look = props.look ?? saved;
+  if (look.flat) return <Alex2D size={props.size} mood={props.mood} color={alexGlow(effectiveLook(look))} style={props.style} />;
   return <AlexLive {...props} />;
 }
 

@@ -108,6 +108,9 @@ export function AlexScreen() {
       {tab === 0 && (
         <View>
           <Text style={[styles.label, { color: text, opacity: 0.8 }]}>{t('alex.style')}</Text>
+          {/* 3D ball or the flat 2D Alex (lighter on weak phones) */}
+          <SegmentSwitch options={['3D', '2D']} index={saved.flat ? 1 : 0} onChange={(i) => pick({ flat: i === 1 })} />
+          <View style={{ height: 10 }} />
           <SegmentSwitch options={[t('alex.smoke'), t('alex.solid')]} index={saved.solid ? 1 : 0} onChange={(i) => pick({ solid: i === 1 })} />
           {/* 09/12: Smoke shows the smoke colours, Solid its own plain colours. The Santa hat is an accessory (next tab):
               the "dress up for the season" switch that forced hat + red smoke is gone */}
