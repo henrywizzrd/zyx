@@ -108,7 +108,7 @@ function AlexLive({
   // shows, only to make the canvas draw.
   const wake = useSharedValue(0);
   // the watching itself: plain numbers kept between frames (one object, changed in place)
-  const st = useSharedValue({ wakeLeft: 0, on: 0, vx: 0, vy: 0, tx: 0, ty: 0, last: 0, phase: 0, still: 0, hold: 0, next: 7000, glance: 0 });
+  const st = useSharedValue({ wakeLeft: 0, on: 0, vx: 0, vy: 0, tx: 0, ty: 0, last: 0, phase: 0, still: 0, hold: 0, next: 7000, glance: 0, keep: 0 });
   useFrameCallback((f) => {
     'worklet';
     const s = st.value;
@@ -183,6 +183,14 @@ function AlexLive({
     if (Math.abs(s.tx - x) < 0.002 && Math.abs(s.ty - yv) < 0.002 && Math.abs(s.vx) < 0.002 && Math.abs(s.vy) < 0.002) {
       if (x !== s.tx) gx.value = s.tx;
       if (yv !== s.ty) gy.value = s.ty;
+      // 11/12 fix (Tyson: his face is gone at times): while he holds a look aside the canvas is the layer on show, but
+      // nothing changes, so it is never drawn again — and a Skia canvas that lost its picture (tab switch, a page
+      // opened over it) then stays empty: no eyes until the next blink or glance. While the canvas is on show and
+      // still, draw it again every 6th frame; facing straight ahead the plain pictures are on show and nothing runs
+      if (Math.abs(s.tx) > 0.002 || Math.abs(s.ty) > 0.002) {
+        s.keep = (s.keep + 1) % 6;
+        if (s.keep === 0) wake.value = wake.value + 1;
+      }
       return;
     }
     const h = dt / 1000;

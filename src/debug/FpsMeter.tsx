@@ -1,6 +1,8 @@
 // Lab-only fps meter (11/12). Two numbers, refreshed twice a second, in a small box at the top-right:
 //   UI — frames the UI thread ran (Reanimated frame callback): drops when worklets / native animations are heavy
 //   JS — requestAnimationFrame on the JS thread: drops when React work blocks it
+//   min — the slowest frame of the last half second, as fps · rớt — frames lost in total since the meter came on
+//         (read it before and after an action: the difference is what that action cost)
 // GPU-only slowness (blur, masks) may not show in either number: compare with what the eye sees, or with the
 // iOS Graphics HUD (Settings → Developer → Graphics HUD), which counts the frames actually shown.
 import React, { useEffect, useRef, useState } from 'react';
@@ -20,6 +22,8 @@ function Meter() {
   const [ui, setUi] = useState(0);
   const [js, setJs] = useState(0);
   const [low, setLow] = useState(0);
+  const [lost, setLost] = useState(0);
+  const d = useSharedValue(0); // frames lost since the app's meter was switched on (a gap of 2+ refresh periods)
   const n = useSharedValue(0);
   const t0 = useSharedValue(0);
   const worst = useSharedValue(0);
@@ -30,6 +34,7 @@ function Meter() {
     n.value += 1;
     const gap = f.timeSincePreviousFrame ?? 0;
     if (gap > worst.value) worst.value = gap;
+    if (gap > 13 && gap < 1000) d.value += Math.round(gap / 8.34) - 1;
     if (now - t0.value >= 500) {
       const fps = Math.round((n.value * 1000) / (now - t0.value));
       const w = worst.value > 0 ? Math.round(1000 / worst.value) : fps;
@@ -38,6 +43,7 @@ function Meter() {
       worst.value = 0;
       scheduleOnRN(setUi, fps);
       scheduleOnRN(setLow, w);
+      scheduleOnRN(setLost, d.value);
     }
   });
   const js0 = useRef({ n: 0, t: 0 });
@@ -63,6 +69,7 @@ function Meter() {
       <Text style={[styles.t, { color: col(ui) }]}>UI {ui}</Text>
       <Text style={[styles.t, { color: col(js) }]}>JS {js}</Text>
       <Text style={[styles.s, { color: col(low) }]}>min {low}</Text>
+      <Text style={[styles.s, { color: '#FFFFFF' }]}>rớt {lost}</Text>
     </View>
   );
 }
