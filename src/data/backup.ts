@@ -19,6 +19,9 @@ const MIN_GAP = 90_000;
 
 // Theme cũng được sao lưu: ThemeProvider đăng ký cách đọc / đặt theme ở đây
 export const themeBridge: { get?: () => unknown; set?: (raw: any) => void } = {};
+// My Collection rides along too (12/12): data/collection.ts registers how to read it and how to put it back.
+// It stays private: the backup row is only readable by its owner.
+export const collectionBridge: { get?: () => unknown; set?: (raw: any) => void } = {};
 
 let uid: string | null = null;
 let ready = false; // đã xong bước khôi phục → mới được gửi (không thì bản trống đè mất bản sao trên server)
@@ -65,7 +68,7 @@ async function upload() {
     for (const p of dump.playlists) {
       if (p[5] && !p[5].startsWith('http')) p[5] = await coverUrl(me, p[0], p[5]).catch(() => null);
     }
-    const data = { ...dump, theme: themeBridge.get?.() ?? null };
+    const data = { ...dump, theme: themeBridge.get?.() ?? null, collection: collectionBridge.get?.() ?? null };
     const json = JSON.stringify(data);
     const h = hashOf(json);
     if (cacheGet<string>(HASH(me))?.value === h) return;
@@ -93,9 +96,10 @@ async function restore(me: string) {
     throw error;
   }
   if (data?.data) {
-    const dump = data.data as LibraryDump & { theme?: unknown };
+    const dump = data.data as LibraryDump & { theme?: unknown; collection?: unknown };
     importLibrary(dump);
     if (dump.theme) themeBridge.set?.(dump.theme);
+    if (dump.collection) collectionBridge.set?.(dump.collection);
     log('ui', `khôi phục thư viện từ bản sao ${String(data.updated_at).slice(0, 16)}: ${dump.playlists?.length ?? 0} playlist, ${dump.liked?.length ?? 0} bài thích`);
     return;
   }

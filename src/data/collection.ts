@@ -4,6 +4,7 @@
 // only (private for now); the screen is src/screens/MyCollectionScreen.tsx.
 import { useSyncExternalStore } from 'react';
 import { kvGet, kvSet } from './db';
+import { collectionBridge, markBackupDirty } from './backup';
 import type { Track } from './mock';
 
 export type CollectionSong = { kind: 'song'; id: string; title: string; artist: string; thumb?: string; color: string; duration: number; album?: string };
@@ -73,7 +74,22 @@ function write(next: (CollectionItem | null)[]) {
   slots = next;
   kvSet(KEY, next);
   subs.forEach((f) => f());
+  markBackupDirty();
 }
+// Account backup (12/12): the collection used to live on the phone only, so reinstalling the app emptied it.
+// It now goes up with the library backup and comes back on a phone whose collection is still empty; a collection
+// already on the phone is never overwritten.
+collectionBridge.get = () => (read().some(Boolean) ? read() : null);
+collectionBridge.set = (raw) => {
+  if (!Array.isArray(raw) || read().some(Boolean)) return;
+  const next = Array.from({ length: CAPACITY }, (_, i) => {
+    const it = raw[i];
+    return it && typeof it === 'object' && (it.kind === 'song' || it.kind === 'list') && it.id ? (it as CollectionItem) : null;
+  });
+  slots = next;
+  kvSet(KEY, next);
+  subs.forEach((f) => f());
+};
 export const getCollection = () => read();
 export function useCollection(): (CollectionItem | null)[] {
   return useSyncExternalStore(
