@@ -48,6 +48,8 @@ import { BackdropBlur } from './src/components/BackdropBlur';
 import { NavProvider, Page, useNav, useNavStack } from './src/nav/Nav';
 import { emitHomeReselect, onTabRequest, emitTabShown } from './src/nav/homeEvents';
 import { Prof } from './src/components/JankMonitor';
+import { FpsMeter } from './src/debug/FpsMeter';
+import { usePerfFlags } from './src/debug/perfFlags';
 import { CreateRoomScreen } from './src/screens/CreateRoomScreen';
 import { getActiveRoom } from './src/data/rooms';
 import { CollectionScreen } from './src/screens/CollectionScreen';
@@ -293,6 +295,7 @@ function CoverTintSync() {
 function Root() {
   const { theme, landscape } = useTheme();
   const [tab, setTab] = useState<TabId>('home');
+  const perf = usePerfFlags(); // Lab-only fps hunt switches (src/debug/perfFlags.ts)
   useEffect(() => emitTabShown(tab), [tab]);
   const [lastTab, setLastTab] = useState<TabId>('home');
   // Player đang hiện (kể cả lúc đang thu nhỏ về bong bóng)
@@ -503,7 +506,7 @@ function Root() {
       {/* Nền chung: màu của bộ màu, ảnh/GIF hoặc video người dùng chọn */}
       <AppBackground />
       {/* Hiệu ứng nền (tuyết, lá, cá, hạt cà phê): chạy liên tục sau mọi trang, chỉ dừng khi mở Player */}
-      <AmbientEffect paused={ambientOff} />
+      {perf.ambient && <AmbientEffect paused={ambientOff} />}
       {Platform.OS !== 'web' && <JankMonitor />}
       <CoverTintSync />
       <RoomSync />
@@ -620,6 +623,8 @@ function Root() {
           <NowPlayingMemo onClose={closePlayer} />
         </PlayerTransition>
       </View>
+      {/* Lab-only fps meter (Log → fps hunt) */}
+      {Platform.OS !== 'web' && <FpsMeter />}
     </View>
     </ActionSheetProvider>
     </GlassBackdropProvider>

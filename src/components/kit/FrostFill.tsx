@@ -4,6 +4,7 @@
 // 11/12 (Tyson, ColorOS 17 dark): the edge vanished at the corners — a hairline border on a "continuous" corner gets
 // shaved along the bend (Glass.tsx explains the same bug). The edge is now the glass's own rim, an inset shadow on a
 // circular corner, so it reads as one even line and matches the glass beside it
+import { usePerfFlags } from '../../debug/perfFlags';
 import React from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
 import { BlurView } from 'expo-blur';
@@ -20,9 +21,10 @@ const EDGE = { borderCurve: 'circular' as const };
 export function FrostFill({ radius, wash: washIn, dark }: { radius: number; wash?: number; dark?: boolean }) {
   const { theme } = useTheme();
   const a11y = useGlassA11y();
+  const perf = usePerfFlags();
   if (popMode.on) return <GlassFill radius={radius} solid={0.45} slab />;
   const light = !dark && isLightBg(theme.colors.bg);
-  const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency;
+  const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency && perf.frostBlur; // Lab fps hunt
   const wash = canBlur ? washIn ?? (light ? 0.34 : 0.16) : light ? 0.9 : 0.8; // no blur: near solid so text stays readable
   const material = theme.glass.material ?? 'glow';
   const look = LENS[isLens(material) ? material : material === 'liquid' ? theme.glass.cardLook ?? 'ios' : 'glow'];

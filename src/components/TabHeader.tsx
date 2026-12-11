@@ -5,6 +5,7 @@
 // it — once the list has scrolled a little, the content passing under the row is blurred and faded out towards the
 // status bar, so titles and cards never collide with Alex, the title, the avatar or the clock (HIG: scroll edge
 // effect instead of a solid bar).
+import { usePerfFlags } from '../debug/perfFlags';
 import React from 'react';
 import { Platform, StyleSheet, Text, View } from 'react-native';
 import { BlurView } from 'expo-blur';
@@ -32,6 +33,8 @@ export function ScrollEdge({ y, top, inRow }: { y: SharedValue<number>; top: num
   const { theme } = useTheme();
   const dark = theme.colors.glassTint === 'dark';
   const style = useAnimatedStyle(() => ({ opacity: Math.max(0, Math.min(1, y.value / 24)) }));
+  const perf = usePerfFlags();
+  if (!perf.headerBlur) return null; // Lab fps hunt
   const frame = { position: 'absolute' as const, left: inRow ? -16 : 0, right: inRow ? -16 : 0, top: inRow ? -top : 0, height: top + HEADER_H + EDGE_TAIL };
   // Pop is flat: the page colour fades in, no blur
   if (popMode.on || Platform.OS === 'web') {

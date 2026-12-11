@@ -5,6 +5,7 @@
 // sit in it on a glass pill — on the page, not on the photo. Edit profile, My QR and Share left the card (avatar tap /
 // Settings, and Home's side panel). Pop keeps the whole rectangle (its outline and hard shadow cannot follow a notch)
 // and shows the two numbers in a box inside the card.
+import { usePerfFlags } from '../../debug/perfFlags';
 import { FrostFill } from './FrostFill';
 import { AvatarFrame } from '../AvatarFrame';
 import { CardFrameOverlay } from '../CardFrame';
@@ -63,7 +64,8 @@ export function ProfileHeroCard({
   // a card frame with a spray of flowers on the top-right corner would sit on the change-cover button: it moves to the top-left
   const coverLeft = !!frame && !!LAYERED_CARDS[frame];
   const [box, setBox] = useState({ w: 0, h: 0 });
-  const notch = !pop && !compact;
+  const perf = usePerfFlags();
+  const notch = !pop && !compact && perf.heroMask; // Lab fps hunt: off = plain rounded card, no mask
   // a card frame lays ornaments along the bottom edge (a garland, a spray): the notch is taller and the pill sits above them
   // …unless the frame's own art steps round the notch (Christmas): then the notch is cut to the frame's measure, scaled to
   // this card's width like the frame itself, so rail and notch meet on any phone

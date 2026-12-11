@@ -5,6 +5,7 @@
 // bends round the edge like a real mark on a ball. Where he looks (a glance now and then, down while the page scrolls,
 // the lower right when it stops) and what his eyes turn into (heart, repost, note, happy, sad — data/alexEyes.ts) is
 // worked out here on the UI thread. With Reduce Motion, or until the pictures are decoded, the flat pictures are used.
+import { usePerfFlags } from '../debug/perfFlags';
 import React, { useContext, useEffect, useState } from 'react';
 import { StyleSheet, View, type ViewStyle } from 'react-native';
 import { Image } from 'expo-image';
@@ -55,7 +56,14 @@ const YAW = 0.66; // 38°: as far as he turns his eyes sideways
 const PITCH = 0.52; // 30°: up and down
 const HOLD: Record<AlexReaction, number> = { heart: 1500, repost: 1500, note: 1500, happy: 1200, sad: 1600 };
 
-export function Alex({
+// Lab fps hunt (src/debug/perfFlags.ts): with "Alex" switched off he is a still dot — no Skia, no float, no eyes
+export function Alex(props: Parameters<typeof AlexLive>[0]) {
+  const perf = usePerfFlags();
+  if (!perf.alex) return <View style={[{ width: props.size, height: props.size, borderRadius: props.size / 2, backgroundColor: '#C8352E' }, props.style]} />;
+  return <AlexLive {...props} />;
+}
+
+function AlexLive({
   size,
   mood = 'open',
   look: forced,

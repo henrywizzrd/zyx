@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Alert, FlatList, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
 import { resetVinylFlags, setVinylFlag, useVinylFlags, VINYL_FLAGS } from '../debug/vinylFlags';
 import { isStableBuild } from '../data/channel';
+import { PERF_FLAGS, resetPerfFlags, setPerfFlag, usePerfFlags } from '../debug/perfFlags';
 import { GlassLab } from '../debug/GlassLab';
 import { blackBoxSnapshot } from '../data/blackbox';
 import * as Sentry from '@sentry/react-native';
@@ -62,6 +63,9 @@ export function LogScreen({ day = null }: { day?: string | null }) {
   const offCount = VINYL_FLAGS.filter(([k]) => !vflags[k]).length;
   const [debugOpen, setDebugOpen] = useState(offCount > 0);
   const [labOpen, setLabOpen] = useState(false);
+  const pflags = usePerfFlags();
+  const pOff = PERF_FLAGS.filter(([k]) => !pflags[k]).length;
+  const [fpsOpen, setFpsOpen] = useState(pflags.meter || pOff > 0);
   const n = all.length;
   const rows = useMemo(() => {
     const src = filter === 'all' ? all : all.filter((l) => l.tag === filter);
@@ -163,6 +167,31 @@ export function LogScreen({ day = null }: { day?: string | null }) {
               </Tap>
             ))}
             <Tap kind="button" radius={14} onPress={resetVinylFlags} style={{ alignSelf: 'flex-start', marginTop: 6 }}>
+              <Text style={{ color: accentText, fontWeight: '700' }}>Bật lại tất cả</Text>
+            </Tap>
+          </View>
+        )}
+        {/* fps hunt (Lab, 11/12): an fps meter + one switch per suspect of the Library's ~40 fps */}
+        <Tap kind="button" radius={14} onPress={() => setFpsOpen((v) => !v)} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 12 }}>
+          <Ionicons name="speedometer-outline" size={18} color={text} />
+          <Text style={{ flex: 1, color: text, fontWeight: '800', fontSize: 15 }}>Dò fps</Text>
+          <Text style={{ color: textSecondary, fontSize: 12 }}>{pOff ? `tắt ${pOff}` : 'đủ'}</Text>
+          <Ionicons name={fpsOpen ? 'chevron-up' : 'chevron-down'} size={18} color={textSecondary} />
+        </Tap>
+        {fpsOpen && (
+          <View style={{ marginTop: 8 }}>
+            <Text style={{ color: textSecondary, fontSize: 12, marginBottom: 6 }}>
+              Bật đồng hồ fps → sang Thư viện cuộn thử → quay lại đây tắt một phần → cuộn lại, so số. Mỗi lần bật / tắt đều ghi vào nhật ký.
+            </Text>
+            {([['meter', 'Đồng hồ fps (góc trên phải)'], ...PERF_FLAGS] as const).map(([k, name]) => (
+              <Tap kind="row" radius={12} key={k} onPress={() => setPerfFlag(k, !pflags[k])} style={styles.debugRow} hitSlop={4}>
+                <Text style={{ flex: 1, color: pflags[k] ? text : textSecondary, fontSize: 14 }}>{name}</Text>
+                <View style={[styles.pill, { backgroundColor: pflags[k] ? accent : border }]}>
+                  <Text style={{ color: pflags[k] ? onAccent : text, fontWeight: '800', fontSize: 12 }}>{pflags[k] ? 'BẬT' : 'TẮT'}</Text>
+                </View>
+              </Tap>
+            ))}
+            <Tap kind="button" radius={14} onPress={resetPerfFlags} style={{ alignSelf: 'flex-start', marginTop: 6 }}>
               <Text style={{ color: accentText, fontWeight: '700' }}>Bật lại tất cả</Text>
             </Tap>
           </View>
