@@ -698,6 +698,26 @@ function SharedSyncer() {
 // Phiên phát nhạc (tải + phân tích player của YouTube, nặng nhất) chạy SAU khi giao diện đã hiện và đứng yên một chút,
 // nên màn chờ ngắn hơn hẳn; bấm bài sớm quá thì phiên phát tự được tạo lúc đó như bình thường.
 // Thời gian từng phần được ghi vào Nhật ký ("khởi động: ...") để biết phần nào chậm.
+// 12/12: the launch screen of the installed app (same logo, same background) stays up until the opening screen below has
+// its logo decoded. Without this the launch screen left first, the opening screen showed its background with no logo for
+// a few frames, then the logo popped in: one logo, a blink, the logo again. Builds from before the launch screen was
+// configured have no such module: the calls are skipped there.
+let Splash: { preventAutoHideAsync: () => Promise<unknown>; hide?: () => void; hideAsync: () => Promise<unknown> } | null = null;
+try {
+  Splash = require('expo-splash-screen');
+  Splash?.preventAutoHideAsync().catch(() => {});
+} catch {
+  Splash = null;
+}
+let splashGone = false;
+function dropSplash() {
+  if (splashGone) return;
+  splashGone = true;
+  try {
+    if (Splash?.hide) Splash.hide();
+    else Splash?.hideAsync().catch(() => {});
+  } catch {}
+}
 const BOOT_MAX_MS = 2500;
 const OPEN_MIN_MS = 1000; // the opening screen is seen for at least this long
 function Boot({ children }: { children: React.ReactNode }) {
@@ -759,7 +779,11 @@ function Boot({ children }: { children: React.ReactNode }) {
   const [minOk, setMinOk] = useState(false);
   useEffect(() => {
     const id = setTimeout(() => setMinOk(true), OPEN_MIN_MS);
-    return () => clearTimeout(id);
+    const safety = setTimeout(dropSplash, 1500); // never keep the launch screen if the logo fails to load
+    return () => {
+      clearTimeout(id);
+      clearTimeout(safety);
+    };
   }, []);
   const night = useColorScheme() === 'dark';
   return (
@@ -767,7 +791,7 @@ function Boot({ children }: { children: React.ReactNode }) {
       {ready && children}
       {(!ready || !minOk) && (
         <RAnimated.View exiting={FadeOut.duration(360)} style={[StyleSheet.absoluteFill, { zIndex: 2000, elevation: 2000, backgroundColor: night ? '#0B0B0F' : '#F2E7C9', alignItems: 'center', justifyContent: 'center' }]} accessibilityLabel="ZYX">
-          <Image source={night ? require('./assets/app-icons/zxal-teal-dark.png') : require('./assets/icon.png')} fadeDuration={0} style={{ width: 200, height: 200 }} />
+          <Image source={night ? require('./assets/app-icons/zxal-teal-dark.png') : require('./assets/icon.png')} fadeDuration={0} onLoadEnd={dropSplash} style={{ width: 200, height: 200 }} />
         </RAnimated.View>
       )}
     </>
