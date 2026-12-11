@@ -57,7 +57,7 @@ export const FollowRow = React.memo(function FollowRow() {
       {!pop && (
         <Tap kind="card" radius={24} onPress={() => openComposer()} accessibilityLabel={t('social.publish')} style={styles.compose}>
           {/* light frost like the posts (11/12, Tyson) */}
-          <FrostFill radius={24} />
+          <FrostFill radius={24} sunk />
           <View style={[styles.me, { backgroundColor: me.avatarColor }]}>
             {me.avatar ? <Image source={{ uri: me.avatar }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontWeight: '800' }}>{me.name.slice(0, 1).toUpperCase()}</Text>}
           </View>

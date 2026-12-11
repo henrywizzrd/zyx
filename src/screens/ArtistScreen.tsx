@@ -1,3 +1,4 @@
+import { skinMode } from '../theme/skin';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { GlassScroll } from '../components/glass/scrollContext';
 import { FadeBottom } from '../components/FadeBottom';
@@ -34,6 +35,8 @@ import { Tap } from '../components/Tap';
 
 const PAD = 16;
 const HERO_H = 520;
+const HERO_FLAT = 400; // Dot / Material: the photo's height before the sheet covers its foot
+const PlainFill = ({ children }: { children: React.ReactNode; from?: number }) => <View style={StyleSheet.absoluteFill}>{children}</View>;
 const CARD = 140;
 
 // Trang nghệ sĩ đã tải: mở lại trong cùng phiên thì hiện ngay
@@ -190,11 +193,13 @@ mine.top && (
             </Tap>
           )
   );
+  const flat = !!skinMode.id;
+  const HeroWrap = flat ? PlainFill : FadeBottom;
   const songsEl = (
     <>
           {songs.length > 0 && <Text style={[styles.section, { color: text }]}>{t('artist.topSongs')}</Text>}
           {songs.map((s, i) => (
-            <Tap kind="row" radius={16} key={s.id} onPress={() => playTrack(s, songs, ctx)} onLongPress={() => songMenu(s)} style={styles.row}>
+            <Tap kind="row" radius={16} key={s.id} onPress={() => playTrack(s, songs, ctx)} onLongPress={() => songMenu(s)} style={[styles.row, skinMode.id === 'material' ? { backgroundColor: s.id === track.id ? skinMode.look.tint : surface, borderRadius: 14, paddingHorizontal: 10, paddingVertical: 8, marginVertical: 1.5 } : null]}>
               <Text style={{ width: 20, color: s.id === track.id ? accentText : text, fontSize: 14, fontWeight: '500', fontVariant: ['tabular-nums'], textAlign: 'center', opacity: s.id === track.id ? 1 : 0.55 }}>{i + 1}</Text>
               {s.thumb ? (
                 <SmartImage url={s.thumb} size={150} style={[styles.thumb, { backgroundColor: surface }, isPop && { borderWidth: 2, borderColor: ink }]} />
@@ -285,9 +290,9 @@ mine.top && (
     <View style={StyleSheet.absoluteFill}>
       <GlassScroll y={scrollY}>
       <Animated.ScrollView showsVerticalScrollIndicator={false} onScroll={onScroll} scrollEventThrottle={16} contentContainerStyle={{ paddingBottom: pad.bottom + pad.endPadding }}>
-        <View style={{ height: HERO_H }}>
-          <StretchyBg scrollY={scrollY} height={HERO_H}>
-            <FadeBottom from={0.62}>
+        <View style={{ height: flat ? HERO_FLAT : HERO_H }}>
+          <StretchyBg scrollY={scrollY} height={flat ? HERO_FLAT : HERO_H}>
+            <HeroWrap from={0.62}>
               {thumb ? (
                 <SmartImage url={thumb} size={imgSize} style={StyleSheet.absoluteFill} />
               ) : (
@@ -296,27 +301,38 @@ mine.top && (
                 </View>
               )}
               <LinearGradient colors={['rgba(0,0,0,0.3)', 'rgba(0,0,0,0)', 'rgba(0,0,0,0.45)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
-            </FadeBottom>
+            </HeroWrap>
             {/* the lower part of the photo blurs in gradually. A sibling of FadeBottom, not inside it: two masks
                 nested drew the blur at the top of the screen with a hard edge on iPhone (Tyson 07/12) */}
-            {!isPop && (
+            {!isPop && !flat && (
               <MaskedView style={styles.heroBlur} maskElement={<LinearGradient colors={['transparent', '#000', '#000', 'transparent']} locations={[0, 0.5, 0.72, 1]} style={{ flex: 1 }} />}>
                 {/* the blur also fades out at the bottom (08/12: it stopped in a hard line where the photo ended) */}
                 <BlurView intensity={30} tint={theme.colors.glassTint === 'dark' ? 'dark' : 'light'} style={{ flex: 1 }} />
               </MaskedView>
             )}
           </StretchyBg>
-          <View style={styles.heroBottom}>
+          {!flat && <View style={styles.heroBottom}>
             <Text numberOfLines={2} style={[styles.name, { color: isPop ? text : '#FFFFFF' }]}>{name}</Text>
             <Text numberOfLines={1} style={[styles.heroSub, { color: isPop ? textSecondary : '#FFFFFF' }]}>
               {mine.plays ? t('artist.playedTimes', { n: mine.plays }) : t('kind.artist')}
             </Text>
             {/* design 10 (10/12): Play with its label, Follow beside it, shuffle as a round button; all left-aligned */}
             {actionsEl(true)}
-          </View>
+          </View>}
         </View>
+        {/* Dot / Material (11/12, Tyson): the page is a sheet with round top corners lying over the photo; the name and
+            the buttons sit on the sheet, not on the picture */}
+        {flat && (
+          <View style={{ marginTop: -40, borderTopLeftRadius: 36, borderTopRightRadius: 36, borderCurve: 'continuous', backgroundColor: theme.colors.bg, paddingHorizontal: PAD + 4, paddingTop: 26, boxShadow: skinMode.id === 'dot' ? '0px -10px 24px rgba(0,0,0,0.18)' : undefined }}>
+            <Text numberOfLines={2} style={[styles.name, { color: text }]}>{name}</Text>
+            <Text numberOfLines={1} style={[styles.heroSub, { color: textSecondary }]}>
+              {mine.plays ? t('artist.playedTimes', { n: mine.plays }) : t('kind.artist')}
+            </Text>
+            {actionsEl(false)}
+          </View>
+        )}
 
-        <View style={{ paddingHorizontal: PAD, paddingTop: 8 }}>
+        <View style={{ paddingHorizontal: PAD, paddingTop: 8, backgroundColor: flat ? theme.colors.bg : undefined }}>
           {/* Your most played: the song of this artist played most on this phone */}
           {mineEl}
 
@@ -339,6 +355,8 @@ mine.top && (
       <Animated.View pointerEvents="none" style={[styles.bar, { height: pad.top + 64 }, barStyle]}>
         {isPop ? (
           <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg, borderBottomWidth: 2.5, borderColor: ink }]} />
+        ) : flat ? (
+          <View style={[StyleSheet.absoluteFill, { backgroundColor: theme.colors.bg }]} />
         ) : (
           <MaskedView style={StyleSheet.absoluteFill} maskElement={<LinearGradient colors={['#000', '#000', 'transparent']} locations={[0, 0.6, 1]} style={{ flex: 1 }} />}>
             <BlurView intensity={40} tint={theme.colors.glassTint === 'dark' ? 'dark' : 'light'} style={StyleSheet.absoluteFill} />

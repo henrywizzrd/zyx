@@ -410,7 +410,7 @@ export function SearchScreen() {
         {/* Ô tìm kiếm: kính mờ, viền màu nhấn của theme, chữ theo màu theme (hợp với mọi nền: trời sao, hoa rơi, ảnh...) */}
         <View style={styles.searchBox}>
           {/* tấm kính + viền màu nhấn của theme */}
-          <FrostFill radius={16} />
+          <FrostFill radius={16} sunk />
           <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 16, borderCurve: 'continuous', borderWidth: 1.4, borderColor: focused ? accent : accent.slice(0, 7) + '88' }]} />
           <Ionicons name="search" size={20} color={text} />
           <TextInput

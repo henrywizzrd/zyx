@@ -63,20 +63,23 @@ export function SegmentSwitch({ options, index, onChange, icons }: { options: st
         ? options.map((o, i) => {
             const first = i === 0;
             const last = i === options.length - 1;
+            const on = i === index;
+            const end = TRACK_H / 2;
             return (
               <View
                 key={o}
                 pointerEvents="none"
                 style={{
                   position: 'absolute', top: INSET, bottom: INSET, left: edge + i * segW + (first ? 0 : 1.5), width: segW - (first || last ? 1.5 : 3),
-                  backgroundColor: skinMode.look.dn, borderCurve: 'circular',
-                  borderTopLeftRadius: first ? TRACK_H / 2 : 7, borderBottomLeftRadius: first ? TRACK_H / 2 : 7, borderTopRightRadius: last ? TRACK_H / 2 : 7, borderBottomRightRadius: last ? TRACK_H / 2 : 7,
+                  backgroundColor: on ? skinMode.look.knob : skinMode.look.dn, borderCurve: 'circular',
+                  // the chosen block is fully round; the others keep small corners towards their neighbours
+                  borderTopLeftRadius: first || on ? end : 7, borderBottomLeftRadius: first || on ? end : 7, borderTopRightRadius: last || on ? end : 7, borderBottomRightRadius: last || on ? end : 7,
                 }}
               />
             );
           })
         : !pop && <FrostFill radius={TRACK_H / 2} sunk />}
-      {segW > 0 && (
+      {segW > 0 && skinMode.id !== 'material' && (
         <Animated.View
           pointerEvents="none"
           style={[

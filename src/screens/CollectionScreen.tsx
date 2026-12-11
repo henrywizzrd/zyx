@@ -677,7 +677,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
           initialNumToRender={14}
           showsVerticalScrollIndicator={false}
           contentContainerStyle={{ paddingTop: pad.top + 8, paddingHorizontal: 16, paddingBottom: pad.bottom + pad.endPadding }}
-          ItemSeparatorComponent={popMode.on ? undefined : Separator}
+          ItemSeparatorComponent={popMode.on || skinMode.id === 'material' ? undefined : Separator}
           maxToRenderPerBatch={10}
           windowSize={9}
           extraData={rowExtra}
@@ -716,7 +716,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
             estimatedHeight={73}
             windowed
             renderItem={(it) => (
-              <View style={popMode.on ? null : { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: border }}>
+              <View style={popMode.on || skinMode.id === 'material' ? null : { borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: border }}>
                 <SongRow item={it.row} playing={it.row.id === track.id} isLiked={liked.has(it.row.id)} dl={downloadState(it.row.id)} dlProgress={downloadProgress(it.row.id)} showThumb handlers={handlers} colors={theme.colors} shape={theme.buttonShape} longPressMenu={az} />
               </View>
             )}
@@ -740,7 +740,7 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
         ListFooterComponent={Footer}
         initialNumToRender={14}
         contentContainerStyle={{ paddingHorizontal: pad.left + 16, paddingBottom: pad.bottom + pad.endPadding }}
-        ItemSeparatorComponent={popMode.on ? undefined : Separator}
+        ItemSeparatorComponent={popMode.on || skinMode.id === 'material' ? undefined : Separator}
           maxToRenderPerBatch={10}
           windowSize={9}
         extraData={rowExtra}
