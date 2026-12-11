@@ -513,7 +513,6 @@ function Root() {
       <RoomSync />
       <UpdateNotice />
       <AudioModeHost />
-      <QrSheetHost />
       <AccountDrawer />
       <AlexMessageHost />
       <QrScannerHost />
@@ -624,6 +623,8 @@ function Root() {
           <NowPlayingMemo onClose={closePlayer} />
         </PlayerTransition>
       </View>
+      {/* My QR code: last, so it sits over the docks and the player */}
+      <QrSheetHost />
       {/* Lab-only fps meter (Log → fps hunt) */}
       {Platform.OS !== 'web' && <FpsMeter />}
     </View>

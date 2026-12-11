@@ -6,7 +6,8 @@
 // Drawn with react-native-qrcode-svg (MIT, on top of react-native-svg which the app already has); no native code.
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
 import * as Clipboard from 'expo-clipboard';
-import { Image, Modal, Pressable, Share, StyleSheet, View } from 'react-native';
+import { BackHandler, Image, Pressable, Share, StyleSheet, View } from 'react-native';
+import Animated, { FadeIn, FadeOut } from 'react-native-reanimated';
 import { Text } from './T';
 import QRCode from 'react-native-qrcode-svg';
 import { Ionicons } from '@expo/vector-icons';
@@ -39,12 +40,20 @@ export const setQrScanner = (fn: (() => void) | null) => {
 };
 const useOpen = () => useSyncExternalStore((f) => (subs.add(f), () => subs.delete(f)), () => open);
 
+// 11/12: a plain layer over the whole app, not a Modal. Opened from the account panel (itself a Modal that is still
+// closing at that moment) the Modal never came up on iOS: one Modal cannot be presented while another is going away.
 export function QrSheetHost() {
   const shown = useOpen();
+  useEffect(() => {
+    if (!shown) return;
+    const sub = BackHandler.addEventListener('hardwareBackPress', () => (set(false), true));
+    return () => sub.remove();
+  }, [shown]);
+  if (!shown) return null;
   return (
-    <Modal supportedOrientations={['portrait', 'landscape']} visible={shown} transparent animationType="fade" statusBarTranslucent onRequestClose={() => set(false)}>
-      {shown && <QrCard />}
-    </Modal>
+    <Animated.View entering={FadeIn.duration(160)} exiting={FadeOut.duration(120)} style={[StyleSheet.absoluteFill, { zIndex: 1000, elevation: 1000 }]} accessibilityViewIsModal>
+      <QrCard />
+    </Animated.View>
   );
 }
 
