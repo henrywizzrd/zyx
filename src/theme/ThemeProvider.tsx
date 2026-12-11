@@ -11,6 +11,7 @@ import { AmbientPresetId, PRESETS, ThemePresetId } from './presets';
 import { CoverTint, useCoverTint } from './coverTint';
 import { smokePalette, SMOKE_TONES, type SmokeTone } from './smokeTones';
 import { POP_LINES, POP_PATTERNS, POP_SHADOW_COLORS, POP_SHADOWS, POP_THEME_ORDER, POP_THEMES, popSystemTheme, setPopMode, shapeMode, type PopSettings } from './pop';
+import { isSkin, setSkinMode, skinPalette } from './skin';
 import { log as appLog } from '../data/applog';
 import { setAutoLensHandler, setAutoLensState } from '../components/glass/autoLens';
 import { Edge, HomeSection, LibraryLayout, MiniAnchor, Position, TabId, Theme, TrendingRange } from './types';
@@ -47,6 +48,13 @@ function derive(t: Theme): Theme {
     const pop = POP_THEMES[t.pop.theme] ?? POP_THEMES.paper;
     return { ...t, preset, colors: pop, background: { ...t.background, color: pop.bg } };
   }
+  // Dot / Material: a flat palette too. Light or dark follows the Glass theme the user has; Material grows its whole
+  // palette from the button colour picked in Appearance (green when a cover theme has no fixed colour)
+  if (isSkin(t.style)) {
+    const seed = ACCENTS[isAccentId(t.accent) ? t.accent : 'green'].dark.accent;
+    const skin = skinPalette(t.style, !isLightBg(palette.bg), seed);
+    return { ...t, preset, colors: skin.colors, background: { ...t.background, color: skin.colors.bg } };
+  }
   const media = t.background.type !== 'preset' && !!t.background.uri;
   // Button colour picked in Appearance (not for the cover themes: their accent comes from the cover)
   const pick = isAccentId(t.accent) && preset !== 'cover' && !(preset === 'smoke' && tone === 'cover') ? ACCENTS[t.accent][isLightBg(palette.bg) ? 'light' : 'dark'] : null;
@@ -58,7 +66,7 @@ function derive(t: Theme): Theme {
 // Whether the theme's colours follow the cover (the Pop player reads the cover colour on its own, see useCoverTint)
 export function themeUsesCover(t: Pick<Theme, 'preset' | 'style' | 'effects'>): boolean {
   const smokeCover = t.preset === 'smoke' && t.effects.smokeTone === 'cover';
-  return (t.preset === 'cover' || smokeCover) && t.style !== 'pop';
+  return (t.preset === 'cover' || smokeCover) && t.style === 'glass';
 }
 function withCover(t: Theme, tint: CoverTint | null): Theme {
   if (!themeUsesCover(t) || !tint) return t;
@@ -157,7 +165,7 @@ function sanitize(t: Theme): Theme {
       uri: typeof t.background.uri === 'string' ? rebaseAppFile(t.background.uri) : '',
       dim: clampN(t.background.dim, 0, 0.8, d.background.dim),
     },
-    style: t.style === 'pop' ? 'pop' : 'glass',
+    style: t.style === 'pop' || isSkin(t.style) ? t.style : 'glass',
     pop: sanitizePop(t.pop),
     glass: {
       blur: clampN(t.glass.blur, 0, 100, d.glass.blur),
@@ -373,6 +381,10 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       setThemeState((t) => ({ ...t, miniPlayer: { ...t.miniPlayer, ...patch } }));
 
     setPopMode(theme.style === 'pop', theme.colors, theme.pop);
+    if (isSkin(theme.style)) {
+      const dark = !isLightBg(theme.colors.bg);
+      setSkinMode(theme.style, dark, skinPalette(theme.style, dark, ACCENTS[isAccentId(theme.accent) ? theme.accent : 'green'].dark.accent).look);
+    } else setSkinMode(null, false, null);
     shapeMode.round = theme.buttonShape === 'round';
     return {
       theme: orient(withCover(theme, coverTint), landscape),

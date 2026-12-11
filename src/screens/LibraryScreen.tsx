@@ -603,7 +603,7 @@ export function LibraryScreen() {
                 {/* glass search field + two round glass buttons (07/12: flat ones disappeared over photo backgrounds) */}
                 {/* 11/12 (Tyson): search field and the three round buttons are a light frost (were glass) */}
                 <View style={styles.flatField}>
-                  <FrostFill radius={21} />
+                  <FrostFill radius={21} sunk />
                   <Ionicons name="search" size={17} color={textSecondary} />
                   <TextInput
                     value={query}

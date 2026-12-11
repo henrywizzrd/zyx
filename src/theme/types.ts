@@ -26,7 +26,7 @@ export type LyricLook = 'glow' | 'karaoke' | 'bounce';
 // Kiểu màn player: classic = ảnh bìa lớn (kiểu Spotify / Apple Music) · vinyl = đĩa than một góc (VinylPlayer)
 export type PlayerLook = 'classic' | 'vinyl';
 // Look of the whole app: glass (blur, the original ZYX look) or pop (neo-brutalism: flat colours, thick outlines, no blur)
-export type UiStyle = 'glass' | 'pop';
+export type UiStyle = 'glass' | 'pop' | 'dot' | 'material'; // dot, material: flat styles (theme/skin.ts)
 
 import type { Language } from '../i18n/strings';
 import type { AmbientPresetId, Palette, ThemePresetId } from './presets';

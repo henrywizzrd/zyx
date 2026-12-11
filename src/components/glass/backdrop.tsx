@@ -30,7 +30,7 @@ export function GlassBackdropProvider({ children }: { children: React.ReactNode 
   const cover = useCoverTint();
   const { type, uri, color, dim } = theme.background;
   const media = type !== 'preset' && !!uri;
-  const pop = theme.style === 'pop';
+  const pop = theme.style !== 'glass'; // Pop, Dot, Material: flat styles, nothing to refract
   const material = theme.glass.material;
   const wanted = !pop && material !== 'neon' && theme.glass.lens !== false && Platform.OS !== 'web';
 

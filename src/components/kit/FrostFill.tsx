@@ -13,6 +13,8 @@ import { popMode } from '../../theme/pop';
 import { isLightBg } from '../../theme/accents';
 import { useGlassA11y } from '../../theme/a11y';
 import { GlassFill } from '../Glass';
+import { skinMode } from '../../theme/skin';
+import { SkinFill } from './SkinFill';
 import { isLens, LENS, rimShadow } from '../glass/materials';
 
 const EDGE = { borderCurve: 'circular' as const };
@@ -21,10 +23,12 @@ const EDGE = { borderCurve: 'circular' as const };
 // flat (11/12, measured on Tyson's 16 Pro Max): no live blur at all, a stronger wash instead. For BIG cards that repeat
 // down a list (Feed posts): a blur costs by the area it covers, and two or three post-sized blurs on screen dropped
 // the Feed to ~40 fps while scrolling; with the blur off it stayed near 120. Small controls keep their blur
-export function FrostFill({ radius, wash: washIn, dark, flat }: { radius: number; wash?: number; dark?: boolean; flat?: boolean }) {
+// sunk (Dot / Material only): a field or a switch track — pressed in, where a card or a button is raised
+export function FrostFill({ radius, wash: washIn, dark, flat, sunk }: { radius: number; wash?: number; dark?: boolean; flat?: boolean; sunk?: boolean }) {
   const { theme } = useTheme();
   const a11y = useGlassA11y();
   const perf = usePerfFlags();
+  if (skinMode.id) return <SkinFill radius={radius} kind={sunk ? 'dn' : 'up'} dark={dark} />;
   if (popMode.on) return <GlassFill radius={radius} solid={0.45} slab />;
   const light = !dark && isLightBg(theme.colors.bg);
   const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency && perf.frostBlur && !flat; // perf: Lab fps hunt

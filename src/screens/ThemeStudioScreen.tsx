@@ -492,7 +492,7 @@ function KindSwitch() {
   const t = useT();
   const pop = theme.style === 'pop';
   const { accent, onAccent, text, textSecondary, border } = theme.colors;
-  const item = (kind: 'glass' | 'pop', label: string) => {
+  const item = (kind: 'glass' | 'pop' | 'dot' | 'material', label: string) => {
     const on = theme.style === kind;
     return (
       <Tap
@@ -517,6 +517,8 @@ function KindSwitch() {
         <FrostFill radius={16} />
         {item('glass', t('studio.kind.default'))}
         {item('pop', t('studio.kind.pop'))}
+        {item('dot', 'Dot')}
+        {item('material', 'Material')}
       </View>
       <Text style={{ color: textSecondary, fontSize: 13, marginTop: 8, marginHorizontal: 2, lineHeight: 18 }}>
         {t(pop ? 'studio.kindHint.pop' : 'studio.kindHint.default')}

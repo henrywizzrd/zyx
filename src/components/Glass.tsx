@@ -10,6 +10,8 @@ import { useTheme } from '../theme/ThemeProvider';
 import { POP_DARK, popMode, shapeMode } from '../theme/pop';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from './Cover';
+import { skinMode } from '../theme/skin';
+import { SkinFill } from './kit/SkinFill';
 import { isLens, LENS, rimShadow, type GlassMaterial } from './glass/materials';
 import { useGlassBackdrop } from './glass/backdropContext';
 import { useLiquidEpoch } from './glass/liquidEpoch';
@@ -93,6 +95,8 @@ export function glassShadow(lift = 1, light = false) {
 // Shadow for things that are NOT drawn by GlassFill (cover art, avatars, coloured buttons): in Pop a hard offset
 // shadow on the view itself, otherwise the normal two-layer glass shadow
 export function solidShadow(lift = 1, light = false) {
+  // Dot / Material: the fill draws its own depth (SkinFill); a second shadow from the parent would double it
+  if (skinMode.id) return { borderCurve: 'circular' } as const;
   if (popMode.on) {
     // Theme Studio → Pop → Shadow (none / short / long) and Shadow colour (ink / accent); smaller things get a shorter shadow
     if (!popMode.offset) return { boxShadow: undefined } as const;
@@ -197,6 +201,8 @@ export function GlassFill({
   const material: GlassMaterial = forceMaterial ?? theme.glass.material ?? 'glow';
   const dark = glassTint === 'dark';
   const real = Platform.OS !== 'web';
+  // ---- Dot / Material: one solid surface (kit/SkinFill.tsx). The dock and mini player float, the rest is raised
+  if (skinMode.id && !forceMaterial) return <SkinFill radius={radius} kind={dock ? 'float' : 'up'} dark={forceDark} />;
   // ---- Pop: a flat card with a thick ink outline (the hard shadow comes from glassShadow on the outer view).
   // Glass Lab passes an explicit material to compare glass types, so it keeps drawing glass
   if (theme.style === 'pop' && !forceMaterial) {

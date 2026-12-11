@@ -10,6 +10,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { Tap } from '../Tap';
 import { GlassFill, glassShadow } from '../Glass';
 import { FrostFill } from './FrostFill';
+import { skinMode } from '../../theme/skin';
 import { useTheme } from '../../theme/ThemeProvider';
 import { POP_ACCENTS, popMode } from '../../theme/pop';
 import { isLightBg } from '../../theme/accents';
@@ -56,13 +57,15 @@ export function SegmentSwitch({ options, index, onChange, icons }: { options: st
       ]}
     >
       {/* 11/12 (Tyson): a light frosted track (was glass) */}
-      {!pop && <FrostFill radius={TRACK_H / 2} />}
+      {!pop && <FrostFill radius={TRACK_H / 2} sunk />}
       {segW > 0 && (
         <Animated.View
           pointerEvents="none"
           style={[
             styles.thumb,
-            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : light ? '#FFFFFF' : alpha(text, 0.22), borderColor: pop ? popMode.ink : 'transparent' },
+            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : skinMode.id ? skinMode.look.up : light ? '#FFFFFF' : alpha(text, 0.22), borderColor: pop ? popMode.ink : 'transparent' },
+            // Dot: the chosen side is a raised knob lying in the recessed track
+            skinMode.id ? { boxShadow: skinMode.look.upShadow } : null,
             light && !pop && { boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' },
             pop && { borderWidth: popMode.line },
             thumbStyle,
