@@ -3,6 +3,7 @@
 import { makeMutable, SharedValue, useAnimatedReaction, withSpring } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { beginMotionAny, endMotion } from './JankMonitor';
+import { dockShrinkOn } from '../debug/perfFlags';
 
 export const DOCK_SPRING = { stiffness: 300, damping: 28, mass: 1 };
 export const dockCollapse = makeMutable(0); // 0 = dock đầy đủ, 1 = đã thu (giá trị đang chạy, có lò xo)
@@ -27,7 +28,7 @@ export function useDockCollapse(scrollY: SharedValue<number>) {
     (y, prev) => {
       if (prev == null) return;
       const d = y - prev;
-      if (y < 30) setDockCollapsed(false);
+      if (y < 30 || !dockShrinkOn.value) setDockCollapsed(false); // dockShrinkOn: Lab fps hunt switch
       else if (d > 4) setDockCollapsed(true);
       else if (d < -6) setDockCollapsed(false);
     }

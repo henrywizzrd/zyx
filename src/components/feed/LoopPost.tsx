@@ -210,8 +210,8 @@ export const LoopPost = React.memo(function LoopPost({ post }: { post: Post }) {
   return (
     // sideways (10/12, Tyson): the post is 2/3 of its column's width and its picture 2/3 as tall, centred
     <View style={[styles.post, landscape && { width: '66%', alignSelf: 'center' }]}>
-      {/* the post's own frame (11/12, Tyson): a light frost, no glass and no shadow, so a long Feed scrolls light; Pop keeps its outlined card */}
-      <FrostFill radius={FRAME_R} />
+      {/* the post's own frame (11/12, Tyson): a flat frost (no live blur: post-sized blurs cost ~80 fps while scrolling), no glass and no shadow; Pop keeps its outlined card */}
+      <FrostFill radius={FRAME_R} flat />
       {post.repostedBy && (
         <Text numberOfLines={1} style={[styles.repost, { color: textSecondary }]}>
           <Ionicons name="repeat" size={13} color={textSecondary} /> {t('community.xReposted', { name: post.repostedBy.name })}

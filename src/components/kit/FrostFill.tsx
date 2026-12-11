@@ -18,14 +18,17 @@ import { isLens, LENS, rimShadow } from '../glass/materials';
 const EDGE = { borderCurve: 'circular' as const };
 
 // wash: how much theme colour lies over the blur (default light; sheets with text use more). dark: force the dark tint
-export function FrostFill({ radius, wash: washIn, dark }: { radius: number; wash?: number; dark?: boolean }) {
+// flat (11/12, measured on Tyson's 16 Pro Max): no live blur at all, a stronger wash instead. For BIG cards that repeat
+// down a list (Feed posts): a blur costs by the area it covers, and two or three post-sized blurs on screen dropped
+// the Feed to ~40 fps while scrolling; with the blur off it stayed near 120. Small controls keep their blur
+export function FrostFill({ radius, wash: washIn, dark, flat }: { radius: number; wash?: number; dark?: boolean; flat?: boolean }) {
   const { theme } = useTheme();
   const a11y = useGlassA11y();
   const perf = usePerfFlags();
   if (popMode.on) return <GlassFill radius={radius} solid={0.45} slab />;
   const light = !dark && isLightBg(theme.colors.bg);
-  const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency && perf.frostBlur; // Lab fps hunt
-  const wash = canBlur ? washIn ?? (light ? 0.34 : 0.16) : light ? 0.9 : 0.8; // no blur: near solid so text stays readable
+  const canBlur = Platform.OS === 'ios' && !a11y.reduceTransparency && perf.frostBlur && !flat; // perf: Lab fps hunt
+  const wash = canBlur ? washIn ?? (light ? 0.34 : 0.16) : flat && !a11y.reduceTransparency ? washIn ?? (light ? 0.6 : 0.4) : light ? 0.9 : 0.8; // no blur: near solid so text stays readable
   const material = theme.glass.material ?? 'glow';
   const look = LENS[isLens(material) ? material : material === 'liquid' ? theme.glass.cardLook ?? 'ios' : 'glow'];
   const rimDark = dark || theme.colors.glassTint === 'dark';

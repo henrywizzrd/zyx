@@ -2,6 +2,7 @@
 // One switch per suspect. Turn them off one at a time on the Library tab and watch the fps meter: the switch that brings
 // the number back up is the culprit. Every change is written to the log. Temporary: remove once the cause is fixed.
 import { useSyncExternalStore } from 'react';
+import { makeMutable } from 'react-native-reanimated';
 import { kvGet, kvSet } from '../data/db';
 import { log } from '../data/applog';
 
@@ -11,6 +12,7 @@ export const PERF_FLAGS = [
   ['frostBlur', 'Lớp blur của mọi ô frosted (giữ màu, bỏ blur)'],
   ['alex', 'Alex (Skia + bay + mắt nhìn theo)'],
   ['ambient', 'Hiệu ứng nền chạy liên tục (tuyết, lá, cảnh)'],
+  ['dockShrink', 'Dock tự thu nhỏ khi cuộn'],
 ] as const;
 export type PerfFlag = (typeof PERF_FLAGS)[number][0] | 'meter';
 type Flags = Record<PerfFlag, boolean>;
@@ -28,6 +30,7 @@ function safeGet(): Partial<Flags> | null {
   }
 }
 function save() {
+  dockShrinkOn.value = flags.dockShrink ? 1 : 0;
   try {
     kvSet(KEY, flags);
   } catch {}
@@ -46,6 +49,8 @@ export function resetPerfFlags() {
   save();
 }
 export const perfFlag = (k: PerfFlag) => flags[k];
+// read on the UI thread (dockCollapse.ts): 1 = the dock may shrink while a page scrolls
+export const dockShrinkOn = makeMutable(flags.dockShrink ? 1 : 0);
 export function usePerfFlags(): Flags {
   return useSyncExternalStore(
     (cb) => {
