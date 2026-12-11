@@ -381,16 +381,21 @@ export function SearchScreen() {
         style={styles.topCard} // 11/12 (Tyson): frosted, no shadow
       >
         <FrostFill radius={28} />
-        {top.thumb ? (
-          <Image source={{ uri: top.thumb }} style={[styles.topArt, { borderRadius: round ? 80 : 22 }]} />
-        ) : (
-          <View style={[styles.topArt, { borderRadius: round ? 80 : 22, backgroundColor: theme.colors.skeleton }]} />
-        )}
-        <View style={{ flex: 1, justifyContent: 'flex-end' }}>
-          <Text style={{ color: textSecondary, fontSize: 12 }}>{tr('search.topResult')}{kindLabel[top.kind as SuggestItem['kind']] ? ` · ${kindLabel[top.kind as SuggestItem['kind']]}` : ''}</Text>
-          <Text numberOfLines={2} style={{ color: top.song?.id === track.id ? accentText : text, fontSize: 22, fontWeight: '700', marginTop: 2, marginRight: 96 }}>{top.title}</Text>
-          {!!top.subtitle && <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 13, marginTop: 2, marginRight: 96 }}>{top.subtitle}</Text>}
-          <View style={{ flexDirection: 'row', gap: 8, marginTop: 12 }}>
+        {/* 11/12 (Tyson: the cover lay over the title): cover on the left, text beside it, buttons under both */}
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
+          {top.thumb ? (
+            <Image source={{ uri: top.thumb }} style={[styles.topArt, { borderRadius: round ? 46 : 18 }]} />
+          ) : (
+            <View style={[styles.topArt, { borderRadius: round ? 46 : 18, backgroundColor: theme.colors.skeleton }]} />
+          )}
+          <View style={{ flex: 1, minWidth: 0 }}>
+            <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12 }}>{tr('search.topResult')}{kindLabel[top.kind as SuggestItem['kind']] ? ` · ${kindLabel[top.kind as SuggestItem['kind']]}` : ''}</Text>
+            <Text numberOfLines={2} style={{ color: top.song?.id === track.id ? accentText : text, fontSize: 19, lineHeight: 24, fontWeight: '700', marginTop: 3 }}>{top.title}</Text>
+            {!!top.subtitle && <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 13, marginTop: 3 }}>{top.subtitle}</Text>}
+          </View>
+        </View>
+        <View>
+          <View style={{ flexDirection: 'row', gap: 8, marginTop: 14 }}>
             <Tap kind="button" radius={19} haptic="light" onPress={() => play(false)} accessibilityLabel={tr('col.play')} style={[styles.topBtn, { backgroundColor: accent }]}>
               <Ionicons name="play" size={16} color={theme.colors.onAccent} />
               <Text style={{ color: theme.colors.onAccent, fontSize: 13.5, fontWeight: '700' }}>{tr('col.play')}</Text>
@@ -952,8 +957,8 @@ const styles = StyleSheet.create({
   queryRow: { flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 12 },
   chip: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 20 },
   sectionHead: { fontSize: 17, fontWeight: '700', marginTop: 14, marginBottom: 4 },
-  topCard: { minHeight: 176, padding: 16, borderRadius: 28, borderCurve: 'continuous', overflow: 'hidden', marginBottom: 14 },
-  topArt: { position: 'absolute', right: -18, top: -18, width: 150, height: 150 },
+  topCard: { padding: 14, borderRadius: 28, borderCurve: 'continuous', overflow: 'hidden', marginBottom: 14 },
+  topArt: { width: 92, height: 92, borderCurve: 'continuous' },
   topBtn: { height: 38, paddingHorizontal: 14, borderRadius: 19, flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' },
   topPlay: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 6 },

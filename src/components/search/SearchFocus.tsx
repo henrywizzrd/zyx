@@ -85,7 +85,7 @@ export function SearchFocus({ history, onPick, onRemove, onClear }: { history: s
             <View style={{ flexDirection: 'row', marginTop: 9 }}>
               {artists.map((a, i) => (
                 <Tap key={a.artist} kind="button" radius={20} onPress={() => onPick(a.artist)} accessibilityLabel={a.artist} style={[styles.face, { marginLeft: i ? -8 : 0, borderColor: theme.colors.surface, backgroundColor: a.seed.color || theme.colors.skeleton }]}>
-                  {!!a.seed.thumb && <Image source={{ uri: a.seed.thumb }} style={StyleSheet.absoluteFill} />}
+                  {a.seed.thumb ? <Image source={{ uri: a.seed.thumb }} style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 15, fontWeight: '700' }}>{a.artist.trim().charAt(0).toUpperCase()}</Text>}
                 </Tap>
               ))}
             </View>
@@ -102,5 +102,5 @@ const styles = StyleSheet.create({
   title: { fontSize: 16, fontWeight: '700' },
   line: { flexDirection: 'row', alignItems: 'center', gap: 8, height: 38 },
   hot: { flexDirection: 'row', alignItems: 'center', gap: 9, height: 30 },
-  face: { width: 40, height: 40, borderRadius: 20, borderWidth: 2.5, overflow: 'hidden' },
+  face: { width: 40, height: 40, borderRadius: 20, borderWidth: 2.5, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' },
 });

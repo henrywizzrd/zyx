@@ -14,7 +14,6 @@ import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { Text } from './T';
 import Animated, { interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring, type SharedValue } from 'react-native-reanimated';
 import { skinMode } from '../theme/skin';
-import { DotMark } from './kit/DotMark';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
@@ -233,7 +232,6 @@ function DockTab({ i, sel, ws, wa, on, label, id, color, onColor, onPress }: { i
     <Animated.View style={[{ position: 'absolute', left: 0, top: 0, bottom: 0, width: wa }, place]}>
       <Pressable testID={`zyx-tab-${id}`} accessibilityRole="tab" accessibilityLabel={label} accessibilityState={{ selected: on }} onPress={onPress} style={{ flex: 1, flexDirection: 'row', alignItems: 'center' }}>
         <View style={{ width: ws, alignItems: 'center' }}>
-          <DotMark on={on} style={{ top: -5, left: ws / 2 + 11 }} />
           <DockGlyph id={id} size={25} color={on ? onColor : color} />
         </View>
         <Animated.View pointerEvents="none" style={[{ flex: 1, marginLeft: -6, paddingRight: 12 }, name]}>

@@ -22,7 +22,6 @@ import { requestSearchFocus } from '../screens/searchFocus';
 import { DockGlyph } from './DockIcons';
 import { LABELS } from './FloatingDock';
 import { skinMode } from '../theme/skin';
-import { DotMark } from './kit/DotMark';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
 import { SmartImage } from './Cover';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
@@ -58,7 +57,6 @@ export function Cell({ id, on, labels, width, height = AM.H, icon }: { id: Tab; 
   const color = on ? (skinMode.id === 'material' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text;
   return (
     <View style={{ width, height, alignItems: 'center', justifyContent: 'center' }}>
-      <DotMark on={on} style={{ top: labels ? 5 : 8, left: width / 2 + 12 }} />
       <DockGlyph id={id} size={icon ?? (labels ? 26 : 28)} color={color} />
       {labels && (
         <Text numberOfLines={1} style={{ color, fontSize: icon ? 11 : 10, fontWeight: '600', marginTop: 2 }}>
@@ -436,7 +434,6 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             {!!skinMode.id && active === 'search' && (
               <View pointerEvents="none" style={{ position: 'absolute', left: 6, top: 6, right: 6, bottom: 6, borderRadius: skinMode.id === 'material' ? 16 : H / 2, borderCurve: 'continuous', backgroundColor: skinMode.look.well, boxShadow: skinMode.look.wellShadow }} />
             )}
-            <DotMark on={active === 'search'} style={{ top: 12, left: H / 2 + 12 }} />
             <Pressable
               testID="dock-search"
               onPress={() => {
