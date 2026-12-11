@@ -425,7 +425,11 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
         {hasSearch && (
           <Animated.View pointerEvents="box-none" style={[styles.abs, { right: M, bottom: 0, width: H, height: H }, barsOut]}>
           <Animated.View style={[StyleSheet.absoluteFill, { borderRadius: H / 2 }, glassShadow(1, light), searchStyle]}>
-            <GlassFill radius={H / 2} solid={0.5} slab dock chrome noRim={noRim} />
+            {skinMode.id === 'material' ? (
+              <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: 22, borderCurve: 'continuous', backgroundColor: skinMode.look.tint, boxShadow: skinMode.look.floatShadow }]} />
+            ) : (
+              <GlassFill radius={H / 2} solid={0.5} slab dock chrome noRim={noRim} />
+            )}
             <Pressable
               testID="dock-search"
               onPress={() => {

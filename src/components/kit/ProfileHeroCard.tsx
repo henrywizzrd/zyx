@@ -7,6 +7,8 @@
 // and shows the two numbers in a box inside the card.
 import { usePerfFlags } from '../../debug/perfFlags';
 import { FrostFill } from './FrostFill';
+import { CookieAvatar } from './Cookie';
+import { skinMode } from '../../theme/skin';
 import { AvatarFrame } from '../AvatarFrame';
 import { CardFrameOverlay } from '../CardFrame';
 import { CARD_FRAMES, hasCardFrame, isPremiumFrame, LAYERED_CARDS, type FrameId } from '../../data/frames';
@@ -77,7 +79,12 @@ export function ProfileHeroCard({
   const cut = ak ? art!.notch!.h * ak : cardFrame ? 78 : 60;
   const hasBtns = !!main || rounds.length > 0;
   const shown = box.w > 0 && box.h > 0;
-  const avatarEl = (
+  const avatarEl = skinMode.id === 'material' ? (
+    <View style={{ width: 96, height: 96 }}>
+      <CookieAvatar size={96} uri={avatar} color={avatarColor} initial={name.slice(0, 1).toUpperCase()} />
+      {online && <View style={[styles.dot, { borderColor: '#FFFFFF' }]} />}
+    </View>
+  ) : (
     <View style={[styles.avatar, { backgroundColor: avatarColor }, frame ? { borderWidth: 0 } : pop ? { borderWidth: 2.5, borderColor: ink } : { borderWidth: 3, borderColor: 'rgba(255,255,255,0.9)' }]}>
       <View style={[StyleSheet.absoluteFill, { borderRadius: 48, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }]}>
         {avatar ? <Image source={{ uri: avatar }} resizeMode="cover" style={StyleSheet.absoluteFill} /> : <Text style={{ color: '#FFFFFF', fontSize: 36, fontWeight: '800' }}>{name.slice(0, 1).toUpperCase()}</Text>}

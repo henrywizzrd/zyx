@@ -20,6 +20,9 @@ import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
 import { TabId } from '../theme/types';
 import { DockGlyph } from './DockIcons';
+import { Tap } from './Tap';
+import { SmartImage } from './Cover';
+import { PlayPauseGlyph, SkipGlyph } from './PlayerIcons';
 import { LABELS } from './FloatingDock';
 import { ArtSlab, GlassFill, glassShadow, hasLiquidGlass, solidShadow } from './Glass';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
@@ -29,7 +32,9 @@ import { requestSearchFocus } from '../screens/searchFocus';
 
 // M: lề hai bên · H: cao dock · R: bo góc dock · B: cỡ bong bóng · GAP: khe dock ↔ bong bóng
 // SH: cao thanh Search · SGAP: khe thanh Search ↔ dock
-export const ZX = { M: 14, H: 66, R: 33, B: 66, GAP: 10, SH: 0, SGAP: 0 };
+// 11/12 (Tyson): the bar spans the screen and the mini player is a pill above it, as in the Apple Music dock
+// SH / SGAP now measure that pill and the gap under it (they used to be the small Search bar)
+export const ZX = { M: 14, H: 66, R: 33, B: 66, GAP: 10, SH: 54, SGAP: 8 };
 export const zxBottom = (insetBottom: number) => Math.max(14, insetBottom - 8);
 // Phần cuối trang cần chừa để mục cuối kéo lên được khỏi dock + thanh Search
 export const zxEndPadding = (insetBottom: number) => zxBottom(insetBottom) + ZX.H + ZX.SGAP + ZX.SH + 12 - insetBottom;
@@ -56,7 +61,7 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
 
   const tabs = theme.dock.items.filter((i): i is Tab => i !== 'player');
   const n = Math.max(1, tabs.length);
-  const dockW = W - M * 2 - GAP - B;
+  const dockW = W - M * 2;
   const PAD = 6;
   const inner = dockW - PAD * 2;
   // ws: a closed tab (glyph only) · wa: the open one (glyph + name) takes what is left
@@ -100,7 +105,18 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
   const bubbleOut = useAnimatedStyle(() => ({ opacity: pp.value < FADE_LAND ? 1 : 0 }));
 
   // ---- bong bóng mini player
-  const { track, togglePlay } = usePlayerPick('track', 'togglePlay');
+  const { track, togglePlay, isPlaying, next } = usePlayerPick('track', 'togglePlay', 'isPlaying', 'next');
+  const artRef = useRef<ViewRef>(null);
+  const miniOut = useAnimatedStyle(() => ({ opacity: interpolate(pp.value, [0, 0.12], [1, 0], 'clamp') }));
+  const openFromMini = () => {
+    artRef.current?.measureInWindow((ax, ay, aw, ah) => {
+      bubbleRef.current?.measureInWindow((x, y, w, h) => {
+        if (w > 0 && aw > 0) playerOrigin.current = { x, y, w, h, r: h / 2, art: { x: ax, y: ay, w: aw, h: ah, r: 9 } };
+        else if (aw > 0) playerOrigin.current = { x: ax, y: ay, w: aw, h: ah, r: 9 };
+        onOpenPlayer();
+      });
+    });
+  };
   const bubbleRef = useRef<ViewRef>(null);
   const BR = Math.round(B * 0.3);
   const held = useRef(false);
@@ -164,38 +180,41 @@ export function ZyxDock({ active, onChange, onOpenPlayer, hidden }: { active: Ta
           </View>
         </Animated.View>
 
-        {/* bong bóng mini player cố định ở góc phải */}
-        {/* đo vị trí ở khung NGOÀI (không co khi nhấn): đo khung đang co thì player nở ra / thu về sai cỡ (62 thay vì 66) */}
-        <Animated.View ref={bubbleRef} collapsable={false} style={[styles.abs, { right: M, bottom: (H - B) / 2, width: B, height: B }, track ? bubbleOut : null]}>
-          <Animated.View style={[{ width: B, height: B, borderRadius: BR, borderCurve: 'continuous' }, solidShadow(track ? 1.15 : 1, light), bubbleStyle]}>
+        {/* mini player: a pill above the bar. Tap opens the player (it grows out of the pill), the buttons play / skip */}
+        {track && (
+          <Animated.View ref={bubbleRef} collapsable={false} style={[styles.abs, { left: M, bottom: H + SGAP, width: dockW, height: SH, borderRadius: SH / 2, borderCurve: 'continuous' }, glassShadow(1, light), miniOut, bubbleStyle]}>
+            <GlassFill radius={SH / 2} solid={0.5} slab dock chrome noRim={noRim} />
             <Pressable
-              testID="zyx-bubble"
-              accessibilityLabel={track ? `${track.title} — ${track.artist}` : t('tab.search')}
-              onPress={onBubblePress}
-              onLongPress={onBubbleHold}
-              delayLongPress={HOLD_MS}
+              testID="zyx-mini"
+              accessibilityLabel={`${track.title} — ${track.artist}`}
+              onPress={openFromMini}
               onPressIn={() => {
-                held.current = false;
                 bubbleSq.in();
-                if (track) prewarmPlayer(); // dựng sẵn player trong lúc ngón tay còn đặt trên bong bóng
+                prewarmPlayer();
               }}
               onPressOut={bubbleSq.out}
-              style={StyleSheet.absoluteFill}
+              style={styles.miniRow}
             >
-              {track ? (
-                <ArtSlab track={track} size={B} radius={BR} />
-              ) : (
-                <>
-                  {/* chưa có bài: kính trong suốt + nốt nhạc */}
-                  <GlassFill radius={BR} solid={0} slab dock chrome noRim={noRim} />
-                  <View style={[StyleSheet.absoluteFill, styles.center]}>
-                    <Ionicons name="musical-note" size={28} color={text} style={{ opacity: 0.85 }} />
-                  </View>
-                </>
-              )}
+              <View ref={artRef} collapsable={false} style={[styles.miniArt, { backgroundColor: track.color }]}>
+                {track.thumb ? <SmartImage url={track.thumb} size={96} style={StyleSheet.absoluteFill} /> : null}
+              </View>
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '600' }}>
+                  {track.title}
+                </Text>
+                <Text numberOfLines={1} style={{ color: theme.colors.textSecondary, fontSize: 13, marginTop: 1 }}>
+                  {track.artist}
+                </Text>
+              </View>
+              <Tap kind="button" radius={19} haptic="light" onPress={togglePlay} hitSlop={8} accessibilityLabel={t(isPlaying ? 'player.pause' : 'home.play')} style={[styles.miniBtn, skinMode.id ? { backgroundColor: theme.colors.accent, borderRadius: skinMode.id === 'material' ? 13 : 19 } : null]}>
+                <PlayPauseGlyph playing={isPlaying} size={skinMode.id ? 18 : 22} color={skinMode.id ? theme.colors.onAccent : text} />
+              </Tap>
+              <Tap kind="button" radius={19} haptic="light" onPress={next} hitSlop={8} accessibilityLabel={t('player.next')} style={styles.miniBtn}>
+                <SkipGlyph dir="forward" size={26} color={text} />
+              </Tap>
             </Pressable>
           </Animated.View>
-        </Animated.View>
+        )}
       </View>
     </View>
   );
@@ -230,5 +249,8 @@ const styles = StyleSheet.create({
   center: { alignItems: 'center', justifyContent: 'center' },
   row: { position: 'absolute', top: 0, bottom: 0, flexDirection: 'row' },
   cell: { height: '100%', alignItems: 'center', justifyContent: 'center' },
+  miniRow: { flex: 1, flexDirection: 'row', alignItems: 'center', gap: 10, paddingLeft: 7, paddingRight: 8 },
+  miniArt: { width: 38, height: 38, borderRadius: 9, overflow: 'hidden' },
+  miniBtn: { width: 38, height: 38, alignItems: 'center', justifyContent: 'center' },
   searchRow: { height: '100%', flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 14 },
 });

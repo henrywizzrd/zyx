@@ -58,7 +58,24 @@ export function SegmentSwitch({ options, index, onChange, icons }: { options: st
       ]}
     >
       {/* 11/12 (Tyson): a light frosted track (was glass) */}
-      {!pop && <FrostFill radius={TRACK_H / 2} sunk />}
+      {/* Material: a button group — every option is its own block, small corners between them, large at the two ends */}
+      {skinMode.id === 'material' && segW > 0
+        ? options.map((o, i) => {
+            const first = i === 0;
+            const last = i === options.length - 1;
+            return (
+              <View
+                key={o}
+                pointerEvents="none"
+                style={{
+                  position: 'absolute', top: INSET, bottom: INSET, left: edge + i * segW + (first ? 0 : 1.5), width: segW - (first || last ? 1.5 : 3),
+                  backgroundColor: skinMode.look.dn, borderCurve: 'circular',
+                  borderTopLeftRadius: first ? TRACK_H / 2 : 7, borderBottomLeftRadius: first ? TRACK_H / 2 : 7, borderTopRightRadius: last ? TRACK_H / 2 : 7, borderBottomRightRadius: last ? TRACK_H / 2 : 7,
+                }}
+              />
+            );
+          })
+        : !pop && <FrostFill radius={TRACK_H / 2} sunk />}
       {segW > 0 && (
         <Animated.View
           pointerEvents="none"

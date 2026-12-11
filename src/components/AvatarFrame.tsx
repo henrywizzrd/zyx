@@ -8,6 +8,7 @@
 //  - premium frames (08/12) are denser and spill further (data/frames.ts frameScale); Christmas adds falling snow and
 //    White rose (09/12) is drawn in layers on large avatars: leaves, flowers and buds sway, petals drift inside the avatar.
 //    a reindeer sleigh galloping at the top-left, hidden on avatars under 56 pt (the Home header avatar is 44 pt: there it would be a speck and would spill over the header).
+import { skinMode } from '../theme/skin';
 import React from 'react';
 import { View } from 'react-native';
 import { Image } from 'expo-image';
@@ -217,7 +218,13 @@ function LayeredFrameView({ frame, size, scale }: { frame: LayeredFrame; size: n
   );
 }
 
-export function AvatarFrame({ id, size, animated }: { id: FrameId; size: number; animated?: boolean }) {
+// Dot / Material (11/12, Tyson): no avatar frames — they were drawn for glass and sit wrong on these shapes. The frame
+// the user owns is kept; it shows again in Glass and Pop
+export function AvatarFrame(props: { id: FrameId; size: number; animated?: boolean }) {
+  if (skinMode.id) return null;
+  return <AvatarFrameDrawn {...props} />;
+}
+function AvatarFrameDrawn({ id, size, animated }: { id: FrameId; size: number; animated?: boolean }) {
   const reduced = useReducedMotion();
   const w = size * frameScale(id);
   const live = !!animated && !reduced;
