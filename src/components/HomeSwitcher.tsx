@@ -169,7 +169,7 @@ export function HomeSwitcher({
           </View>
         )}
         <View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, overflow: 'hidden' }]} pointerEvents="box-none">
-          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: skinMode.id ? skinMode.look.up : hi }, skinMode.id ? { boxShadow: skinMode.look.upShadow } : null, hiStyle]} />
+          <Animated.View pointerEvents="none" style={[styles.hi, { backgroundColor: skinMode.id ? skinMode.look.knob : hi }, skinMode.id ? { boxShadow: skinMode.look.knobShadow } : null, hiStyle]} />
           <Animated.View style={[styles.row, rowStyle]}>
             {ORDER.map((id, i) => {
               const on = i === sel;

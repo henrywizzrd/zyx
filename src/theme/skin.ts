@@ -19,11 +19,13 @@ export interface SkinLook {
   onImage: string; // a control lying on a photo
   well: string; // the chosen tab in the dock: pressed in (Dot) or tinted with the accent (Material)
   wellShadow?: string;
+  knob: string; // the chosen side of a switch: a raised knob in the track (Dot) or the tonal fill (Material)
+  knobShadow?: string;
 }
 export const skinMode: { id: SkinId | null; dark: boolean; look: SkinLook } = {
   id: null,
   dark: false,
-  look: { up: '#FFFFFF', dn: '#E0E0E0', float: '#FFFFFF', floatShadow: '', onImage: 'rgba(0,0,0,0.4)', well: '#E0E0E0' },
+  look: { up: '#FFFFFF', dn: '#E0E0E0', float: '#FFFFFF', floatShadow: '', onImage: 'rgba(0,0,0,0.4)', well: '#E0E0E0', knob: '#FFFFFF' },
 };
 
 const DOT_LIGHT: Palette = {
@@ -68,6 +70,8 @@ const DOT_LOOK_LIGHT: SkinLook = {
   float: '#FBFBFA',
   floatShadow: 'inset 0px 1px 0px #FFFFFF, 0px 1px 2px rgba(0,0,0,0.07), 0px 12px 26px rgba(0,0,0,0.16)',
   onImage: 'rgba(0,0,0,0.4)',
+  knob: '#FBFBFA',
+  knobShadow: 'inset 0px 1px 0px #FFFFFF, 0px 1px 2px rgba(0,0,0,0.10), 0px 3px 8px rgba(0,0,0,0.10)',
   well: '#DFDFDC',
   wellShadow: 'inset 0px 2px 5px rgba(0,0,0,0.14), inset 0px -1px 0px rgba(255,255,255,0.9)',
 };
@@ -79,6 +83,8 @@ const DOT_LOOK_DARK: SkinLook = {
   float: '#1C1C1C',
   floatShadow: 'inset 0px 1px 0px rgba(255,255,255,0.10), 0px 0px 0px 1px rgba(0,0,0,0.6), 0px 12px 26px rgba(0,0,0,0.8)',
   onImage: 'rgba(0,0,0,0.5)',
+  knob: '#242424',
+  knobShadow: 'inset 0px 1px 0px rgba(255,255,255,0.12), 0px 3px 8px rgba(0,0,0,0.7)',
   well: '#030303',
   wellShadow: 'inset 0px 2px 6px #000000, inset 0px -1px 0px rgba(255,255,255,0.07)',
 };
@@ -117,7 +123,8 @@ function material(seed: string, dark: boolean) {
     float: highest,
     floatShadow: dark ? '0px 2px 6px rgba(0,0,0,0.5), 0px 8px 20px rgba(0,0,0,0.4)' : '0px 2px 6px rgba(0,0,0,0.16), 0px 8px 20px rgba(0,0,0,0.12)',
     onImage: 'rgba(0,0,0,0.4)',
-    well: c(M.primaryContainer),
+    well: c(M.primary),
+    knob: c(M.secondaryContainer),
   };
   const out = { colors, look };
   cache.set(key, out);

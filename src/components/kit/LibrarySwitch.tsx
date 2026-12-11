@@ -64,9 +64,9 @@ export function SegmentSwitch({ options, index, onChange, icons }: { options: st
           pointerEvents="none"
           style={[
             styles.thumb,
-            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : skinMode.id ? skinMode.look.up : light ? '#FFFFFF' : alpha(text, 0.22), borderColor: pop ? popMode.ink : 'transparent' },
+            { width: segW, backgroundColor: pop ? POP_ACCENTS.yellow : skinMode.id ? skinMode.look.knob : light ? '#FFFFFF' : alpha(text, 0.22), borderColor: pop ? popMode.ink : 'transparent' },
             // Dot: the chosen side is a raised knob lying in the recessed track
-            skinMode.id ? { boxShadow: skinMode.look.upShadow } : null,
+            skinMode.id ? { boxShadow: skinMode.look.knobShadow } : null,
             light && !pop && { boxShadow: '0px 1px 3px rgba(0,0,0,0.10)' },
             pop && { borderWidth: popMode.line },
             thumbStyle,

@@ -1,3 +1,4 @@
+import { skinMode } from '../theme/skin';
 import { EASE_OUT as SEG_EASE } from '../theme/motion';
 import React from 'react';
 import { StyleSheet, Switch, View } from 'react-native';
@@ -32,10 +33,15 @@ export function Group({ label, color, children, style, bare }: { label: string; 
         <Text style={[styles.glassLabel, { color: theme.colors.textSecondary }]}>{label}</Text>
       )}
       {/* 11/12 (Tyson): every Settings group is a light frost (was glass + shadow) */}
-      <View style={styles.card}>
-        <FrostFill radius={20} />
-        <View style={{ paddingTop: pop && !bare ? 8 : 0 }}>{children}</View>
-      </View>
+      {skinMode.id === 'material' ? (
+        // Material: every row is its own block, 3 pt apart; the group's outer corners are cut large, the inner ones stay small
+        <View style={{ borderRadius: 22, borderCurve: 'continuous', overflow: 'hidden', gap: 3 }}>{children}</View>
+      ) : (
+        <View style={styles.card}>
+          <FrostFill radius={20} />
+          <View style={{ paddingTop: pop && !bare ? 8 : 0 }}>{children}</View>
+        </View>
+      )}
     </View>
   );
 }
@@ -73,17 +79,18 @@ export function Row({
       {right}
     </>
   );
-  const sep = first
+  const block = skinMode.id === 'material' ? { backgroundColor: theme.colors.surface, borderRadius: 6, paddingHorizontal: 14 } : null;
+  const sep = first || block
     ? null
     : pop
     ? { borderTopWidth: 1.5, borderStyle: 'dashed' as const, borderTopColor: `${theme.colors.border}44` }
     : { borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: theme.colors.border };
   return onPress ? (
-    <Tap kind="row" radius={12} onPress={onPress} style={[styles.row, sep]}>
+    <Tap kind="row" radius={12} onPress={onPress} style={[styles.row, sep, block]}>
       {body}
     </Tap>
   ) : (
-    <View style={[styles.row, sep]}>{body}</View>
+    <View style={[styles.row, sep, block]}>{body}</View>
   );
 }
 

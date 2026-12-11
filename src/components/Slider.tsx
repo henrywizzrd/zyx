@@ -1,4 +1,6 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import Svg, { Path } from 'react-native-svg';
+import { skinMode } from '../theme/skin';
 import { View } from 'react-native';
 import { GestureDetector, useCompetingGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
 import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
@@ -137,6 +139,21 @@ export function Slider({
     vertical ? { transform: [{ translateY: (1 - v.value) * len.value }] } : { transform: [{ translateX: (v.value - 1) * len.value }] }
   );
 
+  // Material: the played part is a wavy line and the head a short upright bar (the Material 3 media slider). The wave
+  // is drawn once at full length and stays put; a clipping view slides over it and the wave slides back by as much,
+  // so only two transforms change while it moves
+  const wavy = skinMode.id === 'material' && !vertical;
+  const [w, setW] = useState(0);
+  const wave = useMemo(() => {
+    if (!wavy || w < 2) return '';
+    let d = 'M0 16';
+    for (let x = 2; x <= w; x += 2) d += ` L${x} ${(16 + 3 * Math.sin(x / 5.2)).toFixed(1)}`;
+    return d;
+  }, [wavy, w]);
+  const clipStyle = useAnimatedStyle(() => ({ transform: [{ translateX: (v.value - 1) * len.value }] }));
+  const backStyle = useAnimatedStyle(() => ({ transform: [{ translateX: (1 - v.value) * len.value }] }));
+  const restStyle = useAnimatedStyle(() => ({ transform: [{ translateX: v.value * len.value + 8 }] }));
+  const headStyle = useAnimatedStyle(() => ({ transform: [{ translateX: v.value * len.value - 2 }, { scaleY: 1 + 0.25 * grow.value }] }));
   const bar = { borderRadius: thickness / 2, backgroundColor: track, overflow: 'hidden' as const };
   const fillBox = { position: 'absolute' as const, left: 0, top: 0, right: 0, bottom: 0, backgroundColor: fill };
 
@@ -151,6 +168,31 @@ export function Slider({
           >
             <Animated.View style={[fillBox, fillStyle]} />
           </Animated.View>
+        </View>
+      ) : wavy ? (
+        <View
+          collapsable={false}
+          style={{ height: 32, justifyContent: 'center' }}
+          onLayout={(e) => {
+            const x = Math.max(1, e.nativeEvent.layout.width);
+            len.value = x;
+            setW(Math.round(x));
+          }}
+        >
+          {/* what is left to play: a straight line that starts a little after the head */}
+          <View pointerEvents="none" style={{ height: 4, borderRadius: 2, overflow: 'hidden' }}>
+            <Animated.View style={[{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: track }, restStyle]} />
+          </View>
+          <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, overflow: 'hidden' }, clipStyle]}>
+            <Animated.View style={[{ position: 'absolute', left: 0, top: 0, width: w, height: 32 }, backStyle]}>
+              {!!wave && (
+                <Svg width={w} height={32}>
+                  <Path d={wave} stroke={fill} strokeWidth={4} strokeLinecap="round" fill="none" />
+                </Svg>
+              )}
+            </Animated.View>
+          </Animated.View>
+          <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, top: 6, width: 4, height: 20, borderRadius: 2, backgroundColor: fill }, headStyle]} />
         </View>
       ) : (
         <View collapsable={false} style={{ height: 32, justifyContent: 'center' }}>
