@@ -4,7 +4,7 @@
 // expo-camera is native: on a build made before it was added, the module is missing, so this file only loads the
 // camera when the native part exists and otherwise never registers the Scan button (QrSheet hides it).
 import React, { useEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { ActivityIndicator, Image, Modal, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, Image, Linking, Modal, StyleSheet, View } from 'react-native';
 import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import { requireOptionalNativeModule } from 'expo-modules-core';
@@ -104,15 +104,21 @@ function Scanner() {
       {perm?.granted ? (
         <C.CameraView style={StyleSheet.absoluteFill} facing="back" barcodeScannerSettings={{ barcodeTypes: ['qr'] }} onBarcodeScanned={state === 'scan' ? (r) => onCode(r.data) : undefined} />
       ) : (
+        // 11/12: the button is flex:1 for the two-button rows below; alone in this column it grew to the full height.
+        // It now sits in a row of its own, and the scan frame only shows once the camera is on.
         <View style={styles.center}>
-          <Text style={{ color: '#fff', fontSize: 15, textAlign: 'center', marginBottom: 16 }}>{t('qr.needCamera')}</Text>
-          {btn(t('qr.allow'), () => ask(), true)}
+          <Ionicons name="camera-outline" size={40} color="#fff" style={{ opacity: 0.85 }} />
+          <Text style={{ color: '#fff', fontSize: 15, textAlign: 'center', marginTop: 14, marginBottom: 20 }}>{t('qr.needCamera')}</Text>
+          {/* refused before: iOS will not ask again, so the button opens the app's page in Settings */}
+          <View style={{ flexDirection: 'row', width: 220 }}>{btn(t('qr.allow'), () => (perm && !perm.canAskAgain ? void Linking.openSettings() : void ask()), true)}</View>
         </View>
       )}
-      <View pointerEvents="none" style={styles.frameWrap}>
-        <View style={styles.frame} />
-        <Text style={{ color: '#fff', fontSize: 14, marginTop: 18, opacity: 0.85 }}>{t('qr.point')}</Text>
-      </View>
+      {perm?.granted && (
+        <View pointerEvents="none" style={styles.frameWrap}>
+          <View style={styles.frame} />
+          <Text style={{ color: '#fff', fontSize: 14, marginTop: 18, opacity: 0.85 }}>{t('qr.point')}</Text>
+        </View>
+      )}
       <Tap kind="button" radius={22} onPress={() => set(false)} accessibilityLabel={t('common.close')} style={styles.close}>
         <Ionicons name="close" size={22} color="#fff" />
       </Tap>
