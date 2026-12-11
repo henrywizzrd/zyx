@@ -445,6 +445,18 @@
           "organization": "zyx-sg",
           "project": "react-native"
         }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#F2E7C9",
+          "dark": {
+            "image": "./assets/app-icons/zxal-teal-dark.png",
+            "backgroundColor": "#0B0B0F"
+          }
+        }
       ]
     ],
     "runtimeVersion": "1.3.0",
