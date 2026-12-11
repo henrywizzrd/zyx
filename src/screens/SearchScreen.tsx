@@ -1,3 +1,4 @@
+import { CookieAvatar } from '../components/kit/Cookie';
 import { skinMode } from '../theme/skin';
 import { EASE_IN_OUT } from '../theme/motion';
 import { FrostFill } from '../components/kit/FrostFill';
@@ -509,7 +510,7 @@ export function SearchScreen() {
                 style={styles.row}
               >
                 {it.thumb ? (
-                  <Image source={{ uri: it.thumb }} style={[styles.cover, { borderRadius: it.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]} />
+                  skinMode.id === 'material' && it.kind === 'artist' ? <CookieAvatar size={COVER} uri={it.thumb} color={theme.colors.surface} /> : <Image source={{ uri: it.thumb }} style={[styles.cover, { borderRadius: it.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]} />
                 ) : (
                   <View style={[styles.cover, { borderRadius: it.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]}>
                     <Ionicons name={it.kind === 'artist' ? 'person' : 'musical-notes'} size={22} color={textSecondary} />
@@ -707,7 +708,7 @@ export function SearchScreen() {
               const cardRow = (c: Card) => (
                 <Tap kind="row" radius={12} key={`${c.kind}-${c.id}`} onPress={() => openCard(c)} style={[styles.row, matRow()]}>
                   {c.thumb ? (
-                    <Image source={{ uri: c.thumb }} style={[styles.cover, { borderRadius: c.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]} />
+                    skinMode.id === 'material' && c.kind === 'artist' ? <CookieAvatar size={COVER} uri={c.thumb} color={theme.colors.surface} /> : <Image source={{ uri: c.thumb }} style={[styles.cover, { borderRadius: c.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]} />
                   ) : (
                     <View style={[styles.cover, { borderRadius: c.kind === 'artist' ? 28 : 4, backgroundColor: theme.colors.surface }]}>
                       <Ionicons name={c.kind === 'artist' ? 'person' : 'disc'} size={22} color={textSecondary} />
@@ -937,6 +938,7 @@ function GenreTile({ title, color, width, height, onPress }: { title: string; co
 }
 
 const TILE_R = 18;
+const COVER = 56; // side of a result's picture (styles.cover)
 // Material: a result row is its own block (the list reads as separate blocks, 3 pt apart)
 const matRow = () => (skinMode.id === 'material' ? { backgroundColor: skinMode.look.up, borderRadius: 14, paddingHorizontal: 10, paddingVertical: 8, marginVertical: 1.5 } : null);
 

@@ -14,6 +14,7 @@
 //  - Reduce Transparency, Android (blur under a mask is not reliable there) and web: the solid bubble, as before.
 // A blurred view must not be faded (iOS drops the blur while its parent is see-through), so with a glass skin the
 // bubble shrinks into Alex instead of fading.
+import { cookiePath } from './kit/Cookie';
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Platform, StyleSheet, View } from 'react-native';
 import { Text } from './T';
@@ -270,9 +271,18 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
               {line}
             </Text>
             {!asleep && streak.current > 0 && (
+              skinMode.id === 'material' ? (
+                <View accessible accessibilityLabel={`🔥 ${streak.current}`} style={{ width: 38, height: 38, alignItems: 'center', justifyContent: 'center', marginTop: -6, opacity: streak.listenedToday ? 1 : 0.6 }}>
+                  <Svg width={38} height={38} style={{ position: 'absolute' }}>
+                    <Path d={cookiePath(38, 8)} fill={theme.colors.accent} />
+                  </Svg>
+                  <Count value={streak.current} style={{ color: theme.colors.onAccent, fontSize: 13, fontWeight: '800' }} />
+                </View>
+              ) : (
               <View accessible accessibilityLabel={`🔥 ${streak.current}`} style={[styles.streak, { borderColor: streak.listenedToday ? '#FF9500' : soft, backgroundColor: pop ? '#FFFFFF' : dark || neon ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
                 <Count value={streak.current} prefix="🔥 " style={{ color: ink, fontSize: 12.5, fontWeight: '800', opacity: streak.listenedToday ? 1 : 0.7 }} />
               </View>
+              )
             )}
           </View>
           {card && (

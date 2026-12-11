@@ -366,16 +366,20 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
 
     </>
   );
+  const mat = skinMode.id === 'material';
   const plainEdge = { borderWidth: 1, borderColor: textSecondary + '66' };
+  // Material: a second-rank button is tonal (no outline); a chip is outlined until it is on, then tonal with a tick
+  const tonal = mat ? { backgroundColor: skinMode.look.tonal, borderRadius: 26 } : plainEdge;
+  const chipSkin = (on: boolean) => (mat ? (on ? { backgroundColor: skinMode.look.tonal, borderRadius: 10 } : { borderWidth: 1, borderColor: theme.colors.border, borderRadius: 10 }) : plainEdge);
   const chip = { height: 36, paddingHorizontal: 14, borderRadius: 18, borderCurve: 'continuous', flexDirection: 'row', alignItems: 'center', gap: 6, overflow: 'hidden' } as const;
   const luxActions = (
     <>
       <View style={{ flexDirection: 'row', gap: 8, marginTop: 20 }}>
-        <Tap kind="button" radius={14} haptic="light" onPress={() => playAll(false)} disabled={!rows.length} style={[styles.luxBtn, { backgroundColor: accent, opacity: rows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={14} haptic="light" onPress={() => playAll(false)} disabled={!rows.length} style={[styles.luxBtn, { backgroundColor: accent, opacity: rows.length ? 1 : 0.4 }, mat ? { borderRadius: 18 } : null]}>
           <Ionicons name="play" size={18} color={theme.colors.onAccent} />
           <Text style={{ color: theme.colors.onAccent, fontSize: 16, fontWeight: '600' }}>{t('col.play')}</Text>
         </Tap>
-        <Tap kind="button" radius={14} shadow="fill" haptic="light" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel={t('artist.shuffle')} style={[styles.luxBtn, plainEdge, { opacity: rows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={14} shadow="fill" haptic="light" onPress={() => playAll(true)} disabled={!rows.length} accessibilityLabel={t('artist.shuffle')} style={[styles.luxBtn, tonal, { opacity: rows.length ? 1 : 0.4 }]}>
           {() => (
             <>
               {/* 11/12 (Tyson): no glass, a thin outline */}
@@ -386,16 +390,16 @@ export function CollectionScreen({ page }: { page: CollectionPage }) {
         </Tap>
       </View>
       <View style={{ flexDirection: 'row', justifyContent: 'center', gap: 8, marginTop: 12, marginBottom: 12 }}>
-        <Tap kind="button" radius={18} shadow="fill" haptic="light" onPress={toggleAz} disabled={!allRows.length} accessibilityLabel={t('col.sortAz')} accessibilityState={{ selected: az }} style={[chip, plainEdge, { opacity: allRows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={18} shadow="fill" haptic="light" onPress={toggleAz} disabled={!allRows.length} accessibilityLabel={t('col.sortAz')} accessibilityState={{ selected: az }} style={[chip, chipSkin(az), { opacity: allRows.length ? 1 : 0.4 }]}>
           {() => (
             <>
-              <Ionicons name="swap-vertical" size={16} color={az ? accentText : textSecondary} />
+              <Ionicons name={mat && az ? 'checkmark' : 'swap-vertical'} size={16} color={az ? accentText : textSecondary} />
               <Text style={{ color: az ? accentText : text, fontSize: 13, fontWeight: '500' }}>A–Z</Text>
             </>
           )}
         </Tap>
         {/* Download the whole list: not yet → arrow; running → "done/total" (tap to stop); all in → green (tap to remove) */}
-        <Tap kind="button" radius={18} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={t(allDl ? 'col.dlDone' : batch ? 'col.dlStop' : 'col.dlAll')} style={[chip, plainEdge, { opacity: allRows.length ? 1 : 0.4 }]}>
+        <Tap kind="button" radius={18} shadow="fill" onPress={onDownloadAll} disabled={!allRows.length} accessibilityLabel={t(allDl ? 'col.dlDone' : batch ? 'col.dlStop' : 'col.dlAll')} style={[chip, chipSkin(allDl), { opacity: allRows.length ? 1 : 0.4 }]}>
           {() => (
             <>
               {batch ? <ActivityIndicator size="small" color={accentText} /> : <Ionicons name={allDl ? 'arrow-down-circle' : 'arrow-down-circle-outline'} size={18} color={allDl ? DL_GREEN : textSecondary} />}
