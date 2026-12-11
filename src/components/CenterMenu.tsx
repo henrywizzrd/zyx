@@ -3,7 +3,8 @@
 // comes from. The page behind blurs and dims; tap outside or a row to close. Quiet on purpose: one surface, hairlines,
 // line icons in one size, sentence-case labels.
 import React from 'react';
-import { Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Modal, Pressable, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';
 import Animated, { FadeIn } from 'react-native-reanimated';

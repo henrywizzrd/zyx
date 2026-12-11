@@ -6,7 +6,8 @@
 // new follower you don't follow yet. Tapping a row opens the person, the room, or Support ZYX for a milestone.
 import { RowBones } from '../components/Skeleton';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, Image, RefreshControl, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Image, RefreshControl, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { FadeIn, useReducedMotion } from 'react-native-reanimated';

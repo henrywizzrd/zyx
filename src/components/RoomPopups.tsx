@@ -1,6 +1,7 @@
 // Music room popups (04/12): Chat, Host queue, People. All three float over the room and close on a tap outside.
 import React, { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, FlatList, ScrollView, Text, View, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, FlatList, ScrollView, View, useWindowDimensions } from 'react-native';
+import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { FadeIn, FadeInDown, FadeInLeft, FadeInRight, LinearTransition, useReducedMotion } from 'react-native-reanimated';

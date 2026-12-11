@@ -1,7 +1,8 @@
 // Home header as a bento grid (04/12): greeting card, Donate / stats / edit row, and the three tab tiles
 // (For You / Community / Music rooms). Everything is Pop (PopCard / PopButton), cells sized with flex only.
 import React, { useEffect } from 'react';
-import { LayoutChangeEvent, StyleSheet, Text, View } from 'react-native';
+import { LayoutChangeEvent, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';

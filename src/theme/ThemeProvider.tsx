@@ -12,6 +12,7 @@ import { CoverTint, useCoverTint } from './coverTint';
 import { smokePalette, SMOKE_TONES, type SmokeTone } from './smokeTones';
 import { POP_LINES, POP_PATTERNS, POP_SHADOW_COLORS, POP_SHADOWS, POP_THEME_ORDER, POP_THEMES, popSystemTheme, setPopMode, shapeMode, type PopSettings } from './pop';
 import { isSkin, setSkinMode, skinPalette } from './skin';
+import { fontEpoch } from './fonts';
 import { log as appLog } from '../data/applog';
 import { setAutoLensHandler, setAutoLensState } from '../components/glass/autoLens';
 import { Edge, HomeSection, LibraryLayout, MiniAnchor, Position, TabId, Theme, TrendingRange } from './types';
@@ -52,7 +53,7 @@ function derive(t: Theme): Theme {
   // palette from the button colour picked in Appearance (green when a cover theme has no fixed colour)
   if (isSkin(t.style)) {
     const seed = ACCENTS[isAccentId(t.accent) ? t.accent : 'green'].dark.accent;
-    const skin = skinPalette(t.style, !isLightBg(palette.bg), seed);
+    const skin = skinPalette(t.style, t.style === 'dot' ? t.dot?.dark === true : !isLightBg(palette.bg), seed);
     return { ...t, preset, colors: skin.colors, background: { ...t.background, color: skin.colors.bg } };
   }
   const media = t.background.type !== 'preset' && !!t.background.uri;
@@ -167,6 +168,7 @@ function sanitize(t: Theme): Theme {
     },
     style: t.style === 'pop' || isSkin(t.style) ? t.style : 'glass',
     pop: sanitizePop(t.pop),
+    dot: { dark: t.dot?.dark === true },
     glass: {
       blur: clampN(t.glass.blur, 0, 100, d.glass.blur),
       // 27/11: 'matte' was renamed to 'frost', and 'smoke' was removed (moved to 'frost')
@@ -251,6 +253,7 @@ interface ThemeContextValue {
   setGlassNeon: (c: string) => void; // màu đèn neon ('' = màu nhấn theme)
   setStyle: (s: Theme['style']) => void; // Glass or Pop
   setPop: (patch: Partial<PopSettings>) => void; // Pop theme / look options
+  setDotDark: (dark: boolean) => void; // Dot: light or dark
   setAmbient: (preset: AmbientPresetId, on: boolean) => void;
   setMeteorLevel: (level: number) => void;
   setSmokeTone: (tone: SmokeTone) => void;
@@ -376,6 +379,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     return () => setAutoLensHandler(null);
   }, []);
   const coverTint = themeUsesCover(theme) ? rawTint : null;
+  const styleSeen = useRef(theme.style);
   const value = useMemo<ThemeContextValue>(() => {
     const patchMini = (patch: Partial<Theme['miniPlayer']>) =>
       setThemeState((t) => ({ ...t, miniPlayer: { ...t.miniPlayer, ...patch } }));
@@ -385,6 +389,10 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       const dark = !isLightBg(theme.colors.bg);
       setSkinMode(theme.style, dark, skinPalette(theme.style, dark, ACCENTS[isAccentId(theme.accent) ? theme.accent : 'green'].dark.accent).look);
     } else setSkinMode(null, false, null);
+    if (styleSeen.current !== theme.style) {
+      styleSeen.current = theme.style;
+      fontEpoch.bump(); // every Text picks its face again (components/T.tsx)
+    }
     shapeMode.round = theme.buttonShape === 'round';
     return {
       theme: orient(withCover(theme, coverTint), landscape),
@@ -422,6 +430,10 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       setGlassCardLook: (cardLook) => setThemeState((t) => ({ ...t, glass: { ...t.glass, cardLook } })),
       setButtonShape: (buttonShape) => setThemeState((t) => ({ ...t, buttonShape })),
       setGlassNeon: (neon) => setThemeState((t) => ({ ...t, glass: { ...t.glass, neon } })),
+      setDotDark: (dark) => {
+        appLog('ui', `dot → ${dark ? 'dark' : 'light'}`);
+        setThemeState((t) => derive({ ...t, dot: { dark } }));
+      },
       setPop: (patch) => {
         appLog('ui', `pop → ${JSON.stringify(patch)}`);
         setThemeState((t) => derive({ ...t, pop: { ...t.pop, ...patch } }));

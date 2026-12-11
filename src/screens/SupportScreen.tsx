@@ -5,7 +5,8 @@
 // from Supabase, see data/donations.ts).
 import { FrostFill } from '../components/kit/FrostFill';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Image, Linking, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Image, Linking, RefreshControl, ScrollView, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { Easing, FadeIn, FadeOut, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';

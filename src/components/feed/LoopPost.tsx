@@ -5,7 +5,8 @@
 import { EASE_IN_OUT as EASE_IO } from '../../theme/motion';
 import { EASE_OUT as EASE } from '../../theme/motion';
 import React, { useEffect, useRef, useState } from 'react';
-import { Image, PixelRatio, Pressable, Share, StyleSheet, Text, View } from 'react-native';
+import { Image, PixelRatio, Pressable, Share, StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import Svg, { Path } from 'react-native-svg';
 import Animated, { Easing, FadeOut, Keyframe, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import * as Haptics from 'expo-haptics';

@@ -6,7 +6,8 @@
 // The header Alex (AlexButton) opens the customizer on tap; a long press brings the last message back. While a
 // message was put off ("Later") Alex keeps a red dot.
 import React, { useEffect, useRef, useSyncExternalStore } from 'react';
-import { AppState, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { AppState, Modal, Pressable, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { BlurView } from 'expo-blur';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';

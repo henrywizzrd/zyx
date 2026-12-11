@@ -4,7 +4,8 @@
 //  - LibraryCornerPill: top right of Library in Playlists — a filter button (three lines) and the user's avatar in one
 //    glass capsule. Three lines open the filter menu, the avatar opens the account menu
 import React, { useEffect, useState } from 'react';
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import Animated, { Easing, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { Ionicons } from '@expo/vector-icons';
 import { Tap } from '../Tap';

@@ -4,7 +4,8 @@
 // close buttons. The first tile writes a new post.
 import { FrostFill } from '../kit/FrostFill';
 import React, { useEffect, useState } from 'react';
-import { Image, Modal, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Image, Modal, ScrollView, StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import { BlurView } from 'expo-blur';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';

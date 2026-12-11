@@ -6,7 +6,8 @@
 // GPU-only slowness (blur, masks) may not show in either number: compare with what the eye sees, or with the
 // iOS Graphics HUD (Settings → Developer → Graphics HUD), which counts the frames actually shown.
 import React, { useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { useFrameCallback, useSharedValue } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';

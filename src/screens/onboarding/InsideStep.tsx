@@ -1,7 +1,8 @@
 // Welcome 2/3: "What's inside" — stacked colour bands (masterclass categories style). One band is open at a time
 // and plays a tiny live demo; tapping another one slides it open while the open one closes.
 import React, { useEffect, useState } from 'react';
-import { LayoutChangeEvent, StyleSheet, Text, View } from 'react-native';
+import { LayoutChangeEvent, StyleSheet, View } from 'react-native';
+import { Text } from '../../components/T';
 import Animated, { FadeInDown, FadeOut, LinearTransition, useAnimatedStyle, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { hapticTick } from '../../components/haptics';
 import { CONDENSED_FONT } from '../../theme/fonts';

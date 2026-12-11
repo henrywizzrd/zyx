@@ -3,7 +3,8 @@
 // showing and gently rises to hint the gesture. One job: swipe up anywhere on the sleeve — the record slides out and
 // lands on the platter, the tone arm swings onto it, it spins, then the camera dives into the label and the app opens.
 import React, { useEffect, useState } from 'react';
-import { LayoutChangeEvent, StyleSheet, Text, View } from 'react-native';
+import { LayoutChangeEvent, StyleSheet, View } from 'react-native';
+import { Text } from '../../components/T';
 import { GestureDetector, usePanGesture } from 'react-native-gesture-handler';
 import Animated, {
   cancelAnimation,

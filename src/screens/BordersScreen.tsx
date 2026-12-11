@@ -1,7 +1,8 @@
 // Profile borders (08/12): the listening streak and the borders it unlocks. Reached from the account drawer and from
 // Alex's unlock message. Borders stay once unlocked, even if the streak ends; tap one to wear it.
 import React from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT, type StringKey } from '../i18n';

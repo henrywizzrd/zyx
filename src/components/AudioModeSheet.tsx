@@ -8,7 +8,8 @@
 // than the one above it; let go past 180 pt (or flick) and it closes. The Log tile moved to Settings → Audio log.
 import { EASE_OUT as EASE } from '../theme/motion';
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
-import { Modal, Platform, Pressable, StyleSheet, Text, TurboModuleRegistry, View } from 'react-native';
+import { Modal, Platform, Pressable, StyleSheet, TurboModuleRegistry, View } from 'react-native';
+import { Text } from './T';
 import Animated, { Easing, SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withSpring, withTiming } from 'react-native-reanimated';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';

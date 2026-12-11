@@ -6,7 +6,8 @@
 // Look (unslop pass): one accent for "selected", hairlines, weights up to 700, spacing on the 4 pt grid.
 import { FrostFill } from '../components/kit/FrostFill';
 import React, { useEffect, useRef, useState } from 'react';
-import { Alert, Image, Platform, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Alert, Image, Platform, ScrollView, StyleSheet, View } from 'react-native';
+import { Text, TextInput } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT, type StringKey } from '../i18n';

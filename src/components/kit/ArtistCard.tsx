@@ -2,7 +2,8 @@
 // part fades to dark, the name sits big in the middle with a small line under it, then a wide Follow button and a
 // round play button. Tapping the card opens the artist page.
 import React from 'react';
-import { PixelRatio, StyleSheet, Text, View } from 'react-native';
+import { PixelRatio, StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import { LinearGradient } from 'expo-linear-gradient';
 import { BlurView } from 'expo-blur';
 import { Ionicons } from '@expo/vector-icons';

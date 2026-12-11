@@ -2,7 +2,8 @@ import React, { useRef, useState } from 'react';
 import { FrostFill } from '../components/kit/FrostFill';
 import { hasLiquidGlass } from '../components/Glass';
 import { GLASS_MATERIALS, GLASS_TYPES, type LensMaterial } from '../components/glass/materials';
-import { ActivityIndicator, Alert, GestureResponderEvent, ScrollView, StyleSheet, Text, useColorScheme, View } from 'react-native';
+import { ActivityIndicator, Alert, GestureResponderEvent, ScrollView, StyleSheet, useColorScheme, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { systemPreset, themeUsesCover, useTheme } from '../theme/ThemeProvider';
 import { ACCENT_IDS, ACCENTS, isLightBg } from '../theme/accents';
@@ -122,7 +123,7 @@ function MediaTile({ kind, selected, size, uri, busy, onPress }: { kind: 'image'
 const NEON_COLORS = ['', '#7EF0FF', '#FF5FD2', '#B78CFF', '#6CFF9E', '#FFD15C', '#FF8A3D', '#FF4D6D'];
 
 export function ThemeStudioScreen() {
-  const { theme, setAccent, setBackground, setGlassBlur, setGlassMaterial, setGlassLens, setGlassRim, setGlassCards, setGlassCardLook, setButtonShape, setGlassNeon, setAmbient, setMeteorLevel, setSmokeTone, setSmokeSpeed } = useTheme();
+  const { theme, setDotDark, setAccent, setBackground, setGlassBlur, setGlassMaterial, setGlassLens, setGlassRim, setGlassCards, setGlassCardLook, setButtonShape, setGlassNeon, setAmbient, setMeteorLevel, setSmokeTone, setSmokeSpeed } = useTheme();
   const { changePreset } = useThemeTransition();
   const scheme = useColorScheme();
   const t = useT();
@@ -200,6 +201,11 @@ export function ThemeStudioScreen() {
 
         {theme.style === 'pop' ? (
           <PopPane />
+        ) : theme.style === 'dot' ? (
+          // Dot has its own light / dark and nothing else to pick: no background, no glass, one red accent
+          <View style={{ marginTop: 18 }}>
+            <Row title="Dark" hint="Dot keeps its own light or dark look, apart from the Default themes" right={<Toggle value={theme.dot.dark} onChange={setDotDark} />} />
+          </View>
         ) : (
         <>
         {/* Themes: compact tiles like the Pop side (28/11). First tile = follow the phone (Dark / Light) */}

@@ -5,7 +5,8 @@
 //      or my playlists); tapping one picks its cover
 // The card fades in and grows from 96% (never from 0); the backdrop fades. Steps cross-fade.
 import React, { useMemo, useState } from 'react';
-import { FlatList, Modal, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { FlatList, Modal, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Text, TextInput } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import Animated, { FadeIn, FadeOut, Keyframe, useReducedMotion } from 'react-native-reanimated';
 import { useTheme } from '../theme/ThemeProvider';

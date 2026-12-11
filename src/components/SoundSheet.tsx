@@ -1,7 +1,8 @@
 // Sound sheet (headset button of the player): 8D switch, stepped speed slider, sleep timer and log tiles.
 // The sheet body is its own component: it reads the fx / sleep state with hooks, the ActionSheet itself does not redraw.
 import React, { useCallback, useEffect, useState } from 'react';
-import { Share, Text, View } from 'react-native';
+import { Share, View } from 'react-native';
+import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../i18n';
 import { FxSpeed, fxLogText, setFxMode, setFxSpeed, useFxMode, useFxSpeed } from '../player/fxEngine';

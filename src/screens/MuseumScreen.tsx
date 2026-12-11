@@ -10,7 +10,8 @@
 import { FrostFill } from '../components/kit/FrostFill';
 import React, { useMemo, useState } from 'react';
 import { useScreenSize } from '../components/ScreenSize';
-import { PixelRatio, ScrollView, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { PixelRatio, ScrollView, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';

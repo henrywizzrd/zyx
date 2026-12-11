@@ -8,7 +8,8 @@
 // The swipe runs on the UI thread (shared value `pos` = which card is in front, as a float). React only re-renders
 // when a swipe settles. Tap the front card to pick it, tap a side card to bring it to the front.
 import React, { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Modal, PixelRatio, Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { ActivityIndicator, Modal, PixelRatio, Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Text } from '../T';
 import Animated, { SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';

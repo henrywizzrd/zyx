@@ -2,7 +2,8 @@
 // Before typing: For you / Hot / Recent. After a search: All / Songs / Albums / Artists / From YouTube / People.
 // The chosen tab is bright with a short bar in the button colour beside it; the others are dimmed.
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import { useTheme } from '../../theme/ThemeProvider';
 import { Tap } from '../Tap';
 

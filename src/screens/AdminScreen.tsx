@@ -2,7 +2,8 @@
 // refuses everyone else, the app just hides the entry). Every device that has "Send diagnostics" on appears here:
 // model, OS, app version, a health colour for the last 7 days; open one to see its days and ask for a day's log.
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, FlatList, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, FlatList, RefreshControl, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Text, TextInput } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useContentInsets } from '../components/FloatingDock';

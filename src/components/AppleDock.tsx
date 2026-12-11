@@ -10,7 +10,8 @@ import { GestureDetector, usePanGesture, useSimultaneousGestures, useTapGesture 
 import { scheduleOnRN } from 'react-native-worklets';
 import { hapticSnap, hapticTick } from './haptics';
 import { beginMotionAny, endMotion } from './JankMonitor';
-import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Text } from './T';
 import Animated, { interpolate, SharedValue, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';

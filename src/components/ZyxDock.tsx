@@ -7,7 +7,8 @@
 //  - dock và thanh Search luôn hiện đủ, không thu khi cuộn
 // Chỉ dùng khi màn hình dọc; xoay ngang thì App dùng lại dock dạng thanh dọc
 import React, { useEffect, useRef } from 'react';
-import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
+import { Pressable, StyleSheet, View, useWindowDimensions } from 'react-native';
+import { Text } from './T';
 import Animated, { interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';

@@ -5,7 +5,8 @@
 // Results are kept for the day per moment, so Home does not search again on every visit.
 import React, { useEffect, useState } from 'react';
 import { EdgeFade } from './kit/EdgeFade';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { useT, type StringKey } from '../i18n';

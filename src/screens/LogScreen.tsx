@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { Alert, FlatList, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { Alert, FlatList, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { resetVinylFlags, setVinylFlag, useVinylFlags, VINYL_FLAGS } from '../debug/vinylFlags';
 import { isStableBuild } from '../data/channel';
 import { runBench } from '../debug/bench';

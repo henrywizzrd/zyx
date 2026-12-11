@@ -2,7 +2,8 @@
 // genres, each one skippable. The answers stay on this phone (kv) and order Home's "For right now" cards.
 // English only, like the other welcome screens.
 import React, { useState } from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '../../components/T';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { hapticTick } from '../../components/haptics';
 import { kvSet } from '../../data/db';

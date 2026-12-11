@@ -1,7 +1,8 @@
 // Welcome 3/3: pick the look — the app's own two kinds, Default (glass themes) and Pop (8 Pop themes).
 // Only the theme is chosen here; the dock starts as Apple Music style and can be changed later in Settings.
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '../../components/T';
 import Animated, { FadeIn } from 'react-native-reanimated';
 import { LinearGradient } from 'expo-linear-gradient';
 import { hapticTick } from '../../components/haptics';

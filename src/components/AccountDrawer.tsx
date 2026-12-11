@@ -13,7 +13,8 @@
 // Motion: the panel slides in on a no-bounce spring (~300 ms); the rows fade in one after another; Reduce Motion
 // turns it into a plain fade.
 import React, { useEffect, useState } from 'react';
-import { Modal, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { Modal, Pressable, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Text } from './T';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { BlurView } from 'expo-blur';

@@ -1,7 +1,8 @@
 // Create a music room (04/12): bottom sheet with name, private / public, the room code (made for you, not editable),
 // and the playlists to play (pick one or more). Opens from the Library; Create → the room page.
 import React, { useEffect, useMemo, useState } from 'react';
-import { ActivityIndicator, Image, ScrollView, Text, View } from 'react-native';
+import { ActivityIndicator, Image, ScrollView, View } from 'react-native';
+import { Text } from './T';
 import { Ionicons } from '@expo/vector-icons';
 import * as Haptics from 'expo-haptics';
 import Animated, { FadeIn, FadeInDown, useReducedMotion } from 'react-native-reanimated';

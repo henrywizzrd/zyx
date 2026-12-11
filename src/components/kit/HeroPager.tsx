@@ -2,7 +2,8 @@
 // dots under it. Each page: the cover fills the card, the title and a short line sit at the top, a Play button at
 // the bottom. The page index only changes when a swipe settles (no work while the finger moves).
 import React, { useState } from 'react';
-import { FlatList, PixelRatio, StyleSheet, Text, View } from 'react-native';
+import { FlatList, PixelRatio, StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';

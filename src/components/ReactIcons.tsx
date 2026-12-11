@@ -2,7 +2,7 @@
 // On the wire a reaction is still its emoji (older builds show the emoji, rooms.ts accepts it unchanged);
 // this app draws the icon for it. An emoji that is not one of ours (from an older build) is drawn as text.
 import React from 'react';
-import { Text } from 'react-native';
+import { Text } from './T';
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg';
 
 export const REACTIONS = [

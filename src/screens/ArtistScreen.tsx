@@ -1,7 +1,8 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { GlassScroll } from '../components/glass/scrollContext';
 import { FadeBottom } from '../components/FadeBottom';
-import { ActivityIndicator, PixelRatio, ScrollView, Share, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, PixelRatio, ScrollView, Share, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useTheme } from '../theme/ThemeProvider';

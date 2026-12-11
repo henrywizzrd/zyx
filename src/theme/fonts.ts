@@ -11,6 +11,24 @@ export const DISPLAY_FONT = 'ZyxDisplay';
 export const CONDENSED_FONT = 'ZyxCondensed';
 
 let ready = false;
+export const fontsLoaded = () => ready;
+// A counter the app's Text (components/T.tsx) listens to: it changes when the fonts finish loading and when the style
+// changes (ThemeProvider), so every text picks up the right face without each one reading the whole theme
+const epochSubs = new Set<() => void>();
+let epoch = 0;
+export const fontEpoch = {
+  get: () => epoch,
+  bump: () => {
+    epoch += 1;
+    epochSubs.forEach((f) => f());
+  },
+  subscribe: (f: () => void) => {
+    epochSubs.add(f);
+    return () => {
+      epochSubs.delete(f);
+    };
+  },
+};
 const waiting = new Set<() => void>();
 
 export function loadFonts() {
@@ -18,11 +36,19 @@ export function loadFonts() {
   Font.loadAsync({
     [DISPLAY_FONT]: require('../../assets/fonts/ZyxDisplay.ttf'),
     [CONDENSED_FONT]: require('../../assets/fonts/ZyxCondensed.ttf'),
+    // Dot: Handjet (dot-matrix, has Vietnamese). Material: Google Sans Flex. Both SIL OFL 1.1 (licences next to the
+    // files), made into static files under our own names, Latin + Vietnamese only
+    'ZyxDot-Regular': require('../../assets/fonts/ZyxDot-Regular.ttf'),
+    'ZyxDot-Bold': require('../../assets/fonts/ZyxDot-Bold.ttf'),
+    'ZyxMat-Regular': require('../../assets/fonts/ZyxMat-Regular.ttf'),
+    'ZyxMat-Medium': require('../../assets/fonts/ZyxMat-Medium.ttf'),
+    'ZyxMat-Bold': require('../../assets/fonts/ZyxMat-Bold.ttf'),
   })
     .then(() => {
       ready = true;
       waiting.forEach((f) => f());
       waiting.clear();
+      fontEpoch.bump();
     })
     .catch((e) => appLog('ui', `display font failed to load: ${String(e?.message ?? e)}`));
 }

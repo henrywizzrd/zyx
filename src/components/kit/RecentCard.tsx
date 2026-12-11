@@ -1,7 +1,8 @@
 // Small recently-played card: the cover alone, title and subtitle under it (no tag on the cover since 10/12; the kind
 // is the second line when there is no subtitle).
 import React from 'react';
-import { PixelRatio, StyleSheet, Text, View } from 'react-native';
+import { PixelRatio, StyleSheet, View } from 'react-native';
+import { Text } from '../T';
 import { Ionicons } from '@expo/vector-icons';
 import { SmartImage } from '../Cover';
 import { Tap } from '../Tap';

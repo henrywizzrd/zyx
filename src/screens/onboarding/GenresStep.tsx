@@ -4,7 +4,8 @@
 // pile is still; positions go to the UI through one shared value.
 // Reduce Motion: no falling, the pills are laid out in rows.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { GestureResponderEvent, LayoutChangeEvent, StyleSheet, Text, View } from 'react-native';
+import { GestureResponderEvent, LayoutChangeEvent, StyleSheet, View } from 'react-native';
+import { Text } from '../../components/T';
 import Animated, { SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue } from 'react-native-reanimated';
 import Matter from 'matter-js';
 import { hapticTick } from '../../components/haptics';

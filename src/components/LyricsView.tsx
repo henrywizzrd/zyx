@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Animated, Easing, Platform, Pressable, ScrollView, ScrollViewInstance, StyleSheet, Text, View, AppState } from 'react-native';
+import { ActivityIndicator, Animated, Easing, Platform, Pressable, ScrollView, ScrollViewInstance, StyleSheet, View, AppState } from 'react-native';
+import { Text } from './T';
 import type { Lyrics } from '../music/lyrics';
 import { musicSupported } from '../music/lazy';
 import { getLiveRate } from '../player/fxEngine';

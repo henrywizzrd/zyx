@@ -11,6 +11,7 @@ import { StyleSheet, View, type ViewStyle } from 'react-native';
 import { Image } from 'expo-image';
 import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { Canvas, Fill, ImageShader, Shader, Skia, useImage } from '@shopify/react-native-skia';
+import { scheduleOnRN } from 'react-native-worklets';
 import { alexScroll, useAlexReaction, type AlexReaction } from '../data/alexEyes';
 import { TabFadeCtx } from './tabFade';
 import { alexGlow, alexLayers, effectiveLook, useAlexLook, type AlexLook, type AlexMood } from '../data/alex';
@@ -226,6 +227,21 @@ function AlexLive({
     y.value = 0;
     blink.value = 0;
     live.value = on ? 1 : 0;
+    // 11/12, third report of "no eyes after coming back to Library": he used to keep the look he had when his tab was
+    // left (aside, after a scroll), so on the way back the layer on show was the Skia canvas — the one a hidden tab can
+    // blank. Now he always leaves and comes back facing straight ahead: the layer on show is then the plain pictures,
+    // which nothing blanks, and the canvas is built anew when his tab is back (eyeEpoch) before he next uses it
+    cancelAnimation(ra);
+    ra.value = 0;
+    gx.value = 0;
+    gy.value = 0;
+    const s = st.value;
+    s.tx = 0;
+    s.ty = 0;
+    s.vx = 0;
+    s.vy = 0;
+    s.phase = 0;
+    s.glance = 0;
     if (!on) return;
     if (canFloat) y.value = withRepeat(withTiming(dy, { duration: 1600, easing: Easing.inOut(Easing.sin) }), -1, true);
     if (canBlink) blink.value = withRepeat(withSequence(withDelay(4300, withTiming(1, { duration: 0 })), withDelay(140, withTiming(0, { duration: 0 }))), -1);
@@ -234,11 +250,14 @@ function AlexLive({
   // stopped. They start again only once the tab has fully faded in, and nothing is done on the frame a switch starts
   // (08/12: the first version also stopped / restarted the smoke image right at the switch, on the path of the tab fade)
   const fade = useContext(TabFadeCtx);
+  const [eyeEpoch, setEyeEpoch] = useState(0);
+  const newEyes = () => setEyeEpoch((n) => n + 1);
   useAnimatedReaction(
     () => (fade ? (fade.value >= 0.99 ? 1 : fade.value <= 0.01 ? 0 : -1) : 1),
     (state, was) => {
       if (was === null || state === was || state === -1) return;
       run(state === 1);
+      if (state === 1) scheduleOnRN(newEyes);
     }
   );
   useEffect(() => {
@@ -299,7 +318,7 @@ function AlexLive({
         </Animated.View>
         {sphere && EYES_FX && (
           <Animated.View style={[fill, moveStyle]}>
-            <Canvas style={fill}>
+            <Canvas key={eyeEpoch} style={fill}>
               <Fill>
                 <Shader source={EYES_FX} uniforms={uniforms}>
                   <ImageShader image={imgA} fit="fill" rect={{ x: 0, y: 0, width: W, height: W }} />

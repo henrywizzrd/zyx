@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
-import { Linking, Modal, StyleSheet, Text, View } from 'react-native';
+import { Linking, Modal, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { Tap } from './Tap';
 import { Ionicons } from '@expo/vector-icons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';

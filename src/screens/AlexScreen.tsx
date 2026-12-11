@@ -2,7 +2,8 @@
 // Colour (smoke / solid, palette, seasonal auto-dress), Accessories (owned + locked by streak) and Moods (preview).
 // Opened by tapping Alex in any tab header.
 import React, { useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';

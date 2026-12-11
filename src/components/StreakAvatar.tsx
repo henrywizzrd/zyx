@@ -2,7 +2,8 @@
 // wear (streak rewards), a small 🔥 badge with the streak count, a red dot for unread notifications. Tap opens the
 // account drawer.
 import React from 'react';
-import { Image, StyleSheet, Text, View } from 'react-native';
+import { Image, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { LinearGradient } from 'expo-linear-gradient';
 import { useT } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';

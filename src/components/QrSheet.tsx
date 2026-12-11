@@ -6,7 +6,8 @@
 // Drawn with react-native-qrcode-svg (MIT, on top of react-native-svg which the app already has); no native code.
 import React, { useEffect, useState, useSyncExternalStore } from 'react';
 import * as Clipboard from 'expo-clipboard';
-import { Image, Modal, Pressable, Share, StyleSheet, Text, View } from 'react-native';
+import { Image, Modal, Pressable, Share, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import QRCode from 'react-native-qrcode-svg';
 import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../i18n';

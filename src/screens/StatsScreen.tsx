@@ -1,7 +1,8 @@
 // Thống kê nghe nhạc (Home → nút biểu đồ): tổng thời gian nghe, nghe theo ngày / tháng, giờ hay nghe,
 // top bài và top nghệ sĩ trong Tuần / Tháng / Năm. Tính từ lịch sử nghe trong máy (được sao lưu theo tài khoản).
 import React, { useMemo, useState } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { Ionicons } from '@expo/vector-icons';
 import { useTheme } from '../theme/ThemeProvider';
 import { useContentInsets } from '../components/FloatingDock';

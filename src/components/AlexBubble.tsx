@@ -15,7 +15,8 @@
 // A blurred view must not be faded (iOS drops the blur while its parent is see-through), so with a glass skin the
 // bubble shrinks into Alex instead of fading.
 import React, { useEffect, useState } from 'react';
-import { ActivityIndicator, Platform, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Platform, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import Svg, { Path } from 'react-native-svg';
 import { BlurView } from 'expo-blur';
 import RNMaskedView from '@react-native-masked-view/masked-view';

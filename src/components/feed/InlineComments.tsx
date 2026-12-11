@@ -5,7 +5,8 @@
 //  - Reply puts "Replying to X" over the comment bar
 // Threads and comment likes need supabase/018_comment_threads.sql; without it the comments show flat, no likes.
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ActivityIndicator, Image, StyleSheet, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, Image, StyleSheet, View } from 'react-native';
+import { Text, TextInput } from '../T';
 import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../../i18n';
 import { useTheme } from '../../theme/ThemeProvider';

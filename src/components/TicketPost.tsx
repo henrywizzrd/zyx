@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { LayoutChangeEvent, Pressable, StyleSheet, Text, View } from 'react-native';
+import { LayoutChangeEvent, Pressable, StyleSheet, View } from 'react-native';
+import { Text } from './T';
 import { Tap } from './Tap';
 import Svg, { Line, Path } from 'react-native-svg';
 import { Ionicons } from '@expo/vector-icons';

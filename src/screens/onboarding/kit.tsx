@@ -3,7 +3,8 @@
 import { EASE_IN_OUT } from '../../theme/motion';
 import { EASE_OUT } from '../../theme/motion';
 import React, { useEffect } from 'react';
-import { Pressable, StyleProp, StyleSheet, Text, TextStyle, View, ViewStyle } from 'react-native';
+import { Pressable, StyleProp, StyleSheet, TextStyle, View, ViewStyle } from 'react-native';
+import { Text } from '../../components/T';
 import { LinearGradient } from 'expo-linear-gradient';
 import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming } from 'react-native-reanimated';
 import { CONDENSED_FONT, DISPLAY_FONT } from '../../theme/fonts';

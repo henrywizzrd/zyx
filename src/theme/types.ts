@@ -50,6 +50,7 @@ export interface Theme {
   colors: Palette; // tính tự động từ preset, không tự sửa
   style: UiStyle; // Theme Studio → Default (glass) / Pop
   pop: PopSettings; // Pop's own theme + look options (glass keeps preset / glass / effects)
+  dot: { dark: boolean }; // Dot's own light / dark, not tied to the Default themes (11/12)
   glass: { blur: number; material?: GlassMaterial; neon?: string; lens?: boolean; rim?: boolean; cardsIos?: boolean; cardLook?: LensMaterial };
   // Liquid (iOS): iOS glass only on floating controls (dock, mini player, Live/Song/Feed, top buttons); cards in pages use
   // cardLook (a Skia look) so the iOS glass can see them through itself. cardsIos: iOS glass on the cards too (06/12)

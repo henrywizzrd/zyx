@@ -1,5 +1,6 @@
 import React from 'react';
-import { StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
+import { Text } from '../components/T';
 import { LinearGradient } from 'expo-linear-gradient';
 import { GlassFill, hasLiquidGlass, liquidGlassModule as LG, type GlassMaterial } from '../components/Glass';
 
