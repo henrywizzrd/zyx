@@ -432,6 +432,11 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
             ) : (
               <GlassFill radius={H / 2} solid={0.5} slab dock chrome noRim={noRim} />
             )}
+            {/* Dot / Material: on the Search page the button is pressed in like a chosen tab (the dock's well) */}
+            {!!skinMode.id && active === 'search' && (
+              <View pointerEvents="none" style={{ position: 'absolute', left: 6, top: 6, right: 6, bottom: 6, borderRadius: skinMode.id === 'material' ? 16 : H / 2, borderCurve: 'continuous', backgroundColor: skinMode.look.well, boxShadow: skinMode.look.wellShadow }} />
+            )}
+            <DotMark on={active === 'search'} style={{ top: 12, left: H / 2 + 12 }} />
             <Pressable
               testID="dock-search"
               onPress={() => {
@@ -440,7 +445,7 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
                 // no keyboard on arrival (08/12): Search opens on its discover page; tap the field to type
                 void requestSearchFocus;
               }} {...squish(searchPress, 1.12)} style={[StyleSheet.absoluteFill, styles.center]}>
-              <DockGlyph id="search" size={27} color={active === 'search' ? theme.colors.accentText : theme.colors.text} />
+              <DockGlyph id="search" size={27} color={active === 'search' ? (skinMode.id === 'material' ? theme.colors.onAccent : skinMode.id === 'dot' ? theme.colors.text : theme.colors.accentText) : theme.colors.text} />
             </Pressable>
           </Animated.View>
           </Animated.View>
