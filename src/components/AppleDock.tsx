@@ -5,13 +5,13 @@
 //    ngang dẹt dọc; thả tay hít vào tab gần nhất
 //  - cuộn trang xuống: thanh tab thu thành nút tròn (icon tab đang mở), mini player chui xuống nằm giữa; cuộn lên thì mở lại
 // Chỉ dùng khi màn hình dọc; xoay ngang thì App dùng AppleDockLand (AppleDockLand.tsx)
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { GestureDetector, usePanGesture, useSimultaneousGestures, useTapGesture } from 'react-native-gesture-handler';
 import { scheduleOnRN } from 'react-native-worklets';
 import { hapticSnap, hapticTick } from './haptics';
 import { beginMotionAny, endMotion } from './JankMonitor';
 import { Pressable, StyleSheet, Text, View, useWindowDimensions } from 'react-native';
-import Animated, { interpolate, SharedValue, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
+import Animated, { interpolate, SharedValue, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
 import { useT } from '../i18n';
@@ -243,9 +243,28 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
   // Thu / mở dock khi cuộn: KHÔNG đổi kích thước hay vị trí của cả khối (bắt tính lại bố cục mỗi khung hình) —
   // chỉ lớp kính nền (không có nội dung bên trong) đổi bề rộng, hàng tab chỉ mờ đi, mini player chỉ dịch chuyển
   const c = dockCollapse;
-  const glassW = useAnimatedStyle(() => ({ width: fullW + (H - fullW) * c.value, transform: [{ scale: barPress.value }] }));
+  // 11/12 (measured on a 16 Pro Max: every shrink / open of the dock lost ~40 frames; Software Mansion's rule: animating
+  // width forces a layout pass on every frame — and here the resized views were glass, with its rim, shadow and blur).
+  // Nothing changes size any more. Two glass shapes are laid out once — the full bar and the round button — and the
+  // scroll only fades and transforms between them. Touches follow `collapsed`, a plain state that flips at the middle.
+  const [collapsed, setCollapsed] = useState(false);
+  useAnimatedReaction(
+    () => c.value > 0.5,
+    (now, was) => {
+      if (was !== null && now !== was) scheduleOnRN(setCollapsed, now);
+    }
+  );
+  const barPressStyle = useAnimatedStyle(() => ({ transform: [{ scale: barPress.value }] }));
+  const squeeze = 1 - (1 - H / fullW) * 0.45; // how far the full bar narrows (towards the left) while it fades
+  const barFull = useAnimatedStyle(() => ({
+    opacity: Math.max(0, 1 - c.value / 0.6),
+    transform: [{ scaleX: 1 - (1 - squeeze) * c.value }],
+  }));
+  const barRound = useAnimatedStyle(() => ({
+    opacity: Math.max(0, (c.value - 0.35) / 0.65),
+    transform: [{ scale: 1.18 - 0.18 * c.value }],
+  }));
   const rowFade = useAnimatedStyle(() => ({ opacity: Math.max(0, 1 - c.value * 2.2), transform: [{ scale: barPress.value }] }));
-  const iconFade = useAnimatedStyle(() => ({ opacity: Math.max(0, (c.value - 0.45) / 0.55) }));
   const pillStyle = useAnimatedStyle(() => ({
     opacity: idx >= 0 ? Math.max(0, 1 - c.value * 2.2) * (1 - lensOn.value * 0.9) : 0,
     transform: [{ translateX: pillX.value }, { scaleX: pillSX.value }],
@@ -271,27 +290,35 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
   const fullMW = W - M * 2;
   const colW = W - M * 2 - H * 2 - GAP * 2 + (hasSearch ? 0 : H + GAP);
   const dropY = H + MGAP - (H - MH) / 2; // đầy đủ: nằm trên thanh; thu: hạ xuống ngang hàng thanh
-  const miniStyle = useAnimatedStyle(() => ({
-    // bề rộng vẫn phải đổi (chữ tên bài co lại), nhưng chỉ trong khối nhỏ này; vị trí đi bằng transform
-    width: fullMW + (colW - fullMW) * c.value,
-    transform: [{ translateX: (H + GAP) * c.value }, { translateY: dropY * c.value }, { scale: miniPress.value }],
+  const pp = playerProgress;
+  // two pills laid out once (11/12): the full-width one above the bar and the short one beside the round button.
+  // The full one sinks and fades out, the short one settles in from above — no width changes, no text re-flow per frame
+  const miniFull = useAnimatedStyle(() => ({
+    opacity: Math.max(0, 1 - c.value / 0.55) * interpolate(pp.value, [0, 0.22], [1, 0], 'clamp'),
+    transform: [{ translateX: (H + GAP) * 0.5 * c.value }, { translateY: dropY * c.value }, { scale: miniPress.value }],
+  }));
+  const miniShort = useAnimatedStyle(() => ({
+    opacity: Math.max(0, (c.value - 0.45) / 0.55) * interpolate(pp.value, [0, 0.22], [1, 0], 'clamp'),
+    transform: [{ translateY: -dropY * (1 - c.value) }, { scale: miniPress.value }],
   }));
   const searchStyle = useAnimatedStyle(() => ({ transform: [{ scale: searchPress.value }] }));
   // Theo độ mở của player (0 → 1): thanh tab + nút tìm kiếm trượt xuống khỏi màn hình, đóng thì trượt lên từ từ;
   // viên mini player mờ đi ngay lúc đầu (ảnh bìa của nó chính là chỗ player nở ra), lúc thu về thì hiện lại ở đoạn cuối
-  const pp = playerProgress;
   const sink = bottom + H + 24;
   const barsOut = useAnimatedStyle(() => ({
     opacity: interpolate(pp.value, [0, 0.7], [1, 0], 'clamp'),
     transform: [{ translateY: interpolate(pp.value, [0, 1], [0, sink]) }],
   }));
-  const miniOut = useAnimatedStyle(() => ({ opacity: interpolate(pp.value, [0, 0.22], [1, 0], 'clamp') }));
   // Player nở ra từ CẢ viên mini player (như Apple Music): khung player = viên thuốc giãn ra, ảnh bìa bay riêng
   // từ ô ảnh nhỏ lên chỗ ảnh lớn; đóng thì ngược lại, co về đúng hình viên thuốc
   const pillRef = useRef<ViewRef>(null);
-  const openFromMini = () => {
-    artRef.current?.measureInWindow((ax, ay, aw, ah) => {
-      pillRef.current?.measureInWindow((x, y, w, h) => {
+  const artRefS = useRef<ViewRef>(null); // the short pill's own cover and frame
+  const pillRefS = useRef<ViewRef>(null);
+  const openFromMini = (short = false) => {
+    const art = short ? artRefS : artRef;
+    const pill = short ? pillRefS : pillRef;
+    art.current?.measureInWindow((ax, ay, aw, ah) => {
+      pill.current?.measureInWindow((x, y, w, h) => {
         if (w > 0 && aw > 0) playerOrigin.current = { x, y, w, h, r: h / 2, art: { x: ax, y: ay, w: aw, h: ah, r: 9 } };
         else if (aw > 0) playerOrigin.current = { x: ax, y: ay, w: aw, h: ah, r: 9 };
         onOpenPlayer();
@@ -311,11 +338,23 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
     <View pointerEvents={hidden ? 'none' : 'box-none'} style={StyleSheet.absoluteFill}>
       <View pointerEvents="box-none" style={[styles.layer, { left: 0, right: 0, bottom, height: H + MGAP + MH + 20 }]}>
         {/* mini player */}
-        {track && (
-          <Animated.View ref={pillRef} style={[styles.abs, { left: M, bottom: H + MGAP, height: MH, borderRadius: MH / 2, borderCurve: 'continuous' }, glassShadow(1, light), miniStyle, miniOut]}>
-            <GlassFill radius={MH / 2} solid={0.5} slab dock chrome noRim={noRim} />
-            <Pressable testID="mini-pill" onPress={openFromMini} {...squish(miniPress, 1.03, prewarmPlayer)} style={styles.miniRow}>
-              <View ref={artRef} collapsable={false} style={[styles.miniArt, { backgroundColor: track.color }]}>
+        {track &&
+          ([false, true] as const).map((short) => (
+            <Animated.View
+              key={short ? 'short' : 'full'}
+              ref={short ? pillRefS : pillRef}
+              pointerEvents={short === collapsed ? 'auto' : 'none'}
+              style={[
+                styles.abs,
+                short ? { left: M + H + GAP, bottom: (H - MH) / 2, width: colW } : { left: M, bottom: H + MGAP, width: fullMW },
+                { height: MH, borderRadius: MH / 2, borderCurve: 'continuous' },
+                glassShadow(1, light),
+                short ? miniShort : miniFull,
+              ]}
+            >
+              <GlassFill radius={MH / 2} solid={0.5} slab dock chrome noRim={noRim} />
+              <Pressable testID={short ? 'mini-pill-short' : 'mini-pill'} onPress={() => openFromMini(short)} {...squish(miniPress, 1.03, prewarmPlayer)} style={styles.miniRow}>
+                <View ref={short ? artRefS : artRef} collapsable={false} style={[styles.miniArt, { backgroundColor: track.color }]}>
                 {track.thumb ? <SmartImage url={track.thumb} size={96} style={StyleSheet.absoluteFill} /> : null}
               </View>
               <View style={{ flex: 1, minWidth: 0 }}>
@@ -332,19 +371,26 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
               <Tap kind="button" radius={19} haptic="light" onPress={next} hitSlop={8} accessibilityLabel={t('player.next')} style={styles.miniBtn}>
                 <SkipGlyph dir="forward" size={26} color={theme.colors.text} />
               </Tap>
-            </Pressable>
-          </Animated.View>
-        )}
-
-        {/* thanh tab: lớp kính nền đổi bề rộng (nhận cử chỉ), nội dung nằm trên, cố định chỗ */}
-        <Animated.View pointerEvents="box-none" style={[styles.abs, { left: M, bottom: 0, width: fullW, height: H }, barsOut]}>
-          <GestureDetector gesture={gesture}>
-            <Animated.View testID="dock-bar" style={[styles.abs, { left: 0, top: 0, height: H, borderRadius: H / 2, borderCurve: 'continuous' }, glassShadow(1, light), glassW]}>
-              <GlassFill radius={H / 2} solid={0.5} slab dock chrome noRim={noRim} />
-              <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, styles.center, iconFade]}>
-                {shown >= 0 && <DockGlyph id={tabs[shown]} size={28} color={theme.colors.accentText} />}
-              </Animated.View>
+              </Pressable>
             </Animated.View>
+          ))}
+
+        {/* tab bar: two glass shapes that cross-fade (see barFull / barRound), the row of tabs on top, fixed in place */}
+        <Animated.View pointerEvents="box-none" style={[styles.abs, { left: M, bottom: 0, width: fullW, height: H }, barsOut]}>
+          {/* the full bar's glass: fades out and narrows towards the left; never resized */}
+          <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, barPressStyle]}>
+            <Animated.View style={[StyleSheet.absoluteFill, { borderRadius: H / 2, borderCurve: 'continuous', transformOrigin: 'left center' }, glassShadow(1, light), barFull]}>
+              <GlassFill radius={H / 2} solid={0.5} slab dock chrome noRim={noRim} />
+            </Animated.View>
+          </Animated.View>
+          {/* the round button it becomes: its own glass, laid out once, fades in */}
+          <Animated.View pointerEvents="none" style={[styles.abs, styles.center, { left: 0, top: 0, width: H, height: H, borderRadius: H / 2, borderCurve: 'continuous' }, glassShadow(1, light), barRound]}>
+            <GlassFill radius={H / 2} solid={0.5} slab dock chrome noRim={noRim} />
+            {shown >= 0 && <DockGlyph id={tabs[shown]} size={28} color={theme.colors.accentText} />}
+          </Animated.View>
+          {/* touches: a plain view the size of whichever shape is showing */}
+          <GestureDetector gesture={gesture}>
+            <View testID="dock-bar" collapsable={false} style={[styles.abs, { left: 0, top: 0, height: H, width: collapsed ? H : fullW }]} />
           </GestureDetector>
           <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, rowFade]}>
             <Animated.View style={[styles.pill, { width: tw, backgroundColor: light ? 'rgba(0,0,0,0.065)' : 'rgba(255,255,255,0.12)' }, pillStyle]} />
