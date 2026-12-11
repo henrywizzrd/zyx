@@ -1,3 +1,4 @@
+import { skinMode } from '../theme/skin';
 import { useRenderProbe } from '../components/JankMonitor';
 import React, { useCallback, useMemo, useEffect, useRef, useState } from 'react';
 import { squareRadius } from '../components/Glass';
@@ -674,6 +675,12 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
 
   // Hàng điều khiển kiểu mới: trộn | ◀◀ | ▶ to (không vòng tròn) | ▶▶ | lặp.
   // Nút đang bật chỉ sáng lên màu nhấn của theme (không còn chấm bên dưới); lặp 1 bài có số 1. Bấm nút nào cũng nảy nhẹ
+  // Material: the transport is three solid shapes — a wide rounded block for play in the accent colour and two tonal
+  // circles for skip (the Material 3 media controls)
+  const MAT = skinMode.id === 'material' && !POP;
+  const matPlay = MAT ? { width: PLAY * 1.5, height: PLAY, borderRadius: 24, backgroundColor: skinMode.dark ? theme.colors.accent : skinMode.look.tint } : null;
+  const matInk = skinMode.dark ? theme.colors.onAccent : theme.colors.text;
+  const matSkip = MAT ? { width: 56, height: 56, borderRadius: 28, backgroundColor: 'rgba(255,255,255,0.14)' } : null;
   const controlRow = (k: number) => (
     <>
       <CtlBtn onPress={toggleShuffle} style={[styles.sideBtn, POP && popToggle(shuffle)]} pop={POP ? POP_INK_SHADOW : undefined}>
@@ -684,23 +691,23 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
           swapDir = -1;
           prev();
         }}
-        style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k)]}
+        style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k), matSkip && { ...matSkip, width: 56 * k, height: 56 * k }]}
         pop={POP ? { off: 4, color: '#111111' } : undefined}
       >
         <SkipGlyph dir="back" size={Math.round((POP ? 24 : 31) * k)} color={POP ? '#111111' : '#FFFFFF'} />
       </CtlBtn>
       <CtlBtn
         onPress={togglePlay}
-        style={[{ width: PLAY * k, height: PLAY * k, alignItems: 'center', justifyContent: 'center' }, POP && popPlay(k)]}
+        style={[{ width: PLAY * k, height: PLAY * k, alignItems: 'center', justifyContent: 'center' }, POP && popPlay(k), matPlay && { ...matPlay, width: PLAY * 1.5 * k, height: PLAY * k }]}
         pop={POP ? { off: 5, color: POP_DARK ? '#000000' : 'rgba(0,0,0,0.3)' } : undefined}
       >
         {loading ? (
-          <ActivityIndicator size="large" color={POP ? popPlayInk() : '#FFFFFF'} />
+          <ActivityIndicator size="large" color={POP ? popPlayInk() : MAT ? matInk : '#FFFFFF'} />
         ) : (
-          <PlayPauseGlyph playing={isPlaying} size={Math.round((POP ? 32 : 38) * k)} color={POP ? popPlayInk() : '#FFFFFF'} />
+          <PlayPauseGlyph playing={isPlaying} size={Math.round((POP ? 32 : MAT ? 30 : 38) * k)} color={POP ? popPlayInk() : MAT ? matInk : '#FFFFFF'} />
         )}
       </CtlBtn>
-      <CtlBtn onPress={next} style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k)]} pop={POP ? { off: 4, color: '#111111' } : undefined}>
+      <CtlBtn onPress={next} style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k), matSkip && { ...matSkip, width: 56 * k, height: 56 * k }]} pop={POP ? { off: 4, color: '#111111' } : undefined}>
         <SkipGlyph dir="forward" size={Math.round((POP ? 24 : 31) * k)} color={POP ? '#111111' : '#FFFFFF'} />
       </CtlBtn>
       <CtlBtn onPress={cycleRepeat} style={[styles.sideBtn, POP && popToggle(repeat !== 'off')]} pop={POP ? POP_INK_SHADOW : undefined}>
