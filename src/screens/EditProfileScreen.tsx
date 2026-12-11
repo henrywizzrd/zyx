@@ -22,6 +22,7 @@ import { ProfileHeroCard } from '../components/kit/ProfileHeroCard';
 import { CoverCropper } from '../components/CoverCropper';
 import { CenterMenu } from '../components/CenterMenu';
 import { holdPortrait, releasePortrait } from '../data/images';
+import { changeUsername, cleanUsername, currentAccount, USERNAME_RE } from '../data/auth';
 import { checkNameTag, pickProfileImage, removeProfileImage, saveCroppedCover, updateProfile, useProfile, type ImageSlot, type PickedImage } from '../data/profile';
 import { BORDERS, useStreak, wearBorder } from '../data/streak';
 import { hasCardFrame, ownedFrames, useFrame, wearFrame } from '../data/frames';
@@ -52,14 +53,30 @@ export function EditProfileScreen() {
   const [tag, setTag] = useState(profile.tag);
   const [saving, setSaving] = useState(false);
   const n = name.trim();
-  const dirty = n.length > 0 && tag.length > 0 && (n !== profile.name || tag !== profile.tag);
+  // friend code = username (11/12); also the sign-in name
+  const acc = currentAccount();
+  const [code, setCode] = useState(acc?.username ?? '');
+  const codeDirty = !!acc && code !== acc.username;
+  const nameDirty = n !== profile.name || tag !== profile.tag;
+  const dirty = n.length > 0 && tag.length > 0 && (nameDirty || codeDirty);
   const save = async () => {
     if (!dirty || saving) return;
+    if (codeDirty && !USERNAME_RE.test(code)) return Alert.alert(t('profile.codeInvalid'));
     setSaving(true);
-    const r = await checkNameTag(n, tag).catch(() => 'ok' as const);
+    const r = nameDirty ? await checkNameTag(n, tag).catch(() => 'ok' as const) : 'ok';
+    if (r === 'taken') {
+      setSaving(false);
+      return Alert.alert(t('profile.nameTagTaken'));
+    }
+    if (codeDirty) {
+      const c = await changeUsername(code);
+      if (c !== 'ok' && c !== 'same') {
+        setSaving(false);
+        return Alert.alert(t(c === 'taken' ? 'profile.codeTaken' : c === 'invalid' ? 'profile.codeInvalid' : 'profile.codeFailed'));
+      }
+    }
     setSaving(false);
-    if (r === 'taken') return Alert.alert(t('profile.nameTagTaken'));
-    updateProfile({ name: n, tag });
+    if (nameDirty) updateProfile({ name: n, tag });
   };
 
   // ---- pictures (the same flow as Library: pick, then the cover is cropped to the card's shape)
@@ -127,6 +144,17 @@ export function EditProfileScreen() {
             <TextInput value={tag} onChangeText={(v) => setTag(cleanTag(v))} maxLength={TAG_MAX} autoCapitalize="none" autoCorrect={false} returnKeyType="done" onSubmitEditing={save} style={{ flex: 1, color: text, fontSize: 17, fontWeight: '600' }} />
           </View>
         </View>
+
+        {acc && (
+          <>
+            <Label k="profile.code" right={`${code.length} / 20`} />
+            <View style={[styles.field, { borderColor: line, backgroundColor: tileBg }]}>
+              <Text style={{ color: textSecondary, fontSize: 17, fontWeight: '600' }}>zyx/</Text>
+              <TextInput value={code} onChangeText={(v) => setCode(cleanUsername(v))} maxLength={20} autoCapitalize="none" autoCorrect={false} returnKeyType="done" onSubmitEditing={save} style={{ flex: 1, color: text, fontSize: 17, fontWeight: '600' }} />
+            </View>
+            <Text style={{ color: textSecondary, fontSize: 12.5, marginTop: 6, marginHorizontal: 4 }}>{t('profile.codeHint')}</Text>
+          </>
+        )}
 
         <Label k="profile.cover" />
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.strip} contentContainerStyle={styles.stripIn}>

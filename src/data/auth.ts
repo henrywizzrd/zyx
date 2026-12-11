@@ -257,3 +257,21 @@ export async function chooseUsername(username: string): Promise<'ok' | 'taken' |
     return 'network';
   }
 }
+
+// Friend code = username (11/12): the owner picks a new one in Edit profile. It is also the sign-in name.
+export async function changeUsername(username: string): Promise<'ok' | 'same' | 'taken' | 'invalid' | AuthError> {
+  try {
+    const { data, error } = await sb().rpc('change_username', { p_username: username });
+    if (error) return isNetwork(error) ? 'network' : 'unknown';
+    const r = data as 'ok' | 'same' | 'taken' | 'invalid' | 'unauthorized';
+    if (r === 'unauthorized') return 'unknown';
+    if (r === 'ok') {
+      const cur = kvGet<Current>(CURRENT);
+      if (cur) kvSet(CURRENT, { ...cur, username });
+    }
+    return r;
+  } catch {
+    return 'network';
+  }
+}
+
