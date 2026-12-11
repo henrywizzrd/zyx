@@ -367,8 +367,8 @@ export function AppleDock({ active, onChange, onOpenPlayer, hidden }: { active: 
                   {track.artist}
                 </Text>
               </View>
-              <Tap kind="button" radius={19} haptic="light" onPress={togglePlay} hitSlop={8} accessibilityLabel={t(isPlaying ? 'player.pause' : 'home.play')} style={styles.miniBtn}>
-                <PlayPauseGlyph playing={isPlaying} size={22} color={theme.colors.text} />
+              <Tap kind="button" radius={19} haptic="light" onPress={togglePlay} hitSlop={8} accessibilityLabel={t(isPlaying ? 'player.pause' : 'home.play')} style={[styles.miniBtn, skinMode.id ? { backgroundColor: theme.colors.accent, borderRadius: skinMode.id === 'material' ? 13 : 19 } : null]}>
+                <PlayPauseGlyph playing={isPlaying} size={skinMode.id ? 18 : 22} color={skinMode.id ? theme.colors.onAccent : theme.colors.text} />
               </Tap>
               <Tap kind="button" radius={19} haptic="light" onPress={next} hitSlop={8} accessibilityLabel={t('player.next')} style={styles.miniBtn}>
                 <SkipGlyph dir="forward" size={26} color={theme.colors.text} />

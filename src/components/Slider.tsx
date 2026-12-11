@@ -3,7 +3,7 @@ import Svg, { Path } from 'react-native-svg';
 import { skinMode } from '../theme/skin';
 import { View } from 'react-native';
 import { GestureDetector, useCompetingGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
-import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
+import Animated, { cancelAnimation, Easing, useAnimatedStyle, useSharedValue, withRepeat, withSpring, withTiming } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
 import { hapticTick } from './haptics';
 
@@ -14,6 +14,7 @@ import { hapticTick } from './haptics';
 // Runs on the UI thread (feel pass 05/12): the bar follows the finger even while JS is busy, grows a little while held,
 // ticks once when it reaches either end. A swipe across the bar (down on a horizontal bar) is left to the parent, so
 // swiping the player down to close it no longer gets stuck on the seek bar.
+const WAVE = 32; // length of one wave of the Material slider, pt
 const GROW = 1.6; // thickness while held
 const SEND_STEP = 0.003; // onChange only after the value moved this much (no React work on every frame)
 const HOLD_MS = 700; // after a commit, ignore the old value prop for a moment (seek takes a beat to show up)
@@ -27,6 +28,7 @@ export function Slider({
   fill = '#FFFFFF',
   track = 'rgba(255,255,255,0.25)',
   vertical = false,
+  moving = false,
 }: {
   value: number;
   onChange?: (v: number) => void;
@@ -35,6 +37,7 @@ export function Slider({
   fill?: string;
   track?: string;
   vertical?: boolean;
+  moving?: boolean; // Material: the wave runs along the bar (the song is playing)
 }) {
   const len = useSharedValue(1);
   const v = useSharedValue(Math.max(0, Math.min(1, value)));
@@ -146,10 +149,22 @@ export function Slider({
   const [w, setW] = useState(0);
   const wave = useMemo(() => {
     if (!wavy || w < 2) return '';
-    let d = 'M0 16';
-    for (let x = 2; x <= w; x += 2) d += ` L${x} ${(16 + 3 * Math.sin(x / 5.2)).toFixed(1)}`;
+    // one wave longer than the bar, so it can slide by a whole wave and look the same at both ends of the loop
+    let d = `M${-WAVE} 16`;
+    for (let x = -WAVE + 2; x <= w; x += 2) d += ` L${x} ${(16 + 3 * Math.sin((x * 2 * Math.PI) / WAVE)).toFixed(1)}`;
     return d;
   }, [wavy, w]);
+  const phase = useSharedValue(0);
+  useEffect(() => {
+    if (!wavy || !moving) {
+      cancelAnimation(phase);
+      return;
+    }
+    phase.value = 0;
+    phase.value = withRepeat(withTiming(1, { duration: 1100, easing: Easing.linear }), -1);
+    return () => cancelAnimation(phase);
+  }, [wavy, moving, phase]);
+  const phaseStyle = useAnimatedStyle(() => ({ transform: [{ translateX: phase.value * WAVE }] }));
   const clipStyle = useAnimatedStyle(() => ({ transform: [{ translateX: (v.value - 1) * len.value }] }));
   const backStyle = useAnimatedStyle(() => ({ transform: [{ translateX: (1 - v.value) * len.value }] }));
   const restStyle = useAnimatedStyle(() => ({ transform: [{ translateX: v.value * len.value + 8 }] }));
@@ -172,7 +187,7 @@ export function Slider({
       ) : wavy ? (
         <View
           collapsable={false}
-          style={{ height: 32, justifyContent: 'center' }}
+          style={{ height: 32, justifyContent: 'center', overflow: 'hidden' }}
           onLayout={(e) => {
             const x = Math.max(1, e.nativeEvent.layout.width);
             len.value = x;
@@ -186,9 +201,11 @@ export function Slider({
           <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, overflow: 'hidden' }, clipStyle]}>
             <Animated.View style={[{ position: 'absolute', left: 0, top: 0, width: w, height: 32 }, backStyle]}>
               {!!wave && (
-                <Svg width={w} height={32}>
-                  <Path d={wave} stroke={fill} strokeWidth={4} strokeLinecap="round" fill="none" />
-                </Svg>
+                <Animated.View style={[{ position: 'absolute', left: -WAVE, top: 0, width: w + WAVE, height: 32 }, phaseStyle]}>
+                  <Svg width={w + WAVE} height={32} viewBox={`${-WAVE} 0 ${w + WAVE} 32`}>
+                    <Path d={wave} stroke={fill} strokeWidth={4} strokeLinecap="round" fill="none" />
+                  </Svg>
+                </Animated.View>
               )}
             </Animated.View>
           </Animated.View>

@@ -18,6 +18,7 @@ import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Platform, StyleSheet, View } from 'react-native';
 import { Text } from './T';
 import Svg, { Path } from 'react-native-svg';
+import { skinMode } from '../theme/skin';
 import { BlurView } from 'expo-blur';
 import RNMaskedView from '@react-native-masked-view/masked-view';
 import Animated, { Easing, useAnimatedProps, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withTiming, type SharedValue } from 'react-native-reanimated';
@@ -115,6 +116,15 @@ function BubbleSkin({ skin, w, h }: { skin: Skin; w: number; h: number }) {
     ? `rgba(8,8,20,${(canBlur ? 0.5 : 0.86) + 0.2 * g.level})`
     : `rgba(${theme.colors.glassRgb},${Math.min(0.9, 0.2 + 0.25 * g.level + (a11y.moreContrast ? 0.25 : 0)).toFixed(2)})`;
   const edge = neon ? col : dark ? `rgba(255,255,255,${liquid && theme.glass.rim !== false ? 0.34 : 0.18})` : liquid && theme.glass.rim !== false ? 'rgba(255,255,255,0.85)' : 'rgba(0,0,0,0.1)';
+  // Dot / Material: no blur. The bubble's shape filled with one colour — Material's accent container (it leads the
+  // page), Dot's raised surface — and a hair line for Dot
+  if (skinMode.id) {
+    return (
+      <Svg pointerEvents="none" width={w + 16} height={H + 16} style={{ position: 'absolute', left: -8, top: -8 }}>
+        <Path d={d} transform="translate(8 8)" fill={skinMode.look.tint} stroke={skinMode.id === 'dot' ? theme.colors.border : 'none'} strokeWidth={1} strokeLinejoin="round" />
+      </Svg>
+    );
+  }
   return (
     <>
       <MaskedView
@@ -276,8 +286,8 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
                   {t('alexSay.forYou')}
                 </Text>
               </View>
-              <Tap kind="button" radius={16} haptic="light" onPress={play} hitSlop={8} accessibilityLabel={t('home.play')} style={[styles.play, { backgroundColor: pop ? theme.colors.accent : dark || neon ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.08)' }]}>
-                {busy ? <ActivityIndicator size="small" color={ink} /> : <Text style={{ color: pop ? theme.colors.onAccent : ink, fontSize: 11, marginLeft: 2 }}>▶</Text>}
+              <Tap kind="button" radius={16} haptic="light" onPress={play} hitSlop={8} accessibilityLabel={t('home.play')} style={[styles.play, { backgroundColor: pop || skinMode.id ? theme.colors.accent : dark || neon ? 'rgba(255,255,255,0.16)' : 'rgba(0,0,0,0.08)' }, skinMode.id === 'material' ? { borderRadius: 11 } : null]}>
+                {busy ? <ActivityIndicator size="small" color={ink} /> : <Text style={{ color: pop || skinMode.id ? theme.colors.onAccent : ink, fontSize: 11, marginLeft: 2 }}>▶</Text>}
               </Tap>
             </Tap>
           )}

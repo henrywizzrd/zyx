@@ -1102,6 +1102,7 @@ const ProgressBar = React.memo(function ProgressBar({
 }: { duration: number; loading: boolean; failed: boolean; seekTo: (s: number) => void }) {
   const t = useT();
   const progress = useProgress();
+  const { isPlaying } = usePlayerPick('isPlaying');
   const [scrub, setScrub] = useState<number | null>(null); // 0..1 khi đang kéo
   const pct = duration > 0 ? Math.min(1, progress / duration) : 0;
   const elapsed = (scrub ?? pct) * duration;
@@ -1109,6 +1110,7 @@ const ProgressBar = React.memo(function ProgressBar({
     <View>
       <Slider
         value={pct}
+        moving={isPlaying && !loading}
         thickness={POP ? 10 : 6}
         fill={POP ? FG : 'rgba(255,255,255,0.9)'}
         track={POP ? (POP_DARK ? 'rgba(255,255,255,0.22)' : 'rgba(17,17,17,0.16)') : 'rgba(255,255,255,0.22)'}

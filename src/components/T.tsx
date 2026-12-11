@@ -23,7 +23,8 @@ function face(style: TextProps['style'], children?: unknown): TextStyle | null {
     const size = (f.fontSize ?? 14) * DOT_SCALE;
     return { fontFamily: w >= 600 ? 'ZyxDot-Bold' : 'ZyxDot-Regular', fontWeight: 'normal', fontSize: size, lineHeight: f.lineHeight != null ? Math.max(f.lineHeight, size * 1.12) : undefined, letterSpacing: 0.2 };
   }
-  return { fontFamily: w >= 700 ? 'ZyxMat-Bold' : w >= 500 ? 'ZyxMat-Medium' : 'ZyxMat-Regular', fontWeight: 'normal' };
+  // Material sets type light: what the screens ask for as bold (700–900) is Medium here, the rest Regular
+  return { fontFamily: w >= 600 ? 'ZyxMat-Medium' : 'ZyxMat-Regular', fontWeight: 'normal' };
 }
 
 export function Text(props: React.ComponentProps<typeof RNText>) {
