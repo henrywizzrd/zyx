@@ -22,6 +22,7 @@ function DockIcon({ active, children }: { active: boolean; children: React.React
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../theme/ThemeProvider';
 import { GlassFill, glassShadow, hasLiquidGlass } from './Glass';
+import { skinMode } from '../theme/skin';
 import { useT } from '../i18n';
 import { usePlayerPick, ViewRef } from '../player/PlayerProvider';
 import { TabId } from '../theme/types';
@@ -231,7 +232,8 @@ export function FloatingDock({ active, onChange, hidden = false }: { active: Tab
                 height: cellH,
                 borderRadius: Math.max(8, radius - DOCK_PADDING),
                 borderCurve: 'continuous',
-                backgroundColor: hiColor,
+                backgroundColor: skinMode.id ? skinMode.look.well : hiColor,
+                boxShadow: skinMode.id ? skinMode.look.wellShadow : undefined,
                 opacity: activeIndex < 0 ? 0 : 1,
                 transform: vertical ? [{ translateY: hiMove }] : [{ translateX: hiMove }],
               }}
@@ -250,7 +252,8 @@ export function FloatingDock({ active, onChange, hidden = false }: { active: Tab
                   />
                 );
               }
-              const color = isActive ? theme.colors.accentText : theme.colors.text;
+              // Material: the chosen tab lies on the accent-tinted well, so its glyph takes the on-accent colour
+              const color = isActive ? (skinMode.id === 'material' ? theme.colors.onAccent : theme.colors.accentText) : theme.colors.text;
               return (
                 <Pressable
                   key={id}

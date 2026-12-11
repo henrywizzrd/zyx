@@ -154,3 +154,11 @@ export function setSkinMode(id: SkinId | null, dark: boolean, look: SkinLook | n
   skinMode.dark = dark;
   if (look) skinMode.look = look;
 }
+
+// A choice chip in Material (the Material 3 filter chip): outlined while off, a tonal block with a tick while on.
+// null in the other styles. The caller draws the tick and uses the page's text colour while `on`.
+export const isMat = () => skinMode.id === 'material';
+export const matChip = (on: boolean) =>
+  skinMode.id === 'material'
+    ? ({ flexDirection: 'row', alignItems: 'center', gap: 4, borderRadius: 10, borderWidth: 1, borderColor: on ? 'transparent' : 'rgba(128,128,128,0.45)', backgroundColor: on ? skinMode.look.tonal : 'transparent' } as const)
+    : null;

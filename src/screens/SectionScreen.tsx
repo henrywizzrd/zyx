@@ -29,6 +29,7 @@ import { GlassFill } from '../components/Glass';
 import { CardDeck, DeckItem } from '../components/kit/CardDeck';
 import { coverEdge, onImagePill, onImageText } from '../components/kit/pill';
 import { popMode } from '../theme/pop';
+import { isMat, matChip } from '../theme/skin';
 import { useDisplayFont } from '../theme/fonts';
 import { cacheGet, getTopArtists, isSaved, setSaved, useDbVersion } from '../data/db';
 import { artistRefKey, ArtistRef, explore, findArtist, homeFeed, loadTrending, once, useRemote } from '../data/homeData';
@@ -293,9 +294,10 @@ function RangeChips() {
             radius={17}
             haptic="select"
             onPress={() => setHome({ trendingRange: k })}
-            style={[styles.range, { backgroundColor: on ? accent : surface }, pop && { borderWidth: 2, borderColor: popMode.ink }]}
+            style={[styles.range, { backgroundColor: on ? accent : surface }, pop && { borderWidth: 2, borderColor: popMode.ink }, matChip(on)]}
           >
-            <Text style={{ color: on ? onAccent : text, fontSize: 12.5, fontWeight: '700' }}>{t(`home.range.${k}`)}</Text>
+            {isMat() && on && <Ionicons name="checkmark" size={14} color={text} />}
+            <Text style={{ color: on ? (isMat() ? text : onAccent) : text, fontSize: 12.5, fontWeight: '700' }}>{t(`home.range.${k}`)}</Text>
           </Tap>
         );
       })}

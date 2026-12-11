@@ -4,6 +4,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import { ActivityIndicator, Animated as RNAnimated, Image, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Share, StyleSheet, View } from 'react-native';
 import { Text, TextInput } from './T';
 import { Ionicons } from '@expo/vector-icons';
+import { isMat, matChip } from '../theme/skin';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { GestureDetector, GestureHandlerRootView, usePanGesture } from 'react-native-gesture-handler';
 import Animated, { Easing, FadeIn, interpolate, useAnimatedStyle, useSharedValue, withSpring, withTiming } from 'react-native-reanimated';
@@ -544,9 +545,10 @@ function ChipsRow({ a, colors, onClose }: { a: SheetAction; colors: Colors; onCl
                 c.run();
                 if (a.closeOnPick) onClose();
               }}
-              style={{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16, backgroundColor: on ? colors.accent : popupFill(isLightBg(colors.bg)) }}
+              style={[{ paddingHorizontal: 12, paddingVertical: 8, borderRadius: 16, backgroundColor: on ? colors.accent : popupFill(isLightBg(colors.bg)) }, matChip(on)]}
             >
-              <Text style={{ color: on ? colors.onAccent : colors.text, fontWeight: '700', fontSize: 13 }}>{c.label}</Text>
+              {isMat() && on && <Ionicons name="checkmark" size={14} color={colors.text} />}
+              <Text style={{ color: on ? (isMat() ? colors.text : colors.onAccent) : colors.text, fontWeight: '700', fontSize: 13 }}>{c.label}</Text>
             </Tap>
           );
         })}

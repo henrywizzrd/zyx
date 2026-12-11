@@ -1,5 +1,5 @@
 import { CookieAvatar } from '../components/kit/Cookie';
-import { skinMode } from '../theme/skin';
+import { skinMode, isMat, matChip } from '../theme/skin';
 import { EASE_IN_OUT } from '../theme/motion';
 import { FrostFill } from '../components/kit/FrostFill';
 import { EASE_OUT } from '../theme/motion';
@@ -550,15 +550,17 @@ export function SearchScreen() {
                       setUserMode(false);
                       runSearch(query, k, true);
                     }}
-                    style={[styles.chip, { backgroundColor: on ? accent : theme.colors.surface }, popEdge(true)]}
+                    style={[styles.chip, { backgroundColor: on ? accent : theme.colors.surface }, popEdge(true), matChip(on)]}
                   >
-                    <Text style={{ color: on ? theme.colors.onAccent : text, fontWeight: '700', fontSize: 13 }}>{tr(`search.filter.${k}`)}</Text>
+                    {isMat() && on && <Ionicons name="checkmark" size={14} color={text} />}
+                    <Text style={{ color: on ? (isMat() ? text : theme.colors.onAccent) : text, fontWeight: '700', fontSize: 13 }}>{tr(`search.filter.${k}`)}</Text>
                   </Tap>
                 );
               })}
               {/* Người dùng: chỉ khi bấm vào mục này mới tìm các tài khoản khớp với từ khoá */}
-              <Tap kind="button" radius={20} haptic="select" onPress={() => !userMode && runUsers(query)} style={[styles.chip, { backgroundColor: userMode ? accent : theme.colors.surface }]}>
-                <Text style={{ color: userMode ? theme.colors.onAccent : text, fontWeight: '700', fontSize: 13 }}>{tr('search.filter.users')}</Text>
+              <Tap kind="button" radius={20} haptic="select" onPress={() => !userMode && runUsers(query)} style={[styles.chip, { backgroundColor: userMode ? accent : theme.colors.surface }, matChip(userMode)]}>
+                {isMat() && userMode && <Ionicons name="checkmark" size={14} color={text} />}
+                <Text style={{ color: userMode ? (isMat() ? text : theme.colors.onAccent) : text, fontWeight: '700', fontSize: 13 }}>{tr('search.filter.users')}</Text>
               </Tap>
             </ScrollView>
   );
