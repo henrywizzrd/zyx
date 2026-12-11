@@ -763,6 +763,8 @@ export function SearchScreen() {
     const topCard = !userMode && showResults && resultsReady && results && kind === 'all' && results.top
       ? renderTop(results.top, [...results.songs, ...results.videos].map(toTrack))
       : null;
+    // 11/12: when the top result is all there is, it goes to the wide column instead of leaving that column empty
+    const lone = !!topCard && !!results && !(results.songs.length || results.videos.length || results.albums.length || results.artists.length);
     return (
       <SplitPane
         ratio={0.36}
@@ -772,11 +774,11 @@ export function SearchScreen() {
         <Text style={[{ color: text, fontSize: 26, fontWeight: '700', marginTop: 0 }, df]}>{tr('search.title')}</Text>
             {searchBox}
             {showResults && <View style={{ marginTop: 14 }}>{chipRow}</View>}
-            {topCard && <View style={{ marginTop: 6 }}>{topCard}</View>}
+            {topCard && !lone && <View style={{ marginTop: 6 }}>{topCard}</View>}
           </>
         }
         right={
-          showHistory ? <View style={{ marginTop: -16 }}>{historyList}</View> : !searching ? <View style={{ marginTop: -28 }} onLayout={(e) => setRightW(e.nativeEvent.layout.width)}><SearchDiscover /></View> : !showResults ? <View style={{ marginTop: -12 }}>{suggestions}</View> : <View style={{ gap: 4 }}>{resultsBody}</View>
+          showHistory ? <View>{historyList}</View> : !searching ? <View style={{ marginTop: -28 }} onLayout={(e) => setRightW(e.nativeEvent.layout.width)}><SearchDiscover availW={rightW} /></View> : !showResults ? <View style={{ marginTop: -12 }}>{suggestions}</View> : lone ? <View>{topCard}</View> : <View style={{ gap: 4 }}>{resultsBody}</View>
         }
       />
     );

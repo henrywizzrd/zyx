@@ -3,7 +3,7 @@
 // and the artists the user plays most (tap to search them). Everything fits above the keyboard. Each style draws the
 // surfaces its own way through FrostFill (recessed tray, raised tiles).
 import React, { useEffect, useMemo, useState } from 'react';
-import { Image, StyleSheet, View } from 'react-native';
+import { Image, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { Text } from '../T';
 import { Tap } from '../Tap';
@@ -36,10 +36,13 @@ export function SearchFocus({ history, onPick, onRemove, onClear }: { history: s
     };
   }, [theme.home.trendingRegion]);
   const artists = useMemo(() => getTopArtists(30, 4), []);
-  const shown = history.slice(0, 5);
+  // sideways the keyboard leaves about 190 pt: three recent searches beside the trending tile, no artists tile
+  const win = useWindowDimensions();
+  const side = win.width > win.height;
+  const shown = history.slice(0, side ? 3 : 5);
 
   return (
-    <View style={{ flexDirection: 'row', gap: 10, marginTop: 16, alignItems: 'flex-start' }}>
+    <View style={{ flexDirection: 'row', gap: 10, marginTop: side ? 0 : 16, alignItems: 'flex-start' }}>
       {/* recent searches: a recessed tray */}
       <View style={[styles.box, { flex: 1.05 }, edge]}>
         <FrostFill radius={R} sunk />
@@ -55,7 +58,7 @@ export function SearchFocus({ history, onPick, onRemove, onClear }: { history: s
           <Text style={{ color: textSecondary, fontSize: 13.5, paddingVertical: 10 }}>{t('search.focus.empty')}</Text>
         ) : (
           shown.map((h) => (
-            <Tap key={h} kind="row" radius={10} onPress={() => onPick(h)} onLongPress={() => onRemove(h)} accessibilityLabel={h} style={styles.line}>
+            <Tap key={h} kind="row" radius={10} onPress={() => onPick(h)} onLongPress={() => onRemove(h)} accessibilityLabel={h} style={[styles.line, side && { height: 32 }]}>
               <Ionicons name="time-outline" size={16} color={textSecondary} />
               <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 15 }}>{h}</Text>
             </Tap>
@@ -78,7 +81,7 @@ export function SearchFocus({ history, onPick, onRemove, onClear }: { history: s
           </View>
         )}
         {/* the artists played most in the last 30 days */}
-        {artists.length > 0 && (
+        {artists.length > 0 && !side && (
           <View style={[styles.box, edge]}>
             <FrostFill radius={R} flat />
             <Text numberOfLines={1} style={[styles.title, { color: text }]}>{t('search.focus.artists')}</Text>

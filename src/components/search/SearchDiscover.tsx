@@ -54,11 +54,11 @@ async function loadTaste(because: (a: string) => string): Promise<Item[]> {
   return items;
 }
 
-export function SearchDiscover() {
+export function SearchDiscover({ availW }: { availW?: number } = {}) {
   const { theme } = useTheme();
   const t = useT();
   const reduced = useReducedMotion();
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   const { playTrack } = usePlayerPick('playTrack');
   const songMenu = useSongMenu();
   const { open } = useOpenContext();
@@ -95,8 +95,12 @@ export function SearchDiscover() {
   const go = (i: Item) => (i.track ? playTrack(i.track, playable.length ? playable : [i.track]) : i.recent ? open(i.recent) : undefined);
 
   // card size: what is left beside the rail, minus a peek of the next card
-  const cardW = Math.round(Math.min(300, (width - 16 * 2 - RAIL_W - 12) * 0.82));
-  const cardH = Math.round(cardW * 1.32);
+  // sideways (11/12): the column is narrower than the window and the screen is short — the card takes its width from
+  // the column and its height stops above the bottom edge
+  const side = width > height;
+  const room = availW && availW > 0 ? availW : width - 16 * 2;
+  const cardW = Math.round(Math.min(300, (room - RAIL_W - 12) * 0.82));
+  const cardH = Math.round(side ? Math.min(cardW * 1.32, height - 110) : cardW * 1.32);
   const step = cardW + 12;
   const x = useSharedValue(0);
   const onScroll = useAnimatedScrollHandler((e) => {
