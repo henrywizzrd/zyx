@@ -27,6 +27,7 @@ Then commit them in that project. Exclude `.claude/**` from `tsc` and ESLint so 
 | Animation review and clean-up | `improve-animations`, `review-animations`, `find-animation-opportunities`, `remove-animations`, `animation-performance`, `animation-vocabulary` | same |
 | Design taste and polish | `apple-design`, `emil-design-eng`, `learn-taste`, `break-ui`, `pick-ui-library`, `prototype`, `ask-sonner`, `writing-user-docs` | same |
 | Animation on the web (not for React Native apps) | `animate` | same |
+| Reanimated 4 / Skia animation rules and performance (feature flags, 120 fps, layout vs transform) | `swm-animations` | [software-mansion-labs/skills](https://github.com/software-mansion-labs/skills) (MIT), `references/animations` at commit of 2026-11-24 |
 | React Native work | `react-native-best-practices`, `react-navigation`, `upgrading-react-native`, `github-actions`, `create-react-native-library`, `assess-react-native-migration`, `react-native-brownfield-migration`, `react-native-tv-best-practices` | [callstackincubator/agent-skills](https://github.com/callstackincubator/agent-skills) (licence not re-checked; see the repo) |
 | Swift | `write-swift` | emilkowalski/skills |
 | Spec → plan → tasks → implement | `speckit-*` + `.specify/` (templates, scripts; `memory/constitution.md` holds ZYX's own rules — rewrite it for another project) | [github/spec-kit](https://github.com/github/spec-kit) (MIT), `specify` 1.4.3 |
