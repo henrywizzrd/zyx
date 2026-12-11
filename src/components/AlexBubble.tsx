@@ -279,8 +279,17 @@ export function AlexBubble({ y, top, left = 16, width, onHeight }: { y: SharedVa
                   <Count value={streak.current} style={{ color: theme.colors.onAccent, fontSize: 13, fontWeight: '800' }} />
                 </View>
               ) : (
-              <View accessible accessibilityLabel={`🔥 ${streak.current}`} style={[styles.streak, { borderColor: streak.listenedToday ? '#FF9500' : soft, backgroundColor: pop ? '#FFFFFF' : dark || neon ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
-                <Count value={streak.current} prefix="🔥 " style={{ color: ink, fontSize: 12.5, fontWeight: '800', opacity: streak.listenedToday ? 1 : 0.7 }} />
+              <View accessible accessibilityLabel={`🔥 ${streak.current}`} style={[styles.streak, skinMode.id === 'dot' && { height: 24, borderRadius: 12, flexDirection: 'row', gap: 3 }, { borderColor: streak.listenedToday ? '#FF9500' : soft, backgroundColor: pop ? '#FFFFFF' : dark || neon ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)' }]}>
+                {skinMode.id === 'dot' ? (
+                  // Dot: the flame is drawn apart from the number — inside one string the emoji is taller than the dot
+                  // typeface's line and pushed the number down out of the badge (11/12)
+                  <>
+                    <Text allowFontScaling={false} style={{ fontSize: 12, lineHeight: 16, opacity: streak.listenedToday ? 1 : 0.7 }}>🔥</Text>
+                    <Count value={streak.current} style={{ color: ink, fontSize: 12.5, lineHeight: 17, fontWeight: '800', opacity: streak.listenedToday ? 1 : 0.7 }} />
+                  </>
+                ) : (
+                  <Count value={streak.current} prefix="🔥 " style={{ color: ink, fontSize: 12.5, fontWeight: '800', opacity: streak.listenedToday ? 1 : 0.7 }} />
+                )}
               </View>
               )
             )}
