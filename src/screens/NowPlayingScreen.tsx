@@ -279,7 +279,15 @@ export function NowPlayingScreen({ onClose }: { onClose: () => void }) {
   if (theme.player.look === 'vinyl') return <VinylNowPlaying onClose={onClose} />;
   // Halo (12/12) is an upright layout; sideways the classic player takes over
   if (theme.player.look === 'halo' && win.height > win.width)
-    return <HaloNowPlaying onClose={onClose} lyricsIcon={(c) => <LyricsIcon on={false} color={c} />} queueIcon={(c) => <QueueIcon color={c} />} />;
+    return (
+      <HaloNowPlaying
+        onClose={onClose}
+        lyricsIcon={(c) => <LyricsIcon on={false} color={c} />}
+        queueIcon={(c) => <QueueIcon color={c} />}
+        shuffleIcon={(c) => <Ionicons name="shuffle" size={ICON} color={c} />}
+        repeatIcon={(mode, c) => <RepeatIcon mode={mode} color={c} />}
+      />
+    );
   return <ClassicNowPlaying onClose={onClose} />;
 }
 

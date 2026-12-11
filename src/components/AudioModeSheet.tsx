@@ -305,7 +305,9 @@ const styles = StyleSheet.create({
 function DarkGlass({ radius }: { radius: number }) {
   return (
     <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: radius, overflow: 'hidden' }]}>
-      <BlurView intensity={40} tint="dark" style={StyleSheet.absoluteFill} />
+      {/* flat="panel": in Dot and Material there is no blur, and the default dim layer left the tiles see-through, so the
+          player behind showed through the text (12/12) */}
+      <BlurView flat="panel" intensity={40} tint="dark" style={StyleSheet.absoluteFill} />
       <View style={[StyleSheet.absoluteFill, { borderRadius: radius, backgroundColor: 'rgba(255,255,255,0.08)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.28)' }]} />
     </View>
   );

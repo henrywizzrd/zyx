@@ -9,7 +9,7 @@
 //    buttons leave, and a minimise button appears bottom right. No previous / next in that state.
 // Everything moves with one value lp (0 = player, 1 = lyrics) on the UI thread.
 // Backgrounds the user picks (··· → Player background): the cover's colours, Dot, Material, Pop, black, white.
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { ActivityIndicator, Image, Pressable, StatusBar, StyleSheet, View } from 'react-native';
 import Animated, { Easing, interpolate, useAnimatedProps, useAnimatedStyle, useReducedMotion, useSharedValue, withTiming } from 'react-native-reanimated';
 import { scheduleOnRN } from 'react-native-worklets';
@@ -64,26 +64,29 @@ type Pal = {
   light: boolean; // the background is light (dark status bar text, dark lyric ink)
   pop: boolean; // ink outlines and hard shadows
   head: string | null; // a knob at the end of the ring (Dot: red, Pop: lime)
+  onBg: string; // a round button that is switched on
+  onInk: string; // its glyph
+  raise?: string; // Dot: buttons are raised off the page (the style's own shadow)
 };
 function usePal(kind: HaloBg, trackColor: string | undefined): Pal {
   const { theme } = useTheme();
   const tint = useCoverTint();
   return useMemo(() => {
-    const darkBase = (bg: string): Pal => ({ bg, fg: '#FFFFFF', soft: 'rgba(255,255,255,0.66)', track: 'rgba(255,255,255,0.22)', ring: '#FFFFFF', tonal: 'rgba(255,255,255,0.14)', on: theme.colors.accent, light: false, pop: false, head: null });
+    const darkBase = (bg: string): Pal => ({ bg, fg: '#FFFFFF', soft: 'rgba(255,255,255,0.66)', track: 'rgba(255,255,255,0.22)', ring: '#FFFFFF', tonal: 'rgba(255,255,255,0.14)', on: theme.colors.accent, light: false, pop: false, head: null, onBg: '#FFFFFF', onInk: '#111111' });
     if (kind === 'black') return darkBase('#000000');
-    if (kind === 'white') return { bg: '#FFFFFF', fg: '#111111', soft: 'rgba(17,17,17,0.6)', track: 'rgba(17,17,17,0.14)', ring: '#111111', tonal: 'rgba(17,17,17,0.07)', on: theme.colors.accentText, light: true, pop: false, head: null };
+    if (kind === 'white') return { bg: '#FFFFFF', fg: '#111111', soft: 'rgba(17,17,17,0.6)', track: 'rgba(17,17,17,0.14)', ring: '#111111', tonal: 'rgba(17,17,17,0.07)', on: theme.colors.accentText, light: true, pop: false, head: null, onBg: '#111111', onInk: '#FFFFFF' };
     if (kind === 'dot') {
       const d = skinPalette('dot', theme.dot.dark, '');
-      return { bg: d.colors.bg, fg: d.colors.text, soft: d.colors.textSecondary, track: d.look.dn, ring: d.colors.text, tonal: d.look.up, on: DOT_RED, light: !theme.dot.dark, pop: false, head: DOT_RED };
+      return { bg: d.colors.bg, fg: d.colors.text, soft: d.colors.textSecondary, track: d.look.dn, ring: d.colors.text, tonal: d.look.up, on: DOT_RED, light: !theme.dot.dark, pop: false, head: DOT_RED, onBg: d.look.up, onInk: DOT_RED, raise: d.look.upShadow };
     }
     if (kind === 'material') {
       const d = skinPalette('material', theme.material.dark, ACCENTS[theme.material.accent].dark.accent);
-      return { bg: d.colors.bg, fg: d.colors.text, soft: d.colors.textSecondary, track: d.look.dn, ring: d.colors.accent, tonal: d.look.tonal, on: d.colors.accent, light: !theme.material.dark, pop: false, head: null };
+      return { bg: d.colors.bg, fg: d.colors.text, soft: d.colors.textSecondary, track: d.look.dn, ring: d.colors.accent, tonal: d.look.tonal, on: d.colors.accent, light: !theme.material.dark, pop: false, head: null, onBg: d.colors.accent, onInk: d.colors.onAccent };
     }
     if (kind === 'pop') {
       const dark = tint ? tint.pop.dark : false;
       const ink = dark ? '#FFFFFF' : '#111111';
-      return { bg: tint?.pop.bg ?? '#A98BF5', fg: ink, soft: dark ? 'rgba(255,255,255,0.7)' : 'rgba(17,17,17,0.62)', track: '#FFFFFF', ring: '#111111', tonal: '#FFFFFF', on: POP_LIME, light: !dark, pop: true, head: POP_LIME };
+      return { bg: tint?.pop.bg ?? '#A98BF5', fg: ink, soft: dark ? 'rgba(255,255,255,0.7)' : 'rgba(17,17,17,0.62)', track: '#FFFFFF', ring: '#111111', tonal: '#FFFFFF', on: POP_LIME, light: !dark, pop: true, head: POP_LIME, onBg: POP_LIME, onInk: '#111111' };
     }
     return darkBase(trackColor || '#1A1626');
   }, [kind, trackColor, theme.colors.accent, theme.colors.accentText, theme.dot.dark, theme.material.dark, theme.material.accent, tint]);
@@ -146,6 +149,9 @@ function ringFraction(x: number, y: number, s: number) {
   return Math.max(0, Math.min(1, d / 8));
 }
 
+// The drawing is larger than the ring by this much on every side: the knob at the ring's end reaches past the ring, and
+// was cut off where it met the edge of the drawing (12/12)
+const RING_PAD = 16;
 const APath = Animated.createAnimatedComponent(Path);
 const ACircle = Animated.createAnimatedComponent(Circle);
 
@@ -174,7 +180,7 @@ const Ring = React.memo(function Ring({ size, pal, duration, scrub }: { size: nu
     return { cx: p.x, cy: p.y, r: scrub.value >= 0 ? (pal.pop ? 12 : 9) : pal.pop ? 10 : pal.head ? 6.5 : 0 };
   });
   return (
-    <Svg width={size} height={size} style={StyleSheet.absoluteFill} pointerEvents="none">
+    <Svg width={size + 2 * RING_PAD} height={size + 2 * RING_PAD} viewBox={`${-RING_PAD} ${-RING_PAD} ${size + 2 * RING_PAD} ${size + 2 * RING_PAD}`} style={{ position: 'absolute', left: -RING_PAD, top: -RING_PAD }} pointerEvents="none">
       {pal.pop && <Path d={d} fill="none" stroke="#111111" strokeWidth={w + 5} />}
       <Path d={d} fill="none" stroke={pal.track} strokeWidth={w} />
       <APath d={d} fill="none" stroke={pal.ring} strokeLinecap={pal.pop ? 'butt' : 'round'} strokeDasharray={`${len} ${len}`} animatedProps={lineProps} />
@@ -182,8 +188,24 @@ const Ring = React.memo(function Ring({ size, pal, duration, scrub }: { size: nu
     </Svg>
   );
 });
+// While the ring is held, the time shows where the finger is (whole seconds; -1 = not seeking)
+let scrubSec = -1;
+const scrubSubs = new Set<() => void>();
+function setScrubSec(s: number) {
+  if (s === scrubSec) return;
+  scrubSec = s;
+  scrubSubs.forEach((f) => f());
+}
+const useScrubSec = () =>
+  useSyncExternalStore(
+    (f) => (scrubSubs.add(f), () => void scrubSubs.delete(f)),
+    () => scrubSec
+  );
+
 const TimeText = React.memo(function TimeText({ duration, pal, style }: { duration: number; pal: Pal; style?: object }) {
-  const progress = useProgress();
+  const playing = useProgress();
+  const held = useScrubSec();
+  const progress = held >= 0 ? held : playing;
   return (
     <Text style={[{ color: pal.soft, fontSize: 12.5, fontWeight: '600', fontVariant: ['tabular-nums'] }, style]}>
       {fmt(Math.min(progress, duration || progress))} / {fmt(duration)}
@@ -222,7 +244,16 @@ function DotGrid({ color }: { color: string }) {
   );
 }
 
-export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: () => void; lyricsIcon: (color: string) => React.ReactNode; queueIcon: (color: string) => React.ReactNode }) {
+export function HaloNowPlaying({
+  onClose, lyricsIcon, queueIcon, shuffleIcon, repeatIcon,
+}: {
+  onClose: () => void;
+  // the classic player's own glyphs, handed in by NowPlayingScreen so both players draw the same icons
+  lyricsIcon: (color: string) => React.ReactNode;
+  queueIcon: (color: string) => React.ReactNode;
+  shuffleIcon: (color: string) => React.ReactNode;
+  repeatIcon: (mode: 'off' | 'all' | 'one', color: string) => React.ReactNode;
+}) {
   const { theme, setHaloBg } = useTheme();
   const t = useT();
   const win = useScreenSize();
@@ -282,7 +313,9 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
 
   // ---- seek: hold the ring, then drag
   const scrub = useSharedValue(-1);
+  const shownSec = useSharedValue(-1);
   const commitSeek = useCallback((v: number) => duration > 0 && seekTo(v * duration), [duration, seekTo]);
+  const endScrub = useCallback(() => void setTimeout(() => setScrubSec(-1), 350), []);
   const buzz = useCallback(() => void Haptics.selectionAsync().catch(() => {}), []);
   const pan = usePanGesture({
     enabled: !full && !idle,
@@ -290,11 +323,19 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
     onActivate: (e) => {
       'worklet';
       scrub.value = ringFraction(e.x, e.y, STAGE);
+      shownSec.value = Math.floor(scrub.value * duration);
+      scheduleOnRN(setScrubSec, shownSec.value);
       scheduleOnRN(buzz);
     },
     onUpdate: (e) => {
       'worklet';
-      if (scrub.value >= 0) scrub.value = ringFraction(e.x, e.y, STAGE);
+      if (scrub.value < 0) return;
+      scrub.value = ringFraction(e.x, e.y, STAGE);
+      const sec = Math.floor(scrub.value * duration);
+      if (sec !== shownSec.value) {
+        shownSec.value = sec;
+        scheduleOnRN(setScrubSec, sec);
+      }
     },
     onDeactivate: (e) => {
       'worklet';
@@ -304,6 +345,9 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
     onFinalize: () => {
       'worklet';
       scrub.value = -1;
+      shownSec.value = -1;
+      // a moment later, so the time does not flick back to the old spot before the seek lands
+      scheduleOnRN(endScrub);
     },
   });
   const tap = useTapGesture({
@@ -344,12 +388,15 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
   // ---- pieces
   const edge = pal.pop ? { borderWidth: 2.5, borderColor: '#111111', boxShadow: '3px 3px 0px #111111' } : null;
   const iconInk = pal.pop ? '#111111' : pal.fg;
+  // Dot: round buttons and tiles stand off the page with the style's own shadow
+  const raised = pal.raise ? { boxShadow: pal.raise } : null;
+  const tileBg = pal.pop ? { backgroundColor: '#FFFFFF' } : pal.raise ? { backgroundColor: pal.tonal } : null;
   const round = (child: React.ReactNode, onPress: () => void, label: string, on?: boolean) => (
-    <Tap kind="button" radius={20} haptic="select" onPress={onPress} hitSlop={6} accessibilityLabel={label} style={[styles.round, { backgroundColor: on && !pal.pop ? pal.on : on ? POP_LIME : pal.tonal }, edge]}>
+    <Tap kind="button" radius={20} haptic="select" onPress={onPress} hitSlop={6} accessibilityLabel={label} style={[styles.round, { backgroundColor: on ? pal.onBg : pal.tonal }, raised, edge]}>
       {child}
     </Tap>
   );
-  const onInk = (on: boolean) => (pal.pop ? '#111111' : on ? (kind === 'white' || kind === 'dot' || kind === 'material' ? '#FFFFFF' : '#111111') : pal.fg);
+  const onInk = (on: boolean) => (pal.pop ? '#111111' : on ? pal.onInk : pal.fg);
   const openBg = useCallback(() => {
     setTimeout(
       () =>
@@ -383,7 +430,7 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
       <CloseZone>
         <View style={{ position: 'absolute', left: 0, right: 0, top: 0, height: top + HEAD + 8 }} />
       </CloseZone>
-      <Tap kind="button" radius={20} onPress={onClose} hitSlop={10} accessibilityLabel={t('common.close')} style={[styles.close, { top: top + 2, backgroundColor: pal.pop ? '#FFFFFF' : 'transparent' }, edge]}>
+      <Tap kind="button" radius={20} onPress={onClose} hitSlop={10} accessibilityLabel={t('common.close')} style={[styles.close, { top: top + 2, backgroundColor: pal.pop ? '#FFFFFF' : pal.raise ? pal.tonal : 'transparent' }, raised, edge]}>
         <Ionicons name="chevron-down" size={24} color={iconInk} />
       </Tap>
       <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 64, right: 64, top, height: HEAD, justifyContent: 'center' }, titleA]}>
@@ -423,16 +470,8 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
       </Animated.View>
       <Animated.View pointerEvents={full ? 'none' : 'auto'} style={[{ position: 'absolute', left: 22, right: 22, top: rowTop, height: ROW, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }, out]}>
         <View style={{ flexDirection: 'row', gap: 8 }}>
-          {round(<Ionicons name="shuffle" size={20} color={onInk(shuffle)} />, toggleShuffle, t('halo.shuffle'), shuffle)}
-          {round(
-            <View>
-              <Ionicons name="repeat" size={20} color={onInk(repeat !== 'off')} />
-              {repeat === 'one' && <Text style={{ position: 'absolute', right: -5, top: -5, fontSize: 9, fontWeight: '800', color: onInk(true) }}>1</Text>}
-            </View>,
-            cycleRepeat,
-            t('halo.repeat'),
-            repeat !== 'off'
-          )}
+          {round(shuffleIcon(onInk(shuffle)), toggleShuffle, t('halo.shuffle'), shuffle)}
+          {round(repeatIcon(repeat, onInk(repeat !== 'off')), cycleRepeat, t('halo.repeat'), repeat !== 'off')}
         </View>
         <Text numberOfLines={1} style={{ position: 'absolute', left: 104, right: 104, textAlign: 'center', color: pal.fg, fontSize: 16, fontWeight: '600', opacity: 0.9 }}>{artist}</Text>
         <View style={{ flexDirection: 'row', gap: 8 }}>
@@ -454,13 +493,13 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
         <Volume pal={pal} />
       </Animated.View>
       <Animated.View pointerEvents={full ? 'none' : 'auto'} style={[{ position: 'absolute', left: 44, right: 44, bottom: btnBottom, height: BTN, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }, down]}>
-        <Tap kind="button" radius={16} haptic="select" onPress={() => setLyrics(true)} hitSlop={8} accessibilityLabel={t('halo.lyrics')} style={[styles.tile, pal.pop && { backgroundColor: '#FFFFFF' }, edge]}>
+        <Tap kind="button" radius={16} haptic="select" onPress={() => setLyrics(true)} hitSlop={8} accessibilityLabel={t('halo.lyrics')} style={[styles.tile, tileBg, raised, edge]}>
           {lyricsIcon(iconInk)}
         </Tap>
-        <Tap kind="button" radius={16} onPress={pickFx} hitSlop={8} accessibilityLabel={t('halo.sound')} style={[styles.tile, pal.pop && { backgroundColor: fxOn ? POP_LIME : '#FFFFFF' }, edge]}>
+        <Tap kind="button" radius={16} onPress={pickFx} hitSlop={8} accessibilityLabel={t('halo.sound')} style={[styles.tile, tileBg, pal.pop && fxOn && { backgroundColor: POP_LIME }, raised, edge]}>
           <Ionicons name={fxOn ? 'headset' : 'headset-outline'} size={23} color={pal.pop ? '#111111' : fxOn ? pal.on : pal.fg} />
         </Tap>
-        <Tap kind="button" radius={16} onPress={() => setQueueOpen(true)} hitSlop={8} accessibilityLabel={t('halo.queue')} style={[styles.tile, pal.pop && { backgroundColor: '#FFFFFF' }, edge]}>
+        <Tap kind="button" radius={16} onPress={() => setQueueOpen(true)} hitSlop={8} accessibilityLabel={t('halo.queue')} style={[styles.tile, tileBg, raised, edge]}>
           {queueIcon(iconInk)}
         </Tap>
       </Animated.View>
@@ -470,7 +509,7 @@ export function HaloNowPlaying({ onClose, lyricsIcon, queueIcon }: { onClose: ()
         <TimeText duration={duration} pal={pal} style={{ fontSize: 13.5 }} />
       </Animated.View>
       <Animated.View pointerEvents={full ? 'auto' : 'none'} style={[{ position: 'absolute', right: 22, bottom: btnBottom }, up]}>
-        <Tap kind="button" radius={16} haptic="select" onPress={() => setLyrics(false)} hitSlop={10} accessibilityLabel={t('halo.minimise')} style={[styles.tile, pal.pop && { backgroundColor: '#FFFFFF' }, edge]}>
+        <Tap kind="button" radius={16} haptic="select" onPress={() => setLyrics(false)} hitSlop={10} accessibilityLabel={t('halo.minimise')} style={[styles.tile, tileBg, raised, edge]}>
           <Svg width={26} height={26} viewBox="0 0 24 24">
             <Path d="M10 4v6H4M14 20v-6h6" fill="none" stroke={iconInk} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
           </Svg>
