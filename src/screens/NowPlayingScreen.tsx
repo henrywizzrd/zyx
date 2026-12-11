@@ -696,21 +696,24 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
   const ps = playerSkin(theme);
   const matPlay = MAT ? { width: PLAY * 1.5, height: PLAY, borderRadius: 24, backgroundColor: ps.key } : null;
   const matInk = ps.onKey;
-  const matSkip = MAT ? { width: 56, height: 56, borderRadius: 28, backgroundColor: ps.tonal } : null;
+  // 11/12 (Tyson): all five are blocks. Skip buttons are rounded squares (they were circles), shuffle and repeat are
+  // smaller squares that fill with the accent while they are on
+  const matSkip = MAT ? { borderRadius: 20, backgroundColor: ps.tonal } : null;
+  const matSide = (on: boolean, k: number) => (MAT ? { width: 46 * k, height: 46 * k, borderRadius: 15 * k, backgroundColor: on ? ps.key : ps.tonal } : null);
   const controlRow = (k: number) => (
     <>
-      <CtlBtn onPress={toggleShuffle} style={[styles.sideBtn, POP && popToggle(shuffle)]} pop={POP ? POP_INK_SHADOW : undefined}>
-        <Ionicons name="shuffle" size={Math.round((POP ? 22 : 26) * k)} color={POP ? '#111111' : shuffle ? ON : FG} />
+      <CtlBtn onPress={toggleShuffle} style={[styles.sideBtn, POP && popToggle(shuffle), matSide(shuffle, k)]} pop={POP ? POP_INK_SHADOW : undefined}>
+        <Ionicons name="shuffle" size={Math.round((POP ? 22 : MAT ? 22 : 26) * k)} color={POP ? '#111111' : MAT ? (shuffle ? ps.onKey : '#FFFFFF') : shuffle ? ON : FG} />
       </CtlBtn>
       <CtlBtn
         onPress={() => {
           swapDir = -1;
           prev();
         }}
-        style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k), matSkip && { ...matSkip, width: 56 * k, height: 56 * k }]}
+        style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k), matSkip && { ...matSkip, width: 60 * k, height: 60 * k }]}
         pop={POP ? { off: 4, color: '#111111' } : undefined}
       >
-        <SkipGlyph dir="back" size={Math.round((POP ? 24 : 31) * k)} color={POP ? '#111111' : '#FFFFFF'} />
+        <SkipGlyph dir="back" size={Math.round((POP ? 24 : MAT ? 26 : 31) * k)} color={POP ? '#111111' : '#FFFFFF'} />
       </CtlBtn>
       <CtlBtn
         onPress={togglePlay}
@@ -723,11 +726,11 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
           <PlayPauseGlyph playing={isPlaying} size={Math.round((POP ? 32 : MAT ? 30 : 38) * k)} color={POP ? popPlayInk() : MAT ? matInk : '#FFFFFF'} />
         )}
       </CtlBtn>
-      <CtlBtn onPress={next} style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k), matSkip && { ...matSkip, width: 56 * k, height: 56 * k }]} pop={POP ? { off: 4, color: '#111111' } : undefined}>
-        <SkipGlyph dir="forward" size={Math.round((POP ? 24 : 31) * k)} color={POP ? '#111111' : '#FFFFFF'} />
+      <CtlBtn onPress={next} style={[styles.skipSlot, { width: 52 * k }, POP && popSkip(k), matSkip && { ...matSkip, width: 60 * k, height: 60 * k }]} pop={POP ? { off: 4, color: '#111111' } : undefined}>
+        <SkipGlyph dir="forward" size={Math.round((POP ? 24 : MAT ? 26 : 31) * k)} color={POP ? '#111111' : '#FFFFFF'} />
       </CtlBtn>
-      <CtlBtn onPress={cycleRepeat} style={[styles.sideBtn, POP && popToggle(repeat !== 'off')]} pop={POP ? POP_INK_SHADOW : undefined}>
-        <RepeatIcon mode={repeat} color={POP ? '#111111' : repeat !== 'off' ? ON : FG} />
+      <CtlBtn onPress={cycleRepeat} style={[styles.sideBtn, POP && popToggle(repeat !== 'off'), matSide(repeat !== 'off', k)]} pop={POP ? POP_INK_SHADOW : undefined}>
+        <RepeatIcon mode={repeat} color={POP ? '#111111' : MAT ? (repeat !== 'off' ? ps.onKey : '#FFFFFF') : repeat !== 'off' ? ON : FG} />
       </CtlBtn>
     </>
   );
