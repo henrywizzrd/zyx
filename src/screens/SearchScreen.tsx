@@ -11,6 +11,7 @@ import { useRenderProbe } from '../components/JankMonitor';
 import { Tap } from '../components/Tap';
 import { Stagger } from '../components/Stagger';
 import { SearchDiscover } from '../components/search/SearchDiscover';
+import { SearchFocus } from '../components/search/SearchFocus';
 import { SearchRail } from '../components/search/SearchRail';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, Image, Keyboard, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -597,30 +598,9 @@ export function SearchScreen() {
     </View>
   );
 
-  // Lịch sử tìm kiếm (bấm vào ô tìm kiếm còn trống)
-  const historyList = (
-    <View style={{ marginTop: 22 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 6 }}>
-        <Text style={{ flex: 1, color: text, fontSize: 18, fontWeight: '700' }}>{tr('search.recent')}</Text>
-        <Tap kind="button" radius={12} onPress={() => kvSet(HISTORY, [])} hitSlop={8}>
-          <Text style={{ color: accentText, fontWeight: '700', fontSize: 14 }}>{tr('search.clearHistory')}</Text>
-        </Tap>
-      </View>
-      {history.map((h, i) => (
-        // từng dòng lịch sử trượt xuống từ ô tìm kiếm, nối đuôi nhau (dòng sau trễ hơn dòng trước một chút)
-        <RAnimated.View key={h} entering={searchAnim.current ? FadeInDown.duration(240).delay(70 + Math.min(i, 8) * 28).easing(EASE_OUT) : undefined}>
-        <Tap kind="row" radius={12} onPress={() => runSearch(h)} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12 }}>
-          <Ionicons name="time-outline" size={20} color={textSecondary} />
-          <Text numberOfLines={1} style={{ flex: 1, color: text, fontSize: 16 }}>{h}</Text>
-          <Tap kind="button" radius={12} onPress={() => removeHistory(h)} hitSlop={10}>
-            <Ionicons name="close" size={18} color={textSecondary} />
-          </Tap>
-        </Tap>
-        </RAnimated.View>
-      ))}
-    </View>
-  );
-  const showHistory = focused && !searching && history.length > 0;
+  // Field focused and still empty (11/12): recent searches in a recessed tray, trending and the user's artists beside it
+  const historyList = <SearchFocus history={history} onPick={(q) => runSearch(q)} onRemove={removeHistory} onClear={() => kvSet(HISTORY, [])} />;
+  const showHistory = focused && !searching;
   // Chạm ô tìm kiếm (hoặc nút Tìm kiếm trên dock): mục "Duyệt tất cả" trượt xuống biến mất, lịch sử trượt xuống từ ô tìm kiếm.
   // Chạm chỗ trống: lịch sử trượt ngược lên chui vào ô tìm kiếm, "Duyệt tất cả" trượt lên lại.
   // Chỉ bật hiệu ứng sau lần chạm ô tìm kiếm đầu tiên (không chạy lúc trang vừa dựng)
@@ -791,7 +771,7 @@ export function SearchScreen() {
           </>
         }
         right={
-          showHistory ? <View style={{ marginTop: -22 }}>{historyList}</View> : !searching ? <View style={{ marginTop: -28 }} onLayout={(e) => setRightW(e.nativeEvent.layout.width)}><SearchDiscover /></View> : !showResults ? <View style={{ marginTop: -12 }}>{suggestions}</View> : <View style={{ gap: 4 }}>{resultsBody}</View>
+          showHistory ? <View style={{ marginTop: -16 }}>{historyList}</View> : !searching ? <View style={{ marginTop: -28 }} onLayout={(e) => setRightW(e.nativeEvent.layout.width)}><SearchDiscover /></View> : !showResults ? <View style={{ marginTop: -12 }}>{suggestions}</View> : <View style={{ gap: 4 }}>{resultsBody}</View>
         }
       />
     );
