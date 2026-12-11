@@ -8,7 +8,7 @@ import { AppleDock } from './src/components/AppleDock';
 import { AppleDockLand } from './src/components/AppleDockLand';
 import { ZyxDock } from './src/components/ZyxDock';
 import { OfflineBanner } from './src/components/OfflineBanner';
-import { ActivityIndicator, Animated, AppState, BackHandler, Linking, Platform, StatusBar, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, Animated, AppState, BackHandler, Image, Linking, Platform, StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import { Text } from './src/components/T';
 import { pageForLink } from './src/data/shareLink';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
@@ -56,7 +56,7 @@ import { getActiveRoom } from './src/data/rooms';
 import { CollectionScreen } from './src/screens/CollectionScreen';
 import { ArtistScreen } from './src/screens/ArtistScreen';
 import { FadeLayer, SwipeBack } from './src/nav/SwipeBack';
-import RAnimated, { cancelAnimation, Easing as REasing, makeMutable, SharedValue, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
+import RAnimated, { cancelAnimation, Easing as REasing, FadeOut, makeMutable, SharedValue, useAnimatedStyle, useSharedValue, withTiming } from 'react-native-reanimated';
 import { GlassInside } from './src/components/Glass';
 // one refraction canvas per tab / page (native only: the web build has no Skia lens)
 const GlassLayer: React.ComponentType<{ children: React.ReactNode; fade?: SharedValue<number>; shift?: SharedValue<number>; awake?: boolean }> =
@@ -699,8 +699,8 @@ function SharedSyncer() {
 // nên màn chờ ngắn hơn hẳn; bấm bài sớm quá thì phiên phát tự được tạo lúc đó như bình thường.
 // Thời gian từng phần được ghi vào Nhật ký ("khởi động: ...") để biết phần nào chậm.
 const BOOT_MAX_MS = 2500;
+const OPEN_MIN_MS = 1000; // the opening screen is seen for at least this long
 function Boot({ children }: { children: React.ReactNode }) {
-  const { theme } = useTheme();
   const [ready, setReady] = useState(!musicSupported);
   useEffect(() => {
     if (ready) return;
@@ -753,15 +753,25 @@ function Boot({ children }: { children: React.ReactNode }) {
       clearTimeout(cap);
     };
   }, [ready]);
-  if (!ready) {
-    return (
-      <View style={{ flex: 1, backgroundColor: theme.background.color, alignItems: 'center', justifyContent: 'center' }}>
-        <Text style={{ color: theme.colors.text, fontSize: 44, fontWeight: '900', letterSpacing: 6 }}>ZYX</Text>
-        <ActivityIndicator color={theme.colors.textSecondary} style={{ marginTop: 18 }} />
-      </View>
-    );
-  }
-  return <>{children}</>;
+  // 12/12 (Tyson): the opening screen. The default ZX AL icon, 200 pt, on the icon's own background fills the screen
+  // (cream by day, near-black when the phone is in dark mode, the same pair iOS uses for the icon). It stays at least
+  // OPEN_MIN_MS and until the app is ready to show Home (never past BOOT_MAX_MS), then fades softly into the app.
+  const [minOk, setMinOk] = useState(false);
+  useEffect(() => {
+    const id = setTimeout(() => setMinOk(true), OPEN_MIN_MS);
+    return () => clearTimeout(id);
+  }, []);
+  const night = useColorScheme() === 'dark';
+  return (
+    <>
+      {ready && children}
+      {(!ready || !minOk) && (
+        <RAnimated.View exiting={FadeOut.duration(360)} style={[StyleSheet.absoluteFill, { zIndex: 2000, elevation: 2000, backgroundColor: night ? '#0B0B0F' : '#F2E7C9', alignItems: 'center', justifyContent: 'center' }]} accessibilityLabel="ZYX">
+          <Image source={night ? require('./assets/app-icons/zxal-teal-dark.png') : require('./assets/icon.png')} fadeDuration={0} style={{ width: 200, height: 200 }} />
+        </RAnimated.View>
+      )}
+    </>
+  );
 }
 
 // Nhật ký dò lỗi: bật sớm nhất có thể để bắt cả lỗi lúc khởi động
