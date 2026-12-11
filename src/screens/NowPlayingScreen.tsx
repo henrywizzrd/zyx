@@ -1,4 +1,5 @@
-import { skinMode } from '../theme/skin';
+import { skinMode, skinPalette } from '../theme/skin';
+import { ACCENTS } from '../theme/accents';
 import { useRenderProbe } from '../components/JankMonitor';
 import React, { useCallback, useMemo, useEffect, useRef, useState } from 'react';
 import { squareRadius } from '../components/Glass';
@@ -271,6 +272,16 @@ export function NowPlayingScreen({ onClose }: { onClose: () => void }) {
   SOFT = POP && !POP_DARK ? 'rgba(17,17,17,0.62)' : 'rgba(255,255,255,0.65)';
   if (theme.player.look === 'vinyl') return <VinylNowPlaying onClose={onClose} />;
   return <ClassicNowPlaying onClose={onClose} />;
+}
+
+// The player's colours in the flat styles. The player is always dark there, so Material uses the DARK palette of the
+// user's colour whatever the app's own light / dark is
+function playerSkin(theme: { style: string; material: { accent: keyof typeof ACCENTS } }) {
+  if (theme.style === 'material') {
+    const d = skinPalette('material', true, ACCENTS[theme.material.accent].dark.accent);
+    return { bg: d.colors.bg, key: d.colors.accent, onKey: d.colors.onAccent, tonal: d.look.tonal, track: d.look.dn };
+  }
+  return { bg: '#0A0A0A', key: '#F2F2EE', onKey: '#0A0A0A', tonal: 'rgba(255,255,255,0.14)', track: 'rgba(255,255,255,0.22)' };
 }
 
 // Nút chọn chế độ âm thanh (dùng chung cho cả hai player): mở bảng âm thanh (SoundSheet)
@@ -643,6 +654,10 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
   const Background = POP ? (
     // Pop: one flat colour — a pastel of the cover (dark grey for colourless covers). No blur, nothing moving
     <View style={[StyleSheet.absoluteFill, { backgroundColor: popTint?.pop.bg ?? theme.colors.bg }]} />
+  ) : skinMode.id ? (
+    // Dot / Material: one flat dark colour (the player keeps its white type): Dot's black, Material's dark surface
+    // grown from the user's colour. No blurred cover turning behind
+    <View style={[StyleSheet.absoluteFill, { backgroundColor: playerSkin(theme).bg }]} />
   ) : (
     <View style={[StyleSheet.absoluteFill, { overflow: 'hidden', backgroundColor: track.color || '#222' }]}>
       {smallThumb && (
@@ -678,9 +693,10 @@ function ClassicNowPlaying({ onClose }: { onClose: () => void }) {
   // Material: the transport is three solid shapes — a wide rounded block for play in the accent colour and two tonal
   // circles for skip (the Material 3 media controls)
   const MAT = skinMode.id === 'material' && !POP;
-  const matPlay = MAT ? { width: PLAY * 1.5, height: PLAY, borderRadius: 24, backgroundColor: skinMode.dark ? theme.colors.accent : skinMode.look.tint } : null;
-  const matInk = skinMode.dark ? theme.colors.onAccent : theme.colors.text;
-  const matSkip = MAT ? { width: 56, height: 56, borderRadius: 28, backgroundColor: 'rgba(255,255,255,0.14)' } : null;
+  const ps = playerSkin(theme);
+  const matPlay = MAT ? { width: PLAY * 1.5, height: PLAY, borderRadius: 24, backgroundColor: ps.key } : null;
+  const matInk = ps.onKey;
+  const matSkip = MAT ? { width: 56, height: 56, borderRadius: 28, backgroundColor: ps.tonal } : null;
   const controlRow = (k: number) => (
     <>
       <CtlBtn onPress={toggleShuffle} style={[styles.sideBtn, POP && popToggle(shuffle)]} pop={POP ? POP_INK_SHADOW : undefined}>
@@ -1109,6 +1125,7 @@ const ProgressBar = React.memo(function ProgressBar({
 }: { duration: number; loading: boolean; failed: boolean; seekTo: (s: number) => void }) {
   const t = useT();
   const progress = useProgress();
+  const { theme } = useTheme();
   const { isPlaying } = usePlayerPick('isPlaying');
   const [scrub, setScrub] = useState<number | null>(null); // 0..1 khi đang kéo
   const pct = duration > 0 ? Math.min(1, progress / duration) : 0;
@@ -1119,8 +1136,8 @@ const ProgressBar = React.memo(function ProgressBar({
         value={pct}
         moving={isPlaying && !loading}
         thickness={POP ? 10 : 6}
-        fill={POP ? FG : 'rgba(255,255,255,0.9)'}
-        track={POP ? (POP_DARK ? 'rgba(255,255,255,0.22)' : 'rgba(17,17,17,0.16)') : 'rgba(255,255,255,0.22)'}
+        fill={POP ? FG : skinMode.id === 'material' ? playerSkin(theme).key : 'rgba(255,255,255,0.9)'}
+        track={POP ? (POP_DARK ? 'rgba(255,255,255,0.22)' : 'rgba(17,17,17,0.16)') : skinMode.id === 'material' ? playerSkin(theme).track : 'rgba(255,255,255,0.22)'}
         onChange={setScrub}
         onCommit={(v) => {
           seekTo(v * duration);

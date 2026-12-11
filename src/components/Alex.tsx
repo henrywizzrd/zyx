@@ -12,6 +12,8 @@ import { Image } from 'expo-image';
 import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useDerivedValue, useFrameCallback, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { Canvas, Fill, ImageShader, Shader, Skia, useImage } from '@shopify/react-native-skia';
 import { scheduleOnRN } from 'react-native-worklets';
+import { skinMode } from '../theme/skin';
+import { Alex2D, AlexPixel } from './AlexFlat';
 import { alexScroll, useAlexReaction, type AlexReaction } from '../data/alexEyes';
 import { TabFadeCtx } from './tabFade';
 import { alexGlow, alexLayers, effectiveLook, useAlexLook, type AlexLook, type AlexMood } from '../data/alex';
@@ -61,6 +63,9 @@ const HOLD: Record<AlexReaction, number> = { heart: 1500, repost: 1500, note: 15
 export function Alex(props: Parameters<typeof AlexLive>[0]) {
   const perf = usePerfFlags();
   if (!perf.alex) return <View style={[{ width: props.size, height: props.size, borderRadius: props.size / 2, backgroundColor: '#C8352E' }, props.style]} />;
+  // Dot: the dot-grid Alex. Material: the flat one. Neither uses Skia, and neither floats or follows the page
+  if (skinMode.id === 'dot') return <AlexPixel size={props.size} mood={props.mood} dark={skinMode.dark} style={props.style} />;
+  if (skinMode.id === 'material') return <Alex2D size={props.size} mood={props.mood} style={props.style} />;
   return <AlexLive {...props} />;
 }
 

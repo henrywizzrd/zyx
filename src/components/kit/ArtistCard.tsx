@@ -1,6 +1,7 @@
 // Top artists card (Tyson 07/12, from the "Olivia Beits" reference): the artist's photo fills a tall card, the lower
 // part fades to dark, the name sits big in the middle with a small line under it, then a wide Follow button and a
 // round play button. Tapping the card opens the artist page.
+import { skinMode } from '../../theme/skin';
 import React from 'react';
 import { PixelRatio, StyleSheet, View } from 'react-native';
 import { Text } from '../T';
@@ -61,7 +62,7 @@ export function ArtistCard({ name, sub, thumb, following, followLabel, following
             </Tap>
             <Tap kind="button" radius={BTN / 2} onPress={onPlay} accessibilityLabel={`${name} mix`} style={[styles.round, roundStyle]}>
               {/* 11/12 (Tyson): a light frosted disc, a little see-through (only this button gets a blur on the card) */}
-              {!pop && <BlurView intensity={14} tint="dark" style={[StyleSheet.absoluteFill, { borderRadius: BTN / 2, overflow: 'hidden' }]} />}
+              {!pop && !skinMode.id && <BlurView intensity={14} tint="dark" style={[StyleSheet.absoluteFill, { borderRadius: BTN / 2, overflow: 'hidden' }]} />}
               <Ionicons name="play" size={18} color={pop ? ink : '#FFFFFF'} style={{ marginLeft: 2 }} />
             </Tap>
           </View>
