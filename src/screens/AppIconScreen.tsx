@@ -28,6 +28,9 @@ export function AppIconScreen() {
   const pickShape = (shape: WordShape) => pick(wordIconId(shape, word?.color ?? 'Indigo'));
   const pickColor = (color: WordColor) => pick(wordIconId(word?.shape ?? 'Zxal', color));
   const shapeInfo = word ? WORD_SHAPES.find((x) => x.key === word.shape) : undefined;
+  // The app's own icon has no id (null): it is ZX / AL in Teal. Reading the previews with the null id crashed this
+  // screen on every phone still on the default icon (12/12)
+  const looks = WORD_PREVIEWS[current ?? 'ZxalTeal'] ?? WORD_PREVIEWS.ZxalTeal;
   const iconTile = (icon: AppIcon) => {
     const on = icon.id === current;
     return (
@@ -78,11 +81,11 @@ export function AppIconScreen() {
         {word && shapeInfo && Platform.OS === 'ios' && (
           <View style={styles.looks}>
             <View style={styles.look}>
-              <Image source={WORD_PREVIEWS[current as string].light} style={styles.lookIcon} />
+              <Image source={looks.light} style={styles.lookIcon} />
               <Text style={[styles.lookLabel, { color: theme.colors.textSecondary }]}>{t('appIcon.light')}</Text>
             </View>
             <View style={styles.look}>
-              <Image source={WORD_PREVIEWS[current as string].dark} style={[styles.lookIcon, styles.lookEdge]} />
+              <Image source={looks.dark} style={[styles.lookIcon, styles.lookEdge]} />
               <Text style={[styles.lookLabel, { color: theme.colors.textSecondary }]}>{t('appIcon.dark')}</Text>
             </View>
             <View style={styles.look}>
