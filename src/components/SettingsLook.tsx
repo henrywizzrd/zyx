@@ -166,7 +166,7 @@ export function LookTiles({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =
     {
       key: 'player',
       title: t('settings.tile.player'),
-      value: theme.player.look === 'vinyl' ? t('settings.playerVinyl') : t('settings.playerClassic'),
+      value: theme.player.look === 'vinyl' ? t('settings.playerVinyl') : theme.player.look === 'halo' ? t('settings.playerHalo') : t('settings.playerClassic'),
       preview: <PlayerPreview />,
       onPress: onPlayer,
       haptic: 'select',

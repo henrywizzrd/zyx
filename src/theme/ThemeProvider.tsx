@@ -207,7 +207,8 @@ function sanitize(t: Theme): Theme {
     },
     player: {
       lyricLook: (['glow', 'karaoke', 'bounce'] as const).includes(t.player.lyricLook) ? t.player.lyricLook : 'glow',
-      look: t.player.look === 'vinyl' ? 'vinyl' : 'classic',
+      look: t.player.look === 'vinyl' || t.player.look === 'halo' ? t.player.look : 'classic',
+      haloBg: (['album', 'dot', 'material', 'pop', 'black', 'white'] as const).includes(t.player.haloBg as never) ? t.player.haloBg : 'album',
     },
     library: {
       ...t.library,
@@ -235,6 +236,7 @@ interface ThemeContextValue {
   setDockMode: (m: Theme['dock']['mode']) => void;
   setLyricLook: (l: Theme['player']['lyricLook']) => void;
   setPlayerLook: (l: NonNullable<Theme['player']['look']>) => void;
+  setHaloBg: (b: NonNullable<Theme['player']['haloBg']>) => void;
   setMiniPlayerAnchor: (a: MiniAnchor) => void;
   setMiniPlayerCollapsed: (c: boolean) => void;
   setMerged: (merged: boolean) => void;
@@ -409,6 +411,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
       setDockMode: (mode) => setThemeState((t) => ({ ...t, dock: { ...t.dock, mode }, miniPlayer: mode !== 'bar' ? { ...t.miniPlayer, merged: false } : t.miniPlayer })),
       setLyricLook: (lyricLook) => setThemeState((t) => ({ ...t, player: { ...t.player, lyricLook } })),
       setPlayerLook: (look) => setThemeState((t) => ({ ...t, player: { ...t.player, look } })),
+      setHaloBg: (haloBg) => setThemeState((t) => ({ ...t, player: { ...t.player, haloBg } })),
       setMiniPlayerAnchor: (anchor) => patchMini({ anchor }),
       setMiniPlayerCollapsed: (collapsed) => patchMini({ collapsed }),
       setMerged: (merged) => patchMini({ merged }),

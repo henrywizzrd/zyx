@@ -36,6 +36,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useScreenSize } from '../components/ScreenSize';
 import { crumb } from '../data/applog';
 import { VinylPlayer } from './VinylPlayer';
+import { HaloNowPlaying } from './HaloPlayer';
 import { useVinylFlags } from '../debug/vinylFlags';
 
 // Kiểu khai báo của thư viện chưa khớp React 19, ép kiểu để dùng như component bình thường
@@ -276,6 +277,9 @@ export function NowPlayingScreen({ onClose }: { onClose: () => void }) {
   FG = sk ? sk.ink : POP && !POP_DARK ? '#111111' : '#FFFFFF';
   SOFT = sk ? sk.soft : POP && !POP_DARK ? 'rgba(17,17,17,0.62)' : 'rgba(255,255,255,0.65)';
   if (theme.player.look === 'vinyl') return <VinylNowPlaying onClose={onClose} />;
+  // Halo (12/12) is an upright layout; sideways the classic player takes over
+  if (theme.player.look === 'halo' && win.height > win.width)
+    return <HaloNowPlaying onClose={onClose} lyricsIcon={(c) => <LyricsIcon on={false} color={c} />} queueIcon={(c) => <QueueIcon color={c} />} />;
   return <ClassicNowPlaying onClose={onClose} />;
 }
 

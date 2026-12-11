@@ -24,7 +24,9 @@ export type Side = 'left' | 'right';
 // Kiểu hiện lời bài hát: phát sáng (Apple Music), karaoke (tô dần theo nhạc), nảy chữ
 export type LyricLook = 'glow' | 'karaoke' | 'bounce';
 // Kiểu màn player: classic = ảnh bìa lớn (kiểu Spotify / Apple Music) · vinyl = đĩa than một góc (VinylPlayer)
-export type PlayerLook = 'classic' | 'vinyl';
+export type PlayerLook = 'classic' | 'vinyl' | 'halo'; // halo: small cover with the time as a ring around it (HaloPlayer)
+// What the Halo player lies on: the cover's colours, the Dot / Material / Pop looks, or plain black / white
+export type HaloBg = 'album' | 'dot' | 'material' | 'pop' | 'black' | 'white';
 // Look of the whole app: glass (blur, the original ZYX look) or pop (neo-brutalism: flat colours, thick outlines, no blur)
 export type UiStyle = 'glass' | 'pop' | 'dot' | 'material'; // dot, material: flat styles (theme/skin.ts)
 
@@ -78,6 +80,6 @@ export interface Theme {
     style: { background: string; rectRadius: number };
   };
   library: { layout: LibraryLayout; order: string[]; dirA: boolean /* moved to the big-cover grid once (07/12) */ };
-  player: { lyricLook: LyricLook; look?: PlayerLook };
+  player: { lyricLook: LyricLook; look?: PlayerLook; haloBg?: HaloBg };
   home: { sections: HomeSection[]; hidden: HomeSection[]; trendingRange: TrendingRange; trendingRegion: TrendingRegion };
 }

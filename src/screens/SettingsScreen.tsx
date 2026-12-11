@@ -197,7 +197,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
       )}
       <LookTiles
         onTheme={() => push({ type: 'themeStudio' })}
-        onPlayer={() => setPlayerLook(theme.player.look === 'vinyl' ? 'classic' : 'vinyl')}
+        onPlayer={() => setPlayerLook(theme.player.look === 'vinyl' ? 'halo' : theme.player.look === 'halo' ? 'classic' : 'vinyl')}
         onDock={() => push({ type: 'dock' })}
         onIcon={() => push({ type: 'appIcon' })}
       />
