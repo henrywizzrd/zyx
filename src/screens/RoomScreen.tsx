@@ -546,7 +546,9 @@ function CoverRing({ size, radius, thumb, frac, posMs, durMs, ink, soft, surface
   const knob = ring.pointAt(shown);
   return (
     <View style={{ width: ring.S, height: ring.S }}>
-      <Svg width={ring.S} height={ring.S} style={StyleSheet.absoluteFill}>
+      {/* the drawing is 8 pt larger on every side than the ring: the knob is wider than the line, and where the line
+          runs along the edge of the drawing the knob was cut flat (12/12) */}
+      <Svg width={ring.S + 16} height={ring.S + 16} viewBox={`-8 -8 ${ring.S + 16} ${ring.S + 16}`} style={{ position: 'absolute', left: -8, top: -8 }}>
         <Path d={ring.d} fill="none" stroke={soft} strokeWidth={sw} />
         <Path d={ring.d} fill="none" stroke={ink} strokeWidth={sw} strokeLinecap="round" strokeDasharray={[Math.max(0.01, shown * ring.perim), ring.perim * 2]} />
         {host && <Circle cx={knob.x} cy={knob.y} r={held ? 7 : 5} fill={ink} />}

@@ -64,7 +64,9 @@ export function AccountDrawer() {
   const inCollection = useCollection().filter(Boolean).length;
   // sideways (10/12): a wider panel split in two columns; upright: room for two tiles side by side
   const land = width > height;
-  const W = land ? Math.min(620, Math.round(width * 0.64)) : Math.min(320, Math.round(width * 0.82));
+  // 12/12: sideways the panel takes 74% (was 64%): on a short, narrow sideways screen (812 x 375 with the phone's
+  // larger-text display) the left column was too narrow for its controls and they ran over the tiles
+  const W = land ? Math.min(660, Math.round(width * 0.74)) : Math.min(320, Math.round(width * 0.82));
   const streak = useStreak();
   const frame = useFrame();
   const dark = theme.colors.glassTint === 'dark';
@@ -148,6 +150,8 @@ export function AccountDrawer() {
   const rowH = land
     ? Math.max(56, Math.min(88, Math.floor((height - insets.top - insets.bottom - 30 - GAP * 3) / 4)))
     : Math.max(64, Math.min(96, Math.floor((height - insets.top - insets.bottom - (small ? 150 : 180) - 190 - GAP * 3) / 4)));
+  // sideways with short rows: a tile lies flat (icon beside its two lines) so nothing is cut at the bottom
+  const flatTile = land && rowH < 84;
   let order = 0;
   // one tile; `h` = its height, `big` = the tall one (larger icon and title), `small` = icon over a short label
   const tile = (r: Tile, h: number, kind: 'big' | 'std' | 'small' = 'std') => (
@@ -157,14 +161,14 @@ export function AccountDrawer() {
         radius={22}
         onPress={go(r.run)}
         accessibilityLabel={r.sub ? `${r.label}, ${r.sub}` : r.label}
-        style={[styles.tile, { height: h, backgroundColor: r.warm ? 'rgba(242,154,46,0.2)' : tileBg, borderColor: r.warm ? 'rgba(242,154,46,0.4)' : r.collection ? 'rgba(200,180,255,0.34)' : tileLine, overflow: 'hidden' }, kind === 'small' && { padding: 12 }]}
+        style={[styles.tile, { height: h, backgroundColor: r.warm ? 'rgba(242,154,46,0.2)' : tileBg, borderColor: r.warm ? 'rgba(242,154,46,0.4)' : r.collection ? 'rgba(200,180,255,0.34)' : tileLine, overflow: 'hidden' }, kind === 'small' && { padding: 12 }, flatTile && { flexDirection: 'row', alignItems: 'center', justifyContent: 'flex-start', gap: 10, paddingVertical: 8, paddingHorizontal: 12 }]}
       >
         {r.collection && <LinearGradient colors={['rgba(96,76,210,0.55)', 'rgba(204,74,146,0.42)', 'rgba(240,150,70,0.4)']} locations={[0, 0.6, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 1 }} style={StyleSheet.absoluteFill} />}
         <View style={{ alignSelf: 'flex-start' }}>
           {r.collection ? <DockGlyph id="library" size={24} color={text} /> : <Ionicons name={r.icon} size={kind === 'big' ? 28 : 22} color={text} />}
           {r.alert && <View style={[styles.dot, { borderColor: dark ? '#2A2B33' : '#FFFFFF' }]} />}
         </View>
-        <View>
+        <View style={flatTile ? { flex: 1, minWidth: 0 } : null}>
           <Text numberOfLines={kind === 'std' ? 1 : 2} adjustsFontSizeToFit={kind === 'std'} minimumFontScale={0.85} style={{ color: text, fontSize: kind === 'big' ? 17 : kind === 'small' ? 12 : 14, fontWeight: '700', lineHeight: kind === 'big' ? 21 : kind === 'small' ? 15 : 17 }}>{r.label}</Text>
           {r.sub ? <Text numberOfLines={1} style={{ color: r.alert ? '#FF6B63' : soft, fontSize: kind === 'big' ? 12 : 11, fontWeight: '600', marginTop: 2 }}>{r.sub}</Text> : null}
         </View>
@@ -207,28 +211,28 @@ export function AccountDrawer() {
     </>
   );
   const chipsEl = (
-            <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8 }}>
-              <Tap kind="button" radius={20} onPress={() => setCountryOpen(true)} accessibilityLabel={`${t('country.title')}: ${country || t('country.auto')}`} style={[styles.chip, { backgroundColor: tileBg, borderColor: tileLine }]}>
+            <View style={land ? { gap: 8, paddingHorizontal: 16, paddingTop: 8 } : { flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: 8 }}>
+              <Tap kind="button" radius={20} onPress={() => setCountryOpen(true)} accessibilityLabel={`${t('country.title')}: ${country || t('country.auto')}`} style={[styles.chip, land && styles.chipLand, { backgroundColor: tileBg, borderColor: tileLine }]}>
                 <Ionicons name="earth-outline" size={16} color={soft} />
-                <Text numberOfLines={1} style={{ color: soft, fontSize: 13, fontWeight: '600' }}>{t('country.short')}</Text>
+                <Text numberOfLines={1} style={{ color: soft, fontSize: 13, fontWeight: '600', flexShrink: 1 }}>{t('country.short')}</Text>
                 <Text style={{ color: text, fontSize: 13, fontWeight: '700', marginLeft: 'auto' }}>{country || '—'}</Text>
               </Tap>
-              <Tap kind="button" radius={20} onPress={() => setLangOpen(true)} accessibilityLabel={`${t('settings.language')}: ${theme.language}`} style={[styles.chip, { backgroundColor: tileBg, borderColor: tileLine }]}>
+              <Tap kind="button" radius={20} onPress={() => setLangOpen(true)} accessibilityLabel={`${t('settings.language')}: ${theme.language}`} style={[styles.chip, land && styles.chipLand, { backgroundColor: tileBg, borderColor: tileLine }]}>
                 <Ionicons name="language-outline" size={16} color={soft} />
-                <Text numberOfLines={1} style={{ color: soft, fontSize: 13, fontWeight: '600' }}>{t('settings.language')}</Text>
+                <Text numberOfLines={1} style={{ color: soft, fontSize: 13, fontWeight: '600', flexShrink: 1 }}>{t('settings.language')}</Text>
                 <Text style={{ color: text, fontSize: 13, fontWeight: '700', marginLeft: 'auto' }}>{theme.language === 'vi' ? 'VN' : 'EN'}</Text>
               </Tap>
             </View>
   );
   const pillsEl = (
             <View style={{ flexDirection: 'row', gap: GAP, paddingHorizontal: 16, paddingTop: GAP, paddingBottom: land ? 0 : insets.bottom + 14 }}>
-              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'homeEdit' }))} accessibilityLabel={t('home.edit.title')} style={[styles.pill, { backgroundColor: tileBg, borderColor: tileLine }]}>
+              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'homeEdit' }))} accessibilityLabel={t('home.edit.title')} style={[styles.pill, land && styles.pillLand, { backgroundColor: tileBg, borderColor: tileLine }]}>
                 <Ionicons name="options-outline" size={18} color={text} />
-                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('home.edit.title')}</Text>
+                <Text numberOfLines={1} style={{ color: text, fontSize: land ? 13.5 : 15, fontWeight: '700', flexShrink: 1 }}>{t('home.edit.title')}</Text>
               </Tap>
-              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'support' }))} accessibilityLabel={t('settings.support')} style={[styles.pill, { backgroundColor: dark ? 'rgba(240,106,168,0.22)' : 'rgba(240,106,168,0.2)', borderColor: 'rgba(240,106,168,0.4)' }]}>
+              <Tap kind="button" radius={26} onPress={go(() => push({ type: 'support' }))} accessibilityLabel={t('settings.support')} style={[styles.pill, land && styles.pillLand, { backgroundColor: dark ? 'rgba(240,106,168,0.22)' : 'rgba(240,106,168,0.2)', borderColor: 'rgba(240,106,168,0.4)' }]}>
                 <Ionicons name="heart" size={18} color="#FF8FB4" />
-                <Text numberOfLines={1} style={{ color: text, fontSize: 15, fontWeight: '700' }}>{t('drawer.support')}</Text>
+                <Text numberOfLines={1} style={{ color: text, fontSize: land ? 13.5 : 15, fontWeight: '700', flexShrink: 1 }}>{t('drawer.support')}</Text>
               </Tap>
             </View>
   );
@@ -253,14 +257,14 @@ export function AccountDrawer() {
               // Sideways (10/12): the panel is wider and splits in two, so nothing has to squeeze into the short height:
               // left = me, country / language, Edit Home / Support; right = the tiles
               <View style={{ flex: 1, flexDirection: 'row', paddingTop: insets.top + 14, paddingBottom: insets.bottom + 12, paddingLeft: 20, paddingRight: 16 + insets.right, gap: 16 }}>
-                <View style={{ flex: 0.42, justifyContent: 'space-between' }}>
+                <View style={{ flex: 0.44, justifyContent: 'space-between' }}>
                   {meEl}
                   <View style={{ marginHorizontal: -16 }}>
                     {chipsEl}
                     {pillsEl}
                   </View>
                 </View>
-                <View style={{ flex: 0.58, justifyContent: 'center' }}>{tilesEl}</View>
+                <View style={{ flex: 0.56, justifyContent: 'center' }}>{tilesEl}</View>
               </View>
             ) : (
               <>
@@ -298,5 +302,8 @@ const styles = StyleSheet.create({
   tile: { borderRadius: 22, borderCurve: 'continuous', borderWidth: StyleSheet.hairlineWidth, padding: 14, justifyContent: 'space-between' },
   dot: { position: 'absolute', left: 15, top: -1, width: 10, height: 10, borderRadius: 5, backgroundColor: '#FF5A52', borderWidth: 2 },
   chip: { flex: 1, height: 40, borderRadius: 20, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', gap: 6, paddingHorizontal: 12 },
+  // sideways: the two chips are stacked, one per line, and the pills are lower
+  chipLand: { flex: 0, flexGrow: 0, flexShrink: 0, flexBasis: 'auto', height: 36 },
+  pillLand: { height: 44, paddingHorizontal: 8, gap: 6 },
   pill: { flex: 1, height: 52, borderRadius: 26, borderWidth: StyleSheet.hairlineWidth, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 8 },
 });
