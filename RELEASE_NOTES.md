@@ -1,27 +1,36 @@
-## ZYX v1.3.0
+## ZYX v1.4.0
+
+This version is a new install: it adds new native parts, so v1.3.0 cannot update to it from inside the app. Download and install it over the old one; your library stays.
 
 ### New
-- **Liquid glass.** A new glass type, Liquid (iOS). On iOS 26 and later the dock, mini player and floating buttons use Apple's real Liquid Glass. Cards use refracting glass that bends the background behind them, with a choice of looks (Like iOS, Clean, Crystal, Droplet, Glow, Frosted, Smoky, Mist, Thin). Other phones use the chosen look everywhere. Liquid is the new default; Frosted and Neon are still there.
-- **Music rooms.** Listen together: create a public or private room, share its code, and everyone follows the host's player, with live chat and reactions.
-- **Sleep timer.** Fade out and pause after a set time, or stop at the end of the song. Open it from the song menu or the sound sheet.
-- **Share playlists.** Send a playlist as a link that opens straight in ZYX. Import from YouTube Music (up to 1000 songs).
-- **App icons.** Pick from 26 app icons in Settings (Blue is the new default).
-- **Donations page.** Funding progress, milestones, top supporters and a public statement on the Support screen, plus a Donate button on Home.
-- **Button shape.** Theme Studio lets you choose square or round buttons.
+- **Two lighter styles: Dot and Material.** Dot is black and white with a pixel typeface, raised cards and pressed-in controls. Material takes its colours from the button colour you pick. Both use plain backgrounds with no blur, so they run much smoother than glass. Each has its own light and dark mode.
+- **A redesigned app.** Home, Library, Feed, Search, Settings, the playlist and artist pages, the account panel and Notifications were all rebuilt: fewer cards and tags, plain covers, clearer type.
+- **My Collection.** Your music as cards on a globe you can spin. Add songs and playlists, and it is saved with your account.
+- **Your Museum.** A calendar of what you listened to, with each day's cover.
+- **Alex.** A mascot on Home who looks around, reacts, and suggests playlists for the hour and for your country. A listening streak comes with him.
+- **Live, redesigned.** A room with the cover and its progress line, chat, lyrics and queue in three panes, and a new page to open a room with its own cover.
+- **Friend code.** Your code is zyx/yourname: share it, or type a friend's code to find them. You can also scan a friend's QR code, and change your username in Edit profile.
+- **Opening screen.** The app opens on the ZX AL icon and fades into Home.
+- **New app icons.** The default icon is now ZX AL in Teal, with light, dark and tinted looks. Wordmark icons come in two shapes and six colours, plus a first partner icon, Rainy glass by z4nex.
+- **Sideways mode.** Home, Library, Search, Settings, playlists, artists, the Museum, Live and the account panel have their own two-column layouts when the phone is turned.
+- **Notifications.** Follows, reposts, comments and live rooms in one page.
+- **A new first-run flow.** Welcome, language, and sign in with a username or email.
+- **Trending for your country,** read from each country's weekly chart, with a global chart as fallback.
+- **Photo and video backgrounds** can be picked from the camera, Photos or Files.
 
 ### Better
-- New Home: the greeting with a Donate button, and one floating Live / Song / Feed bar you can tap or swipe.
-- Community posts look like tickets, and comments open in a popup.
-- Library: a cleaner toolbar with a Live button, and changing the layout keeps your scroll position.
-- Playlists: play button on the left, A–Z sort (remembered per playlist), download and shuffle on the right.
-- Edit Home and Listening stats moved into Settings.
-- A smoother feel everywhere: one press animation across the app, swipe back that keeps your finger's speed, and sliders and sheets that follow your finger.
-- Sound sheet: 8D switch and a stepped speed slider. Quickly switching 8D or speed no longer crackles.
-- Lock screen: the next songs are ready sooner.
-- Spotify import handles long playlists better, keeps repeated songs and waits when Spotify asks it to slow down.
+- Audio mode is now a set of tiles: an 8D switch, the sleep timer and a stepped speed slider. A chip shows where the sound is going and opens the phone's own output picker.
+- Search opens on a discover page (For you, Hot, Recent). When you tap the field, recent searches and trending songs sit side by side.
+- Feed posts show the cover with the actions cut into its corner. Double tap a cover to like it.
+- Autoplay skips things that are not music, and a top search result plays on its own so Autoplay can recommend what comes next.
+- Popups, sheets and menus use a light frost instead of heavy glass, and pages scroll smoother.
+- One motion language across the app: shared curves and springs, popups that enter without bounce.
+- Glass has a solid fallback for Reduce Transparency and clearer edges for Increase Contrast.
 
 ### Fixed
-- Pop shadows no longer stay on buttons after switching to a glass theme.
-- Settings rows no longer squeeze titles into one letter per line.
-- A sleep timer that ran out while paused no longer pauses the song when you press play.
-- Seeking on the vinyl bar no longer jumps back to 0:00.
+- Google sign-in no longer loops back to the sign-in screen.
+- Forgot password finds the account again.
+- My Collection comes back after a reinstall.
+- A song could keep playing with nothing controlling it after the app restarted into an update.
+- Tab and Song / Feed switches no longer rebuild Home.
+- Albums that failed to open now open through their playlist.
