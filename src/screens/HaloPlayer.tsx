@@ -25,6 +25,7 @@ import { Tap } from '../components/Tap';
 import { Slider } from '../components/Slider';
 import { SmartImage } from '../components/Cover';
 import { LyricsView } from '../components/LyricsView';
+import { SpaceLyrics } from '../components/SpaceLyrics';
 import { QueueSheet } from '../components/QueueSheet';
 import { CloseZone, usePlayerTransition } from '../components/PlayerTransition';
 import { useSongMenu } from '../components/useSongMenu';
@@ -254,7 +255,7 @@ export function HaloNowPlaying({
   shuffleIcon: (color: string) => React.ReactNode;
   repeatIcon: (mode: 'off' | 'all' | 'one', color: string) => React.ReactNode;
 }) {
-  const { theme, setHaloBg } = useTheme();
+  const { theme, setHaloBg, setLyricLook } = useTheme();
   const t = useT();
   const win = useScreenSize();
   const insets = useSafeAreaInsets();
@@ -274,7 +275,13 @@ export function HaloNowPlaying({
   const artist = idle ? t('np.idleArtist') : track.artist;
   const isLiked = liked.has(track.id);
   const kind: HaloBg = theme.player.haloBg ?? 'album';
-  const pal = usePal(kind, track.color);
+  const [full, setFull] = useState(false);
+  const lyr = useLyrics(track, swipe.active, duration);
+  // Space lyrics (test): a starry sky with the words in it replaces the lyric list while the lyrics are full screen.
+  // Needs timed lyrics; with reduced motion the normal list stays. The sky is dark, so the screen takes the black
+  // background's colours while it shows
+  const space = theme.player.lyricLook === 'space' && !reduced && lyr.status === 'done' && !!lyr.lyrics?.synced;
+  const pal = usePal(space && full ? 'black' : kind, track.color);
 
   // ---- layout (all in points of this screen)
   const W = win.width;
@@ -299,7 +306,6 @@ export function HaloNowPlaying({
   const lyrH = lyrBottom1 - lyrTop1;
 
   // ---- player ↔ lyrics
-  const [full, setFull] = useState(false);
   const lp = useSharedValue(0);
   const setLyrics = useCallback(
     (on: boolean) => {
@@ -309,7 +315,6 @@ export function HaloNowPlaying({
     [lp, reduced]
   );
   const [queueOpen, setQueueOpen] = useState(false);
-  const lyr = useLyrics(track, swipe.active, duration);
 
   // ---- seek: hold the ring, then drag
   const scrub = useSharedValue(-1);
@@ -370,6 +375,8 @@ export function HaloNowPlaying({
     };
   });
   const out = useAnimatedStyle(() => ({ opacity: interpolate(lp.value, [0, 0.5], [1, 0], 'clamp'), transform: [{ translateY: -36 * lp.value }] }));
+  const spaceA = useAnimatedStyle(() => ({ opacity: interpolate(lp.value, [0.2, 1], [0, 1], 'clamp') }));
+  const listOut = useAnimatedStyle(() => ({ opacity: interpolate(lp.value, [0, 0.6], [1, 0], 'clamp') }));
   const titleA = useAnimatedStyle(() => ({ opacity: interpolate(lp.value, [0, 0.4], [1, 0], 'clamp') }));
   const titleB = useAnimatedStyle(() => ({ opacity: interpolate(lp.value, [0.5, 1], [0, 1], 'clamp'), transform: [{ translateX: (1 - lp.value) * 28 }] }));
   const down = useAnimatedStyle(() => ({ opacity: interpolate(lp.value, [0, 0.6], [1, 0], 'clamp'), transform: [{ translateY: 70 * lp.value }] }));
@@ -426,6 +433,13 @@ export function HaloNowPlaying({
         <DotGrid color={pal.light ? 'rgba(0,0,0,0.13)' : 'rgba(255,255,255,0.13)'} />
       ) : null}
 
+      {/* space lyrics: fades in over the background as the lyrics open */}
+      {space && lyr.lyrics ? (
+        <Animated.View pointerEvents="none" style={[StyleSheet.absoluteFill, spaceA]}>
+          <SpaceLyrics lyrics={lyr.lyrics} active={full} width={W} height={H} />
+        </Animated.View>
+      ) : null}
+
       {/* top: close, the title (centred, or beside the small cover when the lyrics are open) */}
       <CloseZone>
         <View style={{ position: 'absolute', left: 0, right: 0, top: 0, height: top + HEAD + 8 }} />
@@ -476,7 +490,7 @@ export function HaloNowPlaying({
         <Text numberOfLines={1} style={{ position: 'absolute', left: 104, right: 104, textAlign: 'center', color: pal.fg, fontSize: 16, fontWeight: '600', opacity: 0.9 }}>{artist}</Text>
         <View style={{ flexDirection: 'row', gap: 8 }}>
           {round(<Ionicons name={isLiked ? 'heart' : 'heart-outline'} size={20} color={onInk(isLiked)} />, () => !idle && toggleLike(track.id), t('halo.like'), isLiked)}
-          {round(<Ionicons name="ellipsis-horizontal" size={20} color={iconInk} />, () => !idle && songMenu(track, [{ label: t('halo.bg'), icon: 'color-palette-outline', run: openBg }]), t('halo.more'))}
+          {round(<Ionicons name="ellipsis-horizontal" size={20} color={iconInk} />, () => !idle && songMenu(track, [{ label: t('halo.bg'), icon: 'color-palette-outline', run: openBg }, { label: t(theme.player.lyricLook === 'space' ? 'halo.spaceOff' : 'halo.space'), icon: 'planet-outline', run: () => setLyricLook(theme.player.lyricLook === 'space' ? 'glow' : 'space') }]), t('halo.more'))}
         </View>
       </Animated.View>
 
@@ -484,7 +498,7 @@ export function HaloNowPlaying({
       <Animated.View style={[{ position: 'absolute', left: 0, right: 0, overflow: 'hidden' }, lyrWindow]}>
         {/* the top and bottom edges of the window fade out, whatever its size is at the moment */}
         <MaskedView style={{ flex: 1 }} maskElement={<LinearGradient colors={['transparent', '#000000', '#000000', 'transparent']} locations={[0, 0.16, 0.84, 1]} style={{ flex: 1 }} />}>
-          <Animated.View style={[{ position: 'absolute', left: 14, right: 14, top: 0, height: lyrH }, lyrBox]}>{lyricsNode}</Animated.View>
+          <Animated.View style={[{ position: 'absolute', left: 14, right: 14, top: 0, height: lyrH }, lyrBox, space ? listOut : null]}>{lyricsNode}</Animated.View>
         </MaskedView>
       </Animated.View>
 

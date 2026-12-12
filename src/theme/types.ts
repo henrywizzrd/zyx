@@ -22,7 +22,8 @@ export type DockMode = 'bar' | 'apple' | 'zyx'; // zyx: thanh tab bo góc vuông
 export type _DockModeNote = never; // apple: kiểu Apple Music (thanh tab + nút tìm kiếm tròn + mini player viên thuốc)
 export type Side = 'left' | 'right';
 // Kiểu hiện lời bài hát: phát sáng (Apple Music), karaoke (tô dần theo nhạc), nảy chữ
-export type LyricLook = 'glow' | 'karaoke' | 'bounce';
+// 'space' (test, 12/12): words hanging in a starry sky with a travelling camera; only the Halo player draws it for now
+export type LyricLook = 'glow' | 'karaoke' | 'bounce' | 'space';
 // Kiểu màn player: classic = ảnh bìa lớn (kiểu Spotify / Apple Music) · vinyl = đĩa than một góc (VinylPlayer)
 export type PlayerLook = 'classic' | 'vinyl' | 'halo'; // halo: small cover with the time as a ring around it (HaloPlayer)
 // What the Halo player lies on: the cover's colours, the Dot / Material / Pop looks, or plain black / white
