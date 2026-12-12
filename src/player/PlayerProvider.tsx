@@ -280,6 +280,10 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       }, 4000);
     } catch (e) {
       console.warn('Không phát được', t.title, e);
+      // Keep the real reason: the player only shows "Couldn't play", and without this line nobody can tell why (12/12)
+      const why = String((e as { message?: string })?.message ?? e).slice(0, 160);
+      const gone = !!(e as { unavailable?: boolean })?.unavailable;
+      flog(`could not play "${t.title}" (${t.id}): ${why}${gone ? ' · unavailable' : ''}`, 'music');
       // Bài đã bị xoá / riêng tư trên YouTube: báo rõ và tự sang bài kế trong hàng đợi (tối đa bằng độ dài hàng đợi, tránh
       // lặp mãi khi cả danh sách đều hỏng)
       if (id === reqId.current && (e as { unavailable?: boolean })?.unavailable) {
@@ -313,6 +317,12 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       if (id === reqId.current) {
         setFailed(true);
         failedRef.current = true;
+        // Not a removed song and not offline: send the log so the cause is known without asking the user for it
+        if (!gone && (await isOnline())) {
+          try {
+            (require('../data/blackbox') as typeof import('../data/blackbox')).blackBoxSnapshot('playfail', `${t.id} · ${why}`);
+          } catch {}
+        }
       }
     } finally {
       if (id === reqId.current) {
