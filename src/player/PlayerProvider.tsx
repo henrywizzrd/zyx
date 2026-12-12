@@ -250,6 +250,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     loadAtRef.current = 0;
     flog(`tải bài: ${t.title}${t.artist ? ` — ${t.artist}` : ''}`, 'music');
     loadStartedAt.current = Date.now();
+    pausedAt.current = null; // a new song never inherits where another one was paused
     try {
       // First song while the YouTube player is not analysed yet: the analysis can block the app for 10-15 s on Android.
       // Tell the user first and give the toast a moment to show before the JS thread gets busy (30/11)
@@ -798,7 +799,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const lastStatus = useRef<{ playing: boolean; isBuffering: boolean; isLoaded: boolean; currentTime: number; qid: string | null } | null>(null);
   const userToggleAt = useRef(0); // when the user last pressed play / pause inside the app
   // Where the song was when it was paused (cleared by any seek or song change)
-  const pausedAt = useRef<{ qid: string | null; t: number } | null>(null);
+  const pausedAt = useRef<{ qid: string | null; t: number; dur: number } | null>(null);
   const loadStartedAt = useRef(0); // when the current song started loading
   // Theo dõi trạng thái thật của trình phát
   useEffect(() => {
@@ -851,12 +852,16 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       // starts again from 0 (logs 28/11: paused at 9.7 s → play at 0.0 s; user report from TikTok 30/11). Remember where
       // it was paused and, when the same song resumes near 0, seek back there. Works for the lock screen too.
       const qidNow = queueRef.current[indexRef.current]?.qid ?? null;
-      if (prev?.playing && !s.playing && s.isLoaded && !loadingRef.current && s.currentTime > 3 && !(s.duration > 0 && s.currentTime >= s.duration - 2)) {
-        pausedAt.current = { qid: qidNow, t: s.currentTime };
+      // 12/12 (user report + log 16908): with a downloaded song the link is ready in ~60 ms, so `loading` is already off
+      // when the OLD song reports its stop. That stop was stored under the NEW song's id, and the new song then jumped to
+      // the old song's second ("A at 1:30 → B starts at 1:30"). A stop right after a song change is not a pause, and the
+      // length is kept so a position can only go back to a song of that same length.
+      if (prev?.playing && !s.playing && s.isLoaded && !loadingRef.current && Date.now() - loadStartedAt.current > 2500 && s.currentTime > 3 && !(s.duration > 0 && s.currentTime >= s.duration - 2)) {
+        pausedAt.current = { qid: qidNow, t: s.currentTime, dur: s.duration ?? 0 };
       } else if (prev && !prev.playing && s.playing) {
         const pa = pausedAt.current;
         pausedAt.current = null;
-        if (pa && pa.qid === qidNow && s.currentTime < 1 && !loadingRef.current) {
+        if (pa && pa.qid === qidNow && s.currentTime < 1 && !loadingRef.current && Math.abs((s.duration ?? 0) - pa.dur) < 1.5) {
           flog(`tự tua (phát lại bị về đầu bài) ${queueRef.current[indexRef.current]?.title ?? '?'} [${pa.qid}]: ${s.currentTime.toFixed(1)} → ${pa.t.toFixed(1)}s`, 'music');
           p.seekTo(pa.t).catch(() => {});
         }
