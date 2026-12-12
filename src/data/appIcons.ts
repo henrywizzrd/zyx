@@ -11,7 +11,8 @@ import { log } from './applog';
 // The collection is 26 icons from the designer: Default (Blue) first, then the colours alphabetically, then the
 // seasonal ones in calendar order. Names are shown as plain English text on purpose (they are brand-like names).
 // `labelKey` is only used by the default entry, so it still follows the app language.
-export type AppIcon = { id: string | null; label: string; labelKey?: StringKey; preview: ImageSourcePropType };
+// by: who drew it (partner icons), shown under the name
+export type AppIcon = { id: string | null; label: string; labelKey?: StringKey; preview: ImageSourcePropType; by?: string };
 export const APP_ICONS: AppIcon[] = [
   { id: null, label: 'Default', labelKey: 'appIcon.default', preview: require('../../assets/app-icons/previews/default.png') },
   { id: 'Blue', label: 'Blue', preview: require('../../assets/app-icons/previews/blue.png') },
@@ -84,6 +85,12 @@ export function parseWordIcon(id: string | null): { shape: WordShape; color: Wor
 // Seasonal icons drawn for the wordmark
 export const SEASONAL_ICONS: AppIcon[] = [
   { id: 'ZxalChristmas', label: 'Christmas', preview: require('../../assets/app-icons/previews/zxal-christmas.png') },
+];
+
+// Partner icons (12/12): icons made for ZYX by people from the community, credited by name.
+// A new icon is a native change: it can only be set on builds made after it was added (v1.4.0 and later).
+export const PARTNER_ICONS: AppIcon[] = [
+  { id: 'PartnerRain', label: 'Rainy glass', by: 'z4nex', preview: require('../../assets/app-icons/previews/z4nex-rain.png') },
 ];
 
 type NativeIcons = {

@@ -1,6 +1,7 @@
 // Settings, design B (approved 10/12): the profile at the top, the Appearance group as four small live previews
 // (theme, player, dock, app icon), and the Support card as a plain card like the others. Every piece follows the
 // active theme: glass slab on Default, outlined card with a hard shadow on Pop.
+import { IS_LAB } from '../data/variant';
 import React from 'react';
 import { Image, StyleSheet, View } from 'react-native';
 import { Text } from './T';
@@ -166,7 +167,7 @@ export function LookTiles({ onTheme, onDock, onIcon, onPlayer }: { onTheme: () =
     {
       key: 'player',
       title: t('settings.tile.player'),
-      value: theme.player.look === 'vinyl' ? t('settings.playerVinyl') : theme.player.look === 'halo' ? t('settings.playerHalo') : t('settings.playerClassic'),
+      value: theme.player.look === 'vinyl' ? t('settings.playerVinyl') : IS_LAB && theme.player.look === 'halo' ? t('settings.playerHalo') : t('settings.playerClassic'),
       preview: <PlayerPreview />,
       onPress: onPlayer,
       haptic: 'select',

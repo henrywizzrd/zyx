@@ -238,6 +238,14 @@
             }
           },
           {
+            "name": "PartnerRain",
+            "ios": "./assets/app-icons/z4nex-rain.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/z4nex-rain-android-fg.png",
+              "backgroundColor": "#3F6FB0"
+            }
+          },
+          {
             "name": "Winter",
             "ios": "./assets/app-icons/winter.png",
             "android": {

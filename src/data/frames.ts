@@ -7,6 +7,11 @@
 // The choice is kept on this phone (other people do not see it yet — that needs a column on the server).
 import { useSyncExternalStore } from 'react';
 import { kvGet, kvSet } from './db';
+import { IS_LAB } from './variant';
+
+// 12/12 (Tyson): frames stay out of the stable app for v1.4.0 (no shop yet, and they are not finished for every style).
+// Off = nobody wears one and the pickers are not shown; the choice saved on the phone is kept for later.
+export const FRAMES_ON = IS_LAB;
 import { WHITE_ROSE_CARD, WHITE_ROSE_LAYERS, type LayeredCard, type LayeredFrame } from './frameLayers';
 
 export type FrameId = 'rose_ribbon' | 'midnight_butterfly' | 'golden_laurel' | 'sakura_breeze' | 'christmas' | 'white_rose';
@@ -143,7 +148,7 @@ export function wearFrame(id: FrameId | null) {
 export function useFrame(): FrameId | null {
   return useSyncExternalStore(
     (f) => (subs.add(f), () => subs.delete(f)),
-    () => current
+    () => (FRAMES_ON ? current : null)
   );
 }
 
@@ -152,6 +157,7 @@ export function useFrame(): FrameId | null {
 const K_OWNED = 'frames.owned';
 const PREMIUM_OPEN = true; // TODO(shop): false once frames can be bought
 export function ownedFrames(): FrameId[] {
+  if (!FRAMES_ON) return [];
   if (PREMIUM_OPEN) return FRAME_IDS;
   const bought = kvGet<string[]>(K_OWNED) ?? [];
   return FRAME_IDS.filter((id) => !isPremiumFrame(id) || bought.includes(id));

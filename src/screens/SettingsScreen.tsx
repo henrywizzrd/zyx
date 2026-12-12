@@ -1,4 +1,5 @@
 import { SplitPane } from '../components/SplitPane';
+import { IS_LAB } from '../data/variant';
 import { useScreenSize } from '../components/ScreenSize';
 import { GlassScroll } from '../components/glass/scrollContext';
 import { checkNameTag, SESSION_EXPIRED, syncProfile, updateProfile, useProfile, useProfileSyncError } from '../data/profile';
@@ -197,7 +198,7 @@ export function SettingsScreen({ asPage = false }: { asPage?: boolean }) {
       )}
       <LookTiles
         onTheme={() => push({ type: 'themeStudio' })}
-        onPlayer={() => setPlayerLook(theme.player.look === 'vinyl' ? 'halo' : theme.player.look === 'halo' ? 'classic' : 'vinyl')}
+        onPlayer={() => setPlayerLook(theme.player.look === 'vinyl' ? (IS_LAB ? 'halo' : 'classic') : theme.player.look === 'halo' ? 'classic' : 'vinyl')}
         onDock={() => push({ type: 'dock' })}
         onIcon={() => push({ type: 'appIcon' })}
       />

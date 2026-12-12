@@ -4,6 +4,7 @@ import { Text } from '../components/T';
 import { resetVinylFlags, setVinylFlag, useVinylFlags, VINYL_FLAGS } from '../debug/vinylFlags';
 import { isStableBuild } from '../data/channel';
 import { runBench } from '../debug/bench';
+import { IS_LAB } from '../data/variant';
 import { PERF_FLAGS, resetPerfFlags, setPerfFlag, usePerfFlags } from '../debug/perfFlags';
 import { GlassLab } from '../debug/GlassLab';
 import { blackBoxSnapshot } from '../data/blackbox';
@@ -173,7 +174,9 @@ export function LogScreen({ day = null }: { day?: string | null }) {
             </Tap>
           </View>
         )}
-        {/* fps hunt (Lab, 11/12): an fps meter + one switch per suspect of the Library's ~40 fps */}
+        {/* fps hunt (Lab, 11/12): an fps meter + one switch per suspect of the Library's ~40 fps. Lab only */}
+        {IS_LAB && (
+        <>
         <Tap kind="button" radius={14} onPress={() => setFpsOpen((v) => !v)} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 12 }}>
           <Ionicons name="speedometer-outline" size={18} color={text} />
           <Text style={{ flex: 1, color: text, fontWeight: '800', fontSize: 15 }}>Dò fps</Text>
@@ -206,6 +209,8 @@ export function LogScreen({ day = null }: { day?: string | null }) {
               <Text style={{ color: accentText, fontWeight: '700' }}>Bật lại tất cả</Text>
             </Tap>
           </View>
+        )}
+        </>
         )}
         {/* Glass Lab (beta): compare every glass material, dock vs in-page */}
         <Tap kind="button" radius={14} onPress={() => setLabOpen((v) => !v)} style={{ flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 12 }}>

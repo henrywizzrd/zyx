@@ -17,7 +17,7 @@ import { Alex } from '../components/Alex';
 import { RingAvatar } from '../components/StreakAvatar';
 import { useProfile } from '../data/profile';
 import { BORDERS, spendFreeze, useStreak, wearBorder } from '../data/streak';
-import { isPremiumFrame, ownedFrames, useFrame, wearFrame } from '../data/frames';
+import { FRAMES_ON, isPremiumFrame, ownedFrames, useFrame, wearFrame } from '../data/frames';
 
 export function BordersScreen() {
   const { theme } = useTheme();
@@ -96,6 +96,7 @@ export function BordersScreen() {
       <Text style={{ color: textSecondary, fontSize: 12, marginTop: 14, textAlign: 'center' }}>{t('streak.localNote')}</Text>
 
       {/* Avatar frames: four free ones, and premium sets (bought later; open to everyone on the test builds) */}
+      {FRAMES_ON && (
       <>
           <Text style={[styles.section, { color: text }]}>{t('frame.title')}</Text>
           <View style={styles.grid}>
@@ -115,6 +116,7 @@ export function BordersScreen() {
           </View>
           <Text style={{ color: textSecondary, fontSize: 12, marginTop: 14, textAlign: 'center' }}>{t('frame.note')}</Text>
       </>
+      )}
     </ScrollView>
   );
 }

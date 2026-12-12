@@ -25,7 +25,7 @@ import { holdPortrait, releasePortrait } from '../data/images';
 import { changeUsername, cleanUsername, currentAccount, USERNAME_RE } from '../data/auth';
 import { checkNameTag, pickProfileImage, removeProfileImage, saveCroppedCover, updateProfile, useProfile, type ImageSlot, type PickedImage } from '../data/profile';
 import { BORDERS, useStreak, wearBorder } from '../data/streak';
-import { hasCardFrame, ownedFrames, useFrame, wearFrame } from '../data/frames';
+import { FRAMES_ON, hasCardFrame, ownedFrames, useFrame, wearFrame } from '../data/frames';
 
 const NAME_MAX = 24;
 const TAG_MAX = 20;
@@ -191,6 +191,8 @@ export function EditProfileScreen() {
         </ScrollView>
 
         {/* one frame = the ring of ornaments round the avatar; the two premium sets also frame the whole card */}
+        {FRAMES_ON && (
+        <>
         <Label k="frame.title" />
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.strip} contentContainerStyle={styles.stripIn}>
           {frames.map((id) => {
@@ -207,6 +209,8 @@ export function EditProfileScreen() {
             );
           })}
         </ScrollView>
+        </>
+        )}
 
         <Label k="profile.ring" />
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.strip} contentContainerStyle={styles.stripIn}>

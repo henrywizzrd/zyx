@@ -8,7 +8,7 @@ import { useT } from '../i18n';
 import { Group, GROUP_COLORS, PageHeader } from '../components/SettingsUI';
 import { showToast } from '../components/toastBridge';
 import { LinearGradient } from 'expo-linear-gradient';
-import { APP_ICONS, SEASONAL_ICONS, WORD_COLORS, WORD_PREVIEWS, WORD_SHAPES, appIconPending, currentAppIcon, parseWordIcon, setAppIcon, wordIconId } from '../data/appIcons';
+import { APP_ICONS, PARTNER_ICONS, SEASONAL_ICONS, WORD_COLORS, WORD_PREVIEWS, WORD_SHAPES, appIconPending, currentAppIcon, parseWordIcon, setAppIcon, wordIconId } from '../data/appIcons';
 import type { AppIcon, WordColor, WordShape } from '../data/appIcons';
 import { Tap } from '../components/Tap';
 
@@ -56,6 +56,11 @@ export function AppIconScreen() {
         <Text numberOfLines={1} style={[styles.label, { color: on ? theme.colors.text : theme.colors.textSecondary }]}>
           {nameOf(icon)}
         </Text>
+        {icon.by ? (
+          <Text numberOfLines={1} style={{ marginTop: 1, fontSize: 11.5, color: theme.colors.textSecondary }}>
+            by {icon.by}
+          </Text>
+        ) : null}
       </Tap>
     );
   };
@@ -141,6 +146,9 @@ export function AppIconScreen() {
               );
             })}
           </View>
+        </Group>
+        <Group label={t('appIcon.partner')} color={GROUP_COLORS.sky}>
+          <View style={styles.grid}>{PARTNER_ICONS.map(iconTile)}</View>
         </Group>
         <Group label={t('appIcon.seasonal')} color={GROUP_COLORS.mint}>
           <View style={styles.grid}>{SEASONAL_ICONS.map(iconTile)}</View>
