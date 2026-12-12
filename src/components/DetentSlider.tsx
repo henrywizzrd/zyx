@@ -25,6 +25,7 @@ export function DetentSlider({
   track = 'rgba(255,255,255,0.22)',
   dot = 'rgba(255,255,255,0.5)',
   thumb = '#FFFFFF',
+  skin,
 }: {
   count: number;
   index: number;
@@ -35,6 +36,9 @@ export function DetentSlider({
   track?: string;
   dot?: string;
   thumb?: string;
+  // Dot: a pressed-in groove with a raised knob. Material: a thick track split by a gap around a bar handle
+  // (gap = the colour of the surface the slider lies on)
+  skin?: { kind: 'dot'; grooveShadow?: string; knobShadow?: string } | { kind: 'material'; gap: string };
 }) {
   const n = Math.max(2, count);
   const len = useSharedValue(1); // usable length = width - THUMB (thumb centre runs from THUMB/2 to width - THUMB/2)
@@ -140,7 +144,13 @@ export function DetentSlider({
         }}
       >
         {/* track, inset by half a thumb so the stops sit under the thumb's centre */}
-        <View pointerEvents="none" style={{ marginHorizontal: THUMB / 2, height: 4, borderRadius: 2, backgroundColor: track, overflow: 'hidden' }}>
+        <View
+          pointerEvents="none"
+          style={[
+            { marginHorizontal: THUMB / 2, height: 4, borderRadius: 2, backgroundColor: track, overflow: 'hidden' },
+            skin?.kind === 'dot' ? { height: 14, borderRadius: 7, boxShadow: skin.grooveShadow } : skin?.kind === 'material' ? { height: 16, borderRadius: 8 } : null,
+          ]}
+        >
           <Animated.View style={[{ position: 'absolute', left: 0, top: 0, bottom: 0, right: 0, backgroundColor: fill }, fillStyle]} />
         </View>
         {/* stop dots */}
@@ -148,14 +158,27 @@ export function DetentSlider({
           {Array.from({ length: n }, (_, i) => (
             <View
               key={i}
-              style={{ position: 'absolute', top: 20 - 4, left: `${(i / (n - 1)) * 100}%`, marginLeft: -4, width: 8, height: 8, borderRadius: 4, backgroundColor: dot }}
+              style={
+                skin
+                  ? { position: 'absolute', top: 20 - 2, left: `${(i / (n - 1)) * 100}%`, marginLeft: i === 0 ? 5 : i === n - 1 ? -9 : -2, width: 4, height: 4, borderRadius: 2, backgroundColor: dot }
+                  : { position: 'absolute', top: 20 - 4, left: `${(i / (n - 1)) * 100}%`, marginLeft: -4, width: 8, height: 8, borderRadius: 4, backgroundColor: dot }
+              }
             />
           ))}
         </View>
-        <Animated.View
-          pointerEvents="none"
-          style={[{ position: 'absolute', left: 0, top: 20 - THUMB / 2, width: THUMB, height: THUMB, borderRadius: THUMB / 2, backgroundColor: thumb }, thumbStyle]}
-        />
+        {skin?.kind === 'material' ? (
+          <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: 0, top: 0, width: THUMB, height: 40, alignItems: 'center', justifyContent: 'center' }, thumbStyle]}>
+            <View style={{ position: 'absolute', width: 16, height: 16, backgroundColor: skin.gap }} />
+            <View style={{ width: 4, height: 40, borderRadius: 2, backgroundColor: thumb }} />
+          </Animated.View>
+        ) : skin?.kind === 'dot' ? (
+          <Animated.View pointerEvents="none" style={[{ position: 'absolute', left: -3, top: 20 - 15, width: 30, height: 30, borderRadius: 15, backgroundColor: thumb, boxShadow: skin.knobShadow }, thumbStyle]} />
+        ) : (
+          <Animated.View
+            pointerEvents="none"
+            style={[{ position: 'absolute', left: 0, top: 20 - THUMB / 2, width: THUMB, height: THUMB, borderRadius: THUMB / 2, backgroundColor: thumb }, thumbStyle]}
+          />
+        )}
       </View>
     </GestureDetector>
   );

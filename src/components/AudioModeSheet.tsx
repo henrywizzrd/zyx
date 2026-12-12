@@ -18,6 +18,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useT } from '../i18n';
 import { useTheme } from '../theme/ThemeProvider';
 import { popMode } from '../theme/pop';
+import { skinMode } from '../theme/skin';
 import { FxSpeed, setFxMode, setFxSpeed, useFxMode, useFxSpeed } from '../player/fxEngine';
 import { cancelSleepTimer, sleepAtEndOfTrack, sleepMinutes, useSleepTimer } from '../player/sleepTimer';
 import { useActionSheet } from './ActionSheet';
@@ -102,8 +103,16 @@ function Stack() {
   const { accent, onAccent } = theme.colors;
   // Glass looks: dark see-through tiles with white text whatever the app's light / dark mode (Tyson 07/12: white
   // tiles over the player looked wrong in light mode). Pop: white tiles with ink, as before
-  const text = popMode.on ? popMode.ink : '#FFFFFF';
-  const textSecondary = popMode.on ? 'rgba(17,17,17,0.6)' : 'rgba(255,255,255,0.65)';
+  // Dot and Material (12/12, mock zyx-audio-mode-dot-material): the popup wears the app's style instead of dark tiles.
+  //   Dot       tiles and the pill are raised; icon wells, the switch track, the chips and the slider groove are pressed
+  //             in; a tile that is on is one step darker (light) or lighter (dark) and its switch / chip shows the red dot
+  //   Material  tonal tiles, squared icon blocks, the Material switch with a tick, an outlined chip, the thick slider;
+  //             a tile that is on takes the accent's container colour
+  const sk = skinMode.id;
+  const L = skinMode.look;
+  const C = theme.colors;
+  const text = popMode.on ? popMode.ink : sk ? C.text : '#FFFFFF';
+  const textSecondary = popMode.on ? 'rgba(17,17,17,0.6)' : sk ? C.textSecondary : 'rgba(255,255,255,0.65)';
   const sleepShort = sleep.kind === 'off' ? t('am.off') : sleep.kind === 'endOfTrack' ? t('sleep.chipEnd') : sleep.minutes === 60 ? t('am.hour') : t('sleep.chipMin', { n: sleep.minutes });
   const sleepSub = sleep.kind === 'off' ? t('am.off') : sleep.kind === 'endOfTrack' ? t('am.stopsEnd') : t('sleep.tileLeft', { n: sleepLeftMinutes(sleep) });
   const pickSleep = (v: number | 'end' | 'off' | 'custom') => {
@@ -138,11 +147,32 @@ function Stack() {
     { label: t('am.custom'), v: 'custom', on: sleep.kind === 'at' && !PRESETS.includes(sleep.minutes) },
   ];
   const sleepOn = sleep.kind !== 'off';
+  const chipFg = skinMode.id === 'material' ? (sleepOn ? theme.colors.onAccent : theme.colors.text) : skinMode.id === 'dot' ? theme.colors.text : sleepOn && !popMode.on ? '#FFFFFF' : '#1B1B1B'; // the sleep chip's text
 
   const ink = popMode.ink;
-  const onSkin = pop ? { backgroundColor: accent, borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: accent };
-  const icBase = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink } : { backgroundColor: 'rgba(255,255,255,0.92)' };
-  const menuSkin = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` } : { backgroundColor: 'rgba(38,38,44,0.97)', boxShadow: '0px 16px 40px rgba(0,0,0,0.45)' };
+  const dotSk = sk === 'dot';
+  const matSk = sk === 'material';
+  const offSkin = pop ? styles.popEdge : dotSk ? { backgroundColor: L.up, boxShadow: L.upShadow } : matSk ? { backgroundColor: skinMode.dark ? L.dn : C.bg } : null;
+  const tileBg = matSk ? (skinMode.dark ? L.dn : C.bg) : L.up;
+  const onSkin = pop
+    ? { backgroundColor: accent, borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` }
+    : dotSk
+      ? { backgroundColor: skinMode.dark ? '#2B2B2B' : '#E3E3DF', boxShadow: L.upShadow }
+      : matSk
+        ? { backgroundColor: L.tint }
+        : { backgroundColor: accent };
+  const onText = sk ? C.text : onAccent; // text on a tile that is on
+  const icBase = pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: ink } : dotSk ? { backgroundColor: L.dn, boxShadow: L.dnShadow } : matSk ? { backgroundColor: L.tonal, borderRadius: 16 } : { backgroundColor: 'rgba(255,255,255,0.92)' };
+  const icOn = pop || dotSk ? icBase : matSk ? { backgroundColor: accent, borderRadius: 16 } : { backgroundColor: 'rgba(27,27,27,0.12)' }; // the icon well of a tile that is on
+  const icFg = sk ? C.text : '#1B1B1B';
+  const icOnFg = matSk ? onAccent : icFg;
+  // the pressed-in parts of a tile: switch track, sleep chip
+  const sunk = dotSk ? { backgroundColor: L.dn, boxShadow: L.dnShadow } : null;
+  const menuSkin = pop
+    ? { backgroundColor: '#FFFFFF', borderWidth: 2.5, borderColor: ink, boxShadow: `4px 4px 0px ${ink}` }
+    : sk
+      ? { backgroundColor: L.float, boxShadow: L.floatShadow }
+      : { backgroundColor: 'rgba(38,38,44,0.97)', boxShadow: '0px 16px 40px rgba(0,0,0,0.45)' };
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
@@ -154,14 +184,14 @@ function Stack() {
           <View collapsable={false} style={{ gap: 10 }}>
           <Piece i={0} drag={drag} out={out} reduced={reduced}>
             <View style={styles.handleZone}>
-              <View style={[styles.handle, { backgroundColor: pop ? ink : 'rgba(255,255,255,0.7)' }]} />
+              <View style={[styles.handle, { backgroundColor: pop ? ink : sk ? 'rgba(255,255,255,0.8)' : 'rgba(255,255,255,0.7)' }]} />
             </View>
           </Piece>
           <Piece i={1} drag={drag} out={out} reduced={reduced}>
-            <View style={[styles.pill, pop && styles.popEdge]}>
-              {!pop && <DarkGlass radius={33} />}
-              <View style={[styles.icon, { width: 50, height: 50, borderRadius: 25 }, icBase]}>
-                <Ionicons name="headset-outline" size={22} color="#1B1B1B" />
+            <View style={[styles.pill, offSkin]}>
+              {!pop && !sk && <DarkGlass radius={33} />}
+              <View style={[styles.icon, { width: 50, height: 50 }, icBase, { borderRadius: 25 }, matSk && { backgroundColor: accent }]}>
+                <Ionicons name="headset-outline" size={22} color={matSk ? onAccent : icFg} />
               </View>
               <View style={{ flex: 1, minWidth: 0 }}>
                 <Text style={{ color: text, fontSize: 16, fontWeight: '700' }}>{t('fx.title')}</Text>
@@ -174,43 +204,72 @@ function Stack() {
           </GestureDetector>
           <View style={[styles.row, { zIndex: sleepOpen ? 5 : 1 }]}>
             <Piece i={2} drag={drag} out={out} reduced={reduced} style={{ flex: 1 }}>
-              <Tap kind="card" radius={28} haptic="select" onPress={() => setFxMode(eight ? 'off' : '8d')} accessibilityLabel={t('am.8d')} accessibilityState={{ checked: eight }} style={[styles.tile, eight ? onSkin : pop && styles.popEdge]}>
-                {!eight && !pop && <DarkGlass radius={28} />}
+              <Tap kind="card" radius={28} haptic="select" onPress={() => setFxMode(eight ? 'off' : '8d')} accessibilityLabel={t('am.8d')} accessibilityState={{ checked: eight }} style={[styles.tile, eight ? onSkin : offSkin]}>
+                {!eight && !pop && !sk && <DarkGlass radius={28} />}
                 <View style={styles.tileTop}>
-                  <View style={[styles.icon, eight && !pop ? { backgroundColor: 'rgba(27,27,27,0.12)' } : icBase]}>
-                    <Ionicons name="radio-outline" size={20} color="#1B1B1B" />
+                  <View style={[styles.icon, eight ? icOn : icBase]}>
+                    <Ionicons name="radio-outline" size={20} color={eight ? icOnFg : icFg} />
                   </View>
-                  <View style={[styles.sw, eight ? { backgroundColor: pop ? ink : '#1B1B1B' } : { backgroundColor: pop ? '#FFFFFF' : 'rgba(255,255,255,0.9)' }, pop && { borderWidth: 2, borderColor: ink }]}>
-                    <View style={[styles.knob, { transform: [{ translateX: eight ? 26 : 0 }], backgroundColor: eight ? (pop ? accent : '#FFFFFF') : pop ? ink : '#1B1B1B' }]} />
-                  </View>
+                  {dotSk ? (
+                    <View style={[styles.sw, sunk]}>
+                      <View style={[styles.knob, { transform: [{ translateX: eight ? 26 : 0 }], backgroundColor: L.knob, boxShadow: L.knobShadow, alignItems: 'center', justifyContent: 'center' }]}>
+                        {eight && <View style={[styles.red, { backgroundColor: C.accentText }]} />}
+                      </View>
+                    </View>
+                  ) : matSk ? (
+                    <View style={[styles.matSw, eight ? { backgroundColor: accent, borderColor: accent } : { backgroundColor: L.float, borderColor: C.textSecondary }]}>
+                      <View style={eight ? [styles.matKnobOn, { backgroundColor: onAccent }] : [styles.matKnob, { backgroundColor: C.textSecondary }]}>
+                        {eight && <Ionicons name="checkmark" size={15} color={accent} />}
+                      </View>
+                    </View>
+                  ) : (
+                    <View style={[styles.sw, eight ? { backgroundColor: pop ? ink : '#1B1B1B' } : { backgroundColor: pop ? '#FFFFFF' : 'rgba(255,255,255,0.9)' }, pop && { borderWidth: 2, borderColor: ink }]}>
+                      <View style={[styles.knob, { transform: [{ translateX: eight ? 26 : 0 }], backgroundColor: eight ? (pop ? accent : '#FFFFFF') : pop ? ink : '#1B1B1B' }]} />
+                    </View>
+                  )}
                 </View>
                 <View>
-                  <Text style={{ color: eight ? onAccent : text, fontSize: 17, fontWeight: '700' }}>{t('am.8d')}</Text>
-                  <Text style={{ color: eight ? onAccent : textSecondary, fontSize: 13, marginTop: 2, opacity: eight ? 0.75 : 1 }}>{eight ? t('am.8dSub') : t('am.off')}</Text>
+                  <Text style={{ color: eight ? onText : text, fontSize: 17, fontWeight: '700' }}>{t('am.8d')}</Text>
+                  <Text style={{ color: eight ? onText : textSecondary, fontSize: 13, marginTop: 2, opacity: eight ? 0.75 : 1 }}>{eight ? t('am.8dSub') : t('am.off')}</Text>
                 </View>
               </Tap>
             </Piece>
             <Piece i={3} drag={drag} out={out} reduced={reduced} style={{ flex: 1 }}>
-              <Tap kind="card" radius={28} onPress={() => setSleepOpen((o) => !o)} accessibilityLabel={t('sleep.tile')} style={[styles.tile, sleepOn ? onSkin : pop && styles.popEdge]}>
-                {!sleepOn && !pop && <DarkGlass radius={28} />}
+              <Tap kind="card" radius={28} onPress={() => setSleepOpen((o) => !o)} accessibilityLabel={t('sleep.tile')} style={[styles.tile, sleepOn ? onSkin : offSkin]}>
+                {!sleepOn && !pop && !sk && <DarkGlass radius={28} />}
                 <View style={styles.tileTop}>
-                  <View style={[styles.icon, sleepOn && !pop ? { backgroundColor: 'rgba(27,27,27,0.12)' } : icBase]}>
-                    <Ionicons name={sleepOn ? 'moon' : 'moon-outline'} size={19} color="#1B1B1B" />
+                  <View style={[styles.icon, sleepOn ? icOn : icBase]}>
+                    <Ionicons name={sleepOn ? 'moon' : 'moon-outline'} size={19} color={sleepOn ? icOnFg : icFg} />
                   </View>
-                  <View style={[styles.sleepPill, sleepOn ? { backgroundColor: pop ? '#FFFFFF' : '#1B1B1B' } : { backgroundColor: pop ? '#FFFFFF' : 'rgba(255,255,255,0.9)' }, pop && { borderWidth: 2, borderColor: ink }]}>
-                    <Text numberOfLines={1} style={{ color: sleepOn && !pop ? '#FFFFFF' : '#1B1B1B', fontSize: 12.5, fontWeight: '700', maxWidth: 70 }}>{sleepShort}</Text>
-                    <Ionicons name={sleepOpen ? 'chevron-up' : 'chevron-down'} size={10} color={sleepOn && !pop ? '#FFFFFF' : '#1B1B1B'} />
+                  <View
+                    style={[
+                      styles.sleepPill,
+                      dotSk
+                        ? sunk
+                        : matSk
+                          ? sleepOn
+                            ? { backgroundColor: accent, borderRadius: 10 }
+                            : { borderWidth: 1, borderColor: C.textSecondary, borderRadius: 10 }
+                          : sleepOn
+                            ? { backgroundColor: pop ? '#FFFFFF' : '#1B1B1B' }
+                            : { backgroundColor: pop ? '#FFFFFF' : 'rgba(255,255,255,0.9)' },
+                      pop && { borderWidth: 2, borderColor: ink },
+                    ]}
+                  >
+                    {dotSk && sleepOn && <View style={[styles.red, { backgroundColor: C.accentText }]} />}
+                    <Text numberOfLines={1} style={{ color: chipFg, fontSize: 12.5, fontWeight: '700', maxWidth: 70 }}>{sleepShort}</Text>
+                    <Ionicons name={sleepOpen ? 'chevron-up' : 'chevron-down'} size={10} color={chipFg} />
                   </View>
                 </View>
                 <View>
-                  <Text style={{ color: sleepOn ? onAccent : text, fontSize: 17, fontWeight: '700' }}>{t('sleep.tile')}</Text>
-                  <Text numberOfLines={1} style={{ color: sleepOn ? onAccent : textSecondary, fontSize: 13, marginTop: 2, opacity: sleepOn ? 0.75 : 1 }}>{sleepSub}</Text>
+                  <Text style={{ color: sleepOn ? onText : text, fontSize: 17, fontWeight: '700' }}>{t('sleep.tile')}</Text>
+                  <Text numberOfLines={1} style={{ color: sleepOn ? onText : textSecondary, fontSize: 13, marginTop: 2, opacity: sleepOn ? 0.75 : 1 }}>{sleepSub}</Text>
                 </View>
               </Tap>
               {sleepOpen && (
                 <Animated.View style={[styles.sleepMenu, menuSkin]}>
                   {sleepOpts.map((o) => (
-                    <Tap key={String(o.v)} kind="row" radius={13} haptic="select" onPress={() => pickSleep(o.v)} style={[styles.sleepRow, o.on && { backgroundColor: pop ? '#FFE45C' : 'rgba(255,255,255,0.12)' }]}>
+                    <Tap key={String(o.v)} kind="row" radius={13} haptic="select" onPress={() => pickSleep(o.v)} style={[styles.sleepRow, o.on && { backgroundColor: pop ? '#FFE45C' : dotSk ? L.dn : matSk ? L.tonal : 'rgba(255,255,255,0.12)' }]}>
                       <Text style={{ color: pop ? ink : text, fontSize: 14, fontWeight: '600' }}>{o.label}</Text>
                       {o.on && <Ionicons name="checkmark" size={16} color={pop ? ink : text} />}
                     </Tap>
@@ -220,12 +279,12 @@ function Stack() {
             </Piece>
           </View>
           <Piece i={4} drag={drag} out={out} reduced={reduced}>
-            <View style={[styles.tile, styles.speedTile, pop && styles.popEdge]}>
-              {!pop && <DarkGlass radius={28} />}
+            <View style={[styles.tile, styles.speedTile, offSkin]}>
+              {!pop && !sk && <DarkGlass radius={28} />}
               <View style={[styles.tileTop, { alignItems: 'center' }]}>
                 <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
                   <View style={[styles.icon, icBase]}>
-                    <Ionicons name="speedometer-outline" size={20} color="#1B1B1B" />
+                    <Ionicons name="speedometer-outline" size={20} color={icFg} />
                   </View>
                   <View>
                     <Text style={{ color: text, fontSize: 17, fontWeight: '700' }}>{t('am.speed')}</Text>
@@ -241,10 +300,11 @@ function Stack() {
                   onSelect={(i) => {
                     if (STOPS[i] !== speed) setFxSpeed(STOPS[i]);
                   }}
-                  fill={pop ? ink : accent}
-                  thumb="#FFFFFF"
-                  track={pop ? 'rgba(27,27,27,0.25)' : 'rgba(255,255,255,0.3)'}
-                  dot={pop ? 'rgba(27,27,27,0.4)' : 'rgba(255,255,255,0.6)'}
+                  fill={pop ? ink : dotSk ? C.text : accent}
+                  thumb={dotSk ? L.knob : matSk ? accent : '#FFFFFF'}
+                  track={pop ? 'rgba(27,27,27,0.25)' : dotSk ? L.dn : matSk ? L.tonal : 'rgba(255,255,255,0.3)'}
+                  dot={pop ? 'rgba(27,27,27,0.4)' : sk ? C.textSecondary : 'rgba(255,255,255,0.6)'}
+                  skin={dotSk ? { kind: 'dot', grooveShadow: L.dnShadow, knobShadow: L.knobShadow } : matSk ? { kind: 'material', gap: tileBg } : undefined}
                 />
                 <View style={{ marginHorizontal: 12, height: 16 }}>
                   {STOPS.map((_, i) => {
@@ -295,6 +355,10 @@ const styles = StyleSheet.create({
   icon: { width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center' },
   sw: { width: 58, height: 32, borderRadius: 16, padding: 3 },
   knob: { width: 26, height: 26, borderRadius: 13 },
+  red: { width: 8, height: 8, borderRadius: 4 },
+  matSw: { width: 52, height: 32, borderRadius: 16, borderWidth: 2, justifyContent: 'center' },
+  matKnob: { width: 16, height: 16, borderRadius: 8, marginLeft: 6 },
+  matKnobOn: { width: 24, height: 24, borderRadius: 12, marginLeft: 22, alignItems: 'center', justifyContent: 'center' },
   sleepPill: { height: 32, paddingLeft: 12, paddingRight: 10, borderRadius: 16, flexDirection: 'row', alignItems: 'center', gap: 6 },
   sleepMenu: { position: 'absolute', right: 10, bottom: 120, width: 170, padding: 6, borderRadius: 20 },
   outChip: { height: 38, paddingLeft: 10, paddingRight: 12, borderRadius: 19, flexDirection: 'row', alignItems: 'center', gap: 6 },
@@ -346,7 +410,16 @@ function OutputChip({ fg }: { fg: string }) {
       haptic="select"
       onPress={() => ap.showRoutePicker({ prioritizesVideoDevices: false })}
       accessibilityLabel={`${t('am.output')}: ${name}`}
-      style={[styles.outChip, pop ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: popMode.ink } : { backgroundColor: 'rgba(255,255,255,0.14)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.3)' }]}
+      style={[
+        styles.outChip,
+        pop
+          ? { backgroundColor: '#FFFFFF', borderWidth: 2, borderColor: popMode.ink }
+          : skinMode.id === 'dot'
+            ? { backgroundColor: skinMode.look.dn, boxShadow: skinMode.look.dnShadow }
+            : skinMode.id === 'material'
+              ? { backgroundColor: skinMode.look.tonal, borderRadius: 10 }
+              : { backgroundColor: 'rgba(255,255,255,0.14)', borderWidth: StyleSheet.hairlineWidth, borderColor: 'rgba(255,255,255,0.3)' },
+      ]}
     >
       <Ionicons name="tv-outline" size={15} color={fg} />
       <Text numberOfLines={1} style={{ color: fg, fontSize: 12.5, fontWeight: '700', maxWidth: 110 }}>{name}</Text>
