@@ -54,20 +54,20 @@ async function loadTaste(because: (a: string) => string): Promise<Item[]> {
   return items;
 }
 
-export function SearchDiscover({ availW }: { availW?: number } = {}) {
+// What the discover block shows and does: the chosen tab, its items, and how an item is opened.
+// enabled = false: nothing is loaded (the sideways screen keeps one of these for its two columns, and must not load
+// anything while the phone is upright, where SearchDiscover keeps its own).
+export function useDiscover(enabled = true) {
   const { theme } = useTheme();
   const t = useT();
-  const reduced = useReducedMotion();
-  const { width, height } = useWindowDimensions();
   const { playTrack } = usePlayerPick('playTrack');
   const songMenu = useSongMenu();
   const { open } = useOpenContext();
-  const { text, textSecondary } = theme.colors;
   const [tab, setTab] = useState<Tab>('taste');
   const [data, setData] = useState<Partial<Record<Tab, Item[] | 'failed'>>>({});
 
   useEffect(() => {
-    if (data[tab]) return;
+    if (!enabled || data[tab]) return;
     let alive = true;
     const job: Promise<Item[]> =
       tab === 'taste'
@@ -85,14 +85,27 @@ export function SearchDiscover({ availW }: { availW?: number } = {}) {
     return () => {
       alive = false;
     };
-  }, [tab]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tab, enabled]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const cur = data[tab];
   const items = Array.isArray(cur) ? cur : [];
-  const hero = items.slice(0, 6);
-  const rest = items.slice(6, 16);
   const playable = items.map((i) => i.track).filter(Boolean) as Track[];
   const go = (i: Item) => (i.track ? playTrack(i.track, playable.length ? playable : [i.track]) : i.recent ? open(i.recent) : undefined);
+  const long = (i: Item) => (i.track ? () => songMenu(i.track!) : undefined);
+  return { tab, setTab, cur, items, go, long };
+}
+type Discover = ReturnType<typeof useDiscover>;
+
+export function SearchDiscover({ availW }: { availW?: number } = {}) {
+  const { theme } = useTheme();
+  const t = useT();
+  const reduced = useReducedMotion();
+  const { width, height } = useWindowDimensions();
+  const songMenu = useSongMenu();
+  const { text, textSecondary } = theme.colors;
+  const { tab, setTab, cur, items, go } = useDiscover();
+  const hero = items.slice(0, 6);
+  const rest = items.slice(6, 16);
 
   // card size: what is left beside the rail, minus a peek of the next card
   // sideways (11/12): the column is narrower than the window and the screen is short — the card takes its width from
@@ -181,6 +194,94 @@ export function SearchDiscover({ availW }: { availW?: number } = {}) {
   );
 }
 
+// ---- Sideways (12/12, mock zyx-search-sideways + Tyson: "the pictures half the size, spread downwards"):
+//   left column  = a For you / Hot / Recent switch and the list of the tab (DiscoverSide)
+//   right column = the tab's first eight items as a two-column grid of small cover cards that scrolls down (DiscoverGrid)
+// The upright rail of rotated words is not used here, and a card's caption is plain text (no pill over the picture).
+const TABS: Tab[] = ['taste', 'hot', 'recent'];
+const GRID = 8;
+export function DiscoverSide({ d }: { d: Discover }) {
+  const { theme } = useTheme();
+  const t = useT();
+  const { text, textSecondary } = theme.colors;
+  const L = skinMode.look;
+  const dot = skinMode.id === 'dot';
+  const mat = skinMode.id === 'material';
+  const track = dot ? { backgroundColor: L.dn, boxShadow: L.dnShadow } : mat ? { backgroundColor: L.tonal } : { backgroundColor: theme.colors.surface };
+  const knob = dot ? { backgroundColor: L.knob, boxShadow: L.knobShadow } : mat ? { backgroundColor: theme.colors.accent } : { backgroundColor: theme.colors.skeleton };
+  const rest = d.items.slice(GRID, GRID + 12);
+  return (
+    <View style={{ marginTop: 12 }}>
+      <View style={[styles.seg, track]}>
+        {TABS.map((id) => {
+          const on = d.tab === id;
+          return (
+            <Tap key={id} kind="button" radius={15} haptic="select" onPress={() => d.setTab(id)} accessibilityRole="tab" accessibilityState={{ selected: on }} style={[styles.segItem, on && knob]}>
+              <Text numberOfLines={1} style={{ color: on ? (mat ? theme.colors.onAccent : text) : textSecondary, fontSize: 13.5, fontWeight: on ? '700' : '500' }}>{t(`search.tab.${id}` as never)}</Text>
+            </Tap>
+          );
+        })}
+      </View>
+      <View style={{ marginTop: 6 }}>
+        {rest.map((i) => (
+          <Tap key={i.key} kind="row" radius={14} onPress={() => d.go(i)} onLongPress={d.long(i)} accessibilityLabel={i.title} style={[styles.row, { paddingVertical: 6, gap: 12 }]}>
+            <View style={[styles.rowCover, { width: 44, height: 44, borderRadius: 11, backgroundColor: theme.colors.skeleton }]}>{!!i.thumb && <Image source={{ uri: i.thumb }} style={StyleSheet.absoluteFill} />}</View>
+            <View style={{ flex: 1, minWidth: 0 }}>
+              <Text numberOfLines={1} style={{ color: text, fontSize: 14.5, fontWeight: '700' }}>{i.title}</Text>
+              <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12.5, marginTop: 1 }}>{i.sub}</Text>
+            </View>
+          </Tap>
+        ))}
+      </View>
+    </View>
+  );
+}
+
+export function DiscoverGrid({ d, availW }: { d: Discover; availW: number }) {
+  const { theme } = useTheme();
+  const t = useT();
+  const { textSecondary } = theme.colors;
+  const GAP = 10;
+  const w = Math.max(96, Math.floor((availW - GAP) / 2));
+  const h = Math.round(Math.min(w * 1.12, 176));
+  const grid = d.items.slice(0, GRID);
+  if (d.cur === undefined)
+    return (
+      <View style={[styles.skel, { height: h, backgroundColor: theme.colors.skeleton }]}>
+        <ActivityIndicator color={textSecondary} />
+      </View>
+    );
+  if (d.cur === 'failed' || grid.length === 0)
+    return (
+      <View style={[styles.skel, { height: h, borderWidth: 1, borderStyle: 'dashed', borderColor: theme.colors.border }]}>
+        <Ionicons name={d.cur === 'failed' ? 'cloud-offline-outline' : 'musical-notes-outline'} size={26} color={textSecondary} />
+        <Text style={{ color: textSecondary, fontSize: 13, textAlign: 'center', marginTop: 8, paddingHorizontal: 18 }}>{t(d.cur === 'failed' ? 'search.discoverFail' : d.tab === 'taste' ? 'search.tasteEmpty' : 'search.nothingYet')}</Text>
+      </View>
+    );
+  return (
+    <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: GAP }}>
+      {grid.map((i) => (
+        <Tap key={i.key} kind="card" radius={22} onPress={() => d.go(i)} onLongPress={d.long(i)} accessibilityLabel={i.title} style={[styles.card, { width: w, height: h, borderRadius: 22 }]}>
+          {i.thumb ? <SmartImage url={i.thumb} size={Math.round(w * 2.5)} style={StyleSheet.absoluteFill} /> : <View style={[StyleSheet.absoluteFill, { backgroundColor: i.track?.color ?? '#2A2D34' }]} />}
+          <LinearGradient colors={['rgba(0,0,0,0)', 'rgba(0,0,0,0.74)']} locations={[0.3, 1]} style={StyleSheet.absoluteFill} />
+          <View style={{ position: 'absolute', left: 12, right: 12, bottom: 11 }}>
+            {!!i.tag && <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.8)', fontSize: 11, marginBottom: 3 }}>{i.tag}</Text>}
+            <View style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
+              <View style={{ flex: 1, minWidth: 0 }}>
+                <Text numberOfLines={2} style={{ color: '#FFFFFF', fontSize: 15.5, fontWeight: '700', lineHeight: 19 }}>{i.title}</Text>
+                <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.85)', fontSize: 12.5, marginTop: 1 }}>{i.sub}</Text>
+              </View>
+              <View style={styles.playSm}>
+                <Ionicons name={i.track ? 'play' : 'arrow-forward'} size={14} color="#FFFFFF" style={{ marginLeft: i.track ? 1.5 : 0 }} />
+              </View>
+            </View>
+          </View>
+        </Tap>
+      ))}
+    </View>
+  );
+}
+
 // One big cover card. The middle card is full size; cards to the sides shrink to 92% and dim, following the swipe
 function HeroCard({ item, index, x, step, w, h, reduced, onPlay, onLong }: { item: Item; index: number; x: SharedValue<number>; step: number; w: number; h: number; reduced: boolean; onPlay: () => void; onLong?: () => void }) {
   const { theme } = useTheme();
@@ -241,6 +342,9 @@ const styles = StyleSheet.create({
   cardText: { position: 'absolute', left: 16, right: 16, bottom: 16 },
   tag: { alignSelf: 'flex-start', backgroundColor: 'rgba(0,0,0,0.38)', borderRadius: 10, paddingHorizontal: 8, paddingVertical: 3, marginBottom: 8, maxWidth: '100%' },
   play: { width: 44, height: 44, borderRadius: 22, borderWidth: 2, borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center', marginTop: 12 },
+  playSm: { width: 30, height: 30, borderRadius: 15, borderWidth: 1.5, borderColor: '#FFFFFF', alignItems: 'center', justifyContent: 'center' },
+  seg: { flexDirection: 'row', height: 38, borderRadius: 19, padding: 4 },
+  segItem: { flex: 1, borderRadius: 15, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 4 },
   // no glass behind the list (08/12): it sits straight on the page like the YouTube results
   panel: { marginTop: 22, paddingBottom: 18 },
   panelLabel: { width: 160, textAlign: 'center', fontSize: 13.5, fontWeight: '700', transform: [{ rotate: '-90deg' }], marginTop: 70 },

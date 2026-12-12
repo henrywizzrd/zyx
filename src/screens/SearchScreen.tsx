@@ -10,7 +10,8 @@ import { onSearchFocusRequest, takePeopleRequest } from './searchFocus';
 import { useRenderProbe } from '../components/JankMonitor';
 import { Tap } from '../components/Tap';
 import { Stagger } from '../components/Stagger';
-import { SearchDiscover } from '../components/search/SearchDiscover';
+import { DiscoverGrid, DiscoverSide, SearchDiscover, useDiscover } from '../components/search/SearchDiscover';
+import RNMaskedView from '@react-native-masked-view/masked-view';
 import { SearchFocus } from '../components/search/SearchFocus';
 import { SearchRail } from '../components/search/SearchRail';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
@@ -33,6 +34,8 @@ import { cacheGet, cacheSet, kvGet, kvSet, useDbVersion } from '../data/db';
 import { searchUsers, UserRow } from '../data/community';
 
 // Lịch sử tìm kiếm: các từ khoá gần đây (mới nhất trước), hiện khi bấm vào ô tìm kiếm còn trống
+// the library's types do not match React 19 yet, so it is cast to use it as a normal component
+const MaskedView = RNMaskedView as unknown as React.ComponentType<any>;
 const HISTORY = 'search:history';
 const HISTORY_MAX = 12;
 const addHistory = (q: string) => {
@@ -153,6 +156,7 @@ export function SearchScreen() {
   });
   useDockCollapse(searchY);
   const { theme, landscape } = useTheme();
+  const disc = useDiscover(landscape); // sideways: the discover block is split over the two columns
   const rotEnter = useRotateEnter();
   useEffect(() => {
     const id = setTimeout(warmUp, 250); // để màn hình Tìm kiếm hiện ra trước rồi mới làm
@@ -361,7 +365,9 @@ export function SearchScreen() {
   };
 
   // Kết quả hàng đầu: thẻ lớn
-  const renderTop = (top: Card, playable: Track[]) => {
+  // compact (sideways, 12/12): one line high — cover, text, a round Play on the right — so the short screen keeps room
+  // for the artists under it
+  const renderTop = (top: Card, playable: Track[], compact = false) => {
     const round = top.kind === 'artist';
     // 08/12 (Tyson): a song as top result plays alone, so Autoplay fills the queue with recommendations; before, the
     // other search results (mostly re-uploads / slowed versions of the same song) became the queue
@@ -371,6 +377,21 @@ export function SearchScreen() {
       const l = shuffle ? [...list].sort(() => Math.random() - 0.5) : list;
       playTrack(l[0], l);
     };
+    if (compact)
+      return (
+        <Tap kind="card" radius={22} onPress={() => (top.song ? playTrack(toTrack(top.song), [toTrack(top.song)]) : openCard(top))} onLongPress={top.song ? () => songMenu(toTrack(top.song!)) : undefined} accessibilityLabel={top.title} style={[styles.topCard, { padding: 10, borderRadius: 22, marginBottom: 10, flexDirection: 'row', alignItems: 'center', gap: 12 }]}>
+          <FrostFill radius={22} />
+          {top.thumb ? <Image source={{ uri: top.thumb }} style={{ width: 64, height: 64, borderRadius: round ? 32 : 14, borderCurve: 'continuous' }} /> : <View style={{ width: 64, height: 64, borderRadius: round ? 32 : 14, backgroundColor: theme.colors.skeleton }} />}
+          <View style={{ flex: 1, minWidth: 0 }}>
+            <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 11.5 }}>{tr('search.topResult')}{kindLabel[top.kind as SuggestItem['kind']] ? ` · ${kindLabel[top.kind as SuggestItem['kind']]}` : ''}</Text>
+            <Text numberOfLines={1} style={{ color: top.song?.id === track.id ? accentText : text, fontSize: 17, fontWeight: '700', marginTop: 2 }}>{top.title}</Text>
+            {!!top.subtitle && <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 12.5, marginTop: 2 }}>{top.subtitle}</Text>}
+          </View>
+          <Tap kind="button" radius={21} haptic="light" onPress={() => play(false)} accessibilityLabel={tr('col.play')} style={{ width: 42, height: 42, borderRadius: 21, alignItems: 'center', justifyContent: 'center', backgroundColor: accent }}>
+            <Ionicons name="play" size={17} color={theme.colors.onAccent} style={{ marginLeft: 2 }} />
+          </Tap>
+        </Tap>
+      );
     return (
       <Tap
         kind="card"
@@ -659,7 +680,7 @@ export function SearchScreen() {
               const all = kind === 'all';
               // Tất cả: vài nghệ sĩ, vài bài, vài album. Lọc theo loại: chỉ loại đó, hiện hết
               const withSongs = kind === 'all' || kind === 'song';
-              const artists = kind === 'all' || kind === 'artist' ? results.artists.slice(0, all ? 3 : 40) : [];
+              const artists = landscape && all ? [] : kind === 'all' || kind === 'artist' ? results.artists.slice(0, all ? 3 : 40) : [];
               // Bài trong gợi ý lúc gõ mà kết quả không có (YouTube xếp loại khác nhau ở hai chỗ) thì vẫn đưa vào, để không bị "mất bài"
               const seen = new Set([...results.songs, ...results.videos].map((x) => x.id));
               if (results.top?.song) seen.add(results.top.song.id);
@@ -761,8 +782,11 @@ export function SearchScreen() {
   // phải = phần còn lại (thể loại, gợi ý khi đang gõ, danh sách kết quả). Mỗi bên cuộn riêng
   if (landscape) {
     const topCard = !userMode && showResults && resultsReady && results && kind === 'all' && results.top
-      ? renderTop(results.top, [...results.songs, ...results.videos].map(toTrack))
+      ? renderTop(results.top, [...results.songs, ...results.videos].map(toTrack), true)
       : null;
+    // 12/12: the matching artists sit under the top result (round pictures), not in the list on the right
+    const sideArtists = !userMode && showResults && resultsReady && results && kind === 'all' ? results.artists.slice(0, 4) : [];
+    const discover = !showHistory && !searching;
     // 11/12: when the top result is all there is, it goes to the wide column instead of leaving that column empty
     const lone = !!topCard && !!results && !(results.songs.length || results.videos.length || results.albums.length || results.artists.length);
     return (
@@ -771,14 +795,34 @@ export function SearchScreen() {
         topExtra={16}
         left={
           <>
-        <Text style={[{ color: text, fontSize: 26, fontWeight: '700', marginTop: 0 }, df]}>{tr('search.title')}</Text>
+            {/* with results on screen the title goes, to give its height to the results */}
+            {!showResults && <Text style={[{ color: text, fontSize: 26, fontWeight: '700', marginTop: 0 }, df]}>{tr('search.title')}</Text>}
             {searchBox}
-            {showResults && <View style={{ marginTop: 14 }}>{chipRow}</View>}
-            {topCard && !lone && <View style={{ marginTop: 6 }}>{topCard}</View>}
+            {showResults && (
+              // the chips fade out at the right edge instead of being cut mid-word
+              <MaskedView style={{ marginTop: 14 }} maskElement={<LinearGradient colors={['#000000', '#000000', 'transparent']} locations={[0, 0.84, 1]} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={{ flex: 1 }} />}>
+                {chipRow}
+              </MaskedView>
+            )}
+            {topCard && !lone && <View style={{ marginTop: 4 }}>{topCard}</View>}
+            {sideArtists.length > 0 && (
+              <View>
+                <Text style={{ color: text, fontSize: 14.5, fontWeight: '700', marginBottom: 8 }}>{tr('search.filter.artist')}</Text>
+                <View style={{ flexDirection: 'row', gap: 12 }}>
+                  {sideArtists.map((a) => (
+                    <Tap key={a.id} kind="button" radius={14} onPress={() => openCard(a)} accessibilityLabel={a.title} style={{ flex: 1, maxWidth: 72, alignItems: 'center' }}>
+                      {a.thumb ? <Image source={{ uri: a.thumb }} style={{ width: 52, height: 52, borderRadius: 26 }} /> : <View style={{ width: 52, height: 52, borderRadius: 26, backgroundColor: theme.colors.skeleton }} />}
+                      <Text numberOfLines={1} style={{ color: textSecondary, fontSize: 11.5, marginTop: 5 }}>{a.title}</Text>
+                    </Tap>
+                  ))}
+                </View>
+              </View>
+            )}
+            {discover && <DiscoverSide d={disc} />}
           </>
         }
         right={
-          showHistory ? <View>{historyList}</View> : !searching ? <View style={{ marginTop: -28 }} onLayout={(e) => setRightW(e.nativeEvent.layout.width)}><SearchDiscover availW={rightW} /></View> : !showResults ? <View style={{ marginTop: -12 }}>{suggestions}</View> : lone ? <View>{topCard}</View> : <View style={{ gap: 4 }}>{resultsBody}</View>
+          showHistory ? <View>{historyList}</View> : !searching ? <View onLayout={(e) => setRightW(e.nativeEvent.layout.width)}>{rightW > 0 && <DiscoverGrid d={disc} availW={rightW} />}</View> : !showResults ? <View style={{ marginTop: -12 }}>{suggestions}</View> : lone ? <View>{topCard}</View> : <View style={{ gap: 4 }}>{resultsBody}</View>
         }
       />
     );
