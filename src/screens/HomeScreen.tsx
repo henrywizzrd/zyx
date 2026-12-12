@@ -25,6 +25,7 @@ import { CLUSTER_H } from '../components/TopCluster';
 import { HEADER_GAP, HEADER_H, HEADER_SIDE, ScrollEdge, TabHeader } from '../components/TabHeader';
 import { StreakAvatar } from '../components/StreakAvatar';
 import { AlexBubble, BUBBLE_MIN } from '../components/AlexBubble';
+import { useAlexLook } from '../data/alex';
 import { useActionSheet as useHomeSheet } from '../components/ActionSheet';
 import { feedKey, useFeed } from '../components/FeedList';
 import type { Post } from '../data/social';
@@ -916,6 +917,7 @@ export function HomeScreen() {
   // Both pages stay built and are only shown / hidden, so nothing "enters" any more and the old slide never ran.
   // Now the page that comes on screen slides in from its side (UI thread). Slide only, never a fade: iOS Liquid
   // Glass does not redraw after its parent has been see-through (see the note on `enter` below).
+  const bubbleOn = useAlexLook().bubble !== false; // 12/12: the bubble can be turned off in Alex's page
   const [bubbleH, setBubbleH] = useState(BUBBLE_MIN); // Alex's bubble: the page keeps this much room under the header
   const swapX = useSharedValue(0); // sideways offset of the page under the bar while it comes in
   const reduceSwap = useReducedMotion();
@@ -1063,7 +1065,7 @@ export function HomeScreen() {
     >
       <HomeBento noGreeting greeting={t(greetingKey())} landscape={landscape} onDonate={openSupport} fontStyle={df} />
       {/* room for Alex's speech bubble, which floats over this spot (AlexBubble below) */}
-      {!landscape && <View style={{ height: bubbleH + 6 }} />}
+      {!landscape && bubbleOn && <View style={{ height: bubbleH + 6 }} />}
       {!offline && landscape && (
         <View style={{ marginTop: 14 }}>
           <HomeSwitcher value={tab} onChange={setTab} floating={false} />
@@ -1165,7 +1167,7 @@ export function HomeScreen() {
       </GlassScroll>
       {/* scroll-edge fade: above the list, under the switch and the header row */}
       <ScrollEdge y={homeY} top={rowTop} />
-      <AlexBubble y={homeY} top={rowTop + SWITCH_H + 10} width={winW - 32} onHeight={setBubbleH} />
+      {bubbleOn && <AlexBubble y={homeY} top={rowTop + SWITCH_H + 10} width={winW - 32} onHeight={setBubbleH} />}
       <Prof id="Home.bar">{pill}</Prof>
       {/* 08/12 header: Alex left, the Song / Feed switch (pill above) centred, avatar with streak right */}
       <TabHeader top={rowTop + (SWITCH_H - HEADER_H) / 2} center={<View />} right={<StreakAvatar badge={false} />} />

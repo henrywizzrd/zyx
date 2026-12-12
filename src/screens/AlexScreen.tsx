@@ -13,6 +13,7 @@ import { useContentInsets } from '../components/FloatingDock';
 import { FrostFill } from '../components/kit/FrostFill';
 import { GlassFill, glassShadow } from '../components/Glass';
 import { SegmentSwitch } from '../components/kit/LibrarySwitch';
+import { showToast } from '../components/toastBridge';
 import { Tap } from '../components/Tap';
 import { Alex } from '../components/Alex';
 import { useActionSheet } from '../components/ActionSheet';
@@ -89,7 +90,12 @@ export function AlexScreen() {
           <Text numberOfLines={1} style={{ color: text, fontSize: 18, fontWeight: '700' }}>{saved.name}</Text>
           <Ionicons name="pencil" size={14} color={textSecondary} />
         </Tap>
-        <View style={{ width: 42 }} />
+        {/* 12/12 (Tyson): turn Alex's speech bubble on Home off or on */}
+        {circle(saved.bubble === false ? 'chatbubble-outline' : 'chatbubble-ellipses', t('alex.bubble'), () => {
+          const on = saved.bubble === false;
+          pick({ bubble: on });
+          showToast(on ? 'alex.bubbleOn' : 'alex.bubbleOff');
+        })}
       </View>
 
       {/* stage: Alex and the line he says (09/12: the coloured floor light under him is gone — it read as a hard bar) */}

@@ -33,6 +33,7 @@ export interface AlexLook {
   solid: boolean;
   solidColor?: AlexSolid;
   accessory: AlexAccessory;
+  bubble?: boolean; // 12/12: false hides Alex's speech bubble on Home (on unless turned off in Alex's page)
   flat?: boolean; // 11/12: wear the flat 2D Alex (no Skia) in every style, for phones the 3D ball is heavy on
   seasonal: boolean; // (until 09/12) dress up by season; now always false — the Santa hat is an accessory like any other
   name: string;
