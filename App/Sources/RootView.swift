@@ -76,12 +76,29 @@ struct RootView: View {
 
     private var statusLine: String {
         if let error = engine.error { return "Couldn't play: \(error)" }
-        if engine.isLoading { return engine.serverFallback ? "Getting link (phone, then server)…" : "Getting link (phone only)…" }
+        if engine.isLoading && engine.viaServer == nil {
+            return engine.serverFallback ? "Getting link (phone, then server)…" : "Getting link (phone only)…"
+        }
+        let from: String
         switch engine.viaServer {
-        case true?: return "Link from: server"
-        case false?: return "Link from: phone"
+        case true?: from = "Link from: server"
+        case false?: from = "Link from: phone"
         case nil: return engine.queue.current == nil ? "Tap a song below" : ""
         }
+        return [from, engine.isLoading ? "Starting sound…" : timingLine].compactMap { $0 }.joined(separator: "\n")
+    }
+
+    /// e.g. "link 4.2s · sound 0.9s", or "link ready · sound 0.6s" when it was fetched ahead.
+    private var timingLine: String? {
+        let t = engine.timing
+        var parts: [String] = []
+        if t.prefetched {
+            parts.append("link ready")
+        } else if let link = t.linkSeconds {
+            parts.append("link " + String(format: "%.1fs", link))
+        }
+        if let sound = t.soundSeconds { parts.append("sound " + String(format: "%.1fs", sound)) }
+        return parts.isEmpty ? nil : parts.joined(separator: " · ")
     }
 
     private var controls: some View {

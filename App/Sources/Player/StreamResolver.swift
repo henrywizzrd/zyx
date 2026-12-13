@@ -1,5 +1,6 @@
 import Foundation
 import YouTubeKit
+import ZYXCore
 
 /// Turns a YouTube video ID into a playable audio URL.
 /// First on the phone itself; if that fails and the server fallback is on, through YouTubeKit's remote server
@@ -8,8 +9,9 @@ enum StreamResolver {
     struct Resolved {
         let url: URL
         let viaServer: Bool
-        let title: String?
-        let artwork: URL?
+        /// Real length from the stream address; nil if YouTube left it out.
+        let duration: Double?
+        let expires: Date?
     }
 
     enum Failure: LocalizedError {
@@ -27,23 +29,25 @@ enum StreamResolver {
     }
 
     private static func attempt(id: String, methods: [YouTube.ExtractionMethod], viaServer: Bool) async throws -> Resolved {
-        let video = YouTube(videoID: id, methods: methods)
-        let audio = try await video.streams.filterAudioOnly()
+        let audio = try await YouTube(videoID: id, methods: methods).streams.filterAudioOnly()
         guard let stream = audio.filter({ $0.fileExtension == .m4a }).highestAudioBitrateStream()
                 ?? audio.filter({ $0.isNativelyPlayable }).highestAudioBitrateStream()
         else { throw Failure.noAudio }
-        // Metadata always comes from the phone (the library ignores `methods` for it), so it may be missing.
-        let meta = try? await video.metadata
-        return Resolved(url: stream.url, viaServer: viaServer, title: meta?.title, artwork: meta?.thumbnail?.url)
+        return Resolved(
+            url: stream.url,
+            viaServer: viaServer,
+            duration: StreamURL.duration(of: stream.url),
+            expires: StreamURL.expiry(of: stream.url)
+        )
     }
 
-    /// Title only, for the list. Cheap enough to run for a handful of songs.
+    /// Title only, for the list. Runs apart from playback so it never delays the sound.
     static func title(id: String) async -> String? {
         try? await YouTube(videoID: id).metadata?.title
     }
 
-    /// YouTube's own thumbnail address, used when metadata has none.
-    static func fallbackArtwork(id: String) -> URL? {
-        URL(string: "https://i.ytimg.com/vi/\(id)/hqdefault.jpg")
+    /// YouTube's own thumbnails, best first. hq720 is 16:9 without black bars but not every video has it.
+    static func artworkCandidates(id: String) -> [URL] {
+        ["hq720", "mqdefault"].compactMap { URL(string: "https://i.ytimg.com/vi/\(id)/\($0).jpg") }
     }
 }
