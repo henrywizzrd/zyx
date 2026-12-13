@@ -42,11 +42,16 @@ final class PlayerEngine {
     @ObservationIgnored private var endObserver: NSObjectProtocol?
     @ObservationIgnored private var interruptionObserver: NSObjectProtocol?
     @ObservationIgnored private var loadTask: Task<Void, Never>?
-    @ObservationIgnored private var prefetchTask: Task<Void, Never>?
     @ObservationIgnored private var artworkImage: UIImage?
     @ObservationIgnored private var resumeAfterInterruption = false
-    /// Stream addresses fetched ahead of time, by video ID.
-    @ObservationIgnored private var ready: [String: StreamResolver.Resolved] = [:]
+    /// Stream addresses already fetched, by video ID: fetched ahead, or for a song played before. Kept on disk
+    /// (LinkCache) so a song played again, even after the app was closed, starts without asking YouTube.
+    @ObservationIgnored private var ready: [String: StreamResolver.Resolved] = LinkCache.load() {
+        didSet { LinkCache.save(ready) }
+    }
+    /// Addresses being fetched right now: a song asked for while its address is still being fetched ahead waits for
+    /// that same request instead of starting a second one.
+    @ObservationIgnored private var pending: [String: Task<StreamResolver.Resolved, Error>] = [:]
     @ObservationIgnored private var linkReadyAt: Date?
     @ObservationIgnored private var currentFromCache = false
     @ObservationIgnored private var endHandled = false
@@ -100,7 +105,6 @@ final class PlayerEngine {
     func playNext(_ id: String) {
         guard queue.current != nil else { play([id]); return }
         queue.insertNext(id)
-        ready.removeAll()
         prefetchNext()
         updateNowPlaying()
     }
@@ -170,7 +174,6 @@ final class PlayerEngine {
         shuffled.toggle()
         if shuffled {
             queue.shuffleUpcoming()
-            ready.removeAll()
             prefetchNext()
         }
     }
@@ -263,21 +266,23 @@ final class PlayerEngine {
             return
         }
 
-        // An address fetched ahead is used if it still has at least 10 minutes left.
-        if let cached = ready.removeValue(forKey: id), (cached.expires ?? .distantFuture) > Date().addingTimeInterval(600) {
+        // An address already fetched is used if it still has at least 10 minutes left. If it no longer plays
+        // (another network, the phone's address changed), itemStatusChanged fetches a fresh one once.
+        if let cached = usableLink(id) {
             timing = LoadTiming(linkSeconds: 0, prefetched: true)
             currentFromCache = true
             begin(id: id, url: cached.url, source: cached.viaServer ? .server : .phone, realDuration: cached.duration)
             return
         }
 
-        let allowServer = serverFallback
+        let prefetching = pending[id] != nil
         let started = Date()
         loadTask = Task { [weak self] in
             do {
-                let resolved = try await StreamResolver.resolve(id: id, allowServer: allowServer)
-                guard let self, !Task.isCancelled else { return }
-                self.timing = LoadTiming(linkSeconds: Date().timeIntervalSince(started))
+                guard let self else { return }
+                let resolved = try await self.link(for: id)
+                guard !Task.isCancelled, self.queue.current == id else { return }
+                self.timing = LoadTiming(linkSeconds: Date().timeIntervalSince(started), prefetched: prefetching)
                 self.currentFromCache = false
                 self.begin(id: id, url: resolved.url, source: resolved.viaServer ? .server : .phone, realDuration: resolved.duration)
             } catch {
@@ -300,19 +305,41 @@ final class PlayerEngine {
         prefetchNext()
     }
 
-    /// Gets the next song's address while this one plays, so "next" and the end of a song start quickly.
+    /// Gets the next and the previous songs' addresses while this one plays, so "next", "previous" and the end of a
+    /// song start without waiting.
     private func prefetchNext() {
-        guard let index = queue.index, index + 1 < queue.ids.count else { return }
-        let id = queue.ids[index + 1]
-        guard ready[id] == nil, downloads.localAudio(id) == nil else { return }
-        ensureTitles([id])
-        let allowServer = serverFallback
-        prefetchTask?.cancel()
-        prefetchTask = Task { [weak self] in
-            guard let resolved = try? await StreamResolver.resolve(id: id, allowServer: allowServer) else { return }
-            guard let self, !Task.isCancelled else { return }
-            self.ready[id] = resolved
+        guard let index = queue.index else { return }
+        for i in [index + 1, index - 1] where queue.ids.indices.contains(i) {
+            let id = queue.ids[i]
+            guard usableLink(id) == nil, pending[id] == nil, downloads.localAudio(id) == nil else { continue }
+            ensureTitles([id])
+            Task { [weak self] in _ = try? await self?.link(for: id) }
         }
+    }
+
+    /// A fetched address with at least 10 minutes left, or nil.
+    private func usableLink(_ id: String) -> StreamResolver.Resolved? {
+        guard let cached = ready[id] else { return nil }
+        guard (cached.expires ?? .distantPast) > Date().addingTimeInterval(600) else {
+            ready[id] = nil
+            return nil
+        }
+        return cached
+    }
+
+    /// Fetches a song's address once: callers asking while it is being fetched share the same request. The result is
+    /// kept (with an expiry: YouTube's own, or 3 hours when the address has none, as in the Lab).
+    private func link(for id: String) async throws -> StreamResolver.Resolved {
+        if let running = pending[id] { return try await running.value }
+        let allowServer = serverFallback
+        let task = Task { try await StreamResolver.resolve(id: id, allowServer: allowServer) }
+        pending[id] = task
+        defer { pending[id] = nil }
+        let got = try await task.value
+        let kept = StreamResolver.Resolved(url: got.url, viaServer: got.viaServer, duration: got.duration,
+                                           expires: got.expires ?? Date().addingTimeInterval(3 * 3600))
+        ready[id] = kept
+        return kept
     }
 
     private func start(_ item: AVPlayerItem) {

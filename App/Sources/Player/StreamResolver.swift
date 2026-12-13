@@ -6,7 +6,7 @@ import ZYXCore
 /// First on the phone itself; if that fails and the server fallback is on, through YouTubeKit's remote server
 /// (remote-production.youtubekit.dev, run by the library's author). The server sees the video ID and the phone's IP.
 enum StreamResolver {
-    struct Resolved {
+    struct Resolved: Codable {
         let url: URL
         let viaServer: Bool
         /// Real length from the stream address; nil if YouTube left it out.
