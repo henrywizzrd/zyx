@@ -76,3 +76,29 @@ jobs:
           name: ZYX-iOS-native-${{ github.run_number }}
           path: out/*.ipa
           retention-days: 30
+
+  # One "ZYX iOS native test" pre-release, replaced on every build, so the IPA downloads directly
+  # (no zip, no GitHub sign-in; ESign can take the link). Not marked latest, so the main app's
+  # download page still points at the stable release.
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ZYX-iOS-native-${{ github.run_number }}
+          path: out
+      - name: Replace the "ZYX iOS native test" pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mv out/*.ipa out/ZYX-iOS-native-unsigned.ipa
+          gh release delete ios-native-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+          gh release create ios-native-latest out/ZYX-iOS-native-unsigned.ipa \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "ZYX iOS native test (build ${{ github.run_number }})" \
+            --notes "Test build ${{ github.run_number }} of the separate native iOS app, from the \`ios-native\` branch (commit $GITHUB_SHA).
+          This is NOT the main ZYX app. It installs next to it as \"ZYX iOS\".
+          Download \`ZYX-iOS-native-unsigned.ipa\` and sign it with ESign / SideStore."
