@@ -21,6 +21,14 @@ struct HomeView: View {
     @State private var picks: [HomeData.Card] = HomeData.cachedPicks
     @State private var homeSongs: [MusicItem] = []
     @State private var small = false
+    @State private var mixes: [Mix] = []
+    @State private var mixIndex: Int? = 0
+    @State private var artistLimit = 15
+    @State private var picksShown = 7
+    @State private var pickQuery = 0
+    @State private var loadingPicks = false
+    @State private var momentQuery = 0
+    @State private var loadingMoments = false
     @State private var lastY: CGFloat = 0
 
     private let grid = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
@@ -117,45 +125,60 @@ struct HomeView: View {
             }
             .onAppear { engine.ensureTitles(history) }
         }
+        // For right now: pages of three (one wide, two small); reaching the last page loads more playlists.
         if shows("moments"), let moments, !moments.isEmpty {
             let slot = Moments.now(job: job)
             section("For right now", sub: slot.title) {
-                let cards = Array(moments.prefix(3))
-                VStack(spacing: 12) {
-                    momentCard(cards[0], big: true).frame(height: 170)
-                    if cards.count >= 3 {
+                PagedRow(pages: Self.chunks(moments, 3), onEnd: { moreMoments(slot) }) { page in
+                    VStack(spacing: 12) {
+                        momentCard(page[0], big: true).frame(height: 170)
                         HStack(spacing: 12) {
-                            momentCard(cards[1], big: false)
-                            momentCard(cards[2], big: false)
+                            if page.count > 1 { momentCard(page[1], big: false) }
+                            if page.count > 2 { momentCard(page[2], big: false) } else { Color.clear }
                         }
                         .frame(height: 150)
                     }
                 }
+                .frame(height: 332)
             }
         }
         if shows("trending"), let trending, trending.songs.count >= 3 { trendingSection(trending) }
-        let tops = lib.topArtists(days: 30, limit: 6)
+        let tops = lib.topArtists(days: 365, limit: artistLimit)
         if shows("artists"), !tops.isEmpty { artistsSection(tops) }
-        if shows("recommended") { recommended(tops) }
-        if shows("picks"), picks.count >= 2 {
+        if shows("recommended"), !mixes.isEmpty { recommended }
+        // Playlist picks: seven at first, more arrive as you swipe left.
+        if shows("picks"), !picks.isEmpty {
             section("Playlist picks") {
-                LazyVGrid(columns: grid, spacing: 12) {
-                    ForEach(picks.prefix(2), id: \.id) { card in
-                        NavigationLink(value: card.album ? MusicRoute.album(id: card.id, title: card.title) : MusicRoute.playlist(id: card.id, title: card.title)) {
-                            VStack(alignment: .leading, spacing: 6) {
-                                RemoteImage(url: card.thumb.flatMap(URL.init(string:)), radius: 14).aspectRatio(1, contentMode: .fit)
-                                Text(card.title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                                Text(card.subtitle).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
-                            }
-                            .padding(8)
-                            .padding(.bottom, 3)
-                            .background(DotRecessed(radius: 22))
+                ScrollView(.horizontal) {
+                    LazyHStack(alignment: .top, spacing: 12) {
+                        let shown = Array(picks.prefix(picksShown))
+                        ForEach(Array(shown.enumerated()), id: \.offset) { index, card in
+                            pickCard(card)
+                                .onAppear { if index >= shown.count - 1 { morePicks() } }
                         }
-                        .buttonStyle(DotPressStyle())
                     }
+                    .padding(.horizontal, 18)
+                    .padding(.vertical, 4)
                 }
+                .scrollIndicators(.hidden)
+                .padding(.horizontal, -18)
             }
         }
+    }
+
+    private func pickCard(_ card: HomeData.Card) -> some View {
+        NavigationLink(value: card.album ? MusicRoute.album(id: card.id, title: card.title) : MusicRoute.playlist(id: card.id, title: card.title)) {
+            VStack(alignment: .leading, spacing: 6) {
+                RemoteImage(url: card.thumb.flatMap(URL.init(string:)), radius: 14).frame(width: 150, height: 150)
+                Text(card.title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                Text(card.subtitle).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+            }
+            .frame(width: 150)
+            .padding(8)
+            .padding(.bottom, 3)
+            .background(DotRecessed(radius: 22))
+        }
+        .buttonStyle(DotPressStyle())
     }
 
     private func momentCard(_ card: HomeData.Card, big: Bool) -> some View {
@@ -249,49 +272,88 @@ struct HomeView: View {
         }, primaryAction: { engine.play(items: items, start: i) }, item: item)
     }
 
+    /// Top artists: the first page is the top artist large with the 2nd and 3rd under it; swiping left shows pages
+    /// of six (two columns, three rows), and more artists keep coming from your history.
     private func artistsSection(_ tops: [(artist: String, plays: Int, seed: String)]) -> some View {
-        section("Top artists") {
-            VStack(spacing: 12) {
-                ArtistCard(name: tops[0].artist, plays: tops[0].plays, seed: tops[0].seed, big: true)
-                if tops.count >= 3 {
-                    HStack(spacing: 12) {
-                        ArtistCard(name: tops[1].artist, plays: tops[1].plays, seed: tops[1].seed, big: false)
-                        ArtistCard(name: tops[2].artist, plays: tops[2].plays, seed: tops[2].seed, big: false)
+        let rest = Array(tops.dropFirst(3))
+        let pages: [[(artist: String, plays: Int, seed: String)]] = [Array(tops.prefix(3))] + Self.chunks(rest, 6)
+        return section("Top artists") {
+            PagedRow(pages: Array(pages.enumerated()), onEnd: { if tops.count >= artistLimit { artistLimit += 12 } }) { entry in
+                let page = entry.element
+                if entry.offset == 0 {
+                    VStack(spacing: 12) {
+                        ArtistCard(name: page[0].artist, plays: page[0].plays, seed: page[0].seed, big: true)
+                        HStack(spacing: 12) {
+                            if page.count > 1 { ArtistCard(name: page[1].artist, plays: page[1].plays, seed: page[1].seed, big: false) }
+                            if page.count > 2 { ArtistCard(name: page[2].artist, plays: page[2].plays, seed: page[2].seed, big: false) } else { Color.clear }
+                        }
+                        Spacer(minLength: 0)
                     }
-                } else if tops.count == 2 {
-                    ArtistCard(name: tops[1].artist, plays: tops[1].plays, seed: tops[1].seed, big: false)
+                } else {
+                    VStack(spacing: 12) {
+                        ForEach(0..<3, id: \.self) { row in
+                            HStack(spacing: 12) {
+                                ForEach(0..<2, id: \.self) { col in
+                                    let i = row * 2 + col
+                                    if i < page.count {
+                                        ArtistCard(name: page[i].artist, plays: page[i].plays, seed: page[i].seed, big: false)
+                                    } else {
+                                        Color.clear.frame(height: 72)
+                                    }
+                                }
+                            }
+                        }
+                        Spacer(minLength: 0)
+                    }
                 }
             }
+            .frame(height: 310)
         }
     }
 
-    @ViewBuilder private func recommended(_ tops: [(artist: String, plays: Int, seed: String)]) -> some View {
-        if !tops.isEmpty {
-            section("Recommended for you") {
-                TabView {
-                    ForEach(Array(tops.enumerated()), id: \.offset) { _, a in
-                        MixCard(artist: a.artist, seed: a.seed).padding(.horizontal, 2)
-                    }
-                }
-                .tabViewStyle(.page(indexDisplayMode: .always))
-                .frame(height: 270)
-            }
-        } else if !homeSongs.isEmpty {
-            section("Recommended for you") {
+    /// Recommended for you: one mix per card, swiped sideways; the dots sit under the picture, and the row that holds
+    /// the cards and the dots is pressed into the page. Reaching the end adds more mixes.
+    private var recommended: some View {
+        section("Recommended for you") {
+            VStack(spacing: 10) {
                 ScrollView(.horizontal) {
-                    LazyHStack(spacing: 12) {
-                        ForEach(Array(homeSongs.enumerated()), id: \.offset) { index, item in
-                            SongMenu(id: item.id, label: {
-                                PictureCard(url: item.thumbnail, title: item.title, sub: item.artist ?? "", big: false).frame(width: 150, height: 170)
-                            }, primaryAction: { engine.play(items: homeSongs, start: index) }, item: item)
+                    LazyHStack(spacing: 0) {
+                        ForEach(Array(mixes.enumerated()), id: \.offset) { index, mix in
+                            MixCard(title: mix.title, line: mix.line, seed: mix.seed)
+                                .containerRelativeFrame(.horizontal)
+                                .id(index)
+                                .onAppear { if index >= mixes.count - 2 { moreMixes() } }
                         }
                     }
-                    .padding(.horizontal, 18)
+                    .scrollTargetLayout()
                 }
+                .scrollTargetBehavior(.paging)
+                .scrollPosition(id: $mixIndex)
                 .scrollIndicators(.hidden)
-                .padding(.horizontal, -18)
+                .frame(height: 240)
+                .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                pageDots(count: mixes.count, current: mixIndex ?? 0)
+            }
+            .padding(8)
+            .background(DotRecessed(radius: 32))
+        }
+    }
+
+    private func pageDots(count: Int, current: Int) -> some View {
+        let n = min(count, 7)
+        let start = max(0, min(current - 3, count - n))
+        return HStack(spacing: 6) {
+            ForEach(0..<n, id: \.self) { k in
+                let on = start + k == current
+                Capsule().fill(on ? dot.text : dot.text2.opacity(0.35)).frame(width: on ? 22 : 7, height: 7)
             }
         }
+        .frame(height: 16)
+        .animation(.easeOut(duration: 0.2), value: current)
+    }
+
+    static func chunks<T>(_ items: [T], _ size: Int) -> [[T]] {
+        stride(from: 0, to: items.count, by: size).map { Array(items[$0..<min($0 + size, items.count)]) }
     }
 
     private func section<Content: View>(_ title: String, sub: String? = nil, @ViewBuilder content: () -> Content) -> some View {
@@ -313,12 +375,78 @@ struct HomeView: View {
         if let fresh = await t { trending = fresh }
         moments = await m
         let freshPicks = await p
-        if !freshPicks.isEmpty { picks = freshPicks }
+        if !freshPicks.isEmpty, picks.count <= freshPicks.count { picks = freshPicks }
         if store.library.topArtists().isEmpty, homeSongs.isEmpty || force {
             let shelves = (try? await MusicAPI.home()) ?? []
             homeSongs = Array(shelves.flatMap(\.items).filter(\.isPlayable).prefix(12))
+            engine.remember(homeSongs)
+        }
+        if mixes.isEmpty || force {
+            mixes = []
+            moreMixes()
         }
     }
+
+    /// More mixes: your artists (most played first, then further back), then radios of songs you played,
+    /// then YouTube Music's own picks for a new listener. Six at a time.
+    private func moreMixes() {
+        let have = Set(mixes.map(\.seed))
+        var next: [Mix] = []
+        for a in store.library.topArtists(days: 365, limit: 80) where !have.contains(a.seed) && next.count < 6 {
+            next.append(Mix(title: "\(a.artist) Mix", line: "Because you listen to \(a.artist)", seed: a.seed))
+        }
+        if next.count < 6 {
+            for play in store.library.history where !have.contains(play.id) && !next.contains(where: { $0.seed == play.id }) && next.count < 6 {
+                let title = store.song(play.id).title ?? "This song"
+                next.append(Mix(title: "\(title) Radio", line: "Because you played \(title)", seed: play.id))
+            }
+        }
+        if next.count < 6 {
+            for item in homeSongs where !have.contains(item.id) && !next.contains(where: { $0.seed == item.id }) && next.count < 6 {
+                next.append(Mix(title: "\(item.title) Radio", line: "Picked for you", seed: item.id))
+            }
+        }
+        if !next.isEmpty { mixes += next }
+    }
+
+    private func morePicks() {
+        picksShown += 7
+        guard picks.count < picksShown, !loadingPicks else { return }
+        loadingPicks = true
+        let artists = store.library.topArtists(days: 365, limit: 10).map { "\($0.artist) playlist" }
+        let queries = artists + ["playlist nhạc hot", "top hits playlist", "chill playlist", "rap việt playlist",
+                                 "lofi playlist", "edm playlist", "kpop playlist", "acoustic playlist", "us uk playlist"]
+        Task {
+            var tries = 0
+            while picks.count < picksShown, tries < 3, pickQuery < queries.count {
+                let found = await HomeData.playlists(queries[pickQuery])
+                pickQuery += 1
+                tries += 1
+                picks += found.filter { card in !picks.contains { $0.id == card.id } }
+            }
+            loadingPicks = false
+        }
+    }
+
+    private func moreMoments(_ slot: Moments.Slot) {
+        guard !loadingMoments else { return }
+        let queries = [slot.query + " hay nhất", slot.query + " mới nhất", "tuyển tập " + slot.query, slot.query + " 2026", slot.query + " tiktok"]
+        guard momentQuery < queries.count else { return }
+        loadingMoments = true
+        Task {
+            let found = await HomeData.playlists(queries[momentQuery])
+            momentQuery += 1
+            let fresh = found.filter { card in !(moments ?? []).contains { $0.id == card.id } }
+            moments = (moments ?? []) + fresh
+            loadingMoments = false
+        }
+    }
+}
+
+struct Mix: Hashable {
+    let title: String
+    let line: String
+    let seed: String
 }
 
 private struct HomeScrollKey: PreferenceKey {
@@ -486,26 +614,50 @@ final class ArtistLookup {
     }
 }
 
-/// "<Artist> Mix · Because you listen to <Artist>", Play starts the mix (the song you play most, then its radio).
+/// A mix card: its title and why it is here over the seed song's cover; Play starts the song, then its radio.
 struct MixCard: View {
-    let artist: String
+    let title: String
+    let line: String
     let seed: String
     @Environment(PlayerEngine.self) private var engine
 
     var body: some View {
         ZStack {
-            CoverImage(id: seed, radius: 26)
-            Rectangle().fill(.black.opacity(0.35)).clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+            CoverImage(id: seed, radius: 24)
+            Rectangle().fill(.black.opacity(0.35)).clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
             VStack(spacing: 2) {
-                Text("\(artist) Mix").font(.dot(30, bold: true)).foregroundStyle(.white).lineLimit(1).minimumScaleFactor(0.7)
-                Text("Because you listen to \(artist)").font(.dot(16)).foregroundStyle(.white.opacity(0.85))
+                Text(title).font(.dot(30, bold: true)).foregroundStyle(.white).lineLimit(1).minimumScaleFactor(0.6)
+                Text(line).font(.dot(16)).foregroundStyle(.white.opacity(0.85)).lineLimit(1)
                 Spacer()
                 DotPillButton(title: "Play", symbol: "play.fill") { engine.startMix(seed: seed) }
             }
-            .padding(.vertical, 24)
+            .padding(.vertical, 22)
             .padding(.horizontal, 16)
         }
-        .padding(.bottom, 26)
+    }
+}
+
+/// Pages that slide sideways and settle one at a time; the last page coming into view asks for more.
+struct PagedRow<Item, Page: View>: View {
+    let pages: [Item]
+    var onEnd: () -> Void = {}
+    @ViewBuilder let page: (Item) -> Page
+
+    var body: some View {
+        ScrollView(.horizontal) {
+            LazyHStack(alignment: .top, spacing: 12) {
+                ForEach(Array(pages.enumerated()), id: \.offset) { index, item in
+                    page(item)
+                        .containerRelativeFrame(.horizontal)
+                        .onAppear { if index >= pages.count - 1 { onEnd() } }
+                }
+            }
+            .scrollTargetLayout()
+        }
+        .contentMargins(.horizontal, 18, for: .scrollContent)
+        .scrollTargetBehavior(.viewAligned)
+        .scrollIndicators(.hidden)
+        .padding(.horizontal, -18)
     }
 }
 

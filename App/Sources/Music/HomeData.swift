@@ -97,6 +97,14 @@ enum HomeData {
         return Array(cards)
     }
 
+    /// Playlists for any search, as cards (more For right now and Playlist picks while swiping).
+    static func playlists(_ query: String) async -> [Card] {
+        guard let found = try? await MusicAPI.playlists(query) else { return [] }
+        return found.filter { $0.thumbnail != nil }.map {
+            Card(id: $0.id, title: $0.title, subtitle: $0.subtitle, thumb: $0.thumbnail?.absoluteString, album: false)
+        }
+    }
+
     // MARK: Playlist picks
 
     static func picks() async -> [Card] {
