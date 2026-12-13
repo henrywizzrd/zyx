@@ -38,13 +38,17 @@ struct LibraryView: View {
     @State private var newName = ""
     @State private var renaming: Playlist?
     @State private var card: [String: Any]?
+    @State private var me: [String: Any]?
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                HStack { ZyxWordmark(); Spacer(); AvatarButton() }
-                    .padding(.top, 4)
-                Text("Library").font(.dot(34, bold: true)).foregroundStyle(dot.text)
+                ZStack {
+                    HStack { ZyxWordmark(); Spacer() }
+                    Text("Library").font(.dot(30, bold: true)).foregroundStyle(dot.text)
+                }
+                .padding(.top, 4)
+                .padding(.bottom, 6)
                 hero
                 switcher
                 if profile { profilePage } else { playlistsPage }
@@ -74,53 +78,69 @@ struct LibraryView: View {
 
     // MARK: Profile card
 
+    /// The profile card (src/components/kit/ProfileHeroCard.tsx on lab): your cover photo fills the card and darkens
+    /// towards the bottom; the round avatar in the middle (red dot while you are playing), Name #tag, what you are
+    /// listening to, hours this month. A notch is cut from the bottom-right corner; followers and following sit in
+    /// it, pressed into the page.
     private var hero: some View {
         let lib = store.library
         let banner = engine.current ?? lib.history.first?.id
-        let hours = Int((lib.secondsThisMonth() / 3600).rounded())
-        return VStack(alignment: .leading, spacing: 10) {
-            ZStack(alignment: .bottomLeading) {
-                Group {
-                    if let banner { CoverImage(id: banner, radius: 22) } else { RoundedRectangle(cornerRadius: 22).fill(Color(hex: 0x1F1F24)) }
+        let hours = lib.secondsThisMonth() / 3600
+        let name = (me?["display_name"] as? String) ?? account.session?.username ?? "Guest"
+        let tag = me?["tag"] as? String
+        let cover = (me?["cover_url"] as? String).flatMap(URL.init(string:))
+        let avatar = (me?["avatar_url"] as? String).flatMap(URL.init(string:))
+        return ZStack(alignment: .bottomTrailing) {
+            ZStack {
+                if let cover {
+                    RemoteImage(url: cover, radius: 0)
+                } else if let banner {
+                    CoverImage(id: banner, radius: 0)
+                } else {
+                    Color(hex: 0x1F1F24)
                 }
-                .frame(height: 118)
-                .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(.black.opacity(0.25)))
-                if let banner {
-                    HStack(spacing: 6) {
-                        if engine.current != nil { Circle().fill(dot.red).frame(width: 7, height: 7) }
-                        Text((engine.current != nil ? "Listening now · " : "Last played · ") + (store.song(banner).title ?? ""))
-                            .font(.dot(15)).foregroundStyle(dot.text).lineLimit(1)
+                LinearGradient(colors: [.black.opacity(0.05), .black.opacity(0.6)], startPoint: .top, endPoint: .bottom)
+                VStack(spacing: 6) {
+                    Spacer(minLength: 0)
+                    ZStack(alignment: .bottomTrailing) {
+                        Circle().fill(dot.text2)
+                            .overlay {
+                                if let avatar {
+                                    RemoteImage(url: avatar, radius: 48)
+                                } else {
+                                    Text(String(name.prefix(1)).uppercased()).font(.dot(40, bold: true)).foregroundStyle(.white)
+                                }
+                            }
+                            .clipShape(Circle())
+                            .frame(width: 96, height: 96)
+                            .padding(3)
+                            .background(Circle().fill(.white.opacity(0.9)))
+                        if engine.isPlaying {
+                            Circle().fill(dot.red).frame(width: 18, height: 18)
+                                .overlay(Circle().stroke(.white, lineWidth: 2.5)).offset(x: -4, y: -4)
+                        }
                     }
-                    .padding(.horizontal, 12)
-                    .frame(height: 32)
-                    .background(DotRaised(radius: 16, floating: true))
-                    .padding(12)
+                    (Text(name).font(.dot(34, bold: true)).foregroundColor(.white)
+                     + Text(tag.map { " #" + $0 } ?? "").font(.dot(20)).foregroundColor(.white.opacity(0.6)))
+                        .lineLimit(1)
+                    if let banner {
+                        Label((engine.isPlaying ? "Listening now · " : "Last played · ") + (store.song(banner).title ?? ""), systemImage: "chart.bar.fill")
+                            .font(.dot(16)).foregroundStyle(.white.opacity(0.9)).lineLimit(1)
+                    }
+                    Text(String(format: "%.1f hours this month", hours)).font(.dot(16)).foregroundStyle(.white.opacity(0.85))
                 }
+                .padding(.horizontal, 16)
+                .padding(.bottom, ProfileNotch.cut + 10)
             }
-            HStack(spacing: 12) {
-                Circle().fill(dot.text2.opacity(0.5))
-                    .overlay(Text(String((account.session?.username ?? "Z").prefix(1)).uppercased()).font(.dot(24, bold: true)).foregroundStyle(.white))
-                    .padding(4).frame(width: 58, height: 58).background(DotRaised(radius: 29))
-                VStack(alignment: .leading, spacing: 0) {
-                    Text(account.session?.username ?? "Guest").font(.dot(24, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                    Text(account.isSignedIn ? "ZYX account" : "Sign in from Settings").font(.dot(15)).foregroundStyle(dot.text2)
-                }
-                Spacer(minLength: 0)
-                Button { ui.route = .settings } label: {
-                    Text(account.isSignedIn ? "Edit" : "Sign in").font(.dot(17, bold: true)).foregroundStyle(dot.text)
-                        .padding(.horizontal, 14).frame(height: 40).background(DotRaised(radius: 20))
-                }
-                .buttonStyle(DotPressStyle())
-            }
-            .padding(.horizontal, 6)
-            HStack(spacing: 8) {
-                stat("\(hours)h", "this month")
+            .frame(height: 360)
+            .clipShape(ProfileNotch())
+
+            HStack(spacing: 6) {
                 stat(count("followers"), "followers")
                 stat(count("following"), "following")
             }
+            .frame(width: ProfileNotch.cutW - 8, height: ProfileNotch.cut - 8)
         }
-        .padding(8)
-        .background(DotRaised(radius: 28))
     }
 
     private func count(_ key: String) -> String {
@@ -129,14 +149,12 @@ struct LibraryView: View {
     }
 
     private func stat(_ value: String, _ label: String) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(value).font(.dot(21, bold: true)).foregroundStyle(dot.text)
+        VStack(spacing: 0) {
+            Text(value).font(.dot(20, bold: true)).foregroundStyle(dot.text)
             Text(label).font(.dot(14)).foregroundStyle(dot.text2)
         }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 10)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(DotRecessed(radius: 18))
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(DotRecessed(radius: 22))
     }
 
     private var switcher: some View {
@@ -180,10 +198,6 @@ struct LibraryView: View {
 
         let lists = store.library.playlists.filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) }
         VStack(alignment: .leading, spacing: 10) {
-            HStack(alignment: .firstTextBaseline) {
-                DotSectionTitle(text: "Your playlists")
-                Text("\(store.library.playlists.count)").font(.dot(16)).foregroundStyle(dot.text2)
-            }
             if listView {
                 LazyVStack(spacing: 0) {
                     NavigationLink(value: SongListKind.liked) { listRow(title: "Liked Songs", sub: "\(store.library.liked.count) songs", cover: nil, liked: true) }
@@ -195,52 +209,39 @@ struct LibraryView: View {
                     }
                 }
             } else {
-                let rows = twoRows(cardsFor(lists))
-                ForEach(0..<2, id: \.self) { row in
-                    ScrollView(.horizontal) {
-                        LazyHStack(spacing: 10) {
-                            ForEach(rows[row], id: \.self) { key in
-                                smallCard(key, lists: lists)
-                            }
-                        }
-                        .padding(.horizontal, 18)
-                    }
-                    .scrollIndicators(.hidden)
-                    .padding(.horizontal, -18)
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                    ForEach(cardsFor(lists), id: \.self) { key in gridCard(key, lists: lists) }
                 }
             }
         }
     }
 
-    private func twoRows(_ cards: [String]) -> [[String]] {
-        let half = (cards.count + 1) / 2
-        return [Array(cards.prefix(half)), Array(cards.dropFirst(half))]
-    }
-
-    /// "liked", each playlist's UUID, then "new", split over two rows.
+    /// "liked", each playlist's UUID, then "new".
     private func cardsFor(_ lists: [Playlist]) -> [String] {
         ["liked"] + lists.map(\.id.uuidString) + ["new"]
     }
 
-    @ViewBuilder private func smallCard(_ key: String, lists: [Playlist]) -> some View {
+    @ViewBuilder private func gridCard(_ key: String, lists: [Playlist]) -> some View {
         if key == "liked" {
             NavigationLink(value: SongListKind.liked) {
-                small(title: "Liked Songs", sub: "\(store.library.liked.count) songs") {
-                    RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color(hex: 0x2B2346))
-                        .overlay(Image(systemName: "heart.fill").font(.system(size: 26)).foregroundStyle(Color(hex: 0xE4DEF7)))
+                gridTile(title: "Liked Songs") {
+                    RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color(hex: 0x5B3CC4))
+                        .overlay(Image(systemName: "heart.fill").font(.system(size: 22)).foregroundStyle(Color(hex: 0xE4DEF7)))
                 }
             }
             .buttonStyle(DotPressStyle())
         } else if key == "new" {
             Button { naming = true } label: {
-                small(title: "New playlist", sub: "Create") {
-                    DotRaised(radius: 12).overlay(Image(systemName: "plus").font(.system(size: 24, weight: .semibold)).foregroundStyle(dot.text))
+                gridTile(title: "New playlist") {
+                    RoundedRectangle(cornerRadius: 12, style: .continuous)
+                        .strokeBorder(dot.text2, style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                        .overlay(Image(systemName: "plus").font(.system(size: 22)).foregroundStyle(dot.text))
                 }
             }
             .buttonStyle(DotPressStyle())
         } else if let list = lists.first(where: { $0.id.uuidString == key }) {
             NavigationLink(value: list.id) {
-                small(title: list.name, sub: "\(list.songIDs.count) songs") {
+                gridTile(title: list.name) {
                     if let first = list.songIDs.first { CoverImage(id: first, radius: 12) } else { DotRaised(radius: 12) }
                 }
             }
@@ -249,15 +250,15 @@ struct LibraryView: View {
         }
     }
 
-    private func small<Art: View>(title: String, sub: String, @ViewBuilder art: () -> Art) -> some View {
-        VStack(alignment: .leading, spacing: 5) {
-            art().frame(width: 92, height: 92)
-            Text(title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-            Text(sub).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+    /// A playlist in the grid: cover on the left, name beside it (two lines at most), pressed into the page.
+    private func gridTile<Art: View>(title: String, @ViewBuilder art: () -> Art) -> some View {
+        HStack(spacing: 10) {
+            art().frame(width: 50, height: 50)
+            Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(2).multilineTextAlignment(.leading)
+            Spacer(minLength: 0)
         }
-        .frame(width: 92)
         .padding(6)
-        .padding(.bottom, 3)
+        .frame(minHeight: 62)
         .background(DotRecessed(radius: 18))
         .contentShape(Rectangle())
     }
@@ -327,6 +328,10 @@ struct LibraryView: View {
               let data = try? await account.api("rest/v1/rpc/profile_card", body: ["p_user": me]),
               let row = (JSONWalk.parse(data) as? [[String: Any]])?.first else { card = nil; return }
         card = row
+        if let data = try? await account.api("rest/v1/profiles?select=display_name,tag,avatar_url,cover_url&id=eq.\(me)", method: "GET"),
+           let profile = (JSONWalk.parse(data) as? [[String: Any]])?.first {
+            self.me = profile
+        }
     }
 }
 
@@ -407,5 +412,33 @@ struct SongListPage: View {
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
         .onAppear { engine.ensureTitles(ids) }
+    }
+}
+
+/// The profile card's outline with the notch cut from its bottom-right corner (notchPath in src/components/kit/notch.ts).
+struct ProfileNotch: Shape {
+    static let cutW: CGFloat = 196
+    static let cut: CGFloat = 60
+    static let nr: CGFloat = 22
+    static let ro: CGFloat = 32
+
+    func path(in rect: CGRect) -> Path {
+        let w = rect.width, h = rect.height
+        let (cutW, cut, nr, ro) = (Self.cutW, Self.cut, Self.nr, Self.ro)
+        var p = Path()
+        p.move(to: CGPoint(x: 0, y: ro))
+        p.addArc(center: CGPoint(x: ro, y: ro), radius: ro, startAngle: .degrees(180), endAngle: .degrees(270), clockwise: false)
+        p.addLine(to: CGPoint(x: w - ro, y: 0))
+        p.addArc(center: CGPoint(x: w - ro, y: ro), radius: ro, startAngle: .degrees(270), endAngle: .degrees(0), clockwise: false)
+        p.addLine(to: CGPoint(x: w, y: h - cut - nr))
+        p.addArc(center: CGPoint(x: w - nr, y: h - cut - nr), radius: nr, startAngle: .degrees(0), endAngle: .degrees(90), clockwise: false)
+        p.addLine(to: CGPoint(x: w - cutW + nr, y: h - cut))
+        p.addArc(center: CGPoint(x: w - cutW + nr, y: h - cut + nr), radius: nr, startAngle: .degrees(270), endAngle: .degrees(180), clockwise: true)
+        p.addLine(to: CGPoint(x: w - cutW, y: h - nr))
+        p.addArc(center: CGPoint(x: w - cutW - nr, y: h - nr), radius: nr, startAngle: .degrees(0), endAngle: .degrees(90), clockwise: false)
+        p.addLine(to: CGPoint(x: ro, y: h))
+        p.addArc(center: CGPoint(x: ro, y: h - ro), radius: ro, startAngle: .degrees(90), endAngle: .degrees(180), clockwise: false)
+        p.closeSubpath()
+        return p
     }
 }

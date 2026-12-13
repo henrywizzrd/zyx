@@ -119,14 +119,15 @@ struct TabInfo {
     ]
 }
 
-/// ZYX dock (src/components/ZyxDock.tsx on lab): one bar holding every tab, Search included. The open tab opens out
-/// into a pressed-in pill with its name in red; the others are glyphs. The mini player is a pill above it.
-/// It stays full while scrolling.
+/// ZYX dock (src/components/ZyxDock.tsx on lab): one bar holding every tab, Search included. Closed tabs are glyphs;
+/// the open tab is wider and its name slides out of its glyph. One pressed-in pill glides to the tab you tap while
+/// the other tabs move aside (a spring, no bounce past the end). The mini player is a pill above it.
 struct ZyxDock: View {
     let onOpenPlayer: () -> Void
     @Environment(UIState.self) private var ui
     @Environment(PlayerEngine.self) private var engine
     @Environment(\.dot) private var dot
+    @Namespace private var pill
 
     var body: some View {
         VStack(spacing: 8) {
@@ -134,30 +135,15 @@ struct ZyxDock: View {
                 MiniPlayer(onOpen: onOpenPlayer)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
             }
-            HStack(spacing: 0) {
-                ForEach(TabInfo.all, id: \.label) { info in
-                    let on = ui.tab == info.tab
-                    Button {
-                        withAnimation(.spring(duration: 0.32, bounce: 0.12)) { ui.tab = info.tab }
-                    } label: {
-                        HStack(spacing: 7) {
-                            Image(systemName: info.symbol).font(.system(size: 20, weight: .semibold))
-                            if on {
-                                Text(info.label).font(.dot(19, bold: true)).lineLimit(1).fixedSize()
-                                    .transition(.opacity.combined(with: .move(edge: .leading)))
-                            }
-                        }
-                        .foregroundStyle(on ? dot.red : dot.text)
-                        .padding(.horizontal, on ? 16 : 0)
-                        .frame(maxWidth: on ? .infinity : 58, maxHeight: .infinity, alignment: on ? .leading : .center)
-                        .background { if on { DotRecessed(radius: 27) } }
-                        .contentShape(Rectangle())
+            GeometryReader { geo in
+                let tabs = TabInfo.all
+                let inner = geo.size.width
+                let ws = min(58, inner / (CGFloat(tabs.count) + 1.2))   // a closed tab
+                let wa = inner - ws * CGFloat(tabs.count - 1)           // the open one takes the rest
+                HStack(spacing: 0) {
+                    ForEach(tabs, id: \.label) { info in
+                        tab(info, ws: ws, wa: wa)
                     }
-                    .buttonStyle(DotPressStyle())
-                    .frame(maxWidth: on ? .infinity : 58)
-                    .layoutPriority(on ? 1 : 0)
-                    .accessibilityLabel(info.label)
-                    .accessibilityAddTraits(on ? .isSelected : [])
                 }
             }
             .padding(6)
@@ -165,6 +151,41 @@ struct ZyxDock: View {
             .floating(33)
         }
         .animation(.easeOut(duration: 0.25), value: engine.current != nil)
+    }
+
+    private func tab(_ info: TabInfo, ws: CGFloat, wa: CGFloat) -> some View {
+        let on = ui.tab == info.tab
+        return Button {
+            guard !on else { return }
+            UISelectionFeedbackGenerator().selectionChanged()
+            withAnimation(.spring(response: 0.42, dampingFraction: 0.82)) { ui.tab = info.tab }
+        } label: {
+            HStack(spacing: 0) {
+                Image(systemName: info.symbol)
+                    .font(.system(size: 21, weight: .semibold))
+                    .scaleEffect(on ? 1.06 : 1)
+                    .frame(width: ws)
+                // The name comes out of the glyph: it fades in, grows from the glyph's side and slides right.
+                Text(info.label)
+                    .font(.dot(19, bold: true))
+                    .lineLimit(1)
+                    .fixedSize()
+                    .opacity(on ? 1 : 0)
+                    .scaleEffect(on ? 1 : 0.55, anchor: .leading)
+                    .offset(x: on ? -4 : -16)
+                    .frame(width: on ? max(0, wa - ws) : 0, alignment: .leading)
+                    .clipped()
+            }
+            .foregroundStyle(on ? dot.red : dot.text)
+            .frame(width: on ? wa : ws, height: 54, alignment: .leading)
+            .background {
+                if on { DotRecessed(radius: 27).matchedGeometryEffect(id: "pill", in: pill) }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel(info.label)
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
