@@ -36,3 +36,20 @@ import Testing
 @Test func badStartIndexIsIgnored() {
     #expect(PlayQueue(ids: ["a"], index: 3).current == nil)
 }
+
+@Test func replaceStartsANewList() {
+    var q = PlayQueue(ids: ["a"], index: 0)
+    #expect(q.replace(with: ["x", "y", "z"], start: 1) == "y")
+    #expect(q.ids == ["x", "y", "z"])
+    #expect(q.current == "y")
+    #expect(q.replace(with: [], start: 0) == nil)
+    #expect(q.current == nil)
+}
+
+@Test func insertNextGoesRightAfterTheCurrentSong() {
+    var q = PlayQueue(ids: ["a", "b"], index: 0)
+    #expect(q.insertNext("n") == 1)
+    #expect(q.ids == ["a", "n", "b"])
+    var empty = PlayQueue()
+    #expect(empty.insertNext("n") == 0)
+}

@@ -1,0 +1,158 @@
+import Foundation
+
+/// A song the app knows about, by YouTube video ID.
+public struct Song: Codable, Equatable, Identifiable, Sendable {
+    public let id: String
+    public var title: String?
+    public var duration: Double?
+    public var likedAt: Date?
+    public var lastPlayed: Date?
+    public var playCount: Int
+    public var downloadedAt: Date?
+
+    public init(id: String) {
+        self.id = id
+        playCount = 0
+    }
+
+    public var isLiked: Bool { likedAt != nil }
+    public var isDownloaded: Bool { downloadedAt != nil }
+}
+
+public struct Playlist: Codable, Equatable, Identifiable, Sendable {
+    public let id: UUID
+    public var name: String
+    public var songIDs: [String]
+    public let created: Date
+}
+
+/// Everything the user keeps on the phone: songs they played, liked or downloaded, and their playlists.
+/// Plain value with no file access, so every rule here is unit tested.
+public struct Library: Codable, Equatable, Sendable {
+    public private(set) var songs: [String: Song] = [:]
+    public private(set) var playlists: [Playlist] = []
+
+    public static let historyLimit = 100
+
+    public init() {}
+
+    public func song(_ id: String) -> Song { songs[id] ?? Song(id: id) }
+
+    private mutating func edit(_ id: String, _ change: (inout Song) -> Void) {
+        var song = songs[id] ?? Song(id: id)
+        change(&song)
+        songs[id] = song
+    }
+
+    // MARK: Song facts
+
+    public mutating func setTitle(_ title: String, for id: String) {
+        let clean = title.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !clean.isEmpty else { return }
+        edit(id) { $0.title = clean }
+    }
+
+    public mutating func setDuration(_ seconds: Double, for id: String) {
+        guard seconds.isFinite, seconds > 0 else { return }
+        edit(id) { $0.duration = seconds }
+    }
+
+    /// Likes or unlikes. Returns whether the song is liked afterwards.
+    @discardableResult
+    public mutating func toggleLike(_ id: String, at date: Date = Date()) -> Bool {
+        var liked = false
+        edit(id) { song in
+            song.likedAt = song.likedAt == nil ? date : nil
+            liked = song.likedAt != nil
+        }
+        return liked
+    }
+
+    public mutating func notePlayed(_ id: String, at date: Date = Date()) {
+        edit(id) {
+            $0.lastPlayed = date
+            $0.playCount += 1
+        }
+        trimHistory()
+    }
+
+    public mutating func setDownloaded(_ id: String, at date: Date?) {
+        edit(id) { $0.downloadedAt = date }
+    }
+
+    /// Keeps only the newest plays so the file stays small. Liked, downloaded and playlist songs keep their facts.
+    private mutating func trimHistory() {
+        let played = songs.values.filter { $0.lastPlayed != nil }
+        guard played.count > Self.historyLimit else { return }
+        let keep = Set(played.sorted { $0.lastPlayed! > $1.lastPlayed! }.prefix(Self.historyLimit).map(\.id))
+        let inPlaylists = Set(playlists.flatMap(\.songIDs))
+        for song in played where !keep.contains(song.id) {
+            if song.isLiked || song.isDownloaded || inPlaylists.contains(song.id) {
+                songs[song.id]?.lastPlayed = nil
+            } else {
+                songs[song.id] = nil
+            }
+        }
+    }
+
+    // MARK: Lists
+
+    public var history: [Song] {
+        songs.values.filter { $0.lastPlayed != nil }.sorted { $0.lastPlayed! > $1.lastPlayed! }
+    }
+
+    public var liked: [Song] {
+        songs.values.filter(\.isLiked).sorted { $0.likedAt! > $1.likedAt! }
+    }
+
+    public var downloads: [Song] {
+        songs.values.filter(\.isDownloaded).sorted { $0.downloadedAt! > $1.downloadedAt! }
+    }
+
+    // MARK: Playlists
+
+    public func playlist(_ id: UUID) -> Playlist? { playlists.first { $0.id == id } }
+
+    @discardableResult
+    public mutating func createPlaylist(named name: String, at date: Date = Date()) -> UUID {
+        let clean = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        let playlist = Playlist(id: UUID(), name: clean.isEmpty ? "New playlist" : clean, songIDs: [], created: date)
+        playlists.insert(playlist, at: 0)
+        return playlist.id
+    }
+
+    public mutating func renamePlaylist(_ id: UUID, to name: String) {
+        let clean = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !clean.isEmpty, let i = playlists.firstIndex(where: { $0.id == id }) else { return }
+        playlists[i].name = clean
+    }
+
+    public mutating func deletePlaylist(_ id: UUID) {
+        playlists.removeAll { $0.id == id }
+    }
+
+    /// Adds a song at the end. A song already in the playlist is not added twice. Returns whether it was added.
+    @discardableResult
+    public mutating func add(_ songID: String, to playlistID: UUID) -> Bool {
+        guard let i = playlists.firstIndex(where: { $0.id == playlistID }),
+              !playlists[i].songIDs.contains(songID) else { return false }
+        playlists[i].songIDs.append(songID)
+        if songs[songID] == nil { songs[songID] = Song(id: songID) }
+        return true
+    }
+
+    public mutating func remove(_ songID: String, from playlistID: UUID) {
+        guard let i = playlists.firstIndex(where: { $0.id == playlistID }) else { return }
+        playlists[i].songIDs.removeAll { $0 == songID }
+    }
+
+    public mutating func moveSong(in playlistID: UUID, from source: IndexSet, to destination: Int) {
+        guard let i = playlists.firstIndex(where: { $0.id == playlistID }) else { return }
+        var ids = playlists[i].songIDs
+        let moving = source.sorted().filter { ids.indices.contains($0) }.map { ids[$0] }
+        let target = destination - source.filter { $0 < destination }.count
+        for index in source.sorted(by: >) where ids.indices.contains(index) { ids.remove(at: index) }
+        ids.insert(contentsOf: moving, at: min(max(target, 0), ids.count))
+        playlists[i].songIDs = ids
+    }
+}

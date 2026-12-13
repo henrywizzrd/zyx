@@ -14,6 +14,22 @@ public struct PlayQueue: Equatable, Sendable {
     public var hasNext: Bool { index.map { $0 + 1 < ids.count } ?? !ids.isEmpty }
     public var hasPrevious: Bool { (index ?? 0) > 0 }
 
+    /// Plays a new list (a playlist, Liked songs…) starting at `start`. Returns the song to play.
+    @discardableResult
+    public mutating func replace(with ids: [String], start: Int = 0) -> String? {
+        self.ids = ids
+        index = nil
+        return select(start)
+    }
+
+    /// Puts a song right after the current one ("Play next"). Returns its position.
+    @discardableResult
+    public mutating func insertNext(_ id: String) -> Int {
+        let position = index.map { $0 + 1 } ?? ids.count
+        ids.insert(id, at: position)
+        return position
+    }
+
     /// Adds a song at the end. Returns its position.
     @discardableResult
     public mutating func append(_ id: String) -> Int {

@@ -4,14 +4,16 @@ import Observation
 import UIKit
 import ZYXCore
 
-struct TrackInfo: Equatable {
-    var title: String?
-    var artwork: URL?
+/// Where the current song's audio came from.
+enum AudioSource: Equatable {
+    case phone       // link fetched on the phone
+    case server      // link fetched through YouTubeKit's server
+    case downloaded  // file saved on the phone
 }
 
-/// Where the waiting time went for the current song, shown on the test screen.
+/// Where the waiting time went for the current song.
 struct LoadTiming: Equatable {
-    var linkSeconds: Double?     // getting the stream address (0 when it was fetched ahead)
+    var linkSeconds: Double?     // getting the stream address (0 when ready ahead or downloaded)
     var soundSeconds: Double?    // from having the address to hearing sound
     var prefetched = false
 }
@@ -20,18 +22,18 @@ struct LoadTiming: Equatable {
 @MainActor
 @Observable
 final class PlayerEngine {
-    // What the screen shows
-    private(set) var queue = PlayQueue(ids: TestTracks.ids)
-    private(set) var info: [String: TrackInfo] = [:]
+    private(set) var queue = PlayQueue()
     private(set) var isPlaying = false
     private(set) var isLoading = false
     private(set) var position: Double = 0
     private(set) var duration: Double = 0
-    private(set) var viaServer: Bool?
+    private(set) var source: AudioSource?
     private(set) var error: String?
     private(set) var timing = LoadTiming()
     private(set) var serverFallback: Bool
 
+    @ObservationIgnored private let library: LibraryStore
+    @ObservationIgnored private let downloads: DownloadManager
     @ObservationIgnored private let player = AVPlayer()
     @ObservationIgnored private var timeObserver: Any?
     @ObservationIgnored private var boundaryObserver: Any?
@@ -48,15 +50,22 @@ final class PlayerEngine {
     @ObservationIgnored private var linkReadyAt: Date?
     @ObservationIgnored private var currentFromCache = false
     @ObservationIgnored private var endHandled = false
+    @ObservationIgnored private var countedPlay = false
+    @ObservationIgnored private var titlesLoading: Set<String> = []
 
     private static let fallbackKey = "serverFallback"
 
-    init() {
+    init(library: LibraryStore, downloads: DownloadManager) {
+        self.library = library
+        self.downloads = downloads
         serverFallback = UserDefaults.standard.object(forKey: Self.fallbackKey) as? Bool ?? true
         try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
         observePlayer()
         setUpRemoteCommands()
+        downloads.allowServer = { [weak self] in self?.serverFallback ?? true }
     }
+
+    var current: String? { queue.current }
 
     // MARK: Actions
 
@@ -65,18 +74,42 @@ final class PlayerEngine {
         UserDefaults.standard.set(on, forKey: Self.fallbackKey)
     }
 
-    /// Adds a pasted link or ID. Starts it right away when nothing is playing. Returns false if it is not a video.
-    @discardableResult
-    func add(_ text: String) -> Bool {
-        guard let id = YouTubeLink.videoID(from: text) else { return false }
-        let position = queue.append(id)
-        loadTitles()
-        if !isPlaying && !isLoading { play(at: position) } else { prefetchNext() }
-        return true
+    /// Plays a list (a playlist, Liked songs, a Home row) from `start`.
+    func play(_ ids: [String], start: Int = 0) {
+        guard let id = queue.replace(with: ids, start: start) else { return }
+        load(id)
+    }
+
+    func playNext(_ id: String) {
+        guard queue.current != nil else { play([id]); return }
+        queue.insertNext(id)
+        ready.removeAll()
+        prefetchNext()
+        updateNowPlaying()
+    }
+
+    func addToQueue(_ id: String) {
+        guard queue.current != nil else { play([id]); return }
+        queue.append(id)
+        prefetchNext()
+        updateNowPlaying()
     }
 
     func play(at position: Int) {
         if let id = queue.select(position) { load(id) }
+    }
+
+    /// A pasted link or ID: plays now when nothing is playing, otherwise goes next. False if it is not a video.
+    @discardableResult
+    func add(link text: String, playNow: Bool) -> Bool {
+        guard let id = YouTubeLink.videoID(from: text) else { return false }
+        if playNow || queue.current == nil {
+            if queue.current == nil { play([id]) } else { queue.insertNext(id); next() }
+        } else {
+            playNext(id)
+        }
+        ensureTitles([id])
+        return true
     }
 
     func togglePlay() {
@@ -118,15 +151,17 @@ final class PlayerEngine {
         }
     }
 
-    /// Fetches titles for songs in the list that have none yet, one at a time.
-    func loadTitles() {
-        let missing = queue.ids.filter { info[$0]?.title == nil }
+    /// Fetches titles we don't have yet, one at a time, and keeps them in the Library.
+    func ensureTitles(_ ids: [String]) {
+        let missing = ids.filter { library.song($0).title == nil && !titlesLoading.contains($0) }
         guard !missing.isEmpty else { return }
+        titlesLoading.formUnion(missing)
         Task { [weak self] in
             for id in missing {
-                guard let title = await StreamResolver.title(id: id) else { continue }
+                let title = await StreamResolver.title(id: id)
                 guard let self else { return }
-                if self.info[id]?.title == nil { self.info[id, default: TrackInfo()].title = title }
+                self.titlesLoading.remove(id)
+                if let title { self.library.update { $0.setTitle(title, for: id) } }
                 if id == self.queue.current { self.updateNowPlaying() }
             }
         }
@@ -141,20 +176,29 @@ final class PlayerEngine {
         clearItemObservers()
         isLoading = true
         error = nil
-        viaServer = nil
+        source = nil
         position = 0
-        duration = 0
+        duration = library.song(id).duration ?? 0
         timing = LoadTiming()
         artworkImage = nil
         endHandled = false
+        countedPlay = false
+        ensureTitles([id])
         updateNowPlaying()
         loadArtwork(for: id)
+
+        if let file = downloads.localAudio(id) {
+            timing = LoadTiming(linkSeconds: 0, prefetched: true)
+            currentFromCache = false
+            begin(id: id, url: file, source: .downloaded, realDuration: nil)
+            return
+        }
 
         // An address fetched ahead is used if it still has at least 10 minutes left.
         if let cached = ready.removeValue(forKey: id), (cached.expires ?? .distantFuture) > Date().addingTimeInterval(600) {
             timing = LoadTiming(linkSeconds: 0, prefetched: true)
             currentFromCache = true
-            begin(id: id, resolved: cached)
+            begin(id: id, url: cached.url, source: cached.viaServer ? .server : .phone, realDuration: cached.duration)
             return
         }
 
@@ -166,7 +210,7 @@ final class PlayerEngine {
                 guard let self, !Task.isCancelled else { return }
                 self.timing = LoadTiming(linkSeconds: Date().timeIntervalSince(started))
                 self.currentFromCache = false
-                self.begin(id: id, resolved: resolved)
+                self.begin(id: id, url: resolved.url, source: resolved.viaServer ? .server : .phone, realDuration: resolved.duration)
             } catch {
                 guard let self, !Task.isCancelled else { return }
                 self.isLoading = false
@@ -176,11 +220,14 @@ final class PlayerEngine {
         }
     }
 
-    private func begin(id: String, resolved: StreamResolver.Resolved) {
-        viaServer = resolved.viaServer
-        if let real = resolved.duration { duration = real }
+    private func begin(id: String, url: URL, source: AudioSource, realDuration: Double?) {
+        self.source = source
+        if let realDuration {
+            duration = realDuration
+            library.update { $0.setDuration(realDuration, for: id) }
+        }
         linkReadyAt = Date()
-        start(AVPlayerItem(url: resolved.url))
+        start(AVPlayerItem(url: url))
         prefetchNext()
     }
 
@@ -188,7 +235,8 @@ final class PlayerEngine {
     private func prefetchNext() {
         guard let index = queue.index, index + 1 < queue.ids.count else { return }
         let id = queue.ids[index + 1]
-        guard ready[id] == nil else { return }
+        guard ready[id] == nil, downloads.localAudio(id) == nil else { return }
+        ensureTitles([id])
         let allowServer = serverFallback
         prefetchTask?.cancel()
         prefetchTask = Task { [weak self] in
@@ -259,18 +307,11 @@ final class PlayerEngine {
     }
 
     private func loadArtwork(for id: String) {
-        let candidates = StreamResolver.artworkCandidates(id: id)
         Task { [weak self] in
-            for url in candidates {
-                guard let result = try? await URLSession.shared.data(from: url),
-                      (result.1 as? HTTPURLResponse)?.statusCode == 200,
-                      let image = UIImage(data: result.0) else { continue }
-                guard let self, self.queue.current == id else { return }
-                self.info[id, default: TrackInfo()].artwork = url
-                self.artworkImage = image
-                self.updateNowPlaying()
-                return
-            }
+            guard let image = await ImageCache.shared.image(for: id) else { return }
+            guard let self, self.queue.current == id else { return }
+            self.artworkImage = image
+            self.updateNowPlaying()
         }
     }
 
@@ -298,10 +339,16 @@ final class PlayerEngine {
     }
 
     private func playbackStatusChanged(_ status: AVPlayer.TimeControlStatus) {
-        if status == .playing, let readyAt = linkReadyAt {
-            timing.soundSeconds = Date().timeIntervalSince(readyAt)
-            linkReadyAt = nil
-            isLoading = false
+        if status == .playing {
+            if let readyAt = linkReadyAt {
+                timing.soundSeconds = Date().timeIntervalSince(readyAt)
+                linkReadyAt = nil
+                isLoading = false
+            }
+            if !countedPlay, let id = queue.current {
+                countedPlay = true
+                library.update { $0.notePlayed(id) }
+            }
         }
         let playing = status != .paused
         guard isPlaying != playing else { return }
@@ -369,7 +416,7 @@ final class PlayerEngine {
             return
         }
         var nowPlaying: [String: Any] = [
-            MPMediaItemPropertyTitle: info[id]?.title ?? id,
+            MPMediaItemPropertyTitle: library.song(id).title ?? id,
             MPMediaItemPropertyArtist: "ZYX iOS",
             MPNowPlayingInfoPropertyElapsedPlaybackTime: position,
             MPNowPlayingInfoPropertyPlaybackRate: isPlaying ? 1.0 : 0.0,

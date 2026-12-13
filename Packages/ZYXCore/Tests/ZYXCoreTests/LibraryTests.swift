@@ -1,0 +1,95 @@
+import Foundation
+import Testing
+@testable import ZYXCore
+
+private let t0 = Date(timeIntervalSince1970: 1_000_000)
+
+@Test func likeTogglesAndListsNewestFirst() {
+    var lib = Library()
+    #expect(lib.toggleLike("a", at: t0))
+    #expect(lib.toggleLike("b", at: t0.addingTimeInterval(10)))
+    #expect(lib.liked.map(\.id) == ["b", "a"])
+    #expect(!lib.toggleLike("a"))
+    #expect(lib.liked.map(\.id) == ["b"])
+}
+
+@Test func historyCountsPlaysAndOrdersByLastPlay() {
+    var lib = Library()
+    lib.notePlayed("a", at: t0)
+    lib.notePlayed("b", at: t0.addingTimeInterval(5))
+    lib.notePlayed("a", at: t0.addingTimeInterval(9))
+    #expect(lib.history.map(\.id) == ["a", "b"])
+    #expect(lib.song("a").playCount == 2)
+}
+
+@Test func historyIsTrimmedButKeptSongsSurvive() {
+    var lib = Library()
+    lib.toggleLike("old-liked", at: t0)
+    lib.notePlayed("old-liked", at: t0)
+    lib.notePlayed("old-plain", at: t0.addingTimeInterval(1))
+    for i in 0..<Library.historyLimit {
+        lib.notePlayed("s\(i)", at: t0.addingTimeInterval(Double(100 + i)))
+    }
+    #expect(lib.history.count == Library.historyLimit)
+    #expect(lib.songs["old-plain"] == nil)
+    #expect(lib.songs["old-liked"]?.isLiked == true)
+    #expect(lib.songs["old-liked"]?.lastPlayed == nil)
+}
+
+@Test func titlesAndDurationsIgnoreBadValues() {
+    var lib = Library()
+    lib.setTitle("  Song  ", for: "a")
+    lib.setTitle("   ", for: "a")
+    lib.setDuration(.nan, for: "a")
+    lib.setDuration(212, for: "a")
+    #expect(lib.song("a").title == "Song")
+    #expect(lib.song("a").duration == 212)
+    #expect(lib.song("unknown").title == nil)
+}
+
+@Test func downloadsListAndRemoval() {
+    var lib = Library()
+    lib.setDownloaded("a", at: t0)
+    lib.setDownloaded("b", at: t0.addingTimeInterval(1))
+    #expect(lib.downloads.map(\.id) == ["b", "a"])
+    lib.setDownloaded("b", at: nil)
+    #expect(lib.downloads.map(\.id) == ["a"])
+}
+
+@Test func playlistsCreateAddRemoveRenameDelete() throws {
+    var lib = Library()
+    let id = lib.createPlaylist(named: "  ", at: t0)
+    #expect(lib.playlist(id)?.name == "New playlist")
+    #expect(lib.add("a", to: id))
+    #expect(lib.add("b", to: id))
+    #expect(!lib.add("a", to: id))
+    #expect(lib.playlist(id)?.songIDs == ["a", "b"])
+    lib.renamePlaylist(id, to: "Road")
+    lib.renamePlaylist(id, to: " ")
+    #expect(lib.playlist(id)?.name == "Road")
+    lib.remove("a", from: id)
+    #expect(lib.playlist(id)?.songIDs == ["b"])
+    let second = lib.createPlaylist(named: "Second", at: t0)
+    #expect(lib.playlists.first?.id == second)
+    lib.deletePlaylist(id)
+    #expect(lib.playlist(id) == nil)
+}
+
+@Test func movingSongsInAPlaylist() {
+    var lib = Library()
+    let id = lib.createPlaylist(named: "P")
+    for s in ["a", "b", "c", "d"] { lib.add(s, to: id) }
+    lib.moveSong(in: id, from: [0], to: 3)          // a after c
+    #expect(lib.playlist(id)?.songIDs == ["b", "c", "a", "d"])
+    lib.moveSong(in: id, from: [3], to: 0)          // d to the top
+    #expect(lib.playlist(id)?.songIDs == ["d", "b", "c", "a"])
+}
+
+@Test func survivesAJSONRoundTrip() throws {
+    var lib = Library()
+    lib.toggleLike("a", at: t0)
+    let id = lib.createPlaylist(named: "P", at: t0)
+    lib.add("a", to: id)
+    let data = try JSONEncoder().encode(lib)
+    #expect(try JSONDecoder().decode(Library.self, from: data) == lib)
+}

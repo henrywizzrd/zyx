@@ -11,7 +11,7 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "0.2.0"
+    MARKETING_VERSION: "0.3.0"
     CURRENT_PROJECT_VERSION: "1"
     DEVELOPMENT_TEAM: ""
 
@@ -57,7 +57,9 @@ targets:
         UILaunchScreen: {}
         # Music keeps playing with the screen locked (used from M1)
         UIBackgroundModes: [audio]
-        UIAppFonts: [ZyxDot-Bold.ttf]
+        UIAppFonts: [ZyxDot-Regular.ttf, ZyxDot-Bold.ttf]
+        # Let custom drawing run at 120 Hz on ProMotion iPhones (otherwise capped at 60)
+        CADisableMinimumFrameDurationOnPhone: true
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationLandscapeLeft

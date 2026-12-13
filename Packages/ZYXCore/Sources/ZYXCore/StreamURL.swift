@@ -18,3 +18,13 @@ public enum StreamURL {
         return Date(timeIntervalSince1970: seconds)
     }
 }
+
+extension StreamURL {
+    /// File size in bytes that YouTube puts in its stream address (`clen=`), used to download in ranges.
+    public static func contentLength(of url: URL) -> Int? {
+        guard let value = URLComponents(url: url, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "clen" })?.value,
+              let bytes = Int(value), bytes > 0 else { return nil }
+        return bytes
+    }
+}

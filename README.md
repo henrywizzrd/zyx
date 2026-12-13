@@ -11,7 +11,10 @@ A separate, native iOS version of ZYX, written in Swift and SwiftUI. It lives on
 | Path | What it is |
 | --- | --- |
 | `project.yml` | XcodeGen spec. The Xcode project is generated from it and never committed |
-| `App/Sources` | SwiftUI app and screens |
+| `App/Sources/Theme` | Dot palette, fonts, raised and recessed surfaces |
+| `App/Sources/Player` | Playback engine and stream links |
+| `App/Sources/Library` | Library file, downloads, cover cache |
+| `App/Sources/Views` | Screens |
 | `App/Resources` | Asset catalog (app icon) and fonts |
 | `Packages/ZYXCore` | Non-UI code (music sources, queue rules, formatting), tested with `swift test` |
 | `.github/workflows/ios-native.yml` | Builds the unsigned IPA on a macOS runner |
@@ -28,9 +31,9 @@ The unsigned IPA is attached to the workflow run as an artifact (kept 30 days). 
 ## Roadmap
 
 1. M0: skeleton, app icon, CI that builds an IPA (done)
-2. M1: playback, background audio, lock screen and Control Center (test screen)
-3. M2: Dot components, Home and Player; measure frame rate
-4. M3: library and downloads
+2. M1: playback, background audio, lock screen and Control Center (done)
+3. M2: Dot components, dock and mini player, Home and Player, fps meter (first version)
+4. M3: library (liked, history, playlists) and downloads for offline play (first version)
 5. M4: Supabase sign-in and library restore
 6. M5: search, artist, album, lyrics
 

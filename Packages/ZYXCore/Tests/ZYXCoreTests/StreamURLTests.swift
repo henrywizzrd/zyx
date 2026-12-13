@@ -18,3 +18,10 @@ import Testing
     let zero = try #require(URL(string: "https://example.com/v?dur=0"))
     #expect(StreamURL.duration(of: zero) == nil)
 }
+
+@Test func readsFileSize() throws {
+    let url = try #require(URL(string: "https://x.googlevideo.com/videoplayback?clen=4381337&dur=270.465"))
+    #expect(StreamURL.contentLength(of: url) == 4_381_337)
+    let none = try #require(URL(string: "https://x.googlevideo.com/videoplayback?clen=-3"))
+    #expect(StreamURL.contentLength(of: none) == nil)
+}

@@ -1,0 +1,187 @@
+import SwiftUI
+import UIKit
+import ZYXCore
+
+/// A song's cover from the image cache (downloaded copy first, then YouTube).
+struct CoverImage: View {
+    let id: String
+    var radius: CGFloat = 8
+    @State private var image: UIImage?
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        Rectangle()
+            .fill(dot.dn)
+            .overlay {
+                if let image {
+                    Image(uiImage: image).resizable().scaledToFill()
+                }
+            }
+            .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
+            .task(id: id) {
+                image = await ImageCache.shared.image(for: id)
+            }
+    }
+}
+
+/// One song in a list: cover, title, a line under it, the red dot when it is playing, and the song menu.
+struct SongRow: View {
+    let id: String
+    var playlist: UUID?
+    let onTap: () -> Void
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(LibraryStore.self) private var store
+    @Environment(DownloadManager.self) private var downloads
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        let song = store.song(id)
+        HStack(spacing: 12) {
+            Button(action: onTap) {
+                HStack(spacing: 12) {
+                    CoverImage(id: id, radius: 8)
+                        .frame(width: 52, height: 52)
+                    VStack(alignment: .leading, spacing: 3) {
+                        Text(song.title ?? "Loading…")
+                            .font(.dot(17, bold: true))
+                            .foregroundStyle(dot.text)
+                            .lineLimit(1)
+                        Text(subtitle(song))
+                            .font(.dot(14))
+                            .foregroundStyle(dot.text2)
+                            .lineLimit(1)
+                    }
+                    Spacer(minLength: 0)
+                    if engine.current == id {
+                        Circle().fill(dot.red).frame(width: 7, height: 7)
+                            .accessibilityLabel("Playing")
+                    }
+                }
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+
+            SongMenu(id: id, playlist: playlist) {
+                Image(systemName: "ellipsis")
+                    .font(.system(size: 16, weight: .semibold))
+                    .foregroundStyle(dot.text2)
+                    .frame(width: 36, height: 44)
+                    .contentShape(Rectangle())
+            }
+        }
+        .frame(height: 64)
+    }
+
+    private func subtitle(_ song: Song) -> String {
+        if let progress = downloads.progress[id] { return "Downloading \(Int(progress * 100))%" }
+        var parts: [String] = []
+        if let d = song.duration { parts.append(Core.clock(d)) }
+        if song.isDownloaded { parts.append("Downloaded") }
+        if song.isLiked { parts.append("Liked") }
+        return parts.isEmpty ? "YouTube" : parts.joined(separator: " · ")
+    }
+}
+
+/// The actions every song has: play next, queue, like, download, playlists.
+struct SongMenu<Label: View>: View {
+    let id: String
+    var playlist: UUID?
+    @ViewBuilder let label: () -> Label
+    /// Set for tiles: a tap plays, a long press opens the menu.
+    var primaryAction: (() -> Void)? = nil
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(LibraryStore.self) private var store
+    @Environment(DownloadManager.self) private var downloads
+    @State private var naming = false
+    @State private var newName = ""
+
+    @ViewBuilder private var items: some View {
+        let song = store.song(id)
+        Button { engine.playNext(id) } label: { SwiftUI.Label("Play next", systemImage: "text.insert") }
+        Button { engine.addToQueue(id) } label: { SwiftUI.Label("Add to queue", systemImage: "text.append") }
+        Button {
+            store.update { $0.toggleLike(id) }
+        } label: {
+            SwiftUI.Label(song.isLiked ? "Remove from Liked" : "Like", systemImage: song.isLiked ? "heart.slash" : "heart")
+        }
+        if downloads.isDownloading(id) {
+            Button(role: .destructive) { downloads.cancel(id) } label: { SwiftUI.Label("Stop download", systemImage: "xmark.circle") }
+        } else if song.isDownloaded {
+            Button(role: .destructive) { downloads.remove(id) } label: { SwiftUI.Label("Remove download", systemImage: "trash") }
+        } else {
+            Button { downloads.download(id) } label: { SwiftUI.Label("Download", systemImage: "arrow.down.circle") }
+        }
+        Menu {
+            Button { naming = true } label: { SwiftUI.Label("New playlist…", systemImage: "plus") }
+            ForEach(store.library.playlists) { list in
+                Button(list.name) { store.update { $0.add(id, to: list.id) } }
+                    .disabled(list.songIDs.contains(id))
+            }
+        } label: {
+            SwiftUI.Label("Add to playlist", systemImage: "text.badge.plus")
+        }
+        if let playlist {
+            Button(role: .destructive) {
+                store.update { $0.remove(id, from: playlist) }
+            } label: {
+                SwiftUI.Label("Remove from this playlist", systemImage: "minus.circle")
+            }
+        }
+    }
+
+    var body: some View {
+        Group {
+            if let primaryAction {
+                Menu { items } label: { label() } primaryAction: { primaryAction() }
+            } else {
+                Menu { items } label: { label() }
+            }
+        }
+        .buttonStyle(.plain)
+        .alert("New playlist", isPresented: $naming) {
+            TextField("Name", text: $newName)
+            Button("Cancel", role: .cancel) { newName = "" }
+            Button("Create") {
+                store.update { lib in
+                    let list = lib.createPlaylist(named: newName)
+                    lib.add(id, to: list)
+                }
+                newName = ""
+            }
+        }
+    }
+}
+
+/// Page header with an optional back button, drawn in the pixel font.
+struct DotHeader<Trailing: View>: View {
+    let title: String
+    var showsBack = false
+    @ViewBuilder var trailing: () -> Trailing
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        HStack(spacing: 12) {
+            if showsBack {
+                DotRoundButton(symbol: "chevron.left", label: "Back") { dismiss() }
+            }
+            Text(title)
+                .font(.dot(34, bold: true))
+                .foregroundStyle(dot.text)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+            Spacer(minLength: 0)
+            trailing()
+        }
+        .padding(.top, 8)
+    }
+}
+
+extension DotHeader where Trailing == EmptyView {
+    init(title: String, showsBack: Bool = false) {
+        self.init(title: title, showsBack: showsBack) { EmptyView() }
+    }
+}
+
+/// Space left at the bottom of every page so the last row can scroll above the dock and mini player.
+let dockClearance: CGFloat = 170
