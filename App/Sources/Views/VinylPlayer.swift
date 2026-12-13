@@ -18,7 +18,7 @@ import ZYXCore
 /// the time bar follows it and becomes an even arc at the top middle; the lyrics slide up in between. The bottom part
 /// stays. Swipe DOWN to bring the record back. Everything follows one value, lp (0 = record, 1 = lyrics).
 /// Swipe down (record view) or tap the grabber to close.
-struct PlayerView: View {
+struct VinylPlayerView: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(AppModel.self) private var model
@@ -31,12 +31,14 @@ struct PlayerView: View {
     /// Roll-in on open (discOpen in VinylPlayer.tsx): 0 = record off the left edge, 1 = in its corner.
     @State private var discIn: Double = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.playerHold) private var hold
+    @Environment(\.playerInsets) private var hostInsets
     @State private var dragDown: CGFloat = 0
     @State private var spin = Spin()
     @State private var smokeFrom = CoverPalette.fallbackTarget
     @State private var smokeTo = CoverPalette.fallbackTarget
     @State private var smokeChanged = Date.distantPast
-    @State private var accent = PlayerView.defaultAccent
+    @State private var accent = VinylPlayerView.defaultAccent
 
     static let defaultAccent = Color(hex: 0xE8C9A0)
     static let ink = Color(hex: 0xF3EEE8)
@@ -47,7 +49,7 @@ struct PlayerView: View {
         let id = engine.current ?? ""
         let song = store.song(id)
         GeometryReader { outer in
-          let insets = outer.safeAreaInsets
+          let insets = hostInsets ?? outer.safeAreaInsets
           GeometryReader { geo in
             let w = geo.size.width
             let h = geo.size.height
@@ -146,6 +148,9 @@ struct PlayerView: View {
                 .accessibilityLabel("Close player")
             }
             .frame(width: w, height: h)
+            // hold anywhere that is not a control: open the player style picker (buttons, the time bar and the
+            // volume bar have their own gestures, which win over this one)
+            .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() })
           }
           .ignoresSafeArea()
         }
@@ -173,7 +178,6 @@ struct PlayerView: View {
                     withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
                 }
         )
-        .preferredColorScheme(.dark)
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .onChange(of: engine.isPlaying, initial: true) { _, playing in spin.set(playing: playing) }
         .task(id: id) { await recolour(id) }
@@ -275,7 +279,7 @@ struct VinylStage: View, Animatable {
     /// Roll-in: 1 = in place. The whole stage starts 60% of the width off the left edge and the label turns
     /// back an extra 240° while it rolls, so it reads as a rolling record rather than a slide.
     var roll: Double
-    let g: PlayerView.Geo
+    let g: VinylPlayerView.Geo
     let id: String
     let spin: Spin
     let accent: Color
@@ -368,7 +372,7 @@ struct VinylStage: View, Animatable {
         let centre = CGPoint(x: p.x + local.x * cos(phi) - local.y * sin(phi), y: p.y + local.x * sin(phi) + local.y * cos(phi))
         return Text(text)
             .font(.custom("Helvetica Neue", size: 12).weight(.semibold))
-            .foregroundStyle(PlayerView.ink2)
+            .foregroundStyle(VinylPlayerView.ink2)
             .frame(width: 120, height: 18, alignment: leading ? .bottomLeading : .bottomTrailing)
             .rotationEffect(.radians(Double(phi)))
             .position(centre)
@@ -452,7 +456,7 @@ enum CoverPalette {
             ctx.interpolationQuality = .medium
             ctx.draw(cg, in: CGRect(x: 0, y: 0, width: n, height: n))
         } else {
-            return Result(target: fallbackTarget, accent: PlayerView.defaultAccent)
+            return Result(target: fallbackTarget, accent: VinylPlayerView.defaultAccent)
         }
         let cols = palette(px)
         let rgb = cols.map { $0.map { Double($0) / 255 } }
@@ -690,15 +694,17 @@ struct Spin {
 
 /// The system's output picker (AirPods, speaker, AirPlay) behind the headphones icon.
 struct RoutePicker: UIViewRepresentable {
+    var tint = UIColor(white: 0.95, alpha: 1)
+
     func makeUIView(context: Context) -> AVRoutePickerView {
         let view = AVRoutePickerView()
-        view.tintColor = UIColor(white: 0.95, alpha: 1)
+        view.tintColor = tint
         view.activeTintColor = UIColor(red: 0.91, green: 0.79, blue: 0.63, alpha: 1)
         view.prioritizesVideoDevices = false
         return view
     }
 
-    func updateUIView(_ view: AVRoutePickerView, context: Context) {}
+    func updateUIView(_ view: AVRoutePickerView, context: Context) { view.tintColor = tint }
 }
 
 /// A vertical volume bar for the phone's volume. iOS only lets apps set the volume through MPVolumeView's slider,

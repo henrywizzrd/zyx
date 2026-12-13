@@ -1,0 +1,454 @@
+import AVFoundation
+import SwiftUI
+import UIKit
+import ZYXCore
+
+/// The player styles the user can pick by holding the player (the Lab's theme.player.look, "classic" and "halo"
+/// still to come).
+enum PlayerLook: String, CaseIterable {
+    case vinyl, oneHand
+
+    var title: String {
+        switch self {
+        case .vinyl: "VINYL"
+        case .oneHand: "ONE HAND"
+        }
+    }
+}
+
+private struct PlayerHoldKey: EnvironmentKey {
+    static let defaultValue: () -> Void = {}
+}
+
+private struct PlayerInsetsKey: EnvironmentKey {
+    static let defaultValue: EdgeInsets? = nil
+}
+
+extension EnvironmentValues {
+    /// Called when the user holds an empty part of the player: opens the style picker.
+    var playerHold: () -> Void {
+        get { self[PlayerHoldKey.self] }
+        set { self[PlayerHoldKey.self] = newValue }
+    }
+
+    /// The real safe-area insets, given by the host (which lays the players out under the safe area).
+    var playerInsets: EdgeInsets? {
+        get { self[PlayerInsetsKey.self] }
+        set { self[PlayerInsetsKey.self] = newValue }
+    }
+}
+
+/// Light or dark as set on the phone, whatever the player asks of the screen (the vinyl player is always dark).
+enum SystemScheme {
+    static var current: ColorScheme {
+        let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene
+        return scene?.screen.traitCollection.userInterfaceStyle == .dark ? .dark : .light
+    }
+}
+
+/// The full-screen player. Shows the chosen style; holding the player zooms out to every style side by side, like
+/// holding the iPhone lock screen to change the wallpaper. Swipe to look, tap a card to use that style.
+struct PlayerView: View {
+    @AppStorage("player.look") private var lookRaw = PlayerLook.vinyl.rawValue
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var browsing = false
+    @State private var zoom: CGFloat = 0      // 0 = the player full screen, 1 = the picker
+    @State private var page: CGFloat = 0      // card in the middle
+    @State private var drag: CGFloat = 0
+
+    private let looks = PlayerLook.allCases
+    private static let shrink: CGFloat = 0.36  // cards at 64% of the screen
+    private static let corner: CGFloat = 55    // the screen's own corner, before scaling
+
+    private var selected: Int { looks.firstIndex(of: PlayerLook(rawValue: lookRaw) ?? .vinyl) ?? 0 }
+    private var spring: Animation { reduceMotion ? .easeOut(duration: 0.2) : .spring(response: 0.42, dampingFraction: 0.86) }
+
+    var body: some View {
+        let sys = SystemScheme.current
+        GeometryReader { geo in
+            let ins = geo.safeAreaInsets
+            let W = geo.size.width + ins.leading + ins.trailing
+            let H = geo.size.height + ins.top + ins.bottom
+            let k = 1 - Self.shrink * zoom
+            let step = W * k + 22 * zoom
+            let lift = -H * 0.035 * zoom
+            let pos = page - drag / max(step, 1)
+            ZStack {
+                Color.black.opacity(min(1, zoom * 3))
+
+                ForEach(looks.indices, id: \.self) { i in
+                    if i == selected || zoom > 0.001 {
+                        card(looks[i], sys: sys)
+                            .frame(width: W, height: H)
+                            .clipShape(RoundedRectangle(cornerRadius: Self.corner * zoom, style: .continuous))
+                            .scaleEffect(k)
+                            .offset(x: (CGFloat(i) - pos) * step, y: lift)
+                            .allowsHitTesting(!browsing && i == selected)
+                    }
+                }
+
+                // style name above, page dots under the cards
+                let index = min(looks.count - 1, max(0, Int(pos.rounded())))
+                Text(looks[index].title)
+                    .font(.system(size: 13, weight: .semibold))
+                    .kerning(0.6)
+                    .foregroundStyle(.white.opacity(0.75))
+                    .position(x: W / 2, y: H / 2 + lift - H * k / 2 - 24)
+                    .opacity(zoom)
+                HStack(spacing: 8) {
+                    ForEach(looks.indices, id: \.self) { i in
+                        Circle().fill(.white.opacity(i == index ? 0.95 : 0.35)).frame(width: 7, height: 7)
+                    }
+                }
+                .position(x: W / 2, y: H / 2 + lift + H * k / 2 + 26)
+                .opacity(zoom)
+                .accessibilityHidden(true)
+
+                if browsing {
+                    Color.clear
+                        .contentShape(Rectangle())
+                        .gesture(pager(step: step))
+                        .simultaneousGesture(SpatialTapGesture().onEnded { tap in
+                            let cardW = W * k
+                            if tap.location.x < W / 2 - cardW / 2 { go(to: Int(page.rounded()) - 1) }
+                            else if tap.location.x > W / 2 + cardW / 2 { go(to: Int(page.rounded()) + 1) }
+                            else { choose(Int(page.rounded())) }
+                        })
+                        .accessibilityElement()
+                        .accessibilityLabel("Player style: \(looks[index].title.capitalized)")
+                        .accessibilityHint("Swipe to see other styles, double-tap to use this one")
+                        .accessibilityAddTraits(.isButton)
+                        .accessibilityAction { choose(Int(page.rounded())) }
+                }
+            }
+            .frame(width: W, height: H)
+            .ignoresSafeArea()
+            .environment(\.playerInsets, ins)
+        }
+        .environment(\.playerHold, open)
+        .preferredColorScheme(PlayerLook(rawValue: lookRaw) == .vinyl || zoom > 0 ? .dark : sys)
+    }
+
+    @ViewBuilder
+    private func card(_ look: PlayerLook, sys: ColorScheme) -> some View {
+        switch look {
+        case .vinyl:
+            VinylPlayerView().environment(\.colorScheme, .dark).environment(\.dot, .of(.dark))
+        case .oneHand:
+            OneHandPlayer().environment(\.colorScheme, sys).environment(\.dot, .of(sys))
+        }
+    }
+
+    private func pager(step: CGFloat) -> some Gesture {
+        DragGesture(minimumDistance: 8)
+            .onChanged { v in drag = v.translation.width }
+            .onEnded { v in
+                let target = Int((page - v.predictedEndTranslation.width / max(step, 1)).rounded())
+                let clamped = min(looks.count - 1, max(0, target))
+                if clamped != Int(page.rounded()) { UISelectionFeedbackGenerator().selectionChanged() }
+                withAnimation(.spring(response: 0.35, dampingFraction: 0.86)) {
+                    page = CGFloat(clamped)
+                    drag = 0
+                }
+            }
+    }
+
+    private func open() {
+        guard !browsing else { return }
+        page = CGFloat(selected)
+        drag = 0
+        browsing = true
+        UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+        withAnimation(spring) { zoom = 1 }
+    }
+
+    private func go(to i: Int) {
+        guard looks.indices.contains(i) else { return }
+        UISelectionFeedbackGenerator().selectionChanged()
+        withAnimation(.spring(response: 0.35, dampingFraction: 0.86)) { page = CGFloat(i) }
+    }
+
+    private func choose(_ i: Int) {
+        let i = min(looks.count - 1, max(0, i))
+        lookRaw = looks[i].rawValue
+        page = CGFloat(i)
+        withAnimation(spring) { zoom = 0 } completion: { browsing = false }
+    }
+}
+
+// MARK: - One-hand player
+
+/// For the thumb of a right hand: the cover over the top three quarters, every control in the bottom right corner,
+/// rising into a notch cut in the cover. Follows the Dot theme (light or dark).
+struct OneHandPlayer: View {
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(LibraryStore.self) private var store
+    @Environment(AppModel.self) private var model
+    @Environment(\.dismiss) private var dismiss
+    @Environment(\.dot) private var dot
+    @Environment(\.playerHold) private var hold
+    @Environment(\.playerInsets) private var hostInsets
+    @State private var showQueue = false
+    @State private var showLyrics = false
+    @State private var dragDown: CGFloat = 0
+    @State private var scrub: Double?
+
+    var body: some View {
+        let id = engine.current ?? ""
+        let song = store.song(id)
+        GeometryReader { outer in
+            let ins = hostInsets ?? outer.safeAreaInsets
+            GeometryReader { geo in
+                let W = geo.size.width, H = geo.size.height
+                let m: CGFloat = 14
+                // bottom right block, from the bottom up: shuffle / repeat row, then the 3 buttons and the volume
+                let rowBottom = H - ins.bottom - 8
+                let rowTop = rowBottom - 46
+                let colTop = rowTop - 14 - 212
+                let volX = W - 18 - 40
+                let colX = volX - 12 - 62
+                let notchTop = colTop - 12
+                let coverTop = ins.top + 14
+                let coverBottom = rowBottom - 180
+                let coverW = W - m * 2
+                let coverH = coverBottom - coverTop
+                let notchW = W - m - (colX - 12)
+                let notchH = coverBottom - notchTop
+                let infoW = colX - 12 - m - 10
+
+                ZStack(alignment: .topLeading) {
+                    dot.bg
+
+                    Capsule().fill(dot.text2.opacity(0.6)).frame(width: 40, height: 5)
+                        .position(x: W / 2, y: ins.top + 2)
+
+                    CoverImage(id: id, radius: 0)
+                        .frame(width: coverW, height: coverH)
+                        .clipShape(NotchCover(notchWidth: notchW, notchHeight: notchH))
+                        .offset(x: m, y: coverTop)
+                        .accessibilityLabel("Cover")
+
+                    // the three buttons, top to bottom
+                    VStack(spacing: 10) {
+                        square("backward.fill", "Previous", size: 58) { engine.previous() }
+                        Button { engine.togglePlay() } label: {
+                            Group {
+                                if engine.isLoading {
+                                    ProgressView().tint(dot.bg)
+                                } else {
+                                    Image(systemName: engine.isPlaying ? "pause.fill" : "play.fill").font(.system(size: 28))
+                                }
+                            }
+                            .foregroundStyle(dot.bg)
+                            .frame(width: 62, height: 76)
+                            .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(dot.text))
+                            .shadow(color: .black.opacity(dot.dark ? 0.5 : 0.18), radius: 9, y: 8)
+                        }
+                        .buttonStyle(DotPressStyle())
+                        .accessibilityLabel(engine.isPlaying ? "Pause" : "Play")
+                        square("forward.fill", "Next", size: 58) { engine.next() }
+                    }
+                    .frame(width: 62)
+                    .offset(x: colX, y: colTop)
+
+                    DotVolumeBar()
+                        .frame(width: 40, height: 212)
+                        .offset(x: volX, y: colTop)
+
+                    // shuffle under Next, repeat under the volume
+                    square("shuffle", "Shuffle", size: 46, on: engine.shuffled) { engine.toggleShuffle() }
+                        .frame(width: 62)
+                        .offset(x: colX, y: rowTop)
+                    square(engine.repeatMode == .one ? "repeat.1" : "repeat", "Repeat", size: 46, on: engine.repeatMode != .off) {
+                        engine.cycleRepeat()
+                    }
+                    .frame(width: 40)
+                    .offset(x: volX, y: rowTop)
+
+                    // title, artist, time bar, small actions: bottom left
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(song.title ?? "Loading…").font(.dot(31, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                        if let error = engine.error {
+                            Text("Couldn't play: \(error)").font(.dot(17)).foregroundStyle(dot.red).lineLimit(1)
+                        } else {
+                            Text(song.artist ?? "").font(.dot(21)).foregroundStyle(dot.text2).lineLimit(1)
+                        }
+                        timeBar.padding(.top, 14)
+                        Spacer(minLength: 0)
+                        actions
+                    }
+                    .frame(width: infoW, height: rowBottom - coverBottom - 16, alignment: .topLeading)
+                    .offset(x: m + 6, y: coverBottom + 16)
+                }
+                .frame(width: W, height: H)
+                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() })
+            }
+            .ignoresSafeArea()
+        }
+        .offset(y: dragDown)
+        .gesture(
+            DragGesture(minimumDistance: 20)
+                .onChanged { g in
+                    guard g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
+                    dragDown = g.translation.height
+                }
+                .onEnded { g in
+                    if g.translation.height > 140 || g.predictedEndTranslation.height > 400 {
+                        dismiss()
+                        return
+                    }
+                    withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
+                }
+        )
+        .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
+        .sheet(isPresented: $showLyrics) { LyricsSheet().zyx(model).presentationDetents([.large]) }
+    }
+
+    private var timeBar: some View {
+        let duration = max(engine.duration, 1)
+        let now = scrub ?? engine.position
+        return VStack(spacing: 5) {
+            GeometryReader { g in
+                let k = CGFloat(min(1, max(0, now / duration)))
+                ZStack(alignment: .leading) {
+                    DotRecessed(radius: 5)
+                    Capsule().fill(dot.red).frame(width: max(6, (g.size.width - 4) * k)).padding(2)
+                }
+                .frame(height: 10)
+                .frame(maxHeight: .infinity)
+                .contentShape(Rectangle())
+                .gesture(DragGesture(minimumDistance: 0)
+                    .onChanged { v in scrub = Double(min(1, max(0, v.location.x / max(g.size.width, 1)))) * duration }
+                    .onEnded { v in
+                        engine.seek(to: Double(min(1, max(0, v.location.x / max(g.size.width, 1)))) * duration)
+                        scrub = nil
+                    })
+            }
+            .frame(height: 24)
+            HStack {
+                Text(Core.clock(now))
+                Spacer()
+                Text(Core.clock(engine.duration))
+            }
+            .font(.dot(15))
+            .foregroundStyle(dot.text2)
+        }
+        .padding(.top, -7)
+        .accessibilityElement()
+        .accessibilityLabel("Position")
+        .accessibilityValue("\(Core.clock(now)) of \(Core.clock(engine.duration))")
+        .accessibilityAdjustableAction { dir in
+            engine.seek(to: min(duration, max(0, engine.position + (dir == .increment ? 10 : -10))))
+        }
+    }
+
+    private var actions: some View {
+        let id = engine.current ?? ""
+        let liked = store.song(id).isLiked
+        return HStack(spacing: 0) {
+            small(liked ? "heart.fill" : "heart", liked ? "Remove from Liked" : "Like", color: liked ? dot.red : dot.text) {
+                _ = store.update { $0.toggleLike(id) }
+            }
+            small("quote.bubble", "Lyrics") { showLyrics = true }
+            small("list.bullet", "Queue") { showQueue = true }
+            RoutePicker(tint: UIColor(dot.text)).frame(maxWidth: .infinity).frame(height: 44)
+                .accessibilityLabel("Audio output")
+        }
+        .padding(.horizontal, 4)
+        .frame(height: 46)
+        .background(DotRecessed(radius: 23))
+    }
+
+    private func small(_ symbol: String, _ label: String, color: Color? = nil, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 18, weight: .medium))
+                .foregroundStyle(color ?? dot.text)
+                .frame(maxWidth: .infinity).frame(height: 44)
+                .contentShape(Rectangle())
+        }
+        .accessibilityLabel(label)
+    }
+
+    /// A raised rounded square: red symbol when it is on.
+    private func square(_ symbol: String, _ label: String, size: CGFloat, on: Bool = false, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: size > 50 ? 22 : 18, weight: .semibold))
+                .foregroundStyle(on ? dot.red : dot.text)
+                .frame(width: size, height: size)
+                .background(DotRaised(radius: max(14, size * 0.3)))
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel(label)
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+}
+
+/// The cover's outline: a rounded rectangle with a rounded notch cut out of its bottom right corner.
+struct NotchCover: Shape {
+    var notchWidth: CGFloat
+    var notchHeight: CGFloat
+    var r: CGFloat = 30      // outer corners
+    var ro: CGFloat = 24     // the two corners the notch makes on the outside
+    var ri: CGFloat = 22     // the notch's inner corner
+
+    func path(in rect: CGRect) -> Path {
+        let W = rect.width, H = rect.height
+        let nw = min(notchWidth, W - r * 2), nh = min(notchHeight, H - r * 2)
+        var p = Path()
+        p.move(to: CGPoint(x: r, y: 0))
+        p.addLine(to: CGPoint(x: W - r, y: 0))
+        p.addArc(tangent1End: CGPoint(x: W, y: 0), tangent2End: CGPoint(x: W, y: r), radius: r)
+        p.addArc(tangent1End: CGPoint(x: W, y: H - nh), tangent2End: CGPoint(x: W - ro, y: H - nh), radius: ro)
+        p.addArc(tangent1End: CGPoint(x: W - nw, y: H - nh), tangent2End: CGPoint(x: W - nw, y: H - nh + ri), radius: ri)
+        p.addArc(tangent1End: CGPoint(x: W - nw, y: H), tangent2End: CGPoint(x: W - nw - ro, y: H), radius: ro)
+        p.addArc(tangent1End: CGPoint(x: 0, y: H), tangent2End: CGPoint(x: 0, y: H - r), radius: r)
+        p.addArc(tangent1End: CGPoint(x: 0, y: 0), tangent2End: CGPoint(x: r, y: 0), radius: r)
+        p.closeSubpath()
+        return p.offsetBy(dx: rect.minX, dy: rect.minY)
+    }
+}
+
+/// The phone's volume as a recessed Dot bar, filled from the bottom (sets the volume through MPVolumeView, like
+/// VolumeBar in the vinyl player).
+struct DotVolumeBar: View {
+    @Environment(\.dot) private var dot
+    @State private var level: Float = AVAudioSession.sharedInstance().outputVolume
+    @State private var holder = VolumeHolder()
+
+    var body: some View {
+        GeometryReader { geo in
+            let h = geo.size.height
+            let fill = max(30, (h - 10) * CGFloat(level))
+            ZStack(alignment: .bottom) {
+                DotRecessed(radius: geo.size.width / 2)
+                RoundedRectangle(cornerRadius: geo.size.width / 2 - 5, style: .continuous)
+                    .fill(dot.text.opacity(0.9))
+                    .frame(height: fill)
+                    .padding(5)
+                Image(systemName: "speaker.wave.1.fill")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(dot.bg)
+                    .padding(.bottom, 14)
+            }
+            .contentShape(Rectangle())
+            .gesture(DragGesture(minimumDistance: 0).onChanged { v in
+                let value = Float(min(1, max(0, 1 - v.location.y / max(h, 1))))
+                level = value
+                holder.set(value)
+            })
+            .background(HiddenVolumeView(holder: holder).frame(width: 1, height: 1).opacity(0.01))
+        }
+        .onReceive(NotificationCenter.default.publisher(for: Notification.Name("SystemVolumeDidChange")).receive(on: RunLoop.main)) { _ in
+            level = AVAudioSession.sharedInstance().outputVolume
+        }
+        .onAppear { level = AVAudioSession.sharedInstance().outputVolume }
+        .accessibilityElement()
+        .accessibilityLabel("Volume")
+        .accessibilityValue("\(Int(level * 100)) percent")
+        .accessibilityAdjustableAction { dir in
+            level = min(1, max(0, level + (dir == .increment ? 0.0625 : -0.0625)))
+            holder.set(level)
+        }
+    }
+}
