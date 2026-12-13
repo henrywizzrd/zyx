@@ -88,6 +88,8 @@ public struct RestoreSummary: Equatable, Sendable {
     public var liked = 0
     public var playlists = 0
     public var plays = 0
+
+    public init() {}
 }
 
 extension Library {
