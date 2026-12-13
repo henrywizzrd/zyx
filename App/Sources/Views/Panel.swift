@@ -2,7 +2,7 @@ import CoreImage.CIFilterBuiltins
 import SwiftUI
 import ZYXCore
 
-/// The account panel from the avatar (src/components/AccountDrawer.tsx on lab), drawn in Dot as a bento grid:
+/// The account page from the avatar (src/components/AccountDrawer.tsx on lab), drawn in Dot as a bento grid:
 /// Notifications and My QR code, Import and Streak, My Collection across, History and Settings, then two columns
 /// of pills: Country and Language on the left, Edit Home and Support on the right.
 struct AccountPanel: View {
@@ -80,23 +80,23 @@ struct AccountPanel: View {
             }
             Spacer(minLength: 0)
         }
-        .padding(.horizontal, 16)
-        .padding(.top, 62)
+        .padding(.horizontal, 20)
+        .padding(.top, 24)
         .padding(.bottom, 16)
-        .frame(width: 340)
-        .frame(maxHeight: .infinity)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        // A full page over the app (Tyson's sketch 14/12), with the phone's rounded corners and a soft shadow on
+        // its left edge while it slides in.
         .background(
-            RoundedRectangle(cornerRadius: 34, style: .continuous)
+            RoundedRectangle(cornerRadius: 46, style: .continuous)
                 .fill(dot.bg)
-                .shadow(color: .black.opacity(dot.dark ? 0.8 : 0.16), radius: 13, x: 0, y: 12)
+                .shadow(color: .black.opacity(dot.dark ? 0.8 : 0.18), radius: 16, x: -4, y: 0)
+                .ignoresSafeArea()
         )
-        .padding(12)
-        .ignoresSafeArea()
         .task(id: account.session?.userID) { await loadUnread() }
     }
 
     private func go(_ route: PanelRoute) {
-        ui.panelOpen = false
+        withAnimation(.spring(duration: 0.3, bounce: 0)) { ui.panelOpen = false }
         ui.route = route
     }
 

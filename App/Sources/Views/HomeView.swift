@@ -30,6 +30,8 @@ struct HomeView: View {
     @State private var momentQuery = 0
     @State private var loadingMoments = false
     @State private var lastY: CGFloat = 0
+    @State private var turnY: CGFloat = 0
+    @State private var scrollDir = 0
 
     private let grid = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
 
@@ -86,17 +88,28 @@ struct HomeView: View {
     }
 
     /// Scrolling down shrinks the switch to the open side; scrolling up (or back near the top) opens it again.
-    /// The Apple Music dock follows the same way.
+    /// The distance is counted from where the scroll last turned around, not frame by frame: at 120 Hz one frame
+    /// moves only a few points, so a per-frame threshold never fired (build 22).
     private func scrolled(to y: CGFloat) {
-        let d = y - lastY
+        let previous = lastY
+        let d = y - previous
         lastY = y
+        // remember where the scroll last turned around
+        if d > 0.5, scrollDir <= 0 { scrollDir = 1; turnY = previous }
+        if d < -0.5, scrollDir >= 0 { scrollDir = -1; turnY = previous }
         var shrink = small
-        if y < 30 { shrink = false } else if d > 4 { shrink = true } else if d < -6 { shrink = false }
+        if y < 30 {
+            shrink = false
+        } else if scrollDir > 0, y - turnY > 14 {
+            shrink = true
+        } else if scrollDir < 0, turnY - y > 14 {
+            shrink = false
+        }
         if shrink != small {
             withAnimation(.spring(duration: 0.3, bounce: 0.1)) { small = shrink }
         }
         if dockStyle == "apple" {
-            let collapse = y >= 30 && (d > 4 ? true : (d < -6 ? false : ui.dockCollapsed))
+            let collapse = y >= 30 && shrink
             if collapse != ui.dockCollapsed { ui.dockCollapsed = collapse }
         }
     }

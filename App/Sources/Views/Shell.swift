@@ -30,40 +30,67 @@ struct AppShell: View {
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
     @State private var showPlayer = false
+    @State private var panelDrag: CGFloat = 0
+    @State private var width: CGFloat = 390
+
+    /// 0 = account page closed, 1 = open; follows the finger while swiping it away.
+    private var openness: CGFloat {
+        ui.panelOpen ? max(0, 1 - panelDrag / max(width, 1)) : 0
+    }
+
+    /// Swipe from the left edge to the right to go back to the screen before.
+    private var edgeSwipe: some Gesture {
+        DragGesture(minimumDistance: 8)
+            .onChanged { g in
+                guard g.startLocation.x < 40 else { return }
+                panelDrag = max(0, g.translation.width)
+            }
+            .onEnded { g in
+                guard g.startLocation.x < 40 else { return }
+                if panelDrag > width * 0.3 || g.predictedEndTranslation.width > width * 0.5 {
+                    closePanel()
+                } else {
+                    withAnimation(.spring(duration: 0.3, bounce: 0)) { panelDrag = 0 }
+                }
+            }
+    }
 
     var body: some View {
         @Bindable var ui = ui
         ZStack(alignment: .bottom) {
             dot.bg.ignoresSafeArea()
 
-            ZStack {
-                page(.home) { HomeView() }
-                page(.search) { SearchView() }
-                page(.library) { LibraryView() }
-                page(.live) { LiveView() }
-            }
-
-            Group {
-                if dockStyle == "apple" {
-                    AppleDock { showPlayer = true }
-                } else {
-                    ZyxDock { showPlayer = true }
+            ZStack(alignment: .bottom) {
+                ZStack {
+                    page(.home) { HomeView() }
+                    page(.search) { SearchView() }
+                    page(.library) { LibraryView() }
+                    page(.live) { LiveView() }
                 }
+
+                Group {
+                    if dockStyle == "apple" {
+                        AppleDock { showPlayer = true }
+                    } else {
+                        ZyxDock { showPlayer = true }
+                    }
+                }
+                .padding(.horizontal, 14)
+                .padding(.bottom, 4)
             }
-            .padding(.horizontal, 14)
-            .padding(.bottom, 4)
+            // While the account page is open the app behind it moves a little to the left and darkens.
+            .offset(x: -width * 0.28 * openness)
+            .overlay(Color.black.opacity(0.35 * openness).ignoresSafeArea().allowsHitTesting(false))
 
             if ui.panelOpen {
-                Color.black.opacity(0.18).ignoresSafeArea()
-                    .onTapGesture { closePanel() }
-                    .transition(.opacity)
-                // Slides in from the right, the side the avatar sits on; swipe it back to the right to close.
                 AccountPanel()
-                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .trailing)
+                    .offset(x: panelDrag)
                     .transition(.move(edge: .trailing))
-                    .gesture(DragGesture().onEnded { if $0.translation.width > 60 { closePanel() } })
+                    .simultaneousGesture(edgeSwipe)
+                    .zIndex(2)
             }
         }
+        .background(GeometryReader { g in Color.clear.onAppear { width = g.size.width }.onChange(of: g.size.width) { _, w in width = w } })
         .overlay(alignment: .topTrailing) {
             FPSBadge().padding(.trailing, 16).padding(.top, 2)
         }
@@ -77,7 +104,15 @@ struct AppShell: View {
     }
 
     private func closePanel() {
-        withAnimation(.spring(duration: 0.3, bounce: 0)) { ui.panelOpen = false }
+        withAnimation(.spring(duration: 0.3, bounce: 0)) { panelDrag = width }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+            var t = Transaction()
+            t.disablesAnimations = true
+            withTransaction(t) {
+                ui.panelOpen = false
+                panelDrag = 0
+            }
+        }
     }
 
     private func page<Content: View>(_ tab: AppTab, @ViewBuilder _ content: () -> Content) -> some View {
@@ -128,8 +163,6 @@ struct ZyxDock: View {
     @Environment(UIState.self) private var ui
     @Environment(PlayerEngine.self) private var engine
     @Environment(\.dot) private var dot
-    @Namespace private var pill
-
     var body: some View {
         VStack(spacing: 8) {
             if engine.current != nil {
@@ -141,11 +174,20 @@ struct ZyxDock: View {
                 let inner = geo.size.width
                 let ws = min(58, inner / (CGFloat(tabs.count) + 1.2))   // a closed tab
                 let wa = inner - ws * CGFloat(tabs.count - 1)           // the open one takes the rest
-                HStack(spacing: 0) {
-                    ForEach(tabs, id: \.label) { info in
-                        tab(info, ws: ws, wa: wa)
+                let index = CGFloat(tabs.firstIndex { $0.tab == ui.tab } ?? 0)
+                ZStack(alignment: .leading) {
+                    // One pressed-in pill under the open tab; every tab before it is closed, so it sits at index × ws.
+                    DotRecessed(radius: 27)
+                        .frame(width: wa, height: 54)
+                        .offset(x: index * ws)
+                    HStack(spacing: 0) {
+                        ForEach(tabs, id: \.label) { info in
+                            tab(info, ws: ws, wa: wa)
+                        }
                     }
                 }
+                .frame(maxHeight: .infinity)
+                .animation(.spring(response: 0.42, dampingFraction: 0.8), value: ui.tab)
             }
             .padding(6)
             .frame(height: 66)
@@ -159,7 +201,7 @@ struct ZyxDock: View {
         return Button {
             guard !on else { return }
             UISelectionFeedbackGenerator().selectionChanged()
-            withAnimation(.spring(response: 0.42, dampingFraction: 0.82)) { ui.tab = info.tab }
+            ui.tab = info.tab
         } label: {
             HStack(spacing: 0) {
                 Image(systemName: info.symbol)
@@ -179,9 +221,6 @@ struct ZyxDock: View {
             }
             .foregroundStyle(on ? dot.red : dot.text)
             .frame(width: on ? wa : ws, height: 54, alignment: .leading)
-            .background {
-                if on { DotRecessed(radius: 27).matchedGeometryEffect(id: "pill", in: pill) }
-            }
             .contentShape(Rectangle())
         }
         .buttonStyle(DotPressStyle())
@@ -343,7 +382,7 @@ struct AvatarButton: View {
 
     var body: some View {
         Button {
-            withAnimation(.spring(duration: 0.3, bounce: 0)) { ui.panelOpen = true }
+            withAnimation(.spring(duration: 0.38, bounce: 0)) { ui.panelOpen = true }
         } label: {
             Circle()
                 .fill(dot.text2.opacity(0.5))
