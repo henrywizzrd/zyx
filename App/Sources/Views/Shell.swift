@@ -57,10 +57,11 @@ struct AppShell: View {
                 Color.black.opacity(0.18).ignoresSafeArea()
                     .onTapGesture { closePanel() }
                     .transition(.opacity)
+                // Slides in from the right, the side the avatar sits on; swipe it back to the right to close.
                 AccountPanel()
-                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
-                    .transition(.move(edge: .leading))
-                    .gesture(DragGesture().onEnded { if $0.translation.width < -60 { closePanel() } })
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .trailing)
+                    .transition(.move(edge: .trailing))
+                    .gesture(DragGesture().onEnded { if $0.translation.width > 60 { closePanel() } })
             }
         }
         .overlay(alignment: .topTrailing) {
