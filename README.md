@@ -27,14 +27,18 @@ The unsigned IPA is attached to the workflow run as an artifact (kept 30 days). 
 
 ## Roadmap
 
-1. M0: skeleton, app icon, CI that builds an IPA
-2. M1: playback, background audio, lock screen and Control Center
+1. M0: skeleton, app icon, CI that builds an IPA (done)
+2. M1: playback, background audio, lock screen and Control Center (test screen)
 3. M2: Dot components, Home and Player; measure frame rate
 4. M3: library and downloads
 5. M4: Supabase sign-in and library restore
 6. M5: search, artist, album, lyrics
 
 Later: Live, Feed, Alex, widgets. An Android version in Kotlin follows the iOS one.
+
+## Getting audio links
+
+`App/Sources/Player/StreamResolver.swift` uses YouTubeKit. It first extracts the link on the phone. If that fails and "Server fallback" is on, it asks YouTubeKit's remote server (`remote-production.youtubekit.dev`, run by the library's author). That server sees the video ID and the phone's IP, and the phone runs the HTTP requests it sends back. Plan: host our own copy of the server before any public release.
 
 ## Fonts
 

@@ -1,0 +1,46 @@
+import Foundation
+
+/// The list of songs to play (by YouTube video ID) and which one is current.
+public struct PlayQueue: Equatable, Sendable {
+    public private(set) var ids: [String]
+    public private(set) var index: Int?
+
+    public init(ids: [String] = [], index: Int? = nil) {
+        self.ids = ids
+        self.index = index.flatMap { ids.indices.contains($0) ? $0 : nil }
+    }
+
+    public var current: String? { index.map { ids[$0] } }
+    public var hasNext: Bool { index.map { $0 + 1 < ids.count } ?? !ids.isEmpty }
+    public var hasPrevious: Bool { (index ?? 0) > 0 }
+
+    /// Adds a song at the end. Returns its position.
+    @discardableResult
+    public mutating func append(_ id: String) -> Int {
+        ids.append(id)
+        return ids.count - 1
+    }
+
+    /// Makes the song at `position` current and returns its ID, or nil if there is no such position.
+    @discardableResult
+    public mutating func select(_ position: Int) -> String? {
+        guard ids.indices.contains(position) else { return nil }
+        index = position
+        return ids[position]
+    }
+
+    /// Moves to the next song. With nothing current yet, starts at the first one.
+    public mutating func next() -> String? {
+        select(index.map { $0 + 1 } ?? 0)
+    }
+
+    public mutating func previous() -> String? {
+        guard let i = index, i > 0 else { return nil }
+        return select(i - 1)
+    }
+}
+
+extension Core {
+    /// Pressing "previous" after this many seconds restarts the song instead of going back one song.
+    public static let restartThreshold: Double = 3
+}
