@@ -22,6 +22,7 @@ final class AppModel {
     let engine: PlayerEngine
     let meter: FPSMeter
     let account: AccountStore
+    let updates = UpdateChecker()
 
     init() {
         let store = LibraryStore()
@@ -37,12 +38,29 @@ final class AppModel {
 struct RootView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.scenePhase) private var phase
+    @State private var showSplash = true
+    @AppStorage("onboardingDone") private var onboardingDone = false
 
     var body: some View {
-        AppShell()
-            .onChange(of: phase) { _, newPhase in
-                if newPhase != .active { model.store.saveNow() }
+        ZStack {
+            if onboardingDone {
+                AppShell()
+            } else {
+                OnboardingFlow { onboardingDone = true }
             }
+            if showSplash {
+                SplashView().transition(.opacity)
+            }
+        }
+        .task {
+            try? await Task.sleep(for: .milliseconds(900))
+            withAnimation(.easeOut(duration: 0.3)) { showSplash = false }
+        }
+        .task { await model.updates.check() }
+        .onChange(of: phase) { _, newPhase in
+            if newPhase != .active { model.store.saveNow() }
+            if newPhase == .active { Task { await model.updates.check() } }
+        }
     }
 }
 
@@ -56,6 +74,7 @@ extension View {
             .environment(model.engine)
             .environment(model.meter)
             .environment(model.account)
+            .environment(model.updates)
     }
 }
 

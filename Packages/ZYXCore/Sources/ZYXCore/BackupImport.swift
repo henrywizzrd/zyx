@@ -130,6 +130,7 @@ extension Library {
             for id in entry.songIDs where songs[id] == nil { songs[id] = Song(id: id) }
             summary.playlists += 1
         }
+        addPlays(dump.history.map { Play(id: $0.id, at: $0.at) })
         trimHistoryAfterMerge()
         return summary
     }

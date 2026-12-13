@@ -96,3 +96,33 @@ private let t0 = Date(timeIntervalSince1970: 1_000_000)
     let data = try JSONEncoder().encode(lib)
     #expect(try JSONDecoder().decode(Library.self, from: data) == lib)
 }
+
+@Test func playLogAndStats() {
+    var cal = Calendar(identifier: .gregorian)
+    cal.timeZone = TimeZone(identifier: "UTC")!
+    let day = Date(timeIntervalSince1970: 1_700_000_000)   // 2023-11-14 22:13 UTC
+    var lib = Library()
+    lib.notePlayed("a", at: day)
+    lib.notePlayed("b", at: day.addingTimeInterval(60))
+    lib.notePlayed("a", at: day.addingTimeInterval(120))
+    lib.notePlayed("c", at: day.addingTimeInterval(-86_400))
+    #expect(lib.plays.count == 4)
+    let stats = ListeningStats(plays: lib.plays, calendar: cal)
+    #expect(stats.topSongs(on: day).first?.id == "a")
+    #expect(stats.streak(today: day) == 2)
+    #expect(stats.minutes(on: day, length: { $0 == "a" ? 120 : 60 }) == 5)
+    #expect(stats.topSongs(limit: 1).first?.id == "a")
+}
+
+@Test func collectionSlots() {
+    var lib = Library()
+    #expect(lib.collection.count == Library.collectionCapacity)
+    let first = lib.addToCollection("song:a")
+    let placed = lib.addToCollection("song:b", at: 10)
+    let again = lib.addToCollection("song:a")
+    #expect(first && placed && !again)
+    #expect(lib.collection[0] == "song:a")
+    #expect(lib.collection[10] == "song:b")
+    lib.removeFromCollection(at: 0)
+    #expect(lib.collection[0] == nil)
+}

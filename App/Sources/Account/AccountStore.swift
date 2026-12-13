@@ -80,6 +80,94 @@ final class AccountStore {
         return "\(ns.domain) \(ns.code): \(ns.localizedDescription)"
     }
 
+    enum SignUpResult: Equatable {
+        case done
+        case needsCode(email: String)
+        case failed(String)
+    }
+
+    /// New account, like the main app: username 3–20 of a-z 0-9 _ . ; password at least 6. A 6-digit code is
+    /// mailed when the project asks to confirm the email.
+    func signUp(username: String, email: String, password: String) async -> SignUpResult {
+        let name = username.trimmingCharacters(in: .whitespaces).lowercased()
+        let mail = email.trimmingCharacters(in: .whitespaces).lowercased()
+        guard name.range(of: #"^[a-z0-9_.]{3,20}$"#, options: .regularExpression) != nil else {
+            return .failed("Username: 3–20 letters a–z, digits, _ or .")
+        }
+        guard mail.range(of: #"^[^\s@]+@[^\s@]+\.[^\s@]+$"#, options: .regularExpression) != nil else { return .failed("That email doesn't look right") }
+        guard password.count >= 6 else { return .failed("Password needs at least 6 characters") }
+        busy = true
+        defer { busy = false }
+        do {
+            let taken: Bool? = try await rpc("username_exists", ["p_username": name], token: nil)
+            if taken == true { return .failed("That username is taken") }
+            var request = request("auth/v1/signup", token: nil)
+            request.httpBody = try JSONSerialization.data(withJSONObject: ["email": mail, "password": password, "data": ["username": name]])
+            let (data, response) = try await URLSession.shared.data(for: request)
+            let code = (response as? HTTPURLResponse)?.statusCode ?? 0
+            let text = String(decoding: data, as: UTF8.self).lowercased()
+            if !(200...299).contains(code) {
+                if text.contains("already") { return .failed("That email already has an account") }
+                if text.contains("database error") { return .failed("That username was just taken") }
+                return .failed("Server error \(code)")
+            }
+            let object = JSONWalk.parse(data) as? [String: Any]
+            if let identities = JSONWalk.dig(object, "identities") as? [Any], identities.isEmpty {
+                return .failed("That email already has an account")
+            }
+            if let token = try? JSONDecoder().decode(TokenResponse.self, from: data) {
+                save(Session(accessToken: token.access_token, refreshToken: token.refresh_token,
+                             expiresAt: Date().addingTimeInterval(token.expires_in), userID: token.user.id,
+                             email: token.user.email ?? mail, username: name))
+                return .done
+            }
+            return .needsCode(email: mail)
+        } catch {
+            return .failed("Couldn't sign up: \(Self.describe(error))")
+        }
+    }
+
+    /// The 6-digit code from the confirmation mail.
+    func confirm(email: String, code: String, username: String?) async -> String? {
+        busy = true
+        defer { busy = false }
+        do {
+            var request = request("auth/v1/verify", token: nil)
+            request.httpBody = try JSONSerialization.data(withJSONObject: ["type": "signup", "email": email, "token": code])
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard ((response as? HTTPURLResponse)?.statusCode ?? 0) < 300,
+                  let token = try? JSONDecoder().decode(TokenResponse.self, from: data) else { return "Wrong or expired code" }
+            save(Session(accessToken: token.access_token, refreshToken: token.refresh_token,
+                         expiresAt: Date().addingTimeInterval(token.expires_in), userID: token.user.id,
+                         email: token.user.email ?? email, username: username))
+            return nil
+        } catch {
+            return "Couldn't confirm: \(Self.describe(error))"
+        }
+    }
+
+    /// Onboarding answers (country, age group, occupation, language), as the main app saves them.
+    func saveAbout(country: String, age: String?, job: String?, language: String) async {
+        guard session != nil, let token = try? await validToken() else { return }
+        var request = request("rest/v1/rpc/set_about", token: token)
+        let body: [String: Any] = ["p_country": country, "p_age_group": age ?? NSNull(), "p_occupation": job ?? NSNull(), "p_language": language]
+        request.httpBody = try? JSONSerialization.data(withJSONObject: body)
+        _ = try? await URLSession.shared.data(for: request)
+    }
+
+    /// A PostgREST call as the signed-in user (or as a guest when not signed in). Returns the raw answer.
+    @discardableResult
+    func api(_ path: String, method: String = "POST", body: Any? = nil) async throws -> Data {
+        let token = session == nil ? nil : try await validToken()
+        var request = request(path, token: token)
+        request.httpMethod = method
+        if let body { request.httpBody = try JSONSerialization.data(withJSONObject: body) }
+        if method != "GET" && !path.contains("/rpc/") { request.setValue("return=minimal", forHTTPHeaderField: "Prefer") }
+        let (data, response) = try await URLSession.shared.data(for: request)
+        try check(response, data)
+        return data
+    }
+
     func signOut() {
         session = nil
         Keychain.delete(Self.keychainAccount)

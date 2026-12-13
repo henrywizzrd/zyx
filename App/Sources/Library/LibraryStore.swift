@@ -27,11 +27,12 @@ final class LibraryStore {
 
     func song(_ id: String) -> Song { library.song(id) }
 
-    func update(_ change: (inout Library) -> Void) {
+    @discardableResult
+    func update<T>(_ change: (inout Library) -> T) -> T {
         let before = library
-        change(&library)
-        guard library != before else { return }
-        scheduleSave()
+        let result = change(&library)
+        if library != before { scheduleSave() }
+        return result
     }
 
     /// Writes right away (the app is going to the background).

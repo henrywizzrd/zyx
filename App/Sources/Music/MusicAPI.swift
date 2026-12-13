@@ -55,6 +55,26 @@ enum MusicAPI {
         return page
     }
 
+    static func home() async throws -> [Shelf] {
+        YTMusicParser.shelves(try await post("browse", ["browseId": "FEmusic_home"]))
+    }
+
+    /// A genre page, a "see all" page, or any browse page made of shelves.
+    static func shelves(_ target: BrowseTarget) async throws -> [Shelf] {
+        var fields = ["browseId": target.browseID]
+        if let params = target.params { fields["params"] = params }
+        return YTMusicParser.shelves(try await post("browse", fields))
+    }
+
+    static func genres() async throws -> [GenreButton] {
+        YTMusicParser.genres(try await post("browse", ["browseId": "FEmusic_moods_and_genres"]))
+    }
+
+    static func playlist(_ browseID: String) async throws -> (title: String?, thumbnail: URL?, tracks: [MusicItem]) {
+        let id = browseID.hasPrefix("VL") ? browseID : "VL" + browseID
+        return YTMusicParser.playlist(try await post("browse", ["browseId": id]))
+    }
+
     /// Plain lyrics from YouTube Music (from LyricFind / Musixmatch), if the song has them.
     static func lyrics(videoID: String) async throws -> (text: String, source: String?)? {
         let next = try await post("next", ["videoId": videoID])

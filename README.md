@@ -39,7 +39,9 @@ The unsigned IPA is attached to the workflow run as an artifact (kept 30 days). 
 5. M4: sign in with the main app's account and restore its library backup, read-only (first version)
 6. M5: search, artist, album, lyrics (first version)
 
-Later: Live, Feed, Alex, widgets. An Android version in Kotlin follows the iOS one.
+7. From the Lab app (first version): splash, first-run flow with sign-up, YouTube Music Home shelves, see-all sections, moods & genres, Museum calendar, My Collection globe, Feed with likes, comments and posts, profiles with follow, notifications, update banner
+
+Not yet: Live listening rooms, widgets. Alex is not part of this app. An Android version in Kotlin follows the iOS one.
 
 ## Getting audio links
 

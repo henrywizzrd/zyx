@@ -107,3 +107,18 @@ private let artistRow = """
     #expect(YTMusicParser.seconds("Song") == nil)
     #expect(YTMusicParser.seconds("12") == nil)
 }
+
+@Test func homeShelvesAndGenres() throws {
+    let tile = #"{"musicTwoRowItemRenderer":{"title":{"runs":[{"text":"Mix"}]},"navigationEndpoint":{"browseEndpoint":{"browseId":"VLRDmix","browseEndpointContextSupportedConfigs":{"browseEndpointContextMusicConfig":{"pageType":"MUSIC_PAGE_TYPE_PLAYLIST"}}}}}}"#
+    let doc = try json(#"{"a":{"musicCarouselShelfRenderer":{"header":{"musicCarouselShelfBasicHeaderRenderer":{"title":{"runs":[{"text":"Mixed for you"}]},"moreContentButton":{"buttonRenderer":{"navigationEndpoint":{"browseEndpoint":{"browseId":"FEmusic_more","params":"abc"}}}}}},"contents":[\#(tile)]}}}"#)
+    let shelves = YTMusicParser.shelves(doc)
+    #expect(shelves.first?.title == "Mixed for you")
+    #expect(shelves.first?.items.first?.kind == .playlist)
+    #expect(shelves.first?.more == BrowseTarget(browseID: "FEmusic_more", params: "abc"))
+
+    let genres = try json(#"{"g":{"gridRenderer":{"header":{"gridHeaderRenderer":{"title":{"runs":[{"text":"Moods"}]}}},"items":[{"musicNavigationButtonRenderer":{"buttonText":{"runs":[{"text":"Chill"}]},"clickCommand":{"browseEndpoint":{"browseId":"FEmusic_moods_and_genres_category","params":"p1"}}}}]}}}"#)
+    let buttons = YTMusicParser.genres(genres)
+    #expect(buttons.map(\.title) == ["Chill"])
+    #expect(buttons.first?.group == "Moods")
+    #expect(buttons.first?.target.params == "p1")
+}

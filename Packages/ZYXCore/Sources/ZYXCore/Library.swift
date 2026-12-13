@@ -1,5 +1,16 @@
 import Foundation
 
+/// One play of a song.
+public struct Play: Codable, Equatable, Sendable {
+    public let id: String
+    public let at: Date
+
+    public init(id: String, at: Date) {
+        self.id = id
+        self.at = at
+    }
+}
+
 /// A song the app knows about, by YouTube video ID.
 public struct Song: Codable, Equatable, Identifiable, Sendable {
     public let id: String
@@ -44,6 +55,41 @@ public struct Playlist: Codable, Equatable, Identifiable, Sendable {
 public struct Library: Codable, Equatable, Sendable {
     public internal(set) var songs: [String: Song] = [:]
     public internal(set) var playlists: [Playlist] = []
+    /// Every play, oldest first (optional so libraries saved before it existed still load).
+    public internal(set) var playLog: [Play]?
+
+    public var plays: [Play] { playLog ?? [] }
+
+    /// My Collection: the cards on the globe, by slot. "song:<video id>" or "list:<playlist UUID>"; nil is empty.
+    public internal(set) var collectionSlots: [String?]?
+    public static let collectionCapacity = 144
+
+    public var collection: [String?] {
+        let slots = collectionSlots ?? []
+        return slots + Array(repeating: nil, count: max(0, Self.collectionCapacity - slots.count))
+    }
+
+    /// Puts an item on the globe: at `slot` if given and empty, else the first empty slot. False when full or already there.
+    @discardableResult
+    public mutating func addToCollection(_ key: String, at slot: Int? = nil) -> Bool {
+        var slots = collection
+        guard !slots.contains(key) else { return false }
+        let target = slot.flatMap { slots.indices.contains($0) && slots[$0] == nil ? $0 : nil } ?? slots.firstIndex(where: { $0 == nil })
+        guard let target else { return false }
+        slots[target] = key
+        collectionSlots = slots
+        return true
+    }
+
+    public mutating func removeFromCollection(at slot: Int) {
+        var slots = collection
+        guard slots.indices.contains(slot) else { return }
+        slots[slot] = nil
+        collectionSlots = slots
+    }
+
+    public var collectionIsFull: Bool { !collection.contains(where: { $0 == nil }) }
+    public static let playLogLimit = 5000
 
     public static let historyLimit = 100
 
@@ -96,7 +142,17 @@ public struct Library: Codable, Equatable, Sendable {
             $0.lastPlayed = date
             $0.playCount += 1
         }
+        addPlays([Play(id: id, at: date)])
         trimHistory()
+    }
+
+    mutating func addPlays(_ new: [Play]) {
+        var log = playLog ?? []
+        let known = Set(log.map { "\($0.id)@\(Int($0.at.timeIntervalSince1970))" })
+        log += new.filter { !known.contains("\($0.id)@\(Int($0.at.timeIntervalSince1970))") }
+        log.sort { $0.at < $1.at }
+        if log.count > Self.playLogLimit { log.removeFirst(log.count - Self.playLogLimit) }
+        playLog = log
     }
 
     public mutating func setDownloaded(_ id: String, at date: Date?) {

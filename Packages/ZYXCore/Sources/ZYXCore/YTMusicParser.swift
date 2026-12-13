@@ -47,6 +47,33 @@ public struct Shelf: Equatable, Sendable, Identifiable {
     public var id: String { title }
     public let title: String
     public let items: [MusicItem]
+    /// Where "see all" leads, when YouTube offers it.
+    public var more: BrowseTarget?
+
+    public init(title: String, items: [MusicItem], more: BrowseTarget? = nil) {
+        self.title = title
+        self.items = items
+        self.more = more
+    }
+}
+
+/// A page to open: a browse ID and, for genre and "see all" pages, extra params.
+public struct BrowseTarget: Equatable, Hashable, Sendable {
+    public let browseID: String
+    public let params: String?
+
+    public init(browseID: String, params: String? = nil) {
+        self.browseID = browseID
+        self.params = params
+    }
+}
+
+/// A mood or genre button on the Moods & genres page.
+public struct GenreButton: Equatable, Hashable, Sendable, Identifiable {
+    public var id: String { target.browseID + (target.params ?? "") }
+    public let title: String
+    public let group: String
+    public let target: BrowseTarget
 }
 
 public struct ArtistPage: Equatable, Sendable {
@@ -238,6 +265,63 @@ public enum YTMusicParser {
                              thumbnail: J.bestThumbnail(v["thumbnail"]))
         }
         return (rows + panel).filter(\.isPlayable)
+    }
+
+    // MARK: Home, sections, genres, playlists
+
+    /// Every shelf on a browse page (Home, a genre, a "see all" page): carousels of tiles or of song rows,
+    /// plus plain song lists and tile grids.
+    public static func shelves(_ json: Any?) -> [Shelf] {
+        var out: [Shelf] = []
+        for carousel in J.findAll("musicCarouselShelfRenderer", in: json) {
+            let header = J.dig(carousel, "header", "musicCarouselShelfBasicHeaderRenderer")
+            guard let title = J.text(J.dig(header as Any, "title")) else { continue }
+            let tiles = J.findAll("musicTwoRowItemRenderer", in: carousel).compactMap(tile)
+            let rows = J.findAll("musicResponsiveListItemRenderer", in: carousel).compactMap(listItem)
+            let items = tiles + rows
+            guard !items.isEmpty else { continue }
+            out.append(Shelf(title: title, items: items, more: target(J.dig(header as Any, "moreContentButton"))))
+        }
+        for grid in J.findAll("gridRenderer", in: json) {
+            let title = J.text(J.dig(grid, "header", "gridHeaderRenderer", "title")) ?? ""
+            let items = J.findAll("musicTwoRowItemRenderer", in: grid).compactMap(tile)
+            if !items.isEmpty { out.append(Shelf(title: title, items: items)) }
+        }
+        for shelf in J.findAll("musicShelfRenderer", in: json) {
+            let title = J.text(shelf["title"]) ?? ""
+            let items = J.findAll("musicResponsiveListItemRenderer", in: shelf).compactMap(listItem)
+            if !items.isEmpty { out.append(Shelf(title: title, items: items)) }
+        }
+        return out
+    }
+
+    public static func genres(_ json: Any?) -> [GenreButton] {
+        var out: [GenreButton] = []
+        let groups = J.findAll("gridRenderer", in: json)
+        for grid in groups.isEmpty ? [[:]] : groups {
+            let group = J.text(J.dig(grid, "header", "gridHeaderRenderer", "title")) ?? ""
+            let source: Any = groups.isEmpty ? (json ?? [:]) : grid
+            for button in J.findAll("musicNavigationButtonRenderer", in: source) {
+                guard let title = J.text(button["buttonText"]),
+                      let target = target(button["clickCommand"]) else { continue }
+                if !out.contains(where: { $0.target == target }) { out.append(GenreButton(title: title, group: group, target: target)) }
+            }
+        }
+        return out
+    }
+
+    /// Title and songs of a YouTube Music playlist page (VL…).
+    public static func playlist(_ json: Any?) -> (title: String?, thumbnail: URL?, tracks: [MusicItem]) {
+        let header = J.findAll("musicResponsiveHeaderRenderer", in: json).first
+            ?? J.findAll("musicDetailHeaderRenderer", in: json).first
+            ?? J.findAll("musicEditablePlaylistDetailHeaderRenderer", in: json).first
+        return (J.text(header?["title"]), J.bestThumbnail(header?["thumbnail"]), playlistTracks(json))
+    }
+
+    static func target(_ value: Any?) -> BrowseTarget? {
+        guard let browse = J.first("browseEndpoint", in: value) as? [String: Any],
+              let id = browse["browseId"] as? String else { return nil }
+        return BrowseTarget(browseID: id, params: browse["params"] as? String)
     }
 
     // MARK: Lyrics

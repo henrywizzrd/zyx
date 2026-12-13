@@ -5,6 +5,12 @@ import ZYXCore
 enum MusicRoute: Hashable {
     case artist(id: String, name: String)
     case album(id: String, title: String)
+    case playlist(id: String, title: String)
+    case section(title: String, target: BrowseTarget)
+    case genres
+    case museum
+    case collection
+    case notifications
 }
 
 extension View {
@@ -14,8 +20,15 @@ extension View {
             switch route {
             case .artist(let id, let name): ArtistView(id: id, name: name)
             case .album(let id, let title): AlbumView(id: id, title: title)
+            case .playlist(let id, let title): YTPlaylistView(id: id, title: title)
+            case .section(let title, let target): SectionView(title: title, target: target)
+            case .genres: GenresView()
+            case .museum: MuseumView()
+            case .collection: CollectionView()
+            case .notifications: NotificationsView()
             }
         }
+        .navigationDestination(for: ProfileRoute.self) { ProfileView(route: $0) }
     }
 }
 
@@ -77,13 +90,31 @@ struct MusicRow: View {
 struct MusicTile: View {
     let item: MusicItem
     var size: CGFloat = 140
+    /// For song tiles: plays the row from this song.
+    var onPlay: (() -> Void)? = nil
     @Environment(\.dot) private var dot
 
     var body: some View {
-        NavigationLink(value: item.kind == .artist ? MusicRoute.artist(id: item.id, name: item.title)
-                                                    : MusicRoute.album(id: item.id, title: item.title)) {
+        if item.isPlayable {
+            SongMenu(id: item.id, label: { content }, primaryAction: { onPlay?() }, item: item)
+        } else {
+            NavigationLink(value: route) { content }
+                .buttonStyle(DotPressStyle())
+        }
+    }
+
+    private var route: MusicRoute {
+        switch item.kind {
+        case .artist: return .artist(id: item.id, name: item.title)
+        case .playlist: return .playlist(id: item.id, title: item.title)
+        default: return .album(id: item.id, title: item.title)
+        }
+    }
+
+    private var content: some View {
             VStack(alignment: item.kind == .artist ? .center : .leading, spacing: 6) {
-                RemoteImage(url: item.thumbnail, radius: item.kind == .artist ? size / 2 : 12)
+                RemoteImage(url: item.thumbnail ?? (item.isPlayable ? StreamResolver.artworkCandidates(id: item.id).last : nil),
+                            radius: item.kind == .artist ? size / 2 : 12)
                     .frame(width: size, height: size)
                 Text(item.title)
                     .font(.dot(15, bold: true))
@@ -97,21 +128,35 @@ struct MusicTile: View {
                 }
             }
             .frame(width: size)
-        }
-        .buttonStyle(DotPressStyle())
     }
 }
 
 struct TileRow: View {
     let title: String
     let items: [MusicItem]
+    var more: BrowseTarget? = nil
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
-            DotSectionTitle(text: title)
+            if let more {
+                // Tapping a section's title opens the full list (as in the main app's Home).
+                NavigationLink(value: MusicRoute.section(title: title, target: more)) {
+                    DotSectionTitle(text: title)
+                }
+                .buttonStyle(.plain)
+            } else if !title.isEmpty {
+                DotSectionTitle(text: title)
+            }
             ScrollView(.horizontal) {
                 LazyHStack(alignment: .top, spacing: 14) {
-                    ForEach(items) { MusicTile(item: $0) }
+                    ForEach(Array(items.enumerated()), id: \.element.id) { index, item in
+                        MusicTile(item: item) {
+                            let songs = items.filter(\.isPlayable)
+                            engine.play(items: songs, start: songs.firstIndex { $0.id == item.id } ?? 0)
+                        }
+                    }
                 }
                 .padding(.horizontal, 20)
             }
