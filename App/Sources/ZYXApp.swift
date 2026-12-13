@@ -21,6 +21,7 @@ final class AppModel {
     let downloads: DownloadManager
     let engine: PlayerEngine
     let meter: FPSMeter
+    let account: AccountStore
 
     init() {
         let store = LibraryStore()
@@ -29,6 +30,7 @@ final class AppModel {
         self.downloads = downloads
         engine = PlayerEngine(library: store, downloads: downloads)
         meter = FPSMeter()
+        account = AccountStore(library: store)
     }
 }
 
@@ -53,6 +55,7 @@ extension View {
             .environment(model.downloads)
             .environment(model.engine)
             .environment(model.meter)
+            .environment(model.account)
     }
 }
 

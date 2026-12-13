@@ -14,6 +14,8 @@ A separate, native iOS version of ZYX, written in Swift and SwiftUI. It lives on
 | `App/Sources/Theme` | Dot palette, fonts, raised and recessed surfaces |
 | `App/Sources/Player` | Playback engine and stream links |
 | `App/Sources/Library` | Library file, downloads, cover cache |
+| `App/Sources/Music` | YouTube Music API (search, artist, album, lyrics) and lyrics lookup |
+| `App/Sources/Account` | Sign-in and backup restore over Supabase's REST API |
 | `App/Sources/Views` | Screens |
 | `App/Resources` | Asset catalog (app icon) and fonts |
 | `Packages/ZYXCore` | Non-UI code (music sources, queue rules, formatting), tested with `swift test` |
@@ -34,8 +36,8 @@ The unsigned IPA is attached to the workflow run as an artifact (kept 30 days). 
 2. M1: playback, background audio, lock screen and Control Center (done)
 3. M2: Dot components, dock and mini player, Home and Player, fps meter (first version)
 4. M3: library (liked, history, playlists) and downloads for offline play (first version)
-5. M4: Supabase sign-in and library restore
-6. M5: search, artist, album, lyrics
+5. M4: sign in with the main app's account and restore its library backup, read-only (first version)
+6. M5: search, artist, album, lyrics (first version)
 
 Later: Live, Feed, Alex, widgets. An Android version in Kotlin follows the iOS one.
 

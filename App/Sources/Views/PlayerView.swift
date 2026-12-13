@@ -12,6 +12,7 @@ struct PlayerView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var scrub: Double?
     @State private var showQueue = false
+    @State private var showLyrics = false
     @State private var dragDown: CGFloat = 0
 
     var body: some View {
@@ -49,6 +50,9 @@ struct PlayerView: View {
                             .font(.dot(26, bold: true))
                             .foregroundStyle(dot.text)
                             .lineLimit(2)
+                        if let artist = song.artist {
+                            Text(artist).font(.dot(17)).foregroundStyle(dot.text2).lineLimit(1)
+                        }
                         if let error = engine.error {
                             Text("Couldn't play: \(error)").font(.dot(14)).foregroundStyle(dot.red).lineLimit(2)
                         } else if let timing = timingLine {
@@ -76,9 +80,10 @@ struct PlayerView: View {
                 }
                 .padding(.horizontal, 12)
 
-                HStack {
+                HStack(spacing: 10) {
                     downloadButton(id: id, song: song)
-                    Spacer()
+                    Spacer(minLength: 0)
+                    DotPillButton(title: "Lyrics", symbol: "quote.bubble") { showLyrics = true }
                     DotPillButton(title: "Queue", symbol: "list.bullet") { showQueue = true }
                 }
             }
@@ -98,6 +103,11 @@ struct PlayerView: View {
                     }
                 }
         )
+        .sheet(isPresented: $showLyrics) {
+            LyricsSheet()
+                .zyx(model)
+                .presentationDetents([.large])
+        }
         .sheet(isPresented: $showQueue) {
             QueueSheet()
                 .zyx(model)

@@ -2,7 +2,7 @@ import SwiftUI
 import ZYXCore
 
 enum AppTab: Hashable {
-    case home, library
+    case home, search, library
 }
 
 /// Pages, the floating dock and the mini player above it.
@@ -12,7 +12,6 @@ struct AppShell: View {
     @Environment(\.dot) private var dot
     @State private var tab: AppTab = .home
     @State private var showPlayer = false
-    @State private var showAdd = false
 
     var body: some View {
         ZStack(alignment: .bottom) {
@@ -22,6 +21,9 @@ struct AppShell: View {
                 NavigationStack { HomeView() }
                     .opacity(tab == .home ? 1 : 0)
                     .allowsHitTesting(tab == .home)
+                NavigationStack { SearchView() }
+                    .opacity(tab == .search ? 1 : 0)
+                    .allowsHitTesting(tab == .search)
                 NavigationStack { LibraryView() }
                     .opacity(tab == .library ? 1 : 0)
                     .allowsHitTesting(tab == .library)
@@ -32,7 +34,7 @@ struct AppShell: View {
                     MiniPlayer { showPlayer = true }
                         .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
-                Dock(tab: $tab) { showAdd = true }
+                Dock(tab: $tab)
             }
             .padding(.horizontal, 14)
             .padding(.bottom, 6)
@@ -44,25 +46,19 @@ struct AppShell: View {
         .fullScreenCover(isPresented: $showPlayer) {
             PlayerView().zyx(model)
         }
-        .sheet(isPresented: $showAdd) {
-            AddLinkSheet()
-                .zyx(model)
-                .presentationDetents([.height(300)])
-        }
     }
 }
 
-/// The floating dock: Home, Library and Add. The chosen tab is pressed into the dock (no red dot on the dock).
+/// The floating dock: Home, Search, Library. The chosen tab is pressed into the dock (no red dot on the dock).
 struct Dock: View {
     @Binding var tab: AppTab
-    let onAdd: () -> Void
     @Environment(\.dot) private var dot
 
     var body: some View {
         HStack(spacing: 6) {
             item("house.fill", "Home", selected: tab == .home) { tab = .home }
+            item("magnifyingglass", "Search", selected: tab == .search) { tab = .search }
             item("square.stack.fill", "Library", selected: tab == .library) { tab = .library }
-            item("plus", "Add", selected: false, action: onAdd)
         }
         .padding(6)
         .frame(height: 66)

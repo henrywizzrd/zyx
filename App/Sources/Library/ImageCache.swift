@@ -1,7 +1,8 @@
 import UIKit
+import ZYXCore
 
-/// Covers by video ID: the downloaded copy first (works offline), then YouTube's thumbnails.
-/// Kept in memory, shrunk to a size lists can draw cheaply.
+/// Pictures kept in memory and shrunk to a size lists draw cheaply.
+/// A song's cover: the downloaded copy first (works offline), then its YouTube Music art, then YouTube's thumbnails.
 actor ImageCache {
     static let shared = ImageCache()
 
@@ -9,16 +10,32 @@ actor ImageCache {
     private var inFlight: [String: Task<UIImage?, Never>] = [:]
 
     init() {
-        memory.countLimit = 300
+        memory.countLimit = 400
     }
 
-    func image(for id: String) async -> UIImage? {
-        if let hit = memory.object(forKey: id as NSString) { return hit }
-        if let running = inFlight[id] { return await running.value }
+    /// Cover for a song by video ID. `art` is its YouTube Music picture when known.
+    func image(for id: String, art: URL?) async -> UIImage? {
+        var candidates: [URL] = [DownloadManager.coverURL(id)]
+        if let art { candidates.append(ThumbURL.sized(art)) }
+        candidates += StreamResolver.artworkCandidates(id: id)
+        return await load(key: "song:" + id, candidates: candidates)
+    }
+
+    /// Any picture by address (album and artist tiles).
+    func image(url: URL) async -> UIImage? {
+        let sized = ThumbURL.sized(url)
+        return await load(key: sized.absoluteString, candidates: [sized])
+    }
+
+    private func load(key: String, candidates: [URL]) async -> UIImage? {
+        if let hit = memory.object(forKey: key as NSString) { return hit }
+        if let running = inFlight[key] { return await running.value }
         let task = Task<UIImage?, Never> {
-            let local = DownloadManager.coverURL(id)
-            if let data = try? Data(contentsOf: local), let image = Self.prepare(data) { return image }
-            for url in StreamResolver.artworkCandidates(id: id) {
+            for url in candidates {
+                if url.isFileURL {
+                    if let data = try? Data(contentsOf: url), let image = Self.prepare(data) { return image }
+                    continue
+                }
                 guard let result = try? await URLSession.shared.data(from: url),
                       (result.1 as? HTTPURLResponse)?.statusCode == 200,
                       let image = Self.prepare(result.0) else { continue }
@@ -26,10 +43,10 @@ actor ImageCache {
             }
             return nil
         }
-        inFlight[id] = task
+        inFlight[key] = task
         let image = await task.value
-        inFlight[id] = nil
-        if let image { memory.setObject(image, forKey: id as NSString) }
+        inFlight[key] = nil
+        if let image { memory.setObject(image, forKey: key as NSString) }
         return image
     }
 

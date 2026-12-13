@@ -67,6 +67,7 @@ struct LibraryView: View {
                     }
                 }
 
+                AccountSection()
                 tools
             }
             .padding(.horizontal, 20)
@@ -77,6 +78,7 @@ struct LibraryView: View {
         .toolbar(.hidden, for: .navigationBar)
         .navigationDestination(for: SongListKind.self) { SongListView(kind: $0) }
         .navigationDestination(for: UUID.self) { PlaylistView(id: $0) }
+        .musicDestinations()
         .alert("New playlist", isPresented: $naming) {
             TextField("Name", text: $newName)
             Button("Cancel", role: .cancel) { newName = "" }

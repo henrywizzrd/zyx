@@ -4,6 +4,9 @@ import Foundation
 public struct Song: Codable, Equatable, Identifiable, Sendable {
     public let id: String
     public var title: String?
+    public var artist: String?
+    /// Square cover art from YouTube Music, when known (YouTube's video thumbnail is used otherwise).
+    public var thumb: String?
     public var duration: Double?
     public var likedAt: Date?
     public var lastPlayed: Date?
@@ -24,13 +27,23 @@ public struct Playlist: Codable, Equatable, Identifiable, Sendable {
     public var name: String
     public var songIDs: [String]
     public let created: Date
+    /// The main app's playlist ID when this came from a restored backup, so restoring again adds no copy.
+    public var restoredFrom: String?
+
+    public init(id: UUID, name: String, songIDs: [String], created: Date, restoredFrom: String? = nil) {
+        self.id = id
+        self.name = name
+        self.songIDs = songIDs
+        self.created = created
+        self.restoredFrom = restoredFrom
+    }
 }
 
 /// Everything the user keeps on the phone: songs they played, liked or downloaded, and their playlists.
 /// Plain value with no file access, so every rule here is unit tested.
 public struct Library: Codable, Equatable, Sendable {
-    public private(set) var songs: [String: Song] = [:]
-    public private(set) var playlists: [Playlist] = []
+    public internal(set) var songs: [String: Song] = [:]
+    public internal(set) var playlists: [Playlist] = []
 
     public static let historyLimit = 100
 
@@ -50,6 +63,16 @@ public struct Library: Codable, Equatable, Sendable {
         let clean = title.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !clean.isEmpty else { return }
         edit(id) { $0.title = clean }
+    }
+
+    /// Facts from a search result or album: filled in only where we know nothing yet (except a better cover).
+    public mutating func remember(_ id: String, title: String?, artist: String?, duration: Double?, thumb: URL?) {
+        edit(id) { song in
+            if song.title == nil, let title, !title.isEmpty { song.title = title }
+            if song.artist == nil, let artist, !artist.isEmpty { song.artist = artist }
+            if song.duration == nil, let duration, duration > 0 { song.duration = duration }
+            if let thumb { song.thumb = thumb.absoluteString }
+        }
     }
 
     public mutating func setDuration(_ seconds: Double, for id: String) {
@@ -79,6 +102,8 @@ public struct Library: Codable, Equatable, Sendable {
     public mutating func setDownloaded(_ id: String, at date: Date?) {
         edit(id) { $0.downloadedAt = date }
     }
+
+    mutating func trimHistoryAfterMerge() { trimHistory() }
 
     /// Keeps only the newest plays so the file stays small. Liked, downloaded and playlist songs keep their facts.
     private mutating func trimHistory() {

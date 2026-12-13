@@ -46,6 +46,7 @@ struct HomeView: View {
         .scrollIndicators(.hidden)
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
+        .musicDestinations()
         .onAppear { engine.ensureTitles(StarterTracks.ids + history + downloads) }
     }
 

@@ -25,3 +25,10 @@ import Testing
     let none = try #require(URL(string: "https://x.googlevideo.com/videoplayback?clen=-3"))
     #expect(StreamURL.contentLength(of: none) == nil)
 }
+
+@Test func thumbnailsAreAskedLarger() throws {
+    let small = try #require(URL(string: "https://lh3.googleusercontent.com/abc=w120-h120-l90-rj"))
+    #expect(ThumbURL.sized(small).absoluteString == "https://lh3.googleusercontent.com/abc=w544-h544-l90-rj")
+    let other = try #require(URL(string: "https://i.ytimg.com/vi/x/hq720.jpg"))
+    #expect(ThumbURL.sized(other) == other)
+}

@@ -7,6 +7,7 @@ struct CoverImage: View {
     let id: String
     var radius: CGFloat = 8
     @State private var image: UIImage?
+    @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
 
     var body: some View {
@@ -19,7 +20,31 @@ struct CoverImage: View {
             }
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
             .task(id: id) {
-                image = await ImageCache.shared.image(for: id)
+                let art = store.song(id).thumb.flatMap(URL.init(string:))
+                image = await ImageCache.shared.image(for: id, art: art)
+            }
+    }
+}
+
+/// A picture by address (album and artist tiles).
+struct RemoteImage: View {
+    let url: URL?
+    var radius: CGFloat = 8
+    @State private var image: UIImage?
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        Rectangle()
+            .fill(dot.dn)
+            .overlay {
+                if let image {
+                    Image(uiImage: image).resizable().scaledToFill()
+                }
+            }
+            .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
+            .task(id: url) {
+                guard let url else { return }
+                image = await ImageCache.shared.image(url: url)
             }
     }
 }
@@ -75,6 +100,7 @@ struct SongRow: View {
     private func subtitle(_ song: Song) -> String {
         if let progress = downloads.progress[id] { return "Downloading \(Int(progress * 100))%" }
         var parts: [String] = []
+        if let artist = song.artist { parts.append(artist) }
         if let d = song.duration { parts.append(Core.clock(d)) }
         if song.isDownloaded { parts.append("Downloaded") }
         if song.isLiked { parts.append("Liked") }
@@ -89,17 +115,24 @@ struct SongMenu<Label: View>: View {
     @ViewBuilder let label: () -> Label
     /// Set for tiles: a tap plays, a long press opens the menu.
     var primaryAction: (() -> Void)? = nil
+    /// Set for search and album rows: its facts are saved to the Library before any action.
+    var item: MusicItem? = nil
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(DownloadManager.self) private var downloads
     @State private var naming = false
     @State private var newName = ""
 
+    private func prepare() {
+        if let item { engine.remember([item]) }
+    }
+
     @ViewBuilder private var items: some View {
         let song = store.song(id)
-        Button { engine.playNext(id) } label: { SwiftUI.Label("Play next", systemImage: "text.insert") }
-        Button { engine.addToQueue(id) } label: { SwiftUI.Label("Add to queue", systemImage: "text.append") }
+        Button { prepare(); engine.playNext(id) } label: { SwiftUI.Label("Play next", systemImage: "text.insert") }
+        Button { prepare(); engine.addToQueue(id) } label: { SwiftUI.Label("Add to queue", systemImage: "text.append") }
         Button {
+            prepare()
             store.update { $0.toggleLike(id) }
         } label: {
             SwiftUI.Label(song.isLiked ? "Remove from Liked" : "Like", systemImage: song.isLiked ? "heart.slash" : "heart")
@@ -109,12 +142,12 @@ struct SongMenu<Label: View>: View {
         } else if song.isDownloaded {
             Button(role: .destructive) { downloads.remove(id) } label: { SwiftUI.Label("Remove download", systemImage: "trash") }
         } else {
-            Button { downloads.download(id) } label: { SwiftUI.Label("Download", systemImage: "arrow.down.circle") }
+            Button { prepare(); downloads.download(id) } label: { SwiftUI.Label("Download", systemImage: "arrow.down.circle") }
         }
         Menu {
             Button { naming = true } label: { SwiftUI.Label("New playlist…", systemImage: "plus") }
             ForEach(store.library.playlists) { list in
-                Button(list.name) { store.update { $0.add(id, to: list.id) } }
+                Button(list.name) { prepare(); store.update { $0.add(id, to: list.id) } }
                     .disabled(list.songIDs.contains(id))
             }
         } label: {
@@ -142,6 +175,7 @@ struct SongMenu<Label: View>: View {
             TextField("Name", text: $newName)
             Button("Cancel", role: .cancel) { newName = "" }
             Button("Create") {
+                prepare()
                 store.update { lib in
                     let list = lib.createPlaylist(named: newName)
                     lib.add(id, to: list)

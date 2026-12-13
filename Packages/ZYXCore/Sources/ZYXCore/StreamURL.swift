@@ -28,3 +28,13 @@ extension StreamURL {
         return bytes
     }
 }
+
+public enum ThumbURL {
+    /// YouTube Music art comes small ("…=w120-h120-l90-rj"); the same address serves any size, so ask for `size`.
+    public static func sized(_ url: URL, _ size: Int = 544) -> URL {
+        let s = url.absoluteString
+        guard s.contains("googleusercontent.com") || s.contains("ggpht.com") else { return url }
+        let resized = s.replacingOccurrences(of: #"=w\d+-h\d+"#, with: "=w\(size)-h\(size)", options: .regularExpression)
+        return URL(string: resized) ?? url
+    }
+}

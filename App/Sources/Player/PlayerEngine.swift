@@ -80,6 +80,23 @@ final class PlayerEngine {
         load(id)
     }
 
+    /// Plays songs from search, an album or an artist, keeping their title, artist and cover in the Library.
+    func play(items: [MusicItem], start: Int = 0) {
+        let playable = items.filter(\.isPlayable)
+        guard !playable.isEmpty else { return }
+        remember(playable)
+        let startID = items.indices.contains(start) ? items[start].id : playable[0].id
+        play(playable.map(\.id), start: playable.firstIndex { $0.id == startID } ?? 0)
+    }
+
+    func remember(_ items: [MusicItem]) {
+        library.update { lib in
+            for item in items where item.isPlayable {
+                lib.remember(item.id, title: item.title, artist: item.artist, duration: item.duration, thumb: item.thumbnail)
+            }
+        }
+    }
+
     func playNext(_ id: String) {
         guard queue.current != nil else { play([id]); return }
         queue.insertNext(id)
@@ -308,7 +325,8 @@ final class PlayerEngine {
 
     private func loadArtwork(for id: String) {
         Task { [weak self] in
-            guard let image = await ImageCache.shared.image(for: id) else { return }
+            let art = self?.library.song(id).thumb.flatMap(URL.init(string:))
+            guard let image = await ImageCache.shared.image(for: id, art: art) else { return }
             guard let self, self.queue.current == id else { return }
             self.artworkImage = image
             self.updateNowPlaying()
