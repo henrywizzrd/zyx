@@ -62,7 +62,7 @@ struct PlayerView: View {
                     Spacer(minLength: 0)
                     DotRoundButton(symbol: song.isLiked ? "heart.fill" : "heart",
                                    label: song.isLiked ? "Remove from Liked" : "Like") {
-                        store.update { $0.toggleLike(id) }
+                        _ = store.update { $0.toggleLike(id) }
                     }
                 }
 
