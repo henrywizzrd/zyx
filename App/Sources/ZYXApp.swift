@@ -23,6 +23,7 @@ final class AppModel {
     let meter: FPSMeter
     let account: AccountStore
     let updates = UpdateChecker()
+    let ui = UIState()
 
     init() {
         let store = LibraryStore()
@@ -75,6 +76,7 @@ extension View {
             .environment(model.meter)
             .environment(model.account)
             .environment(model.updates)
+            .environment(model.ui)
     }
 }
 

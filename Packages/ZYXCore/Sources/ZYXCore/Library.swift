@@ -62,11 +62,20 @@ public struct Library: Codable, Equatable, Sendable {
 
     /// My Collection: the cards on the globe, by slot. "song:<video id>" or "list:<playlist UUID>"; nil is empty.
     public internal(set) var collectionSlots: [String?]?
-    public static let collectionCapacity = 144
+    /// One slot per place of the globe layout (CollectionLayout), 112 like the main app.
+    public static let collectionCapacity = CollectionLayout.places.count
 
     public var collection: [String?] {
-        let slots = collectionSlots ?? []
+        let slots = Array((collectionSlots ?? []).prefix(Self.collectionCapacity))
         return slots + Array(repeating: nil, count: max(0, Self.collectionCapacity - slots.count))
+    }
+
+    /// Edit mode: the card at `from` goes to `to`; whatever was at `to` takes its old place.
+    public mutating func swapInCollection(_ from: Int, _ to: Int) {
+        var slots = collection
+        guard slots.indices.contains(from), slots.indices.contains(to), from != to else { return }
+        slots.swapAt(from, to)
+        collectionSlots = slots
     }
 
     /// Puts an item on the globe: at `slot` if given and empty, else the first empty slot. False when full or already there.

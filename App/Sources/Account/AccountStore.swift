@@ -54,12 +54,21 @@ final class AccountStore {
                 guard let found, !found.isEmpty else { message = "Wrong username or password"; return }
                 email = found
             }
+            // Signed in as soon as the password is accepted; the username and the library restore follow in the
+            // background, so the sign-in sheet closes right away (build 15 took about 10 s).
             var new = try await passwordGrant(email: email, password: password)
-            new.username = try? await rpc("my_username", [:], token: new.accessToken)
+            if !id.contains("@") { new.username = id.lowercased() }
             save(new)
             message = nil
-            if library.library.songs.isEmpty && library.library.playlists.isEmpty {
-                await restore()
+            let token = new.accessToken
+            let emptyLibrary = library.library.songs.isEmpty && library.library.playlists.isEmpty
+            Task { [weak self] in
+                guard let self else { return }
+                if let name: String = try? await self.rpc("my_username", [:], token: token), var current = self.session {
+                    current.username = name
+                    self.save(current)
+                }
+                if emptyLibrary { await self.restore() }
             }
         } catch let error as AuthFailure {
             message = error.localizedDescription

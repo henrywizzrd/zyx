@@ -3,6 +3,11 @@ import Foundation
 public struct LyricLine: Equatable, Sendable {
     public let time: Double?   // seconds; nil for plain lyrics
     public let text: String
+
+    public init(time: Double?, text: String) {
+        self.time = time
+        self.text = text
+    }
 }
 
 public struct Lyrics: Equatable, Sendable {

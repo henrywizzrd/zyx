@@ -1,0 +1,365 @@
+import SwiftUI
+import ZYXCore
+
+enum AppTab: Hashable {
+    case home, search, library, live
+}
+
+/// Pages opened from the account panel, shown over the app.
+enum PanelRoute: String, Identifiable {
+    case notifications, collection, history, settings, support, editHome, qr, country, language
+    var id: String { rawValue }
+}
+
+/// What the shell shares with its pages: the tab, the account panel, the Apple Music dock's collapse.
+@MainActor
+@Observable
+final class UIState {
+    var tab: AppTab = .home
+    var panelOpen = false
+    var dockCollapsed = false
+    var route: PanelRoute?
+    var focusSearch = 0
+}
+
+/// Pages, the floating dock and the mini player above it, and the account panel.
+struct AppShell: View {
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(AppModel.self) private var model
+    @Environment(UIState.self) private var ui
+    @Environment(\.dot) private var dot
+    @AppStorage("dockStyle") private var dockStyle = "zyx"
+    @State private var showPlayer = false
+
+    var body: some View {
+        @Bindable var ui = ui
+        ZStack(alignment: .bottom) {
+            dot.bg.ignoresSafeArea()
+
+            ZStack {
+                page(.home) { HomeView() }
+                page(.search) { SearchView() }
+                page(.library) { LibraryView() }
+                page(.live) { LiveView() }
+            }
+
+            Group {
+                if dockStyle == "apple" {
+                    AppleDock { showPlayer = true }
+                } else {
+                    ZyxDock { showPlayer = true }
+                }
+            }
+            .padding(.horizontal, 14)
+            .padding(.bottom, 4)
+
+            if ui.panelOpen {
+                Color.black.opacity(0.18).ignoresSafeArea()
+                    .onTapGesture { closePanel() }
+                    .transition(.opacity)
+                AccountPanel()
+                    .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                    .transition(.move(edge: .leading))
+                    .gesture(DragGesture().onEnded { if $0.translation.width < -60 { closePanel() } })
+            }
+        }
+        .overlay(alignment: .topTrailing) {
+            FPSBadge().padding(.trailing, 16).padding(.top, 2)
+        }
+        .fullScreenCover(isPresented: $showPlayer) {
+            PlayerView().zyx(model)
+        }
+        .fullScreenCover(item: $ui.route) { route in
+            NavigationStack { PanelPage(route: route).musicDestinations() }.zyx(model)
+        }
+        .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
+    }
+
+    private func closePanel() {
+        withAnimation(.spring(duration: 0.3, bounce: 0)) { ui.panelOpen = false }
+    }
+
+    private func page<Content: View>(_ tab: AppTab, @ViewBuilder _ content: () -> Content) -> some View {
+        NavigationStack { content() }
+            .opacity(ui.tab == tab ? 1 : 0)
+            .allowsHitTesting(ui.tab == tab)
+    }
+}
+
+/// The page a panel tile opens.
+struct PanelPage: View {
+    let route: PanelRoute
+
+    var body: some View {
+        switch route {
+        case .notifications: NotificationsView()
+        case .collection: CollectionView()
+        case .history: MuseumView()
+        case .settings: SettingsView()
+        case .support: SupportView()
+        case .editHome: EditHomeView()
+        case .qr: QRView()
+        case .country: CountryPicker()
+        case .language: LanguagePicker()
+        }
+    }
+}
+
+// MARK: Tabs
+
+struct TabInfo {
+    let tab: AppTab
+    let label: String
+    let symbol: String
+    static let all = [
+        TabInfo(tab: .home, label: "Home", symbol: "house.fill"),
+        TabInfo(tab: .search, label: "Search", symbol: "magnifyingglass"),
+        TabInfo(tab: .library, label: "Library", symbol: "square.stack.fill"),
+        TabInfo(tab: .live, label: "Live", symbol: "dot.radiowaves.left.and.right"),
+    ]
+}
+
+/// ZYX dock (src/components/ZyxDock.tsx on lab): one bar holding every tab, Search included. The open tab opens out
+/// into a pressed-in pill with its name in red; the others are glyphs. The mini player is a pill above it.
+/// It stays full while scrolling.
+struct ZyxDock: View {
+    let onOpenPlayer: () -> Void
+    @Environment(UIState.self) private var ui
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        VStack(spacing: 8) {
+            if engine.current != nil {
+                MiniPlayer(onOpen: onOpenPlayer)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
+            HStack(spacing: 0) {
+                ForEach(TabInfo.all, id: \.label) { info in
+                    let on = ui.tab == info.tab
+                    Button {
+                        withAnimation(.spring(duration: 0.32, bounce: 0.12)) { ui.tab = info.tab }
+                    } label: {
+                        HStack(spacing: 7) {
+                            Image(systemName: info.symbol).font(.system(size: 20, weight: .semibold))
+                            if on {
+                                Text(info.label).font(.dot(19, bold: true)).lineLimit(1).fixedSize()
+                                    .transition(.opacity.combined(with: .move(edge: .leading)))
+                            }
+                        }
+                        .foregroundStyle(on ? dot.red : dot.text)
+                        .padding(.horizontal, on ? 16 : 0)
+                        .frame(maxWidth: on ? .infinity : 58, maxHeight: .infinity, alignment: on ? .leading : .center)
+                        .background { if on { DotRecessed(radius: 27) } }
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(DotPressStyle())
+                    .frame(maxWidth: on ? .infinity : 58)
+                    .layoutPriority(on ? 1 : 0)
+                    .accessibilityLabel(info.label)
+                    .accessibilityAddTraits(on ? .isSelected : [])
+                }
+            }
+            .padding(6)
+            .frame(height: 66)
+            .floating(33)
+        }
+        .animation(.easeOut(duration: 0.25), value: engine.current != nil)
+    }
+}
+
+/// Apple Music dock (src/components/AppleDock.tsx on lab): a tab bar plus a separate round Search button, the mini
+/// player above. Scrolling down shrinks the bar to a round button with the open tab; the mini player drops between
+/// it and Search. Scrolling up opens it again.
+struct AppleDock: View {
+    let onOpenPlayer: () -> Void
+    @Environment(UIState.self) private var ui
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
+
+    private var tabs: [TabInfo] { TabInfo.all.filter { $0.tab != .search } }
+
+    var body: some View {
+        let collapsed = ui.dockCollapsed
+        VStack(spacing: 8) {
+            if engine.current != nil, !collapsed {
+                MiniPlayer(onOpen: onOpenPlayer).transition(.move(edge: .bottom).combined(with: .opacity))
+            }
+            HStack(spacing: 10) {
+                if collapsed {
+                    let open = TabInfo.all.first { $0.tab == ui.tab } ?? TabInfo.all[0]
+                    round(open.symbol, label: open.label, on: false) { ui.dockCollapsed = false }
+                    if engine.current != nil {
+                        MiniPlayer(onOpen: onOpenPlayer).transition(.opacity)
+                    } else {
+                        Spacer()
+                    }
+                } else {
+                    HStack(spacing: 0) {
+                        ForEach(tabs, id: \.label) { info in
+                            let on = ui.tab == info.tab
+                            Button { ui.tab = info.tab } label: {
+                                VStack(spacing: 1) {
+                                    Image(systemName: info.symbol).font(.system(size: 19, weight: .semibold))
+                                    Text(info.label).font(.dot(14, bold: on))
+                                }
+                                .foregroundStyle(dot.text)
+                                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                                .background { if on { DotRecessed(radius: 26) } }
+                                .contentShape(Rectangle())
+                            }
+                            .buttonStyle(DotPressStyle())
+                            .accessibilityLabel(info.label)
+                        }
+                    }
+                    .padding(5)
+                    .frame(height: 62)
+                    .floating(31)
+                }
+                round("magnifyingglass", label: "Search", on: ui.tab == .search) { ui.tab = .search }
+            }
+        }
+        .animation(.spring(duration: 0.35, bounce: 0.1), value: collapsed)
+        .animation(.easeOut(duration: 0.25), value: engine.current != nil)
+    }
+
+    private func round(_ symbol: String, label: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol)
+                .font(.system(size: 21, weight: .semibold))
+                .foregroundStyle(dot.text)
+                .frame(width: 62, height: 62)
+                .background { if on { DotRecessed(radius: 31) } else { DotRaised(radius: 31, floating: true) } }
+                .contentShape(Circle())
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel(label)
+    }
+}
+
+/// The mini player pill: the cover's left side follows the pill's curve, its right side keeps small corners and it
+/// runs a third wider than tall; a filled round play button and Next.
+struct MiniPlayer: View {
+    let onOpen: () -> Void
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(LibraryStore.self) private var store
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        let id = engine.current ?? ""
+        let song = store.song(id)
+        HStack(spacing: 10) {
+            Button(action: onOpen) {
+                HStack(spacing: 10) {
+                    CoverImage(id: id, radius: 0)
+                        .frame(width: 51, height: 38)
+                        .clipShape(UnevenRoundedRectangle(topLeadingRadius: 19, bottomLeadingRadius: 19,
+                                                          bottomTrailingRadius: 9, topTrailingRadius: 9, style: .continuous))
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(song.title ?? "Loading…").font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                        if engine.error != nil {
+                            Text("Couldn't play").font(.dot(14)).foregroundStyle(dot.red)
+                        } else {
+                            Text(engine.isLoading ? "Loading…" : (song.artist ?? "")).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                        }
+                    }
+                    Spacer(minLength: 0)
+                }
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("Open player")
+
+            Button { engine.togglePlay() } label: {
+                Image(systemName: engine.isPlaying ? "pause.fill" : "play.fill")
+                    .font(.system(size: 16))
+                    .foregroundStyle(dot.bg)
+                    .frame(width: 38, height: 38)
+                    .background(Circle().fill(dot.text))
+                    .frame(width: 44, height: 44)
+            }
+            .buttonStyle(DotPressStyle())
+            .accessibilityLabel(engine.isPlaying ? "Pause" : "Play")
+
+            Button { engine.next() } label: {
+                Image(systemName: "forward.fill")
+                    .font(.system(size: 18))
+                    .foregroundStyle(dot.text)
+                    .frame(width: 40, height: 44)
+            }
+            .buttonStyle(DotPressStyle())
+            .accessibilityLabel("Next")
+        }
+        .padding(.leading, 8)
+        .padding(.trailing, 4)
+        .frame(height: 54)
+        .floating(27)
+    }
+}
+
+// MARK: Shared header parts
+
+/// The ZYX wordmark with its red dot (the spot the pixel Alex has in the main app; no Alex here).
+struct ZyxWordmark: View {
+    var size: CGFloat = 34
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 3) {
+            Text(Core.name).font(.dot(size, bold: true)).foregroundStyle(dot.text)
+            Circle().fill(dot.red).frame(width: 7, height: 7).padding(.top, 4)
+        }
+        .accessibilityLabel("ZYX")
+    }
+}
+
+/// The round avatar at the top right; opens the account panel.
+struct AvatarButton: View {
+    @Environment(UIState.self) private var ui
+    @Environment(AccountStore.self) private var account
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        Button {
+            withAnimation(.spring(duration: 0.3, bounce: 0)) { ui.panelOpen = true }
+        } label: {
+            Circle()
+                .fill(dot.text2.opacity(0.5))
+                .overlay(Text(initial).font(.dot(20, bold: true)).foregroundStyle(.white))
+                .padding(4)
+                .frame(width: 46, height: 46)
+                .background(DotRaised(radius: 23))
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel("Account")
+    }
+
+    private var initial: String {
+        String((account.session?.username ?? "Z").prefix(1)).uppercased()
+    }
+}
+
+/// Live listening rooms are not in the iOS app yet.
+struct LiveView: View {
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            HStack { ZyxWordmark(); Spacer(); AvatarButton() }
+            Text("Live").font(.dot(34, bold: true)).foregroundStyle(dot.text)
+            VStack(alignment: .leading, spacing: 8) {
+                Image(systemName: "dot.radiowaves.left.and.right").font(.system(size: 28, weight: .semibold)).foregroundStyle(dot.text)
+                Text("Listening rooms are coming to the iOS app").font(.dot(20, bold: true)).foregroundStyle(dot.text)
+                Text("Open the main ZYX app to join or start a room for now.").font(.dot(16)).foregroundStyle(dot.text2)
+            }
+            .padding(16)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(DotRaised(radius: 24))
+            Spacer()
+        }
+        .padding(.horizontal, 18)
+        .padding(.top, 8)
+        .background(dot.bg)
+        .toolbar(.hidden, for: .navigationBar)
+    }
+}

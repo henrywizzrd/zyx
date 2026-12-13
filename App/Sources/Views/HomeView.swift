@@ -1,86 +1,529 @@
 import SwiftUI
 import ZYXCore
 
-/// Home: Recently played and Downloaded as recessed trays (cover, title and label in one tray), shortcuts to
-/// My Collection, Museum and Moods & genres, then YouTube Music's Home shelves (Start here if they can't load).
+/// Home, the main app's layout (src/screens/HomeScreen.tsx on lab) in Dot: your playlists as recessed chips,
+/// Recently played, For right now (playlists for this hour of your day), Trending (your country's weekly chart),
+/// Top artists, Recommended mixes and Playlist picks, as bento grids. The Song / Feed switch sits in the top row
+/// and shrinks to a centred pill with only the open side while scrolling down.
 struct HomeView: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
-    @Environment(UpdateChecker.self) private var updates
+    @Environment(AccountStore.self) private var account
+    @Environment(UIState.self) private var ui
     @Environment(\.dot) private var dot
-    @State private var shelves: [Shelf]?
-    @State private var shelvesFailed = false
+    @AppStorage("about.country") private var country = ""
+    @AppStorage("about.job") private var job = ""
+    @AppStorage("home.hidden") private var hidden = ""
+    @AppStorage("dockStyle") private var dockStyle = "zyx"
     @State private var showFeed = false
+    @State private var trending: HomeData.Trending? = HomeData.cachedTrending
+    @State private var moments: [HomeData.Card]?
+    @State private var picks: [HomeData.Card] = HomeData.cachedPicks
+    @State private var homeSongs: [MusicItem] = []
+    @State private var small = false
+    @State private var lastY: CGFloat = 0
+
+    private let grid = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
 
     var body: some View {
-        let history = Array(store.library.history.prefix(20)).map(\.id)
-        let downloads = Array(store.library.downloads.prefix(20)).map(\.id)
-        ScrollView {
-            VStack(alignment: .leading, spacing: 28) {
-                HStack(alignment: .top, spacing: 4) {
-                    Text(Core.name).font(.dot(40, bold: true)).foregroundStyle(dot.text)
-                    Circle().fill(dot.red).frame(width: 8, height: 8).padding(.top, 6)
-                    Spacer()
-                    NavigationLink(value: MusicRoute.notifications) {
-                        Image(systemName: "bell.fill")
-                            .font(.system(size: 16, weight: .semibold))
-                            .foregroundStyle(dot.text)
-                            .frame(width: 44, height: 44)
-                            .background(DotRaised(radius: 22))
-                    }
-                    .buttonStyle(DotPressStyle())
-                    .accessibilityLabel("Notifications")
-                }
-                .padding(.top, 8)
-
-                UpdateBanner()
-
-                // Songs / Feed: pill switches sit in the page in Dot (recessed), the chosen side raised.
-                HStack(spacing: 4) {
-                    switchSide("Songs", on: !showFeed) { showFeed = false }
-                    switchSide("Feed", on: showFeed) { showFeed = true }
-                }
-                .padding(4)
-                .background(DotRecessed(radius: 24))
-
-                if showFeed {
-                    FeedView()
-                } else {
-
-                HStack(spacing: 12) {
-                    shortcut("My Collection", symbol: "globe.americas.fill", route: .collection)
-                    shortcut("Museum", symbol: "calendar", route: .museum)
-                    shortcut("Genres", symbol: "square.grid.2x2.fill", route: .genres)
-                }
-
-                if !history.isEmpty {
-                    trayRow("Recently played", ids: history) { id in
-                        let plays = store.song(id).playCount
-                        return plays == 1 ? "Played once" : "Played \(plays) times"
+        ZStack(alignment: .top) {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 26) {
+                    Color.clear.frame(height: 58)
+                    UpdateBanner()
+                    if showFeed {
+                        FeedView()
+                    } else {
+                        songSections
                     }
                 }
-                if !downloads.isEmpty {
-                    trayRow("Downloaded", ids: downloads) { id in
-                        store.song(id).duration.map { Core.clock($0) } ?? "Offline"
-                    }
-                }
+                .padding(.horizontal, 18)
+                .padding(.bottom, dockClearance)
+                .background(GeometryReader { g in
+                    Color.clear.preference(key: HomeScrollKey.self, value: g.frame(in: .named("home")).minY)
+                })
+            }
+            .coordinateSpace(name: "home")
+            .scrollIndicators(.hidden)
+            .onPreferenceChange(HomeScrollKey.self) { scrolled(to: -$0) }
+            .refreshable { await reload(force: true) }
 
-                if let shelves, !shelves.isEmpty {
-                    ForEach(Array(shelves.enumerated()), id: \.offset) { _, shelf in
-                        ShelfView(shelf: shelf)
-                    }
-                } else if shelves == nil && !shelvesFailed {
-                    ProgressView().frame(maxWidth: .infinity).padding(.vertical, 20)
-                } else {
-                    VStack(alignment: .leading, spacing: 8) {
-                        DotSectionTitle(text: "Start here")
-                        LazyVStack(spacing: 0) {
-                            ForEach(Array(StarterTracks.ids.enumerated()), id: \.offset) { index, id in
-                                SongRow(id: id) { engine.play(StarterTracks.ids, start: index) }
-                            }
+            header
+        }
+        .background(dot.bg)
+        .toolbar(.hidden, for: .navigationBar)
+        .musicDestinations()
+        .task { await reload(force: false) }
+    }
+
+    // MARK: Header and the Song / Feed switch
+
+    private var header: some View {
+        ZStack {
+            HStack {
+                ZyxWordmark()
+                Spacer()
+                AvatarButton()
+            }
+            .opacity(small ? 0 : 1)
+            HomeSwitch(feed: $showFeed, small: small) { small = false }
+        }
+        .padding(.horizontal, 18)
+        .padding(.top, 4)
+        .padding(.bottom, 10)
+        .background(
+            LinearGradient(stops: [.init(color: dot.bg, location: 0.7), .init(color: dot.bg.opacity(0), location: 1)],
+                           startPoint: .top, endPoint: .bottom)
+                .ignoresSafeArea(edges: .top)
+        )
+        .animation(.spring(duration: 0.26, bounce: 0), value: small)
+    }
+
+    private func scrolled(to y: CGFloat) {
+        let d = y - lastY
+        lastY = y
+        if y < 30 {
+            small = false
+            ui.dockCollapsed = false
+        } else if d > 4 {
+            small = true
+            if dockStyle == "apple" { ui.dockCollapsed = true }
+        } else if d < -6 {
+            ui.dockCollapsed = false
+        }
+    }
+
+    private func shows(_ key: String) -> Bool { !hidden.split(separator: ",").contains(Substring(key)) }
+
+    // MARK: Sections
+
+    @ViewBuilder private var songSections: some View {
+        let lib = store.library
+        if shows("playlists") { playlistChips(lib) }
+        let history = Array(lib.history.prefix(20)).map(\.id)
+        if shows("recent"), !history.isEmpty {
+            section("Recently played") {
+                ScrollView(.horizontal) {
+                    LazyHStack(spacing: 12) {
+                        ForEach(Array(history.enumerated()), id: \.offset) { index, id in
+                            SongMenu(id: id) { tray(id) } primaryAction: { engine.play(history, start: index) }
                         }
                     }
+                    .padding(.horizontal, 18)
+                    .padding(.vertical, 4)
                 }
+                .scrollIndicators(.hidden)
+                .padding(.horizontal, -18)
+            }
+            .onAppear { engine.ensureTitles(history) }
+        }
+        if shows("moments"), let moments, !moments.isEmpty {
+            let slot = Moments.now(job: job)
+            section("For right now", sub: slot.title) {
+                let cards = Array(moments.prefix(3))
+                VStack(spacing: 12) {
+                    momentCard(cards[0], big: true).frame(height: 170)
+                    if cards.count >= 3 {
+                        HStack(spacing: 12) {
+                            momentCard(cards[1], big: false)
+                            momentCard(cards[2], big: false)
+                        }
+                        .frame(height: 150)
+                    }
+                }
+            }
+        }
+        if shows("trending"), let trending, trending.songs.count >= 3 { trendingSection(trending) }
+        let tops = lib.topArtists(days: 30, limit: 6)
+        if shows("artists"), !tops.isEmpty { artistsSection(tops) }
+        if shows("recommended") { recommended(tops) }
+        if shows("picks"), picks.count >= 2 {
+            section("Playlist picks") {
+                LazyVGrid(columns: grid, spacing: 12) {
+                    ForEach(picks.prefix(2), id: \.id) { card in
+                        NavigationLink(value: card.album ? MusicRoute.album(id: card.id, title: card.title) : MusicRoute.playlist(id: card.id, title: card.title)) {
+                            VStack(alignment: .leading, spacing: 6) {
+                                RemoteImage(url: card.thumb.flatMap(URL.init(string:)), radius: 14).aspectRatio(1, contentMode: .fit)
+                                Text(card.title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                Text(card.subtitle).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            .padding(8)
+                            .padding(.bottom, 3)
+                            .background(DotRecessed(radius: 22))
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+            }
+        }
+    }
+
+    private func momentCard(_ card: HomeData.Card, big: Bool) -> some View {
+        NavigationLink(value: MusicRoute.playlist(id: card.id, title: card.title)) {
+            PictureCard(url: card.thumb.flatMap(URL.init(string:)), title: card.title, sub: card.subtitle, big: big)
+        }
+        .buttonStyle(DotPressStyle())
+    }
+
+    private func playlistChips(_ lib: Library) -> some View {
+        let lists = Array(lib.playlists.prefix(4))
+        let more = lib.playlists.count - lists.count
+        return LazyVGrid(columns: grid, spacing: 12) {
+            NavigationLink(value: SongListKind.liked) {
+                chip(title: "Liked Songs", sub: "\(lib.liked.count) songs") {
+                    RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color(hex: 0x2B2346))
+                        .overlay(Image(systemName: "heart.fill").font(.system(size: 22)).foregroundStyle(Color(hex: 0xE4DEF7)))
+                }
+            }
+            .buttonStyle(DotPressStyle())
+            ForEach(lists) { list in
+                NavigationLink(value: list.id) {
+                    chip(title: list.name, sub: "\(list.songIDs.count) songs") {
+                        if let first = list.songIDs.first { CoverImage(id: first, radius: 12) } else { DotRaised(radius: 12) }
+                    }
+                }
+                .buttonStyle(DotPressStyle())
+            }
+            Button { ui.tab = .library } label: {
+                chip(title: "All playlists", sub: more > 0 ? "+\(more) more" : "Library") {
+                    DotRaised(radius: 12).overlay(Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(dot.text))
+                }
+            }
+            .buttonStyle(DotPressStyle())
+        }
+    }
+
+    private func chip<Art: View>(title: String, sub: String, @ViewBuilder art: () -> Art) -> some View {
+        HStack(spacing: 10) {
+            art().frame(width: 52, height: 52)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                Text(sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(6)
+        .background(DotRecessed(radius: 18))
+        .contentShape(Rectangle())
+    }
+
+    private func tray(_ id: String) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            CoverImage(id: id, radius: 14).frame(width: 136, height: 136)
+            Text(store.song(id).title ?? "Loading…").font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+            Text(store.song(id).artist ?? "").font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+        }
+        .frame(width: 136)
+        .padding(8)
+        .padding(.bottom, 3)
+        .background(DotRecessed(radius: 22))
+        .overlay(alignment: .topTrailing) {
+            if engine.current == id { Circle().fill(dot.red).frame(width: 8, height: 8).padding(16) }
+        }
+    }
+
+    private func trendingSection(_ t: HomeData.Trending) -> some View {
+        let items = t.songs.map(\.item)
+        return section("Trending", sub: "Top songs this week · \(HomeData.regionName(t.region))") {
+            HStack(spacing: 12) {
+                chartCard(items, 0, big: true)
+                VStack(spacing: 12) {
+                    chartCard(items, 1, big: false)
+                    chartCard(items, 2, big: false)
+                }
+            }
+            .frame(height: 312)
+            NavigationLink(value: ChartRoute(songs: t.songs, title: "Trending · \(HomeData.regionName(t.region))")) {
+                Text("See all \(t.songs.count)").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                    .frame(maxWidth: .infinity, minHeight: 44).background(DotRecessed(radius: 22))
+            }
+            .buttonStyle(DotPressStyle())
+        }
+    }
+
+    private func chartCard(_ items: [MusicItem], _ i: Int, big: Bool) -> some View {
+        let item = items[i]
+        return SongMenu(id: item.id, label: {
+            PictureCard(url: item.thumbnail ?? StreamResolver.artworkCandidates(id: item.id).first, title: item.title,
+                        sub: item.artist ?? "", rank: "#\(i + 1)", big: big, playing: engine.current == item.id)
+        }, primaryAction: { engine.play(items: items, start: i) }, item: item)
+    }
+
+    private func artistsSection(_ tops: [(artist: String, plays: Int, seed: String)]) -> some View {
+        section("Top artists") {
+            VStack(spacing: 12) {
+                ArtistCard(name: tops[0].artist, plays: tops[0].plays, seed: tops[0].seed, big: true)
+                if tops.count >= 3 {
+                    HStack(spacing: 12) {
+                        ArtistCard(name: tops[1].artist, plays: tops[1].plays, seed: tops[1].seed, big: false)
+                        ArtistCard(name: tops[2].artist, plays: tops[2].plays, seed: tops[2].seed, big: false)
+                    }
+                } else if tops.count == 2 {
+                    ArtistCard(name: tops[1].artist, plays: tops[1].plays, seed: tops[1].seed, big: false)
+                }
+            }
+        }
+    }
+
+    @ViewBuilder private func recommended(_ tops: [(artist: String, plays: Int, seed: String)]) -> some View {
+        if !tops.isEmpty {
+            section("Recommended for you") {
+                TabView {
+                    ForEach(Array(tops.enumerated()), id: \.offset) { _, a in
+                        MixCard(artist: a.artist, seed: a.seed).padding(.horizontal, 2)
+                    }
+                }
+                .tabViewStyle(.page(indexDisplayMode: .always))
+                .frame(height: 270)
+            }
+        } else if !homeSongs.isEmpty {
+            section("Recommended for you") {
+                ScrollView(.horizontal) {
+                    LazyHStack(spacing: 12) {
+                        ForEach(Array(homeSongs.enumerated()), id: \.offset) { index, item in
+                            SongMenu(id: item.id, label: {
+                                PictureCard(url: item.thumbnail, title: item.title, sub: item.artist ?? "", big: false).frame(width: 150, height: 170)
+                            }, primaryAction: { engine.play(items: homeSongs, start: index) }, item: item)
+                        }
+                    }
+                    .padding(.horizontal, 18)
+                }
+                .scrollIndicators(.hidden)
+                .padding(.horizontal, -18)
+            }
+        }
+    }
+
+    private func section<Content: View>(_ title: String, sub: String? = nil, @ViewBuilder content: () -> Content) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            VStack(alignment: .leading, spacing: 0) {
+                DotSectionTitle(text: title)
+                if let sub { Text(sub).font(.dot(16)).foregroundStyle(dot.text2) }
+            }
+            content()
+        }
+    }
+
+    // MARK: Loading
+
+    private func reload(force: Bool) async {
+        async let t = HomeData.trending(country: country, account: account)
+        async let m = HomeData.moments(Moments.now(job: job))
+        async let p = HomeData.picks()
+        if let fresh = await t { trending = fresh }
+        moments = await m
+        let freshPicks = await p
+        if !freshPicks.isEmpty { picks = freshPicks }
+        if store.library.topArtists().isEmpty, homeSongs.isEmpty || force {
+            let shelves = (try? await MusicAPI.home()) ?? []
+            homeSongs = Array(shelves.flatMap(\.items).filter(\.isPlayable).prefix(12))
+        }
+    }
+}
+
+private struct HomeScrollKey: PreferenceKey {
+    static var defaultValue: CGFloat = 0
+    static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) { value = nextValue() }
+}
+
+/// Song / Feed: a recessed track with the open side raised (icon + name), the other side an icon.
+/// `small`: only the open side, centred.
+struct HomeSwitch: View {
+    @Binding var feed: Bool
+    let small: Bool
+    let onOpen: () -> Void
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        HStack(spacing: 2) {
+            side(feed: false)
+            if !small { side(feed: true) }
+        }
+        .padding(5)
+        .background(DotRecessed(radius: 26))
+        .contentShape(Capsule())
+        .onTapGesture { if small { onOpen() } }
+    }
+
+    @ViewBuilder private func side(feed isFeed: Bool) -> some View {
+        let on = feed == isFeed
+        if small && !on {
+            EmptyView()
+        } else {
+            Button {
+                if small { onOpen() } else { withAnimation(.easeOut(duration: 0.2)) { feed = isFeed } }
+            } label: {
+                HStack(spacing: 7) {
+                    Image(systemName: isFeed ? "text.bubble.fill" : "music.note").font(.system(size: 17, weight: .semibold))
+                    if on { Text(isFeed ? "Feed" : "Song").font(.dot(19, bold: true)) }
+                }
+                .foregroundStyle(on ? dot.text : dot.text2)
+                .padding(.horizontal, on ? 16 : 0)
+                .frame(width: on ? nil : 52, height: 42)
+                .background { if on { DotRaised(radius: 21) } }
+            }
+            .buttonStyle(DotPressStyle())
+            .accessibilityLabel(isFeed ? "Feed" : "Song")
+        }
+    }
+}
+
+/// A picture card with its words on the picture; the picture is pressed into the page.
+struct PictureCard: View {
+    let url: URL?
+    let title: String
+    let sub: String
+    var rank: String? = nil
+    var big = false
+    var playing = false
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        ZStack(alignment: .bottomLeading) {
+            RemoteImage(url: url, radius: 22)
+            LinearGradient(colors: [.clear, .black.opacity(0.6)], startPoint: .center, endPoint: .bottom)
+                .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+            VStack(alignment: .leading, spacing: 0) {
+                if let rank { Text(rank).font(.dot(15)).foregroundStyle(.white.opacity(0.85)) }
+                Text(title).font(.dot(big ? 24 : 18, bold: true)).foregroundStyle(.white).lineLimit(2)
+                Text(sub).font(.dot(14)).foregroundStyle(.white.opacity(0.85)).lineLimit(1)
+            }
+            .padding(12)
+            RoundedRectangle(cornerRadius: 22, style: .continuous)
+                .strokeBorder(.black.opacity(0.25), lineWidth: 1)
+        }
+        .overlay(alignment: .topTrailing) {
+            if playing { Circle().fill(dot.red).frame(width: 9, height: 9).padding(12) }
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+    }
+}
+
+/// A Top artists card: the artist's photo (looked up once by name), plays in the last 30 days, a mix button.
+struct ArtistCard: View {
+    let name: String
+    let plays: Int
+    let seed: String
+    let big: Bool
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
+    @State private var artist: MusicItem?
+
+    var body: some View {
+        Group {
+            if big {
+                ZStack(alignment: .bottomLeading) {
+                    photo(radius: 24)
+                    LinearGradient(colors: [.clear, .black.opacity(0.6)], startPoint: .center, endPoint: .bottom)
+                        .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
+                    HStack(alignment: .bottom, spacing: 10) {
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text(name).font(.dot(28, bold: true)).foregroundStyle(.white).lineLimit(1)
+                            Text("\(plays) plays in 30 days").font(.dot(15)).foregroundStyle(.white.opacity(0.85))
+                        }
+                        Spacer()
+                        if let artist {
+                            NavigationLink(value: MusicRoute.artist(id: artist.id, name: name)) {
+                                Text("Open").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                                    .padding(.horizontal, 16).frame(height: 44).background(DotRaised(radius: 22))
+                            }
+                            .buttonStyle(DotPressStyle())
+                        }
+                        DotRoundButton(symbol: "play.fill", label: "Play \(name) mix") { engine.startMix(seed: seed) }
+                    }
+                    .padding(14)
+                }
+                .frame(height: 220)
+            } else {
+                Button { engine.startMix(seed: seed) } label: {
+                    HStack(spacing: 10) {
+                        photo(radius: 26).frame(width: 52, height: 52)
+                        VStack(alignment: .leading, spacing: 0) {
+                            Text(name).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                            Text("\(plays) plays").font(.dot(14)).foregroundStyle(dot.text2)
+                        }
+                        Spacer(minLength: 0)
+                    }
+                    .padding(10)
+                    .background(DotRaised(radius: 22))
+                }
+                .buttonStyle(DotPressStyle())
+            }
+        }
+        .task(id: name) { artist = await ArtistLookup.shared.find(name) }
+    }
+
+    @ViewBuilder private func photo(radius: CGFloat) -> some View {
+        if let url = artist?.thumbnail {
+            RemoteImage(url: url, radius: radius)
+        } else {
+            CoverImage(id: seed, radius: radius)
+        }
+    }
+}
+
+/// Artist pages found by name, kept for the session (Top artists only has names from the play log).
+@MainActor
+final class ArtistLookup {
+    static let shared = ArtistLookup()
+    private var found: [String: MusicItem] = [:]
+
+    func find(_ name: String) async -> MusicItem? {
+        if let hit = found[name] { return hit }
+        guard let results = try? await MusicAPI.search(name) else { return nil }
+        let a = results.artists.first ?? (results.top?.kind == .artist ? results.top : nil)
+        if let a { found[name] = a }
+        return a
+    }
+}
+
+/// "<Artist> Mix · Because you listen to <Artist>", Play starts the mix (the song you play most, then its radio).
+struct MixCard: View {
+    let artist: String
+    let seed: String
+    @Environment(PlayerEngine.self) private var engine
+
+    var body: some View {
+        ZStack {
+            CoverImage(id: seed, radius: 26)
+            Rectangle().fill(.black.opacity(0.35)).clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
+            VStack(spacing: 2) {
+                Text("\(artist) Mix").font(.dot(30, bold: true)).foregroundStyle(.white).lineLimit(1).minimumScaleFactor(0.7)
+                Text("Because you listen to \(artist)").font(.dot(16)).foregroundStyle(.white.opacity(0.85))
+                Spacer()
+                DotPillButton(title: "Play", symbol: "play.fill") { engine.startMix(seed: seed) }
+            }
+            .padding(.vertical, 24)
+            .padding(.horizontal, 16)
+        }
+        .padding(.bottom, 26)
+    }
+}
+
+/// A full chart (Trending's See all).
+struct ChartRoute: Hashable {
+    let songs: [HomeData.ChartSong]
+    let title: String
+}
+
+struct ChartListView: View {
+    let route: ChartRoute
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        let items = route.songs.map(\.item)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                DotHeader(title: route.title, showsBack: true)
+                DotPillButton(title: "Play", symbol: "play.fill") { engine.play(items: items) }
+                LazyVStack(spacing: 0) {
+                    ForEach(Array(items.enumerated()), id: \.offset) { index, item in
+                        HStack(spacing: 10) {
+                            Text("\(index + 1)").font(.dot(16, bold: true)).foregroundStyle(dot.text2).frame(width: 28)
+                            MusicRow(item: item) { engine.play(items: items, start: index) }
+                        }
+                    }
                 }
             }
             .padding(.horizontal, 20)
@@ -89,91 +532,5 @@ struct HomeView: View {
         .scrollIndicators(.hidden)
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
-        .musicDestinations()
-        .onAppear { engine.ensureTitles(history + downloads) }
-        .task {
-            guard shelves == nil else { return }
-            do {
-                shelves = try await MusicAPI.home()
-            } catch {
-                shelvesFailed = true
-                engine.ensureTitles(StarterTracks.ids)
-            }
-        }
-        .refreshable {
-            if let fresh = try? await MusicAPI.home() { shelves = fresh }
-        }
-    }
-
-    private func switchSide(_ title: String, on: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Text(title)
-                .font(.dot(17, bold: true))
-                .foregroundStyle(on ? dot.text : dot.text2)
-                .frame(maxWidth: .infinity, minHeight: 40)
-                .background { if on { DotRaised(radius: 20) } }
-        }
-        .buttonStyle(DotPressStyle())
-    }
-
-    /// A raised shortcut card (cards are raised in Dot).
-    private func shortcut(_ title: String, symbol: String, route: MusicRoute) -> some View {
-        NavigationLink(value: route) {
-            VStack(alignment: .leading, spacing: 8) {
-                Image(systemName: symbol).font(.system(size: 18, weight: .semibold))
-                Text(title).font(.dot(15, bold: true)).lineLimit(1).minimumScaleFactor(0.8)
-            }
-            .foregroundStyle(dot.text)
-            .padding(12)
-            .frame(maxWidth: .infinity, minHeight: 78, alignment: .leading)
-            .background(DotRaised(radius: 16))
-        }
-        .buttonStyle(DotPressStyle())
-    }
-
-    /// A row of recessed trays scrolling sideways. Tap plays from that song; long press opens the song menu.
-    private func trayRow(_ title: String, ids: [String], label: @escaping (String) -> String) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            DotSectionTitle(text: title)
-            ScrollView(.horizontal) {
-                LazyHStack(spacing: 12) {
-                    ForEach(Array(ids.enumerated()), id: \.offset) { index, id in
-                        SongMenu(id: id) {
-                            tray(id: id, label: label(id))
-                        } primaryAction: {
-                            engine.play(ids, start: index)
-                        }
-                    }
-                }
-                .padding(.horizontal, 20)
-                .padding(.vertical, 4)
-            }
-            .scrollIndicators(.hidden)
-            .padding(.horizontal, -20)
-        }
-    }
-
-    private func tray(id: String, label: String) -> some View {
-        VStack(alignment: .leading, spacing: 6) {
-            CoverImage(id: id, radius: 10)
-                .frame(width: 132, height: 132)
-            Text(store.song(id).title ?? "Loading…")
-                .font(.dot(15, bold: true))
-                .foregroundStyle(dot.text)
-                .lineLimit(1)
-            Text(label)
-                .font(.dot(13))
-                .foregroundStyle(dot.text2)
-                .lineLimit(1)
-        }
-        .frame(width: 132)
-        .padding(8)
-        .padding(.bottom, 3)
-        .background(DotRecessed(radius: 18))
-        .overlay(alignment: .topTrailing) {
-            if engine.current == id {
-                Circle().fill(dot.red).frame(width: 7, height: 7).padding(14)
-            }
-        }
     }
 }

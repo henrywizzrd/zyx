@@ -75,6 +75,48 @@ enum MusicAPI {
         return YTMusicParser.playlist(try await post("browse", ["browseId": id]))
     }
 
+    /// A song's radio ("Up next" on YouTube Music), without the song itself.
+    static func radio(videoID: String) async throws -> [MusicItem] {
+        let json = try await post("next", ["videoId": videoID, "playlistId": "RDAMVM" + videoID])
+        return YTMusicParser.radio(json).filter { $0.id != videoID }
+    }
+
+    /// Playlists for a search (Home "For right now").
+    static func playlists(_ query: String) async throws -> [MusicItem] {
+        YTMusicParser.search(try await post("search", ["query": query])).playlists
+    }
+
+    static func explore() async throws -> [Shelf] {
+        YTMusicParser.shelves(try await post("browse", ["browseId": "FEmusic_explore"]))
+    }
+
+    /// Timed lyrics YouTube Music keeps for this exact video (LyricFind / Musixmatch), asked as the Android app,
+    /// like the main app's getYTLyrics.
+    static func timedLyrics(videoID: String) async -> Lyrics? {
+        guard let next = try? await post("next", ["videoId": videoID]),
+              let browseID = YTMusicParser.lyricsBrowseID(next) else { return nil }
+        let body: [String: Any] = ["browseId": browseID, "context": ["client": [
+            "clientName": "ANDROID_MUSIC", "clientVersion": "7.21.50",
+            "hl": Locale.current.language.languageCode?.identifier ?? "en", "gl": Locale.current.region?.identifier ?? "US"]]]
+        var request = URLRequest(url: URL(string: base + "browse?prettyPrint=false")!)
+        request.httpMethod = "POST"
+        request.httpBody = try? JSONSerialization.data(withJSONObject: body)
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.timeoutInterval = 15
+        guard let result = try? await URLSession.shared.data(for: request),
+              let json = JSONWalk.parse(result.0),
+              let model = JSONWalk.first("timedLyricsModel", in: json) as? [String: Any],
+              let raw = JSONWalk.dig(model, "lyricsData", "timedLyricsData") as? [[String: Any]], !raw.isEmpty else { return nil }
+        let timed = raw.allSatisfy { JSONWalk.dig($0, "cueRange", "startTimeMilliseconds") != nil }
+        let lines = raw.map { item -> LyricLine in
+            let ms = JSONWalk.dig(item, "cueRange", "startTimeMilliseconds")
+            let t = (ms as? NSNumber)?.doubleValue ?? (ms as? String).flatMap(Double.init)
+            return LyricLine(time: timed ? (t ?? 0) / 1000 : nil, text: (item["lyricLine"] as? String ?? "").trimmingCharacters(in: .whitespaces))
+        }
+        let source = (JSONWalk.dig(model, "lyricsData", "sourceMessage") as? String ?? "YouTube Music").replacingOccurrences(of: "Source: ", with: "")
+        return Lyrics(lines: lines, source: source)
+    }
+
     /// Plain lyrics from YouTube Music (from LyricFind / Musixmatch), if the song has them.
     static func lyrics(videoID: String) async throws -> (text: String, source: String?)? {
         let next = try await post("next", ["videoId": videoID])
@@ -109,9 +151,19 @@ enum MusicAPI {
 
 /// Lyrics in the same order the main app looks: YouTube Music, then LRCLIB with timings, then plain text.
 enum LyricsService {
+    /// Same order as the main app (src/music/lyrics.ts): YouTube Music's timed lyrics for this video, SimpMusic's
+    /// lyrics timed by the community for this video, LRCLIB by name and real length, then plain text.
     static func find(id: String, title: String?, artist: String?, duration: Double) async -> Lyrics? {
         var plain: Lyrics?
-        if let yt = try? await MusicAPI.lyrics(videoID: id) {
+        if let timed = await MusicAPI.timedLyrics(videoID: id) {
+            if timed.isSynced { return timed }
+            plain = timed
+        }
+        if let simp = await simpMusic(id: id) {
+            if simp.isSynced { return simp }
+            if plain == nil { plain = simp }
+        }
+        if plain == nil, let yt = try? await MusicAPI.lyrics(videoID: id) {
             plain = .plain(yt.text, source: yt.source?.replacingOccurrences(of: "Source: ", with: "") ?? "YouTube Music")
         }
         if let title {
@@ -124,6 +176,19 @@ enum LyricsService {
             }
         }
         return plain
+    }
+
+    private static func simpMusic(id: String) async -> Lyrics? {
+        guard let url = URL(string: "https://api-lyrics.simpmusic.org/v1/" + id),
+              let result = try? await URLSession.shared.data(from: url),
+              let json = JSONWalk.parse(result.0) as? [String: Any] else { return nil }
+        let item = (json["data"] as? [[String: Any]])?.first ?? json["data"] as? [String: Any]
+        if let synced = item?["syncedLyrics"] as? String {
+            let lines = LRC.parse(synced)
+            if !lines.isEmpty { return Lyrics(lines: lines, source: "SimpMusic Lyrics") }
+        }
+        if let text = item?["plainLyric"] as? String, !text.isEmpty { return .plain(text, source: "SimpMusic Lyrics") }
+        return nil
     }
 
     private struct LRCLIBItem: Decodable {

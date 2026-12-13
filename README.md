@@ -41,6 +41,8 @@ The unsigned IPA is attached to the workflow run as an artifact (kept 30 days). 
 
 7. From the Lab app (first version): splash, first-run flow with sign-up, YouTube Music Home shelves, see-all sections, moods & genres, Museum calendar, My Collection globe, Feed with likes, comments and posts, profiles with follow, notifications, update banner
 
+8. Dot redesign from the Lab layouts (0.6.0): ZYX and Apple Music docks, account panel, Home with Lab data (your country's Trending chart from the ZYX server, For right now by time of day, Top artists, mixes, Playlist picks), Loop feed posts, Search rail, Library profile card, My Collection with the Lab's 112-place layout bent by a Metal shader, song radio at the end of the queue, timed lyrics from YouTube Music and SimpMusic
+
 Not yet: Live listening rooms, widgets. Alex is not part of this app. An Android version in Kotlin follows the iOS one.
 
 ## Getting audio links

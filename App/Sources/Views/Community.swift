@@ -13,6 +13,10 @@ struct FeedPost: Identifiable, Equatable {
     var likes: Int
     let comments: Int
     var liked: Bool
+    var reposts: Int
+    var reposted: Bool
+    let reposterName: String?
+    let avatarURL: URL?
     let song: MusicItem?
     let attachTitle: String?
     let attachSubtitle: String?
@@ -29,6 +33,10 @@ struct FeedPost: Identifiable, Equatable {
         likes = (row["likes"] as? NSNumber)?.intValue ?? 0
         comments = (row["comments"] as? NSNumber)?.intValue ?? 0
         liked = row["liked"] as? Bool ?? false
+        reposts = (row["reposts"] as? NSNumber)?.intValue ?? 0
+        reposted = row["reposted"] as? Bool ?? false
+        reposterName = row["reposter_id"] is String ? (row["reposter_name"] as? String ?? "ZYX") : nil
+        avatarURL = (row["avatar_url"] as? String).flatMap(URL.init(string:))
         let attach = row["attach"] as? [String: Any]
         attachTitle = attach?["title"] as? String
         attachSubtitle = attach?["subtitle"] as? String
@@ -56,9 +64,13 @@ enum Community {
     }
 }
 
-/// Feed: everyone's posts, newest first. Signed in, you can like, comment and post the song you are playing.
+/// Feed: everyone's posts, newest first, in the main app's Loop layout (src/components/feed/LoopPost.tsx).
+/// Signed in, you can like, comment, repost and post the song you are playing.
+/// `userID`: one person's posts; `reposts`: the posts they reposted.
 struct FeedView: View {
     var userID: String? = nil
+    var reposts = false
+    var showsComposer = true
     @Environment(AccountStore.self) private var account
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
@@ -70,95 +82,81 @@ struct FeedView: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            if userID == nil, account.isSignedIn { composer }
+        LazyVStack(alignment: .leading, spacing: 18) {
+            if showsComposer, account.isSignedIn { composer }
+            if userID == nil, posts?.isEmpty == false {
+                DotSectionTitle(text: "New from people you follow")
+            }
             if let posts {
                 if posts.isEmpty { Text("No posts yet.").font(.dot(16)).foregroundStyle(dot.text2) }
-                ForEach(posts) { post in postCard(post) }
+                ForEach(posts) { post in
+                    LoopPost(post: post,
+                             onLike: { Task { await toggleLike(post) } },
+                             onRepost: { Task { await toggleRepost(post) } },
+                             onComments: { openComments = post })
+                }
             } else if let error {
                 Text(error).font(.dot(15)).foregroundStyle(dot.red)
             } else {
                 ProgressView().frame(maxWidth: .infinity).padding(.top, 20)
             }
         }
-        .task(id: account.session?.userID) { await load() }
+        .task(id: (account.session?.userID ?? "") + (userID ?? "") + (reposts ? "r" : "")) { await load() }
         .sheet(item: $openComments) { post in CommentsSheet(post: post).zyx(model).presentationDetents([.medium, .large]) }
     }
 
     private var composer: some View {
         VStack(alignment: .leading, spacing: 10) {
-            TextField("What are you listening to?", text: $draft, axis: .vertical)
+            HStack(spacing: 10) {
+                Circle().fill(dot.text2.opacity(0.5)).frame(width: 40, height: 40)
+                    .overlay(Text(String((account.session?.username ?? "Z").prefix(1)).uppercased()).font(.dot(18, bold: true)).foregroundStyle(.white))
+                Text("What's new?").font(.dot(20, bold: true)).foregroundStyle(dot.text)
+            }
+            TextField("Share what you're listening to", text: $draft, axis: .vertical)
                 .font(.dot(17))
                 .lineLimit(1...4)
                 .padding(12)
-                .background(DotRecessed(radius: 14))
-            HStack {
+                .background(DotRecessed(radius: 18))
+            HStack(spacing: 8) {
                 if let current = engine.current {
-                    Text("Attaches: \(store.song(current).title ?? "this song")").font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                    HStack(spacing: 6) {
+                        Image(systemName: "music.note").font(.system(size: 13, weight: .semibold))
+                        Text(store.song(current).title ?? "This song").font(.dot(15)).lineLimit(1)
+                    }
+                    .foregroundStyle(dot.text)
+                    .padding(.horizontal, 12)
+                    .frame(height: 36)
+                    .background(DotRecessed(radius: 18))
                 }
                 Spacer()
-                DotPillButton(title: "Post", symbol: "paperplane") { Task { await post() } }
-                    .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && engine.current == nil)
+                Button { Task { await post() } } label: {
+                    Text("Post").font(.dot(18, bold: true)).foregroundStyle(dot.text)
+                        .padding(.horizontal, 18).frame(height: 40).background(DotRaised(radius: 20))
+                }
+                .buttonStyle(DotPressStyle())
+                .disabled(draft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty && engine.current == nil)
             }
         }
-        .padding(14)
-        .background(DotRaised(radius: 18))
+        .padding(12)
+        .background(DotRaised(radius: 28))
     }
 
-    private func postCard(_ post: FeedPost) -> some View {
-        VStack(alignment: .leading, spacing: 10) {
-            NavigationLink(value: ProfileRoute(id: post.userID, name: post.name)) {
-                HStack(spacing: 10) {
-                    Circle().fill(Community.color(post.avatarColor)).frame(width: 36, height: 36)
-                        .overlay(Text(String(post.name.prefix(1)).uppercased()).font(.dot(16, bold: true)).foregroundStyle(.white))
-                    VStack(alignment: .leading, spacing: 1) {
-                        Text(post.name + (post.tag.map { " #\($0)" } ?? "")).font(.dot(16, bold: true)).foregroundStyle(dot.text)
-                        Text(post.createdAt.formatted(.relative(presentation: .named))).font(.dot(13)).foregroundStyle(dot.text2)
-                    }
-                }
-            }
-            .buttonStyle(.plain)
-            if !post.body.isEmpty {
-                Text(post.body).font(.dot(17)).foregroundStyle(dot.text)
-            }
-            if let song = post.song {
-                Button { engine.play(items: [song]) } label: {
-                    HStack(spacing: 10) {
-                        RemoteImage(url: song.thumbnail ?? StreamResolver.artworkCandidates(id: song.id).last, radius: 8).frame(width: 48, height: 48)
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(song.title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                            Text(song.artist ?? "").font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
-                        }
-                        Spacer()
-                        Image(systemName: "play.fill").foregroundStyle(dot.text)
-                    }
-                    .padding(8)
-                    .background(DotRecessed(radius: 12))
-                }
-                .buttonStyle(.plain)
-            } else if let title = post.attachTitle {
-                Text("\(title) · \(post.attachSubtitle ?? "")").font(.dot(14)).foregroundStyle(dot.text2)
-            }
-            HStack(spacing: 18) {
-                Button { Task { await toggleLike(post) } } label: {
-                    Label("\(post.likes)", systemImage: post.liked ? "heart.fill" : "heart")
-                }
-                .disabled(!account.isSignedIn)
-                Button { openComments = post } label: { Label("\(post.comments)", systemImage: "bubble.left") }
-            }
-            .font(.dot(15))
-            .foregroundStyle(dot.text2)
-            .buttonStyle(.plain)
+    private func toggleRepost(_ post: FeedPost) async {
+        guard let me = account.session?.userID, let i = posts?.firstIndex(where: { $0.id == post.id }) else { return }
+        posts?[i].reposted.toggle()
+        posts?[i].reposts += post.reposted ? -1 : 1
+        if post.reposted {
+            _ = try? await account.api("rest/v1/reposts?post_id=eq.\(post.id)&user_id=eq.\(me)", method: "DELETE")
+        } else {
+            _ = try? await account.api("rest/v1/reposts", body: ["post_id": post.id])
         }
-        .padding(14)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(DotRaised(radius: 18))
     }
 
     private func load() async {
         do {
             var params: [String: Any] = ["p_limit": 30]
             if let userID { params["p_user"] = userID }
+            if reposts { params["p_mode"] = "reposts" }
             let data = try await account.api("rest/v1/rpc/post_rows", body: params)
             posts = (JSONWalk.parse(data) as? [[String: Any]] ?? []).compactMap(FeedPost.init)
         } catch {
@@ -167,7 +165,7 @@ struct FeedView: View {
     }
 
     private func toggleLike(_ post: FeedPost) async {
-        guard let me = account.session?.userID, let i = posts?.firstIndex(of: post) else { return }
+        guard let me = account.session?.userID, let i = posts?.firstIndex(where: { $0.id == post.id }) else { return }
         posts?[i].liked.toggle()
         posts?[i].likes += post.liked ? -1 : 1
         if post.liked {
@@ -269,7 +267,7 @@ struct ProfileView: View {
                         DotPillButton(title: following ? "Following" : "Follow", symbol: following ? "checkmark" : "plus") { Task { await toggleFollow() } }
                     }
                 }
-                FeedView(userID: route.id)
+                FeedView(userID: route.id, showsComposer: false)
             }
             .padding(.horizontal, 20)
             .padding(.bottom, dockClearance)

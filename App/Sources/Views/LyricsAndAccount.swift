@@ -49,6 +49,12 @@ struct LyricsSheet: View {
             lyrics = nil
             loaded = false
             let song = store.song(id)
+            // Wait for the real length of what is playing (up to 4 s): LRCLIB picks its version by length.
+            var waited = 0
+            while engine.duration <= 0, waited < 40, !Task.isCancelled {
+                try? await Task.sleep(for: .milliseconds(100))
+                waited += 1
+            }
             lyrics = await LyricsService.find(id: id, title: song.title, artist: song.artist, duration: engine.duration)
             loaded = true
         }

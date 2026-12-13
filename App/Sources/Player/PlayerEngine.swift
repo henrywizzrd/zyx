@@ -147,8 +147,37 @@ final class PlayerEngine {
         player.pause()
     }
 
+    /// Next song. At the end of the queue the song's radio is added first (like the main app's suggestions),
+    /// so Next always works, from the lock screen too.
     func next() {
-        if let id = queue.next() { load(id) }
+        if queue.hasNext {
+            if let id = queue.next() { load(id) }
+            return
+        }
+        Task { [weak self] in
+            guard let self else { return }
+            await self.extendWithRadio()
+            if self.queue.hasNext, let id = self.queue.next() { self.load(id) }
+        }
+    }
+
+    /// A mix for an artist or a song: the song, then its radio.
+    func startMix(seed id: String) {
+        play([id])
+        Task { [weak self] in await self?.extendWithRadio() }
+    }
+
+    private var extending = false
+    private func extendWithRadio() async {
+        guard !extending, let seed = queue.current else { return }
+        extending = true
+        defer { extending = false }
+        guard let items = try? await MusicAPI.radio(videoID: seed) else { return }
+        let fresh = items.filter { !queue.ids.contains($0.id) }.prefix(20)
+        remember(Array(fresh))
+        for item in fresh { queue.append(item.id) }
+        prefetchNext()
+        updateNowPlaying()
     }
 
     func previous() {
@@ -315,12 +344,7 @@ final class PlayerEngine {
     private func songEnded() {
         guard !endHandled else { return }
         endHandled = true
-        if queue.hasNext {
-            next()
-        } else {
-            player.pause()
-            seek(to: 0)
-        }
+        next()
     }
 
     private func loadArtwork(for id: String) {
@@ -426,7 +450,8 @@ final class PlayerEngine {
 
     private func updateNowPlaying() {
         let center = MPRemoteCommandCenter.shared()
-        center.nextTrackCommand.isEnabled = queue.hasNext
+        // Always on while a song is loaded: Next adds the radio at the end of the queue, Previous restarts.
+        center.nextTrackCommand.isEnabled = queue.current != nil
         center.previousTrackCommand.isEnabled = queue.current != nil
 
         guard let id = queue.current else {
@@ -435,7 +460,7 @@ final class PlayerEngine {
         }
         var nowPlaying: [String: Any] = [
             MPMediaItemPropertyTitle: library.song(id).title ?? id,
-            MPMediaItemPropertyArtist: "ZYX iOS",
+            MPMediaItemPropertyArtist: library.song(id).artist ?? "ZYX",
             MPNowPlayingInfoPropertyElapsedPlaybackTime: position,
             MPNowPlayingInfoPropertyPlaybackRate: isPlaying ? 1.0 : 0.0,
         ]

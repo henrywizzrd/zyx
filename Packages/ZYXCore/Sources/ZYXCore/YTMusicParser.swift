@@ -37,6 +37,7 @@ public struct SearchResults: Equatable, Sendable {
     public var songs: [MusicItem] = []
     public var albums: [MusicItem] = []
     public var artists: [MusicItem] = []
+    public var playlists: [MusicItem] = []
 
     public init() {}
 
@@ -114,7 +115,7 @@ public enum YTMusicParser {
             case .artist:
                 if !out.artists.contains(where: { $0.id == item.id }) { out.artists.append(item) }
             case .playlist:
-                break
+                if !out.playlists.contains(where: { $0.id == item.id }) { out.playlists.append(item) }
             }
         }
         return out

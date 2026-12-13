@@ -29,6 +29,9 @@ extension View {
             }
         }
         .navigationDestination(for: ProfileRoute.self) { ProfileView(route: $0) }
+        .navigationDestination(for: ChartRoute.self) { ChartListView(route: $0) }
+        .navigationDestination(for: SongListKind.self) { SongListView(kind: $0) }
+        .navigationDestination(for: UUID.self) { PlaylistView(id: $0) }
     }
 }
 
@@ -179,17 +182,33 @@ struct SearchView: View {
     @FocusState private var focused: Bool
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 22) {
-                DotHeader(title: "Search")
+        VStack(spacing: 0) {
+            // ZYX, the search field pressed into the page, the avatar: one row (Tyson 13/12).
+            HStack(spacing: 10) {
+                ZyxWordmark()
                 field
-                content
+                AvatarButton()
             }
-            .padding(.horizontal, 20)
-            .padding(.bottom, dockClearance)
+            .padding(.horizontal, 18)
+            .padding(.top, 4)
+            .padding(.bottom, 10)
+
+            ScrollViewReader { proxy in
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 22) {
+                        if query.trimmingCharacters(in: .whitespaces).isEmpty {
+                            SearchDiscover(recent: $recent, query: $query, proxy: proxy)
+                        } else {
+                            content
+                        }
+                    }
+                    .padding(.horizontal, 18)
+                    .padding(.bottom, dockClearance)
+                }
+                .scrollIndicators(.hidden)
+                .scrollDismissesKeyboard(.immediately)
+            }
         }
-        .scrollIndicators(.hidden)
-        .scrollDismissesKeyboard(.immediately)
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
         .musicDestinations()
@@ -204,10 +223,10 @@ struct SearchView: View {
     }
 
     private var field: some View {
-        HStack(spacing: 10) {
+        HStack(spacing: 8) {
             Image(systemName: "magnifyingglass").foregroundStyle(dot.text2)
-            TextField("Songs, artists, albums or a link", text: $query)
-                .font(.dot(18))
+            TextField("What do you want to hear?", text: $query)
+                .font(.dot(17))
                 .foregroundStyle(dot.text)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
@@ -217,17 +236,19 @@ struct SearchView: View {
             if !query.isEmpty {
                 Button { query = "" } label: { Image(systemName: "xmark.circle.fill").foregroundStyle(dot.text2) }
                     .accessibilityLabel("Clear")
+            } else {
+                PasteButton(payloadType: String.self) { strings in
+                    if let first = strings.first { query = first }
+                }
+                .labelStyle(.iconOnly)
+                .buttonBorderShape(.circle)
+                .tint(dot.text)
+                .controlSize(.mini)
             }
-            PasteButton(payloadType: String.self) { strings in
-                if let first = strings.first { query = first }
-            }
-            .labelStyle(.iconOnly)
-            .buttonBorderShape(.circle)
-            .tint(dot.text)
         }
         .padding(.horizontal, 14)
-        .frame(height: 50)
-        .background(DotRecessed(radius: 16))
+        .frame(height: 46)
+        .background(DotRecessed(radius: 23))
     }
 
     @ViewBuilder private var content: some View {
@@ -241,31 +262,7 @@ struct SearchView: View {
                 }
             }
         } else if text.isEmpty {
-            if !recent.isEmpty {
-                VStack(alignment: .leading, spacing: 10) {
-                    HStack {
-                        DotSectionTitle(text: "Recent")
-                        Button("Clear") { recent = []; UserDefaults.standard.removeObject(forKey: "recentSearches") }
-                            .font(.dot(15)).foregroundStyle(dot.text2)
-                    }
-                    VStack(alignment: .leading, spacing: 0) {
-                        ForEach(recent, id: \.self) { term in
-                            Button { query = term } label: {
-                                HStack {
-                                    Image(systemName: "clock").foregroundStyle(dot.text2)
-                                    Text(term).font(.dot(17)).foregroundStyle(dot.text)
-                                    Spacer()
-                                }
-                                .frame(height: 44)
-                                .contentShape(Rectangle())
-                            }
-                            .buttonStyle(.plain)
-                        }
-                    }
-                    .padding(.horizontal, 14)
-                    .background(DotRecessed(radius: 16))
-                }
-            }
+            EmptyView()
         } else if loading && results == nil {
             ProgressView().frame(maxWidth: .infinity).padding(.top, 30)
         } else if let error, results == nil {
