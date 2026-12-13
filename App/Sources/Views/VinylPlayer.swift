@@ -1,33 +1,44 @@
 import AVKit
 import MediaPlayer
 import SwiftUI
+import UIKit
 import ZYXCore
 
-/// The player, the main app's "Vinyl" look (src/screens/VinylPlayer.tsx on lab):
-/// - the background is the cover, blurred and darkened, so the screen takes the song's colours
-/// - a huge record has its centre in the top-left corner of the screen, so only a quarter shows; its label is the
-///   cover and turns slowly while playing (3 turns a minute)
-/// - the time bar curves along the record's edge, nearly from one side of the screen to the other, with the times
-///   following the curve; touch or drag along it to seek
+/// The player, the main app's "Vinyl" look (src/screens/VinylPlayer.tsx on lab), ported with the same geometry:
+/// - background: coloured smoke made of four colours taken from the cover (Shaders/Smoke.metal), drawn at a fifth of
+///   the screen and scaled up, 30 frames a second; a new song fades the colours over about a second
+/// - a huge record has its centre in the top-left corner, so only a quarter shows; its label is the cover and turns
+///   slowly while playing (3 turns a minute)
+/// - the time bar curves along the record's edge, nearly from one side of the screen to the other, the times follow
+///   the curve; touch or drag along it to seek. Its colour is the cover's bright colour, like the play button
 /// - left column: lyrics, queue, shuffle, repeat; right: a vertical volume bar
-/// - bottom middle, top to bottom: artist, title, a pill (like | audio output), then ◀◀ ▶ ▶▶
-/// Swipe down or tap the grabber to close.
+/// - bottom middle: artist, title, a pill (like | audio output), then ◀◀ ▶ ▶▶
+/// LYRICS (the lyrics button, or swipe UP on an empty part): the record keeps turning but slides up to the top of the
+/// screen (its centre moves to the middle, above the screen), so only a curved rim shows around the Dynamic Island;
+/// the time bar follows it and becomes an even arc at the top middle; the lyrics slide up in between. The bottom part
+/// stays. Swipe DOWN to bring the record back. Everything follows one value, lp (0 = record, 1 = lyrics).
+/// Swipe down (record view) or tap the grabber to close.
 struct PlayerView: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
-    @State private var scrub: Double?
+    @Environment(\.scenePhase) private var phase
     @State private var showQueue = false
-    @State private var showLyrics = false
+    @State private var lyricsOpen = false
+    @State private var lyricsBuilt = false
+    @State private var lp: Double = 0
     @State private var dragDown: CGFloat = 0
     @State private var spin = Spin()
+    @State private var smokeFrom = CoverPalette.fallbackTarget
+    @State private var smokeTo = CoverPalette.fallbackTarget
+    @State private var smokeChanged = Date.distantPast
+    @State private var accent = PlayerView.defaultAccent
 
-    private static let accent = Color(hex: 0xE8C9A0)
-    private static let ink = Color(hex: 0xF3EEE8)
-    private static let ink2 = Color.white.opacity(0.68)
-    private static let label: CGFloat = 0.84   // the cover label is 84% of the record
-    private static let edge: CGFloat = 14      // the time bar ends this far from the screen's sides
+    static let defaultAccent = Color(hex: 0xE8C9A0)
+    static let ink = Color(hex: 0xF3EEE8)
+    static let ink2 = Color.white.opacity(0.68)
+    static let move = Animation.timingCurve(0.25, 0.8, 0.25, 1, duration: 0.52)
 
     var body: some View {
         let id = engine.current ?? ""
@@ -37,15 +48,24 @@ struct PlayerView: View {
           GeometryReader { geo in
             let w = geo.size.width
             let h = geo.size.height
-            let g = Geo(width: w, height: h, bottomInset: insets.bottom)
+            let g = Geo(width: w, height: h, top: insets.top, bottomInset: insets.bottom)
             let bottom = insets.bottom + 12
             ZStack(alignment: .topLeading) {
-                background(id)
-                record(id, g: g)
-                timeBar(g)
-                // left column
+                SmokeBackdrop(from: smokeFrom, to: smokeTo, changedAt: smokeChanged, running: phase == .active)
+
+                VinylStage(lp: lp, g: g, id: id, spin: spin, accent: accent)
+
+                if lyricsBuilt {
+                    VinylLyrics(id: id)
+                        .frame(width: w - 40, height: max(0, g.iconsTop - 2 - g.lyricsTop))
+                        .offset(x: 20, y: g.lyricsTop)
+                        .modifier(LyricsReveal(lp: lp))
+                        .allowsHitTesting(lyricsOpen)
+                }
+
+                // left column: lyrics · queue · shuffle · repeat
                 VStack(spacing: 8) {
-                    icon("music.note.list", "Lyrics", on: false) { showLyrics = true }
+                    icon("music.note.list", "Lyrics", on: lyricsOpen) { setLyrics(!lyricsOpen) }
                     icon("text.badge.plus", "Queue", on: false) { showQueue = true }
                     icon("shuffle", "Shuffle", on: engine.shuffled) { engine.toggleShuffle() }
                     icon(engine.repeatMode == .one ? "repeat.1" : "repeat", "Repeat", on: engine.repeatMode != .off) { engine.cycleRepeat() }
@@ -78,7 +98,7 @@ struct PlayerView: View {
                     HStack(spacing: 0) {
                         Button { _ = store.update { $0.toggleLike(id) } } label: {
                             Image(systemName: song.isLiked ? "heart.fill" : "heart").font(.system(size: 21, weight: .medium))
-                                .foregroundStyle(song.isLiked ? Self.accent : Self.ink)
+                                .foregroundStyle(song.isLiked ? accent : Self.ink)
                                 .frame(width: 52, height: 46)
                         }
                         .accessibilityLabel(song.isLiked ? "Remove from Liked" : "Like")
@@ -89,7 +109,7 @@ struct PlayerView: View {
                     .background(Capsule().fill(.ultraThinMaterial).environment(\.colorScheme, .dark))
                     .overlay(Capsule().strokeBorder(.white.opacity(0.12), lineWidth: 0.5))
                     HStack(spacing: 6) {
-                        control("backward.fill", "Previous", filled: false) { engine.previous() }
+                        control("backward.fill", "Previous") { engine.previous() }
                         Button { engine.togglePlay() } label: {
                             Group {
                                 if engine.isLoading {
@@ -100,11 +120,11 @@ struct PlayerView: View {
                             }
                             .foregroundStyle(Color(hex: 0x1B1510))
                             .frame(width: 62, height: 56)
-                            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Self.accent))
+                            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(accent))
                         }
                         .buttonStyle(DotPressStyle())
                         .accessibilityLabel(engine.isPlaying ? "Pause" : "Play")
-                        control("forward.fill", "Next", filled: false) { engine.next() }
+                        control("forward.fill", "Next") { engine.next() }
                     }
                     .padding(6)
                     .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(.ultraThinMaterial).environment(\.colorScheme, .dark))
@@ -129,69 +149,172 @@ struct PlayerView: View {
         .offset(y: dragDown)
         .gesture(
             DragGesture(minimumDistance: 20)
-                .onChanged { g in if g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) { dragDown = g.translation.height } }
+                .onChanged { g in
+                    guard !lyricsOpen, g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
+                    dragDown = g.translation.height
+                }
                 .onEnded { g in
-                    if g.translation.height > 140 || g.predictedEndTranslation.height > 400 { dismiss() }
-                    else { withAnimation(.spring(duration: 0.3)) { dragDown = 0 } }
+                    let dy = g.translation.height
+                    if abs(dy) < abs(g.translation.width) {
+                        withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
+                        return
+                    }
+                    if lyricsOpen {
+                        if dy > 60 { setLyrics(false) }
+                    } else if dy < -60 {
+                        setLyrics(true)
+                    } else if dy > 140 || g.predictedEndTranslation.height > 400 {
+                        dismiss()
+                        return
+                    }
+                    withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
                 }
         )
-        .statusBarHidden(false)
         .preferredColorScheme(.dark)
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
-        .sheet(isPresented: $showLyrics) { LyricsSheet().zyx(model).presentationDetents([.medium, .large]) }
         .onChange(of: engine.isPlaying, initial: true) { _, playing in spin.set(playing: playing) }
+        .task(id: id) { await recolour(id) }
+    }
+
+    private func setLyrics(_ open: Bool) {
+        if open { lyricsBuilt = true }
+        lyricsOpen = open
+        withAnimation(Self.move) { lp = open ? 1 : 0 }
+    }
+
+    /// New song: take its cover's colours and fade the smoke and the accent to them (from wherever the fade is now).
+    private func recolour(_ id: String) async {
+        guard !id.isEmpty else { return }
+        let art = store.song(id).thumb.flatMap(URL.init(string:))
+        guard let image = await ImageCache.shared.image(for: id, art: art) else { return }
+        let palette = await Task.detached(priority: .utility) { CoverPalette.make(image) }.value
+        guard engine.current == id else { return }
+        let now = Date()
+        let k = Float(CoverPalette.ease(min(1, max(0, now.timeIntervalSince(smokeChanged)))))
+        smokeFrom = zip(smokeFrom, smokeTo).map { $0 + ($1 - $0) * k }
+        smokeTo = palette.target
+        smokeChanged = now
+        withAnimation(.easeInOut(duration: 1)) { accent = palette.accent }
     }
 
     // MARK: Geometry (useGeo in VinylPlayer.tsx, portrait)
 
     struct Geo {
+        let W: CGFloat
         let R: CGFloat, r: CGFloat, rt: CGFloat
-        let a0: CGFloat, a1: CGFloat      // the time bar: song start, song end (angles, screen y down)
-        let ta0: CGFloat, ta1: CGFloat    // where the two times sit
+        let cx1: CGFloat, cy1: CGFloat            // the record's centre in the lyrics view (it is (0, 0) otherwise)
+        let a0: CGFloat, a1: CGFloat, b0: CGFloat, b1: CGFloat     // time bar: start, end · record view / lyrics view
+        let ta0: CGFloat, ta1: CGFloat, tb0: CGFloat, tb1: CGFloat // where the two times sit
         let iconsTop: CGFloat
+        let lyricsTop: CGFloat
 
-        init(width W: CGFloat, height H: CGFloat, bottomInset: CGFloat) {
+        static let edge: CGFloat = 14
+
+        init(width W: CGFloat, height H: CGFloat, top: CGFloat, bottomInset: CGFloat) {
+            self.W = W
             R = (min(W * 1.46, H - 270 - bottomInset * 0.5)).rounded()
             r = R + 18
             rt = r + 14
-            let m = PlayerView.edge
+            let m = Self.edge
             let short: CGFloat = 0.125
             func cut(_ s: CGFloat, _ e: CGFloat) -> (CGFloat, CGFloat) { (s + (e - s) * short, e - (e - s) * short) }
-            let A0 = acos(min(1, m / r)), A1 = acos(min(1, (W - m) / r))
-            let bar = cut(A0, A1)
-            a0 = bar.0
-            a1 = bar.1
-            let times = cut(acos(min(1, m / rt)), acos(min(1, (W - m) / rt)))
-            ta0 = times.0
-            ta1 = times.1
-            iconsTop = r * sin(A0) + 38
+            let rimY = top + 96
+            let rr = r, rrt = rt
+            func half(_ x: CGFloat) -> CGFloat { asin(min(1, (W / 2 - m) / x)) }
+            let A0 = acos(min(1, m / rr)), A1 = acos(min(1, (W - m) / rr))
+            let a = cut(A0, A1)
+            let b = cut(.pi / 2 + half(rr), .pi / 2 - half(rr))
+            let ta = cut(acos(min(1, m / rrt)), acos(min(1, (W - m) / rrt)))
+            let tb = cut(.pi / 2 + half(rrt), .pi / 2 - half(rrt))
+            a0 = a.0; a1 = a.1; b0 = b.0; b1 = b.1
+            ta0 = ta.0; ta1 = ta.1; tb0 = tb.0; tb1 = tb.1
+            cx1 = W / 2
+            cy1 = rimY - R
+            iconsTop = rr * sin(A0) + 38
+            lyricsTop = cy1 + rr + 26
         }
     }
 
     // MARK: Parts
 
-    private func background(_ id: String) -> some View {
-        ZStack {
-            Color(hex: 0x1B1510)
-            CoverImage(id: id, radius: 0)
-                .scaleEffect(1.6)
-                .blur(radius: 60)
-                .opacity(0.9)
-            LinearGradient(colors: [.black.opacity(0.15), .black.opacity(0.45)], startPoint: .top, endPoint: .bottom)
+    private func icon(_ symbol: String, _ label: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 21, weight: .medium))
+                .foregroundStyle(on ? accent : Self.ink2)
+                .frame(width: 44, height: 40)
         }
-        .clipped()
+        .accessibilityLabel(label)
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 
-    /// The record: black disc with fine grooves, the cover as its label, turning while playing.
-    private func record(_ id: String, g: Geo) -> some View {
+    private func control(_ symbol: String, _ label: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 24)).foregroundStyle(Self.ink)
+                .frame(width: 62, height: 56)
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel(label)
+    }
+}
+
+private func mix(_ a: CGFloat, _ b: CGFloat, _ k: CGFloat) -> CGFloat { a + (b - a) * k }
+
+/// The record, the time bar and its times. Animatable: its body is drawn again for every frame of the lp animation,
+/// so the record and the arc travel along their real paths (not a straight line between start and end).
+struct VinylStage: View, Animatable {
+    var lp: Double
+    let g: PlayerView.Geo
+    let id: String
+    let spin: Spin
+    let accent: Color
+    @Environment(PlayerEngine.self) private var engine
+    @State private var scrub: Double?
+
+    var animatableData: Double {
+        get { lp }
+        set { lp = newValue }
+    }
+
+    private static let label: CGFloat = 0.84
+
+    var body: some View {
+        let k = CGFloat(lp)
+        let c = CGPoint(x: mix(0, g.cx1, k), y: mix(0, g.cy1, k))
+        let s0 = mix(g.a0, g.b0, k), s1 = mix(g.a1, g.b1, k)
+        let duration = max(engine.duration, 1)
+        let progress = CGFloat(min(1, max(0, (scrub ?? engine.position) / duration)))
+        let knobAngle = mix(s0, s1, progress)
+        ZStack(alignment: .topLeading) {
+            record(center: c)
+            arc(c, g.r, s0, s1).stroke(.white.opacity(0.28), style: StrokeStyle(lineWidth: 2.5, lineCap: .round))
+            arc(c, g.r, s0, knobAngle).stroke(accent, style: StrokeStyle(lineWidth: 3, lineCap: .round))
+            Circle().fill(.white)
+                .frame(width: scrub == nil ? 13 : 18, height: scrub == nil ? 13 : 18)
+                .position(x: c.x + g.r * cos(knobAngle), y: c.y + g.r * sin(knobAngle))
+            timeLabel(Core.clock(scrub ?? engine.position), c, mix(g.ta0, g.tb0, k), leading: true)
+            timeLabel(Core.clock(engine.duration), c, mix(g.ta1, g.tb1, k), leading: false)
+        }
+        .contentShape(arc(c, g.r, s0, s1).strokedPath(StrokeStyle(lineWidth: 56, lineCap: .round)))
+        .gesture(
+            DragGesture(minimumDistance: 0)
+                .onChanged { v in scrub = seconds(at: v.location, c, s0, s1, duration) }
+                .onEnded { v in
+                    engine.seek(to: seconds(at: v.location, c, s0, s1, duration))
+                    scrub = nil
+                }
+        )
+    }
+
+    /// Black disc with fine grooves; the cover as its label, turning (only the label turns: grooves look the same).
+    private func record(center c: CGPoint) -> some View {
         let R = g.R, LR = g.R * Self.label
         return ZStack {
             Circle().fill(Color(hex: 0x0B0B0B))
             Canvas { ctx, size in
-                let c = CGPoint(x: size.width / 2, y: size.height / 2)
+                let m = CGPoint(x: size.width / 2, y: size.height / 2)
                 var rr = LR + 4
                 while rr < R - 2 {
-                    ctx.stroke(Path(ellipseIn: CGRect(x: c.x - rr, y: c.y - rr, width: rr * 2, height: rr * 2)),
+                    ctx.stroke(Path(ellipseIn: CGRect(x: m.x - rr, y: m.y - rr, width: rr * 2, height: rr * 2)),
                                with: .color(.white.opacity(0.035)), lineWidth: 1)
                     rr += 3.5
                 }
@@ -205,80 +328,330 @@ struct PlayerView: View {
             Circle().strokeBorder(.black.opacity(0.6), lineWidth: 6).frame(width: LR * 2 + 6, height: LR * 2 + 6)
         }
         .frame(width: R * 2, height: R * 2)
-        .offset(x: -R, y: -R)
         .shadow(color: .black.opacity(0.5), radius: 20)
+        .position(c)
         .allowsHitTesting(false)
     }
 
-    /// The time bar along the record's edge; the knob follows the song, touch or drag along it to seek.
-    private func timeBar(_ g: Geo) -> some View {
-        let duration = max(engine.duration, 1)
-        let k = CGFloat(min(1, max(0, (scrub ?? engine.position) / duration)))
-        let angle = g.a0 + (g.a1 - g.a0) * k
-        let knob = CGPoint(x: g.r * cos(angle), y: g.r * sin(angle))
-        return ZStack(alignment: .topLeading) {
-            arc(g.r, from: g.a0, to: g.a1).stroke(.white.opacity(0.22), style: StrokeStyle(lineWidth: 3, lineCap: .round))
-            arc(g.r, from: g.a0, to: angle).stroke(Self.accent, style: StrokeStyle(lineWidth: 3, lineCap: .round))
-            Circle().fill(.white).frame(width: scrub == nil ? 13 : 18, height: scrub == nil ? 13 : 18)
-                .position(knob)
-            timeLabel(Core.clock(scrub ?? engine.position), g.rt, g.ta0, leading: true)
-            timeLabel(Core.clock(engine.duration), g.rt, g.ta1, leading: false)
-        }
-        .contentShape(arcHitShape(g))
-        .gesture(
-            DragGesture(minimumDistance: 0)
-                .onChanged { v in scrub = seconds(at: v.location, g: g, duration: duration) }
-                .onEnded { v in
-                    engine.seek(to: seconds(at: v.location, g: g, duration: duration))
-                    scrub = nil
-                }
-        )
-    }
-
-    private func arc(_ radius: CGFloat, from: CGFloat, to: CGFloat) -> Path {
+    private func arc(_ c: CGPoint, _ radius: CGFloat, _ from: CGFloat, _ to: CGFloat) -> Path {
         var p = Path()
-        p.addArc(center: .zero, radius: radius, startAngle: .radians(from), endAngle: .radians(to), clockwise: to < from)
+        p.addArc(center: c, radius: radius, startAngle: .radians(from), endAngle: .radians(to), clockwise: to < from)
         return p
     }
 
-    /// A band along the arc that takes the touches (so the rest of the screen stays free).
-    private func arcHitShape(_ g: Geo) -> some Shape {
-        arc(g.r, from: g.a0 + 0.04, to: g.a1 - 0.04).strokedPath(StrokeStyle(lineWidth: 56, lineCap: .round))
-    }
-
-    private func seconds(at point: CGPoint, g: Geo, duration: Double) -> Double {
-        let theta = atan2(point.y, point.x)
-        let k = (theta - g.a0) / (g.a1 - g.a0)
+    private func seconds(at point: CGPoint, _ c: CGPoint, _ s0: CGFloat, _ s1: CGFloat, _ duration: Double) -> Double {
+        let theta = atan2(point.y - c.y, point.x - c.x)
+        let k = (theta - s0) / (s1 - s0)
         return Double(min(1, max(0, k))) * duration
     }
 
-    /// A time on the curve, turned along it (the foot on the curve, the top towards the record).
-    private func timeLabel(_ text: String, _ radius: CGFloat, _ angle: CGFloat, leading: Bool) -> some View {
-        Text(text)
-            .font(.system(size: 13, weight: .semibold))
-            .foregroundStyle(Self.ink2)
-            .fixedSize()
-            .rotationEffect(.radians(Double(angle) - .pi / 2), anchor: .center)
-            .position(x: radius * cos(angle) + (leading ? 14 : -14), y: radius * sin(angle) + 4)
+    /// A time on the curve (labelAt in VinylPlayer.tsx): its foot on the curve at radius rt, turned along the bar's
+    /// direction so its top points at the record's centre. The start time runs forward from its point, the end time
+    /// ends at its point.
+    private func timeLabel(_ text: String, _ c: CGPoint, _ angle: CGFloat, leading: Bool) -> some View {
+        let p = CGPoint(x: c.x + g.rt * cos(angle), y: c.y + g.rt * sin(angle))
+        let phi = angle - .pi / 2
+        let local = CGPoint(x: leading ? 60 : -60, y: -9)
+        let centre = CGPoint(x: p.x + local.x * cos(phi) - local.y * sin(phi), y: p.y + local.x * sin(phi) + local.y * cos(phi))
+        return Text(text)
+            .font(.custom("Helvetica Neue", size: 12).weight(.semibold))
+            .foregroundStyle(PlayerView.ink2)
+            .frame(width: 120, height: 18, alignment: leading ? .bottomLeading : .bottomTrailing)
+            .rotationEffect(.radians(Double(phi)))
+            .position(centre)
+            .allowsHitTesting(false)
+    }
+}
+
+/// Lyrics fade in from lp 0.3 and rise 90 pt into place (lyricsStyle in VinylPlayer.tsx).
+struct LyricsReveal: ViewModifier, Animatable {
+    var lp: Double
+    var animatableData: Double {
+        get { lp }
+        set { lp = newValue }
     }
 
-    private func icon(_ symbol: String, _ label: String, on: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Image(systemName: symbol).font(.system(size: 21, weight: .medium))
-                .foregroundStyle(on ? Self.accent : Self.ink2)
-                .frame(width: 44, height: 40)
+    func body(content: Content) -> some View {
+        content
+            .opacity(min(1, max(0, (lp - 0.3) / 0.7)))
+            .offset(y: 90 * (1 - lp))
+    }
+}
+
+/// The coloured smoke behind the player (VinylBackdrop in VinylPlayer.tsx): drawn at a fifth of the screen and scaled
+/// up five times (smoke is soft, so it looks the same and costs about 25 times less), 30 frames a second, stopped
+/// while the app is in the background. Colours fade from the old song's to the new one's over a second.
+struct SmokeBackdrop: View {
+    let from: [Float]
+    let to: [Float]
+    let changedAt: Date
+    let running: Bool
+    @State private var start = Date()
+
+    var body: some View {
+        GeometryReader { geo in
+            let cw = ceil(geo.size.width / 5), ch = ceil(geo.size.height / 5)
+            TimelineView(.animation(minimumInterval: 1.0 / 30, paused: !running)) { t in
+                let time = Float(t.date.timeIntervalSince(start))
+                let k = Float(CoverPalette.ease(min(1, max(0, t.date.timeIntervalSince(changedAt)))))
+                let c = (0..<12).map { from[$0] + (to[$0] - from[$0]) * k }
+                Rectangle()
+                    .frame(width: cw, height: ch)
+                    .colorEffect(ShaderLibrary.vinylSmoke(.float2(cw, ch), .float(time),
+                                                         .float3(c[0], c[1], c[2]), .float3(c[3], c[4], c[5]),
+                                                         .float3(c[6], c[7], c[8]), .float3(c[9], c[10], c[11])))
+                    .scaleEffect(5 * 1.02)
+                    .frame(width: geo.size.width, height: geo.size.height)
+            }
         }
-        .accessibilityLabel(label)
-        .accessibilityAddTraits(on ? .isSelected : [])
+        .background(Color(hex: 0x1A1820))
+        .overlay(Color.black.opacity(0.18))   // a little darker so white text always reads
+        .clipped()
+        .allowsHitTesting(false)
+    }
+}
+
+/// Colours from the cover (src/theme/coverGradient.ts): the cover shrunk to 16×16, pixels grouped into twelve hue
+/// bands, the four strongest become the smoke's colours (lightness kept moderate so white text reads), plus a bright
+/// accent for the time bar and play button. Nearly black-and-white covers get cool greys.
+enum CoverPalette {
+    struct Result {
+        let target: [Float]   // the shader's c0…c3: a dark version of the main colour, then three strong ones
+        let accent: Color
     }
 
-    private func control(_ symbol: String, _ label: String, filled: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Image(systemName: symbol).font(.system(size: 24)).foregroundStyle(Self.ink)
-                .frame(width: 62, height: 56)
+    static let fallback: [[Double]] = [[0.16, 0.2, 0.4], [0.45, 0.3, 0.6], [0.2, 0.42, 0.62], [0.1, 0.12, 0.24]]
+    static var fallbackTarget: [Float] { target(fallback) }
+
+    static func ease(_ t: Double) -> Double { t < 0.5 ? 4 * t * t * t : 1 - pow(-2 * t + 2, 3) / 2 }
+
+    static func target(_ c: [[Double]]) -> [Float] {
+        let g = { (i: Int) in c[i % c.count] }
+        return (g(0).map { $0 * 0.42 } + g(1) + g(0) + g(2)).map(Float.init)
+    }
+
+    static func make(_ image: UIImage) -> Result {
+        let n = 16
+        var px = [UInt8](repeating: 0, count: n * n * 4)
+        if let cg = image.cgImage,
+           let ctx = CGContext(data: &px, width: n, height: n, bitsPerComponent: 8, bytesPerRow: n * 4,
+                               space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue) {
+            ctx.interpolationQuality = .medium
+            ctx.draw(cg, in: CGRect(x: 0, y: 0, width: n, height: n))
+        } else {
+            return Result(target: fallbackTarget, accent: PlayerView.defaultAccent)
         }
-        .buttonStyle(DotPressStyle())
-        .accessibilityLabel(label)
+        let cols = palette(px)
+        let rgb = cols.map { $0.map { Double($0) / 255 } }
+        let a = accentOf(cols)
+        return Result(target: target(rgb), accent: Color(red: Double(a[0]) / 255, green: Double(a[1]) / 255, blue: Double(a[2]) / 255))
+    }
+
+    private static func toHsl(_ r0: Double, _ g0: Double, _ b0: Double) -> (h: Double, s: Double, l: Double) {
+        let r = r0 / 255, g = g0 / 255, b = b0 / 255
+        let mx = max(r, g, b), mn = min(r, g, b)
+        let l = (mx + mn) / 2
+        if mx == mn { return (0, 0, l) }
+        let d = mx - mn
+        let s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn)
+        let h = mx == r ? ((g - b) / d + (g < b ? 6 : 0)) * 60 : mx == g ? ((b - r) / d + 2) * 60 : ((r - g) / d + 4) * 60
+        return (h, s, l)
+    }
+
+    private static func fromHsl(_ h: Double, _ s: Double, _ l: Double) -> [Int] {
+        let a = s * min(l, 1 - l)
+        func f(_ n: Double) -> Int {
+            let k = (n + h / 30).truncatingRemainder(dividingBy: 12)
+            return Int(((l - a * max(-1, min(k - 3, 9 - k, 1))) * 255).rounded())
+        }
+        return [f(0), f(8), f(4)]
+    }
+
+    private static func palette(_ px: [UInt8]) -> [[Int]] {
+        var bins = Array(repeating: (w: 0.0, h: 0.0, s: 0.0, l: 0.0), count: 12)
+        var greyW = 0.0, greyL = 0.0
+        var i = 0
+        while i < px.count {
+            let c = toHsl(Double(px[i]), Double(px[i + 1]), Double(px[i + 2]))
+            i += 4
+            if c.s < 0.14 || c.l < 0.08 || c.l > 0.95 {
+                greyW += 1
+                greyL += c.l
+                continue
+            }
+            let bi = Int(c.h / 30) % 12
+            let w = 0.4 + c.s
+            bins[bi].w += w
+            bins[bi].h += c.h * w
+            bins[bi].s += c.s * w
+            bins[bi].l += c.l * w
+        }
+        let top = bins.filter { $0.w > 1.5 }.sorted { $0.w > $1.w }.prefix(4)
+        var out: [[Int]] = top.map { b in
+            let h = b.h / b.w
+            let s = min(0.75, max(0.35, (b.s / b.w) * 1.15))
+            let l = min(0.5, max(0.26, b.l / b.w))
+            return fromHsl(h, s, l)
+        }
+        let base = top.first.map { $0.h / $0.w } ?? 230
+        let gl = greyW > 0 ? greyL / greyW : 0.4
+        let greys = [fromHsl(base, 0.08, min(0.46, max(0.3, gl))), fromHsl(base, 0.1, 0.2),
+                     fromHsl((base + 30).truncatingRemainder(dividingBy: 360), 0.12, 0.36), fromHsl(base, 0.06, 0.28)]
+        for g in greys where out.count < 4 { out.append(g) }
+        return out
+    }
+
+    private static func accentOf(_ colors: [[Int]]) -> [Int] {
+        var best = toHsl(Double(colors[0][0]), Double(colors[0][1]), Double(colors[0][2]))
+        for c in colors {
+            let x = toHsl(Double(c[0]), Double(c[1]), Double(c[2]))
+            if x.s > best.s { best = x }
+        }
+        return best.s < 0.2 ? fromHsl(best.h, 0.12, 0.88) : fromHsl(best.h, min(0.85, max(0.5, best.s)), 0.74)
+    }
+}
+
+/// The lyrics in the vinyl player (src/components/LyricsView.tsx): the line being sung sits in the middle, white with
+/// a soft glow; the lines next to it are dim with a light glow, further ones dimmer. Lines show 0.2 s early (eyes
+/// read slower than ears hear). Instrumental stretches (an intro of 4 s or more, a gap of 10 s or more) show three
+/// notes. Scrolling yourself shows every line readable; 1.5 s after letting go it scrolls back to the line being
+/// sung. Tap a line to jump there. The top and bottom fade out.
+struct VinylLyrics: View {
+    let id: String
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(LibraryStore.self) private var store
+    @State private var lyrics: Lyrics?
+    @State private var loaded = false
+    @State private var browsing = false
+    @State private var back: Task<Void, Never>?
+
+    private struct Row: Identifiable {
+        let id: Int
+        let time: Double?
+        let text: String
+        let gap: Bool
+    }
+
+    private static let lead = 0.2
+
+    var body: some View {
+        let rows = makeRows()
+        let synced = lyrics?.isSynced ?? false
+        let current = synced ? rows.lastIndex { ($0.time ?? .infinity) <= engine.position + Self.lead } : nil
+        GeometryReader { geo in
+            ScrollViewReader { proxy in
+                ScrollView {
+                    LazyVStack(alignment: .leading, spacing: 14) {
+                        if loaded, rows.isEmpty {
+                            Text("No lyrics for this song").font(.dot(16)).foregroundStyle(.white.opacity(0.6))
+                        }
+                        ForEach(rows) { row in
+                            line(row, distance: current.map { abs(row.id - $0) }, synced: synced)
+                                .id(row.id)
+                                .onTapGesture {
+                                    guard let t = row.time else { return }
+                                    engine.seek(to: max(0, t))
+                                    withAnimation(.easeOut(duration: 0.35)) { proxy.scrollTo(row.id, anchor: .center) }
+                                }
+                        }
+                        if let source = lyrics?.source, !rows.isEmpty {
+                            Text("Lyrics: \(source)").font(.system(size: 12)).foregroundStyle(.white.opacity(0.45)).padding(.top, 24)
+                        }
+                    }
+                    .padding(.vertical, geo.size.height / 2)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                }
+                .scrollIndicators(.hidden)
+                .simultaneousGesture(
+                    DragGesture(minimumDistance: 6)
+                        .onChanged { _ in
+                            back?.cancel()
+                            if !browsing { withAnimation(.easeOut(duration: 0.3)) { browsing = true } }
+                        }
+                        .onEnded { _ in
+                            back?.cancel()
+                            back = Task { @MainActor in
+                                try? await Task.sleep(for: .milliseconds(1500))
+                                guard !Task.isCancelled else { return }
+                                withAnimation(.easeOut(duration: 0.3)) { browsing = false }
+                                if let current { withAnimation(.easeOut(duration: 0.45)) { proxy.scrollTo(current, anchor: .center) } }
+                            }
+                        }
+                )
+                .onChange(of: current) { _, now in
+                    guard let now, !browsing else { return }
+                    withAnimation(.easeOut(duration: 0.45)) { proxy.scrollTo(now, anchor: .center) }
+                }
+                .onAppear { if let current { proxy.scrollTo(current, anchor: .center) } }
+            }
+        }
+        .mask(
+            LinearGradient(stops: [.init(color: .clear, location: 0), .init(color: .black.opacity(0.35), location: 0.12),
+                                   .init(color: .black.opacity(0.85), location: 0.22), .init(color: .black, location: 0.3),
+                                   .init(color: .black, location: 0.6), .init(color: .black.opacity(0.85), location: 0.74),
+                                   .init(color: .black.opacity(0.35), location: 0.88), .init(color: .clear, location: 1)],
+                           startPoint: .top, endPoint: .bottom)
+        )
+        .task(id: id) { await load() }
+    }
+
+    @ViewBuilder private func line(_ row: Row, distance: Int?, synced: Bool) -> some View {
+        let active = distance == 0
+        if row.gap {
+            HStack(spacing: 10) {
+                ForEach(0..<3, id: \.self) { i in
+                    Text("♪").font(.system(size: 28, weight: .heavy)).foregroundStyle(.white)
+                        .opacity(active ? 0.9 : 0.25)
+                        .offset(y: active ? -CGFloat(i % 2) * 4 : 0)
+                }
+            }
+            .animation(.easeInOut(duration: 0.6).repeatForever(autoreverses: true), value: active)
+        } else {
+            let (opacity, glow, radius): (Double, Double, CGFloat) = {
+                if !synced { return (1, 0, 0) }
+                if active { return (1, 0.55, 12) }
+                if browsing { return (0.5, 0, 0) }
+                if let distance, distance <= 1 { return (0.32, 0.45, 4) }
+                return (0.2, 0.4, 9)
+            }()
+            Text(row.text)
+                .font(.dot(30, bold: true))
+                .lineSpacing(4)
+                .foregroundStyle(.white.opacity(opacity))
+                .shadow(color: .white.opacity(glow), radius: radius)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .contentShape(Rectangle())
+                .animation(.easeOut(duration: 0.3), value: opacity)
+        }
+    }
+
+    private func makeRows() -> [Row] {
+        guard let lyrics else { return [] }
+        let lines = lyrics.lines.filter { !$0.text.isEmpty }
+        guard lyrics.isSynced else { return lines.enumerated().map { Row(id: $0.offset, time: nil, text: $0.element.text, gap: false) } }
+        var out: [Row] = []
+        if let first = lines.first?.time, first >= 4 { out.append(Row(id: 0, time: 0, text: "", gap: true)) }
+        for (i, l) in lines.enumerated() {
+            out.append(Row(id: out.count, time: l.time, text: l.text, gap: false))
+            if i + 1 < lines.count, let t = l.time, let next = lines[i + 1].time, next - t >= 10 {
+                // a line lasts about 4 s; after that the gap shows the notes
+                out.append(Row(id: out.count, time: t + min(5, (next - t) / 2), text: "", gap: true))
+            }
+        }
+        return out
+    }
+
+    private func load() async {
+        lyrics = nil
+        loaded = false
+        let song = store.song(id)
+        var waited = 0
+        while engine.duration <= 0, waited < 40, !Task.isCancelled {
+            try? await Task.sleep(for: .milliseconds(100))
+            waited += 1
+        }
+        lyrics = await LyricsService.find(id: id, title: song.title, artist: song.artist, duration: engine.duration)
+        loaded = true
     }
 }
 
