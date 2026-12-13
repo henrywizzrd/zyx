@@ -50,6 +50,18 @@ public struct PlayQueue: Equatable, Sendable {
         select(index.map { $0 + 1 } ?? 0)
     }
 
+    /// Shuffles the songs after the current one (the current song keeps playing).
+    public mutating func shuffleUpcoming<G: RandomNumberGenerator>(using generator: inout G) {
+        let start = (index ?? -1) + 1
+        guard start < ids.count - 1 else { return }
+        ids[start...].shuffle(using: &generator)
+    }
+
+    public mutating func shuffleUpcoming() {
+        var g = SystemRandomNumberGenerator()
+        shuffleUpcoming(using: &g)
+    }
+
     public mutating func previous() -> String? {
         guard let i = index, i > 0 else { return nil }
         return select(i - 1)

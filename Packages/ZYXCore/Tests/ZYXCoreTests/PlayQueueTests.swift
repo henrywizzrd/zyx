@@ -53,3 +53,12 @@ import Testing
     var empty = PlayQueue()
     #expect(empty.insertNext("n") == 0)
 }
+
+
+@Test func shuffleKeepsCurrentAndPlayed() {
+    var q = PlayQueue(ids: ["a", "b", "c", "d", "e", "f"], index: 1)
+    q.shuffleUpcoming()
+    #expect(q.ids[0] == "a")
+    #expect(q.current == "b")
+    #expect(Set(q.ids[2...]) == ["c", "d", "e", "f"])
+}

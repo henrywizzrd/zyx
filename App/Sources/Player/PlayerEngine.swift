@@ -161,6 +161,29 @@ final class PlayerEngine {
         }
     }
 
+    enum RepeatMode { case off, all, one }
+    private(set) var repeatMode: RepeatMode = .off
+    private(set) var shuffled = false
+
+    /// Shuffle: mixes the songs after the current one (turning it off keeps the new order).
+    func toggleShuffle() {
+        shuffled.toggle()
+        if shuffled {
+            queue.shuffleUpcoming()
+            ready.removeAll()
+            prefetchNext()
+        }
+    }
+
+    /// Off → all (start the list again at the end) → one (repeat this song) → off.
+    func cycleRepeat() {
+        switch repeatMode {
+        case .off: repeatMode = .all
+        case .all: repeatMode = .one
+        case .one: repeatMode = .off
+        }
+    }
+
     /// A mix for an artist or a song: the song, then its radio.
     func startMix(seed id: String) {
         play([id])
@@ -344,6 +367,17 @@ final class PlayerEngine {
     private func songEnded() {
         guard !endHandled else { return }
         endHandled = true
+        if repeatMode == .one {
+            seek(to: 0)
+            player.play()
+            endHandled = false
+            return
+        }
+        if repeatMode == .all, !queue.hasNext, let first = queue.ids.first, queue.ids.count > 1 {
+            _ = queue.select(0)
+            load(first)
+            return
+        }
         next()
     }
 
