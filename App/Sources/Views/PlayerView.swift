@@ -19,8 +19,8 @@ struct PlayerView: View {
         let id = engine.current ?? ""
         let song = store.song(id)
         GeometryReader { geo in
-            let coverSide = min(geo.size.width - 48, geo.size.height * 0.45)
-            VStack(spacing: 22) {
+            let coverSide = min(geo.size.width - 60, geo.size.height * 0.36)
+            VStack(spacing: 16) {
                 HStack {
                     DotRoundButton(symbol: "chevron.down", label: "Close") { dismiss() }
                     Spacer()
@@ -69,12 +69,12 @@ struct PlayerView: View {
                 seekBar
 
                 HStack(spacing: 0) {
-                    DotRoundButton(symbol: "backward.fill", label: "Previous", size: 60, iconSize: 22) { engine.previous() }
+                    DotRoundButton(symbol: "backward.fill", label: "Previous", size: 56, iconSize: 20) { engine.previous() }
                     Spacer()
                     DotRoundButton(symbol: engine.isPlaying ? "pause.fill" : "play.fill",
-                                   label: engine.isPlaying ? "Pause" : "Play", size: 84, iconSize: 32) { engine.togglePlay() }
+                                   label: engine.isPlaying ? "Pause" : "Play", size: 76, iconSize: 30) { engine.togglePlay() }
                     Spacer()
-                    DotRoundButton(symbol: "forward.fill", label: "Next", size: 60, iconSize: 22) { engine.next() }
+                    DotRoundButton(symbol: "forward.fill", label: "Next", size: 56, iconSize: 20) { engine.next() }
                         .disabled(!engine.queue.hasNext)
                         .opacity(engine.queue.hasNext ? 1 : 0.4)
                 }
@@ -88,7 +88,8 @@ struct PlayerView: View {
                 }
             }
             .padding(.horizontal, 24)
-            .padding(.vertical, 12)
+            .padding(.top, 8)
+            .padding(.bottom, 16)
         }
         .background(dot.bg.ignoresSafeArea())
         .offset(y: dragDown)

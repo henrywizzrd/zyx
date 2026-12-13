@@ -64,8 +64,20 @@ final class AccountStore {
         } catch let error as AuthFailure {
             message = error.localizedDescription
         } catch {
-            message = "Couldn't reach the server. Check the connection and try again."
+            message = "Couldn't sign in: \(Self.describe(error))"
         }
+    }
+
+    /// The real reason, so a failed sign-in can be diagnosed from a screenshot.
+    private static func describe(_ error: Error) -> String {
+        if let url = error as? URLError {
+            return "network error \(url.code.rawValue) (\(url.localizedDescription)) at \(url.failingURL?.host ?? "?")"
+        }
+        if let decoding = error as? DecodingError {
+            return "unreadable answer (\(decoding))"
+        }
+        let ns = error as NSError
+        return "\(ns.domain) \(ns.code): \(ns.localizedDescription)"
     }
 
     func signOut() {
@@ -99,7 +111,7 @@ final class AccountStore {
         } catch let error as AuthFailure {
             message = error.localizedDescription
         } catch {
-            message = "Couldn't restore: \(error.localizedDescription)"
+            message = "Couldn't restore: \(Self.describe(error))"
         }
     }
 
