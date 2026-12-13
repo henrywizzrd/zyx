@@ -65,8 +65,7 @@ struct HomeView: View {
                 Spacer()
                 AvatarButton()
             }
-            .opacity(small ? 0 : 1)
-            HomeSwitch(feed: $showFeed, small: small) { small = false }
+            HomeSwitch(feed: $showFeed, small: small) { withAnimation(.spring(duration: 0.3, bounce: 0.1)) { small = false } }
         }
         .padding(.horizontal, 18)
         .padding(.top, 4)
@@ -76,20 +75,21 @@ struct HomeView: View {
                            startPoint: .top, endPoint: .bottom)
                 .ignoresSafeArea(edges: .top)
         )
-        .animation(.spring(duration: 0.26, bounce: 0), value: small)
     }
 
+    /// Scrolling down shrinks the switch to the open side; scrolling up (or back near the top) opens it again.
+    /// The Apple Music dock follows the same way.
     private func scrolled(to y: CGFloat) {
         let d = y - lastY
         lastY = y
-        if y < 30 {
-            small = false
-            ui.dockCollapsed = false
-        } else if d > 4 {
-            small = true
-            if dockStyle == "apple" { ui.dockCollapsed = true }
-        } else if d < -6 {
-            ui.dockCollapsed = false
+        var shrink = small
+        if y < 30 { shrink = false } else if d > 4 { shrink = true } else if d < -6 { shrink = false }
+        if shrink != small {
+            withAnimation(.spring(duration: 0.3, bounce: 0.1)) { small = shrink }
+        }
+        if dockStyle == "apple" {
+            let collapse = y >= 30 && (d > 4 ? true : (d < -6 ? false : ui.dockCollapsed))
+            if collapse != ui.dockCollapsed { ui.dockCollapsed = collapse }
         }
     }
 
@@ -326,45 +326,54 @@ private struct HomeScrollKey: PreferenceKey {
     static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) { value = nextValue() }
 }
 
-/// Song / Feed: a recessed track with the open side raised (icon + name), the other side an icon.
-/// `small`: only the open side, centred.
+/// Song / Feed (src/components/HomeSwitcher.tsx on lab): a recessed track holding one raised knob. The open side
+/// shows icon + name on the knob, the other only its icon. Picking the other side slides the knob across.
+/// `small`: while scrolling down only the open side shows, centred; tap it to open the switch again.
 struct HomeSwitch: View {
     @Binding var feed: Bool
     let small: Bool
     let onOpen: () -> Void
+    @Namespace private var knob
     @Environment(\.dot) private var dot
 
     var body: some View {
         HStack(spacing: 2) {
-            side(feed: false)
-            if !small { side(feed: true) }
+            if !small || !feed { side(isFeed: false) }
+            if !small || feed { side(isFeed: true) }
         }
         .padding(5)
         .background(DotRecessed(radius: 26))
-        .contentShape(Capsule())
-        .onTapGesture { if small { onOpen() } }
     }
 
-    @ViewBuilder private func side(feed isFeed: Bool) -> some View {
+    private func side(isFeed: Bool) -> some View {
         let on = feed == isFeed
-        if small && !on {
-            EmptyView()
-        } else {
-            Button {
-                if small { onOpen() } else { withAnimation(.easeOut(duration: 0.2)) { feed = isFeed } }
-            } label: {
-                HStack(spacing: 7) {
-                    Image(systemName: isFeed ? "text.bubble.fill" : "music.note").font(.system(size: 17, weight: .semibold))
-                    if on { Text(isFeed ? "Feed" : "Song").font(.dot(19, bold: true)) }
-                }
-                .foregroundStyle(on ? dot.text : dot.text2)
-                .padding(.horizontal, on ? 16 : 0)
-                .frame(width: on ? nil : 52, height: 42)
-                .background { if on { DotRaised(radius: 21) } }
+        return Button {
+            if small {
+                onOpen()
+            } else if !on {
+                withAnimation(.spring(duration: 0.34, bounce: 0.18)) { feed = isFeed }
             }
-            .buttonStyle(DotPressStyle())
-            .accessibilityLabel(isFeed ? "Feed" : "Song")
+        } label: {
+            HStack(spacing: 7) {
+                Image(systemName: isFeed ? "text.bubble.fill" : "music.note").font(.system(size: 17, weight: .semibold))
+                if on {
+                    Text(isFeed ? "Feed" : "Song").font(.dot(19, bold: true)).fixedSize()
+                        .transition(.opacity.combined(with: .scale(scale: 0.9, anchor: .leading)))
+                }
+            }
+            .foregroundStyle(on ? dot.text : dot.text2)
+            .padding(.horizontal, on ? 16 : 0)
+            .frame(width: on ? nil : 52, height: 42)
+            .background {
+                if on {
+                    DotRaised(radius: 21).matchedGeometryEffect(id: "knob", in: knob)
+                }
+            }
+            .contentShape(Capsule())
         }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel(isFeed ? "Feed" : "Song")
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
