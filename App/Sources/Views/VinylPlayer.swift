@@ -148,36 +148,14 @@ struct VinylPlayerView: View {
                 .accessibilityLabel("Close player")
             }
             .frame(width: w, height: h)
-            // hold anywhere that is not a control: open the player style picker (buttons, the time bar and the
-            // volume bar have their own gestures, which win over this one)
-            .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() })
+            // Anywhere that is not a control (buttons, the time bar and the volume bar have their own gestures, which
+            // win): hold to pick a player style, or swipe (down: back to the mini player / out of the lyrics, up: lyrics).
+            // One gesture on one view: a separate drag on a parent view was blocked by the hold waiting on the child.
+            .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() }.exclusively(before: pull))
           }
           .ignoresSafeArea()
         }
         .offset(y: dragDown)
-        .gesture(
-            DragGesture(minimumDistance: 20)
-                .onChanged { g in
-                    guard !lyricsOpen, g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
-                    dragDown = g.translation.height
-                }
-                .onEnded { g in
-                    let dy = g.translation.height
-                    if abs(dy) < abs(g.translation.width) {
-                        withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
-                        return
-                    }
-                    if lyricsOpen {
-                        if dy > 60 { setLyrics(false) }
-                    } else if dy < -60 {
-                        setLyrics(true)
-                    } else if dy > 140 || g.predictedEndTranslation.height > 400 {
-                        dismiss()
-                        return
-                    }
-                    withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
-                }
-        )
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .onChange(of: engine.isPlaying, initial: true) { _, playing in spin.set(playing: playing) }
         .task(id: id) { await recolour(id) }
@@ -187,6 +165,33 @@ struct VinylPlayerView: View {
             try? await Task.sleep(for: .milliseconds(60))
             withAnimation(.interpolatingSpring(mass: 1, stiffness: 110, damping: 18)) { discIn = 1 }
         }
+    }
+
+    /// Swipe down: out of the lyrics, or back to the mini player (follows the finger). Swipe up: the lyrics.
+    /// A flick is enough (velocity), like the Lab (translationY < -40 or velocityY < -500).
+    private var pull: some Gesture {
+        DragGesture(minimumDistance: 20, coordinateSpace: .global)
+            .onChanged { g in
+                guard !lyricsOpen, g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
+                dragDown = g.translation.height
+            }
+            .onEnded { g in
+                let dy = g.translation.height
+                let fling = g.predictedEndTranslation.height
+                if abs(dy) < abs(g.translation.width) {
+                    withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
+                    return
+                }
+                if lyricsOpen {
+                    if dy > 40 || fling > 300 { setLyrics(false) }
+                } else if dy < -40 || fling < -300 {
+                    setLyrics(true)
+                } else if dy > 140 || fling > 400 {
+                    dismiss()
+                    return
+                }
+                withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
+            }
     }
 
     private func setLyrics(_ open: Bool) {

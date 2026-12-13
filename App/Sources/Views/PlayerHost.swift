@@ -72,7 +72,8 @@ struct PlayerView: View {
             let k = 1 - Self.shrink * zoom
             let step = W * k + 22 * zoom
             let lift = -H * 0.035 * zoom
-            let pos = page - drag / max(step, 1)
+            // closed: the chosen style sits in the middle (page is only used while the picker is open)
+            let pos = browsing ? page - drag / max(step, 1) : CGFloat(selected)
             ZStack {
                 Color.black.opacity(min(1, zoom * 3))
 
@@ -281,27 +282,29 @@ struct OneHandPlayer: View {
                     .offset(x: m + 6, y: coverBottom + 16)
                 }
                 .frame(width: W, height: H)
-                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() })
+                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() }.exclusively(before: pull))
             }
             .ignoresSafeArea()
         }
         .offset(y: dragDown)
-        .gesture(
-            DragGesture(minimumDistance: 20)
-                .onChanged { g in
-                    guard g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
-                    dragDown = g.translation.height
-                }
-                .onEnded { g in
-                    if g.translation.height > 140 || g.predictedEndTranslation.height > 400 {
-                        dismiss()
-                        return
-                    }
-                    withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
-                }
-        )
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .sheet(isPresented: $showLyrics) { LyricsSheet().zyx(model).presentationDetents([.large]) }
+    }
+
+    /// Swipe down anywhere that is not a control: back to the mini player.
+    private var pull: some Gesture {
+        DragGesture(minimumDistance: 20, coordinateSpace: .global)
+            .onChanged { g in
+                guard g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
+                dragDown = g.translation.height
+            }
+            .onEnded { g in
+                if g.translation.height > 140 || g.predictedEndTranslation.height > 400 {
+                    dismiss()
+                    return
+                }
+                withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
+            }
     }
 
     private var timeBar: some View {
