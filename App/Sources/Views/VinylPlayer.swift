@@ -28,6 +28,9 @@ struct PlayerView: View {
     @State private var lyricsOpen = false
     @State private var lyricsBuilt = false
     @State private var lp: Double = 0
+    /// Roll-in on open (discOpen in VinylPlayer.tsx): 0 = record off the left edge, 1 = in its corner.
+    @State private var discIn: Double = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var dragDown: CGFloat = 0
     @State private var spin = Spin()
     @State private var smokeFrom = CoverPalette.fallbackTarget
@@ -53,7 +56,7 @@ struct PlayerView: View {
             ZStack(alignment: .topLeading) {
                 SmokeBackdrop(from: smokeFrom, to: smokeTo, changedAt: smokeChanged, running: phase == .active)
 
-                VinylStage(lp: lp, g: g, id: id, spin: spin, accent: accent)
+                VinylStage(lp: lp, roll: discIn, g: g, id: id, spin: spin, accent: accent)
 
                 if lyricsBuilt {
                     VinylLyrics(id: id)
@@ -174,6 +177,12 @@ struct PlayerView: View {
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .onChange(of: engine.isPlaying, initial: true) { _, playing in spin.set(playing: playing) }
         .task(id: id) { await recolour(id) }
+        .task {
+            // starts as the player starts opening, on its own spring (~0.7 s), 60 ms in
+            guard !reduceMotion else { discIn = 1; return }
+            try? await Task.sleep(for: .milliseconds(60))
+            withAnimation(.interpolatingSpring(mass: 1, stiffness: 110, damping: 18)) { discIn = 1 }
+        }
     }
 
     private func setLyrics(_ open: Bool) {
@@ -263,6 +272,9 @@ private func mix(_ a: CGFloat, _ b: CGFloat, _ k: CGFloat) -> CGFloat { a + (b -
 /// so the record and the arc travel along their real paths (not a straight line between start and end).
 struct VinylStage: View, Animatable {
     var lp: Double
+    /// Roll-in: 1 = in place. The whole stage starts 60% of the width off the left edge and the label turns
+    /// back an extra 240° while it rolls, so it reads as a rolling record rather than a slide.
+    var roll: Double
     let g: PlayerView.Geo
     let id: String
     let spin: Spin
@@ -270,9 +282,9 @@ struct VinylStage: View, Animatable {
     @Environment(PlayerEngine.self) private var engine
     @State private var scrub: Double?
 
-    var animatableData: Double {
-        get { lp }
-        set { lp = newValue }
+    var animatableData: AnimatablePair<Double, Double> {
+        get { AnimatablePair(lp, roll) }
+        set { lp = newValue.first; roll = newValue.second }
     }
 
     private static let label: CGFloat = 0.84
@@ -294,6 +306,7 @@ struct VinylStage: View, Animatable {
             timeLabel(Core.clock(scrub ?? engine.position), c, mix(g.ta0, g.tb0, k), leading: true)
             timeLabel(Core.clock(engine.duration), c, mix(g.ta1, g.tb1, k), leading: false)
         }
+        .offset(x: -CGFloat(1 - roll) * g.W * 0.6)
         .contentShape(arc(c, g.r, s0, s1).strokedPath(StrokeStyle(lineWidth: 56, lineCap: .round)))
         .gesture(
             DragGesture(minimumDistance: 0)
@@ -323,7 +336,7 @@ struct VinylStage: View, Animatable {
                 CoverImage(id: id, radius: LR)
                     .frame(width: LR * 2, height: LR * 2)
                     .clipShape(Circle())
-                    .rotationEffect(.degrees(spin.angle(at: t.date)))
+                    .rotationEffect(.degrees(spin.angle(at: t.date) - 240 * (1 - roll)))
             }
             Circle().strokeBorder(.black.opacity(0.6), lineWidth: 6).frame(width: LR * 2 + 6, height: LR * 2 + 6)
         }
