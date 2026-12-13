@@ -1,0 +1,78 @@
+# ZYX iOS (native): builds an unsigned IPA for sideloading (ESign / SideStore re-sign it).
+# Runs only for a push to ios-native whose commit message contains [build], or by hand from the Actions tab.
+# The IPA is kept as a workflow artifact, not a public GitHub Release, so users of the main app do not see it.
+name: ZYX iOS native
+
+on:
+  push:
+    branches: [ios-native]
+  workflow_dispatch:
+
+concurrency:
+  group: ios-native-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[build]')
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Core tests
+        run: swift test --package-path Packages/ZYXCore
+
+      - name: Generate the Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Build number
+        run: echo "BUILD_NO=${{ github.run_number }}" >> "$GITHUB_ENV"
+
+      - name: Archive (no code signing)
+        run: |
+          set +e
+          xcodebuild \
+            -project ZYX.xcodeproj \
+            -scheme ZYX \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -archivePath build/ZYX.xcarchive \
+            archive \
+            CURRENT_PROJECT_VERSION="$BUILD_NO" \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            > xcodebuild.log 2>&1
+          status=$?
+          if [ $status -ne 0 ]; then
+            echo "::group::error lines"; grep -n "error:" xcodebuild.log | head -50; echo "::endgroup::"
+            echo "::group::last 80 lines"; tail -n 80 xcodebuild.log; echo "::endgroup::"
+            exit $status
+          fi
+
+      - name: Keep the build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ios-native-build-log
+          path: xcodebuild.log
+
+      - name: Package IPA
+        run: |
+          APP=build/ZYX.xcarchive/Products/Applications/ZYX.app
+          test -d "$APP"
+          mkdir -p out/Payload
+          cp -R "$APP" out/Payload/
+          cd out && zip -qry "ZYX-iOS-native-$BUILD_NO-unsigned.ipa" Payload && ls -la ./*.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZYX-iOS-native-${{ github.run_number }}
+          path: out/*.ipa
+          retention-days: 30

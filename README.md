@@ -1,0 +1,41 @@
+# ZYX iOS (native)
+
+A separate, native iOS version of ZYX, written in Swift and SwiftUI. It lives on its own branch and does not share code with the React Native app on `main` / `lab`.
+
+- Look: Dot style only (black and white, one red dot), no Liquid Glass
+- Minimum iOS: 17.0
+- Bundle ID: `com.henrywizzrd.zyx.ios`, display name "ZYX iOS", so it installs next to the main app instead of over it
+
+## Layout
+
+| Path | What it is |
+| --- | --- |
+| `project.yml` | XcodeGen spec. The Xcode project is generated from it and never committed |
+| `App/Sources` | SwiftUI app and screens |
+| `App/Resources` | Asset catalog (app icon) and fonts |
+| `Packages/ZYXCore` | Non-UI code (music sources, queue rules, formatting), tested with `swift test` |
+| `.github/workflows/ios-native.yml` | Builds the unsigned IPA on a macOS runner |
+
+## Building
+
+There is no local Mac. Builds run on GitHub Actions:
+
+- push to `ios-native` with `[build]` in the commit message, or
+- run "ZYX iOS native" by hand from the Actions tab.
+
+The unsigned IPA is attached to the workflow run as an artifact (kept 30 days). Sign and install it with ESign or SideStore.
+
+## Roadmap
+
+1. M0: skeleton, app icon, CI that builds an IPA
+2. M1: playback, background audio, lock screen and Control Center
+3. M2: Dot components, Home and Player; measure frame rate
+4. M3: library and downloads
+5. M4: Supabase sign-in and library restore
+6. M5: search, artist, album, lyrics
+
+Later: Live, Feed, Alex, widgets. An Android version in Kotlin follows the iOS one.
+
+## Fonts
+
+`ZyxDot-Bold.ttf` is the same font the main app uses, under the SIL Open Font License (`App/Resources/Fonts/OFL-Handjet.txt`).
