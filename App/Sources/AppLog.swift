@@ -59,7 +59,7 @@ enum Log {
             lines.append(entry)
             if lines.count > limit { lines.removeFirst(lines.count - limit) }
             if let data = (entry.full + "\n").data(using: .utf8) { try? handle?.write(contentsOf: data) }
-            DispatchQueue.main.async { LogFeed.shared.bump() }
+            Task { @MainActor in LogFeed.shared.bump() }
         }
     }
 
@@ -78,7 +78,7 @@ enum Log {
         queue.async {
             lines = []
             try? handle?.truncate(atOffset: 0)
-            DispatchQueue.main.async { LogFeed.shared.bump() }
+            Task { @MainActor in LogFeed.shared.bump() }
         }
     }
 
@@ -156,7 +156,8 @@ final class LogFeed {
     func bump() {
         guard !pending else { return }
         pending = true
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) { [weak self] in
+        Task { @MainActor [weak self] in
+            try? await Task.sleep(for: .milliseconds(300))
             self?.pending = false
             self?.version += 1
         }

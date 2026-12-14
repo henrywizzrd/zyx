@@ -2,451 +2,1033 @@ import SwiftUI
 import UIKit
 import ZYXCore
 
-/// My Collection (src/screens/MyCollectionScreen.tsx on lab): a globe that fills the screen, covered in 112 cards of
-/// four sizes (CollectionLayout). The flat surface wraps both ways and a Metal shader bends it like the near side of
-/// a ball, so dragging never reaches an edge. "+" adds to the next empty place, a tap on an empty card adds into
-/// that place, a tap on a card shows it with Play / Move / Remove. Edit: tap a card, then where it goes (two cards
-/// swap). Private, kept on this phone.
+/// My Collection (lab: src/screens/MyCollectionScreen.tsx + components/collection/Globe.tsx), rebuilt for the native app
+/// in the Dot look: a globe that fills the screen, covered in 112 cards for favourite songs and playlists.
+///  - drag to turn it (it keeps turning and slows down; left alone it drifts), pinch to zoom
+///  - "+" opens the Library sheet, which stays open: tap a playlist to pick from its songs, hold a playlist to put the
+///    whole playlist on the globe as one card. A free card right where you are looking rises, fades to a veil, turns
+///    into the picked song and sinks back; tapping a tick takes the song out again
+///  - tap an empty card to add into that exact place; tap a filled card to see it large with Play / Move / Remove
+///  - hold a playlist card to see its songs
+///  - Edit: tap a card, then tap where it goes (two cards swap)
+/// Private, kept on this phone (Library.collection). Always dark, whatever the theme: it is a room of its own.
 struct CollectionView: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
-    @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
-    @State private var texture: UIImage?
-    @State private var cam = CGPoint(x: CollectionLayout.width / 2, y: CollectionLayout.height / 2)
-    @State private var dragStart: CGPoint?
-    @State private var glide: Task<Void, Never>?
-    @State private var picking: Int?          // place being filled (-1: next free one)
-    @State private var detail: Int?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var motion = GlobeMotion()
+    @State private var texture = GlobeTexture()
     @State private var editing = false
-    @State private var picked: Int?
+    @State private var picked: Int?           // Edit: the card being moved
+    @State private var target: Int?           // the empty place a tap chose to fill
+    @State private var libraryOpen = false
+    @State private var detail: Int?
+    @State private var listShown: String?     // a list card's key, its songs shown
+    @State private var full = false
     @State private var openPlaylist: UUID?
+    @State private var openLiked = false
+    @State private var built = false
 
-    private static let room = Color(hex: 0x07060B)
-    private static let ink = Color(hex: 0xF2F2EE)
-    private static let pad: CGFloat = 160
+    static let likedKey = "list:liked"
+    private let dot = DotPalette.of(.dark)
 
     var body: some View {
         GeometryReader { geo in
-            let size = geo.size
-            let radius = max(size.width, size.height) * 0.64
+            let insets = geo.safeAreaInsets
+            let size = CGSize(width: geo.size.width + insets.leading + insets.trailing, height: geo.size.height + insets.top + insets.bottom)
             ZStack(alignment: .top) {
-                Self.room.ignoresSafeArea()
-                globe(size: size, radius: radius)
-                    .ignoresSafeArea()
-                LinearGradient(stops: [.init(color: Self.room, location: 0.35), .init(color: Self.room.opacity(0), location: 1)],
-                               startPoint: .top, endPoint: .bottom)
-                    .frame(height: geo.safeAreaInsets.top + 150)
-                    .ignoresSafeArea(edges: .top)
+                dot.bg
+                GlobeSurface(motion: motion, texture: texture, size: size, picked: editing ? picked : target,
+                             ringRed: editing, still: reduceMotion, onTap: { tapped($0) }, onHold: { held($0) })
+                // a fade at the top so the header and the hint stay readable over the cards
+                LinearGradient(colors: [dot.bg.opacity(0.92), dot.bg.opacity(0)], startPoint: .top, endPoint: .bottom)
+                    .frame(height: insets.top + 150)
                     .allowsHitTesting(false)
-                header
-                if editing {
-                    Text(picked == nil ? "Tap a card to move it" : "Now tap where it goes")
-                        .font(.dot(15)).foregroundStyle(Self.ink.opacity(0.8)).padding(.top, 70)
+                VStack(spacing: 10) {
+                    header
+                    if editing {
+                        Text(picked == nil ? "Tap a card, then tap where it goes" : "Now tap where it goes")
+                            .font(.dot(15)).foregroundStyle(dot.text)
+                            .padding(.horizontal, 14).frame(height: 34)
+                            .background(Capsule().fill(dot.dn.opacity(0.85)))
+                            .transition(.opacity)
+                            .allowsHitTesting(false)
+                    }
+                }
+                .padding(.top, insets.top + 8)
+
+                if libraryOpen {
+                    CollectionLibrarySheet(forPlace: target != nil, height: size.height * 0.74, bottomInset: insets.bottom,
+                                           onClose: { closeLibrary() }, onAdd: { add($0) })
+                        .frame(maxHeight: .infinity, alignment: .bottom)
+                        .transition(.move(edge: .bottom))
+                        .zIndex(2)
+                }
+                if let place = detail, let key = store.library.collection[place] {
+                    CollectionCardPopup(card: card(for: key), isList: key.hasPrefix("list:"),
+                                        onPlay: { play(key) },
+                                        onMove: { detail = nil; editing = true; picked = place },
+                                        onRemove: {
+                                            store.update { $0.removeFromCollection(at: place) }
+                                            UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+                                            detail = nil
+                                        },
+                                        onClose: { detail = nil })
+                        .transition(.opacity)
+                        .zIndex(3)
+                }
+                if let key = listShown {
+                    CollectionListPopup(card: card(for: key), songs: songs(of: key), maxHeight: size.height * 0.68,
+                                        onPlay: { ids, index in
+                                            listShown = nil
+                                            engine.play(ids, start: index)
+                                        },
+                                        onClose: { listShown = nil })
+                        .transition(.opacity)
+                        .zIndex(3)
                 }
             }
+            .frame(width: size.width, height: size.height)
+            .ignoresSafeArea()
         }
+        .environment(\.dot, dot)
+        .environment(\.colorScheme, .dark)
+        .preferredColorScheme(.dark)
         .toolbar(.hidden, for: .navigationBar)
-        .task(id: textureKey) { texture = await Self.drawTexture(slots: store.library.collection, store: store) }
-        .sheet(item: Binding(get: { picking.map(Pick.init) }, set: { picking = $0?.slot })) { pick in
-            CollectionPicker(slot: pick.slot == -1 ? nil : pick.slot).zyx(model).presentationDetents([.medium, .large])
+        .animation(.easeOut(duration: 0.18), value: detail)
+        .animation(.easeOut(duration: 0.18), value: listShown)
+        .animation(.easeOut(duration: 0.2), value: editing)
+        .animation(.spring(duration: 0.36, bounce: 0), value: libraryOpen)
+        .task(id: cards) {
+            // the first build waits for the page to finish sliding in
+            if !built {
+                built = true
+                try? await Task.sleep(for: .milliseconds(380))
+            }
+            texture.sync(cards)
         }
-        .sheet(item: Binding(get: { detail.map(Pick.init) }, set: { detail = $0?.slot })) { pick in
-            CardDetail(slot: pick.slot, onPlay: { play(pick.slot) }, onMove: { detail = nil; editing = true; picked = pick.slot })
-                .zyx(model).presentationDetents([.height(430)])
+        .onAppear {
+            Log.add(.ui, "collection opened: \(store.library.collection.compactMap { $0 }.count)/\(Library.collectionCapacity) cards")
+            texture.onCover = { [motion] place in motion.coverArrived(place) }
+            texture.onPicture = { [motion] in motion.pictureTaken() }
+        }
+        .onDisappear { texture.stop() }
+        .alert("My Collection is full", isPresented: $full) {
+            Button("OK", role: .cancel) {}
+            Button("Edit") { closeLibrary(); editing = true }
+        } message: {
+            Text("It holds \(Library.collectionCapacity) cards. Remove one to add another.")
         }
         .navigationDestination(item: $openPlaylist) { PlaylistView(id: $0) }
+        .navigationDestination(isPresented: $openLiked) { SongListView(kind: .liked) }
     }
 
-    private struct Pick: Identifiable { let slot: Int; var id: Int { slot } }
+    // MARK: What each place shows
 
-    // MARK: Globe
-
-    private func globe(size: CGSize, radius: CGFloat) -> some View {
-        let big = CGSize(width: size.width + Self.pad * 2, height: size.height + Self.pad * 2)
-        return Canvas { ctx, canvasSize in
-            guard let texture else { return }
-            let image = ctx.resolve(Image(uiImage: texture))
-            let w = CollectionLayout.width, h = CollectionLayout.height
-            let origin = CGPoint(x: canvasSize.width / 2 - cam.x, y: canvasSize.height / 2 - cam.y)
-            for ix in -1...1 {
-                for iy in -1...1 {
-                    let rect = CGRect(x: origin.x + CGFloat(ix) * w, y: origin.y + CGFloat(iy) * h, width: w, height: h)
-                    if rect.intersects(CGRect(origin: .zero, size: canvasSize)) { ctx.draw(image, in: rect) }
-                }
-            }
-            if let picked, editing, let spot = screenPoint(of: picked, center: CGPoint(x: canvasSize.width / 2, y: canvasSize.height / 2), radius: radius) {
-                ctx.fill(Path(ellipseIn: CGRect(x: spot.x - 7, y: spot.y - 7, width: 14, height: 14)), with: .color(.red))
-            }
-        }
-        .frame(width: big.width, height: big.height)
-        .distortionEffect(ShaderLibrary.globeBulge(.float2(big), .float(radius)), maxSampleOffset: CGSize(width: Self.pad, height: Self.pad))
-        .frame(width: size.width, height: size.height)
-        .clipped()
-        .contentShape(Rectangle())
-        .gesture(
-            DragGesture(minimumDistance: 4)
-                .onChanged { g in
-                    glide?.cancel()
-                    let start = dragStart ?? cam
-                    if dragStart == nil { dragStart = cam }
-                    cam = CGPoint(x: start.x - g.translation.width, y: start.y - g.translation.height)
-                }
-                .onEnded { g in
-                    dragStart = nil
-                    let v = CGPoint(x: g.predictedEndTranslation.width - g.translation.width, y: g.predictedEndTranslation.height - g.translation.height)
-                    startGlide(CGPoint(x: -v.x, y: -v.y))
-                }
-        )
-        .simultaneousGesture(SpatialTapGesture().onEnded { tap in
-            if let place = place(at: tap.location, size: size, radius: radius) { tapped(place) }
-        })
+    private var cards: [GlobeTexture.Card?] {
+        store.library.collection.map { key in key.map { card(for: $0) } }
     }
 
-    /// Let go with speed: the globe keeps turning and slows down.
-    private func startGlide(_ distance: CGPoint) {
-        glide?.cancel()
-        let target = CGPoint(x: cam.x + distance.x * 0.8, y: cam.y + distance.y * 0.8)
-        let from = cam
-        glide = Task { @MainActor in
-            let steps = 36
-            for i in 1...steps {
-                try? await Task.sleep(for: .milliseconds(16))
-                if Task.isCancelled { return }
-                let t = Double(i) / Double(steps)
-                let e = 1 - pow(1 - t, 3)
-                cam = CGPoint(x: from.x + (target.x - from.x) * e, y: from.y + (target.y - from.y) * e)
-            }
-        }
-    }
-
-    /// Screen point (in the globe view) → place, through the same bulge as the shader.
-    private func place(at point: CGPoint, size: CGSize, radius: CGFloat) -> Int? {
-        let p = CGPoint(x: point.x - size.width / 2, y: point.y - size.height / 2)
-        let r = hypot(p.x, p.y)
-        var q = cam
-        if r > 0.001, r < radius {
-            let d = radius * asin(r / radius)
-            q = CGPoint(x: cam.x + p.x / r * d, y: cam.y + p.y / r * d)
-        }
-        return CollectionLayout.place(atX: q.x, y: q.y)
-    }
-
-    /// Where a place's centre shows on the canvas (for the red dot of the card being moved).
-    private func screenPoint(of index: Int, center: CGPoint, radius: CGFloat) -> CGPoint? {
-        let p = CollectionLayout.places[index]
-        let w = CollectionLayout.width, h = CollectionLayout.height
-        var dx = p.cx - cam.x, dy = p.cy - cam.y
-        dx -= (dx / w).rounded() * w
-        dy -= (dy / h).rounded() * h
-        let d = hypot(dx, dy)
-        guard d > 0.001 else { return center }
-        guard d < radius * .pi / 2 else { return nil }
-        let r = radius * sin(d / radius)
-        return CGPoint(x: center.x + dx / d * r, y: center.y + dy / d * r)
-    }
-
-    private func tapped(_ place: Int) {
-        let key = store.library.collection[place]
-        if editing {
-            if let from = picked {
-                store.update { $0.swapInCollection(from, place) }
-                picked = nil
-            } else if key != nil {
-                picked = place
-            }
-            return
-        }
-        if key == nil { picking = place } else { detail = place }
-    }
-
-    private func play(_ place: Int) {
-        guard let key = store.library.collection[place] else { return }
-        detail = nil
+    /// "song:<video id>", "list:<playlist UUID>" or "list:liked".
+    private func card(for key: String) -> GlobeTexture.Card {
         if key.hasPrefix("song:") {
-            let songs = store.library.collection.compactMap { $0 }.filter { $0.hasPrefix("song:") }.map { String($0.dropFirst(5)) }
-            engine.play(songs, start: songs.firstIndex(of: String(key.dropFirst(5))) ?? 0)
-        } else if let id = UUID(uuidString: String(key.dropFirst(5))) {
-            openPlaylist = id
+            let song = store.song(String(key.dropFirst(5)))
+            return GlobeTexture.Card(key: key, title: song.title ?? "", sub: song.artist ?? "", coverSong: song.id,
+                                     art: song.thumb.flatMap { URL(string: $0) })
         }
+        let ids = songs(of: key)
+        var title = "Playlist"
+        if key == Self.likedKey {
+            title = "Liked Songs"
+        } else if let id = UUID(uuidString: String(key.dropFirst(5))), let list = store.library.playlist(id) {
+            title = list.name
+        }
+        let cover = ids.first
+        let art = cover.flatMap { store.song($0).thumb }.flatMap { URL(string: $0) }
+        return GlobeTexture.Card(key: key, title: title, sub: "Playlist", coverSong: cover, art: art)
+    }
+
+    private func songs(of key: String) -> [String] {
+        if key == Self.likedKey { return store.liked.map(\.id) }
+        guard let id = UUID(uuidString: String(key.dropFirst(5))) else { return [] }
+        return store.library.playlist(id)?.songIDs ?? []
     }
 
     // MARK: Header
 
     private var header: some View {
         let used = store.library.collection.compactMap { $0 }.count
-        return HStack(spacing: 10) {
-            round("chevron.left", label: "Back", filled: false) { dismiss() }
-            VStack(alignment: .leading, spacing: 0) {
-                Text("My Collection").font(.dot(28, bold: true)).foregroundStyle(Self.ink).lineLimit(1)
-                Text("\(used) of \(Library.collectionCapacity)").font(.dot(16)).foregroundStyle(Color(hex: 0x8C8C87))
+        return HStack(spacing: 8) {
+            DotRoundButton(symbol: "chevron.left", label: "Back", size: 44) { dismiss() }
+            VStack(alignment: .leading, spacing: -2) {
+                Text("My Collection").font(.dot(28, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                Text("\(used) of \(Library.collectionCapacity)").font(.dot(16)).foregroundStyle(dot.text2)
             }
+            .padding(.leading, 4)
+            .allowsHitTesting(false)
             Spacer(minLength: 0)
             Button {
                 editing.toggle()
                 picked = nil
+                target = nil
             } label: {
                 Text(editing ? "Done" : "Edit").font(.dot(18, bold: true))
-                    .foregroundStyle(editing ? Color(hex: 0x0A0A0A) : Self.ink)
-                    .padding(.horizontal, 18)
-                    .frame(height: 46)
-                    .background {
-                        if editing {
-                            Capsule().fill(Self.ink)
-                        } else {
-                            Capsule().fill(Color(hex: 0x030303)
-                                .shadow(.inner(color: .black, radius: 3, x: 0, y: 2))
-                                .shadow(.inner(color: .white.opacity(0.07), radius: 0, x: 0, y: -1)))
-                        }
-                    }
+                    .foregroundStyle(editing ? dot.bg : dot.text)
+                    .padding(.horizontal, 18).frame(height: 44)
+                    .background { if editing { Capsule().fill(dot.text) } else { DotRecessed(radius: 22) } }
             }
             .buttonStyle(DotPressStyle())
-            round("plus", label: "Add to My Collection", filled: true) { picking = -1 }
+            Button {
+                target = nil
+                libraryOpen = true
+            } label: {
+                Image(systemName: "plus").font(.system(size: 20, weight: .semibold)).foregroundStyle(dot.bg)
+                    .frame(width: 44, height: 44)
+                    .background(Circle().fill(dot.text).shadow(color: .black.opacity(0.5), radius: 7, y: 6))
+            }
+            .buttonStyle(DotPressStyle())
+            .accessibilityLabel("Add to My Collection")
         }
         .padding(.horizontal, 16)
-        .padding(.top, 8)
     }
 
-    private func round(_ symbol: String, label: String, filled: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Image(systemName: symbol)
-                .font(.system(size: 19, weight: .semibold))
-                .foregroundStyle(filled ? Color(hex: 0x0A0A0A) : Self.ink)
-                .frame(width: 46, height: 46)
-                .background(Circle().fill(filled ? Self.ink : Color(hex: 0x1A1A1A))
-                    .shadow(color: .black.opacity(0.6), radius: 7, x: 0, y: 6))
-        }
-        .buttonStyle(DotPressStyle())
-        .accessibilityLabel(label)
+    // MARK: Actions
+
+    private func closeLibrary() {
+        libraryOpen = false
+        target = nil
     }
 
-    // MARK: Texture
-
-    /// Redraw when the cards or their titles change.
-    private var textureKey: String {
-        store.library.collection.map { key in
-            guard let key else { return "-" }
-            return key + (key.hasPrefix("song:") ? (store.song(String(key.dropFirst(5))).title ?? "") : "")
-        }.joined(separator: "|")
-    }
-
-    /// The flat surface: every place drawn as a card (cover, title, artist; a playlist card has a "Playlist" tag;
-    /// an empty place is a grey card with a plus), like globeTexture.ts.
-    static func drawTexture(slots: [String?], store: LibraryStore) async -> UIImage {
-        var covers: [Int: UIImage] = [:]
-        for (i, key) in slots.enumerated() {
-            guard let key else { continue }
-            let songID: String? = key.hasPrefix("song:") ? String(key.dropFirst(5))
-                : UUID(uuidString: String(key.dropFirst(5))).flatMap { store.library.playlist($0)?.songIDs.first }
-            if let songID {
-                covers[i] = await ImageCache.shared.image(for: songID, art: store.song(songID).thumb.flatMap(URL.init(string:)))
-            }
-        }
-        let size = CGSize(width: CollectionLayout.width, height: CollectionLayout.height)
-        let format = UIGraphicsImageRendererFormat()
-        format.scale = 2
-        return UIGraphicsImageRenderer(size: size, format: format).image { ctx in
-            UIColor(red: 0.043, green: 0.035, blue: 0.067, alpha: 1).setFill()
-            ctx.fill(CGRect(origin: .zero, size: size))
-            for (i, place) in CollectionLayout.places.enumerated() {
-                let key = slots.indices.contains(i) ? slots[i] : nil
-                // a card that runs over the bottom edge is drawn again at the top, so the wrap is seamless
-                let offsets: [CGFloat] = place.y + place.h > size.height ? [0, -size.height] : [0]
-                for oy in offsets {
-                    ctx.cgContext.saveGState()
-                    ctx.cgContext.clip(to: CGRect(x: place.x, y: place.y + oy, width: place.w, height: place.h))
-                    card(ctx.cgContext, place: place, oy: oy, key: key, cover: covers[i], store: store)
-                    ctx.cgContext.restoreGState()
-                }
-            }
-        }
-    }
-
-    private static func card(_ c: CGContext, place: CollectionLayout.Place, oy: CGFloat, key: String?, cover: UIImage?, store: LibraryStore) {
-        let gap = CollectionLayout.gap
-        let x = place.x + gap / 2, y = place.y + oy + gap / 2
-        let w = place.w - gap, h = place.h - gap
-        let pad = w * 0.07
-        let cw = w - pad * 2
-        let r = w * 0.11
-        let body = UIBezierPath(roundedRect: CGRect(x: x, y: y, width: w, height: h), cornerRadius: r)
-        let (top, bottom): (UIColor, UIColor) = {
-            guard key != nil, let cover else { return (UIColor(red: 0.231, green: 0.224, blue: 0.267, alpha: 1), UIColor(red: 0.133, green: 0.125, blue: 0.161, alpha: 1)) }
-            let avg = averageColor(cover)
-            return (avg.withBrightness(0.42), avg.withBrightness(0.16))
-        }()
-        c.saveGState()
-        body.addClip()
-        let grad = CGGradient(colorsSpace: CGColorSpaceCreateDeviceRGB(), colors: [top.cgColor, bottom.cgColor] as CFArray, locations: [0, 1])!
-        c.drawLinearGradient(grad, start: CGPoint(x: 0, y: y), end: CGPoint(x: 0, y: y + h), options: [])
-        c.restoreGState()
-        UIColor.white.withAlphaComponent(0.16).setStroke()
-        body.lineWidth = 1
-        body.stroke()
-
-        guard let key else {
-            let plus = NSAttributedString(string: "+", attributes: [.font: UIFont.systemFont(ofSize: w * 0.3, weight: .light),
-                                                                      .foregroundColor: UIColor.white.withAlphaComponent(0.35)])
-            let s = plus.size()
-            plus.draw(at: CGPoint(x: x + w / 2 - s.width / 2, y: y + h / 2 - s.height / 2))
+    /// From the Library sheet: a song or list that is already on the globe is taken out; otherwise it goes into the
+    /// place a tap chose, or the free place closest to what you are looking at (the strip above the sheet).
+    private func add(_ key: String) {
+        let slots = store.library.collection
+        if let has = slots.firstIndex(of: key) {
+            store.update { $0.removeFromCollection(at: has) }
+            UISelectionFeedbackGenerator().selectionChanged()
             return
         }
-        let art = CGRect(x: x + pad, y: y + pad, width: cw, height: cw)
-        c.saveGState()
-        UIBezierPath(roundedRect: art, cornerRadius: r * 0.7).addClip()
-        if let cover { cover.draw(in: aspectFill(cover.size, in: art)) } else {
-            UIColor.white.withAlphaComponent(0.08).setFill()
-            c.fill(art)
+        let free = slots.indices.filter { slots[$0] == nil }
+        guard !free.isEmpty else { full = true; return }
+        var place = free[0]
+        if let target, slots[target] == nil {
+            place = target
+        } else if let near = motion.nearest(free, lift: libraryOpen ? Double(motion.viewSize.height) * 0.3 : 0) {
+            place = near
         }
-        c.restoreGState()
+        let added: Bool = store.update { $0.addToCollection(key, at: place) }
+        guard added else { return }
+        target = nil
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        motion.raise(place)
+    }
 
-        let isList = key.hasPrefix("list:")
-        let title: String
-        let sub: String
-        if isList {
-            let list = UUID(uuidString: String(key.dropFirst(5))).flatMap { store.library.playlist($0) }
-            title = list?.name ?? "Playlist"
-            sub = "\(list?.songIDs.count ?? 0) songs"
+    private func tapped(_ place: Int) {
+        let key = store.library.collection[place]
+        if editing {
+            guard let from = picked else {
+                if key != nil {
+                    UISelectionFeedbackGenerator().selectionChanged()
+                    picked = place
+                }
+                return
+            }
+            if from != place {
+                store.update { $0.swapInCollection(from, place) }
+                UIImpactFeedbackGenerator(style: .light).impactOccurred()
+                motion.pop(place)
+            }
+            picked = nil
+            return
+        }
+        UISelectionFeedbackGenerator().selectionChanged()
+        motion.face(place)
+        if key == nil {
+            target = place
+            after(260) { libraryOpen = true }
         } else {
-            let song = store.song(String(key.dropFirst(5)))
-            title = song.title ?? ""
-            sub = song.artist ?? ""
-        }
-        let fs = max(7, w * 0.1)
-        let textTop = art.maxY + pad * 0.6
-        guard textTop + fs < y + h else { return }
-        let style = NSMutableParagraphStyle()
-        style.lineBreakMode = .byTruncatingTail
-        NSAttributedString(string: title, attributes: [.font: UIFont(name: "ZyxDot-Bold", size: fs * 1.2) ?? .boldSystemFont(ofSize: fs),
-                                                       .foregroundColor: UIColor.white, .paragraphStyle: style])
-            .draw(with: CGRect(x: art.minX, y: textTop, width: cw, height: fs * 1.4), options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], context: nil)
-        NSAttributedString(string: sub, attributes: [.font: UIFont(name: "ZyxDot-Regular", size: fs) ?? .systemFont(ofSize: fs * 0.85),
-                                                     .foregroundColor: UIColor.white.withAlphaComponent(0.7), .paragraphStyle: style])
-            .draw(with: CGRect(x: art.minX, y: textTop + fs * 1.3, width: cw, height: fs * 1.3), options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], context: nil)
-        if isList {
-            let tag = NSAttributedString(string: " Playlist ", attributes: [.font: UIFont(name: "ZyxDot-Bold", size: fs * 0.9) ?? .boldSystemFont(ofSize: fs * 0.8),
-                                                                             .foregroundColor: UIColor.white, .backgroundColor: UIColor.black.withAlphaComponent(0.55)])
-            tag.draw(at: CGPoint(x: art.minX + 4, y: art.minY + 4))
+            after(320) { detail = place }
         }
     }
 
-    private static func averageColor(_ image: UIImage) -> UIColor {
-        guard let cg = image.cgImage else { return .darkGray }
-        var pixel = [UInt8](repeating: 0, count: 4)
-        let context = CGContext(data: &pixel, width: 1, height: 1, bitsPerComponent: 8, bytesPerRow: 4,
-                                space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
-        context?.interpolationQuality = .medium
-        context?.draw(cg, in: CGRect(x: 0, y: 0, width: 1, height: 1))
-        return UIColor(red: CGFloat(pixel[0]) / 255, green: CGFloat(pixel[1]) / 255, blue: CGFloat(pixel[2]) / 255, alpha: 1)
+    /// Holding a playlist card: its songs open in the middle of the screen.
+    private func held(_ place: Int) {
+        guard !editing, let key = store.library.collection[place], key.hasPrefix("list:") else { return }
+        UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+        motion.face(place)
+        listShown = key
     }
 
-    private static func aspectFill(_ size: CGSize, in rect: CGRect) -> CGRect {
-        let scale = max(rect.width / max(size.width, 1), rect.height / max(size.height, 1))
-        let w = size.width * scale, h = size.height * scale
-        return CGRect(x: rect.midX - w / 2, y: rect.midY - h / 2, width: w, height: h)
+    private func play(_ key: String) {
+        detail = nil
+        if key.hasPrefix("song:") {
+            // the song, with the other songs of the collection queued around it
+            let all = store.library.collection.compactMap { $0 }.filter { $0.hasPrefix("song:") }.map { String($0.dropFirst(5)) }
+            engine.play(all, start: all.firstIndex(of: String(key.dropFirst(5))) ?? 0)
+        } else if key == Self.likedKey {
+            openLiked = true
+        } else if let id = UUID(uuidString: String(key.dropFirst(5))) {
+            openPlaylist = id
+        }
+    }
+
+    private func after(_ milliseconds: Int, _ work: @escaping @MainActor () -> Void) {
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(milliseconds))
+            work()
+        }
     }
 }
 
-private extension UIColor {
-    func withBrightness(_ b: CGFloat) -> UIColor {
-        var h: CGFloat = 0, s: CGFloat = 0, v: CGFloat = 0, a: CGFloat = 0
-        getHue(&h, saturation: &s, brightness: &v, alpha: &a)
-        return UIColor(hue: h, saturation: min(0.6, max(0.3, s)), brightness: b, alpha: 1)
+// MARK: - The globe: motion
+
+/// Where the globe is looking and how it moves. A plain object, not observed: the surface reads it once per frame, so
+/// SwiftUI does not rebuild anything while the globe is dragged (the lab keeps these as shared values for the same reason).
+@MainActor
+final class GlobeMotion {
+    private(set) var camX = CollectionLayout.width / 2
+    private(set) var camY = CollectionLayout.height / 2
+    private(set) var zoom = 1.0
+    var viewSize = CGSize(width: 390, height: 844)
+    var radius: Double { Double(max(viewSize.width, viewSize.height)) * 0.64 }
+
+    private var vx = 14.0   // points per second; a slow drift when nobody touches the globe
+    private var vy = 4.0
+    private var touching = false
+    private var idleAt: TimeInterval = 0
+    private var now: TimeInterval = 0
+    private var glide: Glide?
+
+    private struct Glide {
+        let fromX: Double, fromY: Double, toX: Double, toY: Double, start: TimeInterval
+    }
+
+    static let zoomMin = 0.85
+    static let zoomMax = 1.9
+
+    private static func easeInOut(_ k: Double) -> Double {
+        k < 0.5 ? 4 * k * k * k : 1 - pow(-2 * k + 2, 3) / 2
+    }
+
+    /// A value on its way to another: ease-out or ease-in-out cubic, with an optional delay and one step queued after.
+    private struct Tween {
+        var from = 0.0, to = 0.0, start = 0.0, duration = 0.0, inOut = false
+        var thenTo: Double?
+        var thenDuration = 0.0
+
+        func value(_ t: TimeInterval) -> Double {
+            guard duration > 0 else { return to }
+            let k = min(1, max(0, (t - start) / duration))
+            let e = inOut ? GlobeMotion.easeInOut(k) : 1 - pow(1 - k, 3)
+            return from + (to - from) * e
+        }
+
+        mutating func go(to target: Double, in seconds: Double, inOut: Bool, at t: TimeInterval, delay: Double = 0) {
+            from = value(t)
+            to = target
+            start = t + delay
+            duration = seconds
+            self.inOut = inOut
+            thenTo = nil
+        }
+
+        /// Starts the queued step once this one is over.
+        mutating func advance(_ t: TimeInterval) {
+            guard let next = thenTo, t >= start + duration else { return }
+            from = to
+            to = next
+            start += duration
+            duration = thenDuration
+            inOut = true
+            thenTo = nil
+        }
+    }
+
+    private struct Slot {
+        var place = -1
+        var lift = Tween()
+        var veil = Tween()
+    }
+
+    /// Up to four cards can be mid-change at once (several songs picked in a row).
+    private var slots = [Slot(), Slot(), Slot(), Slot()]
+    private var nextSlot = 0
+
+    private struct Pending {
+        let at: TimeInterval
+        var ready: Bool
+    }
+
+    /// Places just filled and still raised, waiting for their cover to be in the picture.
+    private var pending: [Int: Pending] = [:]
+
+    // MARK: Each frame
+
+    /// Moves everything to `date`: inertia after a drag, then a slow drift once the globe has been left alone for a
+    /// few seconds. `still`: Reduce Motion, no drift.
+    func step(to date: Date, still: Bool) {
+        let t = date.timeIntervalSinceReferenceDate
+        let dt = min(0.05, max(0, t - now))
+        now = t
+        for i in slots.indices {
+            slots[i].lift.advance(t)
+            slots[i].veil.advance(t)
+        }
+        if let g = glide {
+            let k = min(1, (t - g.start) / 0.9)
+            let e = Self.easeInOut(k)
+            camX = g.fromX + (g.toX - g.fromX) * e
+            camY = g.fromY + (g.toY - g.fromY) * e
+            if k >= 1 {
+                glide = nil
+                idleAt = t
+            }
+            return
+        }
+        guard !touching, dt > 0 else { return }
+        let speed = (vx * vx + vy * vy).squareRoot()
+        if speed > 16 {
+            let k = pow(0.05, dt)   // loses 95% of its speed each second
+            vx *= k
+            vy *= k
+        } else if t - idleAt > 5, !still {
+            vx += (14 - vx) * min(1, dt * 2)
+            vy += (4 - vy) * min(1, dt * 2)
+        } else {
+            let k = pow(0.02, dt)
+            vx *= k
+            vy *= k
+        }
+        camX += vx * dt
+        camY += vy * dt
+    }
+
+    /// The numbers the shader needs for the cards that are mid-change: 4 × (centre x, centre y, half w, half h, lift, veil).
+    func effects() -> [Float] {
+        var out: [Float] = []
+        out.reserveCapacity(24)
+        for slot in slots {
+            let r = Self.rect(of: slot.place)
+            out.append(Float(r.x))
+            out.append(Float(r.y))
+            out.append(Float(r.hw))
+            out.append(Float(r.hh))
+            out.append(Float(slot.lift.value(now)))
+            out.append(Float(slot.veil.value(now)))
+        }
+        return out
+    }
+
+    struct CardRect {
+        var x = 0.0, y = 0.0, hw = 0.0, hh = 0.0
+    }
+
+    static func rect(of place: Int?) -> CardRect {
+        guard let place, CollectionLayout.places.indices.contains(place) else { return CardRect() }
+        let p = CollectionLayout.places[place]
+        return CardRect(x: p.cx, y: p.cy, hw: (p.w - CollectionLayout.gap) / 2, hh: (p.h - CollectionLayout.gap) / 2)
+    }
+
+    var camWrapped: CGPoint {
+        CGPoint(x: CollectionLayout.wrap(camX, CollectionLayout.width), y: CollectionLayout.wrap(camY, CollectionLayout.height))
+    }
+
+    // MARK: Touch
+
+    func dragBegan() {
+        glide = nil
+        touching = true
+        vx = 0
+        vy = 0
+    }
+
+    func drag(dx: Double, dy: Double) {
+        camX -= dx / zoom
+        camY -= dy / zoom
+    }
+
+    func dragEnded(vx newVX: Double, vy newVY: Double) {
+        vx = -newVX / zoom
+        vy = -newVY / zoom
+        touching = false
+        idleAt = now
+    }
+
+    func stop() {
+        glide = nil
+        vx = 0
+        vy = 0
+        touching = false
+        idleAt = now
+    }
+
+    func setZoom(_ value: Double) {
+        zoom = min(Self.zoomMax, max(Self.zoomMin, value))
+    }
+
+    /// The place under a point of the view: the shader's bend, backwards.
+    func place(at point: CGPoint) -> Int? {
+        let x = (Double(point.x) - Double(viewSize.width) / 2) / zoom
+        let y = (Double(point.y) - Double(viewSize.height) / 2) / zoom
+        let r = (x * x + y * y).squareRoot()
+        guard r < radius else { return nil }
+        let k = r > 0.001 ? radius * asin(r / radius) / r : 0
+        return CollectionLayout.place(atX: camX + x * k, y: camY + y * k)
+    }
+
+    // MARK: Moves asked by the screen
+
+    private static func shortest(_ d: Double, _ size: Double) -> Double {
+        d - (d / size).rounded() * size
+    }
+
+    /// Glides so that this place sits in the middle of the screen (0.9 s, ease in-out).
+    func face(_ place: Int) {
+        guard CollectionLayout.places.indices.contains(place) else { return }
+        let p = CollectionLayout.places[place]
+        vx = 0
+        vy = 0
+        glide = Glide(fromX: camX, fromY: camY,
+                      toX: camX + Self.shortest(p.cx - camX, CollectionLayout.width),
+                      toY: camY + Self.shortest(p.cy - camY, CollectionLayout.height), start: now)
+    }
+
+    /// The place, among `free`, closest to what the user is looking at (`lift` points above the middle of the screen).
+    func nearest(_ free: [Int], lift: Double) -> Int? {
+        let lookX = camX, lookY = camY - lift / zoom
+        var best: Int?
+        var bestDistance = Double.infinity
+        for place in free where CollectionLayout.places.indices.contains(place) {
+            let p = CollectionLayout.places[place]
+            let dx = Self.shortest(p.cx - lookX, CollectionLayout.width), dy = Self.shortest(p.cy - lookY, CollectionLayout.height)
+            let d = (dx * dx + dy * dy).squareRoot()
+            if d < bestDistance {
+                bestDistance = d
+                best = place
+            }
+        }
+        return best
+    }
+
+    private func slot(for place: Int, take: Bool) -> Int? {
+        if let i = slots.firstIndex(where: { $0.place == place }) { return i }
+        guard take else { return nil }
+        let i = nextSlot
+        nextSlot = (nextSlot + 1) % slots.count
+        slots[i] = Slot(place: place)
+        return i
+    }
+
+    /// A card being filled: it rises and fades to a veil, and waits there for its cover (2.2 s at most).
+    func raise(_ place: Int) {
+        guard let i = slot(for: place, take: true) else { return }
+        slots[i].lift.go(to: 1, in: 0.32, inOut: false, at: now)
+        slots[i].veil.go(to: 1, in: 0.32, inOut: false, at: now)
+        let started = Date().timeIntervalSinceReferenceDate
+        pending[place] = Pending(at: started, ready: false)
+        Task { @MainActor [weak self] in
+            try? await Task.sleep(for: .milliseconds(2200))
+            guard let self, let p = self.pending[place], p.at == started else { return }
+            self.pending[place] = nil
+            self.settle(place)
+        }
+    }
+
+    /// Its new content is in the picture: the veil clears and it sinks back.
+    func settle(_ place: Int) {
+        guard let i = slot(for: place, take: false) else { return }
+        slots[i].veil.go(to: 0, in: 0.52, inOut: true, at: now)
+        slots[i].lift.go(to: 0, in: 0.46, inOut: true, at: now, delay: 0.38)
+    }
+
+    /// A short rise and fall, for a card that just changed (a swap in Edit).
+    func pop(_ place: Int) {
+        guard let i = slot(for: place, take: true) else { return }
+        slots[i].veil = Tween()
+        slots[i].lift.go(to: 1, in: 0.2, inOut: false, at: now)
+        slots[i].lift.thenTo = 0
+        slots[i].lift.thenDuration = 0.42
+    }
+
+    func coverArrived(_ place: Int) {
+        pending[place]?.ready = true
+    }
+
+    /// A new picture is on screen: cards whose new content is in it clear and sink back (never sooner than 0.46 s
+    /// after they rose, so the rise is always seen).
+    func pictureTaken() {
+        let current = Date().timeIntervalSinceReferenceDate
+        for (place, p) in pending where p.ready {
+            pending[place] = nil
+            let wait = max(0.08, 0.46 - (current - p.at))
+            Task { @MainActor [weak self] in
+                try? await Task.sleep(for: .milliseconds(Int(wait * 1000)))
+                self?.settle(place)
+            }
+        }
     }
 }
 
-/// A card shown large: cover, title, Play (or Open for a playlist), Move, Remove.
-struct CardDetail: View {
-    let slot: Int
-    let onPlay: () -> Void
-    let onMove: () -> Void
-    @Environment(LibraryStore.self) private var store
-    @Environment(\.dismiss) private var dismiss
-    @Environment(\.dot) private var dot
+// MARK: - The globe: drawing and touches
+
+/// Draws the globe every frame with the collectionGlobe shader and turns touches into moves:
+/// drag = turn, pinch = zoom, a short tap = the card under the finger, holding still 0.42 s = hold.
+private struct GlobeSurface: View {
+    let motion: GlobeMotion
+    let texture: GlobeTexture
+    let size: CGSize
+    let picked: Int?
+    let ringRed: Bool
+    let still: Bool
+    let onTap: @MainActor (Int) -> Void
+    let onHold: @MainActor (Int) -> Void
+
+    @State private var touch: Touch?
+    @State private var holdTask: Task<Void, Never>?
+    @State private var zoomStart: Double?
+
+    private struct Touch {
+        let at: Date
+        let start: CGPoint
+        var last: CGSize = .zero
+        var panning = false
+        var held = false
+        var pinched = false
+    }
 
     var body: some View {
-        let key = store.library.collection[slot] ?? ""
-        let isList = key.hasPrefix("list:")
-        let list = isList ? UUID(uuidString: String(key.dropFirst(5))).flatMap { store.library.playlist($0) } : nil
-        let songID = isList ? list?.songIDs.first : String(key.dropFirst(5))
-        VStack(alignment: .leading, spacing: 10) {
-            Group {
-                if let songID { CoverImage(id: songID, radius: 20) } else { DotRecessed(radius: 20) }
+        TimelineView(.animation) { timeline in
+            let _ = prepare(timeline.date)
+            if let image = texture.image {
+                let pick = GlobeMotion.rect(of: picked)
+                Rectangle()
+                    .fill(.black)
+                    .colorEffect(ShaderLibrary.collectionGlobe(
+                        .float2(size),
+                        .float2(motion.camWrapped),
+                        .float2(CGSize(width: CollectionLayout.width, height: CollectionLayout.height)),
+                        .float(motion.radius),
+                        .float(motion.zoom),
+                        .float4(pick.x, pick.y, pick.hw, pick.hh),
+                        .float4(1.0, ringRed ? 0.27 : 1.0, ringRed ? 0.23 : 1.0, picked == nil ? 0.0 : 1.0),
+                        .floatArray(motion.effects()),
+                        .image(image)))
+            } else {
+                Color.clear
             }
-            .frame(width: 180, height: 180)
-            .frame(maxWidth: .infinity)
-            .padding(.top, 24)
-            Text(isList ? (list?.name ?? "Playlist") : (store.song(songID ?? "").title ?? ""))
-                .font(.dot(24, bold: true)).foregroundStyle(dot.text).lineLimit(2)
-            Text(isList ? "Playlist · \(list?.songIDs.count ?? 0) songs" : (store.song(songID ?? "").artist ?? ""))
-                .font(.dot(16)).foregroundStyle(dot.text2)
-            HStack(spacing: 10) {
-                DotPillButton(title: isList ? "Open" : "Play", symbol: isList ? "arrow.right" : "play.fill", action: onPlay)
-                DotPillButton(title: "Move", symbol: "arrow.up.and.down.and.arrow.left.and.right", action: onMove)
-                DotPillButton(title: "Remove", symbol: "trash") {
-                    store.update { $0.removeFromCollection(at: slot) }
-                    dismiss()
+        }
+        .frame(width: size.width, height: size.height)
+        .contentShape(Rectangle())
+        .gesture(drag)
+        .simultaneousGesture(pinch)
+        .accessibilityLabel("Collection globe")
+        .accessibilityHint("Drag to turn, pinch to zoom, tap a card to open it")
+    }
+
+    private func prepare(_ date: Date) {
+        motion.viewSize = size
+        motion.step(to: date, still: still)
+    }
+
+    private var drag: some Gesture {
+        DragGesture(minimumDistance: 0, coordinateSpace: .local)
+            .onChanged { g in
+                if touch == nil {
+                    let begun = Touch(at: Date(), start: g.startLocation)
+                    touch = begun
+                    holdTask?.cancel()
+                    holdTask = Task { @MainActor in
+                        try? await Task.sleep(for: .milliseconds(420))
+                        guard !Task.isCancelled, var t = touch, !t.panning, !t.pinched else { return }
+                        t.held = true
+                        touch = t
+                        if let place = motion.place(at: t.start) {
+                            motion.stop()
+                            onHold(place)
+                        }
+                    }
+                }
+                guard var t = touch, !t.pinched, !t.held else { return }
+                let dx = Double(g.translation.width), dy = Double(g.translation.height)
+                if !t.panning, (dx * dx + dy * dy).squareRoot() > 6 {
+                    t.panning = true
+                    t.last = g.translation
+                    holdTask?.cancel()
+                    motion.dragBegan()
+                }
+                if t.panning {
+                    motion.drag(dx: dx - Double(t.last.width), dy: dy - Double(t.last.height))
+                    t.last = g.translation
+                }
+                touch = t
+            }
+            .onEnded { g in
+                holdTask?.cancel()
+                let ended = touch
+                touch = nil
+                guard let t = ended else { return }
+                if t.panning {
+                    motion.dragEnded(vx: t.pinched ? 0 : Double(g.velocity.width), vy: t.pinched ? 0 : Double(g.velocity.height))
+                } else if !t.held, !t.pinched, Date().timeIntervalSince(t.at) < 0.35, let place = motion.place(at: g.location) {
+                    motion.stop()
+                    onTap(place)
+                }
+            }
+    }
+
+    private var pinch: some Gesture {
+        MagnifyGesture()
+            .onChanged { g in
+                if zoomStart == nil {
+                    zoomStart = motion.zoom
+                    holdTask?.cancel()
+                    touch?.pinched = true
+                }
+                motion.setZoom((zoomStart ?? 1) * Double(g.magnification))
+            }
+            .onEnded { _ in zoomStart = nil }
+    }
+}
+
+// MARK: - Library sheet
+
+/// The Library as a sheet from the bottom, over the lower three quarters of the screen so the globe stays in view
+/// above it. Rows: Liked Songs, your playlists, and Recently played. Tap a row to pick from its songs; hold a
+/// playlist to put all of it on the globe as one card. Pull its top down, or tap the cross, to close it.
+private struct CollectionLibrarySheet: View {
+    let forPlace: Bool
+    let height: CGFloat
+    let bottomInset: CGFloat
+    let onClose: () -> Void
+    let onAdd: (String) -> Void
+    @Environment(LibraryStore.self) private var store
+    @Environment(\.dot) private var dot
+    @State private var inside: Source?
+    @State private var pull: CGFloat = 0
+
+    private enum Source: Hashable {
+        case liked, recent, playlist(UUID)
+    }
+
+    var body: some View {
+        let slots = Set(store.library.collection.compactMap { $0 })
+        VStack(spacing: 0) {
+            top
+            ScrollView {
+                LazyVStack(spacing: 0) {
+                    if let inside {
+                        let ids = songs(inside)
+                        if ids.isEmpty {
+                            Text("No songs here yet").font(.dot(16)).foregroundStyle(dot.text2).padding(.top, 40)
+                        }
+                        ForEach(Array(ids.enumerated()), id: \.offset) { _, id in
+                            songRow(id, on: slots.contains("song:" + id))
+                        }
+                    } else {
+                        listRow(.liked, key: CollectionView.likedKey, name: "Liked Songs", count: store.likedCount,
+                                cover: store.liked.first?.id, has: slots.contains(CollectionView.likedKey))
+                        ForEach(store.library.playlists) { list in
+                            listRow(.playlist(list.id), key: "list:" + list.id.uuidString, name: list.name, count: list.songIDs.count,
+                                    cover: list.songIDs.first, has: slots.contains("list:" + list.id.uuidString))
+                        }
+                        if !store.history.isEmpty {
+                            listRow(.recent, key: nil, name: "Recently played", count: store.history.count,
+                                    cover: store.history.first?.id, has: false)
+                        }
+                    }
+                }
+                .padding(.horizontal, 16)
+                .padding(.bottom, bottomInset + 16)
+            }
+            .scrollIndicators(.hidden)
+        }
+        .frame(height: height)
+        .background(
+            UnevenRoundedRectangle(topLeadingRadius: 30, topTrailingRadius: 30, style: .continuous)
+                .fill(dot.up)
+                .shadow(color: .black.opacity(0.6), radius: 24, y: -8)
+        )
+        .overlay(alignment: .top) {
+            UnevenRoundedRectangle(topLeadingRadius: 30, topTrailingRadius: 30, style: .continuous)
+                .strokeBorder(Color.white.opacity(0.08), lineWidth: 1)
+                .allowsHitTesting(false)
+        }
+        .offset(y: pull)
+    }
+
+    private var top: some View {
+        VStack(spacing: 0) {
+            Capsule().fill(dot.text2.opacity(0.6)).frame(width: 36, height: 5).padding(.top, 8)
+            HStack(spacing: 6) {
+                if inside != nil {
+                    Button { inside = nil } label: {
+                        Image(systemName: "chevron.left").font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.text)
+                            .frame(width: 32, height: 36).contentShape(Rectangle())
+                    }
+                    .accessibilityLabel("Library")
+                }
+                Text(inside.map { title($0) } ?? "Library").font(.dot(26, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                Spacer(minLength: 0)
+                DotRoundButton(symbol: "xmark", label: "Close", size: 36, iconSize: 14, action: onClose)
+            }
+            .padding(.horizontal, 16).padding(.top, 10).padding(.bottom, 4)
+            Text(subtitle).font(.dot(15)).foregroundStyle(dot.text2)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(.horizontal, 16).padding(.bottom, 8)
+        }
+        .contentShape(Rectangle())
+        .gesture(DragGesture()
+            .onChanged { g in pull = max(0, g.translation.height) }
+            .onEnded { g in
+                if g.translation.height > 110 || g.predictedEndTranslation.height > 320 { onClose() }
+                withAnimation(.spring(duration: 0.3, bounce: 0)) { pull = 0 }
+            })
+    }
+
+    private var subtitle: String {
+        if let inside {
+            let n = songs(inside).count
+            return n == 1 ? "1 song · tap to add" : "\(n) songs · tap to add"
+        }
+        return forPlace ? "Pick what goes in that place" : "Tap a playlist to pick songs · hold to add it whole"
+    }
+
+    private func title(_ source: Source) -> String {
+        switch source {
+        case .liked: return "Liked Songs"
+        case .recent: return "Recently played"
+        case .playlist(let id): return store.library.playlist(id)?.name ?? "Playlist"
+        }
+    }
+
+    private func songs(_ source: Source) -> [String] {
+        switch source {
+        case .liked: return store.liked.map(\.id)
+        case .recent: return store.history.map(\.id)
+        case .playlist(let id): return store.library.playlist(id)?.songIDs ?? []
+        }
+    }
+
+    @ViewBuilder private func thumb(_ song: String?) -> some View {
+        if let song {
+            CoverImage(id: song, radius: 10).frame(width: 52, height: 52)
+        } else {
+            DotRecessed(radius: 10).frame(width: 52, height: 52)
+                .overlay(Image(systemName: "music.note.list").font(.system(size: 16)).foregroundStyle(dot.text2))
+        }
+    }
+
+    /// A playlist: tap opens its songs, holding 0.45 s puts the whole list on the globe (or takes it off).
+    private func listRow(_ source: Source, key: String?, name: String, count: Int, cover: String?, has: Bool) -> some View {
+        let kind = key == nil ? "Songs" : "Playlist"
+        let line = "\(kind) · \(count == 1 ? "1 song" : "\(count) songs")" + (has ? " · in Collection" : "")
+        return HStack(spacing: 12) {
+            thumb(cover)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(name).font(.dot(19, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                HStack(spacing: 5) {
+                    if has { Circle().fill(dot.red).frame(width: 6, height: 6) }
+                    Text(line).font(.dot(15)).foregroundStyle(dot.text2).lineLimit(1)
                 }
             }
             Spacer(minLength: 0)
+            Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundStyle(dot.text2)
         }
-        .padding(.horizontal, 20)
-        .background(dot.bg.ignoresSafeArea())
+        .padding(.vertical, 8)
+        .overlay(alignment: .bottom) { Rectangle().fill(Color.white.opacity(0.07)).frame(height: 0.5) }
+        .contentShape(Rectangle())
+        .onTapGesture { inside = source }
+        .onLongPressGesture(minimumDuration: 0.45) {
+            guard let key else { return }
+            UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+            onAdd(key)
+        }
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
+        .accessibilityHint(key == nil ? "Opens its songs" : "Opens its songs. Hold to add the whole playlist")
+    }
+
+    /// A song: tap adds it (the plus becomes a tick); tapping the tick takes it out.
+    private func songRow(_ id: String, on: Bool) -> some View {
+        let song = store.song(id)
+        return Button { onAdd("song:" + id) } label: {
+            HStack(spacing: 12) {
+                thumb(id)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(song.title ?? "…").font(.dot(19, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    Text(song.artist ?? "").font(.dot(15)).foregroundStyle(dot.text2).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: on ? "checkmark" : "plus").font(.system(size: 15, weight: .bold))
+                    .foregroundStyle(on ? dot.bg : dot.text)
+                    .frame(width: 34, height: 34)
+                    .background { if on { Circle().fill(dot.text) } else { DotRecessed(radius: 17) } }
+            }
+            .padding(.vertical, 8)
+            .overlay(alignment: .bottom) { Rectangle().fill(Color.white.opacity(0.07)).frame(height: 0.5) }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel("\(song.title ?? "Song"), \(song.artist ?? "")")
+        .accessibilityValue(on ? "In My Collection" : "")
     }
 }
 
-/// Pick what goes on the globe: liked songs, recent plays, or a whole playlist. Stays open to add several.
-struct CollectionPicker: View {
-    let slot: Int?
-    @Environment(LibraryStore.self) private var store
-    @Environment(\.dot) private var dot
-    @Environment(\.dismiss) private var dismiss
+// MARK: - Popups
+
+/// The dim, blurred room behind a popup; a tap on it closes the popup.
+private struct PopupBackdrop: View {
+    let onClose: () -> Void
 
     var body: some View {
-        let lib = store.library
-        var seenSongs = Set<String>()
-        let songs = (store.liked.map(\.id) + store.history.map(\.id)).filter { seenSongs.insert($0).inserted }
-        ScrollView {
-            VStack(alignment: .leading, spacing: 10) {
-                Text("Add to My Collection").font(.dot(24, bold: true)).foregroundStyle(dot.text).padding(.top, 20)
-                if !lib.playlists.isEmpty {
-                    DotSectionTitle(text: "Playlists")
-                    ForEach(lib.playlists) { list in
-                        row(key: "list:\(list.id.uuidString)", title: list.name, subtitle: "\(list.songIDs.count) songs", cover: list.songIDs.first)
+        Rectangle().fill(.ultraThinMaterial)
+            .overlay(Color(hex: 0x050505).opacity(0.5))
+            .ignoresSafeArea()
+            .onTapGesture { onClose() }
+            .accessibilityLabel("Close")
+            .accessibilityAddTraits(.isButton)
+    }
+}
+
+/// A filled card, large: cover, title, what it is, then Play (Open for a playlist), Move, Remove.
+private struct CollectionCardPopup: View {
+    let card: GlobeTexture.Card
+    let isList: Bool
+    let onPlay: () -> Void
+    let onMove: () -> Void
+    let onRemove: () -> Void
+    let onClose: () -> Void
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        ZStack {
+            PopupBackdrop(onClose: onClose)
+            VStack(alignment: .leading, spacing: 0) {
+                cover.frame(width: 220, height: 220)
+                Text(card.title).font(.dot(26, bold: true)).foregroundStyle(dot.text).lineLimit(2).padding(.top, 14)
+                Text(card.sub).font(.dot(17)).foregroundStyle(dot.text2).lineLimit(1)
+                Button(action: onPlay) {
+                    HStack(spacing: 7) {
+                        Image(systemName: isList ? "arrow.up.right" : "play.fill").font(.system(size: 14, weight: .bold))
+                        Text(isList ? "Open" : "Play").font(.dot(19, bold: true))
                     }
+                    .foregroundStyle(dot.bg)
+                    .frame(maxWidth: .infinity, minHeight: 46)
+                    .background(Capsule().fill(dot.text))
                 }
-                DotSectionTitle(text: "Songs")
-                if songs.isEmpty { Text("Like or play some songs first.").font(.dot(15)).foregroundStyle(dot.text2) }
-                ForEach(songs, id: \.self) { id in
-                    row(key: "song:\(id)", title: store.song(id).title ?? id, subtitle: store.song(id).artist ?? "", cover: id)
+                .buttonStyle(DotPressStyle())
+                .padding(.top, 16)
+                HStack(spacing: 8) {
+                    ghost("Move", action: onMove)
+                    ghost("Remove", action: onRemove)
                 }
+                .padding(.top, 8)
             }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 30)
+            .padding(16)
+            .frame(width: 252)
+            .background(DotRaised(radius: 42))
         }
-        .background(dot.bg.ignoresSafeArea())
     }
 
-    private func row(key: String, title: String, subtitle: String, cover: String?) -> some View {
-        let added = store.library.collection.contains(key)
-        return Button {
-            guard !added else { return }
-            let ok = store.update { $0.addToCollection(key, at: slot) }
-            if slot != nil, ok { dismiss() }
-        } label: {
-            HStack(spacing: 12) {
-                if let cover { CoverImage(id: cover, radius: 8).frame(width: 48, height: 48) }
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                    Text(subtitle).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+    @ViewBuilder private var cover: some View {
+        if let song = card.coverSong {
+            CoverImage(id: song, radius: 30)
+        } else {
+            DotRecessed(radius: 30).overlay(Image(systemName: "music.note.list").font(.system(size: 44)).foregroundStyle(dot.text2))
+        }
+    }
+
+    private func ghost(_ title: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Text(title).font(.dot(18, bold: true)).foregroundStyle(dot.text)
+                .frame(maxWidth: .infinity, minHeight: 44)
+                .background(DotRecessed(radius: 22))
+        }
+        .buttonStyle(DotPressStyle())
+    }
+}
+
+/// A playlist from the collection, opened by holding its card: cover, name and its songs; tapping a song plays it with
+/// the rest of the list queued after it.
+private struct CollectionListPopup: View {
+    let card: GlobeTexture.Card
+    let songs: [String]
+    let maxHeight: CGFloat
+    let onPlay: ([String], Int) -> Void
+    let onClose: () -> Void
+    @Environment(LibraryStore.self) private var store
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        ZStack {
+            PopupBackdrop(onClose: onClose)
+            VStack(spacing: 0) {
+                head
+                if songs.isEmpty {
+                    Text("This playlist has no songs yet").font(.dot(16)).foregroundStyle(dot.text2).padding(.vertical, 28)
+                } else {
+                    ScrollView {
+                        LazyVStack(spacing: 0) {
+                            ForEach(Array(songs.enumerated()), id: \.offset) { index, id in row(id, index) }
+                        }
+                        .padding(.bottom, 8)
+                    }
+                    .scrollIndicators(.hidden)
+                    .frame(maxHeight: min(CGFloat(songs.count) * 56 + 8, maxHeight - 110))
                 }
-                Spacer()
-                Image(systemName: added ? "checkmark.circle.fill" : "plus.circle")
-                    .font(.system(size: 22)).foregroundStyle(added ? dot.red : dot.text2)
             }
-            .frame(height: 60)
+            .padding(.top, 16).padding(.horizontal, 10)
+            .frame(maxWidth: 420)
+            .background(DotRaised(radius: 32))
+            .clipShape(RoundedRectangle(cornerRadius: 32, style: .continuous))
+            .padding(.horizontal, 26)
+            .onAppear { engine.ensureTitles(songs) }
+        }
+    }
+
+    private var head: some View {
+        HStack(spacing: 12) {
+            Group {
+                if let song = card.coverSong { CoverImage(id: song, radius: 14) } else { DotRecessed(radius: 14) }
+            }
+            .frame(width: 64, height: 64)
+            VStack(alignment: .leading, spacing: 0) {
+                Text(card.title).font(.dot(22, bold: true)).foregroundStyle(dot.text).lineLimit(2)
+                Text(songs.count == 1 ? "1 song" : "\(songs.count) songs").font(.dot(15)).foregroundStyle(dot.text2)
+            }
+            Spacer(minLength: 0)
+            Button { onPlay(songs, 0) } label: {
+                Image(systemName: "play.fill").font(.system(size: 16)).foregroundStyle(dot.bg)
+                    .frame(width: 46, height: 46).background(Circle().fill(dot.text))
+            }
+            .buttonStyle(DotPressStyle())
+            .disabled(songs.isEmpty)
+            .opacity(songs.isEmpty ? 0.4 : 1)
+            .accessibilityLabel("Play")
+        }
+        .padding(.horizontal, 6).padding(.bottom, 12)
+    }
+
+    private func row(_ id: String, _ index: Int) -> some View {
+        let song = store.song(id)
+        return Button { onPlay(songs, index) } label: {
+            HStack(spacing: 12) {
+                CoverImage(id: id, radius: 8).frame(width: 44, height: 44)
+                VStack(alignment: .leading, spacing: 0) {
+                    HStack(spacing: 6) {
+                        if engine.current == id { Circle().fill(dot.red).frame(width: 6, height: 6) }
+                        Text(song.title ?? "…").font(.dot(18, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    }
+                    Text(song.artist ?? "").font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+            }
+            .frame(height: 56)
+            .padding(.horizontal, 6)
             .contentShape(Rectangle())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(DotPressStyle())
     }
 }
