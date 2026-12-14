@@ -8,6 +8,10 @@ import UIKit
 @MainActor
 @Observable
 final class PlayerStage {
+    /// How far open the player is when the flying cover hands over to the player's own cover. The flying cover lies
+    /// exactly on it from 0.8.
+    static let coverSwap: CGFloat = 0.84
+
     /// 0 = mini player, 1 = the player full screen.
     private(set) var p: CGFloat = 0
     private(set) var isOpen = false
@@ -268,19 +272,16 @@ private struct PlayerMorph: ViewModifier, Animatable {
 /// covers showed at once). The player is still small and moving while the cover flies, so the landing place is
 /// worked out inside the player's frame as it is at each moment. With no landing place (the vinyl player) the cover
 /// fades at once: the record rolls in by itself.
-private struct PlayerArtMorph: ViewModifier, Animatable {
-    var p: CGFloat
+private struct PlayerArtMorph: ViewModifier {
+    // Not Animatable: the player's own steps hand over a new `p` every refresh. Build 75's recording showed the
+    // flying cover one to two refreshes behind the player's frame and half faded, so two covers showed at the end.
+    let p: CGFloat
     let from: CGRect
     let window: CGRect       // the pill the player's frame grows out of
     let size: CGSize
     let cover: CGRect?
     let coverRadius: CGFloat
     var notch: CGSize = .zero
-
-    var animatableData: CGFloat {
-        get { p }
-        set { p = newValue }
-    }
 
     func body(content: Content) -> some View {
         let p = min(1, max(0, self.p))
@@ -313,7 +314,10 @@ private struct PlayerArtMorph: ViewModifier, Animatable {
             .frame(width: w, height: h)
             .clipShape(outline)
             .offset(x: Ramp.mix(from.minX, to.minX, q), y: Ramp.mix(from.minY, to.minY, q))
-            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.86, 0.97], [1, 0])))
+            // No fading on the landing place: the flying cover is gone in the same step the player's own cover is
+            // shown (LandingCover, same `p`, same threshold), so there is never a half-shown cover.
+            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : (p >= PlayerStage.coverSwap ? 0 : 1)))
+            .transaction { $0.animation = nil }
     }
 }
 
@@ -346,9 +350,18 @@ private struct LandingCover: ViewModifier {
         } else {
             content.modifier(PlayerProgressReader { p in
                 // there at once (no fading in: two half-shown covers let the page through, which read as a flash)
-                DockMorph(c: p) { p in .init(opacity: p >= 0.84 ? 1 : 0) }
+                CoverShown(on: p >= PlayerStage.coverSwap)
             })
         }
+    }
+}
+
+/// Shown or not, with no animation in between.
+private struct CoverShown: ViewModifier {
+    let on: Bool
+
+    func body(content: Content) -> some View {
+        content.opacity(on ? 1 : 0).transaction { $0.animation = nil }
     }
 }
 
