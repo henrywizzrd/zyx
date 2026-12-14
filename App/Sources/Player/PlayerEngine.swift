@@ -44,6 +44,10 @@ final class PlayerEngine {
     /// Goes up at every load and every start: a song whose tap was still being made when another song was asked for
     /// must not start playing afterwards.
     @ObservationIgnored private var startToken = 0
+    /// Fading a song out before the next one, or in as it starts.
+    @ObservationIgnored private var fade: Task<Void, Never>?
+    @ObservationIgnored private var loadWaiting: String?
+    @ObservationIgnored private var fadeInDue = false
     @ObservationIgnored private var sleepTask: Task<Void, Never>?
 
     @ObservationIgnored private let library: LibraryStore
@@ -179,6 +183,8 @@ final class PlayerEngine {
             updateNowPlaying()
             return
         }
+        fade?.cancel()
+        fadeInDue = false
         let to = speed.rate
         rateGlide = Task { [weak self] in
             // Tapping through the speeds: the song keeps playing as it is until the taps stop (0.7 s), then changes
@@ -291,6 +297,11 @@ final class PlayerEngine {
         }
         if duration > 0, position >= duration - 0.5 { seek(to: 0) }
         try? AVAudioSession.sharedInstance().setActive(true)
+        if !fadeInDue {
+            // never left quiet by a fade that was stopped half way
+            fade?.cancel()
+            player.volume = 1
+        }
         player.play()
     }
 
@@ -388,7 +399,35 @@ final class PlayerEngine {
 
     // MARK: Loading
 
+    /// Changing songs is not a cut: the song playing fades out quickly (0.15 s), the next one fades in as its sound
+    /// starts (see playbackStatusChanged). Asked for several songs while fading: the last one asked for is loaded.
     private func load(_ id: String) {
+        guard player.rate != 0, player.currentItem != nil else {
+            loadWaiting = nil
+            fade?.cancel()
+            loadNow(id)
+            return
+        }
+        if loadWaiting != nil {
+            loadWaiting = id
+            return
+        }
+        loadWaiting = id
+        rateGlide?.cancel()
+        fade?.cancel()
+        fade = Task { [weak self] in
+            for _ in 0..<6 {
+                guard let self else { return }
+                self.player.volume = max(0, self.player.volume - 0.17)
+                try? await Task.sleep(for: .milliseconds(25))
+            }
+            guard let self, let id = self.loadWaiting else { return }
+            self.loadWaiting = nil
+            self.loadNow(id)
+        }
+    }
+
+    private func loadNow(_ id: String) {
         Log.add(.music, "load \(id) \"\(library.song(id).title ?? "?")\" · queue \((queue.index ?? 0) + 1)/\(queue.ids.count) · shuffle \(shuffled) repeat \(repeatMode)")
         loadTask?.cancel()
         startWatch?.cancel()
@@ -595,7 +634,8 @@ final class PlayerEngine {
     }
 
     private func play(_ item: AVPlayerItem) {
-        player.volume = 1
+        player.volume = 0
+        fadeInDue = true
         player.replaceCurrentItem(with: item)
         try? AVAudioSession.sharedInstance().setActive(true)
         player.defaultRate = speed.rate
@@ -697,6 +737,17 @@ final class PlayerEngine {
 
     private func playbackStatusChanged(_ status: AVPlayer.TimeControlStatus) {
         if status == .playing {
+            if fadeInDue {
+                fadeInDue = false
+                fade?.cancel()
+                fade = Task { [weak self] in
+                    while let self, self.player.volume < 1 {
+                        self.player.volume = min(1, self.player.volume + 0.07)
+                        try? await Task.sleep(for: .milliseconds(25))
+                        if Task.isCancelled { return }
+                    }
+                }
+            }
             if let readyAt = linkReadyAt {
                 timing.soundSeconds = Date().timeIntervalSince(readyAt)
                 Log.add(.music, "\(queue.current ?? "?"): sound \(Int(Date().timeIntervalSince(readyAt) * 1000)) ms after the link (link took \(Int((timing.linkSeconds ?? 0) * 1000)) ms, ready ahead=\(timing.prefetched))")

@@ -303,7 +303,9 @@ struct ZyxDock: View {
     @Environment(\.dot) private var dot
     @Environment(\.accessibilityReduceMotion) private var reduce
     @State private var lens = DockLens()
-    @State private var pillX: CGFloat = 0
+    /// Which tab is open, as a number that glides from the old tab to the new one on the app's own 120 Hz steps. The
+    /// pill, the tabs after it and the names all read it, so they move together.
+    @State private var open = StepSpring()
 
     var body: some View {
         VStack(spacing: 8) {
@@ -324,23 +326,25 @@ struct ZyxDock: View {
                     DotRecessed(radius: 27)
                         .frame(width: wa, height: 54)
                         .scaleEffect(x: lens.pillStretch)
-                        .offset(x: pillX)
+                        .modifier(ZyxSlide(open: open, place: { $0 * ws }))
                         .opacity(Double(1 - lens.on * 0.9))
                     // every tab is as wide as an open one and placed by an offset: the tabs after the open one are pushed
                     // right by the extra width. Nothing is resized (lab ZyxDock.tsx DockTab), and the pill and the tabs
                     // move on the same spring, so they stay together.
                     ZStack(alignment: .topLeading) {
                         ForEach(tabs.indices, id: \.self) { i in
-                            tab(tabs[i], ws: ws, wa: wa)
-                                .offset(x: layout.left(i))
+                            tab(tabs[i], index: i, ws: ws, wa: wa)
+                                .modifier(ZyxSlide(open: open, place: { Self.left(i, open: $0, ws: ws, wa: wa) }))
                                 .opacity(lens.baseOpacity(cellLeft: layout.left(i), cell: ws))
                         }
                     }
                     .frame(width: inner, height: 54, alignment: .topLeading)
-                    .animation(DockSpring.snap, value: ui.tab)
                     DockLensView(lens: lens, cell: ws, rowWidth: inner, rowHeight: 54, wellHeight: 54, reduce: reduce) {
                         ZStack(alignment: .topLeading) {
-                            ForEach(tabs.indices, id: \.self) { i in tab(tabs[i], ws: ws, wa: wa).offset(x: layout.left(i)) }
+                            ForEach(tabs.indices, id: \.self) { i in
+                                tab(tabs[i], index: i, ws: ws, wa: wa)
+                                    .modifier(ZyxSlide(open: open, place: { Self.left(i, open: $0, ws: ws, wa: wa) }))
+                            }
                         }
                         .frame(width: inner, height: 54, alignment: .topLeading)
                     }
@@ -348,15 +352,14 @@ struct ZyxDock: View {
                 .frame(width: inner, height: 54)
                 .frame(maxHeight: .infinity)
                 .contentShape(Rectangle())
-                .gesture(lens.gesture(layout: layout, pillLeft: pillX + (wa - ws) / 2, reduce: reduce) { i, fromLens in
+                .gesture(lens.gesture(layout: layout, pillLeft: open.goal * ws + (wa - ws) / 2, reduce: reduce) { i, fromLens in
                     choose(i, fromLens: fromLens, tabs: tabs, ws: ws, wa: wa, inner: inner)
                 })
-                .onAppear { pillX = CGFloat(index) * ws }
+                .onAppear { open.jump(to: CGFloat(index)) }
                 .onChange(of: ui.tab) { _, _ in
                     let i = TabInfo.all.firstIndex { $0.tab == ui.tab } ?? 0
-                    withAnimation(DockSpring.snap) { pillX = CGFloat(i) * ws }
+                    open.glide(to: CGFloat(i), stiffness: 420, damping: 32)
                 }
-                .onChange(of: ws) { _, _ in pillX = CGFloat(index) * ws }
             }
             .padding(6)
             .frame(height: 66)
@@ -386,23 +389,26 @@ struct ZyxDock: View {
         guard tabs.indices.contains(i) else { return }
         if fromLens {
             // the pill comes back where the lens was let go (centred on it), then glides to the tab
-            var t = Transaction()
-            t.disablesAnimations = true
-            withTransaction(t) { pillX = min(max(0, lens.x + ws / 2 - wa / 2), inner - wa) }
+            open.jump(to: min(max(0, lens.x + ws / 2 - wa / 2), inner - wa) / max(ws, 1))
         } else if ui.tab != tabs[i].tab {
             UISelectionFeedbackGenerator().selectionChanged()
         }
-        let target = CGFloat(i) * ws
         if tabs[i].tab == .home { ui.homeTaps += 1 }
         Task { @MainActor in
             ui.tab = tabs[i].tab
-            withAnimation(DockSpring.snap) { pillX = target }
+            open.glide(to: CGFloat(i), stiffness: 420, damping: 32)
         }
     }
 
     /// One tab, always as wide as an open one: its glyph, then its name, which fades in and slides 14 pt out of the
     /// glyph as the tab opens.
-    private func tab(_ info: TabInfo, ws: CGFloat, wa: CGFloat) -> some View {
+    /// Where tab `i` starts while the open tab is at `open` (a whole number at rest, in between while it glides): the
+    /// tabs after the open one are pushed right by the open tab's extra width.
+    static func left(_ i: Int, open: CGFloat, ws: CGFloat, wa: CGFloat) -> CGFloat {
+        CGFloat(i) * ws + (wa - ws) * min(1, max(0, CGFloat(i) - open))
+    }
+
+    private func tab(_ info: TabInfo, index: Int, ws: CGFloat, wa: CGFloat) -> some View {
         let on = ui.tab == info.tab
         return HStack(spacing: 0) {
             Image(systemName: info.symbol)
@@ -411,8 +417,7 @@ struct ZyxDock: View {
             Text(info.label)
                 .font(.dot(19, bold: true))
                 .lineLimit(1)
-                .opacity(on ? 1 : 0)
-                .offset(x: on ? -6 : -20)
+                .modifier(ZyxName(open: open, index: index))
                 .frame(width: max(0, wa - ws - 6), alignment: .leading)
         }
         .foregroundStyle(on ? dot.red : dot.text)
@@ -421,6 +426,27 @@ struct ZyxDock: View {
         .accessibilityLabel(info.label)
         .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
         .accessibilityAction { ui.tab = info.tab }
+    }
+}
+
+/// Places a piece of the ZYX dock by where the open tab is. Only this modifier is worked out again on every step.
+private struct ZyxSlide: ViewModifier {
+    let open: StepSpring
+    let place: (CGFloat) -> CGFloat
+
+    func body(content: Content) -> some View {
+        content.offset(x: place(open.value))
+    }
+}
+
+/// A tab's name: slides out of its icon and shows as its tab opens, goes back as it closes (lab: 14 pt).
+private struct ZyxName: ViewModifier {
+    let open: StepSpring
+    let index: Int
+
+    func body(content: Content) -> some View {
+        let on = min(1, max(0, 1 - abs(CGFloat(index) - open.value)))
+        content.opacity(Double(on)).offset(x: -20 + 14 * on)
     }
 }
 

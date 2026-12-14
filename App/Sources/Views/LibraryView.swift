@@ -40,7 +40,6 @@ struct LibraryView: View {
     @State private var dragging: UUID?
     /// The raised knob of the Profile / Playlists switch and of the profile's three tabs: one shape each, which
     /// glides to the side you tap (as the Song / Feed switch on Home does).
-    @Namespace private var knobs
     @State private var coverWidth: CGFloat = 160
     @State private var naming = false
     @State private var newName = ""
@@ -161,6 +160,7 @@ struct LibraryView: View {
             side("Profile", on: profile) { withAnimation(.spring(duration: 0.34, bounce: 0.18)) { profile = true } }
             side("Playlists", on: !profile) { withAnimation(.spring(duration: 0.34, bounce: 0.18)) { profile = false } }
         }
+        .background(SegmentKnob(index: profile ? 0 : 1, count: 2, radius: 21))
         .padding(4)
         .background(DotRecessed(radius: 25))
     }
@@ -169,7 +169,6 @@ struct LibraryView: View {
         Button(action: action) {
             Text(title).font(.dot(19, bold: on)).foregroundStyle(on ? dot.text : dot.text2)
                 .frame(maxWidth: .infinity, minHeight: 42)
-                .background { if on { DotRaised(radius: 21).matchedGeometryEffect(id: "side", in: knobs) } }
                 .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())
@@ -412,13 +411,13 @@ struct LibraryView: View {
                         .font(.system(size: 17, weight: .semibold))
                         .foregroundStyle(profileTab == i ? dot.text : dot.text2)
                         .frame(width: 60, height: 38)
-                        .background { if profileTab == i { DotRaised(radius: 19).matchedGeometryEffect(id: "tab", in: knobs) } }
                         .contentShape(Capsule())
                 }
                 .buttonStyle(DotPressStyle())
                 .accessibilityLabel(["Posts", "Reposts", "Sent"][i])
             }
         }
+        .background(SegmentKnob(index: profileTab, count: 3, radius: 19))
         .padding(4)
         .background(DotRecessed(radius: 23))
 
@@ -591,6 +590,43 @@ private struct CoverWidthKey: PreferenceKey {
 }
 
 /// The first 8 cells of a cover grid come in one after another, 40 ms apart (lab: FadeInDown.delay(k * 40), 260 ms).
+/// The raised knob behind one of `count` equal segments of a switch. It glides to the chosen one on the app's own
+/// 120 Hz steps (SwiftUI's own clock moved it at half the screen's speed on the 16 Pro Max).
+struct SegmentKnob: View {
+    let index: Int
+    let count: Int
+    var spacing: CGFloat = 4
+    let radius: CGFloat
+    @State private var at = StepSpring()
+    @State private var placed = false
+
+    var body: some View {
+        GeometryReader { g in
+            let w = max(0, (g.size.width - spacing * CGFloat(count - 1)) / CGFloat(max(1, count)))
+            DotRaised(radius: radius)
+                .frame(width: w, height: g.size.height)
+                .modifier(SegmentShift(at: at, step: w + spacing))
+        }
+        .onChange(of: index, initial: true) { _, i in
+            if placed {
+                at.glide(to: CGFloat(i), stiffness: 341, damping: 30.3)
+            } else {
+                at.jump(to: CGFloat(i))
+                placed = true
+            }
+        }
+    }
+}
+
+private struct SegmentShift: ViewModifier {
+    let at: StepSpring
+    let step: CGFloat
+
+    func body(content: Content) -> some View {
+        content.offset(x: at.value * step)
+    }
+}
+
 private struct EnterIn: ViewModifier {
     let index: Int
     /// The arrangement this item belongs to (layout, order, filter).

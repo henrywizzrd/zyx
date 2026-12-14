@@ -136,10 +136,15 @@ struct LyricsPanel: View {
         let past = synced && index < (current ?? -1)
         return HStack(alignment: .top, spacing: 10) {
             Circle().fill(dot.red).frame(width: 8, height: 8).padding(.top, 11).opacity(on ? 1 : 0)
+            // The line being sung is drawn bigger without being laid out again (a bigger font would re-wrap it and push
+            // the lines under it around). The room it grows into is kept free on the right of every line.
             Text(line.text.isEmpty ? " " : line.text)
-                .font(.dot(28, bold: true))
+                .font(.dot(26, bold: true))
                 .foregroundStyle(!synced || on ? dot.text : dot.text2.opacity(past ? 0.45 : 0.9))
                 .frame(maxWidth: .infinity, alignment: .leading)
+                .scaleEffect(on ? 1.12 : 1, anchor: .leading)
+                .animation(.easeOut(duration: 0.22), value: on)
+                .padding(.trailing, 32)
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 11)

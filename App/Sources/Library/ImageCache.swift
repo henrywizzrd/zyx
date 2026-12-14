@@ -1,3 +1,4 @@
+import CoreImage
 import UIKit
 import ZYXCore
 
@@ -85,11 +86,34 @@ actor ImageCache {
         return image
     }
 
+    private static let sharpener = CIContext()
+
+    /// Up to twice the size (Lanczos) with an unsharp mask. It makes edges crisper; it cannot bring back detail the
+    /// uploaded picture never had.
+    private static func sharpened(_ image: UIImage, toLongest target: CGFloat) -> UIImage? {
+        guard let source = image.cgImage else { return nil }
+        let longest = CGFloat(max(source.width, source.height))
+        guard longest > 0 else { return nil }
+        let scale = min(2, target / longest)
+        var picture = CIImage(cgImage: source)
+        if scale > 1.05 {
+            picture = picture.applyingFilter("CILanczosScaleTransform", parameters: ["inputScale": scale, "inputAspectRatio": 1.0])
+        }
+        picture = picture.applyingFilter("CIUnsharpMask", parameters: ["inputRadius": 1.8, "inputIntensity": 0.6])
+        guard let made = sharpener.createCGImage(picture, from: picture.extent.integral) else { return nil }
+        return UIImage(cgImage: made)
+    }
+
     /// Decoded and shrunk off the main thread so scrolling does not stall on it.
     private static func prepare(_ data: Data, longest limit: CGFloat = 640) -> UIImage? {
         guard let image = UIImage(data: data) else { return nil }
         let longest = max(image.size.width, image.size.height)
-        guard longest > limit else { return image.preparingForDisplay() ?? image }
+        guard longest > limit else {
+            // a small picture meant for the full-screen player: drawn bigger with a sharper resampler and its edges
+            // brought out, instead of being stretched soft on screen
+            if limit > 640, longest < 1000, let better = sharpened(image, toLongest: limit) { return better }
+            return image.preparingForDisplay() ?? image
+        }
         let scale = limit / longest
         return image.preparingThumbnail(of: CGSize(width: image.size.width * scale, height: image.size.height * scale)) ?? image
     }
