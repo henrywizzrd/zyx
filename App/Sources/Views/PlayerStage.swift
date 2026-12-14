@@ -430,7 +430,7 @@ struct PlayerLayer: View {
 
             ZStack {
                 if stage.mounted, !reduce {
-                    CoverImage(id: engine.current ?? "", radius: 0).transition(.identity)
+                    CoverImage(id: engine.current ?? "", radius: 0, large: true).transition(.identity)
                 }
             }
             .modifier(PlayerProgressReader { p in

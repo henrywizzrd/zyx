@@ -6,28 +6,47 @@ import ZYXCore
 struct CoverImage: View {
     let id: String
     var radius: CGFloat = 8
+    /// The full-screen player's cover: the list picture shows at once, then a sharper one takes its place.
+    var large = false
     /// The picture and the song it belongs to (a reused row never shows the song before's cover).
     @State private var image: (id: String, picture: UIImage)?
+    @State private var sharp: (id: String, picture: UIImage)?
     @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
+
+    /// The sharp picture when asked for and ready, otherwise the list picture.
+    private var picture: UIImage? {
+        if large {
+            if let sharp, sharp.id == id { return sharp.picture }
+            if let ready = ImageCache.peek(large: id) { return ready }
+        }
+        if let image, image.id == id { return image.picture }
+        return ImageCache.peek(song: id)
+    }
 
     var body: some View {
         Rectangle()
             .fill(dot.dn)
             .overlay {
                 // a cover already in memory shows in the first frame (no grey square while the cache is asked)
-                if let picture = (image?.id == id ? image?.picture : nil) ?? ImageCache.peek(song: id) {
+                if let picture {
                     Image(uiImage: picture).resizable().scaledToFill()
                 }
             }
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
             .task(id: id) {
+                let art = store.song(id).thumb.flatMap(URL.init(string:))
                 if let ready = ImageCache.peek(song: id) {
                     image = (id, ready)
-                    return
+                } else if let loaded = await ImageCache.shared.image(for: id, art: art) {
+                    image = (id, loaded)
                 }
-                let art = store.song(id).thumb.flatMap(URL.init(string:))
-                if let loaded = await ImageCache.shared.image(for: id, art: art) { image = (id, loaded) }
+                guard large else { return }
+                if let ready = ImageCache.peek(large: id) {
+                    sharp = (id, ready)
+                } else if let loaded = await ImageCache.shared.largeImage(for: id, art: art) {
+                    sharp = (id, loaded)
+                }
             }
     }
 }

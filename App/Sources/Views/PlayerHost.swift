@@ -251,7 +251,7 @@ struct OneHandPlayer: View {
                     Capsule().fill(dot.text2.opacity(0.6)).frame(width: 40, height: 5)
                         .position(x: W / 2, y: ins.top + 2)
 
-                    CoverImage(id: id, radius: 0)
+                    CoverImage(id: id, radius: 0, large: true)
                         .frame(width: coverW, height: coverH)
                         .clipShape(NotchCover(notchWidth: notchW, notchHeight: notchH))
                         .offset(x: m, y: coverTop)

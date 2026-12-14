@@ -37,6 +37,10 @@ final class PlayerEngine {
     private(set) var spinOn = false
     private(set) var sleepTimer = SleepTimer.off
     @ObservationIgnored private var spinState: SpinTap.State?
+    /// The item the 8D tap is on. The tap stays on it once made: switching 8D only tells the tap to glide in or out.
+    @ObservationIgnored private weak var spinItem: AVPlayerItem?
+    @ObservationIgnored private var spinAttaching = false
+    @ObservationIgnored private var rateGlide: Task<Void, Never>?
     @ObservationIgnored private var sleepTask: Task<Void, Never>?
 
     @ObservationIgnored private let library: LibraryStore
@@ -163,8 +167,26 @@ final class PlayerEngine {
         Log.add(.music, "speed → \(speed.rawValue) (\(speed.rate)x)")
         player.currentItem?.audioTimePitchAlgorithm = .varispeed
         player.defaultRate = speed.rate
-        if player.rate != 0 { player.rate = speed.rate }
-        updateNowPlaying()
+        // Glide to the new speed (a third of a second, like a record changing speed) instead of jumping there, so
+        // switching speeds quickly does not click. A new choice takes over from wherever the glide is.
+        rateGlide?.cancel()
+        guard player.rate != 0 else {
+            updateNowPlaying()
+            return
+        }
+        let from = player.rate, to = speed.rate
+        rateGlide = Task { [weak self] in
+            let steps = 14
+            for i in 1...steps {
+                try? await Task.sleep(for: .milliseconds(24))
+                guard !Task.isCancelled, let self else { return }
+                guard self.player.rate != 0 else { break }   // paused meanwhile: play() starts at the new speed
+                let t = Float(i) / Float(steps)
+                let eased = t * t * (3 - 2 * t)
+                self.player.rate = from + (to - from) * eased
+            }
+            self?.updateNowPlaying()
+        }
     }
 
     /// 8D on or off. The effect is put on the song playing and on every song after it.
@@ -172,22 +194,18 @@ final class PlayerEngine {
         guard on != spinOn else { return }
         spinOn = on
         Log.add(.music, "8D \(on ? "on" : "off")")
-        if on {
-            if let item = player.currentItem { attachSpin(to: item) }
-        } else {
-            // let the effect glide out (half a second) before the tap is taken off
-            spinState?.on = false
-            let item = player.currentItem
-            Task { [weak self] in
-                try? await Task.sleep(for: .milliseconds(700))
-                guard let self, !self.spinOn else { return }
-                item?.audioMix = nil
-                self.spinState = nil
-            }
+        // The tap already on this song just glides the effect in or out: nothing is put on or taken off the player,
+        // so switching 8D again and again stays smooth.
+        if let item = player.currentItem, item === spinItem, let state = spinState {
+            state.on = on
+        } else if on, let item = player.currentItem {
+            attachSpin(to: item)
         }
     }
 
     private func attachSpin(to item: AVPlayerItem) {
+        guard !spinAttaching else { return }
+        spinAttaching = true
         Task { [weak self] in
             // the audio track is known once the stream's header has been read
             var track: AVAssetTrack?
@@ -196,7 +214,14 @@ final class PlayerEngine {
                 if track != nil || Task.isCancelled { break }
                 try? await Task.sleep(for: .milliseconds(250))
             }
-            guard let self, self.spinOn, self.player.currentItem === item else { return }
+            guard let self else { return }
+            self.spinAttaching = false
+            guard self.player.currentItem === item else {
+                // another song started meanwhile: the tap goes on that one
+                if self.spinOn, let now = self.player.currentItem { self.attachSpin(to: now) }
+                return
+            }
+            guard self.spinOn else { return }
             guard let track else {
                 Log.add(.error, "8D: this stream has no audio track to work on")
                 return
@@ -208,6 +233,7 @@ final class PlayerEngine {
             }
             item.audioMix = mix
             self.spinState = state
+            self.spinItem = item
             Log.add(.music, "8D: tap on \(self.queue.current ?? "?")")
         }
     }

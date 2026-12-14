@@ -255,7 +255,7 @@ struct LibraryView: View {
         case .list:
             LazyVStack(spacing: 8) {
                 ForEach(Array(entries.enumerated()), id: \.element) { k, key in
-                    cell(key, layout: .list, width: 0).modifier(EnterIn(index: k))
+                    cell(key, layout: .list, width: 0).modifier(EnterIn(index: k, stamp: stamp))
                 }
             }
             .id(stamp)
@@ -263,7 +263,7 @@ struct LibraryView: View {
         case .columns:
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
                 ForEach(Array(entries.enumerated()), id: \.element) { k, key in
-                    cell(key, layout: .columns, width: 0).modifier(EnterIn(index: k))
+                    cell(key, layout: .columns, width: 0).modifier(EnterIn(index: k, stamp: stamp))
                 }
             }
             .id(stamp)
@@ -276,7 +276,7 @@ struct LibraryView: View {
             LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: gap, alignment: .top), count: cols), spacing: gap) {
                 ForEach(Array(entries.enumerated()), id: \.element) { k, key in
                     cell(key, layout: layout, width: 0)
-                        .modifier(EnterIn(index: k))
+                        .modifier(EnterIn(index: k, stamp: stamp))
                 }
             }
             .id(stamp)
@@ -593,16 +593,28 @@ private struct CoverWidthKey: PreferenceKey {
 /// The first 8 cells of a cover grid come in one after another, 40 ms apart (lab: FadeInDown.delay(k * 40), 260 ms).
 private struct EnterIn: ViewModifier {
     let index: Int
+    /// The arrangement this item belongs to (layout, order, filter).
+    let stamp: String
     @State private var shown = false
     @Environment(\.accessibilityReduceMotion) private var reduce
 
+    /// When the arrangement on screen was put up. Every item that appears with it comes in, one after another
+    /// (before, only the first 8 did, so the lower ones just stood there). An item that appears later, scrolled into
+    /// view, is simply there.
+    @MainActor private static var arranged: (stamp: String, at: Date) = ("", .distantPast)
+
     func body(content: Content) -> some View {
         content
-            .opacity(shown || index >= 8 || reduce ? 1 : 0)
-            .offset(y: shown || index >= 8 || reduce ? 0 : 12)
+            .opacity(shown || reduce ? 1 : 0)
+            .offset(y: shown || reduce ? 0 : 12)
             .onAppear {
-                guard !shown, index < 8, !reduce else { shown = true; return }
-                withAnimation(.easeOut(duration: 0.26).delay(Double(index) * 0.04)) { shown = true }
+                guard !shown else { return }
+                if Self.arranged.stamp != stamp { Self.arranged = (stamp, Date()) }
+                guard !reduce, Date().timeIntervalSince(Self.arranged.at) < 0.5 else {
+                    shown = true
+                    return
+                }
+                withAnimation(.easeOut(duration: 0.26).delay(Double(min(index, 18)) * 0.03)) { shown = true }
             }
     }
 }
