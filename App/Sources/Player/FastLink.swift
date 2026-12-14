@@ -140,6 +140,7 @@ actor FastLink {
         // every client failed: the saved player may be out of date, check it again for the next song
         checkedAt = nil
         UserDefaults.standard.set(0, forKey: Keys.checked)
+        Log.add(.error, "\(id): fast link, every client failed: \(notes.joined(separator: "; "))")
         throw Failure.noLink(notes.joined(separator: "; "))
     }
 
@@ -170,6 +171,8 @@ actor FastLink {
     }
 
     private func buildSession() async throws {
+        let timer = Log.timer()
+        defer { Log.add(.music, "fast session: player \(playerID ?? "none") sts \(signatureTimestamp.map(String.init) ?? "?") ready=\(context != nil) in \(timer.ms) ms") }
         let defaults = UserDefaults.standard
         var id = defaults.string(forKey: Keys.player)
         let age = Date().timeIntervalSince1970 - defaults.double(forKey: Keys.checked)
@@ -198,7 +201,9 @@ actor FastLink {
                 throw Failure.noPlayer("player code not downloaded")
             }
             timestamp = YTPlayerLink.signatureTimestamp(fromPlayerJS: js)
+            Log.add(.music, "fast session: player \(id) downloaded (\(js.count / 1024) KB) at \(timer.ms) ms, preparing…")
             let code = try Self.prepare(js)
+            Log.add(.music, "fast session: prepared (\(code.count / 1024) KB) at \(timer.ms) ms")
             Self.writePrepared(code, id: id)
             prepared = code
         }

@@ -28,12 +28,15 @@ final class LibraryStore {
     nonisolated private static var fileURL: URL { folder.appendingPathComponent("library.json") }
 
     init() {
-        if let data = try? Data(contentsOf: Self.fileURL),
-           let saved = try? JSONDecoder().decode(Library.self, from: data) {
-            library = saved
-        } else {
+        let timer = Log.timer()
+        let data = try? Data(contentsOf: Self.fileURL)
+        do {
+            library = try data.map { try JSONDecoder().decode(Library.self, from: $0) } ?? Library()
+        } catch {
+            Log.add(.error, "library file could not be read (\(data?.count ?? 0) bytes), starting empty: \(error)")
             library = Library()
         }
+        Log.add(.data, "library loaded in \(timer.ms) ms: \(library.songs.count) songs, \(library.playlists.count) playlists, \(library.plays.count) plays, \((data?.count ?? 0) / 1024) KB")
     }
 
     func song(_ id: String) -> Song { library.song(id) }
@@ -102,12 +105,14 @@ final class LibraryStore {
     }
 
     nonisolated private static func write(_ library: Library) {
+        let timer = Log.timer()
         do {
             try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
             let data = try JSONEncoder().encode(library)
             try data.write(to: fileURL, options: .atomic)
+            if timer.ms > 150 { Log.add(.data, "library saved in \(timer.ms) ms (\(data.count / 1024) KB, \(library.songs.count) songs, \(library.plays.count) plays)") }
         } catch {
-            print("Library save failed: \(error)")
+            Log.add(.error, "library save failed: \(error)")
         }
     }
 }

@@ -172,9 +172,17 @@ final class AccountStore {
         request.httpMethod = method
         if let body { request.httpBody = try JSONSerialization.data(withJSONObject: body) }
         if method != "GET" && !path.contains("/rpc/") { request.setValue("return=minimal", forHTTPHeaderField: "Prefer") }
-        let (data, response) = try await URLSession.shared.data(for: request)
-        try check(response, data)
-        return data
+        let timer = Log.timer()
+        let name = path.split(separator: "?").first.map(String.init) ?? path
+        do {
+            let (data, response) = try await URLSession.shared.data(for: request)
+            try check(response, data)
+            if timer.ms > 1500 { Log.add(.net, "supabase \(method) \(name): slow, \(timer.ms) ms") }
+            return data
+        } catch {
+            if !Task.isCancelled { Log.add(.net, "supabase \(method) \(name): failed after \(timer.ms) ms: \(error.localizedDescription)") }
+            throw error
+        }
     }
 
     func signOut() {

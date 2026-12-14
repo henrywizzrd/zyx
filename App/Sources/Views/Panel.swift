@@ -210,6 +210,20 @@ struct SettingsView: View {
                 }
                 VStack(alignment: .leading, spacing: 14) {
                     DotSectionTitle(text: "Test tools")
+                    NavigationLink(value: LogRoute.log) {
+                        HStack(spacing: 10) {
+                            Image(systemName: "doc.text.magnifyingglass").font(.system(size: 17, weight: .semibold))
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("App log").font(.dot(17, bold: true))
+                                Text("What the app did, with the place in the code. Copy it and send it.").font(.dot(14)).foregroundStyle(dot.text2)
+                                    .multilineTextAlignment(.leading)
+                            }
+                            Spacer(minLength: 0)
+                            Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundStyle(dot.text2)
+                        }
+                        .foregroundStyle(dot.text)
+                    }
+                    .buttonStyle(DotPressStyle())
                     toggle("Server fallback", "If the phone can't get a link, ask YouTubeKit's server",
                            isOn: Binding(get: { engine.serverFallback }, set: { engine.setServerFallback($0) }))
                     toggle("Fast links", "Ask YouTube directly with a session kept ready; off = YouTubeKit only",

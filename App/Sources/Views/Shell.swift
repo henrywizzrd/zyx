@@ -17,6 +17,10 @@ enum PanelRoute: String, Identifiable {
 final class UIState {
     var tab: AppTab = .home {
         didSet {
+            if tab != oldValue {
+                Log.add(.ui, "tab \(oldValue) → \(tab)\(returning ? " (edge swipe back)" : "")")
+                HitchWatch.shared.screen = "\(tab)"
+            }
             guard tab != oldValue, !returning else { return }
             history.append(oldValue)
             if history.count > 20 { history.removeFirst() }
@@ -44,9 +48,16 @@ final class UIState {
     func pathBinding(_ tab: AppTab) -> Binding<NavigationPath> {
         Binding(get: { self.paths[tab] ?? NavigationPath() }, set: { self.paths[tab] = $0 })
     }
-    var panelOpen = false
+    var panelOpen = false {
+        didSet { if panelOpen != oldValue { Log.add(.ui, panelOpen ? "account page opened" : "account page closed") } }
+    }
     var dockCollapsed = false
-    var route: PanelRoute?
+    var route: PanelRoute? {
+        didSet {
+            Log.add(.ui, route.map { "page \($0.rawValue) opened" } ?? "page closed")
+            HitchWatch.shared.screen = route.map { "page/\($0.rawValue)" } ?? "\(tab)"
+        }
+    }
     var focusSearch = 0
 }
 
@@ -152,6 +163,14 @@ struct AppShell: View {
             NavigationStack { PanelPage(route: route).musicDestinations() }.zyx(model)
         }
         .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
+        .onChange(of: showPlayer) { _, open in
+            Log.add(.ui, open ? "player opened (\(UserDefaults.standard.string(forKey: "player.look") ?? "vinyl"))" : "player closed")
+            HitchWatch.shared.screen = open ? "player" : "\(ui.tab)"
+        }
+        .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
+            Log.add(.ui, "\(ui.tab): pushed pages \(old) → \(new)")
+            HitchWatch.shared.screen = new > 0 ? "\(ui.tab) > page \(new)" : "\(ui.tab)"
+        }
     }
 
     private func closePanel() {

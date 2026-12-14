@@ -26,6 +26,8 @@ final class AppModel {
     let ui = UIState()
 
     init() {
+        Log.add(.app, "launch · memory \(Log.memoryMB()) MB")
+        HitchWatch.shared.start()
         ImageCache.useDiskCache()
         let store = LibraryStore()
         let downloads = DownloadManager(library: store)
@@ -55,11 +57,16 @@ struct RootView: View {
             }
         }
         .task {
-            try? await Task.sleep(for: .milliseconds(900))
+            try? await Task.sleep(for: .milliseconds(500))
             withAnimation(.easeOut(duration: 0.3)) { showSplash = false }
         }
         .task { await model.updates.check() }
-        .onChange(of: phase) { _, newPhase in
+        .onReceive(NotificationCenter.default.publisher(for: UIApplication.didReceiveMemoryWarningNotification)) { _ in
+            Log.add(.error, "memory warning · \(Log.memoryMB()) MB used")
+        }
+        .onChange(of: phase) { old, newPhase in
+            Log.add(.app, "scene \(old) → \(newPhase) · memory \(Log.memoryMB()) MB")
+            HitchWatch.shared.setActive(newPhase == .active)
             if newPhase != .active { model.store.saveNow() }
             if newPhase == .active { Task { await model.updates.check() } }
         }

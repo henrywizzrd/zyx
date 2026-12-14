@@ -40,6 +40,7 @@ final class PlayerEngine {
     @ObservationIgnored private var statusObservation: NSKeyValueObservation?
     @ObservationIgnored private var itemObservation: NSKeyValueObservation?
     @ObservationIgnored private var endObserver: NSObjectProtocol?
+    @ObservationIgnored private var stallObserver: NSObjectProtocol?
     @ObservationIgnored private var interruptionObserver: NSObjectProtocol?
     @ObservationIgnored private var loadTask: Task<Void, Never>?
     @ObservationIgnored private var artworkImage: UIImage?
@@ -248,6 +249,7 @@ final class PlayerEngine {
     // MARK: Loading
 
     private func load(_ id: String) {
+        Log.add(.music, "load \(id) \"\(library.song(id).title ?? "?")\" · queue \((queue.index ?? 0) + 1)/\(queue.ids.count) · shuffle \(shuffled) repeat \(repeatMode)")
         loadTask?.cancel()
         player.pause()
         player.replaceCurrentItem(with: nil)
@@ -269,6 +271,7 @@ final class PlayerEngine {
             timing = LoadTiming(linkSeconds: 0, prefetched: true)
             currentFromCache = false
             currentFast = false
+            Log.add(.music, "\(id): playing the downloaded file")
             begin(id: id, url: file, source: .downloaded, realDuration: nil)
             return
         }
@@ -279,6 +282,7 @@ final class PlayerEngine {
             timing = LoadTiming(linkSeconds: 0, prefetched: true)
             currentFromCache = true
             currentFast = false
+            Log.add(.music, "\(id): link from cache (fast=\(cached.fast == true), server=\(cached.viaServer), expires in \(Int((cached.expires ?? Date()).timeIntervalSinceNow / 60)) min, host \(cached.url.host ?? "?"))")
             begin(id: id, url: cached.url, source: cached.viaServer ? .server : .phone, realDuration: cached.duration)
             return
         }
@@ -293,9 +297,11 @@ final class PlayerEngine {
                 self.timing = LoadTiming(linkSeconds: Date().timeIntervalSince(started), prefetched: prefetching)
                 self.currentFromCache = false
                 self.currentFast = resolved.fast == true
+                Log.add(.music, "\(id): link ready in \(Int(Date().timeIntervalSince(started) * 1000)) ms (fast=\(resolved.fast == true), server=\(resolved.viaServer), shared a request already running=\(prefetching), itag \(URLComponents(url: resolved.url, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "itag" }?.value ?? "?"), host \(resolved.url.host ?? "?"))")
                 self.begin(id: id, url: resolved.url, source: resolved.viaServer ? .server : .phone, realDuration: resolved.duration)
             } catch {
                 guard let self, !Task.isCancelled else { return }
+                Log.add(.error, "\(id): no link after \(Int(Date().timeIntervalSince(started) * 1000)) ms: \(error.localizedDescription)")
                 self.isLoading = false
                 self.error = error.localizedDescription
                 self.updateNowPlaying()
@@ -358,6 +364,13 @@ final class PlayerEngine {
             let seconds = item.duration.seconds
             Task { @MainActor [weak self] in self?.itemStatusChanged(failed: failed, message: message, seconds: seconds) }
         }
+        if let stallObserver { NotificationCenter.default.removeObserver(stallObserver) }
+        stallObserver = NotificationCenter.default.addObserver(
+            forName: AVPlayerItem.playbackStalledNotification, object: item, queue: .main
+        ) { [weak item] _ in
+            let event = item?.accessLog()?.events.last
+            Log.add(.music, "playback stalled · stalls \(event?.numberOfStalls ?? -1) · observed \(Int((event?.observedBitrate ?? 0) / 1000)) kbps · indicated \(Int((event?.indicatedBitrate ?? 0) / 1000)) kbps")
+        }
         endObserver = NotificationCenter.default.addObserver(
             forName: AVPlayerItem.didPlayToEndTimeNotification, object: item, queue: .main
         ) { [weak self] _ in
@@ -379,12 +392,15 @@ final class PlayerEngine {
         itemObservation = nil
         if let endObserver { NotificationCenter.default.removeObserver(endObserver) }
         endObserver = nil
+        if let stallObserver { NotificationCenter.default.removeObserver(stallObserver) }
+        stallObserver = nil
         if let boundaryObserver { player.removeTimeObserver(boundaryObserver) }
         boundaryObserver = nil
     }
 
     private func itemStatusChanged(failed: Bool, message: String?, seconds: Double) {
         if failed {
+            Log.add(.error, "AVPlayerItem failed for \(queue.current ?? "?"): \(message ?? "no message") · from cache=\(currentFromCache) fast=\(currentFast) · \(player.currentItem?.errorLog()?.events.last.map { "errorLog status \($0.errorStatusCode) \($0.errorDomain) \($0.errorComment ?? "")" } ?? "no errorLog")")
             // An address fetched ahead may have stopped working (new network, expired): fetch a fresh one once.
             if currentFromCache, let id = queue.current {
                 currentFromCache = false
@@ -411,6 +427,7 @@ final class PlayerEngine {
     private func songEnded() {
         guard !endHandled else { return }
         endHandled = true
+        Log.add(.music, "ended \(queue.current ?? "?") at \(Int(position))/\(Int(duration)) s · has next \(queue.hasNext)")
         if repeatMode == .one {
             seek(to: 0)
             player.play()
@@ -462,6 +479,7 @@ final class PlayerEngine {
         if status == .playing {
             if let readyAt = linkReadyAt {
                 timing.soundSeconds = Date().timeIntervalSince(readyAt)
+                Log.add(.music, "\(queue.current ?? "?"): sound \(Int(Date().timeIntervalSince(readyAt) * 1000)) ms after the link (link took \(Int((timing.linkSeconds ?? 0) * 1000)) ms, ready ahead=\(timing.prefetched))")
                 linkReadyAt = nil
                 isLoading = false
             }
@@ -485,8 +503,10 @@ final class PlayerEngine {
     private func interrupted(type: AVAudioSession.InterruptionType?, shouldResume: Bool) {
         switch type {
         case .began:
+            Log.add(.music, "audio interrupted (was playing=\(isPlaying))")
             resumeAfterInterruption = isPlaying
         case .ended:
+            Log.add(.music, "interruption ended (resume=\(resumeAfterInterruption && shouldResume))")
             if resumeAfterInterruption && shouldResume { resume() }
             resumeAfterInterruption = false
         default:

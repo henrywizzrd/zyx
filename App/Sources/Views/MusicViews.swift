@@ -33,6 +33,7 @@ extension View {
         .navigationDestination(for: SongListKind.self) { SongListView(kind: $0) }
         .navigationDestination(for: UUID.self) { PlaylistView(id: $0) }
         .navigationDestination(for: ImportRoute.self) { _ in ImportView() }
+        .navigationDestination(for: LogRoute.self) { _ in LogView() }
     }
 }
 

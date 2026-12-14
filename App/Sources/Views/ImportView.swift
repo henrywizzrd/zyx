@@ -177,6 +177,7 @@ struct ImportView: View {
         guard !busy, !text.isEmpty else { return }
         UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
         step = .reading
+        Log.add(.data, "import: start \(PI.youTubeList(text) != nil ? "YouTube" : "Spotify") link \(text.prefix(80))")
         job = Task { @MainActor in
             if let ref = PI.youTubeList(text) {
                 await importYouTube(ref)
@@ -189,18 +190,21 @@ struct ImportView: View {
     /// YouTube Music: the songs are already in ZYX's catalogue, so no matching: copy them in order (up to 1000).
     private func importYouTube(_ ref: PI.Ref) async {
         guard let list = try? await PlaylistImporter.youTube(ref) else {
+            Log.add(.error, "import: the link could not be read")
             step = .failed(Self.badLink)
             return
         }
         guard !Task.isCancelled else { return }
         guard !list.songs.isEmpty else { step = .failed("This playlist has no songs."); return }
         let id = save(name: list.title, songs: list.songs.map { Optional($0) })
+        Log.add(.data, "import: YouTube \(ref.kind.rawValue) \"\(list.title)\" added \(list.songs.count) songs")
         step = .done(Result(name: list.title, playlist: id, added: list.songs.count, total: list.songs.count,
                             repeats: [], missing: [], cut: nil, shared: nil))
     }
 
     private func importSpotify(_ text: String) async {
         guard let list = await PlaylistImporter.spotifyList(text) else {
+            Log.add(.error, "import: the link could not be read")
             step = .failed(Self.badLink)
             return
         }
@@ -212,6 +216,7 @@ struct ImportView: View {
         }
         guard !Task.isCancelled else { return }
         let outcome = PI.outcome(tracks: list.tracks, matches: matches)
+        Log.add(.data, "import: Spotify \"\(list.name)\" read \(list.tracks.count)/\(list.total), added \(outcome.songIDs.count), repeats \(outcome.repeats.count), not found \(outcome.missing.count), cut \(list.cut.map { "at \($0.at) wait \($0.waitSeconds ?? 0)s" } ?? "no")")
         let id = save(name: list.name, songs: matches)
         step = .done(Result(name: list.name, playlist: id, added: outcome.songIDs.count, total: list.tracks.count,
                             repeats: outcome.repeats, missing: outcome.missing, cut: list.cut,

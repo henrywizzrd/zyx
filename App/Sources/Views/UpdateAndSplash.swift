@@ -73,30 +73,16 @@ struct UpdateBanner: View {
     }
 }
 
-/// Shown for a moment when the app starts: the ZYX wordmark with its red dot blinking once, then it fades away.
+/// The app's own loading screen: exactly the picture of the iOS launch screen (the ZX AL logo, 200 pt, in the middle of
+/// the whole screen, on cream / near-black: the LaunchLogo and LaunchBackground assets, as on ZYX Lab), so the two
+/// look like one screen. It fades into the app (14/12, Tyson: it used to be the ZYX wordmark, a second, different screen).
 struct SplashView: View {
-    @Environment(\.dot) private var dot
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var dotOn = false
-
     var body: some View {
         ZStack {
-            dot.bg.ignoresSafeArea()
-            HStack(alignment: .top, spacing: 6) {
-                Text("ZYX").font(.dot(76, bold: true)).foregroundStyle(dot.text)
-                Circle()
-                    .fill(dot.red)
-                    .frame(width: 13, height: 13)
-                    .padding(.top, 12)
-                    .opacity(dotOn ? 1 : 0)
-            }
+            Color("LaunchBackground")
+            Image("LaunchLogo").resizable().frame(width: 200, height: 200)
         }
-        .onAppear {
-            if reduceMotion { dotOn = true; return }
-            withAnimation(.easeOut(duration: 0.18).delay(0.15)) { dotOn = true }
-            withAnimation(.easeOut(duration: 0.12).delay(0.45)) { dotOn = false }
-            withAnimation(.easeOut(duration: 0.12).delay(0.62)) { dotOn = true }
-        }
+        .ignoresSafeArea()
         .accessibilityHidden(true)
     }
 }

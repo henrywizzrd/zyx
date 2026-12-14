@@ -33,17 +33,21 @@ enum StreamResolver {
             do {
                 let (resolved, trace) = try await FastLink.shared.resolve(id: id)
                 await LinkLog.shared.record("Fast: \(trace.text)")
+                Log.add(.music, "\(id): fast link · \(trace.text)")
                 return resolved
             } catch {
                 if Task.isCancelled { throw error }
                 fastNote = " (fast path: \(error.localizedDescription))"
+                Log.add(.error, "\(id): fast link failed after \(Self.ms(since: started)) ms: \(error.localizedDescription)")
             }
         }
         do {
             let resolved = try await attempt(id: id, methods: [.local], viaServer: false)
             await LinkLog.shared.record("YouTubeKit: \(Self.ms(since: started)) ms\(fastNote)")
+            Log.add(.music, "\(id): YouTubeKit link in \(Self.ms(since: started)) ms (from the start, fast path included)")
             return resolved
         } catch {
+            Log.add(.error, "\(id): YouTubeKit local failed after \(Self.ms(since: started)) ms: \(error) · server fallback \(allowServer)")
             guard allowServer, !Task.isCancelled else { throw error }
             let resolved = try await attempt(id: id, methods: [.remote], viaServer: true)
             await LinkLog.shared.record("YouTubeKit server: \(Self.ms(since: started)) ms\(fastNote)")

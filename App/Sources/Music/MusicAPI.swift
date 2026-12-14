@@ -166,10 +166,26 @@ enum MusicAPI {
         request.setValue("https://music.youtube.com", forHTTPHeaderField: "Origin")
         request.setValue("https://music.youtube.com/", forHTTPHeaderField: "Referer")
         request.timeoutInterval = 15
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let timer = Log.timer()
+        let what = "ytmusic \(endpoint) \(fields["browseId"] ?? fields["query"] ?? fields["videoId"] ?? (fields["continuation"] == nil ? "" : "continuation"))"
+        let result: (Data, URLResponse)
+        do {
+            result = try await URLSession.shared.data(for: request)
+        } catch {
+            if !Task.isCancelled { Log.add(.net, "\(what): failed after \(timer.ms) ms: \(error.localizedDescription)") }
+            throw error
+        }
+        let (data, response) = result
         let code = (response as? HTTPURLResponse)?.statusCode ?? 0
-        guard (200...299).contains(code) else { throw Failure.http(code) }
-        guard let json = JSONWalk.parse(data) else { throw Failure.unreadable }
+        guard (200...299).contains(code) else {
+            Log.add(.net, "\(what): HTTP \(code) after \(timer.ms) ms")
+            throw Failure.http(code)
+        }
+        if timer.ms > 1500 { Log.add(.net, "\(what): slow, \(timer.ms) ms, \(data.count / 1024) KB") }
+        guard let json = JSONWalk.parse(data) else {
+            Log.add(.net, "\(what): answer is not JSON (\(data.count) bytes)")
+            throw Failure.unreadable
+        }
         return json
     }
 }
