@@ -38,6 +38,9 @@ struct LibraryView: View {
     @AppStorage("library.onlyDownloaded") private var onlyDownloaded = false
     @AppStorage("library.az") private var alphabetical = false
     @State private var dragging: UUID?
+    /// The raised knob of the Profile / Playlists switch and of the profile's three tabs: one shape each, which
+    /// glides to the side you tap (as the Song / Feed switch on Home does).
+    @Namespace private var knobs
     @State private var coverWidth: CGFloat = 160
     @State private var naming = false
     @State private var newName = ""
@@ -51,7 +54,7 @@ struct LibraryView: View {
                     HStack { ZyxWordmark(); Spacer() }
                     Text("Library").font(.dot(30, bold: true)).foregroundStyle(dot.text)
                 }
-                .padding(.top, 4)
+                .tabHeaderRow()
                 .padding(.bottom, 6)
                 hero
                 switcher
@@ -155,8 +158,8 @@ struct LibraryView: View {
 
     private var switcher: some View {
         HStack(spacing: 4) {
-            side("Profile", on: profile) { profile = true }
-            side("Playlists", on: !profile) { profile = false }
+            side("Profile", on: profile) { withAnimation(.spring(duration: 0.34, bounce: 0.18)) { profile = true } }
+            side("Playlists", on: !profile) { withAnimation(.spring(duration: 0.34, bounce: 0.18)) { profile = false } }
         }
         .padding(4)
         .background(DotRecessed(radius: 25))
@@ -166,9 +169,11 @@ struct LibraryView: View {
         Button(action: action) {
             Text(title).font(.dot(19, bold: on)).foregroundStyle(on ? dot.text : dot.text2)
                 .frame(maxWidth: .infinity, minHeight: 42)
-                .background { if on { DotRaised(radius: 21) } }
+                .background { if on { DotRaised(radius: 21).matchedGeometryEffect(id: "side", in: knobs) } }
+                .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 
     // MARK: Playlists
@@ -208,7 +213,7 @@ struct LibraryView: View {
             .padding(.horizontal, 14)
             .frame(height: 46)
             .background(DotRecessed(radius: 23))
-            Button { onlyDownloaded.toggle() } label: {
+            Button { withAnimation(.easeOut(duration: 0.18)) { onlyDownloaded.toggle() } } label: {
                 Image(systemName: onlyDownloaded ? "arrow.down.circle.fill" : "arrow.down.circle")
                     .font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
                     .frame(width: 46, height: 46)
@@ -231,7 +236,10 @@ struct LibraryView: View {
             }
             .buttonStyle(DotPressStyle())
             .accessibilityLabel(alphabetical ? "Order: A to Z" : "Order: custom")
-            Button { layoutRaw = layout.next.rawValue } label: {
+            Button {
+                UISelectionFeedbackGenerator().selectionChanged()
+                withAnimation(.easeOut(duration: 0.18)) { layoutRaw = layout.next.rawValue }
+            } label: {
                 Image(systemName: layout.symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
                     .frame(width: 46, height: 46).background(DotRaised(radius: 23))
             }
@@ -240,15 +248,26 @@ struct LibraryView: View {
         }
 
         let entries = libraryEntries()
+        // A new layout, order or filter builds the list again, and its first rows come in one after another
+        // (14/12, Tyson: the change used to just snap).
+        let stamp = "\(layout.rawValue)|\(alphabetical)|\(onlyDownloaded)"
         switch layout {
         case .list:
             LazyVStack(spacing: 8) {
-                ForEach(entries, id: \.self) { key in cell(key, layout: .list, width: 0) }
+                ForEach(Array(entries.enumerated()), id: \.element) { k, key in
+                    cell(key, layout: .list, width: 0).modifier(EnterIn(index: k))
+                }
             }
+            .id(stamp)
+            .transition(.opacity)
         case .columns:
             LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
-                ForEach(entries, id: \.self) { key in cell(key, layout: .columns, width: 0) }
+                ForEach(Array(entries.enumerated()), id: \.element) { k, key in
+                    cell(key, layout: .columns, width: 0).modifier(EnterIn(index: k))
+                }
             }
+            .id(stamp)
+            .transition(.opacity)
         case .covers2, .covers3:
             // each cover takes its column's width by itself (build 56 passed a width measured through a preference,
             // and on the phone only the names showed, no covers)
@@ -260,7 +279,8 @@ struct LibraryView: View {
                         .modifier(EnterIn(index: k))
                 }
             }
-            .id(layout)
+            .id(stamp)
+            .transition(.opacity)
         }
     }
 
@@ -387,12 +407,13 @@ struct LibraryView: View {
     @ViewBuilder private var profilePage: some View {
         HStack(spacing: 4) {
             ForEach(0..<3, id: \.self) { i in
-                Button { profileTab = i } label: {
+                Button { withAnimation(.spring(duration: 0.34, bounce: 0.18)) { profileTab = i } } label: {
                     Image(systemName: ["text.bubble", "arrow.2.squarepath", "paperplane"][i])
                         .font(.system(size: 17, weight: .semibold))
                         .foregroundStyle(profileTab == i ? dot.text : dot.text2)
                         .frame(width: 60, height: 38)
-                        .background { if profileTab == i { DotRaised(radius: 19) } }
+                        .background { if profileTab == i { DotRaised(radius: 19).matchedGeometryEffect(id: "tab", in: knobs) } }
+                        .contentShape(Capsule())
                 }
                 .buttonStyle(DotPressStyle())
                 .accessibilityLabel(["Posts", "Reposts", "Sent"][i])

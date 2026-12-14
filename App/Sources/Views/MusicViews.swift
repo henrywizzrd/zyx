@@ -30,6 +30,8 @@ extension View {
         }
         .navigationDestination(for: ProfileRoute.self) { ProfileView(route: $0) }
         .navigationDestination(for: ChartRoute.self) { ChartListView(route: $0) }
+        .navigationDestination(for: CardsRoute.self) { CardGridView(route: $0) }
+        .navigationDestination(for: TopArtistsRoute.self) { _ in TopArtistsView() }
         .navigationDestination(for: SongListKind.self) { SongListView(kind: $0) }
         .navigationDestination(for: UUID.self) { PlaylistView(id: $0) }
         .navigationDestination(for: ImportRoute.self) { _ in ImportView() }
@@ -192,8 +194,8 @@ struct SearchView: View {
                 field
                 AvatarButton()
             }
+            .tabHeaderRow()
             .padding(.horizontal, 18)
-            .padding(.top, 4)
             .padding(.bottom, 10)
 
             ScrollViewReader { proxy in

@@ -223,5 +223,14 @@ extension DotHeader where Trailing == EmptyView {
     }
 }
 
+extension View {
+    /// The top row of a tab (ZYX at the left, the avatar at the right when there is one): the same height and the
+    /// same place on every tab, so the wordmark does not jump when the tab changes (14/12, Tyson: Library's sat
+    /// 7 pt higher than Home's, its row being only as tall as its title).
+    func tabHeaderRow() -> some View {
+        frame(height: 52).padding(.top, 4)
+    }
+}
+
 /// Space left at the bottom of every page so the last row can scroll above the dock and mini player.
 let dockClearance: CGFloat = 170

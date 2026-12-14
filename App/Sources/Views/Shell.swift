@@ -762,7 +762,7 @@ struct LiveView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
-            HStack { ZyxWordmark(); Spacer(); AvatarButton() }
+            HStack { ZyxWordmark(); Spacer(); AvatarButton() }.tabHeaderRow()
             Text("Live").font(.dot(34, bold: true)).foregroundStyle(dot.text)
             VStack(alignment: .leading, spacing: 8) {
                 Image(systemName: "dot.radiowaves.left.and.right").font(.system(size: 28, weight: .semibold)).foregroundStyle(dot.text)
@@ -775,7 +775,6 @@ struct LiveView: View {
             Spacer()
         }
         .padding(.horizontal, 18)
-        .padding(.top, 8)
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
     }

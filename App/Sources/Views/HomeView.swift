@@ -88,8 +88,8 @@ struct HomeView: View {
             }
             HomeSwitch(feed: $showFeed, small: small) { withAnimation(.spring(duration: 0.3, bounce: 0.1)) { small = false } }
         }
+        .tabHeaderRow()
         .padding(.horizontal, 18)
-        .padding(.top, 4)
         .padding(.bottom, 10)
         .background(
             LinearGradient(stops: [.init(color: dot.bg, location: 0.7), .init(color: dot.bg.opacity(0), location: 1)],
@@ -149,25 +149,27 @@ struct HomeView: View {
             }
             .onAppear { engine.ensureTitles(history) }
         }
-        // For right now: pages of three (one wide, two small); reaching the last page loads more playlists.
+        // For right now: the first three (one wide, two small) and See all, as in Trending (14/12, Tyson: no more
+        // swiping sideways through pages). A second batch is fetched once so See all has more to show.
         if shows("moments"), let moments, !moments.isEmpty {
             let slot = Moments.now(job: job)
             section("For right now", sub: slot.title) {
-                PagedRow(pages: Self.chunks(moments, 3), onEnd: { moreMoments(slot) }) { page in
-                    VStack(spacing: 12) {
-                        momentCard(page[0], big: true).frame(height: 170)
-                        HStack(spacing: 12) {
-                            if page.count > 1 { momentCard(page[1], big: false) }
-                            if page.count > 2 { momentCard(page[2], big: false) } else { Color.clear }
-                        }
-                        .frame(height: 150)
+                VStack(spacing: 12) {
+                    momentCard(moments[0], big: true).frame(height: 170)
+                    HStack(spacing: 12) {
+                        if moments.count > 1 { momentCard(moments[1], big: false) }
+                        if moments.count > 2 { momentCard(moments[2], big: false) } else { Color.clear }
+                    }
+                    .frame(height: 150)
+                    if moments.count > 3 {
+                        seeAll(moments.count, CardsRoute(cards: moments, title: "For right now"))
                     }
                 }
-                .frame(height: 332)
+                .onAppear { if momentQuery < 2 { moreMoments(slot) } }
             }
         }
         if shows("trending"), let trending, trending.songs.count >= 3 { trendingSection(trending) }
-        let tops = store.topArtists(days: 365, limit: artistLimit)
+        let tops = store.topArtists(days: 365, limit: 50)
         if shows("artists"), !tops.isEmpty { artistsSection(tops) }
         if shows("recommended"), !mixes.isEmpty { recommended }
         // Playlist picks: seven at first, more arrive as you swipe left.
@@ -280,11 +282,7 @@ struct HomeView: View {
                 }
             }
             .frame(height: 312)
-            NavigationLink(value: ChartRoute(songs: t.songs, title: "Trending · \(HomeData.regionName(t.region))")) {
-                Text("See all \(t.songs.count)").font(.dot(17, bold: true)).foregroundStyle(dot.text)
-                    .frame(maxWidth: .infinity, minHeight: 44).background(DotRecessed(radius: 22))
-            }
-            .buttonStyle(DotPressStyle())
+            seeAll(t.songs.count, ChartRoute(songs: t.songs, title: "Trending · \(HomeData.regionName(t.region))"))
         }
     }
 
@@ -296,42 +294,18 @@ struct HomeView: View {
         }, primaryAction: { engine.play(items: items, start: i) }, item: item)
     }
 
-    /// Top artists: the first page is the top artist large with the 2nd and 3rd under it; swiping left shows pages
-    /// of six (two columns, three rows), and more artists keep coming from your history.
+    /// Top artists: the top artist large with the 2nd and 3rd under it, and See all for the rest (14/12, Tyson: no
+    /// more swiping sideways through pages).
     private func artistsSection(_ tops: [(artist: String, plays: Int, seed: String)]) -> some View {
-        let rest = Array(tops.dropFirst(3))
-        let pages: [[(artist: String, plays: Int, seed: String)]] = [Array(tops.prefix(3))] + Self.chunks(rest, 6)
-        return section("Top artists") {
-            PagedRow(pages: Array(pages.enumerated()), onEnd: { if tops.count >= artistLimit { artistLimit += 12 } }) { entry in
-                let page = entry.element
-                if entry.offset == 0 {
-                    VStack(spacing: 12) {
-                        ArtistCard(name: page[0].artist, plays: page[0].plays, seed: page[0].seed, big: true)
-                        HStack(spacing: 12) {
-                            if page.count > 1 { ArtistCard(name: page[1].artist, plays: page[1].plays, seed: page[1].seed, big: false) }
-                            if page.count > 2 { ArtistCard(name: page[2].artist, plays: page[2].plays, seed: page[2].seed, big: false) } else { Color.clear }
-                        }
-                        Spacer(minLength: 0)
-                    }
-                } else {
-                    VStack(spacing: 12) {
-                        ForEach(0..<3, id: \.self) { row in
-                            HStack(spacing: 12) {
-                                ForEach(0..<2, id: \.self) { col in
-                                    let i = row * 2 + col
-                                    if i < page.count {
-                                        ArtistCard(name: page[i].artist, plays: page[i].plays, seed: page[i].seed, big: false)
-                                    } else {
-                                        Color.clear.frame(height: 72)
-                                    }
-                                }
-                            }
-                        }
-                        Spacer(minLength: 0)
-                    }
+        section("Top artists") {
+            VStack(spacing: 12) {
+                ArtistCard(name: tops[0].artist, plays: tops[0].plays, seed: tops[0].seed, big: true)
+                HStack(spacing: 12) {
+                    if tops.count > 1 { ArtistCard(name: tops[1].artist, plays: tops[1].plays, seed: tops[1].seed, big: false) }
+                    if tops.count > 2 { ArtistCard(name: tops[2].artist, plays: tops[2].plays, seed: tops[2].seed, big: false) } else { Color.clear.frame(height: 72) }
                 }
+                if tops.count > 3 { seeAll(tops.count, TopArtistsRoute()) }
             }
-            .frame(height: 310)
         }
     }
 
@@ -378,6 +352,15 @@ struct HomeView: View {
 
     static func chunks<T>(_ items: [T], _ size: Int) -> [[T]] {
         stride(from: 0, to: items.count, by: size).map { Array(items[$0..<min($0 + size, items.count)]) }
+    }
+
+    /// The pressed-in "See all N" bar under a section's first cards.
+    private func seeAll<Route: Hashable>(_ count: Int, _ route: Route) -> some View {
+        NavigationLink(value: route) {
+            Text("See all \(count)").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                .frame(maxWidth: .infinity, minHeight: 44).background(DotRecessed(radius: 22))
+        }
+        .buttonStyle(DotPressStyle())
     }
 
     private func section<Content: View>(_ title: String, sub: String? = nil, @ViewBuilder content: () -> Content) -> some View {
@@ -698,6 +681,68 @@ struct PagedRow<Item, Page: View>: View {
         .scrollTargetBehavior(.viewAligned)
         .scrollIndicators(.hidden)
         .padding(.horizontal, -18)
+    }
+}
+
+/// For right now's See all: every playlist found for this hour, two to a row.
+struct CardsRoute: Hashable {
+    let cards: [HomeData.Card]
+    let title: String
+}
+
+struct CardGridView: View {
+    let route: CardsRoute
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                DotHeader(title: route.title, showsBack: true)
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                    ForEach(route.cards, id: \.id) { card in
+                        NavigationLink(value: MusicRoute.playlist(id: card.id, title: card.title)) {
+                            PictureCard(url: card.thumb.flatMap(URL.init(string:)), title: card.title, sub: card.subtitle, big: false)
+                                .frame(height: 150)
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, dockClearance)
+        }
+        .scrollIndicators(.hidden)
+        .dockCollapsesOnScroll()
+        .background(dot.bg)
+        .toolbar(.hidden, for: .navigationBar)
+    }
+}
+
+/// Top artists' See all: up to fifty from the last year, two to a row.
+struct TopArtistsRoute: Hashable {}
+
+struct TopArtistsView: View {
+    @Environment(LibraryStore.self) private var store
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        let tops = store.topArtists(days: 365, limit: 50)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 14) {
+                DotHeader(title: "Top artists", showsBack: true)
+                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
+                    ForEach(Array(tops.enumerated()), id: \.offset) { _, top in
+                        ArtistCard(name: top.artist, plays: top.plays, seed: top.seed, big: false)
+                    }
+                }
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, dockClearance)
+        }
+        .scrollIndicators(.hidden)
+        .dockCollapsesOnScroll()
+        .background(dot.bg)
+        .toolbar(.hidden, for: .navigationBar)
     }
 }
 
