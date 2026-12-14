@@ -181,9 +181,9 @@ final class PlayerEngine {
         }
         let to = speed.rate
         rateGlide = Task { [weak self] in
-            // Tapping through the speeds: the song keeps playing as it is until the taps stop (0.4 s), then changes
+            // Tapping through the speeds: the song keeps playing as it is until the taps stop (0.7 s), then changes
             // once to the speed that was left chosen (14/12, Tyson). Back on the speed it already plays at: nothing.
-            try? await Task.sleep(for: .milliseconds(400))
+            try? await Task.sleep(for: .milliseconds(700))
             guard !Task.isCancelled, let self else { return }
             guard self.player.rate != 0, abs(self.player.rate - to) > 0.001 else {
                 self.player.volume = 1
