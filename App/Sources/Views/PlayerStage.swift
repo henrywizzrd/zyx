@@ -27,6 +27,8 @@ final class PlayerStage {
     /// Where the open player shows its cover, in screen points (set by a player whose cover the flying cover lands
     /// on; the vinyl player has none: its record rolls in).
     var cover: CGRect = .zero
+    /// The notch cut out of that cover's bottom right corner (width, height), if it has one.
+    var coverNotch: CGSize = .zero
     @ObservationIgnored var screenHeight: CGFloat = 852
 
     // lab: spring { damping 24, stiffness 210 } to open (never past the end: the views clamp p),
@@ -208,6 +210,7 @@ private struct PlayerArtMorph: ViewModifier, Animatable {
     let size: CGSize
     let cover: CGRect?
     let coverRadius: CGFloat
+    var notch: CGSize = .zero
 
     var animatableData: CGFloat {
         get { p }
@@ -224,12 +227,23 @@ private struct PlayerArtMorph: ViewModifier, Animatable {
         let endRadius = cover == nil ? 48 : coverRadius * frame.scale
         let left = Ramp.mix(from.height / 2, endRadius, p)
         let right = Ramp.mix(9, endRadius, p)
-        content
-            .frame(width: max(1, Ramp.mix(from.width, to.width, p)), height: max(1, Ramp.mix(from.height, to.height, p)))
-            .clipShape(UnevenRoundedRectangle(topLeadingRadius: left, bottomLeadingRadius: left,
+        let w = max(1, Ramp.mix(from.width, to.width, p)), h = max(1, Ramp.mix(from.height, to.height, p))
+        // The landing cover has a notch for the buttons: it is cut into the flying cover as it grows (from 30% of the
+        // way), so the buttons under it are never covered and then uncovered at the end.
+        let grown = end.width > 1 ? w / end.width : 0
+        let cut = Ramp.at(p, [0.3, 0.75], [0, 1]) * grown
+        let outline: AnyShape = cover != nil && notch.width > 1 && cut > 0.2 && w > 120 && h > 120
+            ? AnyShape(NotchCover(notchWidth: notch.width * cut, notchHeight: notch.height * cut,
+                                  r: right, ro: 24 * cut, ri: 22 * cut))
+            : AnyShape(UnevenRoundedRectangle(topLeadingRadius: left, bottomLeadingRadius: left,
                                               bottomTrailingRadius: right, topTrailingRadius: right, style: .continuous))
+        // With a landing place the flying cover is the only cover on screen until it lands (the player's own cover is
+        // hidden until then: build 61 showed both, one small and one large); they swap in the last stretch.
+        content
+            .frame(width: w, height: h)
+            .clipShape(outline)
             .offset(x: Ramp.mix(from.minX, to.minX, p), y: Ramp.mix(from.minY, to.minY, p))
-            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.45, 0.75], [1, 0])))
+            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.9, 1], [1, 0])))
     }
 }
 
@@ -252,7 +266,25 @@ private struct HiddenUnderPlayer: ViewModifier {
     }
 }
 
+/// A player's own cover while the flying cover is on its way: hidden, then swapped in as the flying one lands.
+private struct LandingCover: ViewModifier {
+    @Environment(\.accessibilityReduceMotion) private var reduce
+
+    func body(content: Content) -> some View {
+        if reduce {
+            content   // no flying cover with Reduce Motion
+        } else {
+            content.modifier(PlayerProgressReader { p in
+                DockMorph(c: p) { p in .init(opacity: Double(min(1, max(0, (p - 0.9) / 0.1)))) }
+            })
+        }
+    }
+}
+
 extension View {
+    /// For the cover the flying cover lands on (see PlayerStage.cover).
+    func landsFlyingCover() -> some View { modifier(LandingCover()) }
+
     /// The app is not read out while the player covers it.
     func hiddenUnderPlayer() -> some View { modifier(HiddenUnderPlayer()) }
 
@@ -318,7 +350,7 @@ struct PlayerLayer: View {
                 }
             }
             .modifier(PlayerProgressReader { p in
-                PlayerArtMorph(p: p, from: art, window: from, size: size, cover: cover, coverRadius: 30)
+                PlayerArtMorph(p: p, from: art, window: from, size: size, cover: cover, coverRadius: 30, notch: stage.coverNotch)
             })
             .allowsHitTesting(false)
             .accessibilityHidden(true)
@@ -331,7 +363,9 @@ struct PlayerLayer: View {
         .onChange(of: insets.top, initial: true) { _, v in if !stage.lit { top = v } }
         .task(id: engine.current == nil) {
             guard engine.current != nil else { return }
-            try? await Task.sleep(for: .seconds(2))
+            // soon after the first song starts (build 61: the player was opened 1 s after the song, before the 2 s
+            // were up, and building it at the tap cost 115 ms of the opening)
+            try? await Task.sleep(for: .milliseconds(400))
             if !Task.isCancelled { stage.prewarm() }
         }
     }

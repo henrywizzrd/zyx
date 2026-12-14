@@ -39,6 +39,20 @@ final class AppModel {
     }
 }
 
+/// iOS keeps a picture of the launch screen and goes on showing it after an update changes the launch screen (build 61:
+/// the old ZX AL logo showed first, then the new one). Removing that picture once per build makes iOS draw it again;
+/// the new one shows from the launch after this one. The folder is the app's own (Library/SplashBoard); this is a
+/// widely used workaround, not a documented API.
+enum LaunchScreenCache {
+    static func refreshIfNewBuild() {
+        let build = Bundle.main.infoDictionary?["CFBundleVersion"] as? String ?? ""
+        let key = "launchScreenBuild"
+        guard UserDefaults.standard.string(forKey: key) != build else { return }
+        try? FileManager.default.removeItem(atPath: NSHomeDirectory() + "/Library/SplashBoard")
+        UserDefaults.standard.set(build, forKey: key)
+    }
+}
+
 struct RootView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.scenePhase) private var phase
@@ -67,6 +81,7 @@ struct RootView: View {
             withAnimation(.easeInOut(duration: 0.45)) { showSplash = false }
         }
         .task { await model.updates.check() }
+        .task { LaunchScreenCache.refreshIfNewBuild() }
         .onReceive(NotificationCenter.default.publisher(for: UIApplication.didReceiveMemoryWarningNotification)) { _ in
             Log.add(.error, "memory warning · \(Log.memoryMB()) MB used")
         }

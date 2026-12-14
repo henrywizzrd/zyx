@@ -248,8 +248,12 @@ struct OneHandPlayer: View {
                         .offset(x: m, y: coverTop)
                         .accessibilityLabel("Cover")
                         // the cover flying out of the mini player lands here
+                        .landsFlyingCover()
                         .onChange(of: CGRect(x: m, y: coverTop, width: coverW, height: coverH), initial: true) { _, rect in
                             ui.player.cover = rect
+                        }
+                        .onChange(of: CGSize(width: notchW, height: notchH), initial: true) { _, size in
+                            ui.player.coverNotch = size
                         }
 
                     // the three buttons, top to bottom
