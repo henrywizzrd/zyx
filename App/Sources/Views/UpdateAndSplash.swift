@@ -73,14 +73,15 @@ struct UpdateBanner: View {
     }
 }
 
-/// The app's own loading screen: exactly the picture of the iOS launch screen (the ZX AL logo, 200 pt, in the middle of
-/// the whole screen, on cream / near-black: the LaunchLogo and LaunchBackground assets, as on ZYX Lab), so the two
-/// look like one screen. It fades into the app (14/12, Tyson: it used to be the ZYX wordmark, a second, different screen).
+/// The app's own loading screen: exactly the picture of the iOS launch screen, so the two look like one screen, and it
+/// fades into the app. Dot style (14/12, Tyson, direction A): ZX AL set in dots in a well pressed into the page, one
+/// red dot at its top right, on the Dot page colour (the LaunchLogo and LaunchBackground assets, 220 × 276 pt, in
+/// the middle of the whole screen). On the dark page the well is lighter than the page so it reads as pressed in.
 struct SplashView: View {
     var body: some View {
         ZStack {
             Color("LaunchBackground")
-            Image("LaunchLogo").resizable().frame(width: 200, height: 200)
+            Image("LaunchLogo")
         }
         .ignoresSafeArea()
         .accessibilityHidden(true)
