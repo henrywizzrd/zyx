@@ -215,6 +215,21 @@ final class HitchWatch {
         if let motion { report(motion, until: last) }
         motion = nil
         waiting = (name, seconds)
+        fast(for: seconds + 0.15)
+    }
+
+    // Build 56 on a 16 Pro Max: every movement ran at a steady 60 frames a second until the FPS badge was on (its
+    // own refresh link asks for 120), then at 120. Nothing else in the app asks the screen for its full speed, so
+    // this link asks for it while something moves and lets go afterwards (the screen falls back, saving battery).
+    private var fastUntil: CFTimeInterval = 0
+    private var isFast = false
+
+    /// Asks the screen for 120 frames a second for the next `seconds`.
+    func fast(for seconds: Double) {
+        fastUntil = max(fastUntil, CACurrentMediaTime() + seconds)
+        guard !isFast else { return }
+        isFast = true
+        link?.preferredFrameRateRange = CAFrameRateRange(minimum: 80, maximum: 120, preferred: 120)
     }
 
     private func report(_ m: Motion, until time: CFTimeInterval) {
@@ -225,6 +240,10 @@ final class HitchWatch {
 
     private func frame(_ time: CFTimeInterval) {
         defer { last = time }
+        if isFast, time > fastUntil {
+            isFast = false
+            link?.preferredFrameRateRange = .default
+        }
         guard active, last > 0 else { return }
         let gap = time - last
         if gap >= 0.12 {

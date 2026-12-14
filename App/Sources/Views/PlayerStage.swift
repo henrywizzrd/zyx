@@ -24,6 +24,9 @@ final class PlayerStage {
     /// Where the player opens from, in screen points: the mini player pill and the cover inside it.
     private(set) var pill: CGRect = .zero
     private(set) var art: CGRect = .zero
+    /// Where the open player shows its cover, in screen points (set by a player whose cover the flying cover lands
+    /// on; the vinyl player has none: its record rolls in).
+    var cover: CGRect = .zero
     @ObservationIgnored var screenHeight: CGFloat = 852
 
     // lab: spring { damping 24, stiffness 210 } to open (never past the end: the views clamp p),
@@ -99,6 +102,7 @@ final class PlayerStage {
         guard isOpen else { return }
         let value = 1 - min(1, max(0, dy) / max(screenHeight * 0.9, 1))
         guard value != p else { return }
+        HitchWatch.shared.fast(for: 0.6)
         var t = Transaction()
         t.disablesAnimations = true
         withTransaction(t) { p = value }
@@ -118,6 +122,7 @@ final class PlayerStage {
     /// Back to fully open (a swipe that was not a close).
     func settle() {
         guard isOpen, p != 1 else { return }
+        HitchWatch.shared.fast(for: 0.6)
         withAnimation(.interpolatingSpring(duration: 0.4, bounce: 0.2)) { p = 1 }
     }
 }
@@ -143,6 +148,20 @@ private enum Ramp {
 /// The player's frame: from the pill to the whole screen. The player itself is never laid out again: it is drawn
 /// smaller by one even scale (the larger of the two ratios, so it fills the frame) and the frame cuts off the rest.
 /// The pill's own surface covers the player at first, so the pill is what grows; it fades away to show the player.
+private struct PlayerWindow {
+    let rect: CGRect
+    /// The player is drawn this much smaller inside the frame.
+    let scale: CGFloat
+
+    init(p: CGFloat, from: CGRect, size: CGSize) {
+        let W = max(size.width, 1), H = max(size.height, 1)
+        let sw = Ramp.mix(from.width / W, 1, p)
+        let sh = Ramp.mix(from.height / H, 1, p)
+        scale = max(sw, sh)
+        rect = CGRect(x: Ramp.mix(from.minX, 0, p), y: Ramp.mix(from.minY, 0, p), width: W * sw, height: H * sh)
+    }
+}
+
 private struct PlayerMorph: ViewModifier, Animatable {
     var p: CGFloat
     let from: CGRect
@@ -158,17 +177,16 @@ private struct PlayerMorph: ViewModifier, Animatable {
         let p = min(1, max(0, self.p))
         let W = max(size.width, 1), H = max(size.height, 1)
         let whole = from.width >= W - 1 && from.height >= H - 1   // Reduce Motion: no growing, only the fade
-        let sw = Ramp.mix(from.width / W, 1, p)
-        let sh = Ramp.mix(from.height / H, 1, p)
-        let k = max(sw, sh)
-        let window = CGRect(x: Ramp.mix(from.minX, 0, p), y: Ramp.mix(from.minY, 0, p), width: W * sw, height: H * sh)
+        let frame = PlayerWindow(p: p, from: from, size: size)
+        let k = frame.scale
+        let window = frame.rect
         let radius = whole ? 0 : Ramp.at(p, [0, 0.97, 1], [from.height / 2, 48, 0])
         // No custom clip path and no fading of the whole player: both make the phone draw the full screen into a side
         // buffer every frame. The frame is a plain rounded rectangle of the window's size that cuts off the player,
         // and the pill's surface lies over the player and fades away.
         content
             .frame(width: W, height: H)
-            .overlay { surface.opacity(Double(Ramp.at(p, [0.3, 0.92], [1, 0]))).allowsHitTesting(false) }
+            .overlay { surface.opacity(Double(Ramp.at(p, [0.1, 0.45], [1, 0]))).allowsHitTesting(false) }
             .scaleEffect(k, anchor: .topLeading)
             .frame(width: window.width, height: window.height, alignment: .topLeading)
             .clipShape(RoundedRectangle(cornerRadius: min(radius, window.height / 2), style: .continuous))
@@ -178,13 +196,18 @@ private struct PlayerMorph: ViewModifier, Animatable {
     }
 }
 
-/// The cover flying from the pill's small cover (4:3, round on the left) to a square across the top of the screen,
-/// fading out as the player shows. With the vinyl player it fades at once: the record rolls in by itself.
+/// The cover flying from the pill's small cover (4:3, round on the left) to the place the open player shows its
+/// cover, where it fades into the real one (build 56 sent it to a square at the top: with the one-hand player two
+/// covers showed at once). The player is still small and moving while the cover flies, so the landing place is
+/// worked out inside the player's frame as it is at each moment. With no landing place (the vinyl player) the cover
+/// fades at once: the record rolls in by itself.
 private struct PlayerArtMorph: ViewModifier, Animatable {
     var p: CGFloat
     let from: CGRect
-    let side: CGFloat
-    let quick: Bool
+    let window: CGRect       // the pill the player's frame grows out of
+    let size: CGSize
+    let cover: CGRect?
+    let coverRadius: CGFloat
 
     var animatableData: CGFloat {
         get { p }
@@ -193,14 +216,20 @@ private struct PlayerArtMorph: ViewModifier, Animatable {
 
     func body(content: Content) -> some View {
         let p = min(1, max(0, self.p))
-        let left = Ramp.at(p, [0, 0.97, 1], [from.height / 2, 48, 0])
-        let right = Ramp.at(p, [0, 0.97, 1], [9, 48, 0])
+        let frame = PlayerWindow(p: p, from: window, size: size)
+        let side = min(size.width, size.height)
+        let end = cover ?? CGRect(x: 0, y: 0, width: side, height: side)
+        let to = CGRect(x: frame.rect.minX + end.minX * frame.scale, y: frame.rect.minY + end.minY * frame.scale,
+                        width: end.width * frame.scale, height: end.height * frame.scale)
+        let endRadius = cover == nil ? 48 : coverRadius * frame.scale
+        let left = Ramp.mix(from.height / 2, endRadius, p)
+        let right = Ramp.mix(9, endRadius, p)
         content
-            .frame(width: max(1, Ramp.mix(from.width, side, p)), height: max(1, Ramp.mix(from.height, side, p)))
+            .frame(width: max(1, Ramp.mix(from.width, to.width, p)), height: max(1, Ramp.mix(from.height, to.height, p)))
             .clipShape(UnevenRoundedRectangle(topLeadingRadius: left, bottomLeadingRadius: left,
                                               bottomTrailingRadius: right, topTrailingRadius: right, style: .continuous))
-            .offset(x: Ramp.mix(from.minX, 0, p), y: Ramp.mix(from.minY, 0, p))
-            .opacity(Double(quick ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.25, 0.6], [1, 0])))
+            .offset(x: Ramp.mix(from.minX, to.minX, p), y: Ramp.mix(from.minY, to.minY, p))
+            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.45, 0.75], [1, 0])))
     }
 }
 
@@ -261,7 +290,8 @@ struct PlayerLayer: View {
         let whole = CGRect(origin: .zero, size: size)
         let from = reduce || stage.pill.width < 1 || stage.pill.height < 1 ? whole : stage.pill
         let surface = dot.float
-        let quick = look == PlayerLook.vinyl.rawValue
+        // the one-hand player's cover is where the flying cover lands
+        let cover: CGRect? = look == PlayerLook.oneHand.rawValue && stage.cover.width > 1 ? stage.cover : nil
         let art = stage.art
         ZStack(alignment: .topLeading) {
             // the app behind goes under a veil of the page colour (lab BackdropBlur, without the glass)
@@ -288,7 +318,7 @@ struct PlayerLayer: View {
                 }
             }
             .modifier(PlayerProgressReader { p in
-                PlayerArtMorph(p: p, from: art, side: min(size.width, size.height), quick: quick)
+                PlayerArtMorph(p: p, from: art, window: from, size: size, cover: cover, coverRadius: 30)
             })
             .allowsHitTesting(false)
             .accessibilityHidden(true)

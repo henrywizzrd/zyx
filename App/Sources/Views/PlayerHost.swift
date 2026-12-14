@@ -247,6 +247,10 @@ struct OneHandPlayer: View {
                         .clipShape(NotchCover(notchWidth: notchW, notchHeight: notchH))
                         .offset(x: m, y: coverTop)
                         .accessibilityLabel("Cover")
+                        // the cover flying out of the mini player lands here
+                        .onChange(of: CGRect(x: m, y: coverTop, width: coverW, height: coverH), initial: true) { _, rect in
+                            ui.player.cover = rect
+                        }
 
                     // the three buttons, top to bottom
                     VStack(spacing: 10) {
