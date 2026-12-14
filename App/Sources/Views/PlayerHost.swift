@@ -49,6 +49,10 @@ enum SystemScheme {
 /// The full-screen player. Shows the chosen style; holding the player zooms out to every style side by side, like
 /// holding the iPhone lock screen to change the wallpaper. Swipe to look, tap a card to use that style.
 struct PlayerView: View {
+    /// The whole screen and its safe-area insets, given by the layer the player lives in (PlayerLayer).
+    var screen: CGSize?
+    var insets: EdgeInsets?
+    @Environment(UIState.self) private var ui
     @AppStorage("player.look") private var lookRaw = PlayerLook.vinyl.rawValue
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var browsing = false
@@ -66,9 +70,9 @@ struct PlayerView: View {
     var body: some View {
         let sys = SystemScheme.current
         GeometryReader { geo in
-            let ins = geo.safeAreaInsets
-            let W = geo.size.width + ins.leading + ins.trailing
-            let H = geo.size.height + ins.top + ins.bottom
+            let ins = insets ?? geo.safeAreaInsets
+            let W = screen?.width ?? geo.size.width + ins.leading + ins.trailing
+            let H = screen?.height ?? geo.size.height + ins.top + ins.bottom
             let k = 1 - Self.shrink * zoom
             let step = W * k + 22 * zoom
             let lift = -H * 0.035 * zoom
@@ -127,7 +131,8 @@ struct PlayerView: View {
             .environment(\.playerInsets, ins)
         }
         .environment(\.playerHold, open)
-        .preferredColorScheme(PlayerLook(rawValue: lookRaw) == .vinyl || zoom > 0 ? .dark : sys)
+        // only once the player covers the screen (and not while it goes back): this turns the whole window dark
+        .preferredColorScheme(ui.player.lit && (PlayerLook(rawValue: lookRaw) == .vinyl || zoom > 0) ? .dark : nil)
     }
 
     @ViewBuilder
@@ -185,13 +190,12 @@ struct OneHandPlayer: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(AppModel.self) private var model
-    @Environment(\.dismiss) private var dismiss
+    @Environment(UIState.self) private var ui
     @Environment(\.dot) private var dot
     @Environment(\.playerHold) private var hold
     @Environment(\.playerInsets) private var hostInsets
     @State private var showQueue = false
     @State private var showLyrics = false
-    @State private var dragDown: CGFloat = 0
     @State private var scrub: Double?
 
     var body: some View {
@@ -286,24 +290,21 @@ struct OneHandPlayer: View {
             }
             .ignoresSafeArea()
         }
-        .offset(y: dragDown)
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .sheet(isPresented: $showLyrics) { LyricsSheet().zyx(model).presentationDetents([.large]) }
     }
 
-    /// Swipe down anywhere that is not a control: back to the mini player.
+    /// Swipe down anywhere that is not a control: the player shrinks towards the mini player with the finger, and
+    /// goes back into it when let go far or fast enough.
     private var pull: some Gesture {
         DragGesture(minimumDistance: 20, coordinateSpace: .global)
             .onChanged { g in
-                guard g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
-                dragDown = g.translation.height
+                let dy = g.translation.height
+                if dy > 0, abs(dy) > abs(g.translation.width) { ui.player.drag(dy) } else if dy <= 0 { ui.player.drag(0) }
             }
             .onEnded { g in
-                if g.translation.height > 140 || g.predictedEndTranslation.height > 400 {
-                    dismiss()
-                    return
-                }
-                withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
+                let dy = g.translation.height
+                if abs(dy) < abs(g.translation.width) { ui.player.settle() } else { ui.player.release(dy: dy, velocity: g.velocity.height) }
             }
     }
 

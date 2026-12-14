@@ -22,7 +22,7 @@ struct VinylPlayerView: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(AppModel.self) private var model
-    @Environment(\.dismiss) private var dismiss
+    @Environment(UIState.self) private var ui
     @Environment(\.scenePhase) private var phase
     @State private var showQueue = false
     @State private var lyricsOpen = false
@@ -33,7 +33,6 @@ struct VinylPlayerView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.playerHold) private var hold
     @Environment(\.playerInsets) private var hostInsets
-    @State private var dragDown: CGFloat = 0
     @State private var spin = Spin()
     @State private var smokeFrom = CoverPalette.fallbackTarget
     @State private var smokeTo = CoverPalette.fallbackTarget
@@ -139,7 +138,7 @@ struct VinylPlayerView: View {
                 .padding(.bottom, bottom)
 
                 // grabber
-                Button { dismiss() } label: {
+                Button { ui.player.close() } label: {
                     Capsule().fill(.white.opacity(0.45)).frame(width: 40, height: 5)
                         .padding(.vertical, 8).padding(.horizontal, 24)
                 }
@@ -155,7 +154,6 @@ struct VinylPlayerView: View {
           }
           .ignoresSafeArea()
         }
-        .offset(y: dragDown)
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .onChange(of: engine.isPlaying, initial: true) { _, playing in spin.set(playing: playing) }
         .task(id: id) { await recolour(id) }
@@ -172,25 +170,25 @@ struct VinylPlayerView: View {
     private var pull: some Gesture {
         DragGesture(minimumDistance: 20, coordinateSpace: .global)
             .onChanged { g in
-                guard !lyricsOpen, g.translation.height > 0, abs(g.translation.height) > abs(g.translation.width) else { return }
-                dragDown = g.translation.height
+                guard !lyricsOpen else { return }
+                let dy = g.translation.height
+                // the player shrinks towards the mini player with the finger
+                if dy > 0, abs(dy) > abs(g.translation.width) { ui.player.drag(dy) } else if dy <= 0 { ui.player.drag(0) }
             }
             .onEnded { g in
                 let dy = g.translation.height
                 let fling = g.predictedEndTranslation.height
                 if abs(dy) < abs(g.translation.width) {
-                    withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
-                    return
-                }
-                if lyricsOpen {
+                    ui.player.settle()
+                } else if lyricsOpen {
                     if dy > 40 || fling > 300 { setLyrics(false) }
+                    ui.player.settle()
                 } else if dy < -40 || fling < -300 {
                     setLyrics(true)
-                } else if dy > 140 || fling > 400 {
-                    dismiss()
-                    return
+                    ui.player.settle()
+                } else {
+                    ui.player.release(dy: dy, velocity: g.velocity.height)
                 }
-                withAnimation(.spring(duration: 0.3)) { dragDown = 0 }
             }
     }
 

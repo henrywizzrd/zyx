@@ -52,6 +52,8 @@ final class UIState {
         didSet { if panelOpen != oldValue { Log.add(.ui, panelOpen ? "account page opened" : "account page closed") } }
     }
     var dockCollapsed = false
+    /// The player opening out of the mini player (see PlayerStage).
+    let player = PlayerStage()
     var route: PanelRoute? {
         didSet {
             Log.add(.ui, route.map { "page \($0.rawValue) opened" } ?? "page closed")
@@ -69,7 +71,7 @@ struct AppShell: View {
     @Environment(UIState.self) private var ui
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
-    @State private var showPlayer = false
+    @Environment(\.colorScheme) private var scheme
     @State private var panelDrag: CGFloat = 0
     @State private var width: CGFloat = 390
 
@@ -112,6 +114,11 @@ struct AppShell: View {
 
     var body: some View {
         @Bindable var ui = ui
+        // The vinyl player asks for a dark status bar by asking the whole window to go dark. The app behind it (seen
+        // while the player grows and shrinks) keeps the phone's own light or dark: read from the screen while the
+        // player is up, from the environment as always when it is not.
+        let sys = ui.player.mounted ? SystemScheme.current : scheme
+        let dot = DotPalette.of(sys)
         ZStack(alignment: .bottom) {
             dot.bg.ignoresSafeArea()
 
@@ -126,9 +133,9 @@ struct AppShell: View {
 
                 Group {
                     if dockStyle == "apple" {
-                        AppleDock { showPlayer = true }
+                        AppleDock { ui.player.open(from: $0) }
                     } else {
-                        ZyxDock { showPlayer = true }
+                        ZyxDock { ui.player.open(from: $0) }
                     }
                 }
                 .padding(.horizontal, 14)
@@ -157,15 +164,25 @@ struct AppShell: View {
         .overlay(alignment: .topTrailing) {
             FPSBadge().padding(.trailing, 16).padding(.top, 2)
         }
-        .fullScreenCover(isPresented: $showPlayer) {
-            PlayerView().zyx(model)
+        .accessibilityHidden(ui.player.isOpen)
+        // The player grows out of the mini player and goes back into it (lab PlayerTransition): it lives over the
+        // app, not in a system cover, so the dock can sink and the pill can stretch as it opens.
+        .overlay {
+            GeometryReader { geo in
+                let ins = geo.safeAreaInsets
+                PlayerLayer(size: CGSize(width: geo.size.width + ins.leading + ins.trailing,
+                                         height: geo.size.height + ins.top + ins.bottom), insets: ins)
+                    .ignoresSafeArea()
+            }
         }
+        .environment(\.colorScheme, sys)
+        .environment(\.dot, dot)
+        .tint(dot.text)
         .fullScreenCover(item: $ui.route) { route in
             NavigationStack { PanelPage(route: route).musicDestinations() }.zyx(model)
         }
         .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
-        .onChange(of: showPlayer) { _, open in
-            Log.add(.ui, open ? "player opened (\(UserDefaults.standard.string(forKey: "player.look") ?? "vinyl"))" : "player closed")
+        .onChange(of: ui.player.isOpen) { _, open in
             HitchWatch.shared.screen = open ? "player" : "\(ui.tab)"
         }
         .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
@@ -231,7 +248,9 @@ struct TabInfo {
 /// the open tab is wider and its name slides out of its glyph. One pressed-in pill glides to the tab you tap while
 /// the other tabs move aside (a spring, no bounce past the end). The mini player is a pill above it.
 struct ZyxDock: View {
-    let onOpenPlayer: () -> Void
+    /// Called with the mini player pill's frame on the screen: the player opens out of it.
+    let onOpenPlayer: (CGRect) -> Void
+    @State private var frame: CGRect = .zero
     @Environment(UIState.self) private var ui
     @Environment(PlayerEngine.self) private var engine
     @Environment(\.dot) private var dot
@@ -242,7 +261,9 @@ struct ZyxDock: View {
     var body: some View {
         VStack(spacing: 8) {
             if engine.current != nil {
-                MiniPlayer(onOpen: onOpenPlayer)
+                // the pill is the top 54 pt of the dock
+                MiniPlayer(onOpen: { onOpenPlayer(CGRect(x: frame.minX, y: frame.minY, width: frame.width, height: 54)) })
+                    .fadesIntoPlayer(until: 0.12)
                     .transition(.move(edge: .bottom).combined(with: .opacity))
             }
             GeometryReader { geo in
@@ -296,7 +317,9 @@ struct ZyxDock: View {
             .frame(height: 66)
             .floating(33)
             .scaleEffect(lens.press)
+            .sinksWithPlayer()
         }
+        .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { frame = $0 }
         .animation(.easeOut(duration: 0.25), value: engine.current != nil)
     }
 
@@ -361,7 +384,9 @@ struct ZyxDock: View {
 /// player above. Scrolling down shrinks the bar to a round button with the open tab; the mini player drops between
 /// it and Search. Scrolling up opens it again.
 struct AppleDock: View {
-    let onOpenPlayer: () -> Void
+    /// Called with the tapped mini player pill's frame on the screen: the player opens out of it.
+    let onOpenPlayer: (CGRect) -> Void
+    @State private var frame: CGRect = .zero
     @Environment(UIState.self) private var ui
     @Environment(PlayerEngine.self) private var engine
     @Environment(\.dot) private var dot
@@ -410,20 +435,27 @@ struct AppleDock: View {
             let squeeze = 1 - (1 - H / max(fullW, 1)) * 0.45
             ZStack(alignment: .bottomLeading) {
                 if hasSong {
-                    MiniPlayer(onOpen: onOpenPlayer, height: miniH)
+                    // the wide pill is the top of the dock; the short one sits level with the bar, after the round button
+                    MiniPlayer(onOpen: { onOpenPlayer(CGRect(x: frame.minX, y: frame.minY, width: frame.width, height: miniH)) },
+                               height: miniH)
                         .frame(width: W)
                         .modifier(DockMorph(c: c) { c in
                             .init(opacity: Double(max(0, 1 - c / 0.55)), x: (H + gap) * 0.5 * c, y: drop * c)
                         })
+                        .fadesIntoPlayer(until: 0.22)
                         .offset(y: -(H + Self.miniGap))
                         .allowsHitTesting(!collapsed)
                         .accessibilityHidden(collapsed)
                         .transition(.move(edge: .bottom).combined(with: .opacity))
-                    MiniPlayer(onOpen: onOpenPlayer, height: miniH)
+                    MiniPlayer(onOpen: {
+                        onOpenPlayer(CGRect(x: frame.minX + H + gap, y: frame.maxY - H + (H - miniH) / 2,
+                                            width: max(0, frame.width - H * 2 - gap * 2), height: miniH))
+                    }, height: miniH)
                         .frame(width: shortW)
                         .modifier(DockMorph(c: c) { c in
                             .init(opacity: Double(max(0, (c - 0.45) / 0.55)), y: -drop * (1 - c))
                         })
+                        .fadesIntoPlayer(until: 0.22)
                         .offset(x: H + gap, y: -(H - miniH) / 2)
                         .allowsHitTesting(collapsed)
                         .accessibilityHidden(!collapsed)
@@ -437,6 +469,7 @@ struct AppleDock: View {
                     .modifier(DockMorph(c: c) { c in
                         .init(opacity: Double(max(0, 1 - c / 0.6)), scaleX: 1 - (1 - squeeze) * c, anchor: .leading)
                     })
+                    .sinksWithPlayer()
                     .allowsHitTesting(false)
 
                 // the round button it becomes, with the open tab's glyph: a tap opens the dock again
@@ -452,6 +485,7 @@ struct AppleDock: View {
                 .modifier(DockMorph(c: c) { c in
                     .init(opacity: Double(max(0, (c - 0.35) / 0.65)), scaleX: 1.18 - 0.18 * c, scaleY: 1.18 - 0.18 * c)
                 })
+                .sinksWithPlayer()
                 .allowsHitTesting(collapsed)
                 .accessibilityHidden(!collapsed)
                 .accessibilityLabel("Show the tab bar")
@@ -459,14 +493,16 @@ struct AppleDock: View {
                 tabRow(width: fullW)
                     .scaleEffect(lens.press)
                     .modifier(DockMorph(c: c) { c in .init(opacity: Double(max(0, 1 - c * 2.2))) })
+                    .sinksWithPlayer()
                     .allowsHitTesting(!collapsed)
                     .accessibilityHidden(collapsed)
 
-                searchButton.offset(x: W - H)
+                searchButton.offset(x: W - H).sinksWithPlayer()
             }
             .frame(width: W, height: geo.size.height, alignment: .bottomLeading)
         }
         .frame(height: H + (hasSong ? Self.miniGap + miniH : 0))
+        .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { frame = $0 }
         .padding(.horizontal, 6)   // lab: 20 pt from the screen edge (the shell gives 14)
         .animation(DockSpring.collapse, value: collapsed)
         .animation(.easeOut(duration: 0.25), value: hasSong)
