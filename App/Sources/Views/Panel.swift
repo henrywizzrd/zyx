@@ -96,7 +96,7 @@ struct AccountPanel: View {
     }
 
     private func go(_ route: PanelRoute) {
-        withAnimation(.spring(duration: 0.3, bounce: 0)) { ui.panelOpen = false }
+        ui.closePanel()
         ui.route = route
     }
 

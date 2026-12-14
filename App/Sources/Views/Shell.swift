@@ -52,6 +52,26 @@ final class UIState {
     var panelOpen = false {
         didSet { if panelOpen != oldValue { Log.add(.ui, panelOpen ? "account page opened" : "account page closed") } }
     }
+    /// How far the account page is in: 0 = away, 1 = in place. Stepped on the app's own 120 Hz steps; the page, the
+    /// app sliding left behind it and the darkening all read it.
+    let panel = StepSpring()
+
+    func openPanel() {
+        panelOpen = true
+        HitchWatch.shared.measure("account page opens", for: 0.5)
+        panel.glide(to: 1, stiffness: 300, damping: 34.6)
+    }
+
+    func closePanel() {
+        guard panelOpen else { return }
+        HitchWatch.shared.measure("account page closes", for: 0.5)
+        panel.glide(to: 0, stiffness: 300, damping: 34.6)
+        Task { @MainActor in
+            try? await Task.sleep(for: .milliseconds(450))
+            // still on its way out (not opened again meanwhile): take the page away
+            if self.panel.goal == 0 { self.panelOpen = false }
+        }
+    }
     var dockCollapsed = false {
         didSet {
             guard dockCollapsed != oldValue else { return }
@@ -74,6 +94,29 @@ final class UIState {
     var focusSearch = 0
 }
 
+/// The app behind the account page: moves a little to the left and darkens as the page comes in.
+private struct PanelBehind: ViewModifier {
+    let panel: StepSpring
+    let width: CGFloat
+
+    func body(content: Content) -> some View {
+        let p = min(1, max(0, panel.value))
+        content
+            .offset(x: -width * 0.28 * p)
+            .overlay(Color.black.opacity(0.35 * Double(p)).ignoresSafeArea().allowsHitTesting(false))
+    }
+}
+
+/// The account page itself: in from the right edge.
+private struct PanelSlide: ViewModifier {
+    let panel: StepSpring
+    let width: CGFloat
+
+    func body(content: Content) -> some View {
+        content.offset(x: (1 - min(1, max(0, panel.value))) * width)
+    }
+}
+
 /// Pages, the floating dock and the mini player above it, and the account panel.
 struct AppShell: View {
     @Environment(PlayerEngine.self) private var engine
@@ -81,13 +124,7 @@ struct AppShell: View {
     @Environment(UIState.self) private var ui
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
-    @State private var panelDrag: CGFloat = 0
     @State private var width: CGFloat = 390
-
-    /// 0 = account page closed, 1 = open; follows the finger while swiping it away.
-    private var openness: CGFloat {
-        ui.panelOpen ? max(0, 1 - panelDrag / max(width, 1)) : 0
-    }
 
     /// Swipe from the left edge to the right to go back to the screen before. It lives on its own thin strip along the
     /// edge (see body), so a swipe that ends over a tile never opens that tile (14/12, Tyson): the tiles never get
@@ -95,13 +132,14 @@ struct AppShell: View {
     private var edgeSwipe: some Gesture {
         DragGesture(minimumDistance: 4, coordinateSpace: .global)
             .onChanged { g in
-                panelDrag = max(0, g.translation.width)
+                // the page follows the finger
+                ui.panel.jump(to: 1 - min(1, max(0, g.translation.width) / max(width, 1)))
             }
             .onEnded { g in
-                if panelDrag > width * 0.3 || g.predictedEndTranslation.width > width * 0.5 {
-                    closePanel()
+                if g.translation.width > width * 0.3 || g.predictedEndTranslation.width > width * 0.5 {
+                    ui.closePanel()
                 } else {
-                    withAnimation(.spring(duration: 0.3, bounce: 0)) { panelDrag = 0 }
+                    ui.panel.glide(to: 1, stiffness: 300, damping: 34.6)
                 }
             }
     }
@@ -146,8 +184,7 @@ struct AppShell: View {
                 .padding(.bottom, 4)
             }
             // While the account page is open the app behind it moves a little to the left and darkens.
-            .offset(x: -width * 0.28 * openness)
-            .overlay(Color.black.opacity(0.35 * openness).ignoresSafeArea().allowsHitTesting(false))
+            .modifier(PanelBehind(panel: ui.panel, width: width))
 
             if ui.panelOpen {
                 AccountPanel()
@@ -159,8 +196,8 @@ struct AppShell: View {
                             .ignoresSafeArea()
                             .accessibilityHidden(true)
                     }
-                    .offset(x: panelDrag)
-                    .transition(.move(edge: .trailing))
+                    .modifier(PanelSlide(panel: ui.panel, width: width))
+                    .transition(.identity)
                     .zIndex(2)
             }
         }
@@ -187,18 +224,6 @@ struct AppShell: View {
             ui.dockCollapsed = false
             Log.add(.ui, "\(ui.tab): pushed pages \(old) → \(new)")
             HitchWatch.shared.screen = new > 0 ? "\(ui.tab) > page \(new)" : "\(ui.tab)"
-        }
-    }
-
-    private func closePanel() {
-        withAnimation(.spring(duration: 0.3, bounce: 0)) { panelDrag = width }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
-            var t = Transaction()
-            t.disablesAnimations = true
-            withTransaction(t) {
-                ui.panelOpen = false
-                panelDrag = 0
-            }
         }
     }
 
@@ -769,7 +794,7 @@ struct AvatarButton: View {
 
     var body: some View {
         Button {
-            withAnimation(.spring(duration: 0.38, bounce: 0)) { ui.panelOpen = true }
+            ui.openPanel()
         } label: {
             Circle()
                 .fill(dot.text2.opacity(0.5))
