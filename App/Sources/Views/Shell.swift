@@ -53,8 +53,15 @@ final class UIState {
         didSet { if panelOpen != oldValue { Log.add(.ui, panelOpen ? "account page opened" : "account page closed") } }
     }
     var dockCollapsed = false {
-        didSet { if dockCollapsed != oldValue { HitchWatch.shared.measure(dockCollapsed ? "dock shrinks" : "dock opens", for: 0.5) } }
+        didSet {
+            guard dockCollapsed != oldValue else { return }
+            HitchWatch.shared.measure(dockCollapsed ? "dock shrinks" : "dock opens", for: 0.5)
+            // lab dockCollapse.ts DOCK_SPRING { stiffness 300, damping 28 }
+            dockShrink.glide(to: dockCollapsed ? 1 : 0, stiffness: 300, damping: 28)
+        }
     }
+    /// How far the Apple Music dock has shrunk, 0 (open) to 1 (round button): moved on the app's own steps.
+    let dockShrink = StepSpring()
     /// The player opening out of the mini player (see PlayerStage).
     let player = PlayerStage()
     var route: PanelRoute? {
@@ -461,7 +468,6 @@ struct AppleDock: View {
     /// `c` (0 = open, 1 = shrunk, on the lab's spring) only fades and moves between them.
     var body: some View {
         let collapsed = ui.dockCollapsed
-        let c: CGFloat = collapsed ? 1 : 0
         let H = Self.H, gap = Self.gap, miniH = Self.miniH
         let hasSong = true   // the mini player is always there, empty before the first song
         GeometryReader { geo in
@@ -476,7 +482,7 @@ struct AppleDock: View {
                     MiniPlayer(onOpen: { onOpenPlayer(CGRect(x: frame.minX, y: frame.minY, width: frame.width, height: miniH)) },
                                height: miniH)
                         .frame(width: W)
-                        .modifier(DockMorph(c: c) { c in
+                        .modifier(DockShrink { c in
                             .init(opacity: Double(max(0, 1 - c / 0.55)), x: (H + gap) * 0.5 * c, y: drop * c)
                         })
                         .fadesIntoPlayer(until: 0.22)
@@ -489,7 +495,7 @@ struct AppleDock: View {
                                             width: max(0, frame.width - H * 2 - gap * 2), height: miniH))
                     }, height: miniH, showsNext: shortW >= 230)
                         .frame(width: shortW)
-                        .modifier(DockMorph(c: c) { c in
+                        .modifier(DockShrink { c in
                             .init(opacity: Double(max(0, (c - 0.45) / 0.55)), y: -drop * (1 - c))
                         })
                         .fadesIntoPlayer(until: 0.22)
@@ -503,7 +509,7 @@ struct AppleDock: View {
                     .frame(width: fullW, height: H)
                     .floating(H / 2)
                     .scaleEffect(lens.press)
-                    .modifier(DockMorph(c: c) { c in
+                    .modifier(DockShrink { c in
                         .init(opacity: Double(max(0, 1 - c / 0.6)), scaleX: 1 - (1 - squeeze) * c, anchor: .leading)
                     })
                     .sinksWithPlayer()
@@ -519,7 +525,7 @@ struct AppleDock: View {
                         .contentShape(Circle())
                 }
                 .buttonStyle(DotPressStyle())
-                .modifier(DockMorph(c: c) { c in
+                .modifier(DockShrink { c in
                     .init(opacity: Double(max(0, (c - 0.35) / 0.65)), scaleX: 1.18 - 0.18 * c, scaleY: 1.18 - 0.18 * c)
                 })
                 .sinksWithPlayer()
@@ -529,7 +535,7 @@ struct AppleDock: View {
 
                 tabRow(width: fullW)
                     .scaleEffect(lens.press)
-                    .modifier(DockMorph(c: c) { c in .init(opacity: Double(max(0, 1 - c * 2.2))) })
+                    .modifier(DockShrink { c in .init(opacity: Double(max(0, 1 - c * 2.2))) })
                     .sinksWithPlayer()
                     .allowsHitTesting(!collapsed)
                     .accessibilityHidden(collapsed)
@@ -541,7 +547,6 @@ struct AppleDock: View {
         .frame(height: H + (hasSong ? Self.miniGap + miniH : 0))
         .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { frame = $0 }
         .padding(.horizontal, 6)   // lab: 20 pt from the screen edge (the shell gives 14)
-        .animation(DockSpring.collapse, value: collapsed)
         .onChange(of: ui.tab) { _, tab in if tab != .search { lastTab = tab } }
         .onAppear { if ui.tab != .search { lastTab = ui.tab } }
     }

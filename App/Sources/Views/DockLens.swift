@@ -255,3 +255,75 @@ struct DockMorph: ViewModifier, Animatable {
             .opacity(l.opacity)
     }
 }
+
+/// A number moved by a spring, one step per screen refresh on its own 120 Hz refresh link. SwiftUI's own animation
+/// clock worked out the dock's shrinking in 30 of every 58 refreshes on a 16 Pro Max (build 69's log): half the
+/// screen's speed. A movement that should run at the screen's full speed is stepped here instead.
+@MainActor
+@Observable
+final class StepSpring {
+    private(set) var value: CGFloat
+
+    private final class Ticker: NSObject {
+        var onFrame: ((CFTimeInterval) -> Void)?
+        @objc func tick(_ link: CADisplayLink) { onFrame?(link.timestamp) }
+    }
+
+    @ObservationIgnored private var link: CADisplayLink?
+    @ObservationIgnored private let ticker = Ticker()
+    @ObservationIgnored private var target: CGFloat = 0
+    @ObservationIgnored private var raw: CGFloat
+    @ObservationIgnored private var speed: CGFloat = 0
+    @ObservationIgnored private var stiffness: CGFloat = 300
+    @ObservationIgnored private var damping: CGFloat = 28
+    @ObservationIgnored private var lastTick: CFTimeInterval = 0
+
+    init(_ value: CGFloat = 0) {
+        self.value = value
+        raw = value
+    }
+
+    func glide(to target: CGFloat, stiffness: CGFloat, damping: CGFloat) {
+        self.target = target
+        self.stiffness = stiffness
+        self.damping = damping
+        lastTick = 0
+        if link == nil {
+            ticker.onFrame = { [weak self] time in MainActor.assumeIsolated { self?.tick(time) } }
+            let made = CADisplayLink(target: ticker, selector: #selector(Ticker.tick(_:)))
+            made.preferredFrameRateRange = CAFrameRateRange(minimum: 80, maximum: 120, preferred: 120)
+            made.add(to: .main, forMode: .common)
+            link = made
+        }
+        link?.isPaused = false
+    }
+
+    private func tick(_ time: CFTimeInterval) {
+        defer { lastTick = time }
+        guard lastTick > 0 else { return }
+        var left = min(time - lastTick, 1.0 / 30)
+        while left > 0 {
+            let h = min(left, 0.004)
+            speed += (-stiffness * (raw - target) - damping * speed) * h
+            raw += speed * h
+            left -= h
+        }
+        if abs(raw - target) < 0.001, abs(speed) < 0.02 {
+            raw = target
+            speed = 0
+            link?.isPaused = true
+        }
+        if raw != value { value = raw }
+    }
+}
+
+/// One piece of the Apple Music dock as it shrinks or opens: reads how far the dock has shrunk (UIState.dockShrink)
+/// and shapes itself by it, without the dock around it being worked out again.
+struct DockShrink: ViewModifier {
+    @Environment(UIState.self) private var ui
+    let look: (CGFloat) -> DockMorph.Look
+
+    func body(content: Content) -> some View {
+        content.modifier(DockMorph(c: ui.dockShrink.value, look: look))
+    }
+}

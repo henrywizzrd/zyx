@@ -290,25 +290,30 @@ private struct PlayerArtMorph: ViewModifier, Animatable {
         let to = CGRect(x: frame.rect.minX + end.minX * frame.scale, y: frame.rect.minY + end.minY * frame.scale,
                         width: end.width * frame.scale, height: end.height * frame.scale)
         let endRadius = cover == nil ? 48 : coverRadius * frame.scale
-        let left = Ramp.mix(from.height / 2, endRadius, p)
-        let right = Ramp.mix(9, endRadius, p)
-        let w = max(1, Ramp.mix(from.width, to.width, p)), h = max(1, Ramp.mix(from.height, to.height, p))
+        // The flying cover is on its landing place from 80% of the way (not at 100%): the spring spends many
+        // frames on its last tenth, and build 69 swapped the covers there while the flying one was still a tenth
+        // smaller and off to the side, so two covers showed, washed out.
+        let q = cover == nil ? p : Ramp.at(p, [0, 0.8], [0, 1])
+        let left = Ramp.mix(from.height / 2, endRadius, q)
+        let right = Ramp.mix(9, endRadius, q)
+        let w = max(1, Ramp.mix(from.width, to.width, q)), h = max(1, Ramp.mix(from.height, to.height, q))
         // The landing cover has a notch for the buttons: it is cut into the flying cover as it grows (from 30% of the
         // way), so the buttons under it are never covered and then uncovered at the end.
         let grown = end.width > 1 ? w / end.width : 0
-        let cut = Ramp.at(p, [0.3, 0.75], [0, 1]) * grown
+        let cut = Ramp.at(q, [0.3, 0.9], [0, 1]) * grown
         let outline: AnyShape = cover != nil && notch.width > 1 && cut > 0.2 && w > 120 && h > 120
             ? AnyShape(NotchCover(notchWidth: notch.width * cut, notchHeight: notch.height * cut,
                                   r: right, ro: 24 * cut, ri: 22 * cut))
             : AnyShape(UnevenRoundedRectangle(topLeadingRadius: left, bottomLeadingRadius: left,
                                               bottomTrailingRadius: right, topTrailingRadius: right, style: .continuous))
-        // With a landing place the flying cover is the only cover on screen until it lands (the player's own cover is
-        // hidden until then: build 61 showed both, one small and one large); they swap in the last stretch.
+        // With a landing place the flying cover is the only cover on screen until it has landed (the player's own
+        // cover is hidden until then). Once it lies exactly on the player's cover, that one is shown at full
+        // strength under it and the flying one fades off the top: nothing shows through in between.
         content
             .frame(width: w, height: h)
             .clipShape(outline)
-            .offset(x: Ramp.mix(from.minX, to.minX, p), y: Ramp.mix(from.minY, to.minY, p))
-            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.9, 1], [1, 0])))
+            .offset(x: Ramp.mix(from.minX, to.minX, q), y: Ramp.mix(from.minY, to.minY, q))
+            .opacity(Double(cover == nil ? Ramp.at(p, [0, 0.2], [1, 0]) : Ramp.at(p, [0.86, 0.97], [1, 0])))
     }
 }
 
@@ -340,7 +345,8 @@ private struct LandingCover: ViewModifier {
             content   // no flying cover with Reduce Motion
         } else {
             content.modifier(PlayerProgressReader { p in
-                DockMorph(c: p) { p in .init(opacity: Double(min(1, max(0, (p - 0.9) / 0.1)))) }
+                // there at once (no fading in: two half-shown covers let the page through, which read as a flash)
+                DockMorph(c: p) { p in .init(opacity: p >= 0.84 ? 1 : 0) }
             })
         }
     }
