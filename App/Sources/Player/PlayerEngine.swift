@@ -52,7 +52,16 @@ final class PlayerEngine {
 
     @ObservationIgnored private let library: LibraryStore
     @ObservationIgnored private let downloads: DownloadManager
-    @ObservationIgnored private let player = AVPlayer()
+    /// The player of the song that is on. A song that comes in over the end of the one before starts on the other
+    /// player (`tailPlayer`), and the two swap: the old song goes on playing its last seconds as the tail.
+    @ObservationIgnored private var player = AVPlayer()
+    @ObservationIgnored private var tailPlayer = AVPlayer()
+    @ObservationIgnored private var tailFade: Task<Void, Never>?
+    @ObservationIgnored private var crossObserver: Any?
+    /// How much louder the song coming in gets every 25 ms (quick after a cut, slow over an overlap).
+    @ObservationIgnored private var fadeInStep: Float = 0.07
+    /// Seconds two songs play together when one follows the other by itself (Apple Music's crossfade).
+    private static let overlap: Double = 4
     @ObservationIgnored private var timeObserver: Any?
     @ObservationIgnored private var boundaryObserver: Any?
     @ObservationIgnored private var statusObservation: NSKeyValueObservation?
@@ -306,7 +315,53 @@ final class PlayerEngine {
     }
 
     func pause() {
+        stopTail()
         player.pause()
+    }
+
+    // MARK: Overlap between songs
+
+    /// The song before stops at once (the user paused, or picked another song).
+    private func stopTail() {
+        tailFade?.cancel()
+        tailFade = nil
+        tailPlayer.pause()
+        tailPlayer.replaceCurrentItem(with: nil)
+    }
+
+    /// The last seconds of a song that ends by itself: the next song starts on the other player and comes in while
+    /// this one goes out. Only when the next song can start at once (its address is ready, or it is downloaded);
+    /// otherwise the song ends as before and the next one fades in after it.
+    private func beginOverlap() {
+        guard !endHandled, repeatMode != .one, sleepTimer != .endOfTrack, loadWaiting == nil, player.rate != 0,
+              let index = queue.index, queue.ids.indices.contains(index + 1) else { return }
+        let nextID = queue.ids[index + 1]
+        guard downloads.localAudio(nextID) != nil || usableLink(nextID) != nil else {
+            Log.add(.music, "overlap: \(nextID) is not ready, the song will end as usual")
+            return
+        }
+        Log.add(.music, "overlap: \(nextID) comes in over the last \(Int(Self.overlap)) s of \(queue.current ?? "?")")
+        stopTail()
+        // everything that watches the song and the player moves over to the other player
+        clearItemObservers()
+        detachPlayerObservers()
+        let old = player
+        player = tailPlayer
+        tailPlayer = old
+        attachPlayerObservers(initial: false)
+        tailFade = Task {
+            let steps = Int(Self.overlap * 20)
+            for i in 1...steps {
+                try? await Task.sleep(for: .milliseconds(50))
+                if Task.isCancelled { return }
+                old.volume = max(0, 1 - Float(i) / Float(steps))
+            }
+            old.pause()
+            old.replaceCurrentItem(with: nil)
+        }
+        fadeInStep = Float(0.025 / Self.overlap)
+        guard let id = queue.next() else { return }
+        loadNow(id)
     }
 
     /// Next song. At the end of the queue the song's radio is added first (like the main app's suggestions),
@@ -402,6 +457,7 @@ final class PlayerEngine {
     /// Changing songs is not a cut: the song playing fades out quickly (0.15 s), the next one fades in as its sound
     /// starts (see playbackStatusChanged). Asked for several songs while fading: the last one asked for is loaded.
     private func load(_ id: String) {
+        stopTail()
         guard player.rate != 0, player.currentItem != nil else {
             loadWaiting = nil
             fade?.cancel()
@@ -640,6 +696,13 @@ final class PlayerEngine {
         try? AVAudioSession.sharedInstance().setActive(true)
         player.defaultRate = speed.rate
         player.play()
+        // a little before the end, the next song may come in over this one
+        if duration > 30 {
+            let at = NSValue(time: CMTime(seconds: duration - Self.overlap, preferredTimescale: 600))
+            crossObserver = player.addBoundaryTimeObserver(forTimes: [at], queue: .main) { [weak self] in
+                Task { @MainActor [weak self] in self?.beginOverlap() }
+            }
+        }
     }
 
     private func clearItemObservers() {
@@ -650,6 +713,8 @@ final class PlayerEngine {
         stallObserver = nil
         if let boundaryObserver { player.removeTimeObserver(boundaryObserver) }
         boundaryObserver = nil
+        if let crossObserver { player.removeTimeObserver(crossObserver) }
+        crossObserver = nil
     }
 
     private func itemStatusChanged(failed: Bool, message: String?, seconds: Double) {
@@ -714,17 +779,29 @@ final class PlayerEngine {
 
     // MARK: Player state
 
-    private func observePlayer() {
+    /// What follows the player that is on: its clock and whether it is playing. `initial` false when taking over
+    /// from the other player in the middle of a song change, so the app does not see a pause that is not one.
+    private func attachPlayerObservers(initial: Bool) {
         timeObserver = player.addPeriodicTimeObserver(
             forInterval: CMTime(seconds: 0.5, preferredTimescale: 600), queue: .main
         ) { [weak self] time in
             let seconds = time.seconds
             Task { @MainActor [weak self] in self?.tick(seconds) }
         }
-        statusObservation = player.observe(\.timeControlStatus, options: [.initial, .new]) { [weak self] player, _ in
+        statusObservation = player.observe(\.timeControlStatus, options: initial ? [.initial, .new] : [.new]) { [weak self] player, _ in
             let status = player.timeControlStatus
             Task { @MainActor [weak self] in self?.playbackStatusChanged(status) }
         }
+    }
+
+    private func detachPlayerObservers() {
+        if let timeObserver { player.removeTimeObserver(timeObserver) }
+        timeObserver = nil
+        statusObservation = nil
+    }
+
+    private func observePlayer() {
+        attachPlayerObservers(initial: true)
         interruptionObserver = NotificationCenter.default.addObserver(
             forName: AVAudioSession.interruptionNotification, object: nil, queue: .main
         ) { [weak self] note in
@@ -740,9 +817,11 @@ final class PlayerEngine {
             if fadeInDue {
                 fadeInDue = false
                 fade?.cancel()
+                let step = fadeInStep
+                fadeInStep = 0.07
                 fade = Task { [weak self] in
                     while let self, self.player.volume < 1 {
-                        self.player.volume = min(1, self.player.volume + 0.07)
+                        self.player.volume = min(1, self.player.volume + step)
                         try? await Task.sleep(for: .milliseconds(25))
                         if Task.isCancelled { return }
                     }
