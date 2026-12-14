@@ -242,7 +242,7 @@ struct LibraryView: View {
         let entries = libraryEntries()
         switch layout {
         case .list:
-            LazyVStack(spacing: 4) {
+            LazyVStack(spacing: 8) {
                 ForEach(entries, id: \.self) { key in cell(key, layout: .list, width: 0) }
             }
         case .columns:
@@ -250,20 +250,17 @@ struct LibraryView: View {
                 ForEach(entries, id: \.self) { key in cell(key, layout: .columns, width: 0) }
             }
         case .covers2, .covers3:
+            // each cover takes its column's width by itself (build 56 passed a width measured through a preference,
+            // and on the phone only the names showed, no covers)
             let cols = layout == .covers2 ? 2 : 3
-            GeometryReader { geo in
-                let w = (geo.size.width - 14 * CGFloat(cols - 1)) / CGFloat(cols)
-                Color.clear.preference(key: CoverWidthKey.self, value: w)
-            }
-            .frame(height: 0)
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 14, alignment: .top), count: cols), spacing: 14) {
+            let gap: CGFloat = layout == .covers2 ? 10 : 8
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: gap, alignment: .top), count: cols), spacing: gap) {
                 ForEach(Array(entries.enumerated()), id: \.element) { k, key in
-                    cell(key, layout: layout, width: coverWidth)
+                    cell(key, layout: layout, width: 0)
                         .modifier(EnterIn(index: k))
                 }
             }
             .id(layout)
-            .onPreferenceChange(CoverWidthKey.self) { coverWidth = $0 }
         }
     }
 
@@ -337,21 +334,28 @@ struct LibraryView: View {
 
     private func songs(_ n: Int) -> String { n == 1 ? "1 song" : "\(n) songs" }
 
-    /// One playlist in a layout. Covers (lab direction A): big cover, no frame, name and count under it. Columns:
-    /// a small cover and the name pressed into the page. List: cover, name and count in a row.
+    /// One playlist in a layout, pressed into the page in every layout (14/12, Tyson: all four like Columns).
+    /// Covers: a big cover, name and count under it. Columns: a small cover and the name. List: cover, name and
+    /// count in a row.
     @ViewBuilder private func tile<Art: View>(layout: Layout, width: CGFloat, title: String, sub: String,
                                               @ViewBuilder art: () -> Art) -> some View {
         switch layout {
         case .covers2, .covers3:
             let big = layout == .covers2
+            let pad: CGFloat = big ? 8 : 6
             VStack(alignment: .leading, spacing: 2) {
-                art()
-                    .frame(width: max(1, width), height: max(1, width))
-                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-                Text(title).font(.dot(big ? 21 : 18, bold: true)).foregroundStyle(dot.text).lineLimit(1).padding(.top, 8)
-                Text(sub).font(.dot(big ? 16 : 15)).foregroundStyle(dot.text2).lineLimit(1)
+                Color.clear
+                    .aspectRatio(1, contentMode: .fit)
+                    .overlay { art() }
+                    .clipShape(RoundedRectangle(cornerRadius: big ? 14 : 11, style: .continuous))
+                Text(title).font(.dot(big ? 19 : 15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    .padding(.top, big ? 8 : 6).padding(.horizontal, 4)
+                Text(sub).font(.dot(big ? 15 : 13)).foregroundStyle(dot.text2).lineLimit(1).padding(.horizontal, 4)
             }
+            .padding(pad)
+            .padding(.bottom, 4)
             .frame(maxWidth: .infinity, alignment: .leading)
+            .background(DotRecessed(radius: big ? 20 : 16))
             .contentShape(Rectangle())
         case .columns:
             HStack(spacing: 10) {
@@ -372,7 +376,8 @@ struct LibraryView: View {
                 }
                 Spacer(minLength: 0)
             }
-            .padding(.vertical, 6)
+            .padding(6)
+            .background(DotRecessed(radius: 16))
             .contentShape(Rectangle())
         }
     }

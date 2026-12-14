@@ -173,7 +173,7 @@ struct AppShell: View {
             }
         }
         .fullScreenCover(item: $ui.route) { route in
-            NavigationStack { PanelPage(route: route).musicDestinations() }.zyx(model)
+            PanelCover(route: route).zyx(model)
         }
         .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
         .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
@@ -199,6 +199,55 @@ struct AppShell: View {
         NavigationStack(path: ui.pathBinding(tab)) { content() }
             .opacity(ui.tab == tab ? 1 : 0)
             .allowsHitTesting(ui.tab == tab)
+    }
+}
+
+/// A page opened from the account page, over the app. On its first page a swipe from the left edge to the right
+/// slides it away with the finger, back to the app (14/12, Tyson: Settings could not be swiped back); a page pushed
+/// inside it goes back with the system's own swipe.
+struct PanelCover: View {
+    let route: PanelRoute
+    @Environment(UIState.self) private var ui
+    @Environment(\.dot) private var dot
+    @State private var path = NavigationPath()
+    @State private var drag: CGFloat = 0
+
+    var body: some View {
+        GeometryReader { geo in
+            let width = geo.size.width
+            NavigationStack(path: $path) { PanelPage(route: route).musicDestinations() }
+                .background(dot.bg.ignoresSafeArea())
+                .overlay(alignment: .leading) {
+                    if path.isEmpty {
+                        Color.clear
+                            .frame(width: 24)
+                            .contentShape(Rectangle())
+                            .gesture(DragGesture(minimumDistance: 4, coordinateSpace: .global)
+                                .onChanged { g in drag = max(0, g.translation.width) }
+                                .onEnded { g in
+                                    if drag > width * 0.3 || g.predictedEndTranslation.width > width * 0.5 {
+                                        close(width: width)
+                                    } else {
+                                        withAnimation(.spring(duration: 0.3, bounce: 0)) { drag = 0 }
+                                    }
+                                })
+                            .ignoresSafeArea()
+                            .accessibilityHidden(true)
+                    }
+                }
+                .offset(x: drag)
+        }
+        // nothing of the system's behind the page: the app shows as the page slides away
+        .presentationBackground(.clear)
+    }
+
+    private func close(width: CGFloat) {
+        UISelectionFeedbackGenerator().selectionChanged()
+        withAnimation(.spring(duration: 0.28, bounce: 0)) { drag = width } completion: {
+            var t = Transaction()
+            t.disablesAnimations = true
+            withTransaction(t) { ui.route = nil }
+        }
     }
 }
 
@@ -441,7 +490,7 @@ struct AppleDock: View {
                     MiniPlayer(onOpen: {
                         onOpenPlayer(CGRect(x: frame.minX + H + gap, y: frame.maxY - H + (H - miniH) / 2,
                                             width: max(0, frame.width - H * 2 - gap * 2), height: miniH))
-                    }, height: miniH)
+                    }, height: miniH, showsNext: shortW >= 230)
                         .frame(width: shortW)
                         .modifier(DockMorph(c: c) { c in
                             .init(opacity: Double(max(0, (c - 0.45) / 0.55)), y: -drop * (1 - c))
@@ -591,6 +640,9 @@ struct MiniPlayer: View {
     let onOpen: () -> Void
     /// 54 in the ZYX dock (cover 51 × 38), 52 in the Apple Music dock (cover 48 × 36), as on lab.
     var height: CGFloat = 54
+    /// Off in a pill too narrow for it (the short pill beside the round button on a narrow screen: the song's name
+    /// was cut to one letter).
+    var showsNext = true
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
@@ -631,14 +683,16 @@ struct MiniPlayer: View {
             .buttonStyle(DotPressStyle())
             .accessibilityLabel(engine.isPlaying ? "Pause" : "Play")
 
-            Button { engine.next() } label: {
-                Image(systemName: "forward.fill")
-                    .font(.system(size: 18))
-                    .foregroundStyle(dot.text)
-                    .frame(width: 40, height: 44)
+            if showsNext {
+                Button { engine.next() } label: {
+                    Image(systemName: "forward.fill")
+                        .font(.system(size: 18))
+                        .foregroundStyle(dot.text)
+                        .frame(width: 40, height: 44)
+                }
+                .buttonStyle(DotPressStyle())
+                .accessibilityLabel("Next")
             }
-            .buttonStyle(DotPressStyle())
-            .accessibilityLabel("Next")
         }
         .padding(.leading, 8)
         .padding(.trailing, 4)
