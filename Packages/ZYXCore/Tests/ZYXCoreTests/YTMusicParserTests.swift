@@ -122,3 +122,11 @@ private let artistRow = """
     #expect(buttons.first?.group == "Moods")
     #expect(buttons.first?.target.params == "p1")
 }
+
+@Test func playlistContinuationTokenIsFound() {
+    let newer = #"{"contents":[{"continuationItemRenderer":{"continuationEndpoint":{"continuationCommand":{"token":"NEW"}}}}]}"#
+    let older = #"{"continuations":[{"nextContinuationData":{"continuation":"OLD"}}]}"#
+    #expect(YTMusicParser.continuation(JSONWalk.parse(Data(newer.utf8))) == "NEW")
+    #expect(YTMusicParser.continuation(JSONWalk.parse(Data(older.utf8))) == "OLD")
+    #expect(YTMusicParser.continuation(JSONWalk.parse(Data("{}".utf8))) == nil)
+}

@@ -183,6 +183,22 @@ struct SettingsView: View {
             VStack(alignment: .leading, spacing: 20) {
                 DotHeader(title: "Settings", showsBack: true)
                 AccountSection()
+                // as on lab (Settings → Import a playlist)
+                NavigationLink(value: ImportRoute.playlist) {
+                    HStack(spacing: 12) {
+                        Image(systemName: "square.and.arrow.down").font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.text)
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Import a playlist").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                            Text("Paste a Spotify or YouTube Music playlist or album link and ZYX rebuilds it")
+                                .font(.dot(14)).foregroundStyle(dot.text2).multilineTextAlignment(.leading)
+                        }
+                        Spacer(minLength: 0)
+                        Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundStyle(dot.text2)
+                    }
+                    .padding(16)
+                    .background(DotRaised(radius: 20))
+                }
+                .buttonStyle(DotPressStyle())
                 VStack(alignment: .leading, spacing: 10) {
                     DotSectionTitle(text: "Dock")
                     HStack(spacing: 4) {

@@ -311,6 +311,14 @@ public enum YTMusicParser {
         return out
     }
 
+    /// The token for a playlist's next page: the newer layout (continuationItemRenderer) or the older one
+    /// (nextContinuationData). Nil on the last page.
+    public static func continuation(_ json: Any?) -> String? {
+        if let command = J.first("continuationCommand", in: json) as? [String: Any], let token = command["token"] as? String { return token }
+        if let data = J.first("nextContinuationData", in: json) as? [String: Any], let token = data["continuation"] as? String { return token }
+        return nil
+    }
+
     /// Title and songs of a YouTube Music playlist page (VL…).
     public static func playlist(_ json: Any?) -> (title: String?, thumbnail: URL?, tracks: [MusicItem]) {
         let header = J.findAll("musicResponsiveHeaderRenderer", in: json).first

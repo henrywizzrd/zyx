@@ -75,6 +75,31 @@ enum MusicAPI {
         return YTMusicParser.playlist(try await post("browse", ["browseId": id]))
     }
 
+    /// A whole playlist for importing: the first page, then the next pages until `limit` songs (lab: getCollection,
+    /// up to 1000).
+    static func fullPlaylist(_ browseID: String, limit: Int) async throws -> (title: String?, thumbnail: URL?, tracks: [MusicItem]) {
+        let id = browseID.hasPrefix("VL") ? browseID : "VL" + browseID
+        let first = try await post("browse", ["browseId": id])
+        let page = YTMusicParser.playlist(first)
+        var tracks = page.tracks
+        var token = YTMusicParser.continuation(first)
+        var pages = 0
+        while let next = token, tracks.count < limit, pages < 20 {
+            pages += 1
+            guard let more = try? await post("browse", ["continuation": next]) else { break }
+            let got = YTMusicParser.playlistTracks(more)
+            if got.isEmpty { break }
+            tracks += got
+            token = YTMusicParser.continuation(more)
+        }
+        return (page.title, page.thumbnail, Array(tracks.prefix(limit)))
+    }
+
+    /// Songs only, for matching an imported Spotify track (lab: searchSongs).
+    static func searchSongs(_ query: String) async throws -> [MusicItem] {
+        YTMusicParser.search(try await post("search", ["query": query, "params": songsFilter])).songs
+    }
+
     /// A song's radio ("Up next" on YouTube Music), without the song itself.
     static func radio(videoID: String) async throws -> [MusicItem] {
         let json = try await post("next", ["videoId": videoID, "playlistId": "RDAMVM" + videoID])

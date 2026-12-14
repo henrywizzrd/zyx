@@ -211,6 +211,16 @@ public struct Library: Codable, Equatable, Sendable {
         return playlist.id
     }
 
+    /// A playlist made from an import: the songs in the given order, repeats kept (as on lab, so the playlist is the
+    /// same as on Spotify / YouTube Music). Songs not known yet are added to the library.
+    @discardableResult
+    public mutating func createPlaylist(named name: String, songIDs: [String], at date: Date = Date()) -> UUID {
+        let id = createPlaylist(named: name, at: date)
+        if let i = playlists.firstIndex(where: { $0.id == id }) { playlists[i].songIDs = songIDs }
+        for songID in songIDs where songs[songID] == nil { songs[songID] = Song(id: songID) }
+        return id
+    }
+
     public mutating func renamePlaylist(_ id: UUID, to name: String) {
         let clean = name.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !clean.isEmpty, let i = playlists.firstIndex(where: { $0.id == id }) else { return }

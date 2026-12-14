@@ -297,7 +297,13 @@ struct LibraryView: View {
             }
             .buttonStyle(DotPressStyle())
         } else if key == "new" {
-            Button { naming = true } label: {
+            // as on lab (openAddMenu): Create, or Import from a Spotify / YouTube Music link
+            Menu {
+                Button { naming = true } label: { Label("Create a playlist", systemImage: "plus.circle") }
+                Button {
+                    ui.paths[.library, default: NavigationPath()].append(ImportRoute.playlist)
+                } label: { Label("Import a playlist", systemImage: "square.and.arrow.down") }
+            } label: {
                 tile(layout: layout, width: width, title: "New playlist", sub: "Create or import") {
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
                         .strokeBorder(dot.text2.opacity(0.6), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
@@ -305,6 +311,7 @@ struct LibraryView: View {
                 }
             }
             .buttonStyle(DotPressStyle())
+            .accessibilityLabel("Add a playlist")
         } else if let id = UUID(uuidString: key), let list = store.library.playlist(id) {
             let link = NavigationLink(value: list.id) {
                 tile(layout: layout, width: width, title: list.name, sub: songs(list.songIDs.count)) {
