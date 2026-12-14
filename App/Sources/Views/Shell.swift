@@ -66,15 +66,15 @@ struct AppShell: View {
         ui.panelOpen ? max(0, 1 - panelDrag / max(width, 1)) : 0
     }
 
-    /// Swipe from the left edge to the right to go back to the screen before.
+    /// Swipe from the left edge to the right to go back to the screen before. It lives on its own thin strip along the
+    /// edge (see body), so a swipe that ends over a tile never opens that tile (14/12, Tyson): the tiles never get
+    /// the touch at all.
     private var edgeSwipe: some Gesture {
-        DragGesture(minimumDistance: 8)
+        DragGesture(minimumDistance: 4, coordinateSpace: .global)
             .onChanged { g in
-                guard g.startLocation.x < 40 else { return }
                 panelDrag = max(0, g.translation.width)
             }
             .onEnded { g in
-                guard g.startLocation.x < 40 else { return }
                 if panelDrag > width * 0.3 || g.predictedEndTranslation.width > width * 0.5 {
                     closePanel()
                 } else {
@@ -128,9 +128,16 @@ struct AppShell: View {
 
             if ui.panelOpen {
                 AccountPanel()
+                    .overlay(alignment: .leading) {
+                        Color.clear
+                            .frame(width: 30)
+                            .contentShape(Rectangle())
+                            .gesture(edgeSwipe)
+                            .ignoresSafeArea()
+                            .accessibilityHidden(true)
+                    }
                     .offset(x: panelDrag)
                     .transition(.move(edge: .trailing))
-                    .simultaneousGesture(edgeSwipe)
                     .zIndex(2)
             }
         }
