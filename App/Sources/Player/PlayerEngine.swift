@@ -31,10 +31,10 @@ final class PlayerEngine {
     private(set) var error: String?
     private(set) var timing = LoadTiming()
     private(set) var serverFallback: Bool
-    /// Audio mode (the headphones pill of the player): speed, 8D and the sleep timer. Back to normal when the app is
-    /// closed.
-    private(set) var speed = PlaybackSpeed.normal
-    private(set) var spinOn = false
+    /// Audio mode (the headphones pill of the player): speed, 8D and the sleep timer. Speed and 8D are kept for the
+    /// next launch; the sleep timer is not.
+    private(set) var speed = PlaybackSpeed(rawValue: UserDefaults.standard.string(forKey: "audio.speed") ?? "") ?? .normal
+    private(set) var spinOn = UserDefaults.standard.bool(forKey: "audio.8d")
     private(set) var sleepTimer = SleepTimer.off
     @ObservationIgnored private var spinState: SpinTap.State?
     /// The item the 8D tap is on. The tap stays on it once made: switching 8D only tells the tap to glide in or out.
@@ -164,6 +164,7 @@ final class PlayerEngine {
     func setSpeed(_ speed: PlaybackSpeed) {
         guard speed != self.speed else { return }
         self.speed = speed
+        UserDefaults.standard.set(speed.rawValue, forKey: "audio.speed")
         Log.add(.music, "speed → \(speed.rawValue) (\(speed.rate)x)")
         player.currentItem?.audioTimePitchAlgorithm = .varispeed
         player.defaultRate = speed.rate
@@ -193,6 +194,7 @@ final class PlayerEngine {
     func setSpin(_ on: Bool) {
         guard on != spinOn else { return }
         spinOn = on
+        UserDefaults.standard.set(on, forKey: "audio.8d")
         Log.add(.music, "8D \(on ? "on" : "off")")
         // The tap already on this song just glides the effect in or out: nothing is put on or taken off the player,
         // so switching 8D again and again stays smooth.

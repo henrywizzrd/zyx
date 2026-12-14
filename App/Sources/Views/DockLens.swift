@@ -298,6 +298,9 @@ final class StepSpring {
         link?.isPaused = false
     }
 
+    /// Where it is going (or resting). Reading it does not make a view follow every step.
+    var goal: CGFloat { target }
+
     /// Goes straight to a value with no movement (a finger is holding it, or it is being placed for the first time).
     func jump(to value: CGFloat) {
         link?.isPaused = true
@@ -323,6 +326,18 @@ final class StepSpring {
             link?.isPaused = true
         }
         if raw != value { value = raw }
+    }
+}
+
+/// Moves a view sideways by a stepped spring's value. Only this modifier is worked out again on every step, not the
+/// view that holds it.
+struct StepOffset: ViewModifier {
+    let x: StepSpring
+    var base: CGFloat = 0
+    var y: CGFloat = 0
+
+    func body(content: Content) -> some View {
+        content.offset(x: base + x.value, y: y)
     }
 }
 

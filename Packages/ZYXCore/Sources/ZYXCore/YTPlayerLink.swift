@@ -200,6 +200,20 @@ public enum YTPlayerLink {
         return muxedFirst || long ? Array(muxed.prefix(1)) + Array(audio.prefix(1)) : Array(audio.prefix(1)) + Array(muxed.prefix(1))
     }
 
+    /// Whether these formats are a long song's (see `longStreamSeconds`).
+    public static func isLong(_ formats: [Format]) -> Bool {
+        let audio = formats.filter(\.isPlayable).filter { $0.isAudioOnly && $0.isOriginalAudio }.sorted { $0.bitrate > $1.bitrate }
+        return (audio.first?.seconds ?? 0) >= longStreamSeconds
+    }
+
+    /// For a long song, or one whose audio-only stream did not start: the one-file MP4 and nothing else. Empty when
+    /// this client's answer has none (the visionOS client lists only separate streams), so the caller goes on to the
+    /// next client instead of handing back the audio-only stream that was to be avoided (build 78's log: a long song
+    /// got itag 140 twice this way and waited over two minutes).
+    public static func oneFile(_ formats: [Format]) -> [Format] {
+        Array(formats.filter(\.isPlayable).filter { !$0.isAudioOnly }.sorted { $0.bitrate < $1.bitrate }.prefix(1))
+    }
+
     // MARK: Final address
 
     /// The address with the solved signature added and `n` replaced. Nil when a needed value is missing.

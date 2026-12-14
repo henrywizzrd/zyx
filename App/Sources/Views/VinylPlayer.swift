@@ -27,6 +27,10 @@ struct VinylPlayerView: View {
     @State private var showQueue = false
     @State private var lyricsOpen = false
     @State private var lyricsBuilt = false
+    /// The Audio mode popup (headphones button): 0 = away, 1 = open.
+    @State private var audioOpen = StepSpring()
+    @State private var audioBuilt = false
+    @State private var audioShown = false
     @State private var lp: Double = 0
     /// Roll-in on open (discOpen in VinylPlayer.tsx): 0 = record off the left edge, 1 = in its corner.
     @State private var discIn: Double = 0
@@ -108,6 +112,13 @@ struct VinylPlayerView: View {
                         }
                         .accessibilityLabel(song.isLiked ? "Remove from Liked" : "Like")
                         Rectangle().fill(.white.opacity(0.28)).frame(width: 1, height: 20)
+                        Button { openAudio() } label: {
+                            Image(systemName: "headphones").font(.system(size: 20, weight: .medium))
+                                .foregroundStyle(audioModeOn ? accent : Self.ink)
+                                .frame(width: 52, height: 46)
+                        }
+                        .accessibilityLabel("Audio mode")
+                        Rectangle().fill(.white.opacity(0.28)).frame(width: 1, height: 20)
                         RoutePicker().frame(width: 52, height: 46).accessibilityLabel("Audio output")
                     }
                     .padding(.horizontal, 8)
@@ -146,12 +157,17 @@ struct VinylPlayerView: View {
                 .frame(maxWidth: .infinity)
                 .padding(.top, insets.top + 4)
                 .accessibilityLabel("Close player")
+
+                if audioBuilt {
+                    AudioModePopup(insets: insets, open: audioOpen, close: closeAudio)
+                        .frame(width: w, height: h)
+                }
             }
             .frame(width: w, height: h)
             // Anywhere that is not a control (buttons, the time bar and the volume bar have their own gestures, which
             // win): hold to pick a player style, or swipe (down: back to the mini player / out of the lyrics, up: lyrics).
             // One gesture on one view: a separate drag on a parent view was blocked by the hold waiting on the child.
-            .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() }.exclusively(before: pull))
+            .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in if !audioShown { hold() } }.exclusively(before: pull))
           }
           .ignoresSafeArea()
         }
@@ -161,6 +177,26 @@ struct VinylPlayerView: View {
         // the player stays built while it is closed: the record rolls in again each time it opens
         .onChange(of: ui.player.isOpen, initial: true) { _, open in
             if open { rollIn() }
+        }
+    }
+
+    /// 8D, a speed or the sleep timer is on.
+    private var audioModeOn: Bool {
+        engine.spinOn || engine.speed != .normal || engine.sleepTimer != .off
+    }
+
+    private func openAudio() {
+        audioBuilt = true
+        audioShown = true
+        audioOpen.glide(to: 1, stiffness: 250, damping: 25.3)
+    }
+
+    private func closeAudio() {
+        audioShown = false
+        audioOpen.glide(to: 0, stiffness: 300, damping: 34.6)
+        Task {
+            try? await Task.sleep(for: .milliseconds(600))
+            if !audioShown { audioBuilt = false }
         }
     }
 
@@ -181,12 +217,13 @@ struct VinylPlayerView: View {
     private var pull: some Gesture {
         DragGesture(minimumDistance: 20, coordinateSpace: .global)
             .onChanged { g in
-                guard !lyricsOpen else { return }
+                guard !lyricsOpen, !audioShown else { return }
                 let dy = g.translation.height
                 // the player shrinks towards the mini player with the finger
                 if dy > 0, abs(dy) > abs(g.translation.width) { ui.player.drag(dy) } else if dy <= 0 { ui.player.drag(0) }
             }
             .onEnded { g in
+                guard !audioShown else { return }
                 let dy = g.translation.height
                 let fling = g.predictedEndTranslation.height
                 if abs(dy) < abs(g.translation.width) {

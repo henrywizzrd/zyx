@@ -438,7 +438,9 @@ struct AppleDock: View {
     private var tabs: [TabInfo] { TabInfo.all.filter { $0.tab != .search } }
     @Environment(\.accessibilityReduceMotion) private var reduce
     @State private var lens = DockLens()
-    @State private var pillX: CGFloat = 0
+    /// Where the chosen tab's pill is. Stepped on the app's own 120 Hz steps: SwiftUI's own animation clock redraws
+    /// only every other refresh on the 16 Pro Max (build 69's log), which made the slide look like 60 fps.
+    @State private var pill = StepSpring()
     /// The tab the round button shows while the dock is shrunk (Search has no tab: the one open before it).
     @State private var lastTab: AppTab = .home
 
@@ -566,7 +568,7 @@ struct AppleDock: View {
             DotRecessed(radius: 27)
                 .frame(width: tw, height: 54)
                 .scaleEffect(x: lens.pillStretch)
-                .offset(x: 4 + pillX, y: 4)
+                .modifier(StepOffset(x: pill, base: 4, y: 4))
                 .opacity(index == nil ? 0 : Double(1 - lens.on * 0.9))
             HStack(spacing: 0) {
                 ForEach(tabs.indices, id: \.self) { i in
@@ -584,12 +586,10 @@ struct AppleDock: View {
         }
         .frame(width: width, height: Self.H, alignment: .topLeading)
         .contentShape(Rectangle())
-        .gesture(lens.gesture(layout: layout, pillLeft: pillX, reduce: reduce) { i, fromLens in
+        .gesture(lens.gesture(layout: layout, pillLeft: pill.goal, reduce: reduce) { i, fromLens in
             guard tabs.indices.contains(i) else { return }
             if fromLens {
-                var t = Transaction()
-                t.disablesAnimations = true
-                withTransaction(t) { pillX = lens.x }   // the pill comes back where the lens was let go
+                pill.jump(to: lens.x)   // the pill comes back where the lens was let go
             } else if ui.tab != tabs[i].tab {
                 UISelectionFeedbackGenerator().selectionChanged()
             }
@@ -597,15 +597,15 @@ struct AppleDock: View {
             if tabs[i].tab == .home { ui.homeTaps += 1 }
             Task { @MainActor in
                 ui.tab = tabs[i].tab
-                withAnimation(DockSpring.snap) { pillX = target }
+                pill.glide(to: target, stiffness: 420, damping: 32)
             }
         })
-        .onAppear { pillX = CGFloat(index ?? 0) * tw }
+        .onAppear { pill.jump(to: CGFloat(index ?? 0) * tw) }
         .onChange(of: ui.tab) { _, _ in
             guard let i = tabs.firstIndex(where: { $0.tab == ui.tab }) else { return }
-            withAnimation(DockSpring.snap) { pillX = CGFloat(i) * tw }
+            pill.glide(to: CGFloat(i) * tw, stiffness: 420, damping: 32)
         }
-        .onChange(of: tw) { _, _ in pillX = CGFloat(index ?? 0) * tw }
+        .onChange(of: tw) { _, _ in pill.jump(to: CGFloat(index ?? 0) * tw) }
     }
 
     /// The separate round Search button. On the Search page it is pressed in like a chosen tab: a well inside the

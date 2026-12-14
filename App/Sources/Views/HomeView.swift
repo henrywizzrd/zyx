@@ -484,7 +484,12 @@ struct HomeSwitch: View {
     @Binding var feed: Bool
     let small: Bool
     let onOpen: () -> Void
-    @Namespace private var knob
+    /// The raised knob's place, stepped on the app's own 120 Hz steps (SwiftUI's own clock moved it at half the
+    /// screen's speed). It goes to wherever the open side has been laid out.
+    @State private var knobX = StepSpring()
+    @State private var knobW = StepSpring()
+    @State private var placed = false
+    @State private var frames: [Bool: CGRect] = [:]
     @Environment(\.dot) private var dot
 
     var body: some View {
@@ -492,8 +497,25 @@ struct HomeSwitch: View {
             if !small || !feed { side(isFeed: false) }
             if !small || feed { side(isFeed: true) }
         }
+        .background(alignment: .topLeading) { HomeKnob(x: knobX, w: knobW, shown: placed) }
+        .coordinateSpace(name: "homeSwitch")
         .padding(5)
         .background(DotRecessed(radius: 26))
+        .onChange(of: frames[feed]) { _, rect in moveKnob(to: rect) }
+        .onChange(of: feed) { _, _ in moveKnob(to: frames[feed]) }
+    }
+
+    private func moveKnob(to rect: CGRect?) {
+        guard let rect, rect.width > 1 else { return }
+        if placed {
+            // the old switch's spring: 0.34 s with a little bounce
+            knobX.glide(to: rect.minX, stiffness: 341, damping: 30.3)
+            knobW.glide(to: rect.width, stiffness: 341, damping: 30.3)
+        } else {
+            knobX.jump(to: rect.minX)
+            knobW.jump(to: rect.width)
+            placed = true
+        }
     }
 
     private func side(isFeed: Bool) -> some View {
@@ -515,16 +537,26 @@ struct HomeSwitch: View {
             .foregroundStyle(on ? dot.text : dot.text2)
             .padding(.horizontal, on ? 16 : 0)
             .frame(width: on ? nil : 52, height: 42)
-            .background {
-                if on {
-                    DotRaised(radius: 21).matchedGeometryEffect(id: "knob", in: knob)
-                }
-            }
             .contentShape(Capsule())
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("homeSwitch")) } action: { frames[isFeed] = $0 }
         }
         .buttonStyle(DotPressStyle())
         .accessibilityLabel(isFeed ? "Feed" : "Song")
         .accessibilityAddTraits(on ? .isSelected : [])
+    }
+}
+
+/// The Song / Feed switch's raised knob. Only this view is worked out again while it glides.
+private struct HomeKnob: View {
+    let x: StepSpring
+    let w: StepSpring
+    let shown: Bool
+
+    var body: some View {
+        DotRaised(radius: 21)
+            .frame(width: max(0, w.value), height: 42)
+            .offset(x: x.value)
+            .opacity(shown ? 1 : 0)
     }
 }
 

@@ -102,8 +102,11 @@ actor FastLink {
                 notes.append("\(client.key): ads first")
                 continue
             }
-            let formats = YTPlayerLink.candidates(answer.formats, muxedFirst: StreamResolver.isSlowToStart(id))
-            if formats.isEmpty { notes.append("\(client.key): no AAC format") }
+            // a long song, or one whose audio-only stream did not start, takes the one-file MP4 or nothing from here
+            let oneFileOnly = StreamResolver.isSlowToStart(id) || YTPlayerLink.isLong(answer.formats)
+            let formats = oneFileOnly ? YTPlayerLink.oneFile(answer.formats)
+                                      : YTPlayerLink.candidates(answer.formats, muxedFirst: false)
+            if formats.isEmpty { notes.append("\(client.key): \(oneFileOnly ? "no one-file MP4 (long song)" : "no AAC format")") }
             for format in formats {
                 let solving = Date()
                 let signature: String?

@@ -144,4 +144,9 @@ private let sampleAnswer = #"""
                 format(18, "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"", 500_000, dur: "4359.0")]
     #expect(YTPlayerLink.candidates(long).map(\.itag) == [18, 140])
     #expect(long[0].seconds == 4359)
+    // a long song takes the one-file MP4 or nothing: a client that lists only separate streams gives nothing
+    #expect(YTPlayerLink.isLong(long))
+    #expect(!YTPlayerLink.isLong(short))
+    #expect(YTPlayerLink.oneFile(long).map(\.itag) == [18])
+    #expect(YTPlayerLink.oneFile([long[0]]).isEmpty)
 }
