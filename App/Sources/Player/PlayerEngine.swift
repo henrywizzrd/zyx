@@ -280,6 +280,16 @@ final class PlayerEngine {
             return
         }
 
+        // A long song's saved address for the audio-only stream is not used: that stream takes minutes to start
+        // (build 64: 12 s were lost waiting on one before the one-file MP4 was asked for). A fresh one is fetched.
+        if let cached = ready[id],
+           (cached.duration ?? library.song(id).duration ?? 0) >= YTPlayerLink.longStreamSeconds,
+           URLComponents(url: cached.url, resolvingAgainstBaseURL: false)?.queryItems?.first(where: { $0.name == "mime" })?.value?.hasPrefix("audio") == true {
+            Log.add(.music, "\(id): saved link is the audio-only stream of a long song, asking for the one-file MP4")
+            ready[id] = nil
+            StreamResolver.markSlowToStart(id)
+        }
+
         // An address already fetched is used if it still has at least 10 minutes left. If it no longer plays
         // (another network, the phone's address changed), itemStatusChanged fetches a fresh one once.
         if let cached = usableLink(id) {

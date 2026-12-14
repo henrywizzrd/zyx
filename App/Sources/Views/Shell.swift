@@ -300,12 +300,10 @@ struct ZyxDock: View {
 
     var body: some View {
         VStack(spacing: 8) {
-            if engine.current != nil {
-                // the pill is the top 54 pt of the dock
-                MiniPlayer(onOpen: { onOpenPlayer(CGRect(x: frame.minX, y: frame.minY, width: frame.width, height: 54)) })
-                    .fadesIntoPlayer(until: 0.12)
-                    .transition(.move(edge: .bottom).combined(with: .opacity))
-            }
+            // the pill is the top 54 pt of the dock. It is always there, empty before the first song (14/12, Tyson:
+            // the dock keeps one layout from the moment the app opens)
+            MiniPlayer(onOpen: { onOpenPlayer(CGRect(x: frame.minX, y: frame.minY, width: frame.width, height: 54)) })
+                .fadesIntoPlayer(until: 0.12)
             GeometryReader { geo in
                 let tabs = TabInfo.all
                 let n = tabs.count
@@ -360,7 +358,6 @@ struct ZyxDock: View {
             .sinksWithPlayer()
         }
         .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { frame = $0 }
-        .animation(.easeOut(duration: 0.25), value: engine.current != nil)
     }
 
     /// Cells of the row: closed tabs are ws wide, the open one wa (its glyph at its left, then its name).
@@ -466,7 +463,7 @@ struct AppleDock: View {
         let collapsed = ui.dockCollapsed
         let c: CGFloat = collapsed ? 1 : 0
         let H = Self.H, gap = Self.gap, miniH = Self.miniH
-        let hasSong = engine.current != nil
+        let hasSong = true   // the mini player is always there, empty before the first song
         GeometryReader { geo in
             let W = geo.size.width
             let fullW = W - H - gap
@@ -545,7 +542,6 @@ struct AppleDock: View {
         .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { frame = $0 }
         .padding(.horizontal, 6)   // lab: 20 pt from the screen edge (the shell gives 14)
         .animation(DockSpring.collapse, value: collapsed)
-        .animation(.easeOut(duration: 0.25), value: hasSong)
         .onChange(of: ui.tab) { _, tab in if tab != .search { lastTab = tab } }
         .onAppear { if ui.tab != .search { lastTab = ui.tab } }
     }
@@ -650,16 +646,28 @@ struct MiniPlayer: View {
     var body: some View {
         let id = engine.current ?? ""
         let song = store.song(id)
+        // nothing has been played yet: the pill keeps its place and says so, its buttons are dimmed
+        let empty = engine.current == nil
+        let artShape = UnevenRoundedRectangle(topLeadingRadius: height / 2 - 8, bottomLeadingRadius: height / 2 - 8,
+                                              bottomTrailingRadius: 9, topTrailingRadius: 9, style: .continuous)
         HStack(spacing: 10) {
             Button(action: onOpen) {
                 HStack(spacing: 10) {
-                    CoverImage(id: id, radius: 0)
-                        .frame(width: (height - 16) * 4 / 3, height: height - 16)
-                        .clipShape(UnevenRoundedRectangle(topLeadingRadius: height / 2 - 8, bottomLeadingRadius: height / 2 - 8,
-                                                          bottomTrailingRadius: 9, topTrailingRadius: 9, style: .continuous))
+                    Group {
+                        if empty {
+                            artShape.fill(dot.dn)
+                                .overlay(Image(systemName: "music.note").font(.system(size: 15, weight: .semibold)).foregroundStyle(dot.text2))
+                        } else {
+                            CoverImage(id: id, radius: 0).clipShape(artShape)
+                        }
+                    }
+                    .frame(width: (height - 16) * 4 / 3, height: height - 16)
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(song.title ?? "Loading…").font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                        if engine.error != nil {
+                        Text(empty ? "No music yet" : (song.title ?? "Loading…")).font(.dot(17, bold: true))
+                            .foregroundStyle(empty ? dot.text2 : dot.text).lineLimit(1)
+                        if empty {
+                            Text("Pick a song to play").font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                        } else if engine.error != nil {
                             Text("Couldn't play").font(.dot(14)).foregroundStyle(dot.red)
                         } else {
                             Text(engine.isLoading ? "Loading…" : (song.artist ?? "")).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
@@ -670,7 +678,8 @@ struct MiniPlayer: View {
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Open player")
+            .disabled(empty)
+            .accessibilityLabel(empty ? "No music yet" : "Open player")
 
             Button { engine.togglePlay() } label: {
                 Image(systemName: engine.isPlaying ? "pause.fill" : "play.fill")
@@ -681,6 +690,8 @@ struct MiniPlayer: View {
                     .frame(width: 44, height: 44)
             }
             .buttonStyle(DotPressStyle())
+            .disabled(empty)
+            .opacity(empty ? 0.3 : 1)
             .accessibilityLabel(engine.isPlaying ? "Pause" : "Play")
 
             if showsNext {
@@ -691,6 +702,8 @@ struct MiniPlayer: View {
                         .frame(width: 40, height: 44)
                 }
                 .buttonStyle(DotPressStyle())
+                .disabled(empty)
+                .opacity(empty ? 0.3 : 1)
                 .accessibilityLabel("Next")
             }
         }
