@@ -210,7 +210,12 @@ struct OneHandPlayer: View {
     @Environment(\.playerHold) private var hold
     @Environment(\.playerInsets) private var hostInsets
     @State private var showQueue = false
-    @State private var showLyrics = false
+    /// The lyric panel: 0 = below the screen, 1 = over the player. Built on first use, taken away once it is down.
+    @State private var lyricsOpen = StepSpring()
+    @State private var lyricsBuilt = false
+    @State private var lyricsShown = false
+    /// Whether the pull in progress started on the open lyric panel (set at the pull's first movement).
+    @State private var pullFromLyrics: Bool?
     @State private var scrub: Double?
 
     var body: some View {
@@ -307,27 +312,79 @@ struct OneHandPlayer: View {
                     }
                     .frame(width: infoW, height: rowBottom - coverBottom - 16, alignment: .topLeading)
                     .offset(x: m + 6, y: coverBottom + 16)
+
+                    if lyricsBuilt {
+                        LyricsPanel(insets: ins, close: closeLyrics,
+                                    dragged: { dy in lyricsOpen.jump(to: 1 - min(1, dy / max(H, 1))) },
+                                    released: { dy, speed in if dy > 120 || speed > 800 { closeLyrics() } else { openLyrics() } })
+                            .frame(width: W, height: H)
+                            .modifier(LyricsLift(open: lyricsOpen, height: H))
+                    }
                 }
                 .frame(width: W, height: H)
-                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in hold() }.exclusively(before: pull))
+                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in if !lyricsShown { hold() } }
+                    .exclusively(before: pull(height: H)))
             }
             .ignoresSafeArea()
         }
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
-        .sheet(isPresented: $showLyrics) { LyricsSheet().zyx(model).presentationDetents([.large]) }
+    }
+
+    /// The lyric panel slides up over the player on the app's own 120 Hz steps.
+    private func openLyrics() {
+        lyricsBuilt = true
+        lyricsShown = true
+        lyricsOpen.glide(to: 1, stiffness: 300, damping: 34.6)
+    }
+
+    private func closeLyrics() {
+        lyricsShown = false
+        lyricsOpen.glide(to: 0, stiffness: 300, damping: 34.6)
+        Task {
+            try? await Task.sleep(for: .milliseconds(600))
+            if !lyricsShown { lyricsBuilt = false }
+        }
     }
 
     /// Swipe down anywhere that is not a control: the player shrinks towards the mini player with the finger, and
-    /// goes back into it when let go far or fast enough.
-    private var pull: some Gesture {
+    /// goes back into it when let go far or fast enough. Swipe up: the lyric panel comes up with the finger. With the
+    /// lyric panel open, a swipe down closes the panel, not the player.
+    private func pull(height: CGFloat) -> some Gesture {
         DragGesture(minimumDistance: 20, coordinateSpace: .global)
             .onChanged { g in
                 let dy = g.translation.height
-                if dy > 0, abs(dy) > abs(g.translation.width) { ui.player.drag(dy) } else if dy <= 0 { ui.player.drag(0) }
+                let vertical = abs(dy) > abs(g.translation.width)
+                let onLyrics = pullFromLyrics ?? lyricsShown
+                if pullFromLyrics == nil { pullFromLyrics = onLyrics }
+                if onLyrics {
+                    lyricsOpen.jump(to: 1 - min(1, max(0, dy) / max(height, 1)))
+                } else if dy > 0, vertical {
+                    if lyricsBuilt { lyricsOpen.jump(to: 0) }
+                    ui.player.drag(dy)
+                } else if dy <= 0 {
+                    ui.player.drag(0)
+                    if vertical {
+                        lyricsBuilt = true
+                        lyricsOpen.jump(to: min(1, -dy / max(height, 1)))
+                    }
+                }
             }
             .onEnded { g in
                 let dy = g.translation.height
-                if abs(dy) < abs(g.translation.width) { ui.player.settle() } else { ui.player.release(dy: dy, velocity: g.velocity.height) }
+                let vertical = abs(dy) > abs(g.translation.width)
+                let onLyrics = pullFromLyrics ?? lyricsShown
+                pullFromLyrics = nil
+                if onLyrics {
+                    if dy > 120 || g.velocity.height > 800 { closeLyrics() } else { openLyrics() }
+                } else if dy < 0, vertical {
+                    ui.player.settle()
+                    if -dy > 110 || g.velocity.height < -800 { openLyrics() } else { closeLyrics() }
+                } else if !vertical {
+                    ui.player.settle()
+                    if lyricsBuilt { closeLyrics() }
+                } else {
+                    ui.player.release(dy: dy, velocity: g.velocity.height)
+                }
             }
     }
 
@@ -376,7 +433,7 @@ struct OneHandPlayer: View {
             small(liked ? "heart.fill" : "heart", liked ? "Remove from Liked" : "Like", color: liked ? dot.red : dot.text) {
                 _ = store.update { $0.toggleLike(id) }
             }
-            small("quote.bubble", "Lyrics") { showLyrics = true }
+            small("quote.bubble", "Lyrics") { openLyrics() }
             small("list.bullet", "Queue") { showQueue = true }
             RoutePicker(tint: UIColor(dot.text)).frame(maxWidth: .infinity).frame(height: 44)
                 .accessibilityLabel("Audio output")

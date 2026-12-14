@@ -298,6 +298,15 @@ final class StepSpring {
         link?.isPaused = false
     }
 
+    /// Goes straight to a value with no movement (a finger is holding it, or it is being placed for the first time).
+    func jump(to value: CGFloat) {
+        link?.isPaused = true
+        target = value
+        raw = value
+        speed = 0
+        if self.value != value { self.value = value }
+    }
+
     private func tick(_ time: CFTimeInterval) {
         defer { lastTick = time }
         guard lastTick > 0 else { return }
