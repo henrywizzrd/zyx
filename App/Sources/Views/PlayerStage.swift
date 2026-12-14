@@ -31,10 +31,82 @@ final class PlayerStage {
     var coverNotch: CGSize = .zero
     @ObservationIgnored var screenHeight: CGFloat = 852
 
-    // lab: spring { damping 24, stiffness 210 } to open (never past the end: the views clamp p),
-    // 360 ms bezier(0.3, 0, 0.15, 1) to close
-    private static let opening = Animation.interpolatingSpring(mass: 1, stiffness: 210, damping: 24)
-    private static let closing = Animation.timingCurve(0.3, 0, 0.15, 1, duration: 0.36)
+    // `p` is moved by this class itself, one step per screen refresh, on its own refresh link that asks for 120 Hz.
+    // Left to SwiftUI's animation clock, the opening looked like 60 Hz on a 16 Pro Max unless the screen was being
+    // recorded (14/12, Tyson), though the app was being called back 120 times a second: with its own steps the app
+    // decides how often the player moves.
+    // Springs (mass 1): lab's opening { stiffness 210, damping 24 }; closing without bounce, about the lab's 360 ms.
+    private struct Force {
+        var stiffness: CGFloat
+        var damping: CGFloat
+        static let opening = Force(stiffness: 210, damping: 24)
+        static let closing = Force(stiffness: 300, damping: 34.6)
+        static let settling = Force(stiffness: 250, damping: 25.3)
+    }
+
+    private final class Ticker: NSObject {
+        var onFrame: ((CFTimeInterval) -> Void)?
+        @objc func tick(_ link: CADisplayLink) { onFrame?(link.timestamp) }
+    }
+
+    @ObservationIgnored private var link: CADisplayLink?
+    @ObservationIgnored private let ticker = Ticker()
+    @ObservationIgnored private var spring = Force.opening
+    @ObservationIgnored private var target: CGFloat = 0
+    /// Where the spring is (it may pass 1 a little; `p` never does) and how fast it moves, per second.
+    @ObservationIgnored private var raw: CGFloat = 0
+    @ObservationIgnored private var speed: CGFloat = 0
+    @ObservationIgnored private var lastTick: CFTimeInterval = 0
+    @ObservationIgnored private var steps = 0
+    @ObservationIgnored private var began: CFTimeInterval = 0
+
+    private func glide(to target: CGFloat, _ spring: Force, speed: CGFloat? = nil) {
+        self.target = target
+        self.spring = spring
+        if let speed { self.speed = speed }
+        raw = max(0, min(1, raw))
+        lastTick = 0
+        steps = 0
+        began = CACurrentMediaTime()
+        if link == nil {
+            ticker.onFrame = { [weak self] time in MainActor.assumeIsolated { self?.tick(time) } }
+            let made = CADisplayLink(target: ticker, selector: #selector(Ticker.tick(_:)))
+            made.preferredFrameRateRange = CAFrameRateRange(minimum: 80, maximum: 120, preferred: 120)
+            made.add(to: .main, forMode: .common)
+            link = made
+        }
+        link?.isPaused = false
+    }
+
+    private func tick(_ time: CFTimeInterval) {
+        defer { lastTick = time }
+        guard lastTick > 0 else { return }
+        // small fixed steps inside one refresh keep the spring steady even after a long frame
+        var left = min(time - lastTick, 1.0 / 30)
+        while left > 0 {
+            let h = min(left, 0.004)
+            speed += (-spring.stiffness * (raw - target) - spring.damping * speed) * h
+            raw += speed * h
+            left -= h
+        }
+        steps += 1
+        let arrived = abs(raw - target) < 0.001 && abs(speed) < 0.02
+        if arrived {
+            raw = target
+            speed = 0
+            link?.isPaused = true
+        }
+        let value = max(0, min(1, raw))
+        if value != p { p = value }
+        if arrived { landed() }
+    }
+
+    private func landed() {
+        let ms = Int(((CACurrentMediaTime() - began) * 1000).rounded())
+        Log.add(.hitch, "player \(target == 1 ? "opened" : "back in the mini player"): \(steps) steps of its own in \(ms) ms (\(ms > 0 ? steps * 1000 / ms : 0) a second)")
+        if target == 1, isOpen { live = true }
+        if target == 0, !isOpen { finish() }
+    }
 
     /// Opens from the mini player pill at `pill` (screen points). Tapped while it is still closing: opens again from
     /// where it is.
@@ -52,12 +124,7 @@ final class PlayerStage {
         HitchWatch.shared.screen = "player"
         HitchWatch.shared.measure("player opens", for: 0.7)
         Log.add(.ui, "player opened (\(UserDefaults.standard.string(forKey: "player.look") ?? "vinyl")) from pill \(Int(pill.width))×\(Int(pill.height))")
-        withAnimation(Self.opening) { p = 1 } completion: {
-            Task { @MainActor [weak self] in
-                guard let self, self.isOpen else { return }
-                self.live = true
-            }
-        }
+        glide(to: 1, .opening)
         Task { @MainActor [weak self] in
             try? await Task.sleep(for: .milliseconds(160))
             guard let self, self.isOpen else { return }
@@ -74,17 +141,8 @@ final class PlayerStage {
         HitchWatch.shared.screen = screenBefore
         HitchWatch.shared.measure(velocity > 0 ? "player closes (swipe)" : "player closes", for: 0.5)
         Log.add(.ui, velocity > 0 ? "player closed (swipe)" : "player closed")
-        let animation: Animation
-        if velocity > 0 {
-            // carries the swipe's speed: a hard flick closes fast, a slow one slowly (lab: spring 380 ms, no bounce)
-            let speed = Double(velocity / max(screenHeight * 0.9, 1) / max(p, 0.05))
-            animation = .interpolatingSpring(duration: 0.38, bounce: 0, initialVelocity: min(30, speed))
-        } else {
-            animation = Self.closing
-        }
-        withAnimation(animation) { p = 0 } completion: {
-            Task { @MainActor [weak self] in self?.finish() }
-        }
+        // a swipe carries its speed: a hard flick closes fast, a slow one slowly
+        glide(to: 0, .closing, speed: velocity > 0 ? -min(30, velocity / max(screenHeight * 0.9, 1)) : nil)
     }
 
     /// Builds the player's views ahead of the first open.
@@ -105,9 +163,10 @@ final class PlayerStage {
         let value = 1 - min(1, max(0, dy) / max(screenHeight * 0.9, 1))
         guard value != p else { return }
         HitchWatch.shared.fast(for: 0.6)
-        var t = Transaction()
-        t.disablesAnimations = true
-        withTransaction(t) { p = value }
+        link?.isPaused = true
+        raw = value
+        speed = 0
+        p = value
     }
 
     /// The swipe let go: far enough or fast enough closes (lab: 120 pt or 900 pt/s), anything else opens again.
@@ -125,7 +184,7 @@ final class PlayerStage {
     func settle() {
         guard isOpen, p != 1 else { return }
         HitchWatch.shared.fast(for: 0.6)
-        withAnimation(.interpolatingSpring(duration: 0.4, bounce: 0.2)) { p = 1 }
+        glide(to: 1, .settling)
     }
 }
 
@@ -149,7 +208,9 @@ private enum Ramp {
 
 /// The player's frame: from the pill to the whole screen. The player itself is never laid out again: it is drawn
 /// smaller by one even scale (the larger of the two ratios, so it fills the frame) and the frame cuts off the rest.
-/// The pill's own surface covers the player at first, so the pill is what grows; it fades away to show the player.
+/// The player fades in over the first 15% while the pill's own text and buttons fade out under it, so one turns into
+/// the other (builds 56–64 laid the pill's blank surface over the player first: the screen flashed white on the way
+/// in and the pill's text popped back on the way out). A thin edge keeps the frame readable on a page of its colour.
 private struct PlayerWindow {
     let rect: CGRect
     /// The player is drawn this much smaller inside the frame.
@@ -168,7 +229,7 @@ private struct PlayerMorph: ViewModifier, Animatable {
     var p: CGFloat
     let from: CGRect
     let size: CGSize
-    let surface: Color
+    let edge: Color
 
     var animatableData: CGFloat {
         get { p }
@@ -183,18 +244,22 @@ private struct PlayerMorph: ViewModifier, Animatable {
         let k = frame.scale
         let window = frame.rect
         let radius = whole ? 0 : Ramp.at(p, [0, 0.97, 1], [from.height / 2, 48, 0])
-        // No custom clip path and no fading of the whole player: both make the phone draw the full screen into a side
-        // buffer every frame. The frame is a plain rounded rectangle of the window's size that cuts off the player,
-        // and the pill's surface lies over the player and fades away.
+        let corner = min(radius, window.height / 2)
+        // A plain rounded rectangle of the window's size cuts off the player (no custom clip path: that makes the
+        // phone draw the full screen into a side buffer every frame).
         content
             .frame(width: W, height: H)
-            .overlay { surface.opacity(Double(Ramp.at(p, [0.1, 0.45], [1, 0]))).allowsHitTesting(false) }
             .scaleEffect(k, anchor: .topLeading)
             .frame(width: window.width, height: window.height, alignment: .topLeading)
-            .clipShape(RoundedRectangle(cornerRadius: min(radius, window.height / 2), style: .continuous))
+            .clipShape(RoundedRectangle(cornerRadius: corner, style: .continuous))
+            .overlay {
+                RoundedRectangle(cornerRadius: corner, style: .continuous)
+                    .strokeBorder(edge.opacity(Double(1 - p)), lineWidth: 1)
+                    .allowsHitTesting(false)
+            }
             .offset(x: window.minX, y: window.minY)
             .frame(width: W, height: H, alignment: .topLeading)
-            .opacity(p < 0.003 ? 0 : 1)
+            .opacity(Double(Ramp.at(p, [0, 0.15], [0, 1])))
     }
 }
 
@@ -321,7 +386,7 @@ struct PlayerLayer: View {
         let stage = ui.player
         let whole = CGRect(origin: .zero, size: size)
         let from = reduce || stage.pill.width < 1 || stage.pill.height < 1 ? whole : stage.pill
-        let surface = dot.float
+        let edge = dot.text.opacity(0.12)
         // the one-hand player's cover is where the flying cover lands
         let cover: CGRect? = look == PlayerLook.oneHand.rawValue && stage.cover.width > 1 ? stage.cover : nil
         let art = stage.art
@@ -342,7 +407,7 @@ struct PlayerLayer: View {
                 }
             }
             .frame(width: size.width, height: size.height)
-            .modifier(PlayerProgressReader { p in PlayerMorph(p: p, from: from, size: size, surface: surface) })
+            .modifier(PlayerProgressReader { p in PlayerMorph(p: p, from: from, size: size, edge: edge) })
 
             ZStack {
                 if stage.mounted, !reduce {

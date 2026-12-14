@@ -247,6 +247,7 @@ struct DockMorph: ViewModifier, Animatable {
     }
 
     func body(content: Content) -> some View {
+        HitchWatch.shared.viewStep()
         let l = look(min(1, max(0, c)))
         content
             .scaleEffect(x: l.scaleX, y: l.scaleY, anchor: l.anchor)

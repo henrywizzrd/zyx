@@ -206,6 +206,17 @@ final class HitchWatch {
         var frames = 0
         var worst: CFTimeInterval = 0
         var late = 0
+        /// Refreshes in which an animated view was worked out again: SwiftUI's own steps, which may be fewer than
+        /// the refreshes the app was called for.
+        var steps = 0
+    }
+    private var stepStamp: CFTimeInterval = 0
+
+    /// Called by animated views each time SwiftUI works them out during a movement.
+    func viewStep() {
+        guard motion != nil, stepStamp != last else { return }
+        stepStamp = last
+        motion?.steps += 1
     }
     private var motion: Motion?
     private var waiting: (name: String, seconds: Double)?
@@ -235,7 +246,7 @@ final class HitchWatch {
     private func report(_ m: Motion, until time: CFTimeInterval) {
         let span = time - m.start
         guard m.frames > 0, span > 0 else { return }
-        Log.add(.hitch, "motion \(m.name): \(m.frames) frames in \(Int((span * 1000).rounded())) ms (\(Int((Double(m.frames) / span).rounded())) fps), longest wait \(Int((m.worst * 1000).rounded())) ms, \(m.late) over 20 ms")
+        Log.add(.hitch, "motion \(m.name): \(m.frames) frames in \(Int((span * 1000).rounded())) ms (\(Int((Double(m.frames) / span).rounded())) fps), longest wait \(Int((m.worst * 1000).rounded())) ms, \(m.late) over 20 ms, views redrawn in \(m.steps) of them")
     }
 
     private func frame(_ time: CFTimeInterval) {
