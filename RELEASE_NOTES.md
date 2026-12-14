@@ -1,3 +1,15 @@
+## ZYX v1.4.1
+
+A fix release for v1.4.0. Install it over v1.4.0; your library stays.
+
+### Fixed
+- **A new song no longer starts where the last one was.** On Android, tapping a song while another was playing could start the new one at the old one's second, or jump past its end and skip it.
+- When YouTube refuses song after song on a network, the app stops and says so instead of running through the whole queue.
+- "Couldn't play" now tells you when the cause is the network giving no link.
+- Albums that opened with "No songs" now open through their playlist.
+- Downloaded songs keep their cover when the phone is offline.
+- Opening a downloaded playlist no longer stalls, and long playlist pages slide in smoothly.
+
 ## ZYX v1.4.0
 
 This version is a new install: it adds new native parts, so v1.3.0 cannot update to it from inside the app. Download and install it over the old one; your library stays.

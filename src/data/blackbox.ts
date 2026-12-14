@@ -19,10 +19,10 @@ const SESSION_LINES = 800;
 const THROTTLE_MS = 5 * 60 * 1000;
 const lastSent = new Map<string, number>();
 // Warning-level reports: one per reason per day on each phone. Crashes and fatal JS errors are always sent
-const DAILY = new Set(['memory', 'freeze', 'killed']);
+const DAILY = new Set(['memory', 'freeze', 'killed', 'playfail']);
 const DAILY_KEY = 'zyx.blackboxDay';
 // Share of phones that send each warning-level report (anything not listed here is always sent)
-const SAMPLE_RATE: Record<string, number> = { freeze: 0.05, killed: 0.2, memory: 0.2 };
+const SAMPLE_RATE: Record<string, number> = { freeze: 0.05, killed: 0.2, memory: 0.2, playfail: 0.5 };
 
 // True when this report must not be sent: already decided today, or this phone is sampled out.
 // The first report of the day decides for the whole day, so a phone that is sampled out stays out until
@@ -64,7 +64,7 @@ function send(reason: string, title: string, lines: LogLine[], level: Sentry.Sev
 }
 
 // Point 1: called by the app log when a warning sign is logged
-export function blackBoxSnapshot(reason: 'memory' | 'freeze' | 'fatal' | 'test', detail: string) {
+export function blackBoxSnapshot(reason: 'memory' | 'freeze' | 'fatal' | 'playfail' | 'test', detail: string) {
   if (__DEV__) return;
   const now = Date.now();
   if (reason !== 'test' && now - (lastSent.get(reason) ?? 0) < THROTTLE_MS) return;

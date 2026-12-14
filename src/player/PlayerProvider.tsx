@@ -231,6 +231,9 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   // Canh nhạc bị đứng (xem phần "Lưới an toàn" ở dưới). Khai báo trước load() để load() đặt lại được
   const stallRef = useRef({ t: -1, at: 0 });
   const loadAtRef = useRef(0); // lúc vừa đưa link vào trình phát (0 = không chờ bài nào nạp)
+  // When the last song was handed to the player. The song before it reports its stop a moment later, and that stop is
+  // not a pause (15/12, logs of 13 Android phones on 1.4.0: "A at 1:30 → B starts at 1:30", past the end of a shorter B)
+  const trackStartedAt = useRef(0);
   const load = useCallback(async (t: QueueItem) => {
     if (!musicSupported) return;
     needsLoad.current = false;
@@ -250,6 +253,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     loadAtRef.current = 0;
     flog(`tải bài: ${t.title}${t.artist ? ` — ${t.artist}` : ''}`, 'music');
     loadStartedAt.current = Date.now();
+    pausedAt.current = null; // a new song never inherits where another one was paused
     try {
       // First song while the YouTube player is not analysed yet: the analysis can block the app for 10-15 s on Android.
       // Tell the user first and give the toast a moment to show before the JS thread gets busy (30/11)
@@ -269,6 +273,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       const beforeUri = before ? cachedUrl(before.id) : null;
       audio().startTrack(t.qid, uri, before && beforeUri ? { key: before.qid, uri: beforeUri } : null);
       loadAtRef.current = Date.now();
+      trackStartedAt.current = loadAtRef.current;
       skipStreak.current = 0;
       stallRef.current = { t: -1, at: loadAtRef.current };
       // Màn hình khoá / thanh thông báo (Android: cần cái này để nhạc chạy nền lâu dài)
@@ -280,6 +285,10 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       }, 4000);
     } catch (e) {
       console.warn('Không phát được', t.title, e);
+      // Keep the real reason: the player only shows "Couldn't play", and without this line nobody can tell why (12/12)
+      const why = String((e as { message?: string })?.message ?? e).slice(0, 160);
+      const gone = !!(e as { unavailable?: boolean })?.unavailable;
+      flog(`could not play "${t.title}" (${t.id}): ${why}${gone ? ' · unavailable' : ''}`, 'music');
       // Bài đã bị xoá / riêng tư trên YouTube: báo rõ và tự sang bài kế trong hàng đợi (tối đa bằng độ dài hàng đợi, tránh
       // lặp mãi khi cả danh sách đều hỏng)
       if (id === reqId.current && (e as { unavailable?: boolean })?.unavailable) {
@@ -287,13 +296,17 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         const k = q.findIndex((x) => x.qid === t.qid);
         skipStreak.current += 1;
         flog(`bài không còn trên YouTube (đã xoá / riêng tư): ${t.title}`, 'music');
-        if (q.length > 1 && k >= 0 && skipStreak.current < q.length) {
+        // 13/12 (log, a phone in Myanmar on 1.4.0): YouTube answered "UNPLAYABLE · This video is not available" for
+        // one well-known song after another, and the app called each of them "removed" and ran through the whole
+        // queue. Three different songs in a row are not three removed songs: it is this network. Stop and say so.
+        const blocked = skipStreak.current >= 3;
+        if (!blocked && q.length > 1 && k >= 0 && skipStreak.current < q.length) {
           showToast('player.unavailableSkip');
           loadingRef.current = false;
           goToRef.current((k + 1) % q.length);
           return;
         }
-        showToast('player.unavailable');
+        showToast(blocked ? 'player.blocked' : 'player.unavailable');
       }
       // Mất mạng: tự chuyển sang bài kế tiếp ĐÃ TẢI VỀ trong hàng đợi (nếu có), không thì báo cho người dùng biết
       if (id === reqId.current && !(await isOnline()) && id === reqId.current) {
@@ -313,6 +326,15 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       if (id === reqId.current) {
         setFailed(true);
         failedRef.current = true;
+        // Not a removed song and not offline: send the log so the cause is known without asking the user for it
+        if (!gone && (await isOnline())) {
+          // 13/12 (logs: ~1 phone in 10, any version): YouTube answers but gives no stream to this network, and the same
+          // song plays after a change of network or through a VPN. Say so, "Couldn't play" alone tells the user nothing
+          if (why.includes('Không client nào')) showToast('player.blocked');
+          try {
+            (require('../data/blackbox') as typeof import('../data/blackbox')).blackBoxSnapshot('playfail', `${t.id} · ${why}`);
+          } catch {}
+        }
       }
     } finally {
       if (id === reqId.current) {
@@ -788,7 +810,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const lastStatus = useRef<{ playing: boolean; isBuffering: boolean; isLoaded: boolean; currentTime: number; qid: string | null } | null>(null);
   const userToggleAt = useRef(0); // when the user last pressed play / pause inside the app
   // Where the song was when it was paused (cleared by any seek or song change)
-  const pausedAt = useRef<{ qid: string | null; t: number } | null>(null);
+  const pausedAt = useRef<{ qid: string | null; t: number; dur: number } | null>(null);
   const loadStartedAt = useRef(0); // when the current song started loading
   // Theo dõi trạng thái thật của trình phát
   useEffect(() => {
@@ -834,19 +856,26 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       // Playback just (re)started after a pause or a load: the "stuck" clock starts now. Without this, time spent paused
       // or in the background counted as "stuck" and the first check after play reloaded the link for nothing
       if (s.playing && (!prev || !prev.playing || !prev.isLoaded)) stallRef.current = { t: s.currentTime, at: Date.now() };
-      if (prev?.playing && !s.playing && !s.isBuffering && s.isLoaded && !loadingRef.current && Date.now() - userToggleAt.current > 1500 && !(s.duration > 0 && s.currentTime >= s.duration - 1)) {
+      // A stop within 2.5 s of handing a new song to the player is the old song being replaced, not the system pausing
+      const swapping = Date.now() - trackStartedAt.current < 2500;
+      if (prev?.playing && !s.playing && !s.isBuffering && s.isLoaded && !loadingRef.current && !swapping && Date.now() - userToggleAt.current > 1500 && !(s.duration > 0 && s.currentTime >= s.duration - 1)) {
         flog(`dừng không phải do app (cuộc gọi / thông báo / Siri, tai nghe hoặc Bluetooth ngắt, hay bấm dừng ở màn hình khoá / tai nghe) · ${AppState.currentState === 'active' ? 'đang mở app' : 'app ở nền'}`, 'music');
       }
       // Paused, left the app (another app, Control Center), came back and pressed play: on iOS the same song sometimes
       // starts again from 0 (logs 28/11: paused at 9.7 s → play at 0.0 s; user report from TikTok 30/11). Remember where
       // it was paused and, when the same song resumes near 0, seek back there. Works for the lock screen too.
       const qidNow = queueRef.current[indexRef.current]?.qid ?? null;
-      if (prev?.playing && !s.playing && s.isLoaded && !loadingRef.current && s.currentTime > 3 && !(s.duration > 0 && s.currentTime >= s.duration - 2)) {
-        pausedAt.current = { qid: qidNow, t: s.currentTime };
+      // 12/12 (user report + log 16908): with a downloaded song the link is ready in ~60 ms, so `loading` is already off
+      // when the OLD song reports its stop. That stop was stored under the NEW song's id, and the new song then jumped to
+      // the old song's second ("A at 1:30 → B starts at 1:30"). A stop right after a song change is not a pause, and the
+      // length is kept so a position can only go back to a song of that same length.
+      if (prev?.playing && !s.playing && s.isLoaded && !loadingRef.current && !swapping && Date.now() - loadStartedAt.current > 2500 && s.currentTime > 3 && !(s.duration > 0 && s.currentTime >= s.duration - 2)) {
+        pausedAt.current = { qid: qidNow, t: s.currentTime, dur: s.duration ?? 0 };
       } else if (prev && !prev.playing && s.playing) {
         const pa = pausedAt.current;
         pausedAt.current = null;
-        if (pa && pa.qid === qidNow && s.currentTime < 1 && !loadingRef.current) {
+        // never seek to within 2 s of the end: that ends the song at once and the app skips on
+        if (pa && pa.qid === qidNow && s.currentTime < 1 && !loadingRef.current && Math.abs((s.duration ?? 0) - pa.dur) < 1.5 && pa.t < (s.duration ?? 0) - 2) {
           flog(`tự tua (phát lại bị về đầu bài) ${queueRef.current[indexRef.current]?.title ?? '?'} [${pa.qid}]: ${s.currentTime.toFixed(1)} → ${pa.t.toFixed(1)}s`, 'music');
           p.seekTo(pa.t).catch(() => {});
         }
