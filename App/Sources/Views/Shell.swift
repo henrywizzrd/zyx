@@ -15,7 +15,35 @@ enum PanelRoute: String, Identifiable {
 @MainActor
 @Observable
 final class UIState {
-    var tab: AppTab = .home
+    var tab: AppTab = .home {
+        didSet {
+            guard tab != oldValue, !returning else { return }
+            history.append(oldValue)
+            if history.count > 20 { history.removeFirst() }
+        }
+    }
+    /// Each tab's pushed pages (the edge swipe only changes tab when the open tab shows its first page).
+    var paths: [AppTab: NavigationPath] = [:]
+    /// Counts taps on the Home tab in the dock: Home goes back to Song and to the top.
+    var homeTaps = 0
+    @ObservationIgnored private var history: [AppTab] = []
+    @ObservationIgnored private var returning = false
+
+    /// Back to the tab open before this one (Home if there is none).
+    func backTab() {
+        var target: AppTab = .home
+        while let last = history.popLast() {
+            if last != tab { target = last; break }
+        }
+        guard target != tab else { return }
+        returning = true
+        tab = target
+        returning = false
+    }
+
+    func pathBinding(_ tab: AppTab) -> Binding<NavigationPath> {
+        Binding(get: { self.paths[tab] ?? NavigationPath() }, set: { self.paths[tab] = $0 })
+    }
     var panelOpen = false
     var dockCollapsed = false
     var route: PanelRoute?
@@ -55,6 +83,21 @@ struct AppShell: View {
             }
     }
 
+    /// Every tab but Home and Library: swipe from the left edge to the right to go back to the tab open before it
+    /// (only on the tab's first page; a pushed page goes back with the system's own swipe).
+    private var tabBackSwipe: some Gesture {
+        DragGesture(minimumDistance: 12, coordinateSpace: .global)
+            .onEnded { g in
+                guard g.startLocation.x < 28, !ui.panelOpen, ui.tab != .home, ui.tab != .library,
+                      (ui.paths[ui.tab]?.isEmpty ?? true),
+                      abs(g.translation.width) > abs(g.translation.height) * 1.5,
+                      g.translation.width > width * 0.25 || g.predictedEndTranslation.width > width * 0.45
+                else { return }
+                UISelectionFeedbackGenerator().selectionChanged()
+                withAnimation(.easeOut(duration: 0.2)) { ui.backTab() }
+            }
+    }
+
     var body: some View {
         @Bindable var ui = ui
         ZStack(alignment: .bottom) {
@@ -67,6 +110,7 @@ struct AppShell: View {
                     page(.library) { LibraryView() }
                     page(.live) { LiveView() }
                 }
+                .simultaneousGesture(tabBackSwipe)
 
                 Group {
                     if dockStyle == "apple" {
@@ -116,7 +160,7 @@ struct AppShell: View {
     }
 
     private func page<Content: View>(_ tab: AppTab, @ViewBuilder _ content: () -> Content) -> some View {
-        NavigationStack { content() }
+        NavigationStack(path: ui.pathBinding(tab)) { content() }
             .opacity(ui.tab == tab ? 1 : 0)
             .allowsHitTesting(ui.tab == tab)
     }
@@ -195,7 +239,7 @@ struct ZyxDock: View {
                         }
                     }
                     .animation(.spring(response: 0.42, dampingFraction: 0.8), value: ui.tab)
-                    DockLensView(lens: lens, cell: ws, rowWidth: inner, rowHeight: 54, reduce: reduce) {
+                    DockLensView(lens: lens, cell: ws, rowWidth: inner, rowHeight: 54, wellHeight: 54, reduce: reduce) {
                         HStack(spacing: 0) {
                             ForEach(tabs.indices, id: \.self) { i in tab(tabs[i], ws: ws, wa: wa) }
                         }
@@ -248,6 +292,7 @@ struct ZyxDock: View {
             UISelectionFeedbackGenerator().selectionChanged()
         }
         let target = CGFloat(i) * ws
+        if tabs[i].tab == .home { ui.homeTaps += 1 }
         Task { @MainActor in
             ui.tab = tabs[i].tab
             withAnimation(DockSpring.snap) { pillX = target }
@@ -423,7 +468,7 @@ struct AppleDock: View {
                                 }
                             }
                             .offset(x: 4)
-                            DockLensView(lens: lens, cell: tw, rowWidth: tw * CGFloat(n), rowHeight: 62, reduce: reduce) {
+                            DockLensView(lens: lens, cell: tw, rowWidth: tw * CGFloat(n), rowHeight: 62, wellHeight: 54, reduce: reduce) {
                                 HStack(spacing: 0) {
                                     ForEach(tabs.indices, id: \.self) { i in appleCell(tabs[i], width: tw) }
                                 }
@@ -442,6 +487,7 @@ struct AppleDock: View {
                                 UISelectionFeedbackGenerator().selectionChanged()
                             }
                             let target = CGFloat(i) * tw
+                            if tabs[i].tab == .home { ui.homeTaps += 1 }
                             Task { @MainActor in
                                 ui.tab = tabs[i].tab
                                 withAnimation(DockSpring.snap) { pillX = target }

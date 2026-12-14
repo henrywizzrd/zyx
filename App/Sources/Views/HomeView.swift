@@ -37,9 +37,10 @@ struct HomeView: View {
 
     var body: some View {
         ZStack(alignment: .top) {
+          ScrollViewReader { proxy in
             ScrollView {
                 VStack(alignment: .leading, spacing: 26) {
-                    Color.clear.frame(height: 58)
+                    Color.clear.frame(height: 58).id("home.top")
                     UpdateBanner()
                     if showFeed {
                         FeedView()
@@ -55,8 +56,17 @@ struct HomeView: View {
             }
             .coordinateSpace(name: "home")
             .scrollIndicators(.hidden)
-            .onPreferenceChange(HomeScrollKey.self) { scrolled(to: -$0) }
+            .modifier(HomeScrollReader { scrolled(to: $0) })
             .refreshable { await reload(force: true) }
+            // Home tapped in the dock: back to Song, at the top
+            .onChange(of: ui.homeTaps) { _, _ in
+                withAnimation(.spring(duration: 0.34, bounce: 0.1)) {
+                    showFeed = false
+                    small = false
+                }
+                withAnimation(.easeOut(duration: 0.35)) { proxy.scrollTo("home.top", anchor: .top) }
+            }
+          }
 
             header
         }
@@ -460,6 +470,22 @@ struct Mix: Hashable {
     let title: String
     let line: String
     let seed: String
+}
+
+/// How far Home is scrolled. iOS 18+: the scroll view's own offset (build 31: the GeometryReader in the content's
+/// background stopped reporting while scrolling, so the Song / Feed switch never shrank). iOS 17: that reader.
+private struct HomeScrollReader: ViewModifier {
+    let changed: (CGFloat) -> Void
+
+    func body(content: Content) -> some View {
+        if #available(iOS 18.0, *) {
+            content.onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.y + $0.contentInsets.top } action: { _, y in
+                changed(y)
+            }
+        } else {
+            content.onPreferenceChange(HomeScrollKey.self) { changed(-$0) }
+        }
+    }
 }
 
 private struct HomeScrollKey: PreferenceKey {

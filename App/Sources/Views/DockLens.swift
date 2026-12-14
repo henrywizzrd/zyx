@@ -33,7 +33,7 @@ final class DockLens {
     var x: CGFloat = 0             // lens left, row coordinates
     var sx: CGFloat = 1
     var sy: CGFloat = 1
-    var press: CGFloat = 1         // the bar grows a little while a finger is on it
+    var press: CGFloat = 1         // the bar's scale while a finger is on it (Dot: stays 1, the bar is pressed in, not raised)
     var pillStretch: CGFloat = 1
 
     @ObservationIgnored private var down = false
@@ -83,7 +83,7 @@ final class DockLens {
         down = true
         startX = x
         lensIndex = -1
-        withAnimation(DockSpring.squish) { press = reduce ? 1 : 1.03 }
+        withAnimation(DockSpring.squish) { press = 1 }   // Lab glass grows 1.03; Dot presses in instead (14/12, Tyson)
         hold?.cancel()
         hold = Task { [weak self] in
             try? await Task.sleep(for: .milliseconds(170))
@@ -140,32 +140,32 @@ final class DockLens {
     }
 }
 
-/// The lens: a raised Dot capsule a little larger than a cell (rising 5 pt above and below the row), holding a copy of
-/// the row magnified around its centre. Placed in the row's coordinates (top-left aligned).
+/// The lens in the Dot look (14/12, Tyson: "everything presses in while held"): a pressed-in well the height of the
+/// tab pill, a little wider than a cell, sliding with the finger inside the bar and holding a copy of the row magnified
+/// around its centre. Placed in the row's coordinates (top-left aligned).
 struct DockLensView<Row: View>: View {
     let lens: DockLens
     let cell: CGFloat
     let rowWidth: CGFloat
     let rowHeight: CGFloat
+    let wellHeight: CGFloat
     let reduce: Bool
     @ViewBuilder let row: () -> Row
-    @Environment(\.dot) private var dot
 
     var body: some View {
-        let lw = cell + 10, lh = rowHeight + 10
+        let lw = cell + 6, lh = wellHeight
+        let top = (rowHeight - lh) / 2
         let k = 1 + (reduce ? 0 : 0.18) * lens.on
-        let s = 0.86 + 0.14 * lens.on
+        let s = 0.9 + 0.1 * lens.on
         row()
             .frame(width: rowWidth, height: rowHeight)
             .scaleEffect(k, anchor: UnitPoint(x: (lens.x + cell / 2) / max(rowWidth, 1), y: 0.5))
-            .offset(x: -(lens.x - 5), y: 5)
+            .offset(x: -(lens.x - 3), y: -top)
             .frame(width: lw, height: lh, alignment: .topLeading)
-            .background(dot.up)
+            .background(DotRecessed(radius: lh / 2))
             .clipShape(Capsule())
-            .overlay(Capsule().strokeBorder(.white.opacity(dot.dark ? 0.3 : 0.9), lineWidth: 0.5))
-            .shadow(color: .black.opacity(0.14), radius: 10, y: 5)
             .scaleEffect(x: s * lens.sx, y: s * lens.sy)
-            .offset(x: lens.x - 5, y: -5)
+            .offset(x: lens.x - 3, y: top)
             .opacity(Double(lens.on))
             .allowsHitTesting(false)
             .accessibilityHidden(true)
