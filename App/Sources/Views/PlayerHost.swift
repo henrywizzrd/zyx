@@ -251,7 +251,7 @@ struct OneHandPlayer: View {
                     Capsule().fill(dot.text2.opacity(0.6)).frame(width: 40, height: 5)
                         .position(x: W / 2, y: ins.top + 2)
 
-                    CoverImage(id: id, radius: 0, large: true)
+                    CoverImage(id: id, radius: 0, large: true, fades: true)
                         .frame(width: coverW, height: coverH)
                         .clipShape(NotchCover(notchWidth: notchW, notchHeight: notchH))
                         .offset(x: m, y: coverTop)
@@ -304,12 +304,23 @@ struct OneHandPlayer: View {
 
                     // title, artist, time bar, small actions: bottom left
                     VStack(alignment: .leading, spacing: 0) {
-                        Text(song.title ?? "Loading…").font(.dot(31, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                        // a new song's title and artist fade in over the old ones
+                        ZStack(alignment: .leading) {
+                            Text(song.title ?? "Loading…").font(.dot(31, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                .id(id)
+                                .transition(.opacity)
+                        }
+                        .animation(.easeInOut(duration: 0.45), value: id)
                         HStack(spacing: 8) {
                             if let error = engine.error {
                                 Text("Couldn't play: \(error)").font(.dot(17)).foregroundStyle(dot.red).lineLimit(1)
                             } else {
-                                Text(song.artist ?? "").font(.dot(21)).foregroundStyle(dot.text2).lineLimit(1)
+                                ZStack(alignment: .leading) {
+                                    Text(song.artist ?? "").font(.dot(21)).foregroundStyle(dot.text2).lineLimit(1)
+                                        .id(id)
+                                        .transition(.opacity)
+                                }
+                                .animation(.easeInOut(duration: 0.45), value: id)
                             }
                             Spacer(minLength: 0)
                             audioPill

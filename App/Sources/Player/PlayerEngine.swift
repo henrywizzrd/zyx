@@ -61,7 +61,11 @@ final class PlayerEngine {
     /// How much louder the song coming in gets every 25 ms (quick after a cut, slow over an overlap).
     @ObservationIgnored private var fadeInStep: Float = 0.07
     /// Seconds two songs play together when one follows the other by itself (Apple Music's crossfade).
-    private static let overlap: Double = 4
+    /// Chosen in Settings (0 = off, up to 12 s; 4 s until it is changed).
+    static let overlapKey = "crossfadeSeconds"
+    private var overlap: Double {
+        min(12, max(0, UserDefaults.standard.object(forKey: Self.overlapKey) as? Double ?? 4))
+    }
     @ObservationIgnored private var timeObserver: Any?
     @ObservationIgnored private var boundaryObserver: Any?
     @ObservationIgnored private var statusObservation: NSKeyValueObservation?
@@ -340,7 +344,7 @@ final class PlayerEngine {
             Log.add(.music, "overlap: \(nextID) is not ready, the song will end as usual")
             return
         }
-        Log.add(.music, "overlap: \(nextID) comes in over the last \(Int(Self.overlap)) s of \(queue.current ?? "?")")
+        Log.add(.music, "overlap: \(nextID) comes in over the last \(Int(overlap)) s of \(queue.current ?? "?")")
         stopTail()
         // everything that watches the song and the player moves over to the other player
         clearItemObservers()
@@ -349,8 +353,9 @@ final class PlayerEngine {
         player = tailPlayer
         tailPlayer = old
         attachPlayerObservers(initial: false)
+        let seconds = overlap
         tailFade = Task {
-            let steps = Int(Self.overlap * 20)
+            let steps = max(1, Int(seconds * 20))
             for i in 1...steps {
                 try? await Task.sleep(for: .milliseconds(50))
                 if Task.isCancelled { return }
@@ -359,7 +364,7 @@ final class PlayerEngine {
             old.pause()
             old.replaceCurrentItem(with: nil)
         }
-        fadeInStep = Float(0.025 / Self.overlap)
+        fadeInStep = Float(0.025 / max(0.5, seconds))
         guard let id = queue.next() else { return }
         loadNow(id)
     }
@@ -697,8 +702,9 @@ final class PlayerEngine {
         player.defaultRate = speed.rate
         player.play()
         // a little before the end, the next song may come in over this one
-        if duration > 30 {
-            let at = NSValue(time: CMTime(seconds: duration - Self.overlap, preferredTimescale: 600))
+        let seconds = overlap
+        if seconds >= 1, duration > max(30, seconds * 3) {
+            let at = NSValue(time: CMTime(seconds: duration - seconds, preferredTimescale: 600))
             crossObserver = player.addBoundaryTimeObserver(forTimes: [at], queue: .main) { [weak self] in
                 Task { @MainActor [weak self] in self?.beginOverlap() }
             }

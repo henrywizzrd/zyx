@@ -177,6 +177,7 @@ struct SettingsView: View {
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
     @AppStorage(StreamResolver.fastKey) private var fastLinks = true
+    @AppStorage(PlayerEngine.overlapKey) private var crossfade = 4.0
 
     var body: some View {
         ScrollView {
@@ -207,6 +208,29 @@ struct SettingsView: View {
                     }
                     .padding(4)
                     .background(DotRecessed(radius: 25))
+                }
+                VStack(alignment: .leading, spacing: 10) {
+                    DotSectionTitle(text: "Crossfade")
+                    VStack(alignment: .leading, spacing: 8) {
+                        HStack {
+                            Text("Songs play together for").font(.dot(17)).foregroundStyle(dot.text)
+                            Spacer(minLength: 8)
+                            Text(crossfade < 1 ? "Off" : "\(Int(crossfade)) s").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                                .monospacedDigit()
+                        }
+                        Slider(value: $crossfade, in: 0...12, step: 1) {
+                            Text("Crossfade")
+                        } minimumValueLabel: {
+                            Text("0").font(.dot(14)).foregroundStyle(dot.text2)
+                        } maximumValueLabel: {
+                            Text("12").font(.dot(14)).foregroundStyle(dot.text2)
+                        }
+                        .tint(dot.red)
+                        Text("When a song ends by itself, the next one comes in over its last seconds.")
+                            .font(.dot(14)).foregroundStyle(dot.text2)
+                    }
+                    .padding(16)
+                    .background(DotRaised(radius: 20))
                 }
                 VStack(alignment: .leading, spacing: 14) {
                     DotSectionTitle(text: "Test tools")

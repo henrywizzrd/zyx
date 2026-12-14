@@ -8,6 +8,8 @@ struct CoverImage: View {
     var radius: CGFloat = 8
     /// The full-screen player's cover: the list picture shows at once, then a sharper one takes its place.
     var large = false
+    /// In the player: a new song's cover fades in over the one before instead of replacing it at once.
+    var fades = false
     /// The picture and the song it belongs to (a reused row never shows the song before's cover).
     @State private var image: (id: String, picture: UIImage)?
     @State private var sharp: (id: String, picture: UIImage)?
@@ -31,8 +33,11 @@ struct CoverImage: View {
                 // a cover already in memory shows in the first frame (no grey square while the cache is asked)
                 if let picture {
                     Image(uiImage: picture).resizable().scaledToFill()
+                        .id(fades ? id : "")
+                        .transition(.opacity)
                 }
             }
+            .animation(fades ? .easeInOut(duration: 0.45) : nil, value: picture == nil ? "" : id)
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
             .task(id: id) {
                 let art = store.song(id).thumb.flatMap(URL.init(string:))

@@ -248,28 +248,33 @@ struct ProfileRoute: Hashable {
     let name: String
 }
 
-/// Someone's profile: name, follower numbers, follow button, their posts.
+/// Someone's profile, opened from their name or picture on a post. The same card as your own profile in Library:
+/// their cover, round picture, Name #tag, followers and following in the notch; then Follow and their posts.
 struct ProfileView: View {
     let route: ProfileRoute
     @Environment(AccountStore.self) private var account
     @Environment(\.dot) private var dot
+    @Environment(\.dismiss) private var dismiss
     @State private var card: [String: Any]?
+    @State private var profile: [String: Any]?
     @State private var following = false
 
     var body: some View {
         ScrollView {
-            VStack(alignment: .leading, spacing: 16) {
-                DotHeader(title: card?["display_name"] as? String ?? route.name, showsBack: true)
-                if let card {
-                    Text("\((card["followers"] as? NSNumber)?.intValue ?? 0) followers · \((card["following"] as? NSNumber)?.intValue ?? 0) following · \((card["posts"] as? NSNumber)?.intValue ?? 0) posts")
-                        .font(.dot(15)).foregroundStyle(dot.text2)
+            VStack(alignment: .leading, spacing: 14) {
+                hero
+                HStack(spacing: 10) {
+                    Text("\((card?["posts"] as? NSNumber)?.intValue ?? 0) posts").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                    Spacer(minLength: 0)
                     if account.isSignedIn, account.session?.userID != route.id {
                         DotPillButton(title: following ? "Following" : "Follow", symbol: following ? "checkmark" : "plus") { Task { await toggleFollow() } }
                     }
                 }
+                .padding(.horizontal, 6)
                 FeedView(userID: route.id, showsComposer: false)
             }
-            .padding(.horizontal, 20)
+            .padding(.horizontal, 14)
+            .padding(.top, 8)
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
@@ -281,7 +286,68 @@ struct ProfileView: View {
                 card = row
                 following = row["is_following"] as? Bool ?? false
             }
+            if let data = try? await account.api("rest/v1/profiles?select=display_name,tag,avatar_url,cover_url&id=eq.\(route.id)", method: "GET"),
+               let row = (JSONWalk.parse(data) as? [[String: Any]])?.first {
+                profile = row
+            }
         }
+    }
+
+    private var hero: some View {
+        let name = (profile?["display_name"] as? String) ?? (card?["display_name"] as? String) ?? route.name
+        let tag = profile?["tag"] as? String
+        let cover = (profile?["cover_url"] as? String).flatMap(URL.init(string:))
+        let avatar = (profile?["avatar_url"] as? String).flatMap(URL.init(string:))
+        return ZStack(alignment: .bottomTrailing) {
+            ZStack {
+                if let cover {
+                    RemoteImage(url: cover, radius: 0)
+                } else {
+                    Color(white: 0.13)
+                }
+                LinearGradient(colors: [.black.opacity(0.05), .black.opacity(0.6)], startPoint: .top, endPoint: .bottom)
+                VStack(spacing: 6) {
+                    Spacer(minLength: 0)
+                    Circle().fill(dot.text2)
+                        .overlay {
+                            if let avatar {
+                                RemoteImage(url: avatar, radius: 48)
+                            } else {
+                                Text(String(name.prefix(1)).uppercased()).font(.dot(40, bold: true)).foregroundStyle(.white)
+                            }
+                        }
+                        .clipShape(Circle())
+                        .frame(width: 96, height: 96)
+                        .padding(3)
+                        .background(Circle().fill(.white.opacity(0.9)))
+                    (Text(name).font(.dot(34, bold: true)).foregroundColor(.white)
+                     + Text(tag.map { " #" + $0 } ?? "").font(.dot(20)).foregroundColor(.white.opacity(0.6)))
+                        .lineLimit(1)
+                }
+                .padding(.horizontal, 16)
+                .padding(.bottom, ProfileNotch.cut + 14)
+            }
+            .frame(height: 320)
+            .clipShape(ProfileNotch())
+            .overlay(alignment: .topLeading) {
+                DotRoundButton(symbol: "chevron.left", label: "Back") { dismiss() }.padding(12)
+            }
+
+            HStack(spacing: 6) {
+                stat("followers")
+                stat("following")
+            }
+            .frame(width: ProfileNotch.cutW - 8, height: ProfileNotch.cut - 8)
+        }
+    }
+
+    private func stat(_ key: String) -> some View {
+        VStack(spacing: 0) {
+            Text((card?[key] as? NSNumber).map { "\($0.intValue)" } ?? "–").font(.dot(20, bold: true)).foregroundStyle(dot.text)
+            Text(key).font(.dot(14)).foregroundStyle(dot.text2)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(DotRecessed(radius: 22))
     }
 
     private func toggleFollow() async {

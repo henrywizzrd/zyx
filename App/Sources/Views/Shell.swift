@@ -52,6 +52,12 @@ final class UIState {
     var panelOpen = false {
         didSet { if panelOpen != oldValue { Log.add(.ui, panelOpen ? "account page opened" : "account page closed") } }
     }
+    /// A tab picked on the dock: it opens on its first page, whatever page was left open inside it (15/12, Tyson).
+    func show(_ tab: AppTab) {
+        if !(paths[tab]?.isEmpty ?? true) { paths[tab] = NavigationPath() }
+        self.tab = tab
+    }
+
     /// How far the account page is in: 0 = away, 1 = in place. Stepped on the app's own 120 Hz steps; the page, the
     /// app sliding left behind it and the darkening all read it.
     let panel = StepSpring()
@@ -420,7 +426,7 @@ struct ZyxDock: View {
         }
         if tabs[i].tab == .home { ui.homeTaps += 1 }
         Task { @MainActor in
-            ui.tab = tabs[i].tab
+            ui.show(tabs[i].tab)
             open.glide(to: CGFloat(i), stiffness: 420, damping: 32)
         }
     }
@@ -450,7 +456,7 @@ struct ZyxDock: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(info.label)
         .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
-        .accessibilityAction { ui.tab = info.tab }
+        .accessibilityAction { ui.show(info.tab) }
     }
 }
 
@@ -507,7 +513,7 @@ struct AppleDock: View {
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(info.label)
         .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
-        .accessibilityAction { ui.tab = info.tab }
+        .accessibilityAction { ui.show(info.tab) }
     }
 
     // lab AppleDock.tsx AM: bar height, gap to Search, mini player height, gap above the bar
@@ -647,7 +653,7 @@ struct AppleDock: View {
             let target = CGFloat(i) * tw
             if tabs[i].tab == .home { ui.homeTaps += 1 }
             Task { @MainActor in
-                ui.tab = tabs[i].tab
+                ui.show(tabs[i].tab)
                 pill.glide(to: target, stiffness: 420, damping: 32)
             }
         })
@@ -665,7 +671,7 @@ struct AppleDock: View {
         let on = ui.tab == .search
         return Button {
             UISelectionFeedbackGenerator().selectionChanged()
-            ui.tab = .search
+            ui.show(.search)
         } label: {
             Image(systemName: "magnifyingglass")
                 .font(.system(size: 21, weight: .semibold))
