@@ -197,12 +197,52 @@ final class HitchWatch {
         link?.isPaused = !on
     }
 
+    // One movement being measured (the player opening, the dock shrinking…): how many frames the app got to draw
+    // while it ran and the longest wait between two of them. Stutters under 120 ms never reach the hitch line.
+    private struct Motion {
+        let name: String
+        let start: CFTimeInterval
+        let until: CFTimeInterval
+        var frames = 0
+        var worst: CFTimeInterval = 0
+        var late = 0
+    }
+    private var motion: Motion?
+    private var waiting: (name: String, seconds: Double)?
+
+    /// Measures the next `seconds` of frames and logs one line for them. A new call ends the one before.
+    func measure(_ name: String, for seconds: Double) {
+        if let motion { report(motion, until: last) }
+        motion = nil
+        waiting = (name, seconds)
+    }
+
+    private func report(_ m: Motion, until time: CFTimeInterval) {
+        let span = time - m.start
+        guard m.frames > 0, span > 0 else { return }
+        Log.add(.hitch, "motion \(m.name): \(m.frames) frames in \(Int((span * 1000).rounded())) ms (\(Int((Double(m.frames) / span).rounded())) fps), longest wait \(Int((m.worst * 1000).rounded())) ms, \(m.late) over 20 ms")
+    }
+
     private func frame(_ time: CFTimeInterval) {
         defer { last = time }
         guard active, last > 0 else { return }
         let gap = time - last
         if gap >= 0.12 {
             Log.add(.hitch, "no frame for \(Int((gap * 1000).rounded())) ms on \(screen) · memory \(Log.memoryMB()) MB")
+        }
+        if let w = waiting {
+            waiting = nil
+            motion = Motion(name: w.name, start: time, until: time + w.seconds)
+        } else if var m = motion {
+            m.frames += 1
+            m.worst = max(m.worst, gap)
+            if gap > 0.02 { m.late += 1 }
+            if time >= m.until {
+                report(m, until: time)
+                motion = nil
+            } else {
+                motion = m
+            }
         }
     }
 }

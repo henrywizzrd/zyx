@@ -33,6 +33,7 @@ struct VinylPlayerView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.playerHold) private var hold
     @Environment(\.playerInsets) private var hostInsets
+    @Environment(\.playerActive) private var active
     @State private var spin = Spin()
     @State private var smokeFrom = CoverPalette.fallbackTarget
     @State private var smokeTo = CoverPalette.fallbackTarget
@@ -55,7 +56,7 @@ struct VinylPlayerView: View {
             let g = Geo(width: w, height: h, top: insets.top, bottomInset: insets.bottom)
             let bottom = insets.bottom + 12
             ZStack(alignment: .topLeading) {
-                SmokeBackdrop(from: smokeFrom, to: smokeTo, changedAt: smokeChanged, running: phase == .active)
+                SmokeBackdrop(from: smokeFrom, to: smokeTo, changedAt: smokeChanged, running: phase == .active && active)
 
                 VinylStage(lp: lp, roll: discIn, g: g, id: id, spin: spin, accent: accent)
 
@@ -157,9 +158,19 @@ struct VinylPlayerView: View {
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
         .onChange(of: engine.isPlaying, initial: true) { _, playing in spin.set(playing: playing) }
         .task(id: id) { await recolour(id) }
-        .task {
-            // starts as the player starts opening, on its own spring (~0.7 s), 60 ms in
-            guard !reduceMotion else { discIn = 1; return }
+        // the player stays built while it is closed: the record rolls in again each time it opens
+        .onChange(of: ui.player.isOpen, initial: true) { _, open in
+            if open { rollIn() }
+        }
+    }
+
+    /// Starts as the player starts opening, on its own spring (~0.7 s), 60 ms in.
+    private func rollIn() {
+        guard !reduceMotion else { discIn = 1; return }
+        var t = Transaction()
+        t.disablesAnimations = true
+        withTransaction(t) { discIn = 0 }
+        Task { @MainActor in
             try? await Task.sleep(for: .milliseconds(60))
             withAnimation(.interpolatingSpring(mass: 1, stiffness: 110, damping: 18)) { discIn = 1 }
         }
@@ -287,6 +298,7 @@ struct VinylStage: View, Animatable {
     let spin: Spin
     let accent: Color
     @Environment(PlayerEngine.self) private var engine
+    @Environment(\.playerActive) private var active
     @State private var scrub: Double?
 
     var animatableData: AnimatablePair<Double, Double> {
@@ -339,7 +351,7 @@ struct VinylStage: View, Animatable {
                     rr += 3.5
                 }
             }
-            TimelineView(.animation(paused: !engine.isPlaying)) { t in
+            TimelineView(.animation(paused: !engine.isPlaying || !active)) { t in
                 CoverImage(id: id, radius: LR)
                     .frame(width: LR * 2, height: LR * 2)
                     .clipShape(Circle())

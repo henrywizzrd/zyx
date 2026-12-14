@@ -13,8 +13,14 @@ final class PlayerStage {
     private(set) var isOpen = false
     /// The player is on screen (open, or still going back to the mini player).
     private(set) var mounted = false
-    /// The player covers enough of the screen for the status bar to take its colours.
+    /// The player's views exist. They are built once (a moment after the first song loads, or at the first open) and
+    /// kept: building them at the tap cost the first frames of every opening (build 53: 172 ms the first time).
+    private(set) var built = false
+    /// Fully open and at rest: the smoke and the record may run. They stand still while the player moves.
+    private(set) var live = false
+    /// The player covers enough of the screen for the status bar to follow it.
     private(set) var lit = false
+    @ObservationIgnored private var screenBefore = ""
     /// Where the player opens from, in screen points: the mini player pill and the cover inside it.
     private(set) var pill: CGRect = .zero
     private(set) var art: CGRect = .zero
@@ -35,9 +41,18 @@ final class PlayerStage {
             art = CGRect(x: pill.minX + 8, y: pill.minY + 8, width: (pill.height - 16) * 4 / 3, height: pill.height - 16)
             mounted = true
         }
+        built = true
         isOpen = true
+        screenBefore = HitchWatch.shared.screen
+        HitchWatch.shared.screen = "player"
+        HitchWatch.shared.measure("player opens", for: 0.7)
         Log.add(.ui, "player opened (\(UserDefaults.standard.string(forKey: "player.look") ?? "vinyl")) from pill \(Int(pill.width))×\(Int(pill.height))")
-        withAnimation(Self.opening) { p = 1 }
+        withAnimation(Self.opening) { p = 1 } completion: {
+            Task { @MainActor [weak self] in
+                guard let self, self.isOpen else { return }
+                self.live = true
+            }
+        }
         Task { @MainActor [weak self] in
             try? await Task.sleep(for: .milliseconds(160))
             guard let self, self.isOpen else { return }
@@ -50,6 +65,9 @@ final class PlayerStage {
         guard isOpen else { return }
         isOpen = false
         lit = false
+        live = false
+        HitchWatch.shared.screen = screenBefore
+        HitchWatch.shared.measure(velocity > 0 ? "player closes (swipe)" : "player closes", for: 0.5)
         Log.add(.ui, velocity > 0 ? "player closed (swipe)" : "player closed")
         let animation: Animation
         if velocity > 0 {
@@ -62,6 +80,13 @@ final class PlayerStage {
         withAnimation(animation) { p = 0 } completion: {
             Task { @MainActor [weak self] in self?.finish() }
         }
+    }
+
+    /// Builds the player's views ahead of the first open.
+    func prewarm() {
+        guard !built else { return }
+        built = true
+        Log.add(.ui, "player built ahead")
     }
 
     private func finish() {
@@ -115,20 +140,9 @@ private enum Ramp {
     }
 }
 
-/// A rounded rectangle anywhere on the screen (the player's frame while it grows), whatever the view's own bounds.
-private struct WindowShape: Shape {
-    var rect: CGRect
-    var radius: CGFloat
-
-    func path(in _: CGRect) -> Path {
-        let r = max(0, min(radius, min(rect.width, rect.height) / 2))
-        return Path(roundedRect: rect, cornerRadius: r, style: .continuous)
-    }
-}
-
 /// The player's frame: from the pill to the whole screen. The player itself is never laid out again: it is drawn
 /// smaller by one even scale (the larger of the two ratios, so it fills the frame) and the frame cuts off the rest.
-/// Under it the frame is the pill's own surface, so the pill is what grows; the player fades in over it.
+/// The pill's own surface covers the player at first, so the pill is what grows; it fades away to show the player.
 private struct PlayerMorph: ViewModifier, Animatable {
     var p: CGFloat
     let from: CGRect
@@ -149,12 +163,18 @@ private struct PlayerMorph: ViewModifier, Animatable {
         let k = max(sw, sh)
         let window = CGRect(x: Ramp.mix(from.minX, 0, p), y: Ramp.mix(from.minY, 0, p), width: W * sw, height: H * sh)
         let radius = whole ? 0 : Ramp.at(p, [0, 0.97, 1], [from.height / 2, 48, 0])
-        let shape = WindowShape(rect: window, radius: radius)
+        // No custom clip path and no fading of the whole player: both make the phone draw the full screen into a side
+        // buffer every frame. The frame is a plain rounded rectangle of the window's size that cuts off the player,
+        // and the pill's surface lies over the player and fades away.
         content
-            .opacity(Double(Ramp.at(p, [0.22, 0.55], [0, 1])))
-            .transformEffect(CGAffineTransform(a: k, b: 0, c: 0, d: k, tx: window.minX, ty: window.minY))
-            .background { shape.fill(surface).opacity(Double(Ramp.at(p, [0, 0.04, 0.3, 0.92], [0, 1, 1, 0]))) }
-            .clipShape(shape)
+            .frame(width: W, height: H)
+            .overlay { surface.opacity(Double(Ramp.at(p, [0.3, 0.92], [1, 0]))).allowsHitTesting(false) }
+            .scaleEffect(k, anchor: .topLeading)
+            .frame(width: window.width, height: window.height, alignment: .topLeading)
+            .clipShape(RoundedRectangle(cornerRadius: min(radius, window.height / 2), style: .continuous))
+            .offset(x: window.minX, y: window.minY)
+            .frame(width: W, height: H, alignment: .topLeading)
+            .opacity(p < 0.003 ? 0 : 1)
     }
 }
 
@@ -195,7 +215,18 @@ private struct PlayerProgressReader<M: ViewModifier>: ViewModifier {
     }
 }
 
+private struct HiddenUnderPlayer: ViewModifier {
+    @Environment(UIState.self) private var ui
+
+    func body(content: Content) -> some View {
+        content.accessibilityHidden(ui.player.isOpen)
+    }
+}
+
 extension View {
+    /// The app is not read out while the player covers it.
+    func hiddenUnderPlayer() -> some View { modifier(HiddenUnderPlayer()) }
+
     /// Dock bars: slide down off the screen and fade as the player opens (lab barsOut).
     func sinksWithPlayer(distance: CGFloat = 130) -> some View {
         modifier(PlayerProgressReader { p in
@@ -223,6 +254,7 @@ struct PlayerLayer: View {
     @Environment(\.dot) private var dot
     @Environment(\.accessibilityReduceMotion) private var reduce
     @AppStorage("player.look") private var look = PlayerLook.vinyl.rawValue
+    @State private var top: CGFloat = 0
 
     var body: some View {
         let stage = ui.player
@@ -241,8 +273,10 @@ struct PlayerLayer: View {
                 .allowsHitTesting(false)
 
             ZStack {
-                if stage.mounted {
-                    PlayerView(screen: size, insets: insets).transition(.identity)
+                if stage.built {
+                    PlayerView(screen: size, insets: EdgeInsets(top: max(insets.top, top), leading: insets.leading,
+                                                               bottom: insets.bottom, trailing: insets.trailing))
+                        .transition(.identity)
                 }
             }
             .frame(width: size.width, height: size.height)
@@ -263,5 +297,12 @@ struct PlayerLayer: View {
         .allowsHitTesting(stage.isOpen)
         .onAppear { stage.screenHeight = size.height }
         .onChange(of: size.height) { _, h in stage.screenHeight = h }
+        // phones with a home button lose the top inset when the status bar hides: the player keeps the one it had
+        .onChange(of: insets.top, initial: true) { _, v in if !stage.lit { top = v } }
+        .task(id: engine.current == nil) {
+            guard engine.current != nil else { return }
+            try? await Task.sleep(for: .seconds(2))
+            if !Task.isCancelled { stage.prewarm() }
+        }
     }
 }

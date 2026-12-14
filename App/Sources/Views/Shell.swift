@@ -19,6 +19,7 @@ final class UIState {
         didSet {
             if tab != oldValue {
                 Log.add(.ui, "tab \(oldValue) → \(tab)\(returning ? " (edge swipe back)" : "")")
+                HitchWatch.shared.measure("tab \(oldValue) → \(tab)", for: 0.45)
                 HitchWatch.shared.screen = "\(tab)"
             }
             guard tab != oldValue, !returning else { return }
@@ -51,7 +52,9 @@ final class UIState {
     var panelOpen = false {
         didSet { if panelOpen != oldValue { Log.add(.ui, panelOpen ? "account page opened" : "account page closed") } }
     }
-    var dockCollapsed = false
+    var dockCollapsed = false {
+        didSet { if dockCollapsed != oldValue { HitchWatch.shared.measure(dockCollapsed ? "dock shrinks" : "dock opens", for: 0.5) } }
+    }
     /// The player opening out of the mini player (see PlayerStage).
     let player = PlayerStage()
     var route: PanelRoute? {
@@ -71,7 +74,6 @@ struct AppShell: View {
     @Environment(UIState.self) private var ui
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
-    @Environment(\.colorScheme) private var scheme
     @State private var panelDrag: CGFloat = 0
     @State private var width: CGFloat = 390
 
@@ -114,11 +116,6 @@ struct AppShell: View {
 
     var body: some View {
         @Bindable var ui = ui
-        // The vinyl player asks for a dark status bar by asking the whole window to go dark. The app behind it (seen
-        // while the player grows and shrinks) keeps the phone's own light or dark: read from the screen while the
-        // player is up, from the environment as always when it is not.
-        let sys = ui.player.mounted ? SystemScheme.current : scheme
-        let dot = DotPalette.of(sys)
         ZStack(alignment: .bottom) {
             dot.bg.ignoresSafeArea()
 
@@ -164,7 +161,7 @@ struct AppShell: View {
         .overlay(alignment: .topTrailing) {
             FPSBadge().padding(.trailing, 16).padding(.top, 2)
         }
-        .accessibilityHidden(ui.player.isOpen)
+        .hiddenUnderPlayer()
         // The player grows out of the mini player and goes back into it (lab PlayerTransition): it lives over the
         // app, not in a system cover, so the dock can sink and the pill can stretch as it opens.
         .overlay {
@@ -175,16 +172,10 @@ struct AppShell: View {
                     .ignoresSafeArea()
             }
         }
-        .environment(\.colorScheme, sys)
-        .environment(\.dot, dot)
-        .tint(dot.text)
         .fullScreenCover(item: $ui.route) { route in
             NavigationStack { PanelPage(route: route).musicDestinations() }.zyx(model)
         }
         .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
-        .onChange(of: ui.player.isOpen) { _, open in
-            HitchWatch.shared.screen = open ? "player" : "\(ui.tab)"
-        }
         .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
             ui.dockCollapsed = false
             Log.add(.ui, "\(ui.tab): pushed pages \(old) → \(new)")

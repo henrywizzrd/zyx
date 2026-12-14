@@ -24,7 +24,18 @@ private struct PlayerInsetsKey: EnvironmentKey {
     static let defaultValue: EdgeInsets? = nil
 }
 
+private struct PlayerActiveKey: EnvironmentKey {
+    static let defaultValue = true
+}
+
 extension EnvironmentValues {
+    /// False while the player is closed or still moving: the smoke and the record stand still (the player stays
+    /// built when it is closed, so it opens at once).
+    var playerActive: Bool {
+        get { self[PlayerActiveKey.self] }
+        set { self[PlayerActiveKey.self] = newValue }
+    }
+
     /// Called when the user holds an empty part of the player: opens the style picker.
     var playerHold: () -> Void {
         get { self[PlayerHoldKey.self] }
@@ -53,6 +64,7 @@ struct PlayerView: View {
     var screen: CGSize?
     var insets: EdgeInsets?
     @Environment(UIState.self) private var ui
+    @Environment(\.colorScheme) private var scheme
     @AppStorage("player.look") private var lookRaw = PlayerLook.vinyl.rawValue
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var browsing = false
@@ -131,8 +143,11 @@ struct PlayerView: View {
             .environment(\.playerInsets, ins)
         }
         .environment(\.playerHold, open)
-        // only once the player covers the screen (and not while it goes back): this turns the whole window dark
-        .preferredColorScheme(ui.player.lit && (PlayerLook(rawValue: lookRaw) == .vinyl || zoom > 0) ? .dark : nil)
+        .environment(\.playerActive, ui.player.live)
+        // A dark player on a phone in light mode: the status bar's dark text would sit on the dark smoke. Asking the
+        // window to go dark for it redraws the whole app in the middle of the opening (build 53), so the status bar
+        // is hidden instead while such a player covers the screen.
+        .statusBarHidden(ui.player.lit && scheme == .light && (PlayerLook(rawValue: lookRaw) == .vinyl || zoom > 0))
     }
 
     @ViewBuilder
