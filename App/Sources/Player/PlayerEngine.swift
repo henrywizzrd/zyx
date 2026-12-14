@@ -41,6 +41,9 @@ final class PlayerEngine {
     @ObservationIgnored private weak var spinItem: AVPlayerItem?
     @ObservationIgnored private var spinAttaching = false
     @ObservationIgnored private var rateGlide: Task<Void, Never>?
+    /// Goes up at every load and every start: a song whose tap was still being made when another song was asked for
+    /// must not start playing afterwards.
+    @ObservationIgnored private var startToken = 0
     @ObservationIgnored private var sleepTask: Task<Void, Never>?
 
     @ObservationIgnored private let library: LibraryStore
@@ -168,25 +171,31 @@ final class PlayerEngine {
         Log.add(.music, "speed → \(speed.rawValue) (\(speed.rate)x)")
         player.currentItem?.audioTimePitchAlgorithm = .varispeed
         player.defaultRate = speed.rate
-        // Glide to the new speed (a third of a second, like a record changing speed) instead of jumping there, so
-        // switching speeds quickly does not click. A new choice takes over from wherever the glide is.
+        // AVPlayer drops a moment of sound whenever its speed changes, so the speed is changed once (gliding through
+        // many speeds dropped the sound many times: build 81) inside a short dip in volume, which turns the hole
+        // into a soft duck. A new choice takes over from wherever the dip is.
         rateGlide?.cancel()
         guard player.rate != 0 else {
             updateNowPlaying()
             return
         }
-        let from = player.rate, to = speed.rate
+        let to = speed.rate
         rateGlide = Task { [weak self] in
-            let steps = 14
-            for i in 1...steps {
-                try? await Task.sleep(for: .milliseconds(24))
-                guard !Task.isCancelled, let self else { return }
-                guard self.player.rate != 0 else { break }   // paused meanwhile: play() starts at the new speed
-                let t = Float(i) / Float(steps)
-                let eased = t * t * (3 - 2 * t)
-                self.player.rate = from + (to - from) * eased
+            guard let self else { return }
+            while self.player.volume > 0.05 {
+                self.player.volume = max(0, self.player.volume - 0.25)
+                try? await Task.sleep(for: .milliseconds(10))
+                if Task.isCancelled { return }
             }
-            self?.updateNowPlaying()
+            if self.player.rate != 0 { self.player.rate = to }
+            try? await Task.sleep(for: .milliseconds(140))
+            if Task.isCancelled { return }
+            while self.player.volume < 1 {
+                self.player.volume = min(1, self.player.volume + 0.1)
+                try? await Task.sleep(for: .milliseconds(12))
+                if Task.isCancelled { return }
+            }
+            self.updateNowPlaying()
         }
     }
 
@@ -195,6 +204,8 @@ final class PlayerEngine {
         guard on != spinOn else { return }
         spinOn = on
         UserDefaults.standard.set(on, forKey: "audio.8d")
+        // once 8D has been used, every song gets its tap before it starts (see start), so switching is instant
+        if on { UserDefaults.standard.set(true, forKey: "audio.8d.armed") }
         Log.add(.music, "8D \(on ? "on" : "off")")
         // The tap already on this song just glides the effect in or out: nothing is put on or taken off the player,
         // so switching 8D again and again stays smooth.
@@ -375,6 +386,8 @@ final class PlayerEngine {
         startWatch?.cancel()
         player.pause()
         player.replaceCurrentItem(with: nil)
+        startToken &+= 1
+        rateGlide?.cancel()
         clearItemObservers()
         isLoading = true
         error = nil
@@ -540,11 +553,45 @@ final class PlayerEngine {
             }
         }
         item.audioTimePitchAlgorithm = .varispeed
+        startToken &+= 1
+        guard spinOn || UserDefaults.standard.bool(forKey: "audio.8d.armed") else {
+            play(item)
+            return
+        }
+        // 8D has been used on this phone: the tap goes on the song before it starts playing, switched off or on.
+        // Putting a tap on a song that is already playing makes the player drop its sound for a moment (build 81);
+        // with the tap there from the start, switching 8D only tells it to glide in or out.
+        let token = startToken
+        // not later than 2.5 s: the song starts without the tap rather than wait on a stream that is slow to open
+        let fallback = Task { [weak self] in
+            try? await Task.sleep(for: .milliseconds(2500))
+            guard !Task.isCancelled, let self, self.startToken == token, self.player.currentItem !== item else { return }
+            Log.add(.music, "8D: the song's audio track was not known after 2.5 s, starting without the tap")
+            self.play(item)
+        }
+        Task { [weak self] in
+            let track = try? await item.asset.loadTracks(withMediaType: .audio).first
+            fallback.cancel()
+            guard let self, self.startToken == token, self.player.currentItem !== item else { return }
+            if let track {
+                let state = SpinTap.State()
+                state.on = self.spinOn
+                if let mix = SpinTap.mix(for: track, state: state) {
+                    item.audioMix = mix
+                    self.spinState = state
+                    self.spinItem = item
+                }
+            }
+            self.play(item)
+        }
+    }
+
+    private func play(_ item: AVPlayerItem) {
+        player.volume = 1
         player.replaceCurrentItem(with: item)
         try? AVAudioSession.sharedInstance().setActive(true)
         player.defaultRate = speed.rate
         player.play()
-        if spinOn { attachSpin(to: item) }
     }
 
     private func clearItemObservers() {

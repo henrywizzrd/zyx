@@ -167,6 +167,9 @@ struct VinylPlayerView: View {
             // Anywhere that is not a control (buttons, the time bar and the volume bar have their own gestures, which
             // win): hold to pick a player style, or swipe (down: back to the mini player / out of the lyrics, up: lyrics).
             // One gesture on one view: a separate drag on a parent view was blocked by the hold waiting on the child.
+            // the whole screen takes the touch: the smoke and the record do not, so before this only the places with
+            // a control under the finger could start the pull (14/12, Tyson)
+            .contentShape(Rectangle())
             .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in if !audioShown { hold() } }.exclusively(before: pull))
           }
           .ignoresSafeArea()
