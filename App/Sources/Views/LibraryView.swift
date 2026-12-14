@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 import ZYXCore
 
 enum SongListKind: Hashable {
@@ -22,8 +23,8 @@ enum SongListKind: Hashable {
 }
 
 /// Library, the main app's layout in Dot: a profile card (what's playing, your name, hours this month, followers,
-/// following, pressed into the card), the Profile / Playlists switch, then either your playlists (search row,
-/// two rows of small recessed cards) or your posts in the Feed's Loop layout.
+/// following, pressed into the card), the Profile / Playlists switch, then either your playlists (search row and
+/// the lab's four layouts) or your posts in the Feed's Loop layout.
 struct LibraryView: View {
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
@@ -33,10 +34,13 @@ struct LibraryView: View {
     @State private var profile = false
     @State private var profileTab = 0
     @State private var query = ""
-    @State private var listView = false
+    @AppStorage("library.layout") private var layoutRaw = Layout.covers2.rawValue   // lab default: big covers
+    @AppStorage("library.onlyDownloaded") private var onlyDownloaded = false
+    @AppStorage("library.az") private var alphabetical = false
+    @State private var dragging: UUID?
+    @State private var coverWidth: CGFloat = 160
     @State private var naming = false
     @State private var newName = ""
-    @State private var renaming: Playlist?
     @State private var card: [String: Any]?
     @State private var me: [String: Any]?
 
@@ -65,14 +69,6 @@ struct LibraryView: View {
             TextField("Name", text: $newName)
             Button("Cancel", role: .cancel) { newName = "" }
             Button("Create") { store.update { $0.createPlaylist(named: newName) }; newName = "" }
-        }
-        .alert("Rename playlist", isPresented: Binding(get: { renaming != nil }, set: { if !$0 { renaming = nil } })) {
-            TextField("Name", text: $newName)
-            Button("Cancel", role: .cancel) { renaming = nil }
-            Button("Save") {
-                if let list = renaming { store.update { $0.renamePlaylist(list.id, to: newName) } }
-                renaming = nil
-            }
         }
     }
 
@@ -177,7 +173,33 @@ struct LibraryView: View {
 
     // MARK: Playlists
 
+    /// Library layouts, as on lab (LibraryScreen.tsx LAYOUT_ORDER): the layout button moves to the next one.
+    enum Layout: String, CaseIterable {
+        case list, columns, covers2, covers3
+
+        var next: Layout { Self.allCases[(Self.allCases.firstIndex(of: self)! + 1) % Self.allCases.count] }
+        var symbol: String {
+            switch self {
+            case .list: "list.bullet"
+            case .columns: "square.grid.2x2"
+            case .covers2: "rectangle.stack"
+            case .covers3: "square.grid.3x3"
+            }
+        }
+        var label: String {
+            switch self {
+            case .list: "List"
+            case .columns: "Columns"
+            case .covers2: "Big covers"
+            case .covers3: "Small covers"
+            }
+        }
+    }
+
+    /// The search row, then the playlists in the chosen layout (lab: list, columns, big covers, small covers).
+    /// Buttons as on lab: Downloaded only (pressed in while on), the view (your own order / A–Z), the layout.
     @ViewBuilder private var playlistsPage: some View {
+        let layout = Layout(rawValue: layoutRaw) ?? .covers2
         HStack(spacing: 8) {
             HStack(spacing: 8) {
                 Image(systemName: "magnifyingglass").foregroundStyle(dot.text2)
@@ -186,109 +208,166 @@ struct LibraryView: View {
             .padding(.horizontal, 14)
             .frame(height: 46)
             .background(DotRecessed(radius: 23))
-            NavigationLink(value: SongListKind.downloads) {
-                Image(systemName: "arrow.down.circle").font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.text)
+            Button { onlyDownloaded.toggle() } label: {
+                Image(systemName: onlyDownloaded ? "arrow.down.circle.fill" : "arrow.down.circle")
+                    .font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
+                    .frame(width: 46, height: 46)
+                    .background { if onlyDownloaded { DotRecessed(radius: 23) } else { DotRaised(radius: 23) } }
+            }
+            .buttonStyle(DotPressStyle())
+            .accessibilityLabel("Downloaded only")
+            .accessibilityAddTraits(onlyDownloaded ? .isSelected : [])
+            Button { withAnimation(.easeOut(duration: 0.2)) { alphabetical.toggle() } } label: {
+                Group {
+                    if alphabetical {
+                        Text("A–Z").font(.system(size: 13, weight: .heavy))
+                    } else {
+                        Image(systemName: "line.3.horizontal").font(.system(size: 19, weight: .semibold))
+                    }
+                }
+                .foregroundStyle(dot.text)
+                .frame(width: 46, height: 46)
+                .background(DotRaised(radius: 23))
+            }
+            .buttonStyle(DotPressStyle())
+            .accessibilityLabel(alphabetical ? "Order: A to Z" : "Order: custom")
+            Button { layoutRaw = layout.next.rawValue } label: {
+                Image(systemName: layout.symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
                     .frame(width: 46, height: 46).background(DotRaised(radius: 23))
             }
             .buttonStyle(DotPressStyle())
-            .accessibilityLabel("Downloads")
-            DotRoundButton(symbol: "list.bullet", label: "List view", size: 46) { listView = true }
-            DotRoundButton(symbol: "square.grid.2x2", label: "Grid view", size: 46) { listView = false }
+            .accessibilityLabel("Layout: \(layout.label)")
         }
 
-        let lists = store.library.playlists.filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) }
-        VStack(alignment: .leading, spacing: 10) {
-            if listView {
-                LazyVStack(spacing: 0) {
-                    NavigationLink(value: SongListKind.liked) { listRow(title: "Liked Songs", sub: "\(store.library.liked.count) songs", cover: nil, liked: true) }
-                        .buttonStyle(.plain)
-                    ForEach(lists) { list in
-                        NavigationLink(value: list.id) { listRow(title: list.name, sub: "\(list.songIDs.count) songs", cover: list.songIDs.first, liked: false) }
-                            .buttonStyle(.plain)
-                            .contextMenu { menu(list) }
-                    }
-                }
-            } else {
-                LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
-                    ForEach(cardsFor(lists), id: \.self) { key in gridCard(key, lists: lists) }
+        let entries = libraryEntries()
+        switch layout {
+        case .list:
+            LazyVStack(spacing: 4) {
+                ForEach(entries, id: \.self) { key in cell(key, layout: .list, width: 0) }
+            }
+        case .columns:
+            LazyVGrid(columns: [GridItem(.flexible(), spacing: 8), GridItem(.flexible(), spacing: 8)], spacing: 8) {
+                ForEach(entries, id: \.self) { key in cell(key, layout: .columns, width: 0) }
+            }
+        case .covers2, .covers3:
+            let cols = layout == .covers2 ? 2 : 3
+            GeometryReader { geo in
+                let w = (geo.size.width - 14 * CGFloat(cols - 1)) / CGFloat(cols)
+                Color.clear.preference(key: CoverWidthKey.self, value: w)
+            }
+            .frame(height: 0)
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 14, alignment: .top), count: cols), spacing: 14) {
+                ForEach(Array(entries.enumerated()), id: \.element) { k, key in
+                    cell(key, layout: layout, width: coverWidth)
+                        .modifier(EnterIn(index: k))
                 }
             }
+            .id(layout)
+            .onPreferenceChange(CoverWidthKey.self) { coverWidth = $0 }
         }
     }
 
-    /// "liked", each playlist's UUID, then "new".
-    private func cardsFor(_ lists: [Playlist]) -> [String] {
-        ["liked"] + lists.map(\.id.uuidString) + ["new"]
+    /// "liked", each playlist's UUID, then "new" (left out while searching or showing downloaded songs only, as on lab).
+    private func libraryEntries() -> [String] {
+        let lib = store.library
+        let downloaded: (String) -> Bool = { lib.song($0).isDownloaded }
+        var lists = lib.playlists.filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) }
+        if onlyDownloaded { lists = lists.filter { $0.songIDs.contains(where: downloaded) } }
+        if alphabetical { lists.sort { $0.name.localizedStandardCompare($1.name) == .orderedAscending } }
+        var keys: [String] = []
+        let likedMatches = query.isEmpty || "Liked Songs".localizedCaseInsensitiveContains(query)
+        if likedMatches, !onlyDownloaded || lib.liked.contains(where: { $0.isDownloaded }) { keys.append("liked") }
+        keys += lists.map(\.id.uuidString)
+        if query.isEmpty, !onlyDownloaded { keys.append("new") }
+        return keys
     }
 
-    @ViewBuilder private func gridCard(_ key: String, lists: [Playlist]) -> some View {
+    /// Long press lifts a playlist to drag it to another place, as on lab: only in your own order, not while searching
+    /// or filtering (rename and delete are in the playlist page's ••• menu).
+    private var reorderable: Bool { !alphabetical && query.isEmpty && !onlyDownloaded }
+
+    @ViewBuilder private func cell(_ key: String, layout: Layout, width: CGFloat) -> some View {
         if key == "liked" {
             NavigationLink(value: SongListKind.liked) {
-                gridTile(title: "Liked Songs") {
+                tile(layout: layout, width: width, title: "Liked Songs", sub: songs(store.library.liked.count)) {
                     RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color(hex: 0x5B3CC4))
-                        .overlay(Image(systemName: "heart.fill").font(.system(size: 22)).foregroundStyle(Color(hex: 0xE4DEF7)))
+                        .overlay(Image(systemName: "heart.fill").font(.system(size: layout == .list || layout == .columns ? 20 : 34))
+                            .foregroundStyle(Color(hex: 0xE4DEF7)))
                 }
             }
             .buttonStyle(DotPressStyle())
         } else if key == "new" {
             Button { naming = true } label: {
-                gridTile(title: "New playlist") {
+                tile(layout: layout, width: width, title: "New playlist", sub: "Create or import") {
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
-                        .strokeBorder(dot.text2, style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
-                        .overlay(Image(systemName: "plus").font(.system(size: 22)).foregroundStyle(dot.text))
+                        .strokeBorder(dot.text2.opacity(0.6), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4]))
+                        .overlay(Image(systemName: "plus").font(.system(size: layout == .list || layout == .columns ? 22 : 30)).foregroundStyle(dot.text))
                 }
             }
             .buttonStyle(DotPressStyle())
-        } else if let list = lists.first(where: { $0.id.uuidString == key }) {
-            NavigationLink(value: list.id) {
-                gridTile(title: list.name) {
+        } else if let id = UUID(uuidString: key), let list = store.library.playlist(id) {
+            let link = NavigationLink(value: list.id) {
+                tile(layout: layout, width: width, title: list.name, sub: songs(list.songIDs.count)) {
                     if let first = list.songIDs.first { CoverImage(id: first, radius: 12) } else { DotRaised(radius: 12) }
                 }
             }
             .buttonStyle(DotPressStyle())
-            .contextMenu { menu(list) }
-        }
-    }
-
-    /// A playlist in the grid: cover on the left, name beside it (two lines at most), pressed into the page.
-    private func gridTile<Art: View>(title: String, @ViewBuilder art: () -> Art) -> some View {
-        HStack(spacing: 10) {
-            art().frame(width: 50, height: 50)
-            Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(2).multilineTextAlignment(.leading)
-            Spacer(minLength: 0)
-        }
-        .padding(6)
-        .frame(minHeight: 62)
-        .background(DotRecessed(radius: 18))
-        .contentShape(Rectangle())
-    }
-
-    @ViewBuilder private func menu(_ list: Playlist) -> some View {
-        Button { renaming = list; newName = list.name } label: { Label("Rename", systemImage: "pencil") }
-        Button(role: .destructive) { store.update { $0.deletePlaylist(list.id) } } label: { Label("Delete", systemImage: "trash") }
-    }
-
-    private func listRow(title: String, sub: String, cover: String?, liked: Bool) -> some View {
-        HStack(spacing: 12) {
-            Group {
-                if liked {
-                    RoundedRectangle(cornerRadius: 10).fill(Color(hex: 0x2B2346))
-                        .overlay(Image(systemName: "heart.fill").foregroundStyle(Color(hex: 0xE4DEF7)))
-                } else if let cover {
-                    CoverImage(id: cover, radius: 10)
-                } else {
-                    DotRecessed(radius: 10).overlay(Image(systemName: "music.note.list").foregroundStyle(dot.text2))
-                }
+            if reorderable {
+                link
+                    .opacity(dragging == list.id ? 0.4 : 1)
+                    .onDrag {
+                        dragging = list.id
+                        return NSItemProvider(object: list.id.uuidString as NSString)
+                    }
+                    .onDrop(of: [.text], delegate: PlaylistDrop(target: list.id, dragging: $dragging) { moving, index in
+                        withAnimation(.spring(duration: 0.3, bounce: 0.1)) { store.update { $0.movePlaylist(moving, to: index) } }
+                    } indexOf: { id in store.library.playlists.firstIndex { $0.id == id } })
+            } else {
+                link
             }
-            .frame(width: 56, height: 56)
+        }
+    }
+
+    private func songs(_ n: Int) -> String { n == 1 ? "1 song" : "\(n) songs" }
+
+    /// One playlist in a layout. Covers (lab direction A): big cover, no frame, name and count under it. Columns:
+    /// a small cover and the name pressed into the page. List: cover, name and count in a row.
+    @ViewBuilder private func tile<Art: View>(layout: Layout, width: CGFloat, title: String, sub: String,
+                                              @ViewBuilder art: () -> Art) -> some View {
+        switch layout {
+        case .covers2, .covers3:
+            let big = layout == .covers2
             VStack(alignment: .leading, spacing: 2) {
-                Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                Text(sub).font(.dot(14)).foregroundStyle(dot.text2)
+                art()
+                    .frame(width: max(1, width), height: max(1, width))
+                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                Text(title).font(.dot(big ? 21 : 18, bold: true)).foregroundStyle(dot.text).lineLimit(1).padding(.top, 8)
+                Text(sub).font(.dot(big ? 16 : 15)).foregroundStyle(dot.text2).lineLimit(1)
             }
-            Spacer(minLength: 0)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .contentShape(Rectangle())
+        case .columns:
+            HStack(spacing: 10) {
+                art().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
+                Text(title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(2).multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+            }
+            .padding(.leading, 6)
+            .frame(height: 60)
+            .background(DotRecessed(radius: 14))
+            .contentShape(Rectangle())
+        case .list:
+            HStack(spacing: 12) {
+                art().frame(width: 56, height: 56).clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    Text(sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.vertical, 6)
+            .contentShape(Rectangle())
         }
-        .frame(height: 68)
-        .contentShape(Rectangle())
     }
 
     // MARK: Profile
@@ -365,11 +444,39 @@ struct SongListView: View {
 struct PlaylistView: View {
     let id: UUID
     @Environment(LibraryStore.self) private var store
+    @Environment(\.dismiss) private var dismiss
+    @State private var renaming = false
+    @State private var deleting = false
+    @State private var newName = ""
 
     var body: some View {
         if let list = store.library.playlist(id) {
+            // Rename and Delete live here (long press in Library now lifts the playlist to reorder it, as on lab)
             SongListPage(title: list.name, ids: list.songIDs, playlist: id,
-                         emptyText: "Add songs from their menu: Add to playlist.")
+                         emptyText: "Add songs from their menu: Add to playlist.",
+                         trailing: AnyView(
+                            Menu {
+                                Button { newName = list.name; renaming = true } label: { Label("Rename", systemImage: "pencil") }
+                                Button(role: .destructive) { deleting = true } label: { Label("Delete playlist", systemImage: "trash") }
+                            } label: {
+                                Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold))
+                                    .frame(width: 46, height: 46).background(DotRaised(radius: 23))
+                            }
+                            .accessibilityLabel("More")
+                         ))
+            .alert("Rename playlist", isPresented: $renaming) {
+                TextField("Name", text: $newName)
+                Button("Cancel", role: .cancel) {}
+                Button("Save") { store.update { $0.renamePlaylist(id, to: newName) } }
+            }
+            .confirmationDialog("Delete \(list.name)?", isPresented: $deleting, titleVisibility: .visible) {
+                Button("Delete playlist", role: .destructive) {
+                    dismiss()
+                    store.update { $0.deletePlaylist(id) }
+                }
+            } message: {
+                Text("The songs stay in your library.")
+            }
         } else {
             SongListPage(title: "Playlist", ids: [], playlist: nil, emptyText: "This playlist was deleted.")
         }
@@ -382,13 +489,14 @@ struct SongListPage: View {
     let ids: [String]
     let playlist: UUID?
     let emptyText: String
+    var trailing: AnyView? = nil
     @Environment(PlayerEngine.self) private var engine
     @Environment(\.dot) private var dot
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-                DotHeader(title: title, showsBack: true)
+                DotHeader(title: title, showsBack: true) { trailing }
                 Text(ids.count == 1 ? "1 song" : "\(ids.count) songs")
                     .font(.dot(15)).foregroundStyle(dot.text2)
                 if ids.isEmpty {
@@ -440,5 +548,48 @@ struct ProfileNotch: Shape {
         p.addArc(center: CGPoint(x: ro, y: h - ro), radius: ro, startAngle: .degrees(90), endAngle: .degrees(180), clockwise: false)
         p.closeSubpath()
         return p
+    }
+}
+
+private struct CoverWidthKey: PreferenceKey {
+    static var defaultValue: CGFloat = 0
+    static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) { value = max(value, nextValue()) }
+}
+
+/// The first 8 cells of a cover grid come in one after another, 40 ms apart (lab: FadeInDown.delay(k * 40), 260 ms).
+private struct EnterIn: ViewModifier {
+    let index: Int
+    @State private var shown = false
+    @Environment(\.accessibilityReduceMotion) private var reduce
+
+    func body(content: Content) -> some View {
+        content
+            .opacity(shown || index >= 8 || reduce ? 1 : 0)
+            .offset(y: shown || index >= 8 || reduce ? 0 : 12)
+            .onAppear {
+                guard !shown, index < 8, !reduce else { shown = true; return }
+                withAnimation(.easeOut(duration: 0.26).delay(Double(index) * 0.04)) { shown = true }
+            }
+    }
+}
+
+/// Dragging a playlist over another one moves it into that place (the list reorders as the finger goes).
+private struct PlaylistDrop: DropDelegate {
+    let target: UUID
+    @Binding var dragging: UUID?
+    let move: (UUID, Int) -> Void
+    let indexOf: (UUID) -> Int?
+
+    func dropEntered(info: DropInfo) {
+        guard let dragging, dragging != target, let index = indexOf(target) else { return }
+        UISelectionFeedbackGenerator().selectionChanged()
+        move(dragging, index)
+    }
+
+    func dropUpdated(info: DropInfo) -> DropProposal? { DropProposal(operation: .move) }
+
+    func performDrop(info: DropInfo) -> Bool {
+        dragging = nil
+        return true
     }
 }

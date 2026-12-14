@@ -126,3 +126,19 @@ private let t0 = Date(timeIntervalSince1970: 1_000_000)
     lib.removeFromCollection(at: 0)
     #expect(lib.collection[0] == nil)
 }
+
+@Test func playlistsMoveToAPlaceInTheList() {
+    var lib = Library()
+    let c = lib.createPlaylist(named: "C")
+    let b = lib.createPlaylist(named: "B")
+    let a = lib.createPlaylist(named: "A")   // newest first: A, B, C
+    #expect(lib.playlists.map(\.name) == ["A", "B", "C"])
+    lib.movePlaylist(a, to: 2)
+    #expect(lib.playlists.map(\.name) == ["B", "C", "A"])
+    lib.movePlaylist(c, to: 0)
+    #expect(lib.playlists.map(\.name) == ["C", "B", "A"])
+    lib.movePlaylist(b, to: 99)
+    #expect(lib.playlists.map(\.name) == ["C", "A", "B"])
+    lib.movePlaylist(UUID(), to: 0)
+    #expect(lib.playlists.map(\.name) == ["C", "A", "B"])
+}

@@ -221,6 +221,13 @@ public struct Library: Codable, Equatable, Sendable {
         playlists.removeAll { $0.id == id }
     }
 
+    /// Moves a playlist to `index` in the list (your own order in Library). Out-of-range indexes go to the end.
+    public mutating func movePlaylist(_ id: UUID, to index: Int) {
+        guard let from = playlists.firstIndex(where: { $0.id == id }) else { return }
+        let list = playlists.remove(at: from)
+        playlists.insert(list, at: min(max(0, index), playlists.count))
+    }
+
     /// Adds a song at the end. A song already in the playlist is not added twice. Returns whether it was added.
     @discardableResult
     public mutating func add(_ songID: String, to playlistID: UUID) -> Bool {
