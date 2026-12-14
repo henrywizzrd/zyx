@@ -163,6 +163,133 @@ struct ZyxDock: View {
     @Environment(UIState.self) private var ui
     @Environment(PlayerEngine.self) private var engine
     @Environment(\.dot) private var dot
+    @Environment(\.accessibilityReduceMotion) private var reduce
+    @State private var lens = DockLens()
+    @State private var pillX: CGFloat = 0
+
+    var body: some View {
+        VStack(spacing: 8) {
+            if engine.current != nil {
+                MiniPlayer(onOpen: onOpenPlayer)
+                    .transition(.move(edge: .bottom).combined(with: .opacity))
+            }
+            GeometryReader { geo in
+                let tabs = TabInfo.all
+                let n = tabs.count
+                let inner = geo.size.width
+                let ws = min(58, inner / (CGFloat(n) + 1.2))   // a closed tab
+                let wa = inner - ws * CGFloat(n - 1)           // the open one takes the rest
+                let index = tabs.firstIndex { $0.tab == ui.tab } ?? 0
+                let layout = Self.layout(index: index, count: n, ws: ws, wa: wa, inner: inner)
+                ZStack(alignment: .topLeading) {
+                    // One pressed-in pill under the open tab; every tab before it is closed, so it sits at index × ws.
+                    DotRecessed(radius: 27)
+                        .frame(width: wa, height: 54)
+                        .scaleEffect(x: lens.pillStretch)
+                        .offset(x: pillX)
+                        .opacity(Double(1 - lens.on * 0.9))
+                    HStack(spacing: 0) {
+                        ForEach(tabs.indices, id: \.self) { i in
+                            tab(tabs[i], ws: ws, wa: wa)
+                                .opacity(lens.baseOpacity(cellLeft: layout.left(i), cell: ws))
+                        }
+                    }
+                    .animation(.spring(response: 0.42, dampingFraction: 0.8), value: ui.tab)
+                    DockLensView(lens: lens, cell: ws, rowWidth: inner, rowHeight: 54, reduce: reduce) {
+                        HStack(spacing: 0) {
+                            ForEach(tabs.indices, id: \.self) { i in tab(tabs[i], ws: ws, wa: wa) }
+                        }
+                    }
+                }
+                .frame(width: inner, height: 54)
+                .frame(maxHeight: .infinity)
+                .contentShape(Rectangle())
+                .gesture(lens.gesture(layout: layout, pillLeft: pillX + (wa - ws) / 2, reduce: reduce) { i, fromLens in
+                    choose(i, fromLens: fromLens, tabs: tabs, ws: ws, wa: wa, inner: inner)
+                })
+                .onAppear { pillX = CGFloat(index) * ws }
+                .onChange(of: ui.tab) { _, _ in
+                    let i = TabInfo.all.firstIndex { $0.tab == ui.tab } ?? 0
+                    withAnimation(DockSpring.snap) { pillX = CGFloat(i) * ws }
+                }
+                .onChange(of: ws) { _, _ in pillX = CGFloat(index) * ws }
+            }
+            .padding(6)
+            .frame(height: 66)
+            .floating(33)
+            .scaleEffect(lens.press)
+        }
+        .animation(.easeOut(duration: 0.25), value: engine.current != nil)
+    }
+
+    /// Cells of the row: closed tabs are ws wide, the open one wa (its glyph at its left, then its name).
+    static func layout(index: Int, count: Int, ws: CGFloat, wa: CGFloat, inner: CGFloat) -> DockRowLayout {
+        let openLeft = CGFloat(index) * ws
+        return DockRowLayout(
+            origin: 0, width: inner, lensCell: ws, count: count,
+            index: { x in
+                let i: Int
+                if x < openLeft { i = Int(x / ws) }
+                else if x < openLeft + wa { i = index }
+                else { i = index + 1 + Int((x - openLeft - wa) / ws) }
+                return min(count - 1, max(0, i))
+            },
+            left: { i in CGFloat(i) * ws + (i > index ? wa - ws : 0) })
+    }
+
+    private func choose(_ i: Int, fromLens: Bool, tabs: [TabInfo], ws: CGFloat, wa: CGFloat, inner: CGFloat) {
+        guard tabs.indices.contains(i) else { return }
+        if fromLens {
+            // the pill comes back where the lens was let go (centred on it), then glides to the tab
+            var t = Transaction()
+            t.disablesAnimations = true
+            withTransaction(t) { pillX = min(max(0, lens.x + ws / 2 - wa / 2), inner - wa) }
+        } else if ui.tab != tabs[i].tab {
+            UISelectionFeedbackGenerator().selectionChanged()
+        }
+        let target = CGFloat(i) * ws
+        Task { @MainActor in
+            ui.tab = tabs[i].tab
+            withAnimation(DockSpring.snap) { pillX = target }
+        }
+    }
+
+    private func tab(_ info: TabInfo, ws: CGFloat, wa: CGFloat) -> some View {
+        let on = ui.tab == info.tab
+        return HStack(spacing: 0) {
+            Image(systemName: info.symbol)
+                .font(.system(size: 21, weight: .semibold))
+                .scaleEffect(on ? 1.06 : 1)
+                .frame(width: ws)
+            // The name comes out of the glyph: it fades in, grows from the glyph's side and slides right.
+            Text(info.label)
+                .font(.dot(19, bold: true))
+                .lineLimit(1)
+                .fixedSize()
+                .opacity(on ? 1 : 0)
+                .scaleEffect(on ? 1 : 0.55, anchor: .leading)
+                .offset(x: on ? -4 : -16)
+                .frame(width: on ? max(0, wa - ws) : 0, alignment: .leading)
+                .clipped()
+        }
+        .foregroundStyle(on ? dot.red : dot.text)
+        .frame(width: on ? wa : ws, height: 54, alignment: .leading)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(info.label)
+        .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
+        .accessibilityAction { ui.tab = info.tab }
+    }
+}
+
+/// ZYX dock (src/components/ZyxDock.tsx on lab): one bar holding every tab, Search included. Closed tabs are glyphs;
+/// the open tab is wider and its name slides out of its glyph. One pressed-in pill glides to the tab you tap while
+/// the other tabs move aside (a spring, no bounce past the end). The mini player is a pill above it.
+struct ZyxDock: View {
+    let onOpenPlayer: () -> Void
+    @Environment(UIState.self) private var ui
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
     var body: some View {
         VStack(spacing: 8) {
             if engine.current != nil {
@@ -239,6 +366,24 @@ struct AppleDock: View {
     @Environment(\.dot) private var dot
 
     private var tabs: [TabInfo] { TabInfo.all.filter { $0.tab != .search } }
+    @Environment(\.accessibilityReduceMotion) private var reduce
+    @State private var lens = DockLens()
+    @State private var pillX: CGFloat = 0
+
+    private func appleCell(_ info: TabInfo, width: CGFloat) -> some View {
+        let on = ui.tab == info.tab
+        return VStack(spacing: 1) {
+            Image(systemName: info.symbol).font(.system(size: 19, weight: .semibold))
+            Text(info.label).font(.dot(14, bold: on))
+        }
+        .foregroundStyle(dot.text)
+        .frame(width: width, height: 62)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(info.label)
+        .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
+        .accessibilityAction { ui.tab = info.tab }
+    }
 
     var body: some View {
         let collapsed = ui.dockCollapsed
@@ -256,26 +401,62 @@ struct AppleDock: View {
                         Spacer()
                     }
                 } else {
-                    HStack(spacing: 0) {
-                        ForEach(tabs, id: \.label) { info in
-                            let on = ui.tab == info.tab
-                            Button { ui.tab = info.tab } label: {
-                                VStack(spacing: 1) {
-                                    Image(systemName: info.symbol).font(.system(size: 19, weight: .semibold))
-                                    Text(info.label).font(.dot(14, bold: on))
+                    GeometryReader { geo in
+                        let n = tabs.count
+                        let tw = (geo.size.width - 8) / CGFloat(n)
+                        let index = tabs.firstIndex { $0.tab == ui.tab }
+                        let layout = DockRowLayout(
+                            origin: 4, width: tw * CGFloat(n), lensCell: tw, count: n,
+                            index: { x in min(n - 1, max(0, Int(x / tw))) },
+                            left: { CGFloat($0) * tw })
+                        ZStack(alignment: .topLeading) {
+                            // the chosen tab's pressed-in pill: slides (stretching a little) to the tab you tap
+                            DotRecessed(radius: 27)
+                                .frame(width: tw, height: 54)
+                                .scaleEffect(x: lens.pillStretch)
+                                .offset(x: 4 + pillX, y: 4)
+                                .opacity(index == nil ? 0 : Double(1 - lens.on * 0.9))
+                            HStack(spacing: 0) {
+                                ForEach(tabs.indices, id: \.self) { i in
+                                    appleCell(tabs[i], width: tw)
+                                        .opacity(lens.baseOpacity(cellLeft: CGFloat(i) * tw, cell: tw))
                                 }
-                                .foregroundStyle(dot.text)
-                                .frame(maxWidth: .infinity, maxHeight: .infinity)
-                                .background { if on { DotRecessed(radius: 26) } }
-                                .contentShape(Rectangle())
                             }
-                            .buttonStyle(DotPressStyle())
-                            .accessibilityLabel(info.label)
+                            .offset(x: 4)
+                            DockLensView(lens: lens, cell: tw, rowWidth: tw * CGFloat(n), rowHeight: 62, reduce: reduce) {
+                                HStack(spacing: 0) {
+                                    ForEach(tabs.indices, id: \.self) { i in appleCell(tabs[i], width: tw) }
+                                }
+                            }
+                            .offset(x: 4)
                         }
+                        .frame(width: geo.size.width, height: 62, alignment: .topLeading)
+                        .contentShape(Rectangle())
+                        .gesture(lens.gesture(layout: layout, pillLeft: pillX, reduce: reduce) { i, fromLens in
+                            guard tabs.indices.contains(i) else { return }
+                            if fromLens {
+                                var t = Transaction()
+                                t.disablesAnimations = true
+                                withTransaction(t) { pillX = lens.x }   // the pill comes back where the lens was let go
+                            } else if ui.tab != tabs[i].tab {
+                                UISelectionFeedbackGenerator().selectionChanged()
+                            }
+                            let target = CGFloat(i) * tw
+                            Task { @MainActor in
+                                ui.tab = tabs[i].tab
+                                withAnimation(DockSpring.snap) { pillX = target }
+                            }
+                        })
+                        .onAppear { pillX = CGFloat(index ?? 0) * tw }
+                        .onChange(of: ui.tab) { _, _ in
+                            guard let i = tabs.firstIndex(where: { $0.tab == ui.tab }) else { return }
+                            withAnimation(DockSpring.snap) { pillX = CGFloat(i) * tw }
+                        }
+                        .onChange(of: tw) { _, _ in pillX = CGFloat(index ?? 0) * tw }
                     }
-                    .padding(5)
                     .frame(height: 62)
                     .floating(31)
+                    .scaleEffect(lens.press)
                 }
                 round("magnifyingglass", label: "Search", on: ui.tab == .search) { ui.tab = .search }
             }
