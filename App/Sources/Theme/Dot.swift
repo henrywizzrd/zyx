@@ -134,9 +134,12 @@ struct DotPillButton: View {
 
 /// Press feedback: a small scale down, quick.
 struct DotPressStyle: ButtonStyle {
+    /// Size while pressed (the lab's round Search button grows to 1.12 instead of shrinking).
+    var scale: CGFloat = 0.96
+
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
-            .scaleEffect(configuration.isPressed ? 0.96 : 1)
+            .scaleEffect(configuration.isPressed ? scale : 1)
             .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
     }
 }

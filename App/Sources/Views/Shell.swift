@@ -55,6 +55,7 @@ final class UIState {
     var route: PanelRoute? {
         didSet {
             Log.add(.ui, route.map { "page \($0.rawValue) opened" } ?? "page closed")
+            dockCollapsed = false
             HitchWatch.shared.screen = route.map { "page/\($0.rawValue)" } ?? "\(tab)"
         }
     }
@@ -168,6 +169,7 @@ struct AppShell: View {
             HitchWatch.shared.screen = open ? "player" : "\(ui.tab)"
         }
         .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
+            ui.dockCollapsed = false
             Log.add(.ui, "\(ui.tab): pushed pages \(old) → \(new)")
             HitchWatch.shared.screen = new > 0 ? "\(ui.tab) > page \(new)" : "\(ui.tab)"
         }
@@ -258,17 +260,23 @@ struct ZyxDock: View {
                         .scaleEffect(x: lens.pillStretch)
                         .offset(x: pillX)
                         .opacity(Double(1 - lens.on * 0.9))
-                    HStack(spacing: 0) {
+                    // every tab is as wide as an open one and placed by an offset: the tabs after the open one are pushed
+                    // right by the extra width. Nothing is resized (lab ZyxDock.tsx DockTab), and the pill and the tabs
+                    // move on the same spring, so they stay together.
+                    ZStack(alignment: .topLeading) {
                         ForEach(tabs.indices, id: \.self) { i in
                             tab(tabs[i], ws: ws, wa: wa)
+                                .offset(x: layout.left(i))
                                 .opacity(lens.baseOpacity(cellLeft: layout.left(i), cell: ws))
                         }
                     }
-                    .animation(.spring(response: 0.42, dampingFraction: 0.8), value: ui.tab)
+                    .frame(width: inner, height: 54, alignment: .topLeading)
+                    .animation(DockSpring.snap, value: ui.tab)
                     DockLensView(lens: lens, cell: ws, rowWidth: inner, rowHeight: 54, wellHeight: 54, reduce: reduce) {
-                        HStack(spacing: 0) {
-                            ForEach(tabs.indices, id: \.self) { i in tab(tabs[i], ws: ws, wa: wa) }
+                        ZStack(alignment: .topLeading) {
+                            ForEach(tabs.indices, id: \.self) { i in tab(tabs[i], ws: ws, wa: wa).offset(x: layout.left(i)) }
                         }
+                        .frame(width: inner, height: 54, alignment: .topLeading)
                     }
                 }
                 .frame(width: inner, height: 54)
@@ -325,27 +333,23 @@ struct ZyxDock: View {
         }
     }
 
+    /// One tab, always as wide as an open one: its glyph, then its name, which fades in and slides 14 pt out of the
+    /// glyph as the tab opens.
     private func tab(_ info: TabInfo, ws: CGFloat, wa: CGFloat) -> some View {
         let on = ui.tab == info.tab
         return HStack(spacing: 0) {
             Image(systemName: info.symbol)
                 .font(.system(size: 21, weight: .semibold))
-                .scaleEffect(on ? 1.06 : 1)
                 .frame(width: ws)
-            // The name comes out of the glyph: it fades in, grows from the glyph's side and slides right.
             Text(info.label)
                 .font(.dot(19, bold: true))
                 .lineLimit(1)
-                .fixedSize()
                 .opacity(on ? 1 : 0)
-                .scaleEffect(on ? 1 : 0.55, anchor: .leading)
-                .offset(x: on ? -4 : -16)
-                .frame(width: on ? max(0, wa - ws) : 0, alignment: .leading)
-                .clipped()
+                .offset(x: on ? -6 : -20)
+                .frame(width: max(0, wa - ws - 6), alignment: .leading)
         }
         .foregroundStyle(on ? dot.red : dot.text)
-        .frame(width: on ? wa : ws, height: 54, alignment: .leading)
-        .contentShape(Rectangle())
+        .frame(width: wa, height: 54, alignment: .leading)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(info.label)
         .accessibilityAddTraits(on ? [.isButton, .isSelected] : .isButton)
@@ -366,6 +370,8 @@ struct AppleDock: View {
     @Environment(\.accessibilityReduceMotion) private var reduce
     @State private var lens = DockLens()
     @State private var pillX: CGFloat = 0
+    /// The tab the round button shows while the dock is shrunk (Search has no tab: the one open before it).
+    @State private var lastTab: AppTab = .home
 
     private func appleCell(_ info: TabInfo, width: CGFloat) -> some View {
         let on = ui.tab == info.tab
@@ -382,98 +388,173 @@ struct AppleDock: View {
         .accessibilityAction { ui.tab = info.tab }
     }
 
+    // lab AppleDock.tsx AM: bar height, gap to Search, mini player height, gap above the bar
+    private static let H: CGFloat = 62
+    private static let gap: CGFloat = 10
+    private static let miniH: CGFloat = 52
+    private static let miniGap: CGFloat = 8
+
+    /// Scrolling shrinks the dock (lab 11/12: nothing is resized). Two shapes are laid out once, the full bar and the
+    /// round button, and so are two mini players, the wide one above the bar and the short one beside the button;
+    /// `c` (0 = open, 1 = shrunk, on the lab's spring) only fades and moves between them.
     var body: some View {
         let collapsed = ui.dockCollapsed
-        VStack(spacing: 8) {
-            if engine.current != nil, !collapsed {
-                MiniPlayer(onOpen: onOpenPlayer).transition(.move(edge: .bottom).combined(with: .opacity))
-            }
-            HStack(spacing: 10) {
-                if collapsed {
-                    let open = TabInfo.all.first { $0.tab == ui.tab } ?? TabInfo.all[0]
-                    round(open.symbol, label: open.label, on: false) { ui.dockCollapsed = false }
-                    if engine.current != nil {
-                        MiniPlayer(onOpen: onOpenPlayer).transition(.opacity)
-                    } else {
-                        Spacer()
-                    }
-                } else {
-                    GeometryReader { geo in
-                        let n = tabs.count
-                        let tw = (geo.size.width - 8) / CGFloat(n)
-                        let index = tabs.firstIndex { $0.tab == ui.tab }
-                        let layout = DockRowLayout(
-                            origin: 4, width: tw * CGFloat(n), lensCell: tw, count: n,
-                            index: { x in min(n - 1, max(0, Int(x / tw))) },
-                            left: { CGFloat($0) * tw })
-                        ZStack(alignment: .topLeading) {
-                            // the chosen tab's pressed-in pill: slides (stretching a little) to the tab you tap
-                            DotRecessed(radius: 27)
-                                .frame(width: tw, height: 54)
-                                .scaleEffect(x: lens.pillStretch)
-                                .offset(x: 4 + pillX, y: 4)
-                                .opacity(index == nil ? 0 : Double(1 - lens.on * 0.9))
-                            HStack(spacing: 0) {
-                                ForEach(tabs.indices, id: \.self) { i in
-                                    appleCell(tabs[i], width: tw)
-                                        .opacity(lens.baseOpacity(cellLeft: CGFloat(i) * tw, cell: tw))
-                                }
-                            }
-                            .offset(x: 4)
-                            DockLensView(lens: lens, cell: tw, rowWidth: tw * CGFloat(n), rowHeight: 62, wellHeight: 54, reduce: reduce) {
-                                HStack(spacing: 0) {
-                                    ForEach(tabs.indices, id: \.self) { i in appleCell(tabs[i], width: tw) }
-                                }
-                            }
-                            .offset(x: 4)
-                        }
-                        .frame(width: geo.size.width, height: 62, alignment: .topLeading)
-                        .contentShape(Rectangle())
-                        .gesture(lens.gesture(layout: layout, pillLeft: pillX, reduce: reduce) { i, fromLens in
-                            guard tabs.indices.contains(i) else { return }
-                            if fromLens {
-                                var t = Transaction()
-                                t.disablesAnimations = true
-                                withTransaction(t) { pillX = lens.x }   // the pill comes back where the lens was let go
-                            } else if ui.tab != tabs[i].tab {
-                                UISelectionFeedbackGenerator().selectionChanged()
-                            }
-                            let target = CGFloat(i) * tw
-                            if tabs[i].tab == .home { ui.homeTaps += 1 }
-                            Task { @MainActor in
-                                ui.tab = tabs[i].tab
-                                withAnimation(DockSpring.snap) { pillX = target }
-                            }
+        let c: CGFloat = collapsed ? 1 : 0
+        let H = Self.H, gap = Self.gap, miniH = Self.miniH
+        let hasSong = engine.current != nil
+        GeometryReader { geo in
+            let W = geo.size.width
+            let fullW = W - H - gap
+            let shortW = max(0, W - H * 2 - gap * 2)
+            let drop = H + Self.miniGap - (H - miniH) / 2   // open: above the bar; shrunk: level with it
+            let squeeze = 1 - (1 - H / max(fullW, 1)) * 0.45
+            ZStack(alignment: .bottomLeading) {
+                if hasSong {
+                    MiniPlayer(onOpen: onOpenPlayer, height: miniH)
+                        .frame(width: W)
+                        .modifier(DockMorph(c: c) { c in
+                            .init(opacity: Double(max(0, 1 - c / 0.55)), x: (H + gap) * 0.5 * c, y: drop * c)
                         })
-                        .onAppear { pillX = CGFloat(index ?? 0) * tw }
-                        .onChange(of: ui.tab) { _, _ in
-                            guard let i = tabs.firstIndex(where: { $0.tab == ui.tab }) else { return }
-                            withAnimation(DockSpring.snap) { pillX = CGFloat(i) * tw }
-                        }
-                        .onChange(of: tw) { _, _ in pillX = CGFloat(index ?? 0) * tw }
-                    }
-                    .frame(height: 62)
-                    .floating(31)
-                    .scaleEffect(lens.press)
+                        .offset(y: -(H + Self.miniGap))
+                        .allowsHitTesting(!collapsed)
+                        .accessibilityHidden(collapsed)
+                        .transition(.move(edge: .bottom).combined(with: .opacity))
+                    MiniPlayer(onOpen: onOpenPlayer, height: miniH)
+                        .frame(width: shortW)
+                        .modifier(DockMorph(c: c) { c in
+                            .init(opacity: Double(max(0, (c - 0.45) / 0.55)), y: -drop * (1 - c))
+                        })
+                        .offset(x: H + gap, y: -(H - miniH) / 2)
+                        .allowsHitTesting(collapsed)
+                        .accessibilityHidden(!collapsed)
                 }
-                round("magnifyingglass", label: "Search", on: ui.tab == .search) { ui.tab = .search }
+
+                // the full bar's shape: fades out and narrows towards the left
+                Color.clear
+                    .frame(width: fullW, height: H)
+                    .floating(H / 2)
+                    .scaleEffect(lens.press)
+                    .modifier(DockMorph(c: c) { c in
+                        .init(opacity: Double(max(0, 1 - c / 0.6)), scaleX: 1 - (1 - squeeze) * c, anchor: .leading)
+                    })
+                    .allowsHitTesting(false)
+
+                // the round button it becomes, with the open tab's glyph: a tap opens the dock again
+                Button { ui.dockCollapsed = false } label: {
+                    Image(systemName: (TabInfo.all.first { $0.tab == lastTab } ?? TabInfo.all[0]).symbol)
+                        .font(.system(size: 21, weight: .semibold))
+                        .foregroundStyle(dot.text)
+                        .frame(width: H, height: H)
+                        .floating(H / 2)
+                        .contentShape(Circle())
+                }
+                .buttonStyle(DotPressStyle())
+                .modifier(DockMorph(c: c) { c in
+                    .init(opacity: Double(max(0, (c - 0.35) / 0.65)), scaleX: 1.18 - 0.18 * c, scaleY: 1.18 - 0.18 * c)
+                })
+                .allowsHitTesting(collapsed)
+                .accessibilityHidden(!collapsed)
+                .accessibilityLabel("Show the tab bar")
+
+                tabRow(width: fullW)
+                    .scaleEffect(lens.press)
+                    .modifier(DockMorph(c: c) { c in .init(opacity: Double(max(0, 1 - c * 2.2))) })
+                    .allowsHitTesting(!collapsed)
+                    .accessibilityHidden(collapsed)
+
+                searchButton.offset(x: W - H)
             }
+            .frame(width: W, height: geo.size.height, alignment: .bottomLeading)
         }
-        .animation(.spring(duration: 0.35, bounce: 0.1), value: collapsed)
-        .animation(.easeOut(duration: 0.25), value: engine.current != nil)
+        .frame(height: H + (hasSong ? Self.miniGap + miniH : 0))
+        .padding(.horizontal, 6)   // lab: 20 pt from the screen edge (the shell gives 14)
+        .animation(DockSpring.collapse, value: collapsed)
+        .animation(.easeOut(duration: 0.25), value: hasSong)
+        .onChange(of: ui.tab) { _, tab in if tab != .search { lastTab = tab } }
+        .onAppear { if ui.tab != .search { lastTab = ui.tab } }
     }
 
-    private func round(_ symbol: String, label: String, on: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Image(systemName: symbol)
+    /// The chosen tab's pill, the tabs and the lens (hold or drag), in a row `width` wide.
+    private func tabRow(width: CGFloat) -> some View {
+        let n = tabs.count
+        let tw = (width - 8) / CGFloat(n)
+        let index = tabs.firstIndex { $0.tab == ui.tab }
+        let layout = DockRowLayout(
+            origin: 4, width: tw * CGFloat(n), lensCell: tw, count: n,
+            index: { x in min(n - 1, max(0, Int(x / tw))) },
+            left: { CGFloat($0) * tw })
+        return ZStack(alignment: .topLeading) {
+            // the chosen tab's pressed-in pill: slides (stretching a little) to the tab you tap. On Search it stays
+            // under the tab that was open, faded out (lab: idx < 0)
+            DotRecessed(radius: 27)
+                .frame(width: tw, height: 54)
+                .scaleEffect(x: lens.pillStretch)
+                .offset(x: 4 + pillX, y: 4)
+                .opacity(index == nil ? 0 : Double(1 - lens.on * 0.9))
+            HStack(spacing: 0) {
+                ForEach(tabs.indices, id: \.self) { i in
+                    appleCell(tabs[i], width: tw)
+                        .opacity(lens.baseOpacity(cellLeft: CGFloat(i) * tw, cell: tw))
+                }
+            }
+            .offset(x: 4)
+            DockLensView(lens: lens, cell: tw, rowWidth: tw * CGFloat(n), rowHeight: 62, wellHeight: 54, reduce: reduce) {
+                HStack(spacing: 0) {
+                    ForEach(tabs.indices, id: \.self) { i in appleCell(tabs[i], width: tw) }
+                }
+            }
+            .offset(x: 4)
+        }
+        .frame(width: width, height: Self.H, alignment: .topLeading)
+        .contentShape(Rectangle())
+        .gesture(lens.gesture(layout: layout, pillLeft: pillX, reduce: reduce) { i, fromLens in
+            guard tabs.indices.contains(i) else { return }
+            if fromLens {
+                var t = Transaction()
+                t.disablesAnimations = true
+                withTransaction(t) { pillX = lens.x }   // the pill comes back where the lens was let go
+            } else if ui.tab != tabs[i].tab {
+                UISelectionFeedbackGenerator().selectionChanged()
+            }
+            let target = CGFloat(i) * tw
+            if tabs[i].tab == .home { ui.homeTaps += 1 }
+            Task { @MainActor in
+                ui.tab = tabs[i].tab
+                withAnimation(DockSpring.snap) { pillX = target }
+            }
+        })
+        .onAppear { pillX = CGFloat(index ?? 0) * tw }
+        .onChange(of: ui.tab) { _, _ in
+            guard let i = tabs.firstIndex(where: { $0.tab == ui.tab }) else { return }
+            withAnimation(DockSpring.snap) { pillX = CGFloat(i) * tw }
+        }
+        .onChange(of: tw) { _, _ in pillX = CGFloat(index ?? 0) * tw }
+    }
+
+    /// The separate round Search button. On the Search page it is pressed in like a chosen tab: a well inside the
+    /// button, 6 pt from its edge (lab), not the whole button sunk.
+    private var searchButton: some View {
+        let on = ui.tab == .search
+        return Button {
+            UISelectionFeedbackGenerator().selectionChanged()
+            ui.tab = .search
+        } label: {
+            Image(systemName: "magnifyingglass")
                 .font(.system(size: 21, weight: .semibold))
                 .foregroundStyle(dot.text)
-                .frame(width: 62, height: 62)
-                .background { if on { DotRecessed(radius: 31) } else { DotRaised(radius: 31, floating: true) } }
+                .frame(width: Self.H, height: Self.H)
+                .background {
+                    ZStack {
+                        DotRaised(radius: Self.H / 2, floating: true)
+                        if on { DotRecessed(radius: Self.H / 2 - 6).padding(6).transition(.opacity) }
+                    }
+                }
                 .contentShape(Circle())
         }
-        .buttonStyle(DotPressStyle())
-        .accessibilityLabel(label)
+        .buttonStyle(DotPressStyle(scale: 1.12))
+        .animation(.easeOut(duration: 0.18), value: on)
+        .accessibilityLabel("Search")
+        .accessibilityAddTraits(on ? .isSelected : [])
     }
 }
 
@@ -481,6 +562,8 @@ struct AppleDock: View {
 /// runs a third wider than tall; a filled round play button and Next.
 struct MiniPlayer: View {
     let onOpen: () -> Void
+    /// 54 in the ZYX dock (cover 51 × 38), 52 in the Apple Music dock (cover 48 × 36), as on lab.
+    var height: CGFloat = 54
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
@@ -492,8 +575,8 @@ struct MiniPlayer: View {
             Button(action: onOpen) {
                 HStack(spacing: 10) {
                     CoverImage(id: id, radius: 0)
-                        .frame(width: 51, height: 38)
-                        .clipShape(UnevenRoundedRectangle(topLeadingRadius: 19, bottomLeadingRadius: 19,
+                        .frame(width: (height - 16) * 4 / 3, height: height - 16)
+                        .clipShape(UnevenRoundedRectangle(topLeadingRadius: height / 2 - 8, bottomLeadingRadius: height / 2 - 8,
                                                           bottomTrailingRadius: 9, topTrailingRadius: 9, style: .continuous))
                     VStack(alignment: .leading, spacing: 0) {
                         Text(song.title ?? "Loading…").font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
@@ -532,8 +615,8 @@ struct MiniPlayer: View {
         }
         .padding(.leading, 8)
         .padding(.trailing, 4)
-        .frame(height: 54)
-        .floating(27)
+        .frame(height: height)
+        .floating(height / 2)
     }
 }
 

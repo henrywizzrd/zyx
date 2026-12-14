@@ -166,6 +166,7 @@ struct TileRow: View {
                 .padding(.horizontal, 20)
             }
             .scrollIndicators(.hidden)
+            .dockCollapsesOnScroll()
             .padding(.horizontal, -20)
         }
     }
@@ -375,6 +376,7 @@ struct AlbumView: View {
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
+        .dockCollapsesOnScroll()
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
         .task {

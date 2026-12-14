@@ -60,6 +60,7 @@ struct ArtistView: View {
         .coordinateSpace(name: "artist")
         .onPreferenceChange(ArtistScrollKey.self) { offset = $0 }
         .scrollIndicators(.hidden)
+        .dockCollapsesOnScroll()
         .ignoresSafeArea(edges: .top)
         .background(dot.bg)
         .overlay(alignment: .top) { header(title) }

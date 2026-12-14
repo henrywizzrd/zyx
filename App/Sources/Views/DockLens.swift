@@ -7,6 +7,8 @@ enum DockSpring {
     static let lens = Animation.interpolatingSpring(mass: 1, stiffness: 600, damping: 38)
     static let squish = Animation.interpolatingSpring(mass: 1, stiffness: 600, damping: 28)
     static let stretch = Animation.interpolatingSpring(mass: 1, stiffness: 420, damping: 18)
+    /// The Apple Music dock shrinking / opening (lab dockCollapse.ts DOCK_SPRING).
+    static let collapse = Animation.interpolatingSpring(mass: 1, stiffness: 300, damping: 28)
 }
 
 /// Where the cells of a dock's tab row are, in the row's own coordinates.
@@ -169,5 +171,86 @@ struct DockLensView<Row: View>: View {
             .opacity(Double(lens.on))
             .allowsHitTesting(false)
             .accessibilityHidden(true)
+    }
+}
+
+/// Which way a page is being scrolled, from where it last turned around (a per-frame threshold never fires at 120 Hz:
+/// one frame moves only a few points).
+@MainActor
+final class ScrollTurn {
+    private var last: CGFloat = 0
+    private var turn: CGFloat = 0
+    private var direction = 0
+    private(set) var down = false
+
+    /// Feeds the new offset; returns whether the page counts as "scrolled down" now (dock shrunk, Home switch small):
+    /// never within 30 pt of the top, on after 14 pt down, off after 14 pt up.
+    func feed(_ y: CGFloat) -> Bool {
+        let d = y - last
+        let previous = last
+        last = y
+        if d > 0.5, direction <= 0 { direction = 1; turn = previous }
+        if d < -0.5, direction >= 0 { direction = -1; turn = previous }
+        if y < 30 {
+            down = false
+        } else if direction > 0, y - turn > 14 {
+            down = true
+        } else if direction < 0, turn - y > 14 {
+            down = false
+        }
+        return down
+    }
+}
+
+/// Apple Music dock, as on lab (useDockCollapse on Home, Search, Library, Live and list pages): scrolling a page down
+/// shrinks the dock, scrolling up or reaching the top opens it again. Needs iOS 18 for the scroll offset.
+private struct DockCollapseOnScroll: ViewModifier {
+    @Environment(UIState.self) private var ui
+    @AppStorage("dockStyle") private var dockStyle = "zyx"
+    @State private var turn = ScrollTurn()
+
+    func body(content: Content) -> some View {
+        if #available(iOS 18.0, *) {
+            content.onScrollGeometryChange(for: CGFloat.self) { $0.contentOffset.y + $0.contentInsets.top } action: { _, y in
+                let down = turn.feed(y)
+                guard dockStyle == "apple", down != ui.dockCollapsed else { return }
+                ui.dockCollapsed = down
+            }
+        } else {
+            content
+        }
+    }
+}
+
+extension View {
+    func dockCollapsesOnScroll() -> some View { modifier(DockCollapseOnScroll()) }
+}
+
+/// One piece of the Apple Music dock while it shrinks: `c` runs 0 → 1 with the spring and each piece says how it looks
+/// at any `c` (the lab's piecewise fades, which a plain SwiftUI animation between two states would flatten).
+struct DockMorph: ViewModifier, Animatable {
+    struct Look {
+        var opacity: Double = 1
+        var x: CGFloat = 0
+        var y: CGFloat = 0
+        var scaleX: CGFloat = 1
+        var scaleY: CGFloat = 1
+        var anchor: UnitPoint = .center
+    }
+
+    var c: CGFloat
+    let look: (CGFloat) -> Look
+
+    var animatableData: CGFloat {
+        get { c }
+        set { c = newValue }
+    }
+
+    func body(content: Content) -> some View {
+        let l = look(min(1, max(0, c)))
+        content
+            .scaleEffect(x: l.scaleX, y: l.scaleY, anchor: l.anchor)
+            .offset(x: l.x, y: l.y)
+            .opacity(l.opacity)
     }
 }

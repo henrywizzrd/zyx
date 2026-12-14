@@ -64,6 +64,7 @@ struct HomeView: View {
                     showFeed = false
                     small = false
                 }
+                ui.dockCollapsed = false   // lab: Home pressed again scrolls to the top and shows the dock
                 withAnimation(.easeOut(duration: 0.35)) { proxy.scrollTo("home.top", anchor: .top) }
             }
           }

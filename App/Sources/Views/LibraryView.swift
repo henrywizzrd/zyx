@@ -61,6 +61,7 @@ struct LibraryView: View {
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
+        .dockCollapsesOnScroll()
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
         .musicDestinations()
@@ -523,6 +524,7 @@ struct SongListPage: View {
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
+        .dockCollapsesOnScroll()
         .background(dot.bg)
         .toolbar(.hidden, for: .navigationBar)
         .onAppear { engine.ensureTitles(ids) }
