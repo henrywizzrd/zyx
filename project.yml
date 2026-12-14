@@ -54,7 +54,11 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         LSRequiresIPhoneOS: true
         ITSAppUsesNonExemptEncryption: false
-        UILaunchScreen: {}
+        # Launch screen as on ZYX Lab (expo-splash-screen): the ZX AL icon, 200 pt wide, on cream; dark mode: the teal-on-black icon
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+          UIImageName: LaunchLogo
+          UIImageRespectsSafeAreaInsets: false
         # Music keeps playing with the screen locked (used from M1)
         UIBackgroundModes: [audio]
         UIAppFonts: [ZyxDot-Regular.ttf, ZyxDot-Bold.ttf]
