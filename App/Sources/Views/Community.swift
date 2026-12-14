@@ -20,6 +20,14 @@ struct FeedPost: Identifiable, Equatable {
     let song: MusicItem?
     let attachTitle: String?
     let attachSubtitle: String?
+    /// "song", "playlist", "album" or "artist"; nil when the post carries nothing.
+    let attachKind: String?
+    let attachID: String?
+    /// "yt", "local" (a playlist on the author's phone), "liked" or "shared".
+    let attachSource: String?
+    /// The attachment's picture when it is a web address (a path on the author's phone is no use here).
+    let attachThumb: URL?
+    let attachOwner: String?
 
     init?(_ row: [String: Any]) {
         guard let id = row["id"] as? String, let user = row["user_id"] as? String else { return nil }
@@ -40,6 +48,11 @@ struct FeedPost: Identifiable, Equatable {
         let attach = row["attach"] as? [String: Any]
         attachTitle = attach?["title"] as? String
         attachSubtitle = attach?["subtitle"] as? String
+        attachKind = attach?["kind"] as? String
+        attachID = attach?["id"] as? String
+        attachSource = attach?["source"] as? String
+        attachOwner = attach?["ownerId"] as? String
+        if let thumb = attach?["thumb"] as? String, thumb.lowercased().hasPrefix("http") { attachThumb = URL(string: thumb) } else { attachThumb = nil }
         if let track = attach?["track"] as? [String: Any], let vid = track["id"] as? String, YouTubeLink.isID(vid) {
             song = MusicItem(kind: .song, id: vid, title: track["title"] as? String ?? attachTitle ?? "", artist: track["artist"] as? String,
                              duration: (track["duration"] as? NSNumber)?.doubleValue,

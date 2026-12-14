@@ -42,10 +42,32 @@ struct LoopPost: View {
     @Environment(AccountStore.self) private var account
     @Environment(\.dot) private var dot
     @State private var comments: [(String, String)] = []
+    /// The cover of the author's public copy of a playlist that lives on their phone.
+    @State private var sharedCover: URL?
 
+    /// The picture for whatever the post carries (useAttachCover in LoopPost.tsx): a song's cover, a web picture
+    /// as is, or the public copy's cover for a playlist kept on the author's phone.
     private var cover: URL? {
-        guard let song = post.song else { return nil }
-        return song.thumbnail.map { ThumbURL.sized($0) } ?? StreamResolver.artworkCandidates(id: song.id).first
+        if let song = post.song {
+            return song.thumbnail.map { ThumbURL.sized($0) } ?? StreamResolver.artworkCandidates(id: song.id).first
+        }
+        if let thumb = post.attachThumb { return ThumbURL.sized(thumb) }
+        return sharedCover
+    }
+
+    private var attachLine: String {
+        "♪ \(post.attachTitle ?? post.song?.title ?? "")\((post.attachSubtitle ?? post.song?.artist).flatMap { $0.isEmpty ? nil : " — " + $0 } ?? "")"
+    }
+
+    /// Where a tap on the picture leads when the post carries something other than a song.
+    private var attachRoute: MusicRoute? {
+        guard post.attachSource == "yt", let id = post.attachID, !id.isEmpty else { return nil }
+        switch post.attachKind {
+        case "artist": return .artist(id: id, name: post.attachTitle ?? "")
+        case "album": return .album(id: id, title: post.attachTitle ?? "")
+        case "playlist": return .playlist(id: id, title: post.attachTitle ?? "")
+        default: return nil
+        }
     }
 
     var body: some View {
@@ -55,14 +77,16 @@ struct LoopPost: View {
                     .font(.dot(15)).foregroundStyle(dot.text2)
                     .padding(.horizontal, 6).padding(.bottom, 8)
             }
-            if post.song != nil {
+            if cover != nil {
                 picture
             } else {
-                HStack(spacing: 10) { face(36); nameLine }
-                    .padding(.horizontal, 6)
-                actions.padding(.top, 10).frame(maxWidth: 200)
+                NavigationLink(value: ProfileRoute(id: post.userID, name: post.name)) {
+                    HStack(spacing: 10) { face(36); nameLine }
+                }
+                .buttonStyle(.plain)
+                .padding(.horizontal, 6)
             }
-            if post.song != nil {
+            if cover != nil {
                 VStack(alignment: .leading, spacing: 2) {
                     nameLine
                 }
@@ -71,6 +95,15 @@ struct LoopPost: View {
             }
             if !post.body.isEmpty {
                 Text(post.body).font(.dot(17)).foregroundStyle(dot.text).padding(.horizontal, 6).padding(.top, 2)
+            }
+            if cover == nil {
+                if post.attachKind != nil {
+                    Text(attachLine).font(.dot(15)).foregroundStyle(dot.text2).lineLimit(1)
+                        .padding(.horizontal, 12).frame(maxWidth: .infinity, minHeight: 40, alignment: .leading)
+                        .background(DotRecessed(radius: 20))
+                        .padding(.top, 8)
+                }
+                actions.frame(maxWidth: 200).padding(.top, 8)
             }
             if !comments.isEmpty {
                 VStack(alignment: .leading, spacing: 3) {
@@ -95,25 +128,32 @@ struct LoopPost: View {
         }
         .padding(10)
         .background(DotRaised(radius: 36))
-        .task(id: post.id) { await loadComments() }
+        .task(id: post.id) {
+            await loadSharedCover()
+            await loadComments()
+        }
     }
 
     private var picture: some View {
         ZStack(alignment: .topLeading) {
-            Button { if let song = post.song { engine.play(items: [song]) } } label: {
-                RemoteImage(url: cover, radius: 0)
-                    .overlay(LinearGradient(stops: [.init(color: .black.opacity(0.45), location: 0), .init(color: .clear, location: 0.35),
-                                                    .init(color: .black.opacity(0.25), location: 1)], startPoint: .top, endPoint: .bottom))
+            if let song = post.song {
+                Button { engine.play(items: [song]) } label: { coverArt }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("Play \(song.title)")
+            } else if let route = attachRoute {
+                NavigationLink(value: route) { coverArt }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel(post.attachTitle ?? "")
+            } else {
+                coverArt
             }
-            .buttonStyle(.plain)
-            .accessibilityLabel("Play \(post.song?.title ?? "")")
 
             NavigationLink(value: ProfileRoute(id: post.userID, name: post.name)) {
                 HStack(spacing: 9) {
                     face(32).padding(4).background(Circle().fill(dot.text))
                     VStack(alignment: .leading, spacing: 0) {
                         Text(post.name).font(.dot(18, bold: true)).foregroundStyle(.white).lineLimit(1)
-                        Text("♪ \(post.song?.title ?? "")\(post.song?.artist.map { " — " + $0 } ?? "")")
+                        Text(attachLine)
                             .font(.dot(15)).foregroundStyle(.white.opacity(0.9)).lineLimit(1)
                     }
                 }
@@ -138,6 +178,13 @@ struct LoopPost: View {
                 .frame(width: NotchShape.cutW - 8, height: NotchShape.cutH - 8)
                 .background(DotRecessed(radius: 20))
         }
+    }
+
+    private var coverArt: some View {
+        RemoteImage(url: cover, radius: 0)
+            .id(cover)
+            .overlay(LinearGradient(stops: [.init(color: .black.opacity(0.45), location: 0), .init(color: .clear, location: 0.35),
+                                            .init(color: .black.opacity(0.25), location: 1)], startPoint: .top, endPoint: .bottom))
     }
 
     private var actions: some View {
@@ -182,6 +229,18 @@ struct LoopPost: View {
             }
             .frame(width: size, height: size)
             .clipShape(Circle())
+    }
+
+    /// A playlist on the author's phone has a picture path that only works there; its public copy on the server
+    /// has a cover, or failing that the first song's picture (sharedPlaylistCover in src/data/community.ts).
+    private func loadSharedCover() async {
+        guard post.song == nil, post.attachThumb == nil, sharedCover == nil, post.attachSource == "local",
+              let owner = post.attachOwner, let local = post.attachID,
+              let id = local.addingPercentEncoding(withAllowedCharacters: .alphanumerics),
+              let data = try? await account.api("rest/v1/shared_playlists?select=cover_url,first:tracks-%3E0-%3E%3Ethumb&user_id=eq.\(owner)&local_id=eq.\(id)&limit=1", method: "GET"),
+              let row = (JSONWalk.parse(data) as? [[String: Any]])?.first else { return }
+        let text = [row["cover_url"] as? String, row["first"] as? String].compactMap { $0 }.first { $0.lowercased().hasPrefix("http") }
+        if let text, let url = URL(string: text) { sharedCover = ThumbURL.sized(url) }
     }
 
     private func loadComments() async {
