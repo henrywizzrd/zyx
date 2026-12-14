@@ -188,9 +188,7 @@ final class PlayerEngine {
         Log.add(.music, "speed → \(speed.rawValue) (\(speed.rate)x)")
         player.currentItem?.audioTimePitchAlgorithm = .varispeed
         player.defaultRate = speed.rate
-        // AVPlayer drops a moment of sound whenever its speed changes, so the speed is changed once (gliding through
-        // many speeds dropped the sound many times: build 81) inside a short dip in volume, which turns the hole
-        // into a soft duck. A new choice takes over from wherever the dip is.
+        // A new choice takes over from wherever the change before it has got to.
         rateGlide?.cancel()
         guard player.rate != 0 else {
             updateNowPlaying()
@@ -209,19 +207,22 @@ final class PlayerEngine {
                 self.updateNowPlaying()
                 return
             }
-            while self.player.volume > 0.05 {
-                self.player.volume = max(0, self.player.volume - 0.25)
-                try? await Task.sleep(for: .milliseconds(10))
-                if Task.isCancelled { return }
+            // No dip in volume any more: taking the sound down to nothing around the change was itself heard as the
+            // music being cut (build 88, Tyson). The speed now slides to the new one in six small steps over half a
+            // second, so the pitch bends there like a record changing speed, with the music playing throughout.
+            let from = self.player.rate
+            let steps = 6
+            for i in 1...steps {
+                guard self.player.rate != 0 else { break }   // paused meanwhile: play() starts at the new speed
+                let t = Float(i) / Float(steps)
+                self.player.rate = from + (to - from) * t
+                if i < steps {
+                    try? await Task.sleep(for: .milliseconds(85))
+                    if Task.isCancelled { return }
+                }
             }
-            if self.player.rate != 0 { self.player.rate = to }
-            try? await Task.sleep(for: .milliseconds(140))
-            if Task.isCancelled { return }
-            while self.player.volume < 1 {
-                self.player.volume = min(1, self.player.volume + 0.1)
-                try? await Task.sleep(for: .milliseconds(12))
-                if Task.isCancelled { return }
-            }
+            self.player.volume = 1
+            Log.add(.music, "speed: slid from \(from)x to \(to)x in \(steps) steps")
             self.updateNowPlaying()
         }
     }
