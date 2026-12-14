@@ -15,9 +15,8 @@ struct SearchDiscover: View {
     @State private var forYou: [MusicItem] = []
 
     var body: some View {
-        let lib = store.library
-        let tops = lib.topArtists(days: 30, limit: 4)
-        let lately = Array(lib.history.prefix(4)).map(\.id)
+        let tops = store.topArtists(days: 30, limit: 4)
+        let lately = Array(store.history.prefix(4)).map(\.id)
         let chart = HomeData.cachedTrending?.songs.map(\.item) ?? []
         HStack(alignment: .top, spacing: 12) {
             VStack(spacing: 6) {

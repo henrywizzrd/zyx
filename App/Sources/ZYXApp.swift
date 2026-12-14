@@ -26,6 +26,7 @@ final class AppModel {
     let ui = UIState()
 
     init() {
+        ImageCache.useDiskCache()
         let store = LibraryStore()
         let downloads = DownloadManager(library: store)
         self.store = store

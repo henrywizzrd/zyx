@@ -6,11 +6,27 @@ import ZYXCore
 actor ImageCache {
     static let shared = ImageCache()
 
-    private let memory = NSCache<NSString, UIImage>()
+    /// NSCache is safe from any thread, so a view can look here without waiting for the actor (`peek`).
+    /// Limited by decoded size (120 MB), not only by count: 400 pictures of 640 pt could have held over 600 MB.
+    private static let memory: NSCache<NSString, UIImage> = {
+        let cache = NSCache<NSString, UIImage>()
+        cache.countLimit = 600
+        cache.totalCostLimit = 120 * 1024 * 1024
+        return cache
+    }()
+
     private var inFlight: [String: Task<UIImage?, Never>] = [:]
 
-    init() {
-        memory.countLimit = 400
+    /// Downloaded pictures are kept on disk by the system's URL cache (YouTube's picture servers allow it), so covers
+    /// are not downloaded again on every launch. Called once at launch.
+    nonisolated static func useDiskCache() {
+        URLCache.shared = URLCache(memoryCapacity: 16 * 1024 * 1024, diskCapacity: 300 * 1024 * 1024)
+    }
+
+    /// A cover already in memory, without waiting: lets a row show its picture in its first frame instead of a
+    /// grey square for a frame or two while scrolling back.
+    nonisolated static func peek(song id: String) -> UIImage? {
+        memory.object(forKey: ("song:" + id) as NSString)
     }
 
     /// Cover for a song by video ID. `art` is its YouTube Music picture when known.
@@ -28,9 +44,11 @@ actor ImageCache {
     }
 
     private func load(key: String, candidates: [URL]) async -> UIImage? {
-        if let hit = memory.object(forKey: key as NSString) { return hit }
+        if let hit = Self.memory.object(forKey: key as NSString) { return hit }
         if let running = inFlight[key] { return await running.value }
-        let task = Task<UIImage?, Never> {
+        // Detached: reading and decoding run in parallel, off this actor. Before, the task ran on the actor, so a
+        // screen of covers was decoded one picture at a time.
+        let task = Task.detached(priority: .userInitiated) { () -> UIImage? in
             for url in candidates {
                 if url.isFileURL {
                     if let data = try? Data(contentsOf: url), let image = Self.prepare(data) { return image }
@@ -46,7 +64,10 @@ actor ImageCache {
         inFlight[key] = task
         let image = await task.value
         inFlight[key] = nil
-        if let image { memory.setObject(image, forKey: key as NSString) }
+        if let image {
+            let cost = Int(image.size.width * image.scale * image.size.height * image.scale * 4)
+            Self.memory.setObject(image, forKey: key as NSString, cost: cost)
+        }
         return image
     }
 

@@ -131,7 +131,7 @@ struct HomeView: View {
     @ViewBuilder private var songSections: some View {
         let lib = store.library
         if shows("playlists") { playlistChips(lib) }
-        let history = Array(lib.history.prefix(20)).map(\.id)
+        let history = Array(store.history.prefix(20)).map(\.id)
         if shows("recent"), !history.isEmpty {
             section("Recently played") {
                 ScrollView(.horizontal) {
@@ -166,7 +166,7 @@ struct HomeView: View {
             }
         }
         if shows("trending"), let trending, trending.songs.count >= 3 { trendingSection(trending) }
-        let tops = lib.topArtists(days: 365, limit: artistLimit)
+        let tops = store.topArtists(days: 365, limit: artistLimit)
         if shows("artists"), !tops.isEmpty { artistsSection(tops) }
         if shows("recommended"), !mixes.isEmpty { recommended }
         // Playlist picks: seven at first, more arrive as you swipe left.
@@ -216,7 +216,7 @@ struct HomeView: View {
         let more = lib.playlists.count - lists.count
         return LazyVGrid(columns: grid, spacing: 12) {
             NavigationLink(value: SongListKind.liked) {
-                chip(title: "Liked Songs", sub: "\(lib.liked.count) songs") {
+                chip(title: "Liked Songs", sub: "\(store.likedCount) songs") {
                     RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color(hex: 0x2B2346))
                         .overlay(Image(systemName: "heart.fill").font(.system(size: 22)).foregroundStyle(Color(hex: 0xE4DEF7)))
                 }
@@ -399,7 +399,7 @@ struct HomeView: View {
         moments = await m
         let freshPicks = await p
         if !freshPicks.isEmpty, picks.count <= freshPicks.count { picks = freshPicks }
-        if store.library.topArtists().isEmpty, homeSongs.isEmpty || force {
+        if store.topArtists().isEmpty, homeSongs.isEmpty || force {
             let shelves = (try? await MusicAPI.home()) ?? []
             homeSongs = Array(shelves.flatMap(\.items).filter(\.isPlayable).prefix(12))
             engine.remember(homeSongs)
@@ -415,11 +415,11 @@ struct HomeView: View {
     private func moreMixes() {
         let have = Set(mixes.map(\.seed))
         var next: [Mix] = []
-        for a in store.library.topArtists(days: 365, limit: 80) where !have.contains(a.seed) && next.count < 6 {
+        for a in store.topArtists(days: 365, limit: 80) where !have.contains(a.seed) && next.count < 6 {
             next.append(Mix(title: "\(a.artist) Mix", line: "Because you listen to \(a.artist)", seed: a.seed))
         }
         if next.count < 6 {
-            for play in store.library.history where !have.contains(play.id) && !next.contains(where: { $0.seed == play.id }) && next.count < 6 {
+            for play in store.history where next.count < 6 && !have.contains(play.id) && !next.contains(where: { $0.seed == play.id }) {
                 let title = store.song(play.id).title ?? "This song"
                 next.append(Mix(title: "\(title) Radio", line: "Because you played \(title)", seed: play.id))
             }
@@ -436,7 +436,7 @@ struct HomeView: View {
         picksShown += 7
         guard picks.count < picksShown, !loadingPicks else { return }
         loadingPicks = true
-        let artists = store.library.topArtists(days: 365, limit: 10).map { "\($0.artist) playlist" }
+        let artists = store.topArtists(days: 365, limit: 10).map { "\($0.artist) playlist" }
         let queries = artists + ["playlist nhạc hot", "top hits playlist", "chill playlist", "rap việt playlist",
                                  "lofi playlist", "edm playlist", "kpop playlist", "acoustic playlist", "us uk playlist"]
         Task {

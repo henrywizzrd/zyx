@@ -79,9 +79,8 @@ struct LibraryView: View {
     /// listening to, hours this month. A notch is cut from the bottom-right corner; followers and following sit in
     /// it, pressed into the page.
     private var hero: some View {
-        let lib = store.library
-        let banner = engine.current ?? lib.history.first?.id
-        let hours = lib.secondsThisMonth() / 3600
+        let banner = engine.current ?? store.history.first?.id
+        let hours = store.secondsThisMonth() / 3600
         let name = (me?["display_name"] as? String) ?? account.session?.username ?? "Guest"
         let tag = me?["tag"] as? String
         let cover = (me?["cover_url"] as? String).flatMap(URL.init(string:))
@@ -276,7 +275,7 @@ struct LibraryView: View {
         if alphabetical { lists.sort { $0.name.localizedStandardCompare($1.name) == .orderedAscending } }
         var keys: [String] = []
         let likedMatches = query.isEmpty || "Liked Songs".localizedCaseInsensitiveContains(query)
-        if likedMatches, !onlyDownloaded || lib.liked.contains(where: { $0.isDownloaded }) { keys.append("liked") }
+        if likedMatches, !onlyDownloaded || store.liked.contains(where: { $0.isDownloaded }) { keys.append("liked") }
         keys += lists.map(\.id.uuidString)
         if query.isEmpty, !onlyDownloaded { keys.append("new") }
         return keys
@@ -289,7 +288,7 @@ struct LibraryView: View {
     @ViewBuilder private func cell(_ key: String, layout: Layout, width: CGFloat) -> some View {
         if key == "liked" {
             NavigationLink(value: SongListKind.liked) {
-                tile(layout: layout, width: width, title: "Liked Songs", sub: songs(store.library.liked.count)) {
+                tile(layout: layout, width: width, title: "Liked Songs", sub: songs(store.likedCount)) {
                     RoundedRectangle(cornerRadius: 12, style: .continuous).fill(Color(hex: 0x5B3CC4))
                         .overlay(Image(systemName: "heart.fill").font(.system(size: layout == .list || layout == .columns ? 20 : 34))
                             .foregroundStyle(Color(hex: 0xE4DEF7)))
@@ -431,9 +430,9 @@ struct SongListView: View {
     var body: some View {
         let ids: [String] = {
             switch kind {
-            case .liked: return store.library.liked.map(\.id)
-            case .downloads: return store.library.downloads.map(\.id)
-            case .history: return store.library.history.map(\.id)
+            case .liked: return store.liked.map(\.id)
+            case .downloads: return store.downloads.map(\.id)
+            case .history: return store.history.map(\.id)
             }
         }()
         SongListPage(title: kind.title, ids: ids, playlist: nil, emptyText: emptyText)

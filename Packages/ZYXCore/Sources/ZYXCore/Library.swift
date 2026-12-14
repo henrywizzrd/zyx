@@ -157,6 +157,21 @@ public struct Library: Codable, Equatable, Sendable {
 
     mutating func addPlays(_ new: [Play]) {
         var log = playLog ?? []
+        // One play that is not older than the last one (every song played on this phone): add it at the end. Only the
+        // entries of that same second can be the same play. Before, each play rebuilt a set of up to 5000 keys and
+        // sorted the whole log.
+        if new.count == 1, let play = new.first, log.last.map({ $0.at <= play.at }) ?? true {
+            let second = Int(play.at.timeIntervalSince1970)
+            var i = log.count - 1
+            while i >= 0, Int(log[i].at.timeIntervalSince1970) == second {
+                if log[i].id == play.id { return }
+                i -= 1
+            }
+            log.append(play)
+            if log.count > Self.playLogLimit { log.removeFirst(log.count - Self.playLogLimit) }
+            playLog = log
+            return
+        }
         let known = Set(log.map { "\($0.id)@\(Int($0.at.timeIntervalSince1970))" })
         log += new.filter { !known.contains("\($0.id)@\(Int($0.at.timeIntervalSince1970))") }
         log.sort { $0.at < $1.at }

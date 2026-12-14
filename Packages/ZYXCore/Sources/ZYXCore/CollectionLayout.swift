@@ -125,9 +125,26 @@ extension Library {
         let since = now.addingTimeInterval(-Double(days) * 86400)
         var counts: [String: Int] = [:]
         var songCounts: [String: [String: Int]] = [:]
-        for play in plays where play.at >= since {
-            guard let line = song(play.id).artist, !line.isEmpty else { continue }
-            let name = line.components(separatedBy: ",")[0].trimmingCharacters(in: .whitespaces)
+        // each song's first artist is worked out once, not once per play (a favourite song has hundreds of plays)
+        var names: [String: String?] = [:]
+        let log = plays
+        // the log is oldest first: skip straight to the first play of the period
+        var low = 0, high = log.count
+        while low < high {
+            let mid = (low + high) / 2
+            if log[mid].at < since { low = mid + 1 } else { high = mid }
+        }
+        for play in log[low...] {
+            let name: String
+            if let known = names[play.id] {
+                guard let known else { continue }
+                name = known
+            } else {
+                let first = Self.firstArtist(songs[play.id]?.artist)
+                names[play.id] = first
+                guard let first else { continue }
+                name = first
+            }
             counts[name, default: 0] += 1
             songCounts[name, default: [:]][play.id, default: 0] += 1
         }
@@ -137,6 +154,44 @@ extension Library {
                 guard let seed = songCounts[name]?.max(by: { $0.value < $1.value })?.key else { return nil }
                 return (name, n, seed)
             }
+    }
+
+    /// "A, B" → "A" (nil when there is no artist).
+    static func firstArtist(_ line: String?) -> String? {
+        guard let line, !line.isEmpty else { return nil }
+        let name = (line.firstIndex(of: ",").map { String(line[..<$0]) } ?? line).trimmingCharacters(in: .whitespaces)
+        return name.isEmpty ? nil : name
+    }
+
+    public struct ArtistListening: Equatable, Sendable {
+        public let plays: Int
+        public let top: String?
+        public let topPlays: Int
+        public let last: Date?
+    }
+
+    /// How much this phone played an artist (first name of each song's artist line), and its most played song.
+    public func listening(to artist: String) -> ArtistListening {
+        let key = artist.lowercased()
+        var match: [String: Bool] = [:]
+        var count = 0
+        var bySong: [String: Int] = [:]
+        var last: [String: Date] = [:]
+        for play in plays {
+            let same: Bool
+            if let known = match[play.id] {
+                same = known
+            } else {
+                same = Self.firstArtist(songs[play.id]?.artist)?.lowercased() == key
+                match[play.id] = same
+            }
+            guard same else { continue }
+            count += 1
+            bySong[play.id, default: 0] += 1
+            if (last[play.id] ?? .distantPast) < play.at { last[play.id] = play.at }
+        }
+        let top = bySong.max { $0.value != $1.value ? $0.value < $1.value : $0.key > $1.key }
+        return ArtistListening(plays: count, top: top?.key, topPlays: top?.value ?? 0, last: top.flatMap { last[$0.key] })
     }
 
     /// Seconds listened this month, from the play log and each song's length.

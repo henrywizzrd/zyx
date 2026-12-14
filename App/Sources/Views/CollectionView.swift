@@ -404,7 +404,8 @@ struct CollectionPicker: View {
 
     var body: some View {
         let lib = store.library
-        let songs = (lib.liked.map(\.id) + lib.history.map(\.id)).reduce(into: [String]()) { if !$0.contains($1) { $0.append($1) } }
+        var seenSongs = Set<String>()
+        let songs = (store.liked.map(\.id) + store.history.map(\.id)).filter { seenSongs.insert($0).inserted }
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
                 Text("Add to My Collection").font(.dot(24, bold: true)).foregroundStyle(dot.text).padding(.top, 20)

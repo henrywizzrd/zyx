@@ -142,3 +142,44 @@ private let t0 = Date(timeIntervalSince1970: 1_000_000)
     lib.movePlaylist(UUID(), to: 0)
     #expect(lib.playlists.map(\.name) == ["C", "A", "B"])
 }
+
+@Test func playsAreLoggedInOrderWithoutRepeats() {
+    var lib = Library()
+    let t0 = Date(timeIntervalSince1970: 1_800_000_000)
+    lib.notePlayed("a", at: t0)
+    lib.notePlayed("b", at: t0)                           // same second, another song: kept
+    lib.notePlayed("a", at: t0.addingTimeInterval(0.4))   // same song, same second: the same play
+    lib.notePlayed("a", at: t0.addingTimeInterval(60))
+    lib.notePlayed("c", at: t0.addingTimeInterval(-3600)) // older than the last one: sorted into place
+    #expect(lib.plays.count == 4)
+    #expect(lib.plays.first?.id == "c")
+    #expect(lib.plays.last?.id == "a")
+    #expect(Set(lib.plays.dropFirst().prefix(2).map(\.id)) == ["a", "b"])
+    #expect(lib.plays.map(\.at) == lib.plays.map(\.at).sorted())
+}
+
+@Test func artistNumbersComeFromThePlayLog() {
+    var lib = Library()
+    let now = Date(timeIntervalSince1970: 1_800_000_000)
+    lib.remember("s1", title: "One", artist: "Mono, Guest", duration: 200, thumb: nil)
+    lib.remember("s2", title: "Two", artist: "Mono", duration: 100, thumb: nil)
+    lib.remember("s3", title: "Three", artist: "Other", duration: 100, thumb: nil)
+    lib.notePlayed("s1", at: now.addingTimeInterval(-40 * 86400))   // outside 30 days
+    lib.notePlayed("s2", at: now.addingTimeInterval(-300))
+    lib.notePlayed("s2", at: now.addingTimeInterval(-200))
+    lib.notePlayed("s3", at: now.addingTimeInterval(-100))
+    lib.notePlayed("nobody", at: now.addingTimeInterval(-50))       // no artist known: left out
+
+    let month = lib.topArtists(days: 30, limit: 5, now: now)
+    #expect(month.map(\.artist) == ["Mono", "Other"])
+    #expect(month.first?.plays == 2)
+    #expect(month.first?.seed == "s2")
+    #expect(lib.topArtists(days: 365, limit: 5, now: now).first?.plays == 3)
+
+    let mono = lib.listening(to: "mono")
+    #expect(mono.plays == 3)
+    #expect(mono.top == "s2")
+    #expect(mono.topPlays == 2)
+    #expect(mono.last == now.addingTimeInterval(-200))
+    #expect(lib.listening(to: "Nobody Else").plays == 0)
+}

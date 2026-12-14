@@ -6,7 +6,8 @@ import ZYXCore
 struct CoverImage: View {
     let id: String
     var radius: CGFloat = 8
-    @State private var image: UIImage?
+    /// The picture and the song it belongs to (a reused row never shows the song before's cover).
+    @State private var image: (id: String, picture: UIImage)?
     @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
 
@@ -14,14 +15,19 @@ struct CoverImage: View {
         Rectangle()
             .fill(dot.dn)
             .overlay {
-                if let image {
-                    Image(uiImage: image).resizable().scaledToFill()
+                // a cover already in memory shows in the first frame (no grey square while the cache is asked)
+                if let picture = (image?.id == id ? image?.picture : nil) ?? ImageCache.peek(song: id) {
+                    Image(uiImage: picture).resizable().scaledToFill()
                 }
             }
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
             .task(id: id) {
+                if let ready = ImageCache.peek(song: id) {
+                    image = (id, ready)
+                    return
+                }
                 let art = store.song(id).thumb.flatMap(URL.init(string:))
-                image = await ImageCache.shared.image(for: id, art: art)
+                if let loaded = await ImageCache.shared.image(for: id, art: art) { image = (id, loaded) }
             }
     }
 }

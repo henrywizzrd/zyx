@@ -22,7 +22,7 @@ struct ArtistView: View {
 
     var body: some View {
         let title = page?.name ?? name
-        let mine = listening(title)
+        let mine = store.listening(to: title)
         ScrollView {
             ZStack(alignment: .top) {
                 RemoteImage(url: page?.thumbnail.map { ThumbURL.sized($0, 900) }, radius: 0)
@@ -222,22 +222,6 @@ struct ArtistView: View {
 
     // MARK: Data
 
-    /// How much this phone played the artist (first name of each song's artist line), and its most played song.
-    private func listening(_ artist: String) -> (plays: Int, top: String?, topPlays: Int, last: Date?) {
-        let key = artist.lowercased()
-        var count = 0
-        var bySong: [String: Int] = [:]
-        var last: [String: Date] = [:]
-        for play in store.library.plays {
-            guard let line = store.song(play.id).artist,
-                  line.components(separatedBy: ",")[0].trimmingCharacters(in: .whitespaces).lowercased() == key else { continue }
-            count += 1
-            bySong[play.id, default: 0] += 1
-            if (last[play.id] ?? .distantPast) < play.at { last[play.id] = play.at }
-        }
-        let top = bySong.max { $0.value < $1.value }
-        return (count, top?.key, top?.value ?? 0, top.flatMap { last[$0.key] })
-    }
 
     private var isFollowed: Bool { followed.split(separator: ",").contains(Substring(id)) }
 
