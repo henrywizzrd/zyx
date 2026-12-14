@@ -745,6 +745,9 @@ private struct CollectionLibrarySheet: View {
                 .padding(.bottom, bottomInset + 16)
             }
             .scrollIndicators(.hidden)
+            // A new list starts at its top. Going back from a long playlist that had been scrolled down left the
+            // short list of playlists scrolled far past its end: an empty, dark sheet (15/12, Tyson).
+            .id(inside)
         }
         .frame(height: height)
         .background(

@@ -490,6 +490,8 @@ struct HomeSwitch: View {
     @State private var knobW = StepSpring()
     @State private var placed = false
     @State private var frames: [Bool: CGRect] = [:]
+    /// The row of sides the knob lives in.
+    @State private var row: CGSize = .zero
     @Environment(\.dot) private var dot
 
     var body: some View {
@@ -497,23 +499,33 @@ struct HomeSwitch: View {
             if !small || !feed { side(isFeed: false) }
             if !small || feed { side(isFeed: true) }
         }
-        .background(alignment: .topLeading) { HomeKnob(x: knobX, w: knobW, shown: placed) }
+        .background(alignment: .topLeading) { HomeKnob(x: knobX, w: knobW, limit: row.width, shown: placed) }
         .coordinateSpace(name: "homeSwitch")
+        .onGeometryChange(for: CGSize.self) { $0.size } action: { row = $0 }
         .padding(5)
         .background(DotRecessed(radius: 26))
-        .onChange(of: frames[feed]) { _, rect in moveKnob(to: rect) }
-        .onChange(of: feed) { _, _ in moveKnob(to: frames[feed]) }
+        .onChange(of: frames[feed]) { _, _ in moveKnob() }
+        .onChange(of: feed) { _, _ in moveKnob() }
+        .onChange(of: small) { _, _ in moveKnob() }
+        .onChange(of: row) { _, _ in moveKnob() }
     }
 
-    private func moveKnob(to rect: CGRect?) {
-        guard let rect, rect.width > 1 else { return }
+    /// The knob goes under the open side. Shrunk to one side, it is that whole row. It never leaves the row: no
+    /// bounce (it used to swing out past the well's edge), and its place is held inside the row's width.
+    private func moveKnob() {
+        var x: CGFloat = 0, w = row.width
+        if !small, let rect = frames[feed], rect.width > 1 {
+            x = rect.minX
+            w = rect.width
+        }
+        guard w > 1 else { return }
+        x = min(max(0, x), max(0, row.width - w))
         if placed {
-            // the old switch's spring: 0.34 s with a little bounce
-            knobX.glide(to: rect.minX, stiffness: 341, damping: 30.3)
-            knobW.glide(to: rect.width, stiffness: 341, damping: 30.3)
+            knobX.glide(to: x, stiffness: 341, damping: 37)
+            knobW.glide(to: w, stiffness: 341, damping: 37)
         } else {
-            knobX.jump(to: rect.minX)
-            knobW.jump(to: rect.width)
+            knobX.jump(to: x)
+            knobW.jump(to: w)
             placed = true
         }
     }
@@ -550,12 +562,15 @@ struct HomeSwitch: View {
 private struct HomeKnob: View {
     let x: StepSpring
     let w: StepSpring
+    /// The row's width: the knob is held inside it at every step.
+    let limit: CGFloat
     let shown: Bool
 
     var body: some View {
+        let width = min(max(0, w.value), max(0, limit))
         DotRaised(radius: 21)
-            .frame(width: max(0, w.value), height: 42)
-            .offset(x: x.value)
+            .frame(width: width, height: 42)
+            .offset(x: min(max(0, x.value), max(0, limit - width)))
             .opacity(shown ? 1 : 0)
     }
 }

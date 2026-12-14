@@ -60,6 +60,9 @@ final class PlayerEngine {
     @ObservationIgnored private var crossObserver: Any?
     /// How much louder the song coming in gets every 25 ms (quick after a cut, slow over an overlap).
     @ObservationIgnored private var fadeInStep: Float = 0.07
+    /// A speed change in progress: the player still sounding at the old speed, until the other one has started.
+    @ObservationIgnored private var speedFrom: AVPlayer?
+    @ObservationIgnored private var startAt: Double?
     /// Seconds two songs play together when one follows the other by itself (Apple Music's crossfade).
     /// Chosen in Settings (0 = off, up to 12 s; 4 s until it is changed).
     static let overlapKey = "crossfadeSeconds"
@@ -207,9 +210,10 @@ final class PlayerEngine {
                 self.updateNowPlaying()
                 return
             }
-            // No dip in volume any more: taking the sound down to nothing around the change was itself heard as the
-            // music being cut (build 88, Tyson). The speed now slides to the new one in six small steps over half a
-            // second, so the pitch bends there like a record changing speed, with the music playing throughout.
+            // The iOS player drops its sound for a moment whenever its speed is changed, in one step or in six
+            // (builds 88 and 92, Tyson). So the speed of the player that is sounding is left alone: the same song is
+            // started on the other player at the new speed, at the same place, and the two cross over.
+            if self.crossToSpeed() { return }
             let from = self.player.rate
             let steps = 6
             for i in 1...steps {
@@ -224,6 +228,64 @@ final class PlayerEngine {
             self.player.volume = 1
             Log.add(.music, "speed: slid from \(from)x to \(to)x in \(steps) steps")
             self.updateNowPlaying()
+        }
+    }
+
+    /// Starts the song that is on again on the other player, at the speed now chosen and a little ahead of where it
+    /// is, without touching the one that is sounding. When the new one sounds it is lined up and they cross over
+    /// (see playbackStatusChanged). False when that cannot be done here (nothing streaming, a song change under way).
+    private func crossToSpeed() -> Bool {
+        guard player.rate != 0, loadWaiting == nil, speedFrom == nil, tailPlayer.currentItem == nil,
+              let url = (player.currentItem?.asset as? AVURLAsset)?.url else { return false }
+        let now = player.currentTime().seconds
+        guard now.isFinite, duration - now > 8 else { return false }
+        Log.add(.music, "speed: \(speed.rate)x starts on the other player at \(Int(now)) s, to cross over")
+        clearItemObservers()
+        detachPlayerObservers()
+        let old = player
+        player = tailPlayer
+        tailPlayer = old
+        attachPlayerObservers(initial: false)
+        speedFrom = old
+        startAt = now + 1
+        linkReadyAt = nil
+        start(AVPlayerItem(url: url))
+        // never left waiting: if the new one has not sounded after 6 s, the old one is stopped and the new one is
+        // let in, so the app is not left following a player that never plays
+        Task { [weak self] in
+            try? await Task.sleep(for: .seconds(6))
+            guard let self, self.speedFrom === old else { return }
+            Log.add(.error, "speed: the other player did not start in 6 s")
+            self.speedFrom = nil
+            old.pause()
+            old.replaceCurrentItem(with: nil)
+            self.player.volume = 1
+        }
+        return true
+    }
+
+    /// The new-speed player has just started: put it exactly where the old one is, then cross over in 0.4 s.
+    private func crossOverSpeed(from old: AVPlayer) {
+        let target = CMTime(seconds: old.currentTime().seconds + 0.12, preferredTimescale: 600)
+        let new = player
+        new.seek(to: target, toleranceBefore: .zero, toleranceAfter: .zero) { [weak self] _ in
+            Task { @MainActor [weak self] in
+                guard let self, self.player === new else { return }
+                self.tailFade?.cancel()
+                self.tailFade = Task {
+                    let steps = 16
+                    for i in 1...steps {
+                        try? await Task.sleep(for: .milliseconds(25))
+                        if Task.isCancelled { return }
+                        let t = Float(i) / Float(steps)
+                        old.volume = 1 - t
+                        new.volume = t
+                    }
+                    old.pause()
+                    old.replaceCurrentItem(with: nil)
+                }
+                Log.add(.music, "speed: crossed over to \(self.speed.rate)x")
+            }
         }
     }
 
@@ -328,6 +390,8 @@ final class PlayerEngine {
 
     /// The song before stops at once (the user paused, or picked another song).
     private func stopTail() {
+        speedFrom = nil
+        startAt = nil
         tailFade?.cancel()
         tailFade = nil
         tailPlayer.pause()
@@ -699,6 +763,10 @@ final class PlayerEngine {
         player.volume = 0
         fadeInDue = true
         player.replaceCurrentItem(with: item)
+        if let startAt {
+            self.startAt = nil
+            item.seek(to: CMTime(seconds: startAt, preferredTimescale: 600), completionHandler: nil)
+        }
         try? AVAudioSession.sharedInstance().setActive(true)
         player.defaultRate = speed.rate
         player.play()
@@ -821,6 +889,12 @@ final class PlayerEngine {
 
     private func playbackStatusChanged(_ status: AVPlayer.TimeControlStatus) {
         if status == .playing {
+            if fadeInDue, let old = speedFrom {
+                // a speed change: this player comes in over the one still sounding at the old speed
+                fadeInDue = false
+                speedFrom = nil
+                if old.currentItem != nil, old.rate != 0 { crossOverSpeed(from: old) } else { player.volume = 1 }
+            }
             if fadeInDue {
                 fadeInDue = false
                 fade?.cancel()
