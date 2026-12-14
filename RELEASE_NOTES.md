@@ -4,6 +4,7 @@ A fix release for v1.4.0. Install it over v1.4.0; your library stays.
 
 ### Fixed
 - **A new song no longer starts where the last one was.** On Android, tapping a song while another was playing could start the new one at the old one's second, or jump past its end and skip it.
+- **Android: notifications can be allowed.** The app now asks for the permission with the first song. Before, "Allow notifications" in the phone's settings switched itself back off, and some phones showed no playback controls.
 - When YouTube refuses song after song on a network, the app stops and says so instead of running through the whole queue.
 - "Couldn't play" now tells you when the cause is the network giving no link.
 - Albums that opened with "No songs" now open through their playlist.

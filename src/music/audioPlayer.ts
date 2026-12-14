@@ -1,5 +1,5 @@
-import { createAudioPlayer, createAudioPlaylist, setAudioModeAsync, AudioMetadata, AudioPlayer, AudioPlaylist } from 'expo-audio';
-import { AppState } from 'react-native';
+import { createAudioPlayer, createAudioPlaylist, requestNotificationPermissionsAsync, setAudioModeAsync, AudioMetadata, AudioPlayer, AudioPlaylist } from 'expo-audio';
+import { AppState, Platform } from 'react-native';
 
 // ---- Trình phát chính của app: một "danh sách phát" (AudioPlaylist) thay vì một bài đơn lẻ.
 // Lý do: màn hình khoá / Dynamic Island / thông báo Android chỉ có nút Bài trước / Bài sau khi trình phát có bài trước / sau.
@@ -210,8 +210,19 @@ export function setLoopOne(one: boolean) {
 // Hiện bài đang phát ở màn hình khoá / Dynamic Island / thanh thông báo (tên bài, ca sĩ, ảnh, phát/dừng, bài trước/sau, thanh tua).
 // Trên Android đây cũng là thứ giữ cho nhạc chạy nền: không bật thì hệ điều hành dừng nhạc sau khoảng 3 phút.
 // Lần đầu bật điều khiển, các bài sau chỉ đổi thông tin. Lỗi (vd. Expo Go không hỗ trợ) thì bỏ qua, nhạc vẫn phát
+// Android 13+: an app may only post notifications after it asked. v1.4.0 never declared or asked for the permission, so
+// "Allow notifications" in the phone's settings switched itself back off (user report 14/12, iQOO on OriginOS 6) and
+// some phones showed no playback controls. Asked once, with the first song, when the reason is plain to see.
+let askedNotify = false;
+function askNotifyOnce() {
+  if (askedNotify || Platform.OS !== 'android' || Number(Platform.Version) < 33) return;
+  askedNotify = true;
+  requestNotificationPermissionsAsync().catch(() => {});
+}
+
 export function showNowPlaying(meta: AudioMetadata) {
   const p = getPlayer();
+  askNotifyOnce();
   try {
     if (!lockScreenOn) {
       p.setActiveForLockScreen(true, meta, { showNextTrack: true, showPreviousTrack: true });
