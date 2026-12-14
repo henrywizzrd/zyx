@@ -307,7 +307,7 @@ final class GlobeMotion {
     static let zoomMin = 0.85
     static let zoomMax = 1.9
 
-    private static func easeInOut(_ k: Double) -> Double {
+    nonisolated private static func easeInOut(_ k: Double) -> Double {
         k < 0.5 ? 4 * k * k * k : 1 - pow(-2 * k + 2, 3) / 2
     }
 
