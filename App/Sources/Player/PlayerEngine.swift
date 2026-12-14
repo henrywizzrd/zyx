@@ -54,6 +54,8 @@ final class PlayerEngine {
     @ObservationIgnored private var pending: [String: Task<StreamResolver.Resolved, Error>] = [:]
     @ObservationIgnored private var linkReadyAt: Date?
     @ObservationIgnored private var currentFromCache = false
+    /// The current song plays a fresh FastLink address: if it does not play, YouTubeKit gets one instead.
+    @ObservationIgnored private var currentFast = false
     @ObservationIgnored private var endHandled = false
     @ObservationIgnored private var countedPlay = false
     @ObservationIgnored private var titlesLoading: Set<String> = []
@@ -68,6 +70,10 @@ final class PlayerEngine {
         observePlayer()
         setUpRemoteCommands()
         downloads.allowServer = { [weak self] in self?.serverFallback ?? true }
+        // get the YouTube session ready now, so the first song does not wait for it
+        if StreamResolver.fastEnabled {
+            Task.detached(priority: .utility) { await FastLink.shared.warmUp() }
+        }
     }
 
     var current: String? { queue.current }
@@ -262,6 +268,7 @@ final class PlayerEngine {
         if let file = downloads.localAudio(id) {
             timing = LoadTiming(linkSeconds: 0, prefetched: true)
             currentFromCache = false
+            currentFast = false
             begin(id: id, url: file, source: .downloaded, realDuration: nil)
             return
         }
@@ -271,6 +278,7 @@ final class PlayerEngine {
         if let cached = usableLink(id) {
             timing = LoadTiming(linkSeconds: 0, prefetched: true)
             currentFromCache = true
+            currentFast = false
             begin(id: id, url: cached.url, source: cached.viaServer ? .server : .phone, realDuration: cached.duration)
             return
         }
@@ -284,6 +292,7 @@ final class PlayerEngine {
                 guard !Task.isCancelled, self.queue.current == id else { return }
                 self.timing = LoadTiming(linkSeconds: Date().timeIntervalSince(started), prefetched: prefetching)
                 self.currentFromCache = false
+                self.currentFast = resolved.fast == true
                 self.begin(id: id, url: resolved.url, source: resolved.viaServer ? .server : .phone, realDuration: resolved.duration)
             } catch {
                 guard let self, !Task.isCancelled else { return }
@@ -337,7 +346,7 @@ final class PlayerEngine {
         defer { pending[id] = nil }
         let got = try await task.value
         let kept = StreamResolver.Resolved(url: got.url, viaServer: got.viaServer, duration: got.duration,
-                                           expires: got.expires ?? Date().addingTimeInterval(3 * 3600))
+                                           expires: got.expires ?? Date().addingTimeInterval(3 * 3600), fast: got.fast)
         ready[id] = kept
         return kept
     }
@@ -380,6 +389,14 @@ final class PlayerEngine {
             if currentFromCache, let id = queue.current {
                 currentFromCache = false
                 ready[id] = nil
+                load(id)
+                return
+            }
+            // A fresh fast address that does not play: get this song's address through YouTubeKit, once.
+            if currentFast, let id = queue.current {
+                currentFast = false
+                ready[id] = nil
+                StreamResolver.distrustFast(id)
                 load(id)
                 return
             }

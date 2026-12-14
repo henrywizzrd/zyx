@@ -52,3 +52,22 @@ Not yet: Live listening rooms, widgets. Alex is not part of this app. An Android
 ## Fonts
 
 `ZyxDot-Bold.ttf` is the same font the main app uses, under the SIL Open Font License (`App/Resources/Fonts/OFL-Handjet.txt`).
+
+## Stream links (FastLink)
+
+`App/Sources/Player/FastLink.swift` asks YouTube's `/player` API directly and keeps a session ready, instead of
+running YouTubeKit's whole routine for every song. Pure parsing is in `Packages/ZYXCore/Sources/ZYXCore/YTPlayerLink.swift`
+(tests: `YTPlayerLinkTests.swift`). `StreamResolver.resolve` tries FastLink first and falls back to YouTubeKit.
+
+- Once per YouTube player version: the player code is prepared with the solver YouTubeKit ships (yt-dlp ejs, read
+  from YouTubeKit's resource bundle) and saved in `Caches/yt-player`. No file is uploaded anywhere.
+- Per song: one `/player` request (client that worked last time first: TVHTML5, WEB_REMIX, visionOS), the signature
+  and `n` of one format solved by two function calls, then a 2-byte request to check the address.
+- An answer with ads before the song is skipped (its addresses answer 403 until the ads could have played).
+- A fast address that does not play sends that song through YouTubeKit.
+- Settings > Test tools: "Fast links" switch and the time each step took for the last links.
+
+Verified: the parsing tests' logic by reading; the solver files load and the "run the prepared player once, keep its
+two functions" step works in Node. Not verified (YouTube is not reachable from the machine this was written on, and
+there is no Swift toolchain there): compiling, the tests in CI, real `/player` answers per client, whether audio-only
+itag 140 or muxed itag 18 is what plays, PO-token needs, and the time saved on a phone.

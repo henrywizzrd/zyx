@@ -176,6 +176,7 @@ struct SettingsView: View {
     @Environment(FPSMeter.self) private var meter
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
+    @AppStorage(StreamResolver.fastKey) private var fastLinks = true
 
     var body: some View {
         ScrollView {
@@ -195,6 +196,17 @@ struct SettingsView: View {
                     DotSectionTitle(text: "Test tools")
                     toggle("Server fallback", "If the phone can't get a link, ask YouTubeKit's server",
                            isOn: Binding(get: { engine.serverFallback }, set: { engine.setServerFallback($0) }))
+                    toggle("Fast links", "Ask YouTube directly with a session kept ready; off = YouTubeKit only",
+                           isOn: Binding(get: { fastLinks }, set: { fastLinks = $0 }))
+                    if !LinkLog.shared.lines.isEmpty {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("Last links").font(.dot(14, bold: true)).foregroundStyle(dot.text)
+                            ForEach(Array(LinkLog.shared.lines.enumerated()), id: \.offset) { line in
+                                Text(line.element).font(.system(size: 11, design: .monospaced)).foregroundStyle(dot.text2)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
+                        }
+                    }
                     toggle("FPS meter", "Shows frames per second and the longest frame at the top",
                            isOn: Binding(get: { meter.isOn }, set: { meter.setOn($0) }))
                     Text("Downloads use \(ByteCountFormatter.string(fromByteCount: downloads.usedBytes(), countStyle: .file))")
