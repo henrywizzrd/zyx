@@ -102,7 +102,7 @@ actor FastLink {
                 notes.append("\(client.key): ads first")
                 continue
             }
-            let formats = YTPlayerLink.candidates(answer.formats)
+            let formats = YTPlayerLink.candidates(answer.formats, muxedFirst: StreamResolver.isSlowToStart(id))
             if formats.isEmpty { notes.append("\(client.key): no AAC format") }
             for format in formats {
                 let solving = Date()

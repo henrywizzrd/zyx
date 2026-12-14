@@ -60,13 +60,23 @@ enum StreamResolver {
 
     private static let distrusted = IDSet()
 
+    /// A song whose audio-only stream did not start in time: its one-file MP4 is asked for first from now on (until
+    /// the app restarts).
+    static func markSlowToStart(_ id: String) { slow.insert(id) }
+    static func isSlowToStart(_ id: String) -> Bool { slow.contains(id) }
+    private static let slow = IDSet()
+
     private static func ms(since date: Date) -> Int { Int((Date().timeIntervalSince(date) * 1000).rounded()) }
 
     private static func attempt(id: String, methods: [YouTube.ExtractionMethod], viaServer: Bool) async throws -> Resolved {
-        let audio = try await YouTube(videoID: id, methods: methods).streams.filterAudioOnly()
-        guard let stream = audio.filter({ $0.fileExtension == .m4a }).highestAudioBitrateStream()
-                ?? audio.filter({ $0.isNativelyPlayable }).highestAudioBitrateStream()
-        else { throw Failure.noAudio }
+        let streams = try await YouTube(videoID: id, methods: methods).streams
+        let audio = streams.filterAudioOnly()
+        // picture and sound in one MP4, smallest: starts at once whatever its length (see YTPlayerLink.candidates)
+        let muxed = streams.filterVideoAndAudio().filter { $0.fileExtension == .mp4 && $0.isNativelyPlayable }.lowestResolutionStream()
+        let plain = audio.filter({ $0.fileExtension == .m4a }).highestAudioBitrateStream()
+            ?? audio.filter({ $0.isNativelyPlayable }).highestAudioBitrateStream()
+        let long = (plain.flatMap { StreamURL.duration(of: $0.url) } ?? 0) >= YTPlayerLink.longStreamSeconds
+        guard let stream = (isSlowToStart(id) || long ? muxed ?? plain : plain ?? muxed) else { throw Failure.noAudio }
         return Resolved(
             url: stream.url,
             viaServer: viaServer,

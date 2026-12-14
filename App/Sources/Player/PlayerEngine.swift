@@ -43,6 +43,9 @@ final class PlayerEngine {
     @ObservationIgnored private var stallObserver: NSObjectProtocol?
     @ObservationIgnored private var interruptionObserver: NSObjectProtocol?
     @ObservationIgnored private var loadTask: Task<Void, Never>?
+    /// Waits for the sound after a stream address is handed to the player (see begin).
+    @ObservationIgnored private var startWatch: Task<Void, Never>?
+    @ObservationIgnored private var slowRetried: Set<String> = []
     @ObservationIgnored private var artworkImage: UIImage?
     @ObservationIgnored private var resumeAfterInterruption = false
     /// Stream addresses already fetched, by video ID: fetched ahead, or for a song played before. Kept on disk
@@ -251,6 +254,7 @@ final class PlayerEngine {
     private func load(_ id: String) {
         Log.add(.music, "load \(id) \"\(library.song(id).title ?? "?")\" · queue \((queue.index ?? 0) + 1)/\(queue.ids.count) · shuffle \(shuffled) repeat \(repeatMode)")
         loadTask?.cancel()
+        startWatch?.cancel()
         player.pause()
         player.replaceCurrentItem(with: nil)
         clearItemObservers()
@@ -318,6 +322,30 @@ final class PlayerEngine {
         linkReadyAt = Date()
         start(AVPlayerItem(url: url))
         prefetchNext()
+        guard source != .downloaded else { return }
+        startWatch?.cancel()
+        startWatch = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(12))
+            guard let self, !Task.isCancelled else { return }
+            self.startTookTooLong(id, url: url)
+        }
+    }
+
+    /// No sound 12 s after the player got the address (14/12/2026: a 72-minute song showed the spinner for two
+    /// minutes, then the player gave up). Says what the player is waiting for, and asks once for the one-file MP4
+    /// of this song, which starts without reading the whole stream.
+    private func startTookTooLong(_ id: String, url: URL) {
+        guard queue.current == id, linkReadyAt != nil, player.timeControlStatus != .paused else { return }
+        let itag = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "itag" }?.value ?? "?"
+        let end = player.currentItem?.loadedTimeRanges.last?.timeRangeValue.end.seconds ?? 0
+        let loaded = end.isFinite ? Int(end) : 0
+        let again = !slowRetried.contains(id)
+        Log.add(.error, "\(id): no sound 12 s after the link · itag \(itag) · fast=\(currentFast) cache=\(currentFromCache) · waiting: \(player.reasonForWaitingToPlay?.rawValue ?? "nothing") · loaded \(loaded) s · \(again ? "asking for the one-file MP4" : "already asked for the one-file MP4, still waiting")")
+        guard again else { return }
+        slowRetried.insert(id)
+        StreamResolver.markSlowToStart(id)
+        ready[id] = nil
+        load(id)
     }
 
     /// Gets the next and the previous songs' addresses while this one plays, so "next", "previous" and the end of a

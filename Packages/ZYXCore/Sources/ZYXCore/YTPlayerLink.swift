@@ -109,6 +109,8 @@ public enum YTPlayerLink {
 
         /// The `n` value in the address, which the player code must transform or YouTube throttles / refuses the stream.
         public var n: String? { YTPlayerLink.queryValue("n", in: url) }
+        /// The stream's length in seconds, when its address says (`dur`).
+        public var seconds: Double? { YTPlayerLink.queryValue("dur", in: url).flatMap { Double($0) } }
     }
 
     public struct Answer: Equatable, Sendable {
@@ -182,11 +184,20 @@ public enum YTPlayerLink {
 
     /// The formats worth trying, best first: the original-language AAC audio (highest bitrate first), then MP4 with
     /// picture and sound in one file (itag 18, what ZYX Lab plays), smallest first.
-    public static func candidates(_ formats: [Format]) -> [Format] {
+    ///
+    /// The one-file MP4 goes first for a long stream (15 minutes or more) or when asked (`muxedFirst`: the audio did
+    /// not start). On an iPhone a 72-minute audio-only stream showed the spinner for two minutes and then failed,
+    /// twice, while songs of a few minutes start in under a second (14/12/2026): the audio-only file is cut into
+    /// fragments and the player seems to read through it before it starts, where the one-file MP4 carries its index
+    /// at the front and starts at once whatever its length.
+    public static let longStreamSeconds: Double = 15 * 60
+
+    public static func candidates(_ formats: [Format], muxedFirst: Bool = false) -> [Format] {
         let playable = formats.filter(\.isPlayable)
         let audio = playable.filter { $0.isAudioOnly && $0.isOriginalAudio }.sorted { $0.bitrate > $1.bitrate }
         let muxed = playable.filter { !$0.isAudioOnly }.sorted { $0.bitrate < $1.bitrate }
-        return Array(audio.prefix(1)) + Array(muxed.prefix(1))
+        let long = (audio.first?.seconds ?? 0) >= longStreamSeconds
+        return muxedFirst || long ? Array(muxed.prefix(1)) + Array(audio.prefix(1)) : Array(audio.prefix(1)) + Array(muxed.prefix(1))
     }
 
     // MARK: Final address

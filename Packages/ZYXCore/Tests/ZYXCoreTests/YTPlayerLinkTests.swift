@@ -129,3 +129,19 @@ private let sampleAnswer = #"""
     #expect(slots.hasPrerollAds)
     #expect(YTPlayerLink.parse(Data("not json".utf8)) == nil)
 }
+
+@Test func longStreamsAndSlowStartsTakeTheOneFileMP4First() {
+    func format(_ itag: Int, _ mime: String, _ bitrate: Int, dur: String) -> YTPlayerLink.Format {
+        YTPlayerLink.Format(itag: itag, mimeType: mime, bitrate: bitrate,
+                            url: "https://rr1.googlevideo.com/videoplayback?itag=\(itag)&dur=\(dur)&n=abc",
+                            cipher: nil, signatureName: "signature", isOriginalAudio: true)
+    }
+    let short = [format(140, "audio/mp4; codecs=\"mp4a.40.2\"", 130_000, dur: "251.3"),
+                 format(18, "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"", 500_000, dur: "251.3")]
+    #expect(YTPlayerLink.candidates(short).map(\.itag) == [140, 18])
+    #expect(YTPlayerLink.candidates(short, muxedFirst: true).map(\.itag) == [18, 140])
+    let long = [format(140, "audio/mp4; codecs=\"mp4a.40.2\"", 130_000, dur: "4359.0"),
+                format(18, "video/mp4; codecs=\"avc1.42001E, mp4a.40.2\"", 500_000, dur: "4359.0")]
+    #expect(YTPlayerLink.candidates(long).map(\.itag) == [18, 140])
+    #expect(long[0].seconds == 4359)
+}
