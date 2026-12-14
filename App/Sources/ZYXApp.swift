@@ -53,12 +53,18 @@ struct RootView: View {
                 OnboardingFlow { onboardingDone = true }
             }
             if showSplash {
-                SplashView().transition(.opacity)
+                // zIndex: a view leaving a ZStack drops under its neighbours unless it is told to stay on top, so the
+                // fade never showed (the splash just vanished). It also grows a little as it clears, like a lens
+                // pulling back, and the app comes into focus under it.
+                SplashView()
+                    .transition(.asymmetric(insertion: .identity, removal: .opacity.combined(with: .scale(scale: 1.06))))
+                    .zIndex(1)
             }
         }
         .task {
             try? await Task.sleep(for: .milliseconds(500))
-            withAnimation(.easeOut(duration: 0.3)) { showSplash = false }
+            HitchWatch.shared.measure("launch screen fades", for: 0.5)
+            withAnimation(.easeInOut(duration: 0.45)) { showSplash = false }
         }
         .task { await model.updates.check() }
         .onReceive(NotificationCenter.default.publisher(for: UIApplication.didReceiveMemoryWarningNotification)) { _ in
