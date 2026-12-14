@@ -31,6 +31,13 @@ final class PlayerEngine {
     private(set) var error: String?
     private(set) var timing = LoadTiming()
     private(set) var serverFallback: Bool
+    /// Audio mode (the headphones pill of the player): speed, 8D and the sleep timer. Back to normal when the app is
+    /// closed.
+    private(set) var speed = PlaybackSpeed.normal
+    private(set) var spinOn = false
+    private(set) var sleepTimer = SleepTimer.off
+    @ObservationIgnored private var spinState: SpinTap.State?
+    @ObservationIgnored private var sleepTask: Task<Void, Never>?
 
     @ObservationIgnored private let library: LibraryStore
     @ObservationIgnored private let downloads: DownloadManager
@@ -145,6 +152,89 @@ final class PlayerEngine {
 
     func togglePlay() {
         isPlaying ? pause() : resume()
+    }
+
+    // MARK: Audio mode
+
+    /// Slower and faster change the pitch too (varispeed), like the slowed / sped up versions of songs.
+    func setSpeed(_ speed: PlaybackSpeed) {
+        guard speed != self.speed else { return }
+        self.speed = speed
+        Log.add(.music, "speed → \(speed.rawValue) (\(speed.rate)x)")
+        player.currentItem?.audioTimePitchAlgorithm = .varispeed
+        player.defaultRate = speed.rate
+        if player.rate != 0 { player.rate = speed.rate }
+        updateNowPlaying()
+    }
+
+    /// 8D on or off. The effect is put on the song playing and on every song after it.
+    func setSpin(_ on: Bool) {
+        guard on != spinOn else { return }
+        spinOn = on
+        Log.add(.music, "8D \(on ? "on" : "off")")
+        if on {
+            if let item = player.currentItem { attachSpin(to: item) }
+        } else {
+            // let the effect glide out (half a second) before the tap is taken off
+            spinState?.on = false
+            let item = player.currentItem
+            Task { [weak self] in
+                try? await Task.sleep(for: .milliseconds(700))
+                guard let self, !self.spinOn else { return }
+                item?.audioMix = nil
+                self.spinState = nil
+            }
+        }
+    }
+
+    private func attachSpin(to item: AVPlayerItem) {
+        Task { [weak self] in
+            // the audio track is known once the stream's header has been read
+            var track: AVAssetTrack?
+            for _ in 0..<40 {
+                track = try? await item.asset.loadTracks(withMediaType: .audio).first
+                if track != nil || Task.isCancelled { break }
+                try? await Task.sleep(for: .milliseconds(250))
+            }
+            guard let self, self.spinOn, self.player.currentItem === item else { return }
+            guard let track else {
+                Log.add(.error, "8D: this stream has no audio track to work on")
+                return
+            }
+            let state = SpinTap.State()
+            guard let mix = SpinTap.mix(for: track, state: state) else {
+                Log.add(.error, "8D: the audio tap could not be made")
+                return
+            }
+            item.audioMix = mix
+            self.spinState = state
+            Log.add(.music, "8D: tap on \(self.queue.current ?? "?")")
+        }
+    }
+
+    func startSleep(minutes: Int) {
+        sleepTask?.cancel()
+        let end = Date().addingTimeInterval(Double(minutes) * 60)
+        sleepTimer = .at(end, minutes: minutes)
+        Log.add(.music, "sleep timer: \(minutes) min")
+        sleepTask = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(minutes * 60))
+            guard !Task.isCancelled, let self else { return }
+            Log.add(.music, "sleep timer: time is up, pausing")
+            self.sleepTimer = .off
+            self.pause()
+        }
+    }
+
+    func sleepAtEndOfTrack() {
+        sleepTask?.cancel()
+        sleepTimer = .endOfTrack
+        Log.add(.music, "sleep timer: end of this song")
+    }
+
+    func cancelSleep() {
+        sleepTask?.cancel()
+        sleepTimer = .off
     }
 
     func resume() {
@@ -421,9 +511,12 @@ final class PlayerEngine {
                 Task { @MainActor [weak self] in self?.songEnded() }
             }
         }
+        item.audioTimePitchAlgorithm = .varispeed
         player.replaceCurrentItem(with: item)
         try? AVAudioSession.sharedInstance().setActive(true)
+        player.defaultRate = speed.rate
         player.play()
+        if spinOn { attachSpin(to: item) }
     }
 
     private func clearItemObservers() {
@@ -466,6 +559,12 @@ final class PlayerEngine {
         guard !endHandled else { return }
         endHandled = true
         Log.add(.music, "ended \(queue.current ?? "?") at \(Int(position))/\(Int(duration)) s · has next \(queue.hasNext)")
+        if sleepTimer == .endOfTrack {
+            Log.add(.music, "sleep timer: the song ended, stopping here")
+            sleepTimer = .off
+            player.pause()
+            return
+        }
         if repeatMode == .one {
             seek(to: 0)
             player.play()
@@ -598,7 +697,7 @@ final class PlayerEngine {
             MPMediaItemPropertyTitle: library.song(id).title ?? id,
             MPMediaItemPropertyArtist: library.song(id).artist ?? "ZYX",
             MPNowPlayingInfoPropertyElapsedPlaybackTime: position,
-            MPNowPlayingInfoPropertyPlaybackRate: isPlaying ? 1.0 : 0.0,
+            MPNowPlayingInfoPropertyPlaybackRate: isPlaying ? Double(speed.rate) : 0.0,
         ]
         if duration > 0 { nowPlaying[MPMediaItemPropertyPlaybackDuration] = duration }
         if let artworkImage { nowPlaying[MPMediaItemPropertyArtwork] = Self.artwork(artworkImage) }

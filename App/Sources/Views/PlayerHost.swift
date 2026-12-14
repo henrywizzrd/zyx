@@ -216,6 +216,10 @@ struct OneHandPlayer: View {
     @State private var lyricsShown = false
     /// Whether the pull in progress started on the open lyric panel (set at the pull's first movement).
     @State private var pullFromLyrics: Bool?
+    /// The Audio mode popup (headphones pill): 0 = away, 1 = open.
+    @State private var audioOpen = StepSpring()
+    @State private var audioBuilt = false
+    @State private var audioShown = false
     @State private var scrub: Double?
 
     var body: some View {
@@ -301,12 +305,16 @@ struct OneHandPlayer: View {
                     // title, artist, time bar, small actions: bottom left
                     VStack(alignment: .leading, spacing: 0) {
                         Text(song.title ?? "Loading…").font(.dot(31, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                        if let error = engine.error {
-                            Text("Couldn't play: \(error)").font(.dot(17)).foregroundStyle(dot.red).lineLimit(1)
-                        } else {
-                            Text(song.artist ?? "").font(.dot(21)).foregroundStyle(dot.text2).lineLimit(1)
+                        HStack(spacing: 8) {
+                            if let error = engine.error {
+                                Text("Couldn't play: \(error)").font(.dot(17)).foregroundStyle(dot.red).lineLimit(1)
+                            } else {
+                                Text(song.artist ?? "").font(.dot(21)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            Spacer(minLength: 0)
+                            audioPill
                         }
-                        timeBar.padding(.top, 14)
+                        timeBar.padding(.top, 10)
                         Spacer(minLength: 0)
                         actions
                     }
@@ -320,9 +328,14 @@ struct OneHandPlayer: View {
                             .frame(width: W, height: H)
                             .modifier(LyricsLift(open: lyricsOpen, height: H))
                     }
+
+                    if audioBuilt {
+                        AudioModePopup(insets: ins, open: audioOpen, close: closeAudio)
+                            .frame(width: W, height: H)
+                    }
                 }
                 .frame(width: W, height: H)
-                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in if !lyricsShown { hold() } }
+                .gesture(LongPressGesture(minimumDuration: 0.45).onEnded { _ in if !lyricsShown, !audioShown { hold() } }
                     .exclusively(before: pull(height: H)))
             }
             .ignoresSafeArea()
@@ -346,12 +359,46 @@ struct OneHandPlayer: View {
         }
     }
 
+    /// The headphones pill beside the artist: pressed in, red while 8D, a speed or the sleep timer is on. Opens Audio
+    /// mode.
+    private var audioPill: some View {
+        let on = engine.spinOn || engine.speed != .normal || engine.sleepTimer != .off
+        return Button { openAudio() } label: {
+            Image(systemName: "headphones").font(.system(size: 14, weight: .semibold))
+                .foregroundStyle(on ? dot.red : dot.text)
+                .frame(width: 46, height: 28)
+                .background(DotRecessed(radius: 14))
+                .padding(.vertical, 8)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+        .padding(.vertical, -8)
+        .accessibilityLabel("Audio mode")
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    private func openAudio() {
+        audioBuilt = true
+        audioShown = true
+        audioOpen.glide(to: 1, stiffness: 250, damping: 25.3)
+    }
+
+    private func closeAudio() {
+        audioShown = false
+        audioOpen.glide(to: 0, stiffness: 300, damping: 34.6)
+        Task {
+            try? await Task.sleep(for: .milliseconds(600))
+            if !audioShown { audioBuilt = false }
+        }
+    }
+
     /// Swipe down anywhere that is not a control: the player shrinks towards the mini player with the finger, and
     /// goes back into it when let go far or fast enough. Swipe up: the lyric panel comes up with the finger. With the
     /// lyric panel open, a swipe down closes the panel, not the player.
     private func pull(height: CGFloat) -> some Gesture {
         DragGesture(minimumDistance: 20, coordinateSpace: .global)
             .onChanged { g in
+                guard !audioShown else { return }
                 let dy = g.translation.height
                 let vertical = abs(dy) > abs(g.translation.width)
                 let onLyrics = pullFromLyrics ?? lyricsShown
@@ -370,6 +417,7 @@ struct OneHandPlayer: View {
                 }
             }
             .onEnded { g in
+                guard !audioShown else { return }
                 let dy = g.translation.height
                 let vertical = abs(dy) > abs(g.translation.width)
                 let onLyrics = pullFromLyrics ?? lyricsShown
