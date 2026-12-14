@@ -602,6 +602,7 @@ private struct GlobeSurface: View {
             let _ = prepare(timeline.date)
             if let image = texture.image {
                 let pick = GlobeMotion.rect(of: picked)
+                let fx = motion.effects()
                 Rectangle()
                     .fill(.black)
                     .colorEffect(ShaderLibrary.collectionGlobe(
@@ -612,7 +613,9 @@ private struct GlobeSurface: View {
                         .float(motion.zoom),
                         .float4(pick.x, pick.y, pick.hw, pick.hh),
                         .float4(1.0, ringRed ? 0.27 : 1.0, ringRed ? 0.23 : 1.0, picked == nil ? 0.0 : 1.0),
-                        .floatArray(motion.effects()),
+                        .float4(fx[0], fx[1], fx[2], fx[3]), .float4(fx[6], fx[7], fx[8], fx[9]),
+                        .float4(fx[12], fx[13], fx[14], fx[15]), .float4(fx[18], fx[19], fx[20], fx[21]),
+                        .float2(fx[4], fx[5]), .float2(fx[10], fx[11]), .float2(fx[16], fx[17]), .float2(fx[22], fx[23]),
                         .image(image)))
             } else {
                 Color.clear

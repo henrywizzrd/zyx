@@ -8,7 +8,7 @@ using namespace metal;
 // screen centre shows the surface at distance R * asin(r / R) from the camera. The surface wraps both ways (the
 // sampler repeats), so dragging never reaches an edge.
 //
-// fx: 4 slots of 6 numbers (centre x, centre y, half width, half height, lift 0…1, veil 0…1): cards being filled.
+// r0…r3 (centre x, centre y, half width, half height) and v0…v3 (lift 0…1, veil 0…1): up to four cards being filled.
 // Each rises (drawn a little larger, with a shadow around it), fades to a soft veil while its content changes
 // underneath, then clears and sinks back.
 // pickR: centre and half size of the chosen card (ringed); pickColor.a is 0 when there is none.
@@ -17,7 +17,9 @@ static inline float2 wrapMod(float2 a, float2 m) { return a - m * floor(a / m); 
 static inline float2 nearTo(float2 q, float2 c, float2 size) { return wrapMod(q - c + size * 0.5, size) - size * 0.5; }
 
 [[ stitchable ]] half4 collectionGlobe(float2 position, half4 color, float2 res, float2 cam, float2 size, float R, float zoom,
-                                       float4 pickR, float4 pickColor, const float *fx, int fxCount, texture2d<half> tex) {
+                                       float4 pickR, float4 pickColor,
+                                       float4 r0, float4 r1, float4 r2, float4 r3, float2 v0, float2 v1, float2 v2, float2 v3,
+                                       texture2d<half> tex) {
     constexpr sampler surface(address::repeat, filter::linear);
     float2 p = (position - res * 0.5) / zoom;
     float r = length(p);
@@ -33,12 +35,13 @@ static inline float2 nearTo(float2 q, float2 c, float2 size) { return wrapMod(q 
     float veil = 0.0;
     float lift = 0.0;
     float shade = 1.0;
-    int slots = min(fxCount / 6, 4);
-    for (int i = 0; i < slots; i++) {
-        float2 centre = float2(fx[i * 6], fx[i * 6 + 1]);
-        float2 half_ = float2(fx[i * 6 + 2], fx[i * 6 + 3]);
-        float l = fx[i * 6 + 4];
-        float v = fx[i * 6 + 5];
+    float4 rects[4] = { r0, r1, r2, r3 };
+    float2 states[4] = { v0, v1, v2, v3 };
+    for (int i = 0; i < 4; i++) {
+        float2 centre = rects[i].xy;
+        float2 half_ = rects[i].zw;
+        float l = states[i].x;
+        float v = states[i].y;
         if (l <= 0.001 && v <= 0.001) continue;
         float2 dd = nearTo(q, centre, size);
         float s = 1.0 + 0.09 * l;
