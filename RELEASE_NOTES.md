@@ -8,6 +8,7 @@ A fix release for v1.4.0. Install it over v1.4.0; your library stays.
 - When YouTube refuses song after song on a network, the app stops and says so instead of running through the whole queue.
 - "Couldn't play" now tells you when the cause is the network giving no link.
 - Albums that opened with "No songs" now open through their playlist.
+- Songs played from an album page now show the artist's name.
 - Downloaded songs keep their cover when the phone is offline.
 - Opening a downloaded playlist no longer stalls, and long playlist pages slide in smoothly.
 
