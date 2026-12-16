@@ -257,6 +257,7 @@ private struct GlassPreview: View {
             .coordinateSpace(.named(Self.space))
             .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
         }
+        .allowsHitTesting(false)   // a picture only; its scaled-to-fill photo must not take touches around it
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("Preview of glass cards and dock")
     }

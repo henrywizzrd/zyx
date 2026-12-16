@@ -64,15 +64,21 @@ struct GlassSurface: View {
         let bezel = min(16, radius * 0.9)
         let recessed = kind == .recessed
         ZStack {
-            Color.clear.overlay(alignment: .topLeading) {
-                BackdropPicture(backdrop: backdrop, blur: clarity)
-                    .alignedToBackdrop(backdrop.space)
-            }
-            .clipShape(shape)
-            .visualEffect { content, proxy in
-                content.layerEffect(ShaderLibrary.glassEdge(.float2(proxy.size), .float(r), .float(bezel), .float(0.9),
-                                                            .float(0.12)),
-                                    maxSampleOffset: .zero)
+            // Only with a photo: over a plain colour the picture and the bent rim show nothing, so they are skipped.
+            // The picture is screen-sized and only moved when drawn, so it takes no touches (it would cover
+            // buttons far from this surface, 17/12: most buttons could not be tapped).
+            if backdrop.photo != nil {
+                Color.clear.overlay(alignment: .topLeading) {
+                    BackdropPicture(backdrop: backdrop, blur: clarity)
+                        .alignedToBackdrop(backdrop.space)
+                }
+                .clipShape(shape)
+                .visualEffect { content, proxy in
+                    content.layerEffect(ShaderLibrary.glassEdge(.float2(proxy.size), .float(r), .float(bezel), .float(0.9),
+                                                                .float(0.12)),
+                                        maxSampleOffset: .zero)
+                }
+                .allowsHitTesting(false)
             }
             shape.fill(veil(recessed: recessed))
             if recessed {
@@ -108,11 +114,17 @@ struct ThemeBackground: View {
 
     var body: some View {
         if dot.glass, let backdrop {
-            Color.clear
-                .overlay(alignment: .topLeading) {
-                    BackdropPicture(backdrop: backdrop).alignedToBackdrop(backdrop.space)
-                }
-                .clipped()
+            if backdrop.photo == nil {
+                backdrop.color
+            } else {
+                Color.clear
+                    .overlay(alignment: .topLeading) {
+                        // screen-sized and moved only when drawn: no touches, or it would cover other views
+                        BackdropPicture(backdrop: backdrop).alignedToBackdrop(backdrop.space).allowsHitTesting(false)
+                    }
+                    .clipped()
+                    .contentShape(Rectangle())
+            }
         } else {
             dot.bg
         }
