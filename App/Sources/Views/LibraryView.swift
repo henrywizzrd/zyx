@@ -64,7 +64,7 @@ struct LibraryView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .musicDestinations()
         .task(id: account.session?.userID) { await loadCard() }
@@ -550,7 +550,7 @@ struct SongListPage: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .onAppear { engine.ensureTitles(ids) }
     }

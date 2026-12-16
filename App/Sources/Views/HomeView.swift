@@ -71,7 +71,7 @@ struct HomeView: View {
 
             header
         }
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .musicDestinations()
         .task { await reload(force: false) }
@@ -92,8 +92,10 @@ struct HomeView: View {
         .padding(.horizontal, 18)
         .padding(.bottom, 10)
         .background(
-            LinearGradient(stops: [.init(color: dot.bg, location: 0.7), .init(color: dot.bg.opacity(0), location: 1)],
-                           startPoint: .top, endPoint: .bottom)
+            // the page background, fading out at the bottom (in Glass the photo, so the header sits on it)
+            ThemeBackground()
+                .mask(LinearGradient(stops: [.init(color: .black, location: 0.7), .init(color: .clear, location: 1)],
+                                     startPoint: .top, endPoint: .bottom))
                 .ignoresSafeArea(edges: .top)
         )
     }
@@ -760,7 +762,7 @@ struct CardGridView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -788,7 +790,7 @@ struct TopArtistsView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -823,7 +825,7 @@ struct ChartListView: View {
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }

@@ -2,7 +2,7 @@
 #include <SwiftUI/SwiftUI_Metal.h>
 using namespace metal;
 
-// Edge of a "baked" glass card (GlassTestView.swift). The card already shows the blurred photo behind it; this bends
+// Edge of a glass card (GlassSurface.swift). The card already shows the background behind it; this bends
 // that picture near the rim, like the bezel of a glass slab: inside `bezel` points of the edge the sample is pulled
 // inward (more the closer to the edge), with a small red/blue split. It only samples inside the card, so no
 // maxSampleOffset is needed.

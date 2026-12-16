@@ -63,7 +63,7 @@ struct AccountPanel: View {
                     GeometryReader { g in
                         let w = g.size.width * CGFloat(used) / CGFloat(max(1, Library.collectionCapacity))
                         ZStack(alignment: .leading) {
-                            Capsule().fill(dot.dark ? Color(hex: 0x050505) : Color(hex: 0xCFCFCB))
+                            Capsule().fill(dot.glass ? dot.dn : (dot.dark ? Color(hex: 0x050505) : Color(hex: 0xCFCFCB)))
                             Capsule().fill(dot.text).frame(width: w)
                             Circle().fill(dot.red).frame(width: 6, height: 6).offset(x: max(0, w - 3))
                         }
@@ -80,7 +80,7 @@ struct AccountPanel: View {
 
             Grid(horizontalSpacing: 10, verticalSpacing: 10) {
                 GridRow {
-                    tile("paintpalette", "Theme", "Dot · \(dot.dark ? "Dark" : "Light")", swatches: true) { go(.theme) }
+                    tile("paintpalette", "Theme", "\(dot.glass ? "Glass" : "Dot") · \(dot.dark ? "Dark" : "Light")", swatches: true) { go(.theme) }
                     tile("clock", "History", "What you played") { go(.history) }
                 }
                 GridRow {
@@ -108,8 +108,8 @@ struct AccountPanel: View {
         // A full page over the app (Tyson's sketch 14/12), with the phone's rounded corners and a soft shadow on
         // its left edge while it slides in.
         .background(
-            RoundedRectangle(cornerRadius: 46, style: .continuous)
-                .fill(dot.bg)
+            ThemeBackground()
+                .clipShape(RoundedRectangle(cornerRadius: 46, style: .continuous))
                 .shadow(color: .black.opacity(dot.dark ? 0.8 : 0.18), radius: 16, x: -4, y: 0)
                 .ignoresSafeArea()
         )
@@ -201,7 +201,10 @@ struct PanelWell: View {
     @Environment(\.dot) private var dot
 
     var body: some View {
-        if dot.dark {
+        if dot.glass {
+            // Glass: the panel's tiles are glass cards, as on ZYX Lab
+            ThemedGlass(radius: radius)
+        } else if dot.dark {
             RoundedRectangle(cornerRadius: radius, style: .continuous)
                 .fill(Color(hex: 0x151515)
                     .shadow(.inner(color: .black, radius: 3.5, x: 0, y: 3))
@@ -263,96 +266,6 @@ struct SupportBar: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(DotPressStyle())
-    }
-}
-
-/// Theme (from the account page): which dock the app uses, shown as it looks, and Photos (for now the glass test page).
-struct ThemeView: View {
-    @Environment(\.dot) private var dot
-    @AppStorage("dockStyle") private var dockStyle = "zyx"
-
-    var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 18) {
-                DotHeader(title: "Theme", showsBack: true)
-                VStack(alignment: .leading, spacing: 10) {
-                    DotSectionTitle(text: "Dock")
-                    HStack(spacing: 10) {
-                        choice("ZYX", on: dockStyle != "apple") { dockStyle = "zyx" } preview: { zyxPreview }
-                        choice("Apple Music", on: dockStyle == "apple") { dockStyle = "apple" } preview: { applePreview }
-                    }
-                }
-                VStack(alignment: .leading, spacing: 10) {
-                    DotSectionTitle(text: "Photos")
-                    // for now this opens the glass test page (photo background, glass dock, tiles and cards)
-                    NavigationLink { GlassTestView() } label: {
-                        HStack(spacing: 12) {
-                            Image(systemName: "photo.on.rectangle").font(.system(size: 20, weight: .medium)).foregroundStyle(dot.text)
-                                .frame(width: 44, height: 44).background(DotRaised(radius: 14))
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text("Photos").font(.dot(19, bold: true)).foregroundStyle(dot.text)
-                                Text("Glass test").font(.dot(14)).foregroundStyle(dot.text2)
-                            }
-                            Spacer(minLength: 0)
-                            Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundStyle(dot.text2)
-                        }
-                        .padding(14)
-                        .background(PanelWell(radius: 22))
-                        .contentShape(Rectangle())
-                    }
-                    .buttonStyle(DotPressStyle())
-                    .accessibilityElement(children: .combine)
-                }
-            }
-            .padding(.horizontal, 20)
-            .padding(.bottom, 40)
-        }
-        .background(dot.bg)
-        .toolbar(.hidden, for: .navigationBar)
-    }
-
-    // each choice is a well; the chosen one holds a raised block with a red dot (as the sign-in steps)
-    private func choice<P: View>(_ title: String, on: Bool, action: @escaping () -> Void, @ViewBuilder preview: () -> P) -> some View {
-        Button(action: action) {
-            VStack(alignment: .leading, spacing: 10) {
-                preview().frame(height: 74).frame(maxWidth: .infinity)
-                HStack {
-                    Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text)
-                    Spacer(minLength: 0)
-                    if on { Circle().fill(dot.red).frame(width: 8, height: 8) }
-                }
-            }
-            .padding(12)
-            .background { if on { DotRaised(radius: 17) } }
-            .padding(6)
-            .background(PanelWell(radius: 22))
-            .contentShape(Rectangle())
-        }
-        .buttonStyle(DotPressStyle())
-        .accessibilityAddTraits(on ? .isSelected : [])
-    }
-
-    // small drawings of the two docks
-    private var zyxPreview: some View {
-        VStack(spacing: 6) {
-            Spacer(minLength: 0)
-            Capsule().fill(dot.float).frame(height: 30)
-                .overlay(HStack(spacing: 14) { ForEach(0..<4) { _ in Circle().fill(dot.text2).frame(width: 7, height: 7) } })
-                .shadow(color: .black.opacity(dot.dark ? 0.6 : 0.12), radius: 4, y: 2)
-        }
-    }
-    private var applePreview: some View {
-        VStack(spacing: 6) {
-            Spacer(minLength: 0)
-            Capsule().fill(dot.float).frame(height: 22)
-                .overlay(HStack { RoundedRectangle(cornerRadius: 4).fill(dot.text2).frame(width: 16, height: 16); Spacer() }.padding(.horizontal, 4))
-            HStack(spacing: 6) {
-                Capsule().fill(dot.float).frame(height: 26)
-                    .overlay(HStack(spacing: 12) { ForEach(0..<3) { _ in Circle().fill(dot.text2).frame(width: 6, height: 6) } })
-                Circle().fill(dot.float).frame(width: 26, height: 26)
-            }
-        }
-        .shadow(color: .black.opacity(dot.dark ? 0.6 : 0.12), radius: 4, y: 2)
     }
 }
 
@@ -480,7 +393,7 @@ struct SettingsView: View {
             .padding(.horizontal, 20)
             .padding(.bottom, 40)
         }
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 
@@ -522,7 +435,7 @@ struct SupportView: View {
             Spacer()
         }
         .padding(.horizontal, 20)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 
@@ -559,7 +472,7 @@ struct QRView: View {
             Spacer()
         }
         .padding(.horizontal, 20)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 
@@ -603,7 +516,7 @@ struct EditHomeView: View {
             }
             .padding(.horizontal, 20)
         }
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -650,7 +563,7 @@ struct CountryPicker: View {
             }
             .padding(.horizontal, 20)
         }
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }
@@ -683,7 +596,7 @@ struct LanguagePicker: View {
             Spacer()
         }
         .padding(.horizontal, 20)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }

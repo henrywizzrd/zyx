@@ -237,7 +237,7 @@ struct CommentsSheet: View {
         }
         .padding(.horizontal, 20)
         .padding(.bottom, 16)
-        .background(dot.bg.ignoresSafeArea())
+        .themePage()
         .task { await load() }
     }
 
@@ -291,7 +291,7 @@ struct ProfileView: View {
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .task {
             if let data = try? await account.api("rest/v1/rpc/profile_card", body: ["p_user": route.id]),
@@ -411,7 +411,7 @@ struct NotificationsView: View {
             .padding(.horizontal, 20)
             .padding(.bottom, dockClearance)
         }
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .task { await load() }
     }

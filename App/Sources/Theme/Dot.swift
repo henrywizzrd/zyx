@@ -13,6 +13,22 @@ struct DotPalette {
     let text2: Color
     let border: Color
     let red: Color
+    /// Glass style (Theme › Style › Glass): surfaces are glass over the background, see GlassSurface.swift.
+    var glass = false
+    /// Glass clarity, 0 clear → 1 frosted (Theme › Clarity).
+    var clarity = 0.3
+
+    /// Colours for the Glass style. Dark is used over the dark background and over photos (white text).
+    /// up / dn / float are see-through, for the few places that fill a shape with them directly.
+    static func glassPalette(_ scheme: ColorScheme, clarity: Double) -> DotPalette {
+        scheme == .dark
+            ? DotPalette(dark: true, bg: Color(hex: 0x0A0A0A), up: .white.opacity(0.14), dn: .black.opacity(0.22),
+                         float: .white.opacity(0.14), text: Color(hex: 0xF7F7F4), text2: .white.opacity(0.72),
+                         border: .white.opacity(0.18), red: Color(hex: 0xFF453A), glass: true, clarity: clarity)
+            : DotPalette(dark: false, bg: Color(hex: 0xECECEA), up: .white.opacity(0.55), dn: .black.opacity(0.06),
+                         float: .white.opacity(0.55), text: Color(hex: 0x0E0E0E), text2: Color(hex: 0x4A4A46),
+                         border: .white.opacity(0.7), red: Color(hex: 0xD42E24), glass: true, clarity: clarity)
+    }
 
     static func of(_ scheme: ColorScheme) -> DotPalette {
         scheme == .dark
@@ -29,10 +45,19 @@ private struct DotPaletteKey: EnvironmentKey {
     static let defaultValue = DotPalette.of(.light)
 }
 
+private struct GlassBackdropKey: EnvironmentKey {
+    static let defaultValue: GlassBackdrop? = nil
+}
+
 extension EnvironmentValues {
     var dot: DotPalette {
         get { self[DotPaletteKey.self] }
         set { self[DotPaletteKey.self] = newValue }
+    }
+    /// What glass surfaces show through in the Glass style (set at the app's root, nil in Dot).
+    var glassBackdrop: GlassBackdrop? {
+        get { self[GlassBackdropKey.self] }
+        set { self[GlassBackdropKey.self] = newValue }
     }
 }
 
@@ -58,6 +83,14 @@ struct DotRaised: View {
     @Environment(\.dot) private var dot
 
     var body: some View {
+        if dot.glass {
+            ThemedGlass(radius: radius, floating: floating)
+        } else {
+            solid
+        }
+    }
+
+    private var solid: some View {
         RoundedRectangle(cornerRadius: radius, style: .continuous)
             .fill((floating ? dot.float : dot.up)
                 .shadow(.inner(color: dot.dark ? .white.opacity(0.10) : .white, radius: 0, x: 0, y: 1)))
@@ -73,6 +106,14 @@ struct DotRecessed: View {
     @Environment(\.dot) private var dot
 
     var body: some View {
+        if dot.glass {
+            ThemedGlass(radius: radius, kind: .recessed)
+        } else {
+            solid
+        }
+    }
+
+    private var solid: some View {
         RoundedRectangle(cornerRadius: radius, style: .continuous)
             .fill(dot.dn
                 .shadow(.inner(color: .black.opacity(dot.dark ? 1 : 0.14), radius: dot.dark ? 3 : 2.5, x: 0, y: 2))
@@ -82,7 +123,11 @@ struct DotRecessed: View {
 
 extension View {
     func raised(_ radius: CGFloat) -> some View { background(DotRaised(radius: radius)) }
-    func floating(_ radius: CGFloat) -> some View { background(DotRaised(radius: radius, floating: true)) }
+    /// Dock, mini player, popups. In Glass: Apple's glass, and what is inside it is drawn as plain tints, not as
+    /// more glass over the background (it floats over the page, not on the background).
+    func floating(_ radius: CGFloat) -> some View {
+        background(DotRaised(radius: radius, floating: true)).environment(\.insideFloatingGlass, true)
+    }
     func recessed(_ radius: CGFloat) -> some View { background(DotRecessed(radius: radius)) }
 }
 
@@ -101,7 +146,8 @@ struct DotRoundButton: View {
                 .font(.system(size: iconSize, weight: .semibold))
                 .foregroundStyle(dot.text)
                 .frame(width: size, height: size)
-                .background(DotRaised(radius: size / 2))
+                // Glass: these sit in headers over scrolling content, so Apple's own glass (DotRaised floating)
+                .background(DotRaised(radius: size / 2, floating: dot.glass))
                 .contentShape(Circle())
         }
         .buttonStyle(DotPressStyle())
@@ -125,7 +171,8 @@ struct DotPillButton: View {
             .foregroundStyle(dot.text)
             .padding(.horizontal, 18)
             .frame(height: 40)
-            .background(DotRecessed(radius: 20))
+            // Glass: Apple's glass, since pill buttons also sit on covers and pictures (Play on a mix card)
+            .background { if dot.glass { DotRaised(radius: 20, floating: true) } else { DotRecessed(radius: 20) } }
             .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())

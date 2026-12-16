@@ -168,7 +168,7 @@ struct AppShell: View {
     var body: some View {
         @Bindable var ui = ui
         ZStack(alignment: .bottom) {
-            dot.bg.ignoresSafeArea()
+            ThemeBackground().ignoresSafeArea()
 
             ZStack(alignment: .bottom) {
                 ZStack {
@@ -186,6 +186,7 @@ struct AppShell: View {
                         ZyxDock { ui.player.open(from: $0) }
                     }
                 }
+                .environment(\.insideFloatingGlass, true)
                 .padding(.horizontal, 14)
                 .padding(.bottom, 4)
             }
@@ -254,7 +255,7 @@ struct PanelCover: View {
         GeometryReader { geo in
             let width = geo.size.width
             NavigationStack(path: $path) { PanelPage(route: route).musicDestinations() }
-                .background(dot.bg.ignoresSafeArea())
+                .themePage()
                 .overlay(alignment: .leading) {
                     if path.isEmpty {
                         Color.clear
@@ -296,7 +297,7 @@ struct PanelPage: View {
     var body: some View {
         switch route {
         case .notifications: NotificationsView()
-        case .collection: CollectionView()
+        case .collection: CollectionView().keepsDotStyle()
         case .history: MuseumView()
         case .settings: SettingsView()
         case .support: SupportView()
@@ -839,7 +840,7 @@ struct LiveView: View {
             Spacer()
         }
         .padding(.horizontal, 18)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 }

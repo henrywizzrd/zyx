@@ -16,7 +16,7 @@ struct OnboardingFlow: View {
 
     var body: some View {
         ZStack {
-            dot.bg.ignoresSafeArea()
+            ThemeBackground().ignoresSafeArea()
             switch step {
             case 0: welcome
             case 1: choice(title: "Pick your language", options: [("en", "English"), ("vi", "Tiếng Việt")], value: $language, required: true)

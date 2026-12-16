@@ -52,7 +52,7 @@ struct LogView: View {
             .padding(.bottom, 40)
         }
         .scrollIndicators(.hidden)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 

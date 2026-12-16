@@ -30,7 +30,7 @@ struct SectionView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .task {
             guard shelves == nil else { return }
@@ -109,7 +109,7 @@ struct GenresView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .task {
             guard buttons == nil else { return }
@@ -161,7 +161,7 @@ struct YTPlaylistView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .task {
             guard page == nil else { return }
@@ -225,7 +225,7 @@ struct MuseumView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
     }
 

@@ -24,7 +24,7 @@ extension View {
             case .section(let title, let target): SectionView(title: title, target: target)
             case .genres: GenresView()
             case .museum: MuseumView()
-            case .collection: CollectionView()
+            case .collection: CollectionView().keepsDotStyle()
             case .notifications: NotificationsView()
             }
         }
@@ -214,7 +214,7 @@ struct SearchView: View {
                 .scrollDismissesKeyboard(.immediately)
             }
         }
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .musicDestinations()
         .task(id: query) {
@@ -379,7 +379,7 @@ struct AlbumView: View {
         }
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .task {
             guard page == nil else { return }

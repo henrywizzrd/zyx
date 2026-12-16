@@ -85,7 +85,7 @@ struct ImportView: View {
         }
         .scrollIndicators(.hidden)
         .scrollDismissesKeyboard(.interactively)
-        .background(dot.bg)
+        .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .onDisappear { job?.cancel() }
     }

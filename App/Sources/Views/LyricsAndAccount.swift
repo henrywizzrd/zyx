@@ -44,7 +44,7 @@ struct LyricsSheet: View {
                 withAnimation(.easeOut(duration: 0.3)) { proxy.scrollTo(index, anchor: .center) }
             }
         }
-        .background(dot.bg.ignoresSafeArea())
+        .themePage()
         .task(id: id) {
             lyrics = nil
             loaded = false
@@ -135,7 +135,7 @@ struct SignInSheet: View {
         }
         .foregroundStyle(dot.text)
         .padding(24)
-        .background(dot.bg.ignoresSafeArea())
+        .themePage()
     }
 
     private func signIn() {

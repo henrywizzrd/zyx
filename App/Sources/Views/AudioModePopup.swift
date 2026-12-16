@@ -94,7 +94,7 @@ struct AudioModePopup: View {
         .padding(.leading, 8)
         .padding(.trailing, 10)
         .frame(height: 66)
-        .background(DotRaised(radius: 33, floating: true))
+        .floating(33)
     }
 
     /// Only what is changed from the original sound.
@@ -189,7 +189,7 @@ struct AudioModePopup: View {
             .frame(height: 18)
         }
         .padding(14)
-        .background(DotRaised(radius: 28, floating: true))
+        .floating(28)
     }
 
     private func well(_ symbol: String) -> some View {
@@ -220,10 +220,12 @@ struct AudioModePopup: View {
                 DotRaised(radius: 28, floating: true)
                 if on {
                     RoundedRectangle(cornerRadius: 28, style: .continuous)
-                        .fill(dot.dark ? Color(white: 0.17) : Color(white: 0.89))
+                        .fill(dot.glass ? Color.white.opacity(dot.dark ? 0.18 : 0.5)
+                                        : (dot.dark ? Color(white: 0.17) : Color(white: 0.89)))
                 }
             }
         }
+        .environment(\.insideFloatingGlass, true)
         .contentShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
     }
 
@@ -273,7 +275,7 @@ struct AudioModePopup: View {
         }
         .padding(6)
         .frame(width: 170)
-        .background(DotRaised(radius: 19, floating: true))
+        .floating(19)
     }
 
     private func pick(_ choice: SleepPick) {

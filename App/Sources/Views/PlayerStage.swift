@@ -425,6 +425,7 @@ struct PlayerLayer: View {
                         .transition(.identity)
                 }
             }
+            .keepsDotStyle()   // the player keeps its own look in the Glass theme
             .frame(width: size.width, height: size.height)
             .modifier(PlayerProgressReader { p in PlayerMorph(p: p, from: from, size: size, edge: edge) })
 

@@ -50,7 +50,7 @@ struct ArtistView: View {
                 .padding(.top, 30)
                 .padding(.bottom, dockClearance)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .background(dot.bg, in: UnevenRoundedRectangle(topLeadingRadius: 34, topTrailingRadius: 34, style: .continuous))
+                .background(ThemeBackground().clipShape(UnevenRoundedRectangle(topLeadingRadius: 34, topTrailingRadius: 34, style: .continuous)))
                 .padding(.top, Self.photoH - 34)
             }
             .background(GeometryReader { g in
@@ -62,7 +62,7 @@ struct ArtistView: View {
         .scrollIndicators(.hidden)
         .dockCollapsesOnScroll()
         .ignoresSafeArea(edges: .top)
-        .background(dot.bg)
+        .themePage()
         .overlay(alignment: .top) { header(title) }
         .toolbar(.hidden, for: .navigationBar)
         .task {
@@ -96,7 +96,7 @@ struct ArtistView: View {
         .padding(.horizontal, 16)
         .padding(.top, 4)
         .padding(.bottom, 8)
-        .background(dot.bg.opacity(shown ? 1 : 0).ignoresSafeArea(edges: .top))
+        .background(ThemeBackground().opacity(shown ? 1 : 0).ignoresSafeArea(edges: .top))
         .animation(.easeOut(duration: 0.2), value: shown)
     }
 

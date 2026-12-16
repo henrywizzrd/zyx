@@ -1,5 +1,6 @@
 import Observation
 import SwiftUI
+import UIKit
 
 @main
 struct ZYXApp: App {
@@ -109,14 +110,36 @@ extension View {
     }
 }
 
-/// Sets the Dot palette from the current light or dark mode.
+/// Sets light or dark mode from Theme (Dot: System / Light / Dark; Glass: from the background), the palette from it,
+/// and in Glass what the glass shows through (the photo or the plain background, the size of the screen).
 struct DotThemed: ViewModifier {
     @Environment(\.colorScheme) private var scheme
+    @AppStorage(AppTheme.styleKey) private var style: AppTheme.Style = .dot
+    @AppStorage(AppTheme.dotSchemeKey) private var dotScheme: AppTheme.DotScheme = .system
+    @AppStorage(AppTheme.glassBackgroundKey) private var glassBackground: AppTheme.GlassBackground = .dark
+    @AppStorage(AppTheme.clarityKey) private var clarity = 0.3
+    @State private var photos = PhotoTheme.shared
 
     func body(content: Content) -> some View {
-        let palette = DotPalette.of(scheme)
+        let glass = style == .glass
+        let palette = glass ? DotPalette.glassPalette(scheme, clarity: clarity) : DotPalette.of(scheme)
         content
             .environment(\.dot, palette)
+            .environment(\.glassBackdrop, glass ? backdrop : nil)
             .tint(palette.text)
+            .preferredColorScheme(AppTheme.scheme(style: style, dot: dotScheme, glass: glassBackground))
+    }
+
+    /// The whole screen (also inside sheets, which are smaller): glass lines the picture up with the screen.
+    private var screen: CGSize {
+        let scene = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first
+        return scene?.screen.bounds.size ?? CGSize(width: 390, height: 844)
+    }
+
+    private var backdrop: GlassBackdrop {
+        let photo = glassBackground == .photo ? photos.photo : nil
+        return GlassBackdrop(photo: photo, blurred: photo == nil ? nil : photos.blurred,
+                             color: glassBackground == .light ? Color(hex: 0xECECEA) : Color(hex: 0x0A0A0A),
+                             size: screen, space: nil, dim: photo == nil ? 0 : 0.12)
     }
 }
