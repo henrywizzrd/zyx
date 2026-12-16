@@ -2,9 +2,11 @@ import CoreImage.CIFilterBuiltins
 import SwiftUI
 import ZYXCore
 
-/// The account page from the avatar (src/components/AccountDrawer.tsx on lab), drawn in Dot as a bento grid:
-/// Notifications and My QR code, Import and Streak, My Collection across, History and Settings, then two columns
-/// of pills: Country and Language on the left, Edit Home and Support on the right.
+/// The account page from the avatar (src/components/AccountDrawer.tsx on lab), as Tyson's 16/12 mock in Dot:
+/// the name with "Account ›" and the streak on one line; Notifications and My QR code as two small tiles; My Collection
+/// across with its progress; Theme and History, Import and Edit Home; a shimmering Support ZYX bar; then Country,
+/// Language and Settings in one list. Every tile is recessed (in dark mode a step lighter than the page so the depth
+/// shows).
 struct AccountPanel: View {
     @Environment(UIState.self) private var ui
     @Environment(AccountStore.self) private var account
@@ -18,66 +20,85 @@ struct AccountPanel: View {
         let lib = store.library
         let used = lib.collection.compactMap { $0 }.count
         let streak = ListeningStats(plays: lib.plays).streak()
-        VStack(alignment: .leading, spacing: 14) {
+        VStack(alignment: .leading, spacing: 12) {
+            // name, then Account › and the streak on the same line
             HStack(spacing: 12) {
                 Circle().fill(dot.text2.opacity(0.5))
-                    .overlay(Text(String((account.session?.username ?? "Z").prefix(1)).uppercased()).font(.dot(26, bold: true)).foregroundStyle(.white))
-                    .padding(4).frame(width: 64, height: 64).background(DotRaised(radius: 32))
-                VStack(alignment: .leading, spacing: 0) {
+                    .overlay(Text(String((account.session?.username ?? "Z").prefix(1)).uppercased()).font(.dot(24, bold: true)).foregroundStyle(.white))
+                    .padding(3).frame(width: 56, height: 56).background(PanelWell(radius: 28))
+                VStack(alignment: .leading, spacing: 2) {
                     Text(account.session?.username ?? "Guest").font(.dot(26, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                    Text(account.isSignedIn ? (account.session?.email ?? "") : "Not signed in").font(.dot(15)).foregroundStyle(dot.text2).lineLimit(1)
+                    HStack(spacing: 12) {
+                        Button { go(.settings) } label: {
+                            HStack(spacing: 2) {
+                                Text(account.isSignedIn ? "Account" : "Sign in").font(.dot(16))
+                                Image(systemName: "chevron.right").font(.system(size: 11, weight: .semibold))
+                            }
+                            .foregroundStyle(dot.text2)
+                        }
+                        .buttonStyle(.plain)
+                        HStack(spacing: 3) {
+                            Image(systemName: "flame").font(.system(size: 12, weight: .semibold))
+                            Text(streak == 1 ? "1 day" : "\(streak) days").font(.dot(16))
+                        }
+                        .foregroundStyle(dot.text2)
+                        .accessibilityElement(children: .combine)
+                    }
                 }
                 Spacer(minLength: 0)
-                Button { go(.settings) } label: {
-                    Text(account.isSignedIn ? "Account" : "Sign in").font(.dot(17, bold: true)).foregroundStyle(dot.text)
-                        .padding(.horizontal, 14).frame(height: 40).background(DotRaised(radius: 20))
-                }
-                .buttonStyle(DotPressStyle())
             }
+
+            HStack(spacing: 10) {
+                mini("bell", "Notifications", alert: unread > 0) { go(.notifications) }
+                mini("qrcode", "My QR code") { go(.qr) }
+            }
+
+            // My Collection across, with how full it is
+            Button { go(.collection) } label: {
+                VStack(alignment: .leading, spacing: 2) {
+                    Image(systemName: "globe").font(.system(size: 20, weight: .medium)).foregroundStyle(dot.text)
+                    Spacer(minLength: 6)
+                    Text("My Collection").font(.dot(20, bold: true)).foregroundStyle(dot.text)
+                    Text("\(used) of \(Library.collectionCapacity) places").font(.dot(15)).foregroundStyle(dot.text2)
+                    GeometryReader { g in
+                        let w = g.size.width * CGFloat(used) / CGFloat(max(1, Library.collectionCapacity))
+                        ZStack(alignment: .leading) {
+                            Capsule().fill(dot.dark ? Color(hex: 0x050505) : Color(hex: 0xCFCFCB))
+                            Capsule().fill(dot.text).frame(width: w)
+                            Circle().fill(dot.red).frame(width: 6, height: 6).offset(x: max(0, w - 3))
+                        }
+                    }
+                    .frame(height: 6)
+                    .padding(.top, 8)
+                }
+                .padding(14)
+                .frame(maxWidth: .infinity, minHeight: 112, alignment: .leading)
+                .background(PanelWell(radius: 22))
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(DotPressStyle())
 
             Grid(horizontalSpacing: 10, verticalSpacing: 10) {
                 GridRow {
-                    tile("bell.fill", "Notifications", unread > 0 ? "\(unread) new" : "All read", badge: unread) { go(.notifications) }
-                    tile("qrcode", "My QR code", "Share profile") { go(.qr) }
+                    tile("paintpalette", "Theme", "Dot · \(dot.dark ? "Dark" : "Light")", swatches: true) { go(.theme) }
+                    tile("clock", "History", "What you played") { go(.history) }
                 }
                 GridRow {
-                    tile("square.and.arrow.down", "Import", "From your account") { Task { await account.restore() } }
-                    tile("flame.fill", "Streak", streak == 1 ? "1 day" : "\(streak) days") {}
-                }
-                GridRow {
-                    Button { go(.collection) } label: {
-                        HStack(spacing: 12) {
-                            CollectionThumb().frame(width: 112, height: 84)
-                            VStack(alignment: .leading, spacing: 2) {
-                                Text("My Collection").font(.dot(21, bold: true)).foregroundStyle(dot.text)
-                                Text("\(used) of \(Library.collectionCapacity) places").font(.dot(15)).foregroundStyle(dot.text2)
-                            }
-                            Spacer(minLength: 0)
-                            Image(systemName: "arrow.right").foregroundStyle(dot.text2).padding(.trailing, 8)
-                        }
-                        .padding(8)
-                        .background(DotRaised(radius: 22))
-                        .contentShape(Rectangle())
-                    }
-                    .buttonStyle(DotPressStyle())
-                    .gridCellColumns(2)
-                }
-                GridRow {
-                    tile("clock.fill", "History", "Day by day") { go(.history) }
-                    tile("gearshape.fill", "Settings", "App, account") { go(.settings) }
+                    tile("square.and.arrow.down", "Import", "From other apps") { go(.importPlaylist) }
+                    tile("slider.horizontal.3", "Edit Home", "Sections, order") { go(.editHome) }
                 }
             }
 
-            Grid(horizontalSpacing: 10, verticalSpacing: 8) {
-                GridRow {
-                    pill("globe", "Country", value: country.isEmpty ? "—" : country) { go(.country) }
-                    pill("slider.horizontal.3", "Edit Home") { go(.editHome) }
-                }
-                GridRow {
-                    pill("character.bubble", "Language", value: language.isEmpty ? "EN" : language.uppercased()) { go(.language) }
-                    pill("heart", "Support") { go(.support) }
-                }
+            SupportBar { go(.support) }
+
+            VStack(spacing: 0) {
+                row("globe", "Country", value: country.isEmpty ? "—" : country) { go(.country) }
+                Rectangle().fill(dot.text.opacity(0.07)).frame(height: 1)
+                row("character.bubble", "Language", value: (language.isEmpty ? "en" : language) == "vi" ? "Tiếng Việt" : "English") { go(.language) }
+                Rectangle().fill(dot.text.opacity(0.07)).frame(height: 1)
+                row("gearshape", "Settings", value: nil) { go(.settings) }
             }
+            .background(PanelWell(radius: 22))
             Spacer(minLength: 0)
         }
         .padding(.horizontal, 20)
@@ -100,45 +121,69 @@ struct AccountPanel: View {
         ui.route = route
     }
 
-    private func tile(_ symbol: String, _ title: String, _ sub: String, badge: Int = 0, action: @escaping () -> Void) -> some View {
+    private func mini(_ symbol: String, _ title: String, alert: Bool = false, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            VStack(alignment: .leading, spacing: 10) {
-                Image(systemName: symbol).font(.system(size: 17, weight: .semibold)).foregroundStyle(dot.text)
-                    .frame(width: 40, height: 40).background(DotRecessed(radius: 20))
-                VStack(alignment: .leading, spacing: 0) {
-                    Text(title).font(.dot(19, bold: true)).foregroundStyle(dot.text).lineLimit(1).minimumScaleFactor(0.8)
-                    Text(sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+            HStack(spacing: 8) {
+                Image(systemName: symbol).font(.system(size: 15, weight: .semibold))
+                Text(title).font(.dot(17, bold: true)).lineLimit(1).minimumScaleFactor(0.8)
+                Spacer(minLength: 0)
+            }
+            .foregroundStyle(dot.text)
+            .padding(.horizontal, 14)
+            .frame(maxWidth: .infinity, minHeight: 48)
+            .background(PanelWell(radius: 22))
+            .overlay(alignment: .topTrailing) {
+                if alert { Circle().fill(dot.red).frame(width: 7, height: 7).padding(10) }
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityLabel(alert ? "\(title), \(unread) new" : title)
+    }
+
+    private func tile(_ symbol: String, _ title: String, _ sub: String, swatches: Bool = false, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 0) {
+                HStack {
+                    Image(systemName: symbol).font(.system(size: 19, weight: .medium)).foregroundStyle(dot.text)
+                    Spacer(minLength: 0)
+                    if swatches {
+                        HStack(spacing: 4) {
+                            ForEach([Color(hex: 0x1A1A1A), Color(hex: 0xFFD43B), Color(hex: 0x6750A4), Color(hex: 0x9EB7FF)], id: \.self) { c in
+                                RoundedRectangle(cornerRadius: 3).fill(c).frame(width: 10, height: 10)
+                                    .overlay(RoundedRectangle(cornerRadius: 3).stroke(dot.text2.opacity(0.5), lineWidth: 0.5))
+                            }
+                        }
+                    }
                 }
+                Spacer(minLength: 10)
+                Text(title).font(.dot(19, bold: true)).foregroundStyle(dot.text).lineLimit(1).minimumScaleFactor(0.8)
+                Text(sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
             }
             .padding(14)
-            .frame(maxWidth: .infinity, minHeight: 104, alignment: .leading)
-            .background(DotRaised(radius: 22))
-            .overlay(alignment: .topTrailing) {
-                if badge > 0 {
-                    Text("\(badge)").font(.dot(14, bold: true)).foregroundStyle(.white)
-                        .padding(.horizontal, 7).frame(minWidth: 22, minHeight: 22).background(Capsule().fill(dot.red)).padding(12)
-                }
-            }
+            .frame(maxWidth: .infinity, minHeight: 100, alignment: .leading)
+            .background(PanelWell(radius: 22))
             .contentShape(Rectangle())
         }
         .buttonStyle(DotPressStyle())
     }
 
-    private func pill(_ symbol: String, _ title: String, value: String? = nil, action: @escaping () -> Void) -> some View {
+    private func row(_ symbol: String, _ title: String, value: String?, action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            HStack(spacing: 8) {
-                Image(systemName: symbol).font(.system(size: 14, weight: .semibold))
-                Text(title).font(.dot(17)).lineLimit(1).minimumScaleFactor(0.8)
+            HStack(spacing: 12) {
+                Image(systemName: symbol).font(.system(size: 16, weight: .medium)).frame(width: 22)
+                Text(title).font(.dot(18))
                 Spacer(minLength: 0)
-                if let value { Text(value).font(.dot(17, bold: true)) }
+                if let value { Text(value).font(.dot(16)).foregroundStyle(dot.text2) } else {
+                    Image(systemName: "chevron.right").font(.system(size: 12, weight: .semibold)).foregroundStyle(dot.text2)
+                }
             }
             .foregroundStyle(dot.text)
             .padding(.horizontal, 14)
-            .frame(maxWidth: .infinity, minHeight: 46)
-            .background(DotRecessed(radius: 23))
-            .contentShape(Capsule())
+            .frame(height: 46)
+            .contentShape(Rectangle())
         }
-        .buttonStyle(DotPressStyle())
+        .buttonStyle(.plain)
     }
 
     private func loadUnread() async {
@@ -146,6 +191,168 @@ struct AccountPanel: View {
               let data = try? await account.api("rest/v1/notifications?select=id&read_at=is.null&limit=99", method: "GET"),
               let rows = JSONWalk.parse(data) as? [Any] else { unread = 0; return }
         unread = rows.count
+    }
+}
+
+/// A well in the account page. Dark mode: a step lighter than the page (#151515 on #0A0A0A) with a deeper inner shadow
+/// and a lit lower edge, so it reads as pressed in (Tyson 16/12: the app's #030303 well was too dark to see).
+struct PanelWell: View {
+    var radius: CGFloat
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        if dot.dark {
+            RoundedRectangle(cornerRadius: radius, style: .continuous)
+                .fill(Color(hex: 0x151515)
+                    .shadow(.inner(color: .black, radius: 3.5, x: 0, y: 3))
+                    .shadow(.inner(color: .white.opacity(0.12), radius: 0, x: 0, y: -1)))
+        } else {
+            DotRecessed(radius: radius)
+        }
+    }
+}
+
+/// Support ZYX: a well holding a pink-to-teal gradient that drifts slowly, with a soft sheen passing over it.
+/// Reduce Motion: the gradient stands still and there is no sheen.
+struct SupportBar: View {
+    let action: () -> Void
+    @Environment(\.accessibilityReduceMotion) private var reduce
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 12) {
+                Image(systemName: "heart").font(.system(size: 19, weight: .semibold))
+                VStack(alignment: .leading, spacing: 0) {
+                    Text("Support ZYX").font(.dot(19, bold: true))
+                    Text("Keep ZYX going").font(.dot(14)).opacity(0.88)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold))
+            }
+            .foregroundStyle(.white)
+            .shadow(color: .black.opacity(0.25), radius: 1, y: 1)
+            .padding(.horizontal, 16)
+            .frame(maxWidth: .infinity, minHeight: 62)
+            .background {
+                TimelineView(.animation(minimumInterval: 1 / 30, paused: reduce)) { tl in
+                    let t = reduce ? 0 : tl.date.timeIntervalSinceReferenceDate
+                    GeometryReader { g in
+                        let w = g.size.width
+                        let drift = CGFloat(t.truncatingRemainder(dividingBy: 7) / 7)
+                        let sheen = CGFloat((t.truncatingRemainder(dividingBy: 3.2)) / 3.2)
+                        ZStack(alignment: .leading) {
+                            LinearGradient(colors: [Color(hex: 0xE8558F), Color(hex: 0x9A55F0), Color(hex: 0x4A78F0), Color(hex: 0x25B5AE),
+                                                    Color(hex: 0xE8558F), Color(hex: 0x9A55F0), Color(hex: 0x4A78F0)],
+                                           startPoint: .leading, endPoint: .trailing)
+                                .frame(width: w * 3)
+                                .offset(x: -drift * w * 2)
+                            if !reduce {
+                                LinearGradient(colors: [.white.opacity(0), .white.opacity(0.4), .white.opacity(0)], startPoint: .leading, endPoint: .trailing)
+                                    .frame(width: w * 0.35)
+                                    .rotationEffect(.degrees(18))
+                                    .offset(x: -w * 0.4 + sheen * w * 1.8)
+                            }
+                        }
+                    }
+                }
+                .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+                .overlay(RoundedRectangle(cornerRadius: 22, style: .continuous)
+                    .stroke(.white.opacity(0.25), lineWidth: 1).blendMode(.overlay))
+                .shadow(color: .black.opacity(0.35), radius: 3, y: 2)
+            }
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+    }
+}
+
+/// Theme (from the account page): which dock the app uses, shown as it looks, and Photos (for now the glass test page).
+struct ThemeView: View {
+    @Environment(\.dot) private var dot
+    @AppStorage("dockStyle") private var dockStyle = "zyx"
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                DotHeader(title: "Theme", showsBack: true)
+                VStack(alignment: .leading, spacing: 10) {
+                    DotSectionTitle(text: "Dock")
+                    HStack(spacing: 10) {
+                        choice("ZYX", on: dockStyle != "apple") { dockStyle = "zyx" } preview: { zyxPreview }
+                        choice("Apple Music", on: dockStyle == "apple") { dockStyle = "apple" } preview: { applePreview }
+                    }
+                }
+                VStack(alignment: .leading, spacing: 10) {
+                    DotSectionTitle(text: "Photos")
+                    // for now this opens the glass test page (photo background, glass dock, tiles and cards)
+                    NavigationLink { GlassTestView() } label: {
+                        HStack(spacing: 12) {
+                            Image(systemName: "photo.on.rectangle").font(.system(size: 20, weight: .medium)).foregroundStyle(dot.text)
+                                .frame(width: 44, height: 44).background(DotRaised(radius: 14))
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text("Photos").font(.dot(19, bold: true)).foregroundStyle(dot.text)
+                                Text("Glass test").font(.dot(14)).foregroundStyle(dot.text2)
+                            }
+                            Spacer(minLength: 0)
+                            Image(systemName: "chevron.right").font(.system(size: 14, weight: .semibold)).foregroundStyle(dot.text2)
+                        }
+                        .padding(14)
+                        .background(PanelWell(radius: 22))
+                        .contentShape(Rectangle())
+                    }
+                    .buttonStyle(DotPressStyle())
+                    .accessibilityElement(children: .combine)
+                }
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, 40)
+        }
+        .background(dot.bg)
+        .toolbar(.hidden, for: .navigationBar)
+    }
+
+    // each choice is a well; the chosen one holds a raised block with a red dot (as the sign-in steps)
+    private func choice<P: View>(_ title: String, on: Bool, action: @escaping () -> Void, @ViewBuilder preview: () -> P) -> some View {
+        Button(action: action) {
+            VStack(alignment: .leading, spacing: 10) {
+                preview().frame(height: 74).frame(maxWidth: .infinity)
+                HStack {
+                    Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                    Spacer(minLength: 0)
+                    if on { Circle().fill(dot.red).frame(width: 8, height: 8) }
+                }
+            }
+            .padding(12)
+            .background { if on { DotRaised(radius: 17) } }
+            .padding(6)
+            .background(PanelWell(radius: 22))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
+        .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    // small drawings of the two docks
+    private var zyxPreview: some View {
+        VStack(spacing: 6) {
+            Spacer(minLength: 0)
+            Capsule().fill(dot.float).frame(height: 30)
+                .overlay(HStack(spacing: 14) { ForEach(0..<4) { _ in Circle().fill(dot.text2).frame(width: 7, height: 7) } })
+                .shadow(color: .black.opacity(dot.dark ? 0.6 : 0.12), radius: 4, y: 2)
+        }
+    }
+    private var applePreview: some View {
+        VStack(spacing: 6) {
+            Spacer(minLength: 0)
+            Capsule().fill(dot.float).frame(height: 22)
+                .overlay(HStack { RoundedRectangle(cornerRadius: 4).fill(dot.text2).frame(width: 16, height: 16); Spacer() }.padding(.horizontal, 4))
+            HStack(spacing: 6) {
+                Capsule().fill(dot.float).frame(height: 26)
+                    .overlay(HStack(spacing: 12) { ForEach(0..<3) { _ in Circle().fill(dot.text2).frame(width: 6, height: 6) } })
+                Circle().fill(dot.float).frame(width: 26, height: 26)
+            }
+        }
+        .shadow(color: .black.opacity(dot.dark ? 0.6 : 0.12), radius: 4, y: 2)
     }
 }
 
