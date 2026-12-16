@@ -41,7 +41,11 @@ struct ThemeView: View {
                         VStack(spacing: 12) {
                             GlassPreview(background: glassBackground, clarity: clarity)
                                 .frame(height: 210)
-                            Slider(value: $clarity, in: 0...1)
+                            Slider(value: $clarity, in: 0...1) { editing in
+                                if !editing {
+                                    Log.add(.ui, "theme · glass clarity \(Int(clarity * 100))% · dock \(AppTheme.dockIsFrosted(clarity) ? "frosted (regular)" : "clear")")
+                                }
+                            }
                                 .tint(dot.text)
                                 .accessibilityLabel("Glass clarity")
                                 .accessibilityValue(clarity < 0.05 ? "Clear" : clarity > 0.95 ? "Frosted" : "\(Int(clarity * 100)) percent frosted")

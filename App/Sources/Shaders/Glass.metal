@@ -16,7 +16,9 @@ using namespace metal;
     float2 q = abs(p) - (h - radius);
     float d = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - radius;   // < 0 inside
     float inside = -d;
-    if (inside >= bezel || bezel <= 0.0) return layer.sample(pos);
+    // outside the rounded shape (its corners): leave it as it is, transparent. Bending here pulled pixels from
+    // inside into the corners and drew square boxes around round buttons (17/12).
+    if (d > 0.0 || inside >= bezel || bezel <= 0.0) return layer.sample(pos);
 
     // outward direction of the nearest edge
     float2 s = float2(p.x < 0.0 ? -1.0 : 1.0, p.y < 0.0 ? -1.0 : 1.0);

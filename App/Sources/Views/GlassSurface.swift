@@ -61,7 +61,9 @@ struct GlassSurface: View {
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         let r = radius
-        let bezel = min(16, radius * 0.9)
+        // a narrow, gentle rim: the first values (16 pt, bend 0.9, colour split 0.12) smeared the picture into
+        // streaks and rainbow lines across the cards (17/12)
+        let bezel = min(10, radius * 0.6)
         let recessed = kind == .recessed
         ZStack {
             // Only with a photo: over a plain colour the picture and the bent rim show nothing, so they are skipped.
@@ -74,8 +76,8 @@ struct GlassSurface: View {
                 }
                 .clipShape(shape)
                 .visualEffect { content, proxy in
-                    content.layerEffect(ShaderLibrary.glassEdge(.float2(proxy.size), .float(r), .float(bezel), .float(0.9),
-                                                                .float(0.12)),
+                    content.layerEffect(ShaderLibrary.glassEdge(.float2(proxy.size), .float(r), .float(bezel), .float(0.4),
+                                                                .float(0.04)),
                                         maxSampleOffset: .zero)
                 }
                 .allowsHitTesting(false)
