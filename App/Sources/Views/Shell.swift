@@ -8,7 +8,7 @@ enum AppTab: Hashable {
 
 /// Pages opened from the account panel, shown over the app.
 enum PanelRoute: String, Identifiable {
-    case notifications, collection, history, settings, support, editHome, qr, country, language, theme, importPlaylist
+    case notifications, collection, history, settings, support, editHome, qr, country, language, theme, importPlaylist, newSource
     var id: String { rawValue }
 }
 
@@ -313,6 +313,7 @@ struct PanelPage: View {
         case .qr: QRView()
         case .country: CountryPicker()
         case .language: LanguagePicker()
+        case .newSource: NewSourcePicker()
         case .theme: ThemeView()
         case .importPlaylist: ImportView()
         }

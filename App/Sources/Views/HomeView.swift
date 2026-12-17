@@ -4,7 +4,7 @@ import ZYXCore
 
 /// Home, the main app's layout (src/screens/HomeScreen.tsx on lab) in Dot: your playlists as recessed chips,
 /// Recently played, For right now (playlists for this hour of your day), Trending (your country's weekly chart),
-/// Top artists, Recommended mixes and Playlist picks, as bento grids. The Song / Feed switch sits in the top row
+/// Top artists, Recommended mixes and Playlist picks, as bento grids. The New / Song / Feed switch sits in the top row
 /// and shrinks to a centred pill with only the open side while scrolling down.
 struct HomeView: View {
     @Environment(PlayerEngine.self) private var engine
@@ -16,7 +16,7 @@ struct HomeView: View {
     @AppStorage("about.job") private var job = ""
     @AppStorage("home.hidden") private var hidden = ""
     @AppStorage("dockStyle") private var dockStyle = "zyx"
-    @State private var showFeed = false
+    @State private var page: HomePage = .song
     @State private var trending: HomeData.Trending? = HomeData.cachedTrending
     @State private var moments: [HomeData.Card]?
     @State private var picks: [HomeData.Card] = HomeData.cachedPicks
@@ -46,14 +46,14 @@ struct HomeView: View {
                     // Song and Feed swap at once: only the switch animates. The swap used to ride the switch's spring,
                     // so both pages faded across each other and the tap felt late (17/12).
                     Group {
-                        if showFeed {
-                            FeedView()
-                        } else {
-                            songSections
+                        switch page {
+                        case .new: NewView()
+                        case .song: songSections
+                        case .feed: FeedView()
                         }
                     }
                     .transaction { $0.animation = nil }
-                    .onChange(of: showFeed) { _, feed in logSwitch(to: feed) }
+                    .onChange(of: page) { from, to in logSwitch(from: from, to: to) }
                 }
                 .padding(.horizontal, 18)
                 .padding(.bottom, dockClearance)
@@ -68,7 +68,7 @@ struct HomeView: View {
             // Home tapped in the dock: back to Song, at the top
             .onChange(of: ui.homeTaps) { _, _ in
                 withAnimation(.spring(duration: 0.34, bounce: 0.1)) {
-                    showFeed = false
+                    page = .song
                     small = false
                 }
                 ui.dockCollapsed = false   // lab: Home pressed again scrolls to the top and shows the dock
@@ -84,7 +84,7 @@ struct HomeView: View {
         .task { await reload(force: false) }
     }
 
-    // MARK: Header and the Song / Feed switch
+    // MARK: Header and the New / Song / Feed switch
 
     private var header: some View {
         ZStack {
@@ -93,7 +93,9 @@ struct HomeView: View {
                 Spacer()
                 AvatarButton()
             }
-            HomeSwitch(feed: $showFeed, small: small) { withAnimation(HomeSwitch.motion) { small = false } }
+            // three sides make the switch wider: nudged right so it clears the wordmark
+            HomeSwitch(page: $page, small: small) { withAnimation(HomeSwitch.motion) { small = false } }
+                .padding(.leading, small ? 0 : 16)
         }
         .tabHeaderRow()
         .padding(.horizontal, 18)
@@ -134,12 +136,12 @@ struct HomeView: View {
         }
     }
 
-    /// Logs the switch between Song and Feed, how long after the tap, and how smoothly the next frames came
+    /// Logs the switch between New, Song and Feed, how long after the tap, and how smoothly the next frames came
     /// (17/12: the switch felt late).
-    private func logSwitch(to feed: Bool) {
+    private func logSwitch(from: HomePage, to: HomePage) {
         let since = CACurrentMediaTime() - PressClock.released
         let tap = since < 3 ? " · \(Int((since * 1000).rounded())) ms after the tap" : ""
-        Log.add(.ui, "home: \(feed ? "Song → Feed" : "Feed → Song")\(tap)")
+        Log.add(.ui, "home: \(from.label) → \(to.label)\(tap)")
         HitchWatch.shared.measure("home switch", for: 0.4)
     }
 
@@ -505,72 +507,88 @@ private struct HomeScrollKey: PreferenceKey {
     static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) { value = nextValue() }
 }
 
-/// Song / Feed (src/components/HomeSwitcher.tsx on lab): a raised track holding one pressed-in knob, as the dock
-/// marks its open tab. The open side shows icon + name on the knob, the other only its icon. Picking the other side slides the knob across.
-/// `small`: while scrolling down only the open side shows, centred; tap it to open the switch again.
+/// The three pages of Home, left to right.
+enum HomePage: String, CaseIterable {
+    case new, song, feed
+
+    var label: String {
+        switch self {
+        case .new: "New"
+        case .song: "Song"
+        case .feed: "Feed"
+        }
+    }
+
+    var symbol: String {
+        switch self {
+        case .new: "chart.line.uptrend.xyaxis"
+        case .song: "music.note"
+        case .feed: "text.bubble.fill"
+        }
+    }
+}
+
+/// New / Song / Feed (src/components/HomeSwitcher.tsx on lab): a raised track holding one pressed-in knob, as the
+/// dock marks its open tab. The open side shows icon + name on the knob, the others only their icon.
 struct HomeSwitch: View {
-    @Binding var feed: Bool
+    @Binding var page: HomePage
     let small: Bool
     let onOpen: () -> Void
-    @State private var frames = Frames()
-    private static let space = "homeSwitch"
-    private struct Frames: Equatable { var song = CGRect.zero; var feed = CGRect.zero }
+    /// Where the knob sits: the open side's frame, measured. It only changes when the open side's frame does, and
+    /// every change moves with the switch's motion, so the knob slides straight from one side to the other.
+    @State private var knob = CGRect.zero
     @Environment(\.dot) private var dot
-    /// One motion for the knob, the sides and the track together, as Lab's switch (240 ms, strong ease-out). The
-    /// knob used to run on its own spring beside SwiftUI's, so the two drifted apart: it stretched over Song,
-    /// left a second outline and stuttered (17/12).
+    private static let space = "homeSwitch"
+    /// One motion for the knob, the sides and the track together, as Lab's switch (240 ms, strong ease-out).
     static let motion = Animation.timingCurve(0.23, 1, 0.32, 1, duration: 0.24)
 
     var body: some View {
         HStack(spacing: small ? 0 : 2) {
-            side(isFeed: false)
-            side(isFeed: true)
+            ForEach(HomePage.allCases, id: \.self) { side($0) }
         }
-        // One knob for the whole switch, outside the sides: it takes the open side's place and size. It used to
-        // be drawn inside each side, so the side's edge cut through it while it slid (17/12). Pressed in like the
-        // dock's open tab, on a raised track, so it shows in light mode too.
         .coordinateSpace(.named(Self.space))
-        .background(alignment: .topLeading) {
-            // The knob is placed from the open side's measured frame and moves with the same motion as the track,
-            // so it always ends exactly on the side and never runs past the track's edge. It used to follow a
-            // matchedGeometryEffect, which slid past Feed's edge before settling (18/12).
-            let r = feed ? frames.feed : frames.song
-            if r != .zero {
-                DotRecessed(radius: 21)
-                    .environment(\.insideFloatingGlass, true)
-                    .frame(width: r.width, height: r.height)
-                    .offset(x: r.minX, y: r.minY)
-            }
-        }
+        .background(alignment: .topLeading) { knobView }
         .padding(5)
         .background(DotRaised(radius: 26))
-        .animation(Self.motion, value: feed)
+        .animation(Self.motion, value: page)
         .animation(Self.motion, value: small)
     }
 
-    private func side(isFeed: Bool) -> some View {
-        let on = feed == isFeed
-        // shrunk: the closed side folds to nothing inside the track instead of being taken out of it
+    // One knob for the whole switch, outside the sides, pressed in like the dock's open tab. It used to follow a
+    // matchedGeometryEffect and slid past Feed's edge before settling (18/12).
+    @ViewBuilder private var knobView: some View {
+        if knob != .zero {
+            DotRecessed(radius: 21)
+                .environment(\.insideFloatingGlass, true)
+                .frame(width: knob.width, height: knob.height)
+                .offset(x: knob.minX, y: knob.minY)
+        }
+    }
+
+    private func side(_ p: HomePage) -> some View {
+        let on = page == p
+        // shrunk: the closed sides fold to nothing inside the track instead of being taken out of it
         let folded = small && !on
         return Button {
             if small {
                 onOpen()
             } else if !on {
-                withAnimation(Self.motion) { feed = isFeed }
+                withAnimation(Self.motion) { page = p }
             }
         } label: {
-            HStack(spacing: 7) {
-                Image(systemName: isFeed ? "text.bubble.fill" : "music.note").font(.system(size: 17, weight: .semibold))
+            HStack(spacing: 6) {
+                Image(systemName: p.symbol).font(.system(size: 17, weight: .semibold))
                 if on {
-                    Text(isFeed ? "Feed" : "Song").font(.dot(19, bold: true)).fixedSize()
+                    Text(p.label).font(.dot(18, bold: true)).fixedSize()
                         .transition(.opacity)
                 }
             }
             .foregroundStyle(on ? dot.text : dot.text2)
-            .padding(.horizontal, on ? 16 : 0)
-            .frame(width: on ? nil : 52, height: 42)
-            // where the knob goes when this side is open
-            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(Self.space)) } action: { r in place(r, isFeed: isFeed) }
+            .padding(.horizontal, on ? 14 : 0)
+            .frame(width: on ? nil : 42, height: 42)
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(Self.space)) } action: { r in
+                if on { place(r) }
+            }
             .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())
@@ -579,17 +597,14 @@ struct HomeSwitch: View {
         .clipped()
         .allowsHitTesting(!folded)
         .accessibilityHidden(folded)
-        .accessibilityLabel(isFeed ? "Feed" : "Song")
+        .accessibilityLabel(p.label)
         .accessibilityAddTraits(on ? .isSelected : [])
     }
 
     /// The first measure places the knob without motion; later ones move it with the switch's motion.
-    private func place(_ r: CGRect, isFeed: Bool) {
-        var next = frames
-        if isFeed { next.feed = r } else { next.song = r }
-        guard next != frames else { return }
-        let first = (isFeed ? frames.feed : frames.song) == .zero
-        if first { frames = next } else { withAnimation(Self.motion) { frames = next } }
+    private func place(_ r: CGRect) {
+        guard r != knob else { return }
+        if knob == .zero { knob = r } else { withAnimation(Self.motion) { knob = r } }
     }
 }
 

@@ -13,6 +13,7 @@ struct AccountPanel: View {
     @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
     @AppStorage("about.country") private var country = ""
+    @AppStorage(NewSource.key) private var newSource = NewSource.youtube.rawValue
     @AppStorage("about.language") private var language = ""
     @State private var unread = 0
 
@@ -95,6 +96,8 @@ struct AccountPanel: View {
                 row("globe", "Country", value: country.isEmpty ? "—" : country) { go(.country) }
                 Rectangle().fill(dot.text.opacity(0.07)).frame(height: 1)
                 row("character.bubble", "Language", value: (language.isEmpty ? "en" : language) == "vi" ? "Tiếng Việt" : "English") { go(.language) }
+                Rectangle().fill(dot.text.opacity(0.07)).frame(height: 1)
+                row("chart.line.uptrend.xyaxis", "New from", value: (NewSource(rawValue: newSource) ?? .youtube).name) { go(.newSource) }
                 Rectangle().fill(dot.text.opacity(0.07)).frame(height: 1)
                 row("gearshape", "Settings", value: nil) { go(.settings) }
             }
