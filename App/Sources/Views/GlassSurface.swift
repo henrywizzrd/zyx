@@ -187,10 +187,11 @@ struct ThemedGlass: View {
 
 private struct ThemePage: ViewModifier {
     @Environment(\.dot) private var dot
+    @AppStorage(AppTheme.groupGlassKey) private var group = false
 
     @ViewBuilder
     func body(content: Content) -> some View {
-        if dot.glass {
+        if dot.glass && group {
             if #available(iOS 26.0, *) {
                 GlassEffectContainer(spacing: 0) { content }
                     .background(ThemeBackground().ignoresSafeArea())
@@ -218,9 +219,9 @@ private struct KeepsDotStyle: ViewModifier {
 extension View {
     func keepsDotStyle() -> some View { modifier(KeepsDotStyle()) }
 
-    /// The page background that follows the theme, under the safe areas too. In Glass (iOS 26) the page is also one
-    /// GlassEffectContainer, so iOS draws all its glass together; spacing 0 so cards next to each other never melt
-    /// into one shape.
+    /// The page background that follows the theme, under the safe areas too. Only with the test switch on (Theme ›
+    /// Glass › Group glass) is the page also one GlassEffectContainer: build 109 did that for every page and the
+    /// glass bent the covers, text and icons inside the cards and melted the header into cards scrolling under it.
     func themePage() -> some View {
         modifier(ThemePage())
     }

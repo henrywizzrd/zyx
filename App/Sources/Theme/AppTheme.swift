@@ -11,6 +11,9 @@ enum AppTheme {
     static let glassBackgroundKey = "themeGlassBackground"
     /// Glass kind, Clear (false) or Frosted (true). Apple's glass has only these two (17/12: chosen over a slider).
     static let frostedKey = "themeGlassFrosted"
+    /// Test switch (17/12): wrap each page in one GlassEffectContainer (build 109's look, glass bent the cards'
+    /// own covers and text) or not (the fix). Off by default; to be removed once the comparison is done.
+    static let groupGlassKey = "themeGlassGroupTest"
 
     enum Style: String, CaseIterable { case dot, glass }
     enum DotScheme: String, CaseIterable { case system, light, dark }

@@ -15,6 +15,7 @@ struct ThemeView: View {
     @AppStorage(AppTheme.dotSchemeKey) private var dotScheme: AppTheme.DotScheme = .system
     @AppStorage(AppTheme.glassBackgroundKey) private var glassBackground: AppTheme.GlassBackground = .dark
     @AppStorage(AppTheme.frostedKey) private var frosted = false
+    @AppStorage(AppTheme.groupGlassKey) private var groupGlass = false
     @State private var photos = PhotoTheme.shared
     @State private var pick: PhotosPickerItem?
 
@@ -42,6 +43,11 @@ struct ThemeView: View {
                             GlassPreview(background: glassBackground, clarity: frosted ? 1 : 0)
                                 .frame(height: 210)
                             segment([("Clear", false), ("Frosted", true)] as [(String, Bool)], $frosted)
+                            // test only: build 109's page-wide glass container (on) against the fix (off)
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text("Group glass (test)").font(.dot(15, bold: true)).foregroundStyle(dot.text)
+                                segment([("Off · fix", false), ("On · build 109", true)] as [(String, Bool)], $groupGlass)
+                            }
                         }
                         .padding(14)
                         .background(PanelWell(radius: 22))
@@ -71,6 +77,7 @@ struct ThemeView: View {
         .onChange(of: style) { _, v in Log.add(.ui, "theme · style \(v.rawValue)") }
         .onChange(of: dotScheme) { _, v in Log.add(.ui, "theme · dot appearance \(v.rawValue)") }
         .onChange(of: glassBackground) { _, v in Log.add(.ui, "theme · glass background \(v.rawValue)") }
+        .onChange(of: groupGlass) { _, v in Log.add(.ui, "theme · group glass test \(v ? "on (build 109)" : "off (fix)")") }
         .onChange(of: frosted) { _, v in Log.add(.ui, "theme · glass \(v ? "frosted (regular)" : "clear")") }
     }
 
