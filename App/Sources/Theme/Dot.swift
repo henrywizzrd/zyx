@@ -186,6 +186,8 @@ struct DotPressStyle: ButtonStyle {
 
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
+            // in Glass the button's glass reacts to the touch itself (Apple's interactive glass)
+            .environment(\.glassInteractive, true)
             .scaleEffect(configuration.isPressed ? scale : 1)
             .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
     }

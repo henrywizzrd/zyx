@@ -4,8 +4,8 @@ import SwiftUI
 /// Theme (from the account page):
 ///  - Style: Dot or Glass
 ///  - Dot: Appearance System / Light / Dark
-///  - Glass: Background Light / Dark / Photo (choose a picture from the phone), Clarity slider (clear → frosted),
-///    with a live preview of cards and the dock on that background
+///  - Glass: Background Light / Dark / Photo (choose a picture from the phone), Clear or Frosted, with a live
+///    preview of cards and the dock on that background
 ///  - Dock: ZYX or Apple Music
 /// This page itself stays in Dot; the rest of the app turns to glass screen by screen.
 struct ThemeView: View {
@@ -14,7 +14,7 @@ struct ThemeView: View {
     @AppStorage(AppTheme.styleKey) private var style: AppTheme.Style = .dot
     @AppStorage(AppTheme.dotSchemeKey) private var dotScheme: AppTheme.DotScheme = .system
     @AppStorage(AppTheme.glassBackgroundKey) private var glassBackground: AppTheme.GlassBackground = .dark
-    @AppStorage(AppTheme.clarityKey) private var clarity = 0.3
+    @AppStorage(AppTheme.frostedKey) private var frosted = false
     @State private var photos = PhotoTheme.shared
     @State private var pick: PhotosPickerItem?
 
@@ -37,26 +37,11 @@ struct ThemeView: View {
                         segment([("Light", .light), ("Dark", .dark), ("Photo", .photo)] as [(String, AppTheme.GlassBackground)], $glassBackground)
                         if glassBackground == .photo { photoRow }
                     }
-                    section("Clarity") {
+                    section("Glass") {
                         VStack(spacing: 12) {
-                            GlassPreview(background: glassBackground, clarity: clarity)
+                            GlassPreview(background: glassBackground, clarity: frosted ? 1 : 0)
                                 .frame(height: 210)
-                            Slider(value: $clarity, in: 0...1) { editing in
-                                if !editing {
-                                    Log.add(.ui, "theme · glass clarity \(Int(clarity * 100))% · dock \(AppTheme.dockIsFrosted(clarity) ? "frosted (regular)" : "clear")")
-                                }
-                            }
-                                .tint(dot.text)
-                                .accessibilityLabel("Glass clarity")
-                                .accessibilityValue(clarity < 0.05 ? "Clear" : clarity > 0.95 ? "Frosted" : "\(Int(clarity * 100)) percent frosted")
-                            HStack {
-                                Text("Clear").font(.dot(14)).foregroundStyle(dot.text2)
-                                Spacer()
-                                Text(AppTheme.dockIsFrosted(clarity) ? "Dock: frosted" : "Dock: clear")
-                                    .font(.dot(14)).foregroundStyle(dot.text2)
-                                Spacer()
-                                Text("Frosted").font(.dot(14)).foregroundStyle(dot.text2)
-                            }
+                            segment([("Clear", false), ("Frosted", true)] as [(String, Bool)], $frosted)
                         }
                         .padding(14)
                         .background(PanelWell(radius: 22))
@@ -86,6 +71,7 @@ struct ThemeView: View {
         .onChange(of: style) { _, v in Log.add(.ui, "theme · style \(v.rawValue)") }
         .onChange(of: dotScheme) { _, v in Log.add(.ui, "theme · dot appearance \(v.rawValue)") }
         .onChange(of: glassBackground) { _, v in Log.add(.ui, "theme · glass background \(v.rawValue)") }
+        .onChange(of: frosted) { _, v in Log.add(.ui, "theme · glass \(v ? "frosted (regular)" : "clear")") }
     }
 
     // MARK: Parts
@@ -218,8 +204,8 @@ struct ThemeView: View {
     }
 }
 
-/// The Glass preview in Theme: the chosen background, two tiles and a card in glass at the current clarity, and the
-/// dock in Apple's glass (clear or frosted), so the slider can be judged before the app changes.
+/// The Glass preview in Theme: the chosen background, two tiles, a card and the dock in Apple's glass, Clear or
+/// Frosted as chosen, so the choice can be judged before going back to the app.
 private struct GlassPreview: View {
     let background: AppTheme.GlassBackground
     let clarity: Double
@@ -232,8 +218,6 @@ private struct GlassPreview: View {
             let usePhoto = background == .photo && photos.photo != nil
             let dark = background != .light
             let color = background == .light ? Color(hex: 0xECECEA) : Color(hex: 0x0A0A0A)
-            let backdrop = GlassBackdrop(photo: usePhoto ? photos.photo : nil, blurred: usePhoto ? photos.blurred : nil,
-                                         color: color, size: geo.size, space: Self.space)
             let ink: Color = dark ? .white : Color(hex: 0x0E0E0E)
             ZStack {
                 color
@@ -242,10 +226,10 @@ private struct GlassPreview: View {
                 }
                 VStack(spacing: 10) {
                     HStack(spacing: 10) {
-                        tile("Liked Songs", symbol: "heart.fill", ink: ink, dark: dark, backdrop: backdrop)
-                        tile("Late drive", symbol: "music.note", ink: ink, dark: dark, backdrop: backdrop)
+                        tile("Liked Songs", symbol: "heart.fill", ink: ink, dark: dark)
+                        tile("Late drive", symbol: "music.note", ink: ink, dark: dark)
                     }
-                    tile("Recently played", symbol: "clock", ink: ink, dark: dark, backdrop: backdrop)
+                    tile("Recently played", symbol: "clock", ink: ink, dark: dark)
                     Spacer(minLength: 0)
                     HStack(spacing: 0) {
                         ForEach(["house.fill", "magnifyingglass", "square.stack.fill", "dot.radiowaves.left.and.right"], id: \.self) {
@@ -266,7 +250,7 @@ private struct GlassPreview: View {
         .accessibilityLabel("Preview of glass cards and dock")
     }
 
-    private func tile(_ title: String, symbol: String, ink: Color, dark: Bool, backdrop: GlassBackdrop) -> some View {
+    private func tile(_ title: String, symbol: String, ink: Color, dark: Bool) -> some View {
         HStack(spacing: 8) {
             Image(systemName: symbol).font(.system(size: 14, weight: .semibold))
             Text(title).font(.dot(15, bold: true)).lineLimit(1)
@@ -276,6 +260,6 @@ private struct GlassPreview: View {
         .shadow(color: dark ? .black.opacity(0.35) : .clear, radius: 2, y: 1)
         .padding(.horizontal, 12)
         .frame(height: 44)
-        .background(GlassSurface(backdrop: backdrop, radius: 16, clarity: clarity, dark: dark))
+        .background(Color.clear.floatingGlass(clarity: clarity, in: RoundedRectangle(cornerRadius: 16, style: .continuous)))
     }
 }

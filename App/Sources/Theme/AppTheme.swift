@@ -9,7 +9,8 @@ enum AppTheme {
     static let styleKey = "themeStyle"
     static let dotSchemeKey = "themeDotScheme"
     static let glassBackgroundKey = "themeGlassBackground"
-    static let clarityKey = "themeGlassClarity"
+    /// Glass kind, Clear (false) or Frosted (true). Apple's glass has only these two (17/12: chosen over a slider).
+    static let frostedKey = "themeGlassFrosted"
 
     enum Style: String, CaseIterable { case dot, glass }
     enum DotScheme: String, CaseIterable { case system, light, dark }
@@ -30,7 +31,6 @@ enum AppTheme {
         }
     }
 
-    /// Clarity 0 = fully clear, 1 = frosted. Apple's own glass (dock, mini player) has only two kinds:
-    /// clear up to half the slider, regular (frosted, still a little see-through) past it.
+    /// DotPalette.clarity is 0 for Clear and 1 for Frosted; Apple's glass is `.clear` or `.regular` from it.
     static func dockIsFrosted(_ clarity: Double) -> Bool { clarity > 0.5 }
 }

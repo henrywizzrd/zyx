@@ -144,9 +144,21 @@ extension EnvironmentValues {
         get { self[InsideFloatingGlassKey.self] }
         set { self[InsideFloatingGlassKey.self] = newValue }
     }
+    /// True inside a button's label (DotPressStyle): its glass reacts to the touch (Apple's interactive glass).
+    var glassInteractive: Bool {
+        get { self[GlassInteractiveKey.self] }
+        set { self[GlassInteractiveKey.self] = newValue }
+    }
+}
+
+private struct GlassInteractiveKey: EnvironmentKey {
+    static let defaultValue = false
 }
 
 /// Glass versions of the Dot surfaces, used by DotRaised / DotRecessed / PanelWell when the style is Glass.
+/// Since 17/12 every card, tile, well and button is Apple's own glass, like the dock (Clear or Frosted from Theme);
+/// raised and recessed look the same (no pressed-in look in Glass). GlassSurface (glass made from the background
+/// picture) is kept in the code but no longer used here.
 struct ThemedGlass: View {
     let radius: CGFloat
     var kind: GlassSurface.Kind = .raised
@@ -154,20 +166,39 @@ struct ThemedGlass: View {
     @Environment(\.dot) private var dot
     @Environment(\.glassBackdrop) private var backdrop
     @Environment(\.insideFloatingGlass) private var inside
+    @Environment(\.glassInteractive) private var interactive
 
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         if floating {
-            // over scrolling content: Apple's own glass (clear or frosted by the slider)
-            Color.clear.floatingGlass(clarity: dot.clarity, in: shape)
+            // over scrolling content: Apple's own glass, Clear or Frosted as chosen in Theme
+            Color.clear.floatingGlass(clarity: dot.clarity, in: shape, interactive: interactive)
         } else if inside {
             // a pill or well inside the dock or a popup: a tint on the glass it sits in
             shape.fill(kind == .raised ? Color.white.opacity(dot.dark ? 0.16 : 0.55)
                                        : Color.black.opacity(dot.dark ? 0.24 : 0.08))
-        } else if let backdrop {
-            GlassSurface(backdrop: backdrop, radius: radius, clarity: dot.clarity, dark: dot.dark, kind: kind)
+        } else if backdrop != nil {
+            Color.clear.floatingGlass(clarity: dot.clarity, in: shape, interactive: interactive)
         } else {
             shape.fill(kind == .raised ? dot.up : dot.dn)
+        }
+    }
+}
+
+private struct ThemePage: ViewModifier {
+    @Environment(\.dot) private var dot
+
+    @ViewBuilder
+    func body(content: Content) -> some View {
+        if dot.glass {
+            if #available(iOS 26.0, *) {
+                GlassEffectContainer(spacing: 0) { content }
+                    .background(ThemeBackground().ignoresSafeArea())
+            } else {
+                content.background(ThemeBackground().ignoresSafeArea())
+            }
+        } else {
+            content.background(ThemeBackground().ignoresSafeArea())
         }
     }
 }
@@ -187,17 +218,19 @@ private struct KeepsDotStyle: ViewModifier {
 extension View {
     func keepsDotStyle() -> some View { modifier(KeepsDotStyle()) }
 
-    /// The page background that follows the theme, under the safe areas too.
+    /// The page background that follows the theme, under the safe areas too. In Glass (iOS 26) the page is also one
+    /// GlassEffectContainer, so iOS draws all its glass together; spacing 0 so cards next to each other never melt
+    /// into one shape.
     func themePage() -> some View {
-        background(ThemeBackground().ignoresSafeArea())
+        modifier(ThemePage())
     }
 
-    /// Apple's own glass for things that float over scrolling content (dock, mini player): clear up to half the
-    /// clarity slider, regular (frosted) past it. Before iOS 26 a material.
+    /// Apple's own glass (dock, mini player, and in Glass every card and button): Clear or Frosted as chosen in
+    /// Theme (`.clear` / `.regular`). Before iOS 26 a material.
     @ViewBuilder
-    func floatingGlass<S: Shape>(clarity: Double, in shape: S) -> some View {
+    func floatingGlass<S: Shape>(clarity: Double, in shape: S, interactive: Bool = false) -> some View {
         if #available(iOS 26.0, *) {
-            glassEffect(AppTheme.dockIsFrosted(clarity) ? .regular : .clear, in: shape)
+            glassEffect((AppTheme.dockIsFrosted(clarity) ? Glass.regular : Glass.clear).interactive(interactive), in: shape)
         } else {
             background(AppTheme.dockIsFrosted(clarity) ? Material.regularMaterial : Material.ultraThinMaterial, in: shape)
         }

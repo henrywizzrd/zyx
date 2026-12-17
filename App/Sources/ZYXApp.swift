@@ -117,12 +117,12 @@ struct DotThemed: ViewModifier {
     @AppStorage(AppTheme.styleKey) private var style: AppTheme.Style = .dot
     @AppStorage(AppTheme.dotSchemeKey) private var dotScheme: AppTheme.DotScheme = .system
     @AppStorage(AppTheme.glassBackgroundKey) private var glassBackground: AppTheme.GlassBackground = .dark
-    @AppStorage(AppTheme.clarityKey) private var clarity = 0.3
+    @AppStorage(AppTheme.frostedKey) private var frosted = false
     @State private var photos = PhotoTheme.shared
 
     func body(content: Content) -> some View {
         let glass = style == .glass
-        let palette = glass ? DotPalette.glassPalette(scheme, clarity: clarity) : DotPalette.of(scheme)
+        let palette = glass ? DotPalette.glassPalette(scheme, clarity: frosted ? 1 : 0) : DotPalette.of(scheme)
         content
             .environment(\.dot, palette)
             .environment(\.glassBackdrop, glass ? backdrop : nil)
