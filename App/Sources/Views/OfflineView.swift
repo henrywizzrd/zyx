@@ -65,10 +65,15 @@ struct OfflineSection: View {
             }
             .onAppear { store.share(with: library) }
             .sheet(isPresented: $adding, onDismiss: afterAddSheet) { addSheet }
-            .fileImporter(isPresented: $importing, allowedContentTypes: [.audio], allowsMultipleSelection: true) { result in
-                switch result {
-                case .success(let urls): runImport(urls)
-                case .failure(let error): report = error.localizedDescription
+            // The Files picker is a UIKit picker in its own sheet, on a view of its own. Build 119: SwiftUI's
+            // fileImporter, on the same view as the Add music sheet, let you pick but Open did nothing (17/12).
+            .background {
+                Color.clear.sheet(isPresented: $importing) {
+                    AudioFilePicker { urls in
+                        importing = false
+                        if let urls { runImport(urls) } else { Log.add(.ui, "offline: file picker cancelled") }
+                    }
+                    .ignoresSafeArea()
                 }
             }
             .alert("Name the playlist", isPresented: Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })) {
@@ -360,6 +365,7 @@ struct OfflineSection: View {
     }
 
     private func runImport(_ urls: [URL]) {
+        Log.add(.ui, "offline: file picker gave \(urls.count) files")
         guard !urls.isEmpty else { return }
         withAnimation { importNote = urls.count == 1 ? "Adding 1 song…" : "Adding \(urls.count) songs…" }
         Task {
@@ -532,5 +538,30 @@ struct OfflineListView: View {
                 Label("Delete from this iPhone", systemImage: "trash")
             }
         }
+    }
+}
+
+/// The Files app's picker for audio, several at a time. Each picked file comes back as a copy the app may read
+/// (asCopy), so no access has to be asked for; nil when cancelled.
+struct AudioFilePicker: UIViewControllerRepresentable {
+    let done: ([URL]?) -> Void
+
+    func makeUIViewController(context: Context) -> UIDocumentPickerViewController {
+        let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.audio], asCopy: true)
+        picker.allowsMultipleSelection = true
+        picker.delegate = context.coordinator
+        return picker
+    }
+
+    func updateUIViewController(_ controller: UIDocumentPickerViewController, context: Context) {}
+
+    func makeCoordinator() -> Coordinator { Coordinator(done: done) }
+
+    final class Coordinator: NSObject, UIDocumentPickerDelegate {
+        let done: ([URL]?) -> Void
+        init(done: @escaping ([URL]?) -> Void) { self.done = done }
+
+        func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) { done(urls) }
+        func documentPickerWasCancelled(_ controller: UIDocumentPickerViewController) { done(nil) }
     }
 }
