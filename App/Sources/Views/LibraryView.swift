@@ -35,7 +35,6 @@ struct LibraryView: View {
     @State private var profileTab = 0
     @State private var query = ""
     @AppStorage("library.layout") private var layoutRaw = Layout.covers2.rawValue   // lab default: big covers
-    @AppStorage("library.onlyDownloaded") private var onlyDownloaded = false
     @AppStorage("library.az") private var alphabetical = false
     @State private var dragging: UUID?
     /// The raised knob of the Profile / Playlists switch and of the profile's three tabs: one shape each, which
@@ -201,7 +200,8 @@ struct LibraryView: View {
     }
 
     /// The search row, then the playlists in the chosen layout (lab: list, columns, big covers, small covers).
-    /// Buttons as on lab: Downloaded only (pressed in while on), the view (your own order / A–Z), the layout.
+    /// Buttons: Offline music (music imported from Files; 17/12, it took the place of Downloaded only), the view
+    /// (your own order / A–Z), the layout.
     @ViewBuilder private var playlistsPage: some View {
         let layout = Layout(rawValue: layoutRaw) ?? .covers2
         HStack(spacing: 8) {
@@ -212,15 +212,14 @@ struct LibraryView: View {
             .padding(.horizontal, 14)
             .frame(height: 46)
             .background(DotRecessed(radius: 23))
-            Button { withAnimation(.easeOut(duration: 0.18)) { onlyDownloaded.toggle() } } label: {
-                Image(systemName: onlyDownloaded ? "arrow.down.circle.fill" : "arrow.down.circle")
-                    .font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
+            NavigationLink(value: OfflineRoute.home) {
+                Image(systemName: "folder.fill")
+                    .font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.bg)
                     .frame(width: 46, height: 46)
-                    .background { if onlyDownloaded { DotRecessed(radius: 23) } else { DotRaised(radius: 23) } }
+                    .background(Circle().fill(dot.text))
             }
             .buttonStyle(DotPressStyle())
-            .accessibilityLabel("Downloaded only")
-            .accessibilityAddTraits(onlyDownloaded ? .isSelected : [])
+            .accessibilityLabel("Offline music")
             Button { withAnimation(.easeOut(duration: 0.2)) { alphabetical.toggle() } } label: {
                 Group {
                     if alphabetical {
@@ -249,7 +248,7 @@ struct LibraryView: View {
         let entries = libraryEntries()
         // A new layout, order or filter builds the list again, and its first rows come in one after another
         // (14/12, Tyson: the change used to just snap).
-        let stamp = "\(layout.rawValue)|\(alphabetical)|\(onlyDownloaded)"
+        let stamp = "\(layout.rawValue)|\(alphabetical)"
         switch layout {
         case .list:
             LazyVStack(spacing: 8) {
@@ -283,24 +282,22 @@ struct LibraryView: View {
         }
     }
 
-    /// "liked", each playlist's UUID, then "new" (left out while searching or showing downloaded songs only, as on lab).
+    /// "liked", each playlist's UUID, then "new" (left out while searching, as on lab).
     private func libraryEntries() -> [String] {
         let lib = store.library
-        let downloaded: (String) -> Bool = { lib.song($0).isDownloaded }
         var lists = lib.playlists.filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) }
-        if onlyDownloaded { lists = lists.filter { $0.songIDs.contains(where: downloaded) } }
         if alphabetical { lists.sort { $0.name.localizedStandardCompare($1.name) == .orderedAscending } }
         var keys: [String] = []
         let likedMatches = query.isEmpty || "Liked Songs".localizedCaseInsensitiveContains(query)
-        if likedMatches, !onlyDownloaded || store.liked.contains(where: { $0.isDownloaded }) { keys.append("liked") }
+        if likedMatches { keys.append("liked") }
         keys += lists.map(\.id.uuidString)
-        if query.isEmpty, !onlyDownloaded { keys.append("new") }
+        if query.isEmpty { keys.append("new") }
         return keys
     }
 
     /// Long press lifts a playlist to drag it to another place, as on lab: only in your own order, not while searching
     /// or filtering (rename and delete are in the playlist page's ••• menu).
-    private var reorderable: Bool { !alphabetical && query.isEmpty && !onlyDownloaded }
+    private var reorderable: Bool { !alphabetical && query.isEmpty }
 
     @ViewBuilder private func cell(_ key: String, layout: Layout, width: CGFloat) -> some View {
         if key == "liked" {
@@ -353,52 +350,10 @@ struct LibraryView: View {
 
     private func songs(_ n: Int) -> String { n == 1 ? "1 song" : "\(n) songs" }
 
-    /// One playlist in a layout, pressed into the page in every layout (14/12, Tyson: all four like Columns).
-    /// Covers: a big cover, name and count under it. Columns: a small cover and the name. List: cover, name and
-    /// count in a row.
-    @ViewBuilder private func tile<Art: View>(layout: Layout, width: CGFloat, title: String, sub: String,
-                                              @ViewBuilder art: () -> Art) -> some View {
-        switch layout {
-        case .covers2, .covers3:
-            let big = layout == .covers2
-            let pad: CGFloat = big ? 8 : 6
-            VStack(alignment: .leading, spacing: 2) {
-                Color.clear
-                    .aspectRatio(1, contentMode: .fit)
-                    .overlay { art() }
-                    .clipShape(RoundedRectangle(cornerRadius: big ? 14 : 11, style: .continuous))
-                Text(title).font(.dot(big ? 19 : 15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                    .padding(.top, big ? 8 : 6).padding(.horizontal, 4)
-                Text(sub).font(.dot(big ? 15 : 13)).foregroundStyle(dot.text2).lineLimit(1).padding(.horizontal, 4)
-            }
-            .padding(pad)
-            .padding(.bottom, 4)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .background(DotRecessed(radius: big ? 20 : 16))
-            .contentShape(Rectangle())
-        case .columns:
-            HStack(spacing: 10) {
-                art().frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
-                Text(title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(2).multilineTextAlignment(.leading)
-                Spacer(minLength: 0)
-            }
-            .padding(.leading, 6)
-            .frame(height: 60)
-            .background(DotRecessed(radius: 14))
-            .contentShape(Rectangle())
-        case .list:
-            HStack(spacing: 12) {
-                art().frame(width: 56, height: 56).clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                    Text(sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
-                }
-                Spacer(minLength: 0)
-            }
-            .padding(6)
-            .background(DotRecessed(radius: 16))
-            .contentShape(Rectangle())
-        }
+    /// One playlist in a layout (the look is shared with Offline music, see LibraryTile).
+    private func tile<Art: View>(layout: Layout, width: CGFloat, title: String, sub: String,
+                                 @ViewBuilder art: () -> Art) -> some View {
+        LibraryTile(layout: layout, title: title, sub: sub, art: art())
     }
 
     // MARK: Profile
@@ -673,5 +628,60 @@ private struct PlaylistDrop: DropDelegate {
     func performDrop(info: DropInfo) -> Bool {
         dragging = nil
         return true
+    }
+}
+
+/// One item in a Library layout, pressed into the page in every layout (14/12, Tyson: all four like Columns).
+/// Covers: a big cover, name and line under it. Columns: a small cover and the name. List: cover, name and line in
+/// a row. Used by Library's playlists and by Offline music.
+struct LibraryTile<Art: View>: View {
+    let layout: LibraryView.Layout
+    let title: String
+    let sub: String
+    let art: Art
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        switch layout {
+        case .covers2, .covers3:
+            let big = layout == .covers2
+            let pad: CGFloat = big ? 8 : 6
+            VStack(alignment: .leading, spacing: 2) {
+                Color.clear
+                    .aspectRatio(1, contentMode: .fit)
+                    .overlay { art }
+                    .clipShape(RoundedRectangle(cornerRadius: big ? 14 : 11, style: .continuous))
+                Text(title).font(.dot(big ? 19 : 15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    .padding(.top, big ? 8 : 6).padding(.horizontal, 4)
+                Text(sub).font(.dot(big ? 15 : 13)).foregroundStyle(dot.text2).lineLimit(1).padding(.horizontal, 4)
+            }
+            .padding(pad)
+            .padding(.bottom, 4)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(DotRecessed(radius: big ? 20 : 16))
+            .contentShape(Rectangle())
+        case .columns:
+            HStack(spacing: 10) {
+                art.frame(width: 48, height: 48).clipShape(RoundedRectangle(cornerRadius: 9, style: .continuous))
+                Text(title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(2).multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+            }
+            .padding(.leading, 6)
+            .frame(height: 60)
+            .background(DotRecessed(radius: 14))
+            .contentShape(Rectangle())
+        case .list:
+            HStack(spacing: 12) {
+                art.frame(width: 56, height: 56).clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    Text(sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(6)
+            .background(DotRecessed(radius: 16))
+            .contentShape(Rectangle())
+        }
     }
 }

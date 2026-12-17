@@ -196,15 +196,17 @@ enum LyricsService {
     /// lyrics timed by the community for this video, LRCLIB by name and real length, then plain text.
     static func find(id: String, title: String?, artist: String?, duration: Double) async -> Lyrics? {
         var plain: Lyrics?
-        if let timed = await MusicAPI.timedLyrics(videoID: id) {
+        // a song imported from Files has no YouTube video: only LRCLIB, by its name, can know its lyrics
+        let local = OfflineStore.isLocal(id)
+        if !local, let timed = await MusicAPI.timedLyrics(videoID: id) {
             if timed.isSynced { return timed }
             plain = timed
         }
-        if let simp = await simpMusic(id: id) {
+        if !local, let simp = await simpMusic(id: id) {
             if simp.isSynced { return simp }
             if plain == nil { plain = simp }
         }
-        if plain == nil, let yt = try? await MusicAPI.lyrics(videoID: id) {
+        if !local, plain == nil, let yt = try? await MusicAPI.lyrics(videoID: id) {
             plain = .plain(yt.text, source: yt.source?.replacingOccurrences(of: "Source: ", with: "") ?? "YouTube Music")
         }
         if let title {

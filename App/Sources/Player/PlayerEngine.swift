@@ -478,7 +478,7 @@ final class PlayerEngine {
 
     private var extending = false
     private func extendWithRadio() async {
-        guard !extending, let seed = queue.current else { return }
+        guard !extending, let seed = queue.current, !OfflineStore.isLocal(seed) else { return }
         extending = true
         defer { extending = false }
         guard let items = try? await MusicAPI.radio(videoID: seed) else { return }
@@ -508,7 +508,8 @@ final class PlayerEngine {
 
     /// Fetches titles we don't have yet, one at a time, and keeps them in the Library.
     func ensureTitles(_ ids: [String]) {
-        let missing = ids.filter { library.song($0).title == nil && !titlesLoading.contains($0) }
+        // songs imported from Files have their names from the file; YouTube is never asked for them
+        let missing = ids.filter { !OfflineStore.isLocal($0) && library.song($0).title == nil && !titlesLoading.contains($0) }
         guard !missing.isEmpty else { return }
         titlesLoading.formUnion(missing)
         Task { [weak self] in
@@ -916,7 +917,9 @@ final class PlayerEngine {
             }
             if !countedPlay, let id = queue.current {
                 countedPlay = true
-                library.update { $0.notePlayed(id) }
+                // songs imported from Files are not kept in the history for now (17/12, Tyson): Home uses the
+                // history to ask YouTube for more music, and YouTube knows nothing of them
+                if !OfflineStore.isLocal(id) { library.update { $0.notePlayed(id) } }
             }
         }
         let playing = status != .paused

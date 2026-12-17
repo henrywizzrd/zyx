@@ -93,7 +93,7 @@ struct HomeView: View {
                 Spacer()
                 AvatarButton()
             }
-            HomeSwitch(feed: $showFeed, small: small) { withAnimation(.spring(duration: 0.3, bounce: 0.1)) { small = false } }
+            HomeSwitch(feed: $showFeed, small: small) { withAnimation(HomeSwitch.motion) { small = false } }
         }
         .tabHeaderRow()
         .padding(.horizontal, 18)
@@ -126,7 +126,7 @@ struct HomeView: View {
             shrink = false
         }
         if shrink != small {
-            withAnimation(.spring(duration: 0.3, bounce: 0.1)) { small = shrink }
+            withAnimation(HomeSwitch.motion) { small = shrink }
         }
         if dockStyle == "apple" {
             let collapse = y >= 30 && shrink
@@ -512,91 +512,64 @@ struct HomeSwitch: View {
     @Binding var feed: Bool
     let small: Bool
     let onOpen: () -> Void
-    /// The raised knob's place, stepped on the app's own 120 Hz steps (SwiftUI's own clock moved it at half the
-    /// screen's speed). It goes to wherever the open side has been laid out.
-    @State private var knobX = StepSpring()
-    @State private var knobW = StepSpring()
-    @State private var placed = false
-    @State private var frames: [Bool: CGRect] = [:]
+    @Namespace private var knob
     @Environment(\.dot) private var dot
-    /// A closed side's width and the gap between the sides; the knob's place is worked out from them.
-    private static let closedWidth: CGFloat = 52
-    private static let gap: CGFloat = 2
+    /// One motion for the knob, the sides and the track together, as Lab's switch (240 ms, strong ease-out). The
+    /// knob used to run on its own spring beside SwiftUI's, so the two drifted apart: it stretched over Song,
+    /// left a second outline and stuttered (17/12).
+    static let motion = Animation.timingCurve(0.23, 1, 0.32, 1, duration: 0.24)
 
     var body: some View {
-        HStack(spacing: Self.gap) {
-            if !small || !feed { side(isFeed: false) }
-            if !small || feed { side(isFeed: true) }
+        HStack(spacing: small ? 0 : 2) {
+            side(isFeed: false)
+            side(isFeed: true)
         }
-        .background(alignment: .topLeading) { HomeKnob(x: knobX, w: knobW, shown: placed) }
-        .coordinateSpace(name: "homeSwitch")
         .padding(5)
         .background(DotRecessed(radius: 26))
-        .onChange(of: frames[feed]) { _, _ in moveKnob() }
-        .onChange(of: feed) { _, _ in moveKnob() }
-        .onChange(of: small) { _, _ in moveKnob() }
-    }
-
-    /// The knob goes under the open side. Shrunk to one side, it is that whole row. No bounce: it used to swing
-    /// out past the well's edge.
-    private func moveKnob() {
-        // The open side is as wide shrunk as it is full; only its place changes, and that place is known: Song
-        // comes first, Feed after Song's button and the gap. The measured places and the row's width arrive one
-        // layout late, so scrolling back up sent the knob over Song before it slid back to Feed (17/12).
-        guard let rect = frames[feed], rect.width > 1 else { return }
-        let w = rect.width
-        let x: CGFloat = (!small && feed) ? Self.closedWidth + Self.gap : 0
-        if placed {
-            knobX.glide(to: x, stiffness: 341, damping: 37)
-            knobW.glide(to: w, stiffness: 341, damping: 37)
-        } else {
-            knobX.jump(to: x)
-            knobW.jump(to: w)
-            placed = true
-        }
+        .animation(Self.motion, value: feed)
+        .animation(Self.motion, value: small)
     }
 
     private func side(isFeed: Bool) -> some View {
         let on = feed == isFeed
+        // shrunk: the closed side folds to nothing inside the track instead of being taken out of it
+        let folded = small && !on
         return Button {
             if small {
                 onOpen()
             } else if !on {
-                withAnimation(.spring(duration: 0.34, bounce: 0.18)) { feed = isFeed }
+                withAnimation(Self.motion) { feed = isFeed }
             }
         } label: {
             HStack(spacing: 7) {
                 Image(systemName: isFeed ? "text.bubble.fill" : "music.note").font(.system(size: 17, weight: .semibold))
                 if on {
                     Text(isFeed ? "Feed" : "Song").font(.dot(19, bold: true)).fixedSize()
-                        .transition(.opacity.combined(with: .scale(scale: 0.9, anchor: .leading)))
+                        .transition(.opacity)
                 }
             }
             .foregroundStyle(on ? dot.text : dot.text2)
             .padding(.horizontal, on ? 16 : 0)
-            .frame(width: on ? nil : Self.closedWidth, height: 42)
+            .frame(width: on ? nil : 52, height: 42)
+            .background {
+                if on {
+                    // the knob: one shape that moves to whichever side is open. In Glass it is a tint on the
+                    // track's glass, not a second glass (that drew a ring inside a ring).
+                    DotRaised(radius: 21)
+                        .environment(\.insideFloatingGlass, true)
+                        .matchedGeometryEffect(id: "knob", in: knob)
+                }
+            }
             .contentShape(Capsule())
-            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("homeSwitch")) } action: { frames[isFeed] = $0 }
         }
         .buttonStyle(DotPressStyle())
+        .frame(width: folded ? 0 : nil)
+        .opacity(folded ? 0 : 1)
+        .clipped()
+        .allowsHitTesting(!folded)
+        .accessibilityHidden(folded)
         .accessibilityLabel(isFeed ? "Feed" : "Song")
         .accessibilityAddTraits(on ? .isSelected : [])
-    }
-}
-
-/// The Song / Feed switch's raised knob. Only this view is worked out again while it glides.
-private struct HomeKnob: View {
-    let x: StepSpring
-    let w: StepSpring
-    let shown: Bool
-
-    var body: some View {
-        // The springs are critically damped, so the knob never swings past its place. It is not held inside the
-        // measured row any more: that width lags one layout behind and pinned the knob to Song (17/12).
-        DotRaised(radius: 21)
-            .frame(width: max(0, w.value), height: 42)
-            .offset(x: max(0, x.value))
-            .opacity(shown ? 1 : 0)
     }
 }
 

@@ -23,9 +23,15 @@ final class DownloadManager {
 
     nonisolated static var folder: URL { LibraryStore.folder.appendingPathComponent("Downloads", isDirectory: true) }
     nonisolated static func audioURL(_ id: String) -> URL { folder.appendingPathComponent("\(id).m4a") }
-    nonisolated static func coverURL(_ id: String) -> URL { folder.appendingPathComponent("\(id).jpg") }
+    /// Songs imported from Files (Offline music) keep their cover in the Offline folder.
+    nonisolated static func coverURL(_ id: String) -> URL {
+        OfflineStore.isLocal(id) ? OfflineStore.coverURL(id) : folder.appendingPathComponent("\(id).jpg")
+    }
 
+    /// The song's file on the phone: a download, or a song imported from Files (Offline music), which the player
+    /// then plays as it plays a download.
     func localAudio(_ id: String) -> URL? {
+        if OfflineStore.isLocal(id) { return OfflineStore.audioURL(id) }
         let url = Self.audioURL(id)
         return FileManager.default.fileExists(atPath: url.path) ? url : nil
     }

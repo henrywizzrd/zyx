@@ -33,8 +33,11 @@ actor ImageCache {
     /// Cover for a song by video ID. `art` is its YouTube Music picture when known.
     func image(for id: String, art: URL?) async -> UIImage? {
         var candidates: [URL] = [DownloadManager.coverURL(id)]
-        if let art { candidates.append(ThumbURL.sized(art)) }
-        candidates += StreamResolver.artworkCandidates(id: id)
+        // a song imported from Files has only its own cover: YouTube knows nothing of it
+        if !OfflineStore.isLocal(id) {
+            if let art { candidates.append(ThumbURL.sized(art)) }
+            candidates += StreamResolver.artworkCandidates(id: id)
+        }
         return await load(key: "song:" + id, candidates: candidates)
     }
 
@@ -47,8 +50,12 @@ actor ImageCache {
     /// one-hand player's cover is about 1040 × 1270 px on screen, so the list picture looked blocky there.
     func largeImage(for id: String, art: URL?) async -> UIImage? {
         var candidates: [URL] = []
-        if let art { candidates.append(ThumbURL.sized(art, 1200)) }
-        candidates += ["maxresdefault", "sddefault"].compactMap { URL(string: "https://i.ytimg.com/vi/\(id)/\($0).jpg") }
+        if OfflineStore.isLocal(id) {
+            candidates.append(DownloadManager.coverURL(id))
+        } else {
+            if let art { candidates.append(ThumbURL.sized(art, 1200)) }
+            candidates += ["maxresdefault", "sddefault"].compactMap { URL(string: "https://i.ytimg.com/vi/\(id)/\($0).jpg") }
+        }
         return await load(key: "large:" + id, candidates: candidates, longest: 1400)
     }
 
