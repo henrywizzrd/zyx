@@ -48,53 +48,99 @@ struct OfflineSection: View {
 
     private var store: OfflineStore { OfflineStore.shared }
 
+    // The body is split in small pieces: one long chain of modifiers with closures in it kept the compiler
+    // working for over 45 minutes on the build machine (17/12).
     var body: some View {
-        grid
-            .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { frames.origin = $0 }
-            .overlay(alignment: .topLeading) {
-                ZStack(alignment: .topLeading) {
-                    floatingCard
-                    dropHint
-                    if let importNote { note(importNote) }
-                }
-                .allowsHitTesting(false)
-            }
-            .onChange(of: live != nil) { _, on in
-                dragging = on
-                if !on { lifted = nil; hover = nil }
-            }
-            .onAppear { store.share(with: library) }
+        withPrompts
             .sheet(isPresented: $adding, onDismiss: afterAddSheet) { addSheet }
             // The Files picker is a UIKit picker in its own sheet, on a view of its own. Build 119: SwiftUI's
             // fileImporter, on the same view as the Add music sheet, let you pick but Open did nothing (17/12).
-            .background {
-                Color.clear.sheet(isPresented: $importing) {
-                    AudioFilePicker { urls in
-                        importing = false
-                        if let urls { runImport(urls) } else { Log.add(.ui, "offline: file picker cancelled") }
-                    }
-                    .ignoresSafeArea()
-                }
-            }
-            .alert("Name the playlist", isPresented: Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })) {
+            .background { pickerHost }
+    }
+
+    private var withOverlay: some View {
+        grid
+            .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { frames.origin = $0 }
+            .overlay(alignment: .topLeading) { overlays }
+            .onChange(of: live != nil) { _, on in liveChanged(on) }
+            .onAppear { store.share(with: library) }
+    }
+
+    private var overlays: some View {
+        ZStack(alignment: .topLeading) {
+            floatingCard
+            dropHint
+            if let importNote { note(importNote) }
+        }
+        .allowsHitTesting(false)
+    }
+
+    private var withPrompts: some View {
+        withOverlay
+            .alert("Name the playlist", isPresented: namingShown) {
                 TextField("Name", text: $nameText)
                 Button("Cancel", role: .cancel) {}
-                Button("Save") { if let naming { store.rename(naming, to: nameText) } }
+                Button("Save", action: saveName)
             }
-            .alert("Some files were not added", isPresented: Binding(get: { report != nil }, set: { if !$0 { report = nil } })) {
+            .alert("Some files were not added", isPresented: reportShown) {
                 Button("OK", role: .cancel) {}
             } message: {
                 Text(report ?? "")
             }
-            .confirmationDialog(store.song(songActions ?? "")?.title ?? "Song",
-                                isPresented: Binding(get: { songActions != nil }, set: { if !$0 { songActions = nil } }),
-                                titleVisibility: .visible) {
-                Button("Delete from this iPhone", role: .destructive) {
-                    if let id = songActions { withAnimation(.easeOut(duration: 0.2)) { store.delete(id) } }
-                }
+            .confirmationDialog(songActionsTitle, isPresented: songActionsShown, titleVisibility: .visible) {
+                Button("Delete from this iPhone", role: .destructive, action: deleteChosenSong)
             } message: {
                 Text("Drag the song onto another song or a playlist to group them.")
             }
+    }
+
+    private var pickerHost: some View {
+        Color.clear.sheet(isPresented: $importing) {
+            AudioFilePicker(done: pickerDone).ignoresSafeArea()
+        }
+    }
+
+    private var namingShown: Binding<Bool> {
+        Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })
+    }
+
+    private var reportShown: Binding<Bool> {
+        Binding(get: { report != nil }, set: { if !$0 { report = nil } })
+    }
+
+    private var songActionsShown: Binding<Bool> {
+        Binding(get: { songActions != nil }, set: { if !$0 { songActions = nil } })
+    }
+
+    private var songActionsTitle: String {
+        guard let id = songActions, let song = store.song(id) else { return "Song" }
+        return song.title
+    }
+
+    private func liveChanged(_ on: Bool) {
+        dragging = on
+        if !on {
+            lifted = nil
+            hover = nil
+        }
+    }
+
+    private func saveName() {
+        if let naming { store.rename(naming, to: nameText) }
+    }
+
+    private func deleteChosenSong() {
+        guard let id = songActions else { return }
+        withAnimation(.easeOut(duration: 0.2)) { store.delete(id) }
+    }
+
+    private func pickerDone(_ urls: [URL]?) {
+        importing = false
+        if let urls {
+            runImport(urls)
+        } else {
+            Log.add(.ui, "offline: file picker cancelled")
+        }
     }
 
     // MARK: Cards
