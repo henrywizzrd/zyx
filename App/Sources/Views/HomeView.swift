@@ -512,7 +512,9 @@ struct HomeSwitch: View {
     @Binding var feed: Bool
     let small: Bool
     let onOpen: () -> Void
-    @Namespace private var knob
+    @State private var frames = Frames()
+    private static let space = "homeSwitch"
+    private struct Frames: Equatable { var song = CGRect.zero; var feed = CGRect.zero }
     @Environment(\.dot) private var dot
     /// One motion for the knob, the sides and the track together, as Lab's switch (240 ms, strong ease-out). The
     /// knob used to run on its own spring beside SwiftUI's, so the two drifted apart: it stretched over Song,
@@ -527,10 +529,18 @@ struct HomeSwitch: View {
         // One knob for the whole switch, outside the sides: it takes the open side's place and size. It used to
         // be drawn inside each side, so the side's edge cut through it while it slid (17/12). Pressed in like the
         // dock's open tab, on a raised track, so it shows in light mode too.
-        .background {
-            DotRecessed(radius: 21)
-                .environment(\.insideFloatingGlass, true)
-                .matchedGeometryEffect(id: feed, in: knob, isSource: false)
+        .coordinateSpace(.named(Self.space))
+        .background(alignment: .topLeading) {
+            // The knob is placed from the open side's measured frame and moves with the same motion as the track,
+            // so it always ends exactly on the side and never runs past the track's edge. It used to follow a
+            // matchedGeometryEffect, which slid past Feed's edge before settling (18/12).
+            let r = feed ? frames.feed : frames.song
+            if r != .zero {
+                DotRecessed(radius: 21)
+                    .environment(\.insideFloatingGlass, true)
+                    .frame(width: r.width, height: r.height)
+                    .offset(x: r.minX, y: r.minY)
+            }
         }
         .padding(5)
         .background(DotRaised(radius: 26))
@@ -560,7 +570,7 @@ struct HomeSwitch: View {
             .padding(.horizontal, on ? 16 : 0)
             .frame(width: on ? nil : 52, height: 42)
             // where the knob goes when this side is open
-            .background { Color.clear.matchedGeometryEffect(id: isFeed, in: knob) }
+            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(Self.space)) } action: { r in place(r, isFeed: isFeed) }
             .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())
@@ -571,6 +581,15 @@ struct HomeSwitch: View {
         .accessibilityHidden(folded)
         .accessibilityLabel(isFeed ? "Feed" : "Song")
         .accessibilityAddTraits(on ? .isSelected : [])
+    }
+
+    /// The first measure places the knob without motion; later ones move it with the switch's motion.
+    private func place(_ r: CGRect, isFeed: Bool) {
+        var next = frames
+        if isFeed { next.feed = r } else { next.song = r }
+        guard next != frames else { return }
+        let first = (isFeed ? frames.feed : frames.song) == .zero
+        if first { frames = next } else { withAnimation(Self.motion) { frames = next } }
     }
 }
 
