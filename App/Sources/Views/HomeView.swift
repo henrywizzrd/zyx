@@ -1,3 +1,4 @@
+import QuartzCore
 import SwiftUI
 import ZYXCore
 
@@ -42,11 +43,17 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 26) {
                     Color.clear.frame(height: 58).id("home.top")
                     UpdateBanner()
-                    if showFeed {
-                        FeedView()
-                    } else {
-                        songSections
+                    // Song and Feed swap at once: only the switch animates. The swap used to ride the switch's spring,
+                    // so both pages faded across each other and the tap felt late (17/12).
+                    Group {
+                        if showFeed {
+                            FeedView()
+                        } else {
+                            songSections
+                        }
                     }
+                    .transaction { $0.animation = nil }
+                    .onChange(of: showFeed) { _, feed in logSwitch(to: feed) }
                 }
                 .padding(.horizontal, 18)
                 .padding(.bottom, dockClearance)
@@ -125,6 +132,15 @@ struct HomeView: View {
             let collapse = y >= 30 && shrink
             if collapse != ui.dockCollapsed { ui.dockCollapsed = collapse }
         }
+    }
+
+    /// Logs the switch between Song and Feed, how long after the tap, and how smoothly the next frames came
+    /// (17/12: the switch felt late).
+    private func logSwitch(to feed: Bool) {
+        let since = CACurrentMediaTime() - PressClock.released
+        let tap = since < 3 ? " · \(Int((since * 1000).rounded())) ms after the tap" : ""
+        Log.add(.ui, "home: \(feed ? "Song → Feed" : "Feed → Song")\(tap)")
+        HitchWatch.shared.measure("home switch", for: 0.4)
     }
 
     private func shows(_ key: String) -> Bool { !hidden.split(separator: ",").contains(Substring(key)) }
@@ -379,10 +395,20 @@ struct HomeView: View {
 
     private func reload(force: Bool) async {
         async let t = HomeData.trending(country: country, account: account)
-        async let m = HomeData.moments(Moments.now(job: job))
         async let p = HomeData.picks()
+        // Home comes back on screen after every pushed page and this runs again. It used to put back the first
+        // few For right now cards, dropping the ones fetched since, so See all vanished (17/12). Now the cards
+        // are kept once found (an empty answer is tried again); pull to refresh starts them over.
+        let slot = Moments.now(job: job)
+        if force || (moments ?? []).isEmpty {
+            let fresh = await HomeData.moments(slot)
+            moments = fresh
+            if force {
+                momentQuery = 0
+                if !fresh.isEmpty { moreMoments(slot) }
+            }
+        }
         if let fresh = await t { trending = fresh }
-        moments = await m
         let freshPicks = await p
         if !freshPicks.isEmpty, picks.count <= freshPicks.count { picks = freshPicks }
         if store.topArtists().isEmpty, homeSongs.isEmpty || force {
@@ -492,36 +518,34 @@ struct HomeSwitch: View {
     @State private var knobW = StepSpring()
     @State private var placed = false
     @State private var frames: [Bool: CGRect] = [:]
-    /// The row of sides the knob lives in.
-    @State private var row: CGSize = .zero
     @Environment(\.dot) private var dot
+    /// A closed side's width and the gap between the sides; the knob's place is worked out from them.
+    private static let closedWidth: CGFloat = 52
+    private static let gap: CGFloat = 2
 
     var body: some View {
-        HStack(spacing: 2) {
+        HStack(spacing: Self.gap) {
             if !small || !feed { side(isFeed: false) }
             if !small || feed { side(isFeed: true) }
         }
-        .background(alignment: .topLeading) { HomeKnob(x: knobX, w: knobW, limit: row.width, shown: placed) }
+        .background(alignment: .topLeading) { HomeKnob(x: knobX, w: knobW, shown: placed) }
         .coordinateSpace(name: "homeSwitch")
-        .onGeometryChange(for: CGSize.self) { $0.size } action: { row = $0 }
         .padding(5)
         .background(DotRecessed(radius: 26))
         .onChange(of: frames[feed]) { _, _ in moveKnob() }
         .onChange(of: feed) { _, _ in moveKnob() }
         .onChange(of: small) { _, _ in moveKnob() }
-        .onChange(of: row) { _, _ in moveKnob() }
     }
 
-    /// The knob goes under the open side. Shrunk to one side, it is that whole row. It never leaves the row: no
-    /// bounce (it used to swing out past the well's edge), and its place is held inside the row's width.
+    /// The knob goes under the open side. Shrunk to one side, it is that whole row. No bounce: it used to swing
+    /// out past the well's edge.
     private func moveKnob() {
-        var x: CGFloat = 0, w = row.width
-        if !small, let rect = frames[feed], rect.width > 1 {
-            x = rect.minX
-            w = rect.width
-        }
-        guard w > 1 else { return }
-        x = min(max(0, x), max(0, row.width - w))
+        // The open side is as wide shrunk as it is full; only its place changes, and that place is known: Song
+        // comes first, Feed after Song's button and the gap. The measured places and the row's width arrive one
+        // layout late, so scrolling back up sent the knob over Song before it slid back to Feed (17/12).
+        guard let rect = frames[feed], rect.width > 1 else { return }
+        let w = rect.width
+        let x: CGFloat = (!small && feed) ? Self.closedWidth + Self.gap : 0
         if placed {
             knobX.glide(to: x, stiffness: 341, damping: 37)
             knobW.glide(to: w, stiffness: 341, damping: 37)
@@ -550,7 +574,7 @@ struct HomeSwitch: View {
             }
             .foregroundStyle(on ? dot.text : dot.text2)
             .padding(.horizontal, on ? 16 : 0)
-            .frame(width: on ? nil : 52, height: 42)
+            .frame(width: on ? nil : Self.closedWidth, height: 42)
             .contentShape(Capsule())
             .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("homeSwitch")) } action: { frames[isFeed] = $0 }
         }
@@ -564,15 +588,14 @@ struct HomeSwitch: View {
 private struct HomeKnob: View {
     let x: StepSpring
     let w: StepSpring
-    /// The row's width: the knob is held inside it at every step.
-    let limit: CGFloat
     let shown: Bool
 
     var body: some View {
-        let width = min(max(0, w.value), max(0, limit))
+        // The springs are critically damped, so the knob never swings past its place. It is not held inside the
+        // measured row any more: that width lags one layout behind and pinned the knob to Song (17/12).
         DotRaised(radius: 21)
-            .frame(width: width, height: 42)
-            .offset(x: min(max(0, x.value), max(0, limit - width)))
+            .frame(width: max(0, w.value), height: 42)
+            .offset(x: max(0, x.value))
             .opacity(shown ? 1 : 0)
     }
 }
