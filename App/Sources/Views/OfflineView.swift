@@ -3,22 +3,25 @@ import UniformTypeIdentifiers
 
 /// Offline music's pages.
 enum OfflineRoute: Hashable {
-    case home
     case list(UUID)
 }
 
-/// Offline music (17/12, Tyson): music imported from the Files app, opened from the folder button in Library.
-/// Laid out as Library's playlists (the same four layouts and A–Z), playlists first, then loose songs with their
-/// artist under the name, then the + card. + opens the Add music popup: Import music from Files or Create playlist.
-/// Hold a song and drag it: onto another song, the two become a new playlist; onto a playlist, it moves in. The
-/// lifted card is held inside the screen, so it can never be dragged out of it.
-struct OfflineView: View {
+/// Offline music (17/12, Tyson): music imported from the Files app. The folder button in Library's search row
+/// turns it on, and Library's playlists give way to it in place: offline playlists first, then loose songs with
+/// their artist under the name, then the + card, in Library's layouts, search and A–Z. + opens the Add music popup:
+/// Import music from Files or Create playlist. Hold a song and drag it: onto another song, the two become a new
+/// playlist; onto a playlist, it moves in. The lifted card is held inside the screen on every side.
+struct OfflineSection: View {
+    let layout: LibraryView.Layout
+    let alphabetical: Bool
+    let query: String
+    /// The part of the screen Library's page takes, in screen points (the dock floats over its bottom).
+    let visible: CGRect
+    /// On while a song is lifted, so Library stops scrolling under the finger.
+    @Binding var dragging: Bool
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var library
     @Environment(\.dot) private var dot
-    @AppStorage("offline.layout") private var layoutRaw = LibraryView.Layout.covers2.rawValue
-    @AppStorage("offline.az") private var alphabetical = false
-    @State private var query = ""
     @State private var adding = false
     /// What to do once the Add music popup has gone (a picker or a prompt can't open while it is leaving).
     @State private var afterSheet: AfterSheet?
@@ -33,11 +36,10 @@ struct OfflineView: View {
     @GestureState private var live: Live?
     @State private var lifted: String?
     @State private var hover: String?
-    @State private var area: CGSize = .zero
 
     private enum AfterSheet { case importFiles, createList }
 
-    /// The song being dragged: where the finger went down and where it is now, in the page's space.
+    /// The song being dragged: where the finger went down and where it is now, in screen points.
     private struct Live: Equatable {
         let key: String
         var start: CGPoint?
@@ -45,102 +47,49 @@ struct OfflineView: View {
     }
 
     private var store: OfflineStore { OfflineStore.shared }
-    private var layout: LibraryView.Layout { LibraryView.Layout(rawValue: layoutRaw) ?? .covers2 }
 
     var body: some View {
-        ZStack(alignment: .topLeading) {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
-                    DotHeader(title: "Offline music", showsBack: true) {
-                        DotRoundButton(symbol: "plus", label: "Add music") { adding = true }
-                    }
-                    Text("Music you add from Files. It stays on this iPhone.")
-                        .font(.dot(16)).foregroundStyle(dot.text2)
-                    controls
-                    grid
+        grid
+            .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { frames.origin = $0 }
+            .overlay(alignment: .topLeading) {
+                ZStack(alignment: .topLeading) {
+                    floatingCard
+                    dropHint
+                    if let importNote { note(importNote) }
                 }
-                .padding(.horizontal, 18)
-                .padding(.bottom, dockClearance)
+                .allowsHitTesting(false)
             }
-            .scrollIndicators(.hidden)
-            .scrollDisabled(live != nil)
-            .dockCollapsesOnScroll()
-
-            floatingCard
-            dropHint
-            if let importNote { note(importNote) }
-        }
-        .coordinateSpace(name: "offline")
-        .onGeometryChange(for: CGSize.self) { $0.size } action: { area = $0 }
-        .onChange(of: live?.key) { _, key in
-            if key == nil { lifted = nil; hover = nil }
-        }
-        .themePage()
-        .toolbar(.hidden, for: .navigationBar)
-        .onAppear { store.share(with: library) }
-        .sheet(isPresented: $adding, onDismiss: afterAddSheet) { addSheet }
-        .fileImporter(isPresented: $importing, allowedContentTypes: [.audio], allowsMultipleSelection: true) { result in
-            switch result {
-            case .success(let urls): runImport(urls)
-            case .failure(let error): report = error.localizedDescription
+            .onChange(of: live != nil) { _, on in
+                dragging = on
+                if !on { lifted = nil; hover = nil }
             }
-        }
-        .alert("Name the playlist", isPresented: Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })) {
-            TextField("Name", text: $nameText)
-            Button("Cancel", role: .cancel) {}
-            Button("Save") { if let naming { store.rename(naming, to: nameText) } }
-        }
-        .alert("Some files were not added", isPresented: Binding(get: { report != nil }, set: { if !$0 { report = nil } })) {
-            Button("OK", role: .cancel) {}
-        } message: {
-            Text(report ?? "")
-        }
-        .confirmationDialog(store.song(songActions ?? "")?.title ?? "Song",
-                            isPresented: Binding(get: { songActions != nil }, set: { if !$0 { songActions = nil } }),
-                            titleVisibility: .visible) {
-            Button("Delete from this iPhone", role: .destructive) {
-                if let id = songActions { withAnimation(.easeOut(duration: 0.2)) { store.delete(id) } }
-            }
-        } message: {
-            Text("Drag the song onto another song or a playlist to group them.")
-        }
-    }
-
-    // MARK: Search, order, layout
-
-    private var controls: some View {
-        HStack(spacing: 8) {
-            HStack(spacing: 8) {
-                Image(systemName: "magnifyingglass").foregroundStyle(dot.text2)
-                TextField("Search offline music", text: $query).font(.dot(17)).foregroundStyle(dot.text)
-            }
-            .padding(.horizontal, 14)
-            .frame(height: 46)
-            .background(DotRecessed(radius: 23))
-            Button { withAnimation(.easeOut(duration: 0.2)) { alphabetical.toggle() } } label: {
-                Group {
-                    if alphabetical {
-                        Text("A–Z").font(.system(size: 13, weight: .heavy))
-                    } else {
-                        Image(systemName: "line.3.horizontal").font(.system(size: 19, weight: .semibold))
-                    }
+            .onAppear { store.share(with: library) }
+            .sheet(isPresented: $adding, onDismiss: afterAddSheet) { addSheet }
+            .fileImporter(isPresented: $importing, allowedContentTypes: [.audio], allowsMultipleSelection: true) { result in
+                switch result {
+                case .success(let urls): runImport(urls)
+                case .failure(let error): report = error.localizedDescription
                 }
-                .foregroundStyle(dot.text)
-                .frame(width: 46, height: 46)
-                .background(DotRaised(radius: 23))
             }
-            .buttonStyle(DotPressStyle())
-            .accessibilityLabel(alphabetical ? "Order: A to Z" : "Order: as added")
-            Button {
-                UISelectionFeedbackGenerator().selectionChanged()
-                withAnimation(.easeOut(duration: 0.18)) { layoutRaw = layout.next.rawValue }
-            } label: {
-                Image(systemName: layout.symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
-                    .frame(width: 46, height: 46).background(DotRaised(radius: 23))
+            .alert("Name the playlist", isPresented: Binding(get: { naming != nil }, set: { if !$0 { naming = nil } })) {
+                TextField("Name", text: $nameText)
+                Button("Cancel", role: .cancel) {}
+                Button("Save") { if let naming { store.rename(naming, to: nameText) } }
             }
-            .buttonStyle(DotPressStyle())
-            .accessibilityLabel("Layout: \(layout.label)")
-        }
+            .alert("Some files were not added", isPresented: Binding(get: { report != nil }, set: { if !$0 { report = nil } })) {
+                Button("OK", role: .cancel) {}
+            } message: {
+                Text(report ?? "")
+            }
+            .confirmationDialog(store.song(songActions ?? "")?.title ?? "Song",
+                                isPresented: Binding(get: { songActions != nil }, set: { if !$0 { songActions = nil } }),
+                                titleVisibility: .visible) {
+                Button("Delete from this iPhone", role: .destructive) {
+                    if let id = songActions { withAnimation(.easeOut(duration: 0.2)) { store.delete(id) } }
+                }
+            } message: {
+                Text("Drag the song onto another song or a playlist to group them.")
+            }
     }
 
     // MARK: Cards
@@ -254,7 +203,7 @@ struct OfflineView: View {
 
     private func dragGesture(_ key: String) -> some Gesture {
         LongPressGesture(minimumDuration: 0.35)
-            .sequenced(before: DragGesture(minimumDistance: 0, coordinateSpace: .named("offline")))
+            .sequenced(before: DragGesture(minimumDistance: 0, coordinateSpace: .global))
             .updating($live) { value, state, _ in
                 guard case .second(true, let drag) = value else { return }
                 if state == nil { state = Live(key: key) }
@@ -315,14 +264,16 @@ struct OfflineView: View {
     @ViewBuilder private var floatingCard: some View {
         if let live, moved, let start = live.start, let now = live.location,
            let frame = frames.byKey[live.key], let song = store.song(String(live.key.dropFirst(2))) {
-            let x = min(max(0, frame.minX + now.x - start.x), max(0, area.width - frame.width))
-            let y = min(max(0, frame.minY + now.y - start.y), max(0, area.height - frame.height))
+            // held inside the part of the screen the page shows, then turned into this section's own points
+            let x = min(max(visible.minX, frame.minX + now.x - start.x), max(visible.minX, visible.maxX - frame.width))
+            // the dock and mini player sit over the bottom of the page: the card stays above them
+            let bottom = visible.maxY - (dockClearance - 20)
+            let y = min(max(visible.minY, frame.minY + now.y - start.y), max(visible.minY, bottom - frame.height))
             songTile(song)
                 .frame(width: frame.width, height: frame.height)
                 .scaleEffect(1.05)
                 .shadow(color: .black.opacity(0.25), radius: 20, x: 0, y: 14)
-                .position(x: x + frame.width / 2, y: y + frame.height / 2)
-                .allowsHitTesting(false)
+                .position(x: x - frames.origin.x + frame.width / 2, y: y - frames.origin.y + frame.height / 2)
         }
     }
 
@@ -338,14 +289,14 @@ struct OfflineView: View {
         }
     }
 
+    /// A line in a dark capsule near the bottom of the screen, above the dock.
     private func note(_ text: String) -> some View {
         Text(text)
             .font(.dot(16, bold: true)).foregroundStyle(dot.bg).lineLimit(1)
             .padding(.horizontal, 18).padding(.vertical, 10)
             .background(Capsule().fill(dot.text))
-            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottom)
-            .padding(.bottom, dockClearance - 20)
-            .allowsHitTesting(false)
+            .fixedSize()
+            .position(x: visible.midX - frames.origin.x, y: visible.maxY - dockClearance + 40 - frames.origin.y)
             .transition(.opacity)
     }
 
@@ -425,6 +376,8 @@ struct OfflineView: View {
 /// page on every scroll step.
 final class OfflineFrames {
     var byKey: [String: CGRect] = [:]
+    /// Where the offline section starts on the screen.
+    var origin: CGPoint = .zero
 }
 
 /// Reports a card's place in the page to the drag, without redrawing the page.
@@ -433,7 +386,7 @@ private struct Measured: ViewModifier {
     let frames: OfflineFrames
 
     func body(content: Content) -> some View {
-        content.onGeometryChange(for: CGRect.self) { $0.frame(in: .named("offline")) } action: { rect in
+        content.onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { rect in
             frames.byKey[key] = rect
         }
     }

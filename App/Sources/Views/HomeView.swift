@@ -505,8 +505,8 @@ private struct HomeScrollKey: PreferenceKey {
     static func reduce(value: inout CGFloat, nextValue: () -> CGFloat) { value = nextValue() }
 }
 
-/// Song / Feed (src/components/HomeSwitcher.tsx on lab): a recessed track holding one raised knob. The open side
-/// shows icon + name on the knob, the other only its icon. Picking the other side slides the knob across.
+/// Song / Feed (src/components/HomeSwitcher.tsx on lab): a raised track holding one pressed-in knob, as the dock
+/// marks its open tab. The open side shows icon + name on the knob, the other only its icon. Picking the other side slides the knob across.
 /// `small`: while scrolling down only the open side shows, centred; tap it to open the switch again.
 struct HomeSwitch: View {
     @Binding var feed: Bool
@@ -524,8 +524,16 @@ struct HomeSwitch: View {
             side(isFeed: false)
             side(isFeed: true)
         }
+        // One knob for the whole switch, outside the sides: it takes the open side's place and size. It used to
+        // be drawn inside each side, so the side's edge cut through it while it slid (17/12). Pressed in like the
+        // dock's open tab, on a raised track, so it shows in light mode too.
+        .background {
+            DotRecessed(radius: 21)
+                .environment(\.insideFloatingGlass, true)
+                .matchedGeometryEffect(id: feed, in: knob, isSource: false)
+        }
         .padding(5)
-        .background(DotRecessed(radius: 26))
+        .background(DotRaised(radius: 26))
         .animation(Self.motion, value: feed)
         .animation(Self.motion, value: small)
     }
@@ -551,15 +559,8 @@ struct HomeSwitch: View {
             .foregroundStyle(on ? dot.text : dot.text2)
             .padding(.horizontal, on ? 16 : 0)
             .frame(width: on ? nil : 52, height: 42)
-            .background {
-                if on {
-                    // the knob: one shape that moves to whichever side is open. In Glass it is a tint on the
-                    // track's glass, not a second glass (that drew a ring inside a ring).
-                    DotRaised(radius: 21)
-                        .environment(\.insideFloatingGlass, true)
-                        .matchedGeometryEffect(id: "knob", in: knob)
-                }
-            }
+            // where the knob goes when this side is open
+            .background { Color.clear.matchedGeometryEffect(id: isFeed, in: knob) }
             .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())

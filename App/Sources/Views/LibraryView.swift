@@ -36,6 +36,11 @@ struct LibraryView: View {
     @State private var query = ""
     @AppStorage("library.layout") private var layoutRaw = Layout.covers2.rawValue   // lab default: big covers
     @AppStorage("library.az") private var alphabetical = false
+    /// Offline music on: the playlists give way to music imported from Files (17/12, Tyson), in the same layouts.
+    @AppStorage("library.offline") private var offline = false
+    @State private var offlineDragging = false
+    /// The part of the screen Library's page shows, for the offline cards' drag.
+    @State private var visible: CGRect = .zero
     @State private var dragging: UUID?
     /// The raised knob of the Profile / Playlists switch and of the profile's three tabs: one shape each, which
     /// glides to the side you tap (as the Song / Feed switch on Home does).
@@ -62,6 +67,8 @@ struct LibraryView: View {
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
+        .scrollDisabled(offlineDragging)
+        .onGeometryChange(for: CGRect.self) { $0.frame(in: .global) } action: { visible = $0 }
         .dockCollapsesOnScroll()
         .themePage()
         .toolbar(.hidden, for: .navigationBar)
@@ -200,26 +207,31 @@ struct LibraryView: View {
     }
 
     /// The search row, then the playlists in the chosen layout (lab: list, columns, big covers, small covers).
-    /// Buttons: Offline music (music imported from Files; 17/12, it took the place of Downloaded only), the view
-    /// (your own order / A–Z), the layout.
+    /// Buttons: Offline music (on: the playlists give way to music imported from Files; 17/12, it took the place of
+    /// Downloaded only), the view (your own order / A–Z), the layout.
     @ViewBuilder private var playlistsPage: some View {
         let layout = Layout(rawValue: layoutRaw) ?? .covers2
         HStack(spacing: 8) {
             HStack(spacing: 8) {
                 Image(systemName: "magnifyingglass").foregroundStyle(dot.text2)
-                TextField("Search in Library", text: $query).font(.dot(17)).foregroundStyle(dot.text)
+                TextField(offline ? "Search offline music" : "Search in Library", text: $query).font(.dot(17)).foregroundStyle(dot.text)
             }
             .padding(.horizontal, 14)
             .frame(height: 46)
             .background(DotRecessed(radius: 23))
-            NavigationLink(value: OfflineRoute.home) {
-                Image(systemName: "folder.fill")
-                    .font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.bg)
+            Button {
+                UISelectionFeedbackGenerator().selectionChanged()
+                Log.add(.ui, "library: offline music \(offline ? "off" : "on")")
+                withAnimation(.easeOut(duration: 0.18)) { offline.toggle() }
+            } label: {
+                Image(systemName: offline ? "folder.fill" : "folder")
+                    .font(.system(size: 18, weight: .semibold)).foregroundStyle(offline ? dot.bg : dot.text)
                     .frame(width: 46, height: 46)
-                    .background(Circle().fill(dot.text))
+                    .background { if offline { Circle().fill(dot.text) } else { DotRaised(radius: 23) } }
             }
             .buttonStyle(DotPressStyle())
             .accessibilityLabel("Offline music")
+            .accessibilityAddTraits(offline ? .isSelected : [])
             Button { withAnimation(.easeOut(duration: 0.2)) { alphabetical.toggle() } } label: {
                 Group {
                     if alphabetical {
@@ -245,6 +257,17 @@ struct LibraryView: View {
             .accessibilityLabel("Layout: \(layout.label)")
         }
 
+        if offline {
+            OfflineSection(layout: layout, alphabetical: alphabetical, query: query, visible: visible,
+                           dragging: $offlineDragging)
+                .transition(.opacity)
+        } else {
+            youTubePlaylists(layout)
+        }
+    }
+
+    /// Your playlists (from YouTube Music and your own) in the chosen layout.
+    @ViewBuilder private func youTubePlaylists(_ layout: Layout) -> some View {
         let entries = libraryEntries()
         // A new layout, order or filter builds the list again, and its first rows come in one after another
         // (14/12, Tyson: the change used to just snap).

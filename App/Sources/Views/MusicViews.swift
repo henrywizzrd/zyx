@@ -49,7 +49,6 @@ extension View {
         .navigationDestination(for: LogRoute.self) { _ in LogView() }
         .navigationDestination(for: OfflineRoute.self) { route in
             switch route {
-            case .home: OfflineView().logsShown("offline music")
             case .list(let id): OfflineListView(id: id).logsShown("offline playlist")
             }
         }
