@@ -242,18 +242,29 @@ struct SupportBar: View {
                     GeometryReader { g in
                         let w = g.size.width
                         let drift = CGFloat(t.truncatingRemainder(dividingBy: 7) / 7)
-                        let sheen = CGFloat((t.truncatingRemainder(dividingBy: 3.2)) / 3.2)
+                        // the light: one soft diagonal glint that sweeps across in 1.3 s, then rests 2.7 s. 17/12, Tyson:
+                        // the old one (a narrow strip turned 18°) showed hard straight edges top and bottom. This is a
+                        // gradient over the whole card whose bright middle moves, so it has no edges at all.
+                        let cycle = 4.0, sweep = 1.3
+                        let raw = min(1, t.truncatingRemainder(dividingBy: cycle) / sweep)
+                        let eased = CGFloat(raw * raw * (3 - 2 * raw))
+                        let c = -0.6 + eased * 2.2
                         ZStack(alignment: .leading) {
                             LinearGradient(colors: [Color(hex: 0xE8558F), Color(hex: 0x9A55F0), Color(hex: 0x4A78F0), Color(hex: 0x25B5AE),
                                                     Color(hex: 0xE8558F), Color(hex: 0x9A55F0), Color(hex: 0x4A78F0)],
                                            startPoint: .leading, endPoint: .trailing)
                                 .frame(width: w * 3)
                                 .offset(x: -drift * w * 2)
-                            if !reduce {
-                                LinearGradient(colors: [.white.opacity(0), .white.opacity(0.4), .white.opacity(0)], startPoint: .leading, endPoint: .trailing)
-                                    .frame(width: w * 0.35)
-                                    .rotationEffect(.degrees(18))
-                                    .offset(x: -w * 0.4 + sheen * w * 1.8)
+                            if !reduce && raw < 1 {
+                                LinearGradient(stops: [.init(color: .white.opacity(0), location: 0),
+                                                       .init(color: .white.opacity(0.10), location: 0.38),
+                                                       .init(color: .white.opacity(0.32), location: 0.5),
+                                                       .init(color: .white.opacity(0.10), location: 0.62),
+                                                       .init(color: .white.opacity(0), location: 1)],
+                                               startPoint: UnitPoint(x: c - 0.35, y: 0),
+                                               endPoint: UnitPoint(x: c + 0.35, y: 1))
+                                    .frame(width: w)
+                                    .blendMode(.plusLighter)
                             }
                         }
                     }
@@ -427,16 +438,40 @@ struct SupportView: View {
     @Environment(\.dot) private var dot
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 16) {
-            DotHeader(title: "Support ZYX", showsBack: true)
-            Text("ZYX is free. If you'd like to help keep it going:").font(.dot(17)).foregroundStyle(dot.text2)
-            link("Ko-fi", "https://ko-fi.com/henrywizzrd")
-            link("PayPal", "https://paypal.me/Tysonneee")
-            Spacer()
+        ScrollView {
+            VStack(alignment: .leading, spacing: 16) {
+                DotHeader(title: "Support ZYX", showsBack: true)
+                Text("ZYX is free. If you'd like to help keep it going:").font(.dot(17)).foregroundStyle(dot.text2)
+                // In Vietnam: only the Vietcombank QR code in a plain white frame, as on lab (no account details
+                // written as text anywhere)
+                DotSectionTitle(text: "In Vietnam")
+                VStack(spacing: 12) {
+                    Image("SupportVCBQR")
+                        .resizable()
+                        .interpolation(.high)
+                        .scaledToFit()
+                        .frame(width: 228, height: 228)
+                        .padding(8)
+                        .background(RoundedRectangle(cornerRadius: 22, style: .continuous).fill(.white))
+                        .accessibilityLabel("Vietcombank VietQR code")
+                    Text("Scan with any Vietnamese banking app. On this phone, take a screenshot and open it in your banking app.")
+                        .font(.dot(15)).foregroundStyle(dot.text2)
+                        .multilineTextAlignment(.center)
+                }
+                .frame(maxWidth: .infinity)
+                .padding(16)
+                .background(PanelWell(radius: 24))
+                DotSectionTitle(text: "Worldwide")
+                link("Ko-fi", "https://ko-fi.com/henrywizzrd")
+                link("PayPal", "https://paypal.me/Tysonneee")
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, 40)
         }
-        .padding(.horizontal, 20)
+        .scrollIndicators(.hidden)
         .themePage()
         .toolbar(.hidden, for: .navigationBar)
+        .onAppear { Log.add(.ui, "support page opened") }
     }
 
     private func link(_ title: String, _ url: String) -> some View {

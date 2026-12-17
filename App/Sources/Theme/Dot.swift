@@ -180,6 +180,14 @@ struct DotPillButton: View {
 }
 
 /// Press feedback: a small scale down, quick.
+/// When the last Dot button was let go: the log compares it with when a page was pushed and shown (17/12, Tyson:
+/// See all pages felt slow to open; the log had no line for that wait).
+@MainActor
+enum PressClock {
+    static var released: CFTimeInterval = 0
+    static var pushed: CFTimeInterval = 0
+}
+
 struct DotPressStyle: ButtonStyle {
     /// Size while pressed (the lab's round Search button grows to 1.12 instead of shrinking).
     var scale: CGFloat = 0.96
@@ -190,6 +198,9 @@ struct DotPressStyle: ButtonStyle {
             .environment(\.glassInteractive, true)
             .scaleEffect(configuration.isPressed ? scale : 1)
             .animation(.easeOut(duration: 0.12), value: configuration.isPressed)
+            .onChange(of: configuration.isPressed) { _, pressed in
+                if !pressed { PressClock.released = CACurrentMediaTime() }
+            }
     }
 }
 

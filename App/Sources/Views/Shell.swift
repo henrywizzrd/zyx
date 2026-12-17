@@ -1,4 +1,5 @@
 import SwiftUI
+import QuartzCore
 import ZYXCore
 
 enum AppTab: Hashable {
@@ -229,7 +230,14 @@ struct AppShell: View {
         .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
         .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
             ui.dockCollapsed = false
-            Log.add(.ui, "\(ui.tab): pushed pages \(old) → \(new)")
+            let now = CACurrentMediaTime()
+            let sinceTap = now - PressClock.released
+            let tap = new > old && sinceTap < 3 ? " · \(Int((sinceTap * 1000).rounded())) ms after the tap" : ""
+            Log.add(.ui, "\(ui.tab): pushed pages \(old) → \(new)\(tap)")
+            if new > old {
+                PressClock.pushed = now
+                HitchWatch.shared.measure("page opens", for: 0.55)
+            }
             HitchWatch.shared.screen = new > 0 ? "\(ui.tab) > page \(new)" : "\(ui.tab)"
         }
     }
@@ -484,6 +492,35 @@ private struct ZyxName: ViewModifier {
     }
 }
 
+/// Glass style only: the Apple Music dock's glass as two shapes that change size as the dock shrinks, the bar into the
+/// round button and the wide mini player into the short one. The pieces themselves fade between their two layouts,
+/// but Apple's glass drawn below full opacity turns flat and milky (17/12 recording: the bar washed out while
+/// scrolling), so in Glass their own glass is left out (hidesOwnGlass) and only their content fades over these.
+private struct DockGlassMorph: View {
+    let W: CGFloat, H: CGFloat, miniH: CGFloat, gap: CGFloat, miniGap: CGFloat, fullW: CGFloat, shortW: CGFloat
+    @Environment(UIState.self) private var ui
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        let c = min(1, max(0, ui.dockShrink.value))
+        let drop = H + miniGap - (H - miniH) / 2
+        ZStack(alignment: .bottomLeading) {
+            // mini player: wide above the bar (open) → short beside the round button, level with it (shrunk)
+            Color.clear
+                .frame(width: W + (shortW - W) * c, height: miniH)
+                .floatingGlass(clarity: dot.clarity, in: Capsule())
+                .offset(x: (H + gap) * c, y: -(H + miniGap) + drop * c)
+                .fadesIntoPlayer(until: 0.22)
+            // the bar narrows into the round button, from the leading edge
+            Color.clear
+                .frame(width: fullW + (H - fullW) * c, height: H)
+                .floatingGlass(clarity: dot.clarity, in: Capsule())
+                .sinksWithPlayer()
+        }
+        .allowsHitTesting(false)
+    }
+}
+
 /// Apple Music dock (src/components/AppleDock.tsx on lab): a tab bar plus a separate round Search button, the mini
 /// player above. Scrolling down shrinks the bar to a round button with the open tab; the mini player drops between
 /// it and Search. Scrolling up opens it again.
@@ -539,10 +576,14 @@ struct AppleDock: View {
             let drop = H + Self.miniGap - (H - miniH) / 2   // open: above the bar; shrunk: level with it
             let squeeze = 1 - (1 - H / max(fullW, 1)) * 0.45
             ZStack(alignment: .bottomLeading) {
+                if dot.glass {
+                    DockGlassMorph(W: W, H: H, miniH: miniH, gap: gap, miniGap: Self.miniGap, fullW: fullW, shortW: shortW)
+                }
                 if hasSong {
                     // the wide pill is the top of the dock; the short one sits level with the bar, after the round button
                     MiniPlayer(onOpen: { onOpenPlayer(CGRect(x: frame.minX, y: frame.minY, width: frame.width, height: miniH)) },
                                height: miniH)
+                        .environment(\.hidesOwnGlass, dot.glass)
                         .frame(width: W)
                         .modifier(DockShrink { c in
                             .init(opacity: Double(max(0, 1 - c / 0.55)), x: (H + gap) * 0.5 * c, y: drop * c)
@@ -556,6 +597,7 @@ struct AppleDock: View {
                         onOpenPlayer(CGRect(x: frame.minX + H + gap, y: frame.maxY - H + (H - miniH) / 2,
                                             width: max(0, frame.width - H * 2 - gap * 2), height: miniH))
                     }, height: miniH, showsNext: shortW >= 230)
+                        .environment(\.hidesOwnGlass, dot.glass)
                         .frame(width: shortW)
                         .modifier(DockShrink { c in
                             .init(opacity: Double(max(0, (c - 0.45) / 0.55)), y: -drop * (1 - c))
@@ -570,6 +612,7 @@ struct AppleDock: View {
                 Color.clear
                     .frame(width: fullW, height: H)
                     .floating(H / 2)
+                    .environment(\.hidesOwnGlass, dot.glass)
                     .scaleEffect(lens.press)
                     .modifier(DockShrink { c in
                         .init(opacity: Double(max(0, 1 - c / 0.6)), scaleX: 1 - (1 - squeeze) * c, anchor: .leading)
@@ -584,6 +627,7 @@ struct AppleDock: View {
                         .foregroundStyle(dot.text)
                         .frame(width: H, height: H)
                         .floating(H / 2)
+                        .environment(\.hidesOwnGlass, dot.glass)
                         .contentShape(Circle())
                 }
                 .buttonStyle(DotPressStyle())

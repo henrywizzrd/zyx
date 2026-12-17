@@ -1,4 +1,5 @@
 import SwiftUI
+import QuartzCore
 import ZYXCore
 
 /// Where a row or tile leads.
@@ -14,13 +15,23 @@ enum MusicRoute: Hashable {
 }
 
 extension View {
+    /// Logs, once, how long after the push this page first appeared (17/12: See all pages felt slow to open).
+    func logsShown(_ name: String) -> some View {
+        onAppear {
+            let wait = CACurrentMediaTime() - PressClock.pushed
+            guard PressClock.pushed > 0, wait < 3 else { return }
+            PressClock.pushed = 0
+            Log.add(.ui, "page \(name) shown \(Int((wait * 1000).rounded())) ms after the push")
+        }
+    }
+
     /// Registers the artist and album pages on a navigation stack.
     func musicDestinations() -> some View {
         navigationDestination(for: MusicRoute.self) { route in
             switch route {
-            case .artist(let id, let name): ArtistView(id: id, name: name)
-            case .album(let id, let title): AlbumView(id: id, title: title)
-            case .playlist(let id, let title): YTPlaylistView(id: id, title: title)
+            case .artist(let id, let name): ArtistView(id: id, name: name).logsShown("artist")
+            case .album(let id, let title): AlbumView(id: id, title: title).logsShown("album")
+            case .playlist(let id, let title): YTPlaylistView(id: id, title: title).logsShown("playlist")
             case .section(let title, let target): SectionView(title: title, target: target)
             case .genres: GenresView()
             case .museum: MuseumView()
@@ -29,11 +40,11 @@ extension View {
             }
         }
         .navigationDestination(for: ProfileRoute.self) { ProfileView(route: $0) }
-        .navigationDestination(for: ChartRoute.self) { ChartListView(route: $0) }
-        .navigationDestination(for: CardsRoute.self) { CardGridView(route: $0) }
-        .navigationDestination(for: TopArtistsRoute.self) { _ in TopArtistsView() }
-        .navigationDestination(for: SongListKind.self) { SongListView(kind: $0) }
-        .navigationDestination(for: UUID.self) { PlaylistView(id: $0) }
+        .navigationDestination(for: ChartRoute.self) { ChartListView(route: $0).logsShown("chart") }
+        .navigationDestination(for: CardsRoute.self) { CardGridView(route: $0).logsShown("cards") }
+        .navigationDestination(for: TopArtistsRoute.self) { _ in TopArtistsView().logsShown("top artists") }
+        .navigationDestination(for: SongListKind.self) { SongListView(kind: $0).logsShown("songs") }
+        .navigationDestination(for: UUID.self) { PlaylistView(id: $0).logsShown("my playlist") }
         .navigationDestination(for: ImportRoute.self) { _ in ImportView() }
         .navigationDestination(for: LogRoute.self) { _ in LogView() }
     }

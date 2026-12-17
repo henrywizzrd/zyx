@@ -155,6 +155,19 @@ private struct GlassInteractiveKey: EnvironmentKey {
     static let defaultValue = false
 }
 
+private struct HidesOwnGlassKey: EnvironmentKey {
+    static let defaultValue = false
+}
+
+extension EnvironmentValues {
+    /// True for dock pieces whose glass is drawn by DockGlassMorph instead (Glass style): their own floating glass
+    /// is left out, so no glass is ever faded (Apple's glass below full opacity turns flat and milky).
+    var hidesOwnGlass: Bool {
+        get { self[HidesOwnGlassKey.self] }
+        set { self[HidesOwnGlassKey.self] = newValue }
+    }
+}
+
 /// Glass versions of the Dot surfaces, used by DotRaised / DotRecessed / PanelWell when the style is Glass.
 /// Since 17/12 every card, tile, well and button is Apple's own glass, like the dock (Clear or Frosted from Theme);
 /// raised and recessed look the same (no pressed-in look in Glass). GlassSurface (glass made from the background
@@ -167,10 +180,13 @@ struct ThemedGlass: View {
     @Environment(\.glassBackdrop) private var backdrop
     @Environment(\.insideFloatingGlass) private var inside
     @Environment(\.glassInteractive) private var interactive
+    @Environment(\.hidesOwnGlass) private var hidesOwn
 
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
-        if floating {
+        if floating && hidesOwn {
+            Color.clear
+        } else if floating {
             // over scrolling content: Apple's own glass, Clear or Frosted as chosen in Theme
             Color.clear.floatingGlass(clarity: dot.clarity, in: shape, interactive: interactive)
         } else if inside {
