@@ -140,7 +140,7 @@ struct NewView: View {
             title("Trending songs")
             ScrollView(.horizontal) {
                 LazyHStack(spacing: 10) {
-                    ForEach(songs) { song in
+                    ForEach(songs.prefix(19)) { song in
                         trendingCard(song)
                     }
                 }
@@ -149,6 +149,7 @@ struct NewView: View {
             }
             .scrollIndicators(.hidden)
             .padding(.horizontal, -18)
+            seeAll(songs.count + 1, .songs(tab?.songs ?? songs, source, region))
         }
     }
 
@@ -184,7 +185,7 @@ struct NewView: View {
             title("Top artists")
             ScrollView(.horizontal) {
                 LazyHStack(alignment: .top, spacing: 10) {
-                    ForEach(Array(artists.enumerated()), id: \.offset) { index, artist in
+                    ForEach(Array(artists.prefix(10).enumerated()), id: \.offset) { index, artist in
                         artistTile(artist, rank: index + 1)
                     }
                 }
@@ -192,6 +193,7 @@ struct NewView: View {
             }
             .scrollIndicators(.hidden)
             .padding(.horizontal, -18)
+            if artists.count > 10 { seeAll(artists.count, .artists(artists, region)) }
         }
     }
 
@@ -258,7 +260,17 @@ struct NewView: View {
                     worldCard(item)
                 }
             }
+            seeAll(nil, .world(source, region))
         }
+    }
+
+    /// The pressed-in "See all" bar, as under Home's other sections.
+    private func seeAll(_ count: Int?, _ route: NewRoute) -> some View {
+        NavigationLink(value: route) {
+            Text(count.map { "See all \($0)" } ?? "See all").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                .frame(maxWidth: .infinity, minHeight: 44).background(DotRecessed(radius: 22))
+        }
+        .buttonStyle(DotPressStyle())
     }
 
     private func worldCard(_ item: NewTab.World) -> some View {
@@ -427,7 +439,7 @@ struct NewTab: Decodable {
         self.source == source.rawValue && self.region == region && empty != true && !(songs ?? []).isEmpty
     }
 
-    struct Song: Decodable, Identifiable {
+    struct Song: Decodable, Identifiable, Hashable {
         let rank: Int
         let id: String
         let title: String
@@ -439,7 +451,7 @@ struct NewTab: Decodable {
         var artworkURL: URL? { artwork.flatMap(URL.init(string:)) }
     }
 
-    struct Artist: Decodable {
+    struct Artist: Decodable, Hashable {
         let name: String
         let songs: Int
         let best: Int
@@ -447,7 +459,7 @@ struct NewTab: Decodable {
         var artworkURL: URL? { artwork.flatMap(URL.init(string:)) }
     }
 
-    struct World: Decodable {
+    struct World: Decodable, Hashable {
         let region: String
         let id: String
         let title: String
@@ -607,5 +619,143 @@ struct NewSourcePicker: View {
             .background(DotRaised(radius: 20))
         }
         .buttonStyle(DotPressStyle())
+    }
+}
+
+// MARK: See all
+
+enum NewRoute: Hashable {
+    case songs([NewTab.Song], NewSource, String)
+    case artists([NewTab.Artist], String)
+    case world(NewSource, String)
+}
+
+/// The full lists behind New's See all bars: the top 50 songs, the top artists, and #1 in every country.
+struct NewListView: View {
+    let route: NewRoute
+    @Environment(AccountStore.self) private var account
+    @Environment(\.dot) private var dot
+    @State private var world: [NewTab.World]?
+    @State private var picked: NewPick?
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 10) {
+                DotHeader(title: heading, showsBack: true)
+                rows
+            }
+            .padding(.horizontal, 20)
+            .padding(.bottom, dockClearance)
+        }
+        .scrollIndicators(.hidden)
+        .themePage()
+        .toolbar(.hidden, for: .navigationBar)
+        .task { await loadWorld() }
+        .sheet(item: $picked) { pick in
+            NewOpenSheet(pick: pick).presentationDetents([.height(400)])
+        }
+    }
+
+    private var heading: String {
+        switch route {
+        case .songs(_, _, let region): "Top songs · \(NewView.countryName(region))"
+        case .artists(_, let region): "Top artists · \(NewView.countryName(region))"
+        case .world: "#1 around the world"
+        }
+    }
+
+    @ViewBuilder private var rows: some View {
+        switch route {
+        case .songs(let songs, let source, _):
+            LazyVStack(spacing: 8) {
+                ForEach(songs) { song in
+                    songRow(song, source: source)
+                }
+            }
+        case .artists(let artists, _):
+            LazyVStack(spacing: 8) {
+                ForEach(Array(artists.enumerated()), id: \.offset) { index, artist in
+                    NewListRow(rank: index + 1, art: artist.artworkURL, round: true, title: artist.name,
+                               sub: "\(artist.songs) in top 50 · best #\(artist.best)")
+                }
+            }
+        case .world(let source, _):
+            if let world {
+                LazyVStack(spacing: 8) {
+                    ForEach(world, id: \.region) { item in
+                        Button { open(item, source: source) } label: {
+                            NewListRow(rank: nil, art: item.artworkURL, round: false, title: item.title,
+                                       sub: "\(NewView.countryName(item.region)) · \(item.artist ?? "")")
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+            } else {
+                ProgressView().frame(maxWidth: .infinity, minHeight: 200)
+            }
+        }
+    }
+
+    private func songRow(_ song: NewTab.Song, source: NewSource) -> some View {
+        Button {
+            guard let link = song.link.flatMap(URL.init(string:)) else { return }
+            picked = NewPick(title: song.title, artist: song.artist, art: song.artworkURL, link: link, source: source)
+        } label: {
+            NewListRow(rank: song.rank, art: song.artworkURL, round: false, title: song.title, sub: song.artist ?? "",
+                       change: song.change)
+        }
+        .buttonStyle(DotPressStyle())
+    }
+
+    private func open(_ item: NewTab.World, source: NewSource) {
+        guard let link = item.link.flatMap(URL.init(string:)) else { return }
+        picked = NewPick(title: item.title, artist: item.artist, art: item.artworkURL, link: link, source: source)
+    }
+
+    /// #1 in every country comes from its own RPC, new_world, only when this page opens.
+    private func loadWorld() async {
+        guard case .world(let source, let region) = route, world == nil else { return }
+        do {
+            let data = try await account.api("rest/v1/rpc/new_world", body: ["p_source": source.rawValue])
+            let all = try JSONDecoder().decode([NewTab.World].self, from: data)
+            // the user's own country first, then by name
+            world = all.sorted { a, b in
+                if (a.region == region) != (b.region == region) { return a.region == region }
+                return NewView.countryName(a.region) < NewView.countryName(b.region)
+            }
+            Log.add(.net, "new: #1 in \(all.count) countries")
+        } catch {
+            if Task.isCancelled { return }
+            world = []
+            Log.add(.net, "new: #1 around the world failed: \(error.localizedDescription)")
+        }
+    }
+}
+
+/// One row in New's full lists: rank, art, title, a quiet line under it, and the change since yesterday.
+struct NewListRow: View {
+    let rank: Int?
+    let art: URL?
+    let round: Bool
+    let title: String
+    let sub: String
+    var change: Int? = nil
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        HStack(spacing: 12) {
+            if let rank {
+                Text("\(rank)").font(.dot(15, bold: true)).foregroundStyle(dot.text2).frame(width: 26)
+            }
+            RemoteImage(url: art, radius: round ? 23 : 10).frame(width: 46, height: 46)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                Text(sub).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+            }
+            Spacer(minLength: 0)
+            if let change, change != 0 { NewChange(change: change).font(.dot(14)).padding(.trailing, 8) }
+        }
+        .padding(6)
+        .background(DotRaised(radius: 16))
     }
 }
