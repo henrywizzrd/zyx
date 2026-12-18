@@ -44,6 +44,8 @@ final class OfflineStore {
 
     /// Every song imported, in the order it came in.
     private(set) var songs: [Song] = []
+    /// Home's Import music from Files was tapped: the Offline music page opens the Files picker when it shows.
+    var askImport = false
     private(set) var lists: [List] = []
 
     nonisolated static let prefix = "local-"

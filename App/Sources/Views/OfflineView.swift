@@ -1,4 +1,5 @@
 import SwiftUI
+import ZYXCore
 import UniformTypeIdentifiers
 
 /// Offline music's pages.
@@ -64,7 +65,11 @@ struct OfflineSection: View {
             .onGeometryChange(for: CGPoint.self) { $0.frame(in: .global).origin } action: { frames.origin = $0 }
             .overlay(alignment: .topLeading) { overlays }
             .onChange(of: live != nil) { _, on in liveChanged(on) }
-            .onAppear { store.share(with: library) }
+            .onAppear {
+                store.share(with: library)
+                takeImportRequest()
+            }
+            .onChange(of: store.askImport) { _, _ in takeImportRequest() }
     }
 
     private var overlays: some View {
@@ -115,6 +120,16 @@ struct OfflineSection: View {
 
     private var songActionsShown: Binding<Bool> {
         Binding(get: { songActions != nil }, set: { if !$0 { songActions = nil } })
+    }
+
+    /// Home's Import music from Files: open the Files picker here, once.
+    private func takeImportRequest() {
+        guard store.askImport else { return }
+        store.askImport = false
+        Task {
+            try? await Task.sleep(for: .milliseconds(400))
+            importing = true
+        }
     }
 
     private func liveChanged(_ on: Bool) {
@@ -490,59 +505,57 @@ struct OfflineListCover: View {
     }
 }
 
-/// One offline playlist: Play, Shuffle and its songs. Hold a song to take it out (it goes back onto the page) or
+/// How a playlist page shows its cover (Theme › Playlist cover, 18/12, Tyson): across the whole top, fading into
+/// the page, or as a rounded square in the middle.
+enum PlaylistCover: String {
+    case full, square
+    static let key = "playlist.cover"
+}
+
+/// One offline playlist (mock board P-A, 18/12): the cover at the top, the name, how many songs and how long, one big
+/// Play with Shuffle and Add beside it, then the songs numbered with their length. Hold a song to take it out or
 /// to delete it from the phone.
 struct OfflineListView: View {
     let id: UUID
     @Environment(PlayerEngine.self) private var engine
+    @Environment(AppModel.self) private var model
     @Environment(\.dot) private var dot
     @Environment(\.dismiss) private var dismiss
+    @AppStorage(PlaylistCover.key) private var coverStyle = PlaylistCover.full.rawValue
     @State private var renaming = false
     @State private var newName = ""
     @State private var deleting = false
+    @State private var adding = false
 
     private var store: OfflineStore { OfflineStore.shared }
+    private var square: Bool { coverStyle == PlaylistCover.square.rawValue }
 
     var body: some View {
         let list = store.list(id)
         let songs = (list?.songIDs ?? []).compactMap { store.song($0) }
         ScrollView {
-            VStack(alignment: .leading, spacing: 18) {
-                DotHeader(title: list?.name ?? "Playlist", showsBack: true) {
-                    if list != nil {
-                        Menu {
-                            Button { newName = list?.name ?? ""; renaming = true } label: { Label("Rename", systemImage: "pencil") }
-                            Button(role: .destructive) { deleting = true } label: { Label("Delete playlist", systemImage: "trash") }
-                        } label: {
-                            Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(dot.text)
-                                .frame(width: 46, height: 46).background(DotRaised(radius: 23))
-                        }
-                        .accessibilityLabel("More")
-                    }
-                }
-                Text(songs.count == 1 ? "1 song" : "\(songs.count) songs").font(.dot(15)).foregroundStyle(dot.text2)
-                if songs.isEmpty {
-                    Text(list == nil ? "This playlist was deleted." : "Drag songs onto this playlist on the Offline music page.")
-                        .font(.dot(16)).foregroundStyle(dot.text2).padding(.vertical, 12)
-                } else {
-                    HStack(spacing: 12) {
-                        DotPillButton(title: "Play", symbol: "play.fill") { engine.play(songs.map(\.id)) }
-                        DotPillButton(title: "Shuffle", symbol: "shuffle") { engine.play(songs.map(\.id).shuffled()) }
-                    }
-                    LazyVStack(spacing: 8) {
+            VStack(alignment: .leading, spacing: 0) {
+                top(list: list, songs: songs)
+                VStack(alignment: .leading, spacing: 16) {
+                    titleBlock(list: list, songs: songs)
+                    actions(songs)
+                    LazyVStack(spacing: 4) {
                         ForEach(Array(songs.enumerated()), id: \.element.id) { index, song in
-                            row(song) { engine.play(songs.map(\.id), start: index) }
+                            row(song, number: index + 1) { engine.play(songs.map(\.id), start: index) }
                         }
                     }
+                    hint(empty: songs.isEmpty, gone: list == nil)
                 }
+                .padding(.horizontal, 18)
             }
-            .padding(.horizontal, 20)
             .padding(.bottom, dockClearance)
         }
         .scrollIndicators(.hidden)
+        .ignoresSafeArea(edges: square ? [] : .top)
         .dockCollapsesOnScroll()
         .themePage()
         .toolbar(.hidden, for: .navigationBar)
+        .overlay(alignment: .top) { buttons(list: list) }
         .alert("Rename playlist", isPresented: $renaming) {
             TextField("Name", text: $newName)
             Button("Cancel", role: .cancel) {}
@@ -556,24 +569,159 @@ struct OfflineListView: View {
         } message: {
             Text("Its songs go back onto the Offline music page.")
         }
+        .sheet(isPresented: $adding) {
+            OfflineAddSongs(listID: id).zyx(model).presentationDetents([.medium, .large])
+        }
     }
 
-    private func row(_ song: OfflineStore.Song, play: @escaping () -> Void) -> some View {
-        Button(action: play) {
+    // MARK: Top
+
+    /// The first song with a cover gives the playlist its picture; the four first songs when none has one.
+    @ViewBuilder private func picture(_ songs: [OfflineStore.Song], list: OfflineStore.List?) -> some View {
+        if let first = songs.first(where: \.hasCover) {
+            CoverImage(id: first.id, radius: 0, large: true)
+        } else if let list {
+            OfflineListCover(list: list)
+        } else {
+            Rectangle().fill(dot.dn)
+        }
+    }
+
+    @ViewBuilder private func top(list: OfflineStore.List?, songs: [OfflineStore.Song]) -> some View {
+        if square {
+            picture(songs, list: list)
+                .frame(width: 200, height: 200)
+                .clipShape(RoundedRectangle(cornerRadius: 30, style: .continuous))
+                .shadow(color: .black.opacity(0.2), radius: 16, y: 10)
+                .frame(maxWidth: .infinity)
+                .padding(.top, 64)
+                .padding(.bottom, 18)
+        } else {
+            GeometryReader { g in
+                picture(songs, list: list)
+                    .frame(width: g.size.width, height: g.size.height)
+                    .clipped()
+                    .overlay(alignment: .bottom) {
+                        LinearGradient(colors: [dot.bg.opacity(0), dot.bg], startPoint: .top, endPoint: .bottom)
+                            .frame(height: g.size.height * 0.45)
+                    }
+            }
+            .frame(height: 340)
+            .padding(.bottom, -40)
+        }
+    }
+
+    /// Back and More float over the cover.
+    private func buttons(list: OfflineStore.List?) -> some View {
+        HStack {
+            DotRoundButton(symbol: "chevron.left", label: "Back") { dismiss() }
+            Spacer()
+            if list != nil {
+                Menu {
+                    Button { newName = list?.name ?? ""; renaming = true } label: { Label("Rename", systemImage: "pencil") }
+                    Button(role: .destructive) { deleting = true } label: { Label("Delete playlist", systemImage: "trash") }
+                } label: {
+                    Image(systemName: "ellipsis").font(.system(size: 18, weight: .bold)).foregroundStyle(dot.text)
+                        .frame(width: 46, height: 46).background(DotRaised(radius: 23))
+                }
+                .accessibilityLabel("More")
+            }
+        }
+        .padding(.horizontal, 18)
+        .padding(.top, 6)
+    }
+
+    private func titleBlock(list: OfflineStore.List?, songs: [OfflineStore.Song]) -> some View {
+        let seconds = songs.compactMap(\.duration).reduce(0, +)
+        let minutes = Int((seconds / 60).rounded())
+        let count = songs.count == 1 ? "1 song" : "\(songs.count) songs"
+        return VStack(alignment: square ? .center : .leading, spacing: 4) {
+            Text("Offline playlist").font(.dot(13, bold: true)).foregroundStyle(dot.text2)
+            Text(list?.name ?? "Playlist").font(.dot(42, bold: true)).foregroundStyle(dot.text)
+                .lineLimit(2).minimumScaleFactor(0.6)
+                .multilineTextAlignment(square ? .center : .leading)
+            Text(seconds > 0 ? "\(count) · \(max(1, minutes)) min · on this iPhone" : "\(count) · on this iPhone")
+                .font(.dot(15)).foregroundStyle(dot.text2)
+        }
+        .frame(maxWidth: .infinity, alignment: square ? .center : .leading)
+    }
+
+    private func actions(_ songs: [OfflineStore.Song]) -> some View {
+        HStack(spacing: 10) {
+            Button { engine.play(songs.map(\.id)) } label: {
+                HStack(spacing: 8) {
+                    Image(systemName: "play.fill").font(.system(size: 16))
+                    Text("Play").font(.dot(18, bold: true))
+                }
+                .foregroundStyle(dot.bg)
+                .frame(maxWidth: .infinity).frame(height: 54)
+                .background(Capsule().fill(dot.text))
+            }
+            .disabled(songs.isEmpty)
+            .opacity(songs.isEmpty ? 0.4 : 1)
+            round("shuffle", "Shuffle") { engine.play(songs.map(\.id).shuffled()) }
+                .disabled(songs.isEmpty)
+            round("plus", "Add songs") { adding = true }
+        }
+        .buttonStyle(DotPressStyle())
+    }
+
+    private func round(_ symbol: String, _ label: String, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            Image(systemName: symbol).font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.text)
+                .frame(width: 54, height: 54).background(DotRaised(radius: 27))
+        }
+        .accessibilityLabel(label)
+    }
+
+    @ViewBuilder private func hint(empty: Bool, gone: Bool) -> some View {
+        if gone {
+            Text("This playlist was deleted.").font(.dot(16)).foregroundStyle(dot.text2)
+        } else {
+            Button { adding = true } label: {
+                HStack(spacing: 10) {
+                    Image(systemName: "plus").font(.system(size: 15, weight: .bold))
+                    Text(empty ? "No songs yet. Tap to add some, or drag songs here on the Offline music page"
+                               : "Tap to add songs, or drag them here on the Offline music page")
+                        .font(.dot(14)).multilineTextAlignment(.leading)
+                    Spacer(minLength: 0)
+                }
+                .foregroundStyle(dot.text2)
+                .padding(14)
+                .background(RoundedRectangle(cornerRadius: 18, style: .continuous)
+                    .strokeBorder(dot.text2.opacity(0.6), style: StrokeStyle(lineWidth: 1.5, dash: [5, 4])))
+                .contentShape(Rectangle())
+            }
+            .buttonStyle(DotPressStyle())
+            .padding(.top, 6)
+        }
+    }
+
+    // MARK: Songs
+
+    private func row(_ song: OfflineStore.Song, number: Int, play: @escaping () -> Void) -> some View {
+        let playing = engine.current == song.id
+        return Button(action: play) {
             HStack(spacing: 12) {
-                OfflineCover(song: song).frame(width: 52, height: 52)
+                Text("\(number)").font(.dot(15, bold: true)).foregroundStyle(dot.text2).frame(width: 24)
+                OfflineCover(song: song).frame(width: 50, height: 50)
                     .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(song.title).font(.dot(17, bold: true)).foregroundStyle(dot.text).lineLimit(1)
                     Text(song.artist).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
                 }
                 Spacer(minLength: 0)
-                if engine.current == song.id {
-                    Image(systemName: "speaker.wave.2.fill").foregroundStyle(dot.text2)
+                if playing {
+                    Image(systemName: "chart.bar.fill").font(.system(size: 15)).foregroundStyle(dot.red)
+                        .symbolEffect(.variableColor.iterative, isActive: engine.isPlaying)
+                } else if let d = song.duration {
+                    Text(Core.clock(d)).font(.dot(14)).foregroundStyle(dot.text2).monospacedDigit()
                 }
             }
-            .padding(6)
-            .background(DotRecessed(radius: 16))
+            .padding(.vertical, 6)
+            .padding(.leading, 4)
+            .padding(.trailing, 10)
+            .background { if playing { DotRaised(radius: 16) } }
             .contentShape(Rectangle())
         }
         .buttonStyle(DotPressStyle())
@@ -583,9 +731,61 @@ struct OfflineListView: View {
                 Label("Take out of playlist", systemImage: "arrow.up.right.square")
             }
             Button(role: .destructive) { withAnimation { store.delete(song.id) } } label: {
-                Label("Delete from this iPhone", systemImage: "trash")
+                Label("Delete from ZYX", systemImage: "trash")
             }
         }
+    }
+}
+
+/// The + on a playlist page: the offline songs not in it yet; tap one to add it.
+struct OfflineAddSongs: View {
+    let listID: UUID
+    @Environment(\.dot) private var dot
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        let store = OfflineStore.shared
+        let inList = Set(store.list(listID)?.songIDs ?? [])
+        let songs = store.songs.filter { !inList.contains($0.id) }
+        VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                Text("Add songs").font(.dot(22, bold: true)).foregroundStyle(dot.text)
+                Spacer()
+                Button("Done") { dismiss() }.font(.dot(16, bold: true)).foregroundStyle(dot.text)
+            }
+            if songs.isEmpty {
+                Text("Every song in Offline music is already here. Import more from Files on the Offline music page.")
+                    .font(.dot(15)).foregroundStyle(dot.text2)
+                Spacer()
+            } else {
+                ScrollView {
+                    LazyVStack(spacing: 6) {
+                        ForEach(songs) { song in
+                            Button {
+                                withAnimation { store.move(song.id, into: listID) }
+                                UISelectionFeedbackGenerator().selectionChanged()
+                            } label: {
+                                HStack(spacing: 12) {
+                                    OfflineCover(song: song).frame(width: 46, height: 46)
+                                        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                                    VStack(alignment: .leading, spacing: 2) {
+                                        Text(song.title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                        Text(song.artist).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                                    }
+                                    Spacer(minLength: 0)
+                                    Image(systemName: "plus.circle.fill").font(.system(size: 24)).foregroundStyle(dot.text)
+                                }
+                                .padding(8)
+                                .background(DotRecessed(radius: 16))
+                            }
+                            .buttonStyle(DotPressStyle())
+                        }
+                    }
+                }
+            }
+        }
+        .padding(20)
+        .background(dot.bg.ignoresSafeArea())
     }
 }
 

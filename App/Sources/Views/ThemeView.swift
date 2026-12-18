@@ -11,6 +11,7 @@ import SwiftUI
 struct ThemeView: View {
     @Environment(\.dot) private var dot
     @AppStorage("dockStyle") private var dockStyle = "zyx"
+    @AppStorage(PlaylistCover.key) private var playlistCover = PlaylistCover.full.rawValue
     @AppStorage(AppTheme.styleKey) private var style: AppTheme.Style = .dot
     @AppStorage(AppTheme.dotSchemeKey) private var dotScheme: AppTheme.DotScheme = .system
     @AppStorage(AppTheme.glassBackgroundKey) private var glassBackground: AppTheme.GlassBackground = .dark
@@ -57,6 +58,16 @@ struct ThemeView: View {
                     HStack(spacing: 10) {
                         choice("ZYX", on: dockStyle != "apple") { dockStyle = "zyx" } preview: { zyxPreview }
                         choice("Apple Music", on: dockStyle == "apple") { dockStyle = "apple" } preview: { applePreview }
+                    }
+                }
+                section("Playlist cover") {
+                    HStack(spacing: 10) {
+                        choice("Full width", on: playlistCover != PlaylistCover.square.rawValue) {
+                            playlistCover = PlaylistCover.full.rawValue
+                        } preview: { coverPreview(square: false) }
+                        choice("Square", on: playlistCover == PlaylistCover.square.rawValue) {
+                            playlistCover = PlaylistCover.square.rawValue
+                        } preview: { coverPreview(square: true) }
                     }
                 }
             }
@@ -165,6 +176,22 @@ struct ThemeView: View {
     }
 
     // MARK: Small drawings
+
+    /// The top of a playlist page: the cover across the whole width, or a rounded square in the middle.
+    private func coverPreview(square: Bool) -> some View {
+        VStack(spacing: 6) {
+            if square {
+                RoundedRectangle(cornerRadius: 8, style: .continuous).fill(dot.text2.opacity(0.55)).frame(width: 34, height: 34)
+            } else {
+                UnevenRoundedRectangle(topLeadingRadius: 10, topTrailingRadius: 10, style: .continuous)
+                    .fill(LinearGradient(colors: [dot.text2.opacity(0.6), dot.text2.opacity(0.05)], startPoint: .top, endPoint: .bottom))
+                    .frame(height: 38)
+            }
+            Capsule().fill(dot.text2.opacity(0.4)).frame(width: 40, height: 6)
+            Capsule().fill(dot.text).frame(height: 12).padding(.horizontal, 6)
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+    }
 
     private var dotStylePreview: some View {
         HStack(spacing: 8) {

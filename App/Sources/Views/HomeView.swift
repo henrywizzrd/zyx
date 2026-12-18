@@ -152,6 +152,12 @@ struct HomeView: View {
 
     @ViewBuilder private var songSections: some View {
         let lib = store.library
+        // nothing imported and nothing played yet: how to bring music in first (mock board H-A v2)
+        if OfflineStore.shared.songs.isEmpty, store.history.isEmpty {
+            HomeWelcome {
+                withAnimation(.spring(duration: 0.34, bounce: 0.1)) { page = .new }
+            }
+        }
         if shows("playlists") { playlistChips(lib) }
         let history = Array(store.history.prefix(20)).map(\.id)
         if shows("recent"), !history.isEmpty {
