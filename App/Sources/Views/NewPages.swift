@@ -521,9 +521,11 @@ enum NewContinent: String, CaseIterable {
 
 // MARK: Artist page
 
-/// An artist from Apple Music: their songs on today's charts (RPC new_artist), and their top songs and releases from
-/// Apple's public iTunes Search API (no key; about 20 calls a minute per device, so each artist is fetched once and
-/// kept for the session). There is no artist photo without a paid Apple Music API key: the newest artwork stands in.
+/// An artist from Apple Music, laid out like their page there: latest release, songs on today's charts, top songs,
+/// albums, singles and EPs, music videos, songs they appear on, and the artists they work with.
+/// Charts come from our server (RPC new_artist); everything else from Apple's public iTunes Search API (no key,
+/// about 20 calls a minute per device: one page makes up to five, so each artist is fetched once per session).
+/// There is no artist photo without a paid Apple Music API key: the newest artwork stands in.
 struct NewArtistView: View {
     let route: NewArtistRoute
     @Environment(AccountStore.self) private var account
@@ -535,31 +537,23 @@ struct NewArtistView: View {
     @State private var artist: NewArtistRoute?
 
     @MainActor private static var cache: [String: NewArtistInfo] = [:]
+    private static let coverHeight: CGFloat = 420
 
     private var region: String { NewSource.region(country) }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 22) {
-                cover
-                VStack(alignment: .leading, spacing: 22) {
-                    nameBlock
-                    stats
-                    openButton
-                    if let charts = info?.charts, !charts.isEmpty { chartSection(charts) }
-                    if let songs = info?.songs, !songs.isEmpty { songSection(songs) }
-                    if let albums = info?.albums, !albums.isEmpty { albumSection(albums) }
-                    if info == nil { ProgressView().frame(maxWidth: .infinity, minHeight: 120) }
-                    Text("Artist info from Apple Music. Songs open outside ZYX.")
-                        .font(.dot(13)).foregroundStyle(dot.text2).frame(maxWidth: .infinity)
+        GeometryReader { outer in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 0) {
+                    // the artwork runs up under the status bar and stretches when the page is pulled down (18/12:
+                    // it used to start below the status bar and leave a band when pulled)
+                    cover.padding(.top, -outer.safeAreaInsets.top)
+                    sections.padding(.top, -110)
                 }
-                .padding(.horizontal, 18)
-                .padding(.top, -120)
+                .padding(.bottom, dockClearance)
             }
-            .padding(.bottom, dockClearance)
+            .scrollIndicators(.hidden)
         }
-        .scrollIndicators(.hidden)
-        .ignoresSafeArea(edges: .top)
         .overlay(alignment: .topLeading) { DotHeader(title: "", showsBack: true).padding(.horizontal, 18) }
         .themePage()
         .toolbar(.hidden, for: .navigationBar)
@@ -569,12 +563,41 @@ struct NewArtistView: View {
 
     private var cover: some View {
         RemoteImage(url: info?.heroArt, radius: 0)
-            .frame(height: 420)
+            .frame(height: Self.coverHeight)
             .frame(maxWidth: .infinity)
             .clipped()
             .overlay {
-                LinearGradient(colors: [dot.bg.opacity(0), dot.bg], startPoint: .center, endPoint: .bottom)
+                LinearGradient(stops: [.init(color: dot.bg.opacity(0), location: 0.35),
+                                       .init(color: dot.bg.opacity(0.75), location: 0.75),
+                                       .init(color: dot.bg, location: 1)],
+                               startPoint: .top, endPoint: .bottom)
             }
+            .visualEffect { content, geo in
+                let pull = max(0, geo.frame(in: .scrollView).minY)
+                return content.scaleEffect(1 + pull / 420, anchor: .bottom)
+            }
+    }
+
+    private var sections: some View {
+        VStack(alignment: .leading, spacing: 26) {
+            nameBlock
+            stats
+            openButton
+            if info == nil { ProgressView().frame(maxWidth: .infinity, minHeight: 120) }
+            if let info {
+                if let latest = info.latest { latestRelease(latest) }
+                if !info.charts.isEmpty { chartSection(info.charts) }
+                if !info.songs.isEmpty { songSection(info.songs) }
+                if !info.albums.isEmpty { shelf("Albums", info.albums) }
+                if !info.singles.isEmpty { shelf("Singles and EPs", info.singles) }
+                if !info.videos.isEmpty { videoShelf(info.videos) }
+                if !info.appearsOn.isEmpty { shelf("Appears on", info.appearsOn) }
+                if !info.workedWith.isEmpty { workedWith(info.workedWith) }
+            }
+            Text("Artist info from Apple Music. Songs open outside ZYX.")
+                .font(.dot(13)).foregroundStyle(dot.text2).frame(maxWidth: .infinity)
+        }
+        .padding(.horizontal, 18)
     }
 
     private var nameBlock: some View {
@@ -623,9 +646,43 @@ struct NewArtistView: View {
         }
     }
 
+    private func sectionTitle(_ text: String, sub: String? = nil) -> some View {
+        VStack(alignment: .leading, spacing: 0) {
+            DotSectionTitle(text: text)
+            if let sub { Text(sub).font(.dot(14)).foregroundStyle(dot.text2) }
+        }
+    }
+
+    private func open(_ item: NewArtistInfo.Item) {
+        guard let link = item.link else { return }
+        picked = NewPick(title: item.title, artist: item.artist, artistId: nil, art: item.art, link: link, source: .apple)
+    }
+
+    // MARK: Sections
+
+    private func latestRelease(_ item: NewArtistInfo.Item) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            sectionTitle("Latest release")
+            Button { open(item) } label: {
+                HStack(spacing: 14) {
+                    RemoteImage(url: item.art, radius: 16).frame(width: 110, height: 110)
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(item.date ?? "").font(.dot(13, bold: true)).foregroundStyle(dot.text2)
+                        Text(item.title).font(.dot(19, bold: true)).foregroundStyle(dot.text).lineLimit(2)
+                        Text(item.sub).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                    }
+                    Spacer(minLength: 0)
+                }
+                .padding(12)
+                .background(DotRaised(radius: 24))
+            }
+            .buttonStyle(DotPressStyle())
+        }
+    }
+
     private func chartSection(_ charts: [NewArtistInfo.Chart]) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            DotSectionTitle(text: "On the charts today")
+            sectionTitle("On the charts today")
             ForEach(charts.prefix(8), id: \.key) { entry in
                 Button {
                     if let link = URL(string: entry.link ?? "") {
@@ -655,16 +712,9 @@ struct NewArtistView: View {
 
     private func songSection(_ songs: [NewArtistInfo.Item]) -> some View {
         VStack(alignment: .leading, spacing: 6) {
-            VStack(alignment: .leading, spacing: 0) {
-                DotSectionTitle(text: "Top songs")
-                Text("From Apple Music").font(.dot(14)).foregroundStyle(dot.text2)
-            }
+            sectionTitle("Top songs")
             ForEach(Array(songs.prefix(10).enumerated()), id: \.offset) { index, song in
-                Button {
-                    if let link = song.link {
-                        picked = NewPick(title: song.title, artist: song.artist, artistId: nil, art: song.art, link: link, source: .apple)
-                    }
-                } label: {
+                Button { open(song) } label: {
                     HStack(spacing: 12) {
                         Text("\(index + 1)").font(.dot(15, bold: true)).foregroundStyle(dot.text2).frame(width: 22)
                         RemoteImage(url: song.art, radius: 8).frame(width: 44, height: 44)
@@ -682,21 +732,76 @@ struct NewArtistView: View {
         }
     }
 
-    private func albumSection(_ albums: [NewArtistInfo.Item]) -> some View {
+    /// A row of square covers: albums, singles and EPs, songs they appear on.
+    private func shelf(_ title: String, _ items: [NewArtistInfo.Item]) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            DotSectionTitle(text: "Albums and singles")
+            sectionTitle(title)
             ScrollView(.horizontal) {
                 LazyHStack(alignment: .top, spacing: 12) {
-                    ForEach(Array(albums.enumerated()), id: \.offset) { _, album in
-                        Button {
-                            if let link = album.link { openURL(link) }
-                        } label: {
+                    ForEach(Array(items.enumerated()), id: \.offset) { _, item in
+                        Button { open(item) } label: {
                             VStack(alignment: .leading, spacing: 6) {
-                                RemoteImage(url: album.art, radius: 16).frame(width: 140, height: 140)
-                                Text(album.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(2)
-                                Text(album.sub).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                                RemoteImage(url: item.art, radius: 16).frame(width: 140, height: 140)
+                                Text(item.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(2)
+                                Text(item.sub).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
                             }
                             .frame(width: 140, alignment: .leading)
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+        }
+    }
+
+    private func videoShelf(_ items: [NewArtistInfo.Item]) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            sectionTitle("Music videos")
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 12) {
+                    ForEach(Array(items.enumerated()), id: \.offset) { _, item in
+                        Button { open(item) } label: {
+                            VStack(alignment: .leading, spacing: 6) {
+                                ZStack {
+                                    RemoteImage(url: item.art, radius: 16).frame(width: 240, height: 135)
+                                    Image(systemName: "play.fill").font(.system(size: 18, weight: .bold)).foregroundStyle(.white)
+                                        .frame(width: 44, height: 44).background(Circle().fill(.black.opacity(0.45)))
+                                }
+                                Text(item.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                Text(item.sub).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            .frame(width: 240, alignment: .leading)
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+        }
+    }
+
+    /// The artists named beside them on their songs. Apple's public API has no "similar artists", so this is the
+    /// nearest real thing: people they actually made music with.
+    private func workedWith(_ names: [String]) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            sectionTitle("Worked with", sub: "Artists on their songs")
+            ScrollView(.horizontal) {
+                LazyHStack(spacing: 8) {
+                    ForEach(names, id: \.self) { name in
+                        NavigationLink(value: NewArtistRoute(name: name, appleId: nil)) {
+                            HStack(spacing: 8) {
+                                Image(systemName: "person.fill").font(.system(size: 13, weight: .semibold))
+                                Text(name).font(.dot(15, bold: true)).lineLimit(1)
+                            }
+                            .foregroundStyle(dot.text)
+                            .padding(.horizontal, 14)
+                            .frame(height: 40)
+                            .background(DotRecessed(radius: 20))
                         }
                         .buttonStyle(DotPressStyle())
                     }
@@ -721,26 +826,29 @@ struct NewArtistView: View {
         } catch {
             Log.add(.net, "new: artist charts failed: \(error.localizedDescription)")
         }
-        info = next
         await next.loadCatalog(name: route.name, storefront: region.lowercased())
         info = next
         Self.cache[route.name] = next
-        Log.add(.net, "new: artist \(route.name) · \(next.charts.count) chart entries, \(next.songs.count) songs, \(next.albums.count) releases")
+        Log.add(.net, "new: artist \(route.name) · \(next.charts.count) on charts, \(next.songs.count) songs, \(next.albums.count) albums, \(next.singles.count) singles, \(next.videos.count) videos, \(next.appearsOn.count) appears on")
     }
 }
 
-/// What the artist page shows. Charts come from our server; songs, releases, genre and the Apple Music link from
-/// the iTunes Search API.
+/// What the artist page shows. Charts come from our server; the rest from the iTunes Search API.
 struct NewArtistInfo {
     var appleId: String?
     var charts: [Chart] = []
     var songs: [Item] = []
     var albums: [Item] = []
+    var singles: [Item] = []
+    var videos: [Item] = []
+    var appearsOn: [Item] = []
+    var workedWith: [String] = []
+    var latest: Item?
     var genre: String?
     var link: URL?
 
     var heroArt: URL? {
-        (albums.first?.art ?? charts.first?.artworkURL ?? songs.first?.art).map { url in
+        (latest?.art ?? albums.first?.art ?? charts.first?.artworkURL ?? songs.first?.art).map { url in
             URL(string: url.absoluteString.replacingOccurrences(of: "600x600bb", with: "1000x1000bb")) ?? url
         }
     }
@@ -768,6 +876,7 @@ struct NewArtistInfo {
         let artist: String?
         let art: URL?
         let link: URL?
+        var date: String? = nil
     }
 
     private struct Lookup: Decodable {
@@ -776,13 +885,14 @@ struct NewArtistInfo {
 
     private struct Entry: Decodable {
         let wrapperType: String?
+        let kind: String?
         let artistId: Int?
         let artistName: String?
         let artistLinkUrl: String?
         let primaryGenreName: String?
         let trackName: String?
+        let collectionId: Int?
         let collectionName: String?
-        let collectionType: String?
         let releaseDate: String?
         let artworkUrl100: String?
         let trackViewUrl: String?
@@ -790,54 +900,118 @@ struct NewArtistInfo {
         let trackCount: Int?
     }
 
-    private static func get(_ path: String, _ query: [String: String]) async throws -> [Entry] {
-        var parts = URLComponents(string: "https://itunes.apple.com/\(path)")!
+    private static func get(_ path: String, _ query: [String: String]) async -> [Entry] {
+        guard var parts = URLComponents(string: "https://itunes.apple.com/\(path)") else { return [] }
         parts.queryItems = query.map { URLQueryItem(name: $0.key, value: $0.value) }
-        let (data, response) = try await URLSession.shared.data(from: parts.url!)
-        guard (response as? HTTPURLResponse)?.statusCode == 200 else { return [] }
-        return try JSONDecoder().decode(Lookup.self, from: data).results
+        guard let url = parts.url,
+              let answer = try? await URLSession.shared.data(from: url),
+              (answer.1 as? HTTPURLResponse)?.statusCode == 200,
+              let lookup = try? JSONDecoder().decode(Lookup.self, from: answer.0) else {
+            Log.add(.net, "new: iTunes \(path) gave nothing")
+            return []
+        }
+        return lookup.results
     }
 
-    private static func art(_ s: String?) -> URL? {
-        s.flatMap { URL(string: $0.replacingOccurrences(of: "100x100bb", with: "600x600bb")) }
+    private static func art(_ s: String?, size: String = "600x600bb") -> URL? {
+        s.flatMap { URL(string: $0.replacingOccurrences(of: "100x100bb", with: size)) }
     }
 
     private static func year(_ s: String?) -> String? { s.map { String($0.prefix(4)) } }
 
-    /// Finds the artist's Apple id by name when the chart did not give one, then reads their songs and releases.
+    private static func day(_ s: String?) -> String? {
+        guard let s, let date = ISO8601DateFormatter().date(from: s) else { return year(s) }
+        return date.formatted(.dateTime.day().month(.abbreviated).year())
+    }
+
+    private static func clean(_ name: String) -> String {
+        name.replacingOccurrences(of: " - Single", with: "").replacingOccurrences(of: " - EP", with: "")
+    }
+
+    /// Finds the artist's Apple id by name when the chart did not give one, then reads their page in parallel.
     mutating func loadCatalog(name: String, storefront: String) async {
-        do {
-            if appleId == nil {
-                let found = try await Self.get("search", ["term": name, "entity": "musicArtist", "country": storefront, "limit": "5"])
-                let exact = found.first { $0.artistName?.caseInsensitiveCompare(name) == .orderedSame } ?? found.first
-                appleId = exact?.artistId.map(String.init)
-            }
-            guard let id = appleId else { return }
-            let songs = try await Self.get("lookup", ["id": id, "entity": "song", "limit": "10", "country": storefront])
-            if let me = songs.first(where: { $0.wrapperType == "artist" }) {
-                genre = me.primaryGenreName
-                link = me.artistLinkUrl.flatMap(URL.init(string:))
-            }
-            self.songs = songs.filter { $0.wrapperType == "track" }.compactMap { e in
-                guard let title = e.trackName else { return nil }
-                let sub = [e.collectionName, Self.year(e.releaseDate)].compactMap { $0 }.joined(separator: " · ")
-                return Item(title: title, sub: sub, artist: e.artistName, art: Self.art(e.artworkUrl100),
-                            link: e.trackViewUrl.flatMap(URL.init(string:)))
-            }
-            let albums = try await Self.get("lookup", ["id": id, "entity": "album", "limit": "15", "country": storefront])
-            self.albums = albums.filter { $0.wrapperType == "collection" }
-                .sorted { ($0.releaseDate ?? "") > ($1.releaseDate ?? "") }
-                .compactMap { e in
-                    guard let title = e.collectionName else { return nil }
-                    let kind = (e.trackCount ?? 0) <= 3 ? "Single" : "Album"
-                    let sub = [kind, Self.year(e.releaseDate)].compactMap { $0 }.joined(separator: " · ")
-                    return Item(title: title.replacingOccurrences(of: " - Single", with: "").replacingOccurrences(of: " - EP", with: ""),
-                                sub: sub, artist: e.artistName, art: Self.art(e.artworkUrl100),
-                                link: e.collectionViewUrl.flatMap(URL.init(string:)))
-                }
-            if link == nil { link = URL(string: "https://music.apple.com/\(storefront)/artist/\(id)") }
-        } catch {
-            Log.add(.net, "new: Apple catalog for \(name) failed: \(error.localizedDescription)")
+        if appleId == nil {
+            let found = await Self.get("search", ["term": name, "entity": "musicArtist", "country": storefront, "limit": "5"])
+            let exact = found.first { $0.artistName?.caseInsensitiveCompare(name) == .orderedSame } ?? found.first
+            appleId = exact?.artistId.map(String.init)
         }
+        guard let id = appleId else { return }
+        async let songsCall = Self.get("lookup", ["id": id, "entity": "song", "limit": "25", "country": storefront])
+        async let albumsCall = Self.get("lookup", ["id": id, "entity": "album", "limit": "50", "country": storefront])
+        async let videosCall = Self.get("lookup", ["id": id, "entity": "musicVideo", "limit": "10", "country": storefront])
+        async let appearsCall = Self.get("search", ["term": name, "entity": "song", "attribute": "artistTerm", "limit": "50", "country": storefront])
+        let (songs, albums, videos, appears) = await (songsCall, albumsCall, videosCall, appearsCall)
+
+        if let me = (songs + albums).first(where: { $0.wrapperType == "artist" }) {
+            genre = me.primaryGenreName
+            link = me.artistLinkUrl.flatMap(URL.init(string:))
+        }
+        if link == nil { link = URL(string: "https://music.apple.com/\(storefront)/artist/\(id)") }
+
+        self.songs = songs.filter { $0.wrapperType == "track" && $0.kind == "song" }.compactMap { e in
+            guard let title = e.trackName else { return nil }
+            let sub = [e.collectionName.map(Self.clean), Self.year(e.releaseDate)].compactMap { $0 }.joined(separator: " · ")
+            return Item(title: title, sub: sub, artist: e.artistName, art: Self.art(e.artworkUrl100),
+                        link: e.trackViewUrl.flatMap(URL.init(string:)))
+        }
+
+        let releases = albums.filter { $0.wrapperType == "collection" }.sorted { ($0.releaseDate ?? "") > ($1.releaseDate ?? "") }
+        func item(_ e: Entry, kind: String) -> Item? {
+            guard let title = e.collectionName else { return nil }
+            return Item(title: Self.clean(title), sub: [kind, Self.year(e.releaseDate)].compactMap { $0 }.joined(separator: " · "),
+                        artist: e.artistName, art: Self.art(e.artworkUrl100),
+                        link: e.collectionViewUrl.flatMap(URL.init(string:)), date: Self.day(e.releaseDate))
+        }
+        let isShort: (Entry) -> Bool = { e in
+            let n = e.collectionName ?? ""
+            return n.hasSuffix(" - Single") || n.hasSuffix(" - EP") || (e.trackCount ?? 0) <= 6
+        }
+        self.albums = releases.filter { !isShort($0) }.compactMap { item($0, kind: "Album") }
+        self.singles = releases.filter(isShort).compactMap { e in
+            item(e, kind: (e.collectionName ?? "").hasSuffix(" - EP") ? "EP" : "Single")
+        }
+        latest = releases.first.flatMap { e in item(e, kind: isShort(e) ? "Single" : "Album") }
+
+        self.videos = videos.filter { $0.kind == "music-video" }.compactMap { e in
+            guard let title = e.trackName else { return nil }
+            return Item(title: title, sub: Self.year(e.releaseDate) ?? "", artist: e.artistName,
+                        art: Self.art(e.artworkUrl100, size: "640x360bb"), link: e.trackViewUrl.flatMap(URL.init(string:)))
+        }
+
+        // songs by other artists that credit this one ("A feat. OSAD", "B, OSAD & C"), one per release
+        let me = name.lowercased()
+        var seen = Set<Int>()
+        appearsOn = appears.filter { e in
+            guard e.kind == "song", String(e.artistId ?? 0) != id, let credit = e.artistName,
+                  NewSource.names(credit).contains(where: { $0.lowercased() == me }) || (e.trackName ?? "").lowercased().contains(me),
+                  let album = e.collectionId, !seen.contains(album) else { return false }
+            seen.insert(album)
+            return true
+        }
+        .prefix(12)
+        .compactMap { e in
+            guard let title = e.trackName else { return nil }
+            return Item(title: title, sub: e.artistName ?? "", artist: e.artistName, art: Self.art(e.artworkUrl100),
+                        link: e.trackViewUrl.flatMap(URL.init(string:)))
+        }
+
+        // the people named on their songs and the songs they appear on
+        var names: [String] = []
+        let credits = songs.compactMap(\.artistName) + appears.compactMap(\.artistName)
+            + songs.compactMap(\.trackName).compactMap(Self.featured)
+        for credit in credits {
+            for n in NewSource.names(credit) where n.lowercased() != me && !names.contains(where: { $0.lowercased() == n.lowercased() }) {
+                names.append(n)
+            }
+        }
+        workedWith = Array(names.prefix(12))
+    }
+
+    /// "Song (feat. A & B)" → "A & B"
+    private static func featured(_ title: String) -> String? {
+        guard let start = title.range(of: "(feat. ", options: .caseInsensitive) else { return nil }
+        let rest = title[start.upperBound...]
+        guard let end = rest.firstIndex(of: ")") else { return nil }
+        return String(rest[..<end])
     }
 }
