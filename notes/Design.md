@@ -42,14 +42,30 @@ Opened from the avatar at the bottom of the rail (to confirm). The rail keeps it
 - Right side: search field with three buttons (import, A–Z, view), Continue, Your music (six tiles, the sixth is "12 more"), Recently added with an Import tile, Most played.
 - Content follows the phone Library mock that was chosen (A v2).
 
+## Feed (mocked in Dot, 2026-12-19)
+
+- Three columns. Left: Following, people with a green dot when online (opened ZYX in the last 5 minutes). Centre: one column of posts under a Following / Everyone switch and a Share button. Right: Listening now (with "Show mine") and the Share my week card.
+- Share cards as on phones: song card or lyrics card, like / comment / repost with counts in the card's notch, the ZYX mark bottom-right.
+- Comments open in the right column, replacing Listening now; the post being discussed is outlined.
+
+## New (agreed 2026-12-19, not drawn)
+
+- Data from Apple Music (RSS charts, iTunes Search). Songs play inside the app by finding the same song on YouTube (see [[Open items]]).
+- Proposed: country and Songs / Albums on top, the full top 50 as a table on the left, #1, Rising fast, New today and #1 around the world on the right.
+
+## Search (agreed 2026-12-19, not drawn)
+
+- Sources: YouTube and YouTube Music only. Searching your own files stays in Library.
+- Ctrl+K from anywhere. Before typing: recent searches in a recessed tray (Delete all; "Nothing here" when empty), trending searches on the right. While typing: Top result (cover left, text right, never overlapping), Songs, Artists, Albums, Playlists.
+
 ## Mocks
 
 On the design canvas, page "PC (Windows)".
 
-- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue.
+- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue, D5 · Feed, D6 · Feed with comments.
 - Earlier flat set, kept for comparison: 1 · Home, 2 · Player: lyrics, 3 · Player: queue.
 - 2b · Player in glass, see [[Glass]].
 
 ## Not designed yet
 
-Feed, New, Search, Live, Settings. Feed, New and Search are being discussed before drawing (2026-12-19). See [[Open items]].
+New, Search, Live, Settings. See [[Open items]].

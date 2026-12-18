@@ -46,7 +46,12 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
-### 2026-12-19 — Dot queue; Feed, New, Search under discussion
+### 2026-12-19 — Dot queue and Feed; New and Search agreed in words
+
+- Feed: three columns approved to try; comments open on the right. D5 and D6 drawn.
+- Search: YouTube and YouTube Music only.
+- New: Apple Music data; asked whether its songs can play in the app (answer: yes, by finding them on YouTube).
+- Rust: all five candidates approved for the code stage.
 
 - D4 · Player: queue drawn in Dot: the queue sits on a dark raised panel over the smoke, rows in a recessed tray, the next song raised and marked "Next", the dock's queue button pressed in with the red dot.
 - Feed, New and Search: layouts proposed in words, waiting for answers before drawing. New keeps its data from Apple Music (RSS charts, iTunes Search).
@@ -83,7 +88,7 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 ## Next, in order
 
 1. Get answers on the three open Dot points above.
-2. Agree the Feed, New and Search layouts, then draw them in Dot one at a time, then Live.
+2. Get feedback on Feed (D5, D6). Then draw New, then Search, then Live, each approved before the next.
 3. Only when the screens are approved: rebuild `desktop/src/App.tsx` to the Dot design. Push with `[build]` only when asked.
 4. Glass, after that.
 

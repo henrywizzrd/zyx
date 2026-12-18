@@ -20,14 +20,18 @@
 
 - The latest YouTube build on a real PC. See [[YouTube playback]].
 
-## Rust candidates (proposed 2026-12-19, not approved)
+## Rust work (approved 2026-12-19, for the code stage)
 
 - Covers: `music_cover` sends the full embedded picture every time; make small thumbnails in Rust and keep them in a disk cache.
 - Status: `music.ts` asks `music_status` every 250 ms; Rust could send an event only when something changes.
-- Search over the local library done in Rust as you type.
+- Search over the local library (Library page) done in Rust as you type.
 - Lyrics: parse and time them in Rust, send the current line as an event.
 - Disk cache for chart, feed and search answers, so pages open instantly and refresh behind.
 - Not proposed: drawing the interface itself in Rust (drops the WebView, a full rewrite).
+
+## New: playing Apple Music chart songs
+
+- Apple's chart gives title, artist, album and artwork, no YouTube id. To play: search YouTube Music for "title artist", take the best song match, remember the pair so the next play skips the search. Show which video was picked. A wrong match must be easy to report.
 
 ## Later
 
