@@ -21,6 +21,7 @@ struct OfflineSection: View {
     @Binding var dragging: Bool
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var library
+    @Environment(AppModel.self) private var model
     @Environment(\.dot) private var dot
     @State private var adding = false
     /// What to do once the Add music popup has gone (a picker or a prompt can't open while it is leaving).
@@ -87,11 +88,14 @@ struct OfflineSection: View {
             } message: {
                 Text(report ?? "")
             }
-            .confirmationDialog(songActionsTitle, isPresented: songActionsShown, titleVisibility: .visible) {
-                Button("Edit song") { SongEdits.shared.startEditing(songActions) }
-                Button("Delete from this iPhone", role: .destructive, action: deleteChosenSong)
-            } message: {
-                Text("Drag the song onto another song or a playlist to group them.")
+            // a sheet from the bottom (mock board 30): the system popup floated off the song it was for (18/12)
+            .sheet(isPresented: songActionsShown) {
+                if let id = songActions, let song = store.song(id) {
+                    OfflineSongSheet(song: song) { withAnimation(.easeOut(duration: 0.2)) { store.delete(id) } }
+                        .zyx(model)
+                        .presentationDetents([.height(330)])
+                        .presentationCornerRadius(32)
+                }
             }
     }
 
@@ -111,11 +115,6 @@ struct OfflineSection: View {
 
     private var songActionsShown: Binding<Bool> {
         Binding(get: { songActions != nil }, set: { if !$0 { songActions = nil } })
-    }
-
-    private var songActionsTitle: String {
-        guard let id = songActions, let song = store.song(id) else { return "Song" }
-        return song.title
     }
 
     private func liveChanged(_ on: Bool) {
@@ -612,5 +611,60 @@ struct AudioFilePicker: UIViewControllerRepresentable {
 
         func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) { done(urls) }
         func documentPickerWasCancelled(_ controller: UIDocumentPickerViewController) { done(nil) }
+    }
+}
+
+/// What a held song can do (mock board 30): its cover and name, then Edit song and Delete from this iPhone.
+struct OfflineSongSheet: View {
+    let song: OfflineStore.Song
+    let delete: () -> Void
+    @Environment(\.dot) private var dot
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 12) {
+                OfflineCover(song: song).frame(width: 56, height: 56)
+                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(song.title).font(.dot(19, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    Text(song.artist).font(.dot(14)).foregroundStyle(dot.text2).lineLimit(1)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.bottom, 4)
+            row("pencil", "Edit song", "Cover, name, artist, lyrics", tint: dot.text) {
+                dismiss()
+                SongEdits.shared.startEditing(song.id)
+            }
+            row("trash", "Delete from ZYX", "The file in the Files app stays", tint: dot.red) {
+                dismiss()
+                delete()
+            }
+            Text("Tip: drag a song onto another song or a playlist to group them.")
+                .font(.dot(13)).foregroundStyle(dot.text2).padding(.horizontal, 4)
+        }
+        .padding(.horizontal, 20)
+        .padding(.top, 24)
+        .frame(maxHeight: .infinity, alignment: .top)
+        .background(dot.bg.ignoresSafeArea())
+    }
+
+    private func row(_ symbol: String, _ title: String, _ sub: String, tint: Color, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: 14) {
+                Image(systemName: symbol).font(.system(size: 17, weight: .semibold)).foregroundStyle(tint)
+                    .frame(width: 42, height: 42).background(DotRecessed(radius: 21))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(title).font(.dot(18, bold: true)).foregroundStyle(tint)
+                    Text(sub).font(.dot(13)).foregroundStyle(dot.text2)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(12)
+            .background(DotRaised(radius: 20))
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(DotPressStyle())
     }
 }
