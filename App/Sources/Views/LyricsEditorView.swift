@@ -31,7 +31,8 @@ struct LyricsEditorView: View {
 
     private var song: OfflineStore.Song? { OfflineStore.shared.song(id) }
     private var duration: Double { max(engine.current == id ? engine.duration : 0, song?.duration ?? 0, 1) }
-    private var now: Double { scrub ?? (engine.current == id ? engine.position : 0) }
+    private var now: Double { scrub ?? (engine.current == id ? engine.liveTime() : 0) }
+    private var moving: Bool { scrub == nil && engine.current == id && engine.isPlaying }
     private var textLines: [String] {
         text.split(whereSeparator: \.isNewline).map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty }
     }
@@ -145,6 +146,14 @@ struct LyricsEditorView: View {
 
     /// The ruler, the waveform and the blocks, moving under a red line fixed in the middle.
     private var timeline: some View {
+        // redrawn on every screen frame while the song plays, so it glides instead of stepping every half second
+        TimelineView(.animation(minimumInterval: nil, paused: !moving)) { _ in
+            timelineFrame
+        }
+        .frame(height: 140)
+    }
+
+    private var timelineFrame: some View {
         GeometryReader { g in
             let w = g.size.width
             let mid = w / 2

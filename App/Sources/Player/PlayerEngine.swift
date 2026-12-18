@@ -55,6 +55,8 @@ final class PlayerEngine {
     /// The player of the song that is on. A song that comes in over the end of the one before starts on the other
     /// player (`tailPlayer`), and the two swap: the old song goes on playing its last seconds as the tail.
     @ObservationIgnored private var player = AVPlayer()
+    /// Where a seek is going, until the player gets there (`liveTime` reads it meanwhile, so nothing jumps back).
+    @ObservationIgnored private var seekTarget: Double?
     @ObservationIgnored private var tailPlayer = AVPlayer()
     @ObservationIgnored private var tailFade: Task<Void, Never>?
     @ObservationIgnored private var crossObserver: Any?
@@ -175,6 +177,14 @@ final class PlayerEngine {
         }
         ensureTitles([id])
         return true
+    }
+
+    /// The exact playing time, read from the player itself: `position` changes only twice a second, which made
+    /// anything drawn from it move in jumps (the lyric timeline, 18/12).
+    func liveTime() -> Double {
+        if let seekTarget { return seekTarget }
+        let t = player.currentTime().seconds
+        return t.isFinite ? t : position
     }
 
     func togglePlay() {
@@ -501,8 +511,12 @@ final class PlayerEngine {
         let target = duration > 0 ? min(max(seconds, 0), duration - 0.5) : max(seconds, 0)
         position = target
         endHandled = false
+        seekTarget = target
         player.seek(to: CMTime(seconds: target, preferredTimescale: 600)) { [weak self] _ in
-            Task { @MainActor [weak self] in self?.updateNowPlaying() }
+            Task { @MainActor [weak self] in
+                if self?.seekTarget == target { self?.seekTarget = nil }
+                self?.updateNowPlaying()
+            }
         }
     }
 
