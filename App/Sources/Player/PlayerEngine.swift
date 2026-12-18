@@ -945,6 +945,9 @@ final class PlayerEngine {
     private func tick(_ seconds: Double) {
         guard seconds.isFinite else { return }
         position = duration > 0 ? min(seconds, duration) : seconds
+        if let id = queue.current, OfflineStore.isLocal(id) {
+            OfflineStats.shared.tick(id: id, position: position, playing: isPlaying)
+        }
     }
 
     /// A call or another app took the audio. Resume afterwards if we were playing and iOS says it is fine.

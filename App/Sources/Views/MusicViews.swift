@@ -51,7 +51,9 @@ extension View {
         .navigationDestination(for: LogRoute.self) { _ in LogView() }
         .navigationDestination(for: OfflineRoute.self) { route in
             switch route {
-            case .list(let id): OfflineListView(id: id).logsShown("offline playlist")
+            case .list(let id): OfflineListView(id: id).logsShown(id == OfflineStore.likedID ? "offline liked songs" : "offline playlist")
+            case .all: OfflineAllView().logsShown("your music (offline)")
+            case .mostPlayed: OfflineMostPlayedView().logsShown("most played (offline)")
             }
         }
     }

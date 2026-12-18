@@ -1,43 +1,18 @@
 import SwiftUI
 
-/// Home › Song before any music (mock board H-A v2, 18/12, Tyson): a link to today's chart on New, the Offline
-/// music card with Import music from Files, and How it works in four steps, each with a small drawing of the real
-/// button so it is easy to find.
-struct HomeWelcome: View {
-    /// Opens New (today's chart).
-    let openNew: () -> Void
-    @Environment(UIState.self) private var ui
+/// Library › Offline music before any song (mock board ProEmpty, 18/12, Tyson): the profile stays on top, and under
+/// it the Offline music card with Import music from Files and How it works in three steps, each with a small
+/// drawing of the real button. (It sat on Home › Song first; Home is New and Feed, your music lives in Library.)
+struct OfflineWelcome: View {
+    /// Opens the Files picker.
+    let startImport: () -> Void
     @Environment(\.dot) private var dot
-    @AppStorage("about.country") private var country = ""
-    @AppStorage("library.offline") private var offline = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            chartLink
             importCard
             steps
         }
-    }
-
-    private var chartLink: some View {
-        Button(action: openNew) {
-            HStack(spacing: 12) {
-                Image(systemName: "chart.line.uptrend.xyaxis").font(.system(size: 15, weight: .semibold)).foregroundStyle(dot.text)
-                    .frame(width: 40, height: 40).background(DotRaised(radius: 20))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("See what's on top today").font(.dot(16, bold: true)).foregroundStyle(dot.text)
-                    Text("New › today's chart in \(NewSource.countryName(NewSource.region(country)))")
-                        .font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: "chevron.right").font(.system(size: 14, weight: .bold)).foregroundStyle(dot.text)
-            }
-            .padding(.horizontal, 12)
-            .padding(.vertical, 10)
-            .background(DotRecessed(radius: 20))
-            .contentShape(Rectangle())
-        }
-        .buttonStyle(DotPressStyle())
     }
 
     private var importCard: some View {
@@ -51,7 +26,7 @@ struct HomeWelcome: View {
             Text("Your music, on this iPhone").font(.dot(26, bold: true)).foregroundStyle(.white)
             Text("Songs you keep as files play here without internet, with your own covers and lyrics.")
                 .font(.dot(15)).foregroundStyle(.white.opacity(0.7))
-            Button(action: startImport) {
+            Button(action: begin) {
                 HStack(spacing: 8) {
                     Image(systemName: "folder.badge.plus").font(.system(size: 16, weight: .semibold))
                     Text("Import music from Files").font(.dot(17, bold: true))
@@ -71,9 +46,8 @@ struct HomeWelcome: View {
         VStack(alignment: .leading, spacing: 18) {
             Text("How it works").font(.dot(19, bold: true)).foregroundStyle(dot.text)
             step(1, "Keep your songs as audio files", "Save them in the Files app on this iPhone.") { formats }
-            step(2, "Open Library", "Your music shows here, with its playlists.") { dockPicture }
-            step(3, "Add your songs", "Tap + and choose the files. Pick as many as you like.") { addPicture }
-            step(4, "Group your songs", "Hold a song and drag it onto a playlist. Drop it on another song to start a new playlist.") { dragPicture }
+            step(2, "Add your songs", "Tap Import music from Files above, or + on this page. Pick as many as you like.") { addPicture }
+            step(3, "Group your songs", "Hold a song and drag it onto a playlist. Drop it on another song to start a new playlist.") { dragPicture }
         }
         .padding(16)
         .background(DotRaised(radius: 24))
@@ -195,11 +169,8 @@ struct HomeWelcome: View {
 
     // MARK: Actions
 
-    /// Library, with Offline music on, and the Files picker straight away.
-    private func startImport() {
-        offline = true
-        OfflineStore.shared.askImport = true
-        ui.tab = .library
-        Log.add(.ui, "home: Import music from Files (no music yet)")
+    private func begin() {
+        Log.add(.ui, "library: Import music from Files (no music yet)")
+        startImport()
     }
 }

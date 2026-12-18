@@ -5,6 +5,9 @@ import UniformTypeIdentifiers
 /// Offline music's pages.
 enum OfflineRoute: Hashable {
     case list(UUID)
+    /// Your music: everything, with search, filters and an order.
+    case all
+    case mostPlayed
 }
 
 /// Offline music (17/12, Tyson): music imported from the Files app. The folder button in Library's search row
@@ -20,6 +23,10 @@ struct OfflineSection: View {
     let visible: CGRect
     /// On while a song is lifted, so Library stops scrolling under the finger.
     @Binding var dragging: Bool
+    /// Set on the Your music page: every card, filtered, as cards. Left nil in Library, which shows the overview
+    /// (Continue, Your music, Recently added, Most played) and, while searching, the matches in Library's layout.
+    var full: OfflineFilter? = nil
+    var sort: OfflineSort = .recent
     @Environment(PlayerEngine.self) private var engine
     @Environment(LibraryStore.self) private var library
     @Environment(AppModel.self) private var model
@@ -38,6 +45,10 @@ struct OfflineSection: View {
     @GestureState private var live: Live?
     @State private var lifted: String?
     @State private var hover: String?
+    @State private var event: NewTab.Event?
+    @Environment(AccountStore.self) private var account
+    @AppStorage("about.country") private var country = ""
+    @AppStorage(NewSource.key) private var sourceRaw = NewSource.youtube.rawValue
 
     private enum AfterSheet { case importFiles, createList }
 
@@ -98,7 +109,7 @@ struct OfflineSection: View {
                 if let id = songActions, let song = store.song(id) {
                     OfflineSongSheet(song: song) { withAnimation(.easeOut(duration: 0.2)) { store.delete(id) } }
                         .zyx(model)
-                        .presentationDetents([.height(330)])
+                        .presentationDetents([.height(400)])
                         .presentationCornerRadius(32)
                 }
             }
@@ -162,28 +173,116 @@ struct OfflineSection: View {
 
     private var listsShown: [OfflineStore.List] {
         var lists = store.lists.filter { query.isEmpty || $0.name.localizedCaseInsensitiveContains(query) }
-        if alphabetical { lists.sort { $0.name.localizedStandardCompare($1.name) == .orderedAscending } }
+        if alphabetical || (full != nil && sort == .az) {
+            lists.sort { $0.name.localizedStandardCompare($1.name) == .orderedAscending }
+        }
         return lists
     }
 
     private var songsShown: [OfflineStore.Song] {
-        var songs = store.loose.filter {
+        var songs = (full == .songs ? store.songs : store.loose).filter {
             query.isEmpty || $0.title.localizedCaseInsensitiveContains(query) || $0.artist.localizedCaseInsensitiveContains(query)
         }
-        if alphabetical { songs.sort { $0.title.localizedStandardCompare($1.title) == .orderedAscending } }
+        if full != nil {
+            switch sort {
+            case .recent: songs.sort { $0.added > $1.added }
+            case .az: songs.sort { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
+            case .played:
+                let stats = OfflineStats.shared
+                songs.sort { stats.count($0.id) > stats.count($1.id) }
+            }
+        } else if alphabetical {
+            songs.sort { $0.title.localizedStandardCompare($1.title) == .orderedAscending }
+        }
         return songs
     }
 
-    /// "l:<playlist>", "s:<song>", then "add" (left out while searching).
+    /// Cards in two columns (Your music) rather than Library's layout (search results).
+    private var cards: Bool { full != nil || query.isEmpty }
+
+    private var likedShown: Bool { query.isEmpty || "Liked Songs".localizedCaseInsensitiveContains(query) }
+
+    /// "liked", "l:<playlist>", "s:<song>", then "add" or "more".
     private var keys: [String] {
-        listsShown.map { "l:" + $0.id.uuidString } + songsShown.map { "s:" + $0.id } + (query.isEmpty ? ["add"] : [])
+        let lists = listsShown.map { "l:" + $0.id.uuidString }
+        let songs = songsShown.map { "s:" + $0.id }
+        switch full {
+        case .all?: return (likedShown ? ["liked"] : []) + lists + songs
+        case .playlists?: return (likedShown ? ["liked"] : []) + lists
+        case .songs?: return songs
+        case nil:
+            guard query.isEmpty else { return lists + songs }
+            // Library: six cards at most, two to a row (mock ProA2). Over six, the sixth is "N more"; under six, a +.
+            let all = ["liked"] + lists + songs
+            if all.count > 6 { return Array(all.prefix(5)) + ["more"] }
+            return all.count < 6 ? all + ["add"] : all
+        }
+    }
+
+    /// How many the "more" card stands for, and covers of songs behind it.
+    private var moreCount: Int { 1 + store.lists.count + store.loose.count - 5 }
+    private var moreCovers: [OfflineStore.Song] {
+        let hidden = Array(store.loose.dropFirst(max(0, 4 - store.lists.count)).prefix(3))
+        return hidden.isEmpty ? Array(store.songs.suffix(3)) : hidden
     }
 
     @ViewBuilder private var grid: some View {
+        if full == nil, query.isEmpty {
+            if store.songs.isEmpty {
+                OfflineWelcome { importing = true }
+            } else {
+                overview
+            }
+        } else {
+            listing
+        }
+    }
+
+    /// Library with music (mock ProA2): the event line, Continue, Your music, Recently added, Most played.
+    private var overview: some View {
+        VStack(alignment: .leading, spacing: 16) {
+            if let event { LibraryEventRow(event: event) }
+            OfflineContinueCard()
+            OfflineHeader(title: "Your music")
+            cardGrid(keys)
+            if store.lists.isEmpty {
+                Text("Hold a song and drop it on another to make a playlist.")
+                    .font(.dot(13)).foregroundStyle(dot.text2)
+                    .multilineTextAlignment(.center)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 12).padding(.horizontal, 14)
+                    .background(DotRecessed(radius: 18))
+            }
+            OfflineRecentRow { importing = true }
+            OfflineMostPlayedPreview()
+        }
+        .task(id: "\(sourceRaw)-\(country)") {
+            let source = NewSource(rawValue: sourceRaw) ?? .youtube
+            let found = await LibraryEventRow.load(account: account, source: source, region: NewSource.region(country))
+            withAnimation(.easeOut(duration: 0.2)) { event = found }
+        }
+    }
+
+    private func cardGrid(_ shown: [String]) -> some View {
+        LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+            ForEach(shown, id: \.self) { cell($0) }
+        }
+    }
+
+    @ViewBuilder private var listing: some View {
         let shown = keys
         if shown.isEmpty {
-            Text("Nothing here matches \"\(query)\".").font(.dot(16)).foregroundStyle(dot.text2).padding(.vertical, 12)
+            Text(query.isEmpty ? "Nothing here yet." : "Nothing here matches \"\(query)\".")
+                .font(.dot(16)).foregroundStyle(dot.text2).padding(.vertical, 12)
         }
+        if cards {
+            cardGrid(shown)
+        } else {
+            layoutGrid(shown)
+        }
+    }
+
+    @ViewBuilder private func layoutGrid(_ shown: [String]) -> some View {
         switch layout {
         case .list:
             LazyVStack(spacing: 8) { ForEach(shown, id: \.self) { cell($0) } }
@@ -201,7 +300,21 @@ struct OfflineSection: View {
     }
 
     @ViewBuilder private func cell(_ key: String) -> some View {
-        if key == "add" {
+        if key == "liked" {
+            NavigationLink(value: OfflineRoute.list(OfflineStore.likedID)) {
+                OfflineCard(title: "Liked Songs", sub: "Playlist · \(store.liked.count)", art: OfflineLikedArt())
+            }
+            .buttonStyle(DotPressStyle())
+            .modifier(Measured(key: key, frames: frames))
+            .overlay { if hover == key { dropRing } }
+        } else if key == "more" {
+            NavigationLink(value: OfflineRoute.all) { OfflineMoreCard(count: moreCount, covers: moreCovers) }
+                .buttonStyle(DotPressStyle())
+        } else if key == "add", cards {
+            Button { adding = true } label: { OfflineAddCard() }
+                .buttonStyle(DotPressStyle())
+                .accessibilityLabel("Add music")
+        } else if key == "add" {
             Button { adding = true } label: {
                 LibraryTile(layout: layout, title: "Add music", sub: "Playlist or files", art:
                     RoundedRectangle(cornerRadius: 12, style: .continuous)
@@ -237,15 +350,23 @@ struct OfflineSection: View {
         }
     }
 
-    private var small: Bool { layout == .list || layout == .columns }
+    private var small: Bool { !cards && (layout == .list || layout == .columns) }
 
-    private func songTile(_ song: OfflineStore.Song) -> some View {
-        LibraryTile(layout: layout, title: song.title, sub: song.artist, art: OfflineCover(song: song))
+    @ViewBuilder private func songTile(_ song: OfflineStore.Song) -> some View {
+        if cards {
+            OfflineCard(title: song.title, sub: song.artist, art: OfflineCover(song: song))
+        } else {
+            LibraryTile(layout: layout, title: song.title, sub: song.artist, art: OfflineCover(song: song))
+        }
     }
 
-    private func listTile(_ list: OfflineStore.List) -> some View {
-        LibraryTile(layout: layout, title: list.name, sub: list.songIDs.count == 1 ? "1 song" : "\(list.songIDs.count) songs",
-                    art: OfflineListCover(list: list))
+    @ViewBuilder private func listTile(_ list: OfflineStore.List) -> some View {
+        if cards {
+            OfflineCard(title: list.name, sub: "Playlist · \(list.songIDs.count)", art: OfflineListCover(list: list))
+        } else {
+            LibraryTile(layout: layout, title: list.name, sub: list.songIDs.count == 1 ? "1 song" : "\(list.songIDs.count) songs",
+                        art: OfflineListCover(list: list))
+        }
     }
 
     private var dropRing: some View {
@@ -298,7 +419,7 @@ struct OfflineSection: View {
         // only cards on the page now (a song moved into a playlist keeps its last place in the list of frames)
         let onPage = Set(keys)
         let found = frames.byKey.first {
-            $0.key != key && $0.key != "add" && onPage.contains($0.key) && $0.value.contains(point)
+            $0.key != key && $0.key != "add" && $0.key != "more" && onPage.contains($0.key) && $0.value.contains(point)
         }?.key
         guard found != hover else { return }
         if found != nil { UISelectionFeedbackGenerator().selectionChanged() }
@@ -312,6 +433,9 @@ struct OfflineSection: View {
         if distance <= 8 {
             // held without moving: the song's actions
             songActions = songID
+        } else if target == "liked" {
+            withAnimation(.spring(duration: 0.3, bounce: 0.1)) { store.like(songID) }
+            UINotificationFeedbackGenerator().notificationOccurred(.success)
         } else if let target, target.hasPrefix("s:") {
             let other = String(target.dropFirst(2))
             withAnimation(.spring(duration: 0.3, bounce: 0.1)) {
@@ -348,6 +472,7 @@ struct OfflineSection: View {
         if live != nil, moved {
             let text: String = {
                 guard let hover else { return "Drop on a song or a playlist" }
+                if hover == "liked" { return "Drop into Liked Songs" }
                 if hover.hasPrefix("s:") { return "Drop to make a playlist" }
                 let name = UUID(uuidString: String(hover.dropFirst(2))).flatMap { store.list($0)?.name } ?? "the playlist"
                 return "Drop into \(name)"
@@ -529,6 +654,8 @@ struct OfflineListView: View {
 
     private var store: OfflineStore { OfflineStore.shared }
     private var square: Bool { coverStyle == PlaylistCover.square.rawValue }
+    /// Offline music's Liked Songs, shown as a playlist page.
+    private var isLiked: Bool { id == OfflineStore.likedID }
 
     var body: some View {
         let list = store.list(id)
@@ -578,7 +705,9 @@ struct OfflineListView: View {
 
     /// The first song with a cover gives the playlist its picture; the four first songs when none has one.
     @ViewBuilder private func picture(_ songs: [OfflineStore.Song], list: OfflineStore.List?) -> some View {
-        if let first = songs.first(where: \.hasCover) {
+        if isLiked {
+            OfflineLikedArt(size: square ? 64 : 90)
+        } else if let first = songs.first(where: \.hasCover) {
             CoverImage(id: first.id, radius: 0, large: true)
         } else if let list {
             OfflineListCover(list: list)
@@ -616,7 +745,7 @@ struct OfflineListView: View {
         HStack {
             DotRoundButton(symbol: "chevron.left", label: "Back") { dismiss() }
             Spacer()
-            if list != nil {
+            if list != nil, !isLiked {
                 Menu {
                     Button { newName = list?.name ?? ""; renaming = true } label: { Label("Rename", systemImage: "pencil") }
                     Button(role: .destructive) { deleting = true } label: { Label("Delete playlist", systemImage: "trash") }
@@ -636,7 +765,7 @@ struct OfflineListView: View {
         let minutes = Int((seconds / 60).rounded())
         let count = songs.count == 1 ? "1 song" : "\(songs.count) songs"
         return VStack(alignment: square ? .center : .leading, spacing: 4) {
-            Text("Offline playlist").font(.dot(13, bold: true)).foregroundStyle(dot.text2)
+            Text(isLiked ? "Offline music" : "Offline playlist").font(.dot(13, bold: true)).foregroundStyle(dot.text2)
             Text(list?.name ?? "Playlist").font(.dot(42, bold: true)).foregroundStyle(dot.text)
                 .lineLimit(2).minimumScaleFactor(0.6)
                 .multilineTextAlignment(square ? .center : .leading)
@@ -681,8 +810,11 @@ struct OfflineListView: View {
             Button { adding = true } label: {
                 HStack(spacing: 10) {
                     Image(systemName: "plus").font(.system(size: 15, weight: .bold))
-                    Text(empty ? "No songs yet. Tap to add some, or drag songs here on the Offline music page"
-                               : "Tap to add songs, or drag them here on the Offline music page")
+                    Text(isLiked
+                         ? (empty ? "No liked songs yet. Tap to add some, or tap the heart in the player"
+                                  : "Tap to add songs, or tap the heart in the player")
+                         : (empty ? "No songs yet. Tap to add some, or drag songs here on the Offline music page"
+                                  : "Tap to add songs, or drag them here on the Offline music page"))
                         .font(.dot(14)).multilineTextAlignment(.leading)
                     Spacer(minLength: 0)
                 }
@@ -728,7 +860,8 @@ struct OfflineListView: View {
         .contextMenu {
             Button { SongEdits.shared.startEditing(song.id) } label: { Label("Edit song", systemImage: "pencil") }
             Button { withAnimation { store.takeOut(song.id, from: id) } } label: {
-                Label("Take out of playlist", systemImage: "arrow.up.right.square")
+                Label(isLiked ? "Remove from Liked Songs" : "Take out of playlist",
+                      systemImage: isLiked ? "heart.slash" : "arrow.up.right.square")
             }
             Button(role: .destructive) { withAnimation { store.delete(song.id) } } label: {
                 Label("Delete from ZYX", systemImage: "trash")
@@ -836,6 +969,12 @@ struct OfflineSongSheet: View {
             row("pencil", "Edit song", "Cover, name, artist, lyrics", tint: dot.text) {
                 dismiss()
                 SongEdits.shared.startEditing(song.id)
+            }
+            let liked = OfflineStore.shared.isLiked(song.id)
+            row(liked ? "heart.slash" : "heart", liked ? "Remove from Liked Songs" : "Add to Liked Songs",
+                "Offline music's own Liked Songs", tint: dot.text) {
+                OfflineStore.shared.toggleLike(song.id)
+                dismiss()
             }
             row("trash", "Delete from ZYX", "The file in the Files app stays", tint: dot.red) {
                 dismiss()

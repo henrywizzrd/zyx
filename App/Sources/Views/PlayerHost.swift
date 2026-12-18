@@ -491,10 +491,10 @@ struct OneHandPlayer: View {
 
     private var actions: some View {
         let id = engine.current ?? ""
-        let liked = store.song(id).isLiked
+        let liked = Likes.isLiked(id, in: store)
         return HStack(spacing: 0) {
             small(liked ? "heart.fill" : "heart", liked ? "Remove from Liked" : "Like", color: liked ? dot.red : dot.text) {
-                _ = store.update { $0.toggleLike(id) }
+                Likes.toggle(id, in: store)
             }
             small("quote.bubble", "Lyrics") { openLyrics() }
             small("list.bullet", "Queue") { showQueue = true }

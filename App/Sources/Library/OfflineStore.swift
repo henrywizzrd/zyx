@@ -40,7 +40,16 @@ final class OfflineStore {
     private struct Saved: Codable {
         var songs: [Song] = []
         var lists: [List] = []
+        /// Liked offline songs, newest first (18/12, Tyson: their own Liked Songs, apart from YouTube's).
+        /// Optional so files saved before it still load.
+        var liked: [String]?
     }
+
+    /// Offline Liked Songs as a playlist page: this ID stands for it wherever a playlist ID goes.
+    nonisolated static let likedID = UUID(uuidString: "00000000-0000-0000-0000-00000000004C")!
+    /// Songs hearted in Offline music, newest first. Not a playlist: a liked song still shows loose and in its
+    /// playlist.
+    private(set) var liked: [String] = []
 
     /// Every song imported, in the order it came in.
     private(set) var songs: [Song] = []
@@ -71,6 +80,7 @@ final class OfflineStore {
            let saved = try? JSONDecoder().decode(Saved.self, from: data) {
             songs = saved.songs
             lists = saved.lists
+            liked = saved.liked ?? []
         }
         // songs imported before Edit song: their key and original facts from what they have now
         var filled = false
@@ -85,7 +95,32 @@ final class OfflineStore {
     }
 
     func song(_ id: String) -> Song? { songs.first { $0.id == id } }
-    func list(_ id: UUID) -> List? { lists.first { $0.id == id } }
+    func list(_ id: UUID) -> List? {
+        if id == Self.likedID { return List(id: id, name: "Liked Songs", songIDs: liked, created: .distantPast) }
+        return lists.first { $0.id == id }
+    }
+
+    // MARK: Liked
+
+    func isLiked(_ id: String) -> Bool { liked.contains(id) }
+
+    func like(_ id: String) {
+        guard song(id) != nil, !liked.contains(id) else { return }
+        liked.insert(id, at: 0)
+        save()
+        Log.add(.ui, "offline: song liked (\(liked.count) liked)")
+    }
+
+    func unlike(_ id: String) {
+        guard liked.contains(id) else { return }
+        liked.removeAll { $0 == id }
+        save()
+        Log.add(.ui, "offline: song unliked (\(liked.count) liked)")
+    }
+
+    func toggleLike(_ id: String) {
+        if isLiked(id) { unlike(id) } else { like(id) }
+    }
 
     /// Songs not in any playlist, in the order they came in.
     var loose: [Song] {
@@ -266,6 +301,7 @@ final class OfflineStore {
         try? FileManager.default.removeItem(at: Self.originalCoverURL(id))
         songs.removeAll { $0.id == id }
         for k in lists.indices { lists[k].songIDs.removeAll { $0 == id } }
+        liked.removeAll { $0 == id }
         save()
         Log.add(.ui, "offline: song deleted")
     }
@@ -283,6 +319,7 @@ final class OfflineStore {
 
     /// Moves the song into the playlist (out of any other one).
     func move(_ songID: String, into listID: UUID) {
+        if listID == Self.likedID { like(songID); return }
         for k in lists.indices where lists[k].id != listID { lists[k].songIDs.removeAll { $0 == songID } }
         guard let k = lists.firstIndex(where: { $0.id == listID }), !lists[k].songIDs.contains(songID) else { return }
         lists[k].songIDs.append(songID)
@@ -292,6 +329,7 @@ final class OfflineStore {
 
     /// Takes the song out of its playlist: it shows loose on the page again.
     func takeOut(_ songID: String, from listID: UUID) {
+        if listID == Self.likedID { unlike(songID); return }
         guard let k = lists.firstIndex(where: { $0.id == listID }) else { return }
         lists[k].songIDs.removeAll { $0 == songID }
         save()
@@ -312,7 +350,7 @@ final class OfflineStore {
     }
 
     private func save() {
-        let snapshot = Saved(songs: songs, lists: lists)
+        let snapshot = Saved(songs: songs, lists: lists, liked: liked)
         do {
             try FileManager.default.createDirectory(at: LibraryStore.folder, withIntermediateDirectories: true)
             try JSONEncoder().encode(snapshot).write(to: Self.fileURL, options: .atomic)
