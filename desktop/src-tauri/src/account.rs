@@ -55,7 +55,7 @@ impl Store {
         let session = std::fs::read(&file).ok().and_then(|b| serde_json::from_slice::<Session>(&b).ok());
         let http = reqwest::Client::builder()
             .user_agent("ZYX-PC")
-            .timeout(std::time::Duration::from_secs(20))
+            .timeout(std::time::Duration::from_secs(45))
             .build()
             .expect("http client");
         Store { http, session: Mutex::new(session), file }

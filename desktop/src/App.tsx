@@ -4,7 +4,7 @@ import { Panel, type GlassMode } from "./glass";
 import { Icon } from "./icons";
 import { lShape, notchBottomLeft, notchBottomRight, rect } from "./shape";
 import { clock, localItem, useCover, useMusic, type Item, type Track } from "./music";
-import { logText, useLog } from "./log";
+import { log, logText, useLog } from "./log";
 import { countryName, inTauri, region, rpc, timeAgo, useAccount, type ChartSong, type NewTab, type Post, type Profile } from "./api";
 
 const win = () => (inTauri ? getCurrentWindow() : null);
@@ -52,14 +52,33 @@ function useFps() {
   return stat;
 }
 
-function useLoad<T>(key: string, load: () => Promise<T>) {
-  const [state, setState] = useState<{ data?: T; error?: string; loading: boolean }>({ loading: true });
+function useLoad<T>(key: string, load: () => Promise<T>, keep?: string) {
+  const [state, setState] = useState<{ data?: T; error?: string; loading: boolean }>(() => {
+    try {
+      const saved = keep ? localStorage.getItem(keep) : null;
+      if (saved) return { data: JSON.parse(saved) as T, loading: true };
+    } catch {
+      /* nothing kept */
+    }
+    return { loading: true };
+  });
   useEffect(() => {
     let live = true;
-    setState((s) => ({ ...s, loading: true }));
+    setState((s) => ({ ...s, error: undefined, loading: true }));
     load()
-      .then((data) => live && setState({ data, loading: false }))
-      .catch((e) => live && setState({ error: String(e), loading: false }));
+      .then((data) => {
+        if (!live) return;
+        setState({ data, loading: false });
+        try {
+          if (keep) localStorage.setItem(keep, JSON.stringify(data));
+        } catch {
+          /* not kept */
+        }
+      })
+      .catch((e) => {
+        log(`load ${key} failed: ${String(e)}`);
+        if (live) setState((s) => ({ data: s.data, error: String(e), loading: false }));
+      });
     return () => {
       live = false;
     };
@@ -272,7 +291,8 @@ export default function App() {
   const shown = music.loading ?? music.current;
   const shownArt = shown?.youtube ? shown.art : playingCover ?? undefined;
 
-  const chart = useLoad<NewTab>(`new-${where}`, () => rpc<NewTab>("new_tab", { p_source: "youtube", p_region: where }));
+  const [chartTry, setChartTry] = useState(0);
+  const chart = useLoad<NewTab>(`new-${where}-${chartTry}`, () => rpc<NewTab>("new_tab", { p_source: "youtube", p_region: where }), `zyx.chart.${where}`);
   const feed = useLoad<Post[]>(`feed-${account?.user_id ?? "guest"}-${tab}`, () => (tab === "feed" ? rpc<Post[]>("post_rows", { p_limit: 30 }) : Promise.resolve([])));
   const me = useLoad<Profile[]>(`me-${account?.user_id ?? ""}`, () => (account ? rpc<Profile[]>("profile_card", { p_user: account.user_id }) : Promise.resolve([])));
   const profile = me.data?.[0];
@@ -415,7 +435,10 @@ export default function App() {
               ) : (
                 <>
                   <div style={{ fontSize: 14, color: "var(--dim)" }}>#1 in {countryName(where)} on YouTube Music</div>
-                  <div style={{ fontSize: 30, fontWeight: 700, lineHeight: 1.15, marginTop: 8, display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{now?.title ?? (chart.loading ? "Loading the chart" : "No chart right now")}</div>
+                  <div style={{ fontSize: 30, fontWeight: 700, lineHeight: 1.15, marginTop: 8, display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{now?.title ?? (chart.loading ? "Loading the chart" : "Couldn't load the chart")}</div>
+                  {!now && !chart.loading && (
+                    <button className="chip" style={{ marginTop: 12, height: 36, padding: "0 16px", borderRadius: 18, fontSize: 14, fontWeight: 700 }} onClick={() => setChartTry((n) => n + 1)}>Try again</button>
+                  )}
                   <div style={{ fontSize: 15, color: "var(--dim)", marginTop: 22, maxWidth: 380, lineHeight: 1.5 }}>Press play on a chart song, or play the music on this PC: choose the folder you keep it in.</div>
                   <button className="row light" onClick={() => void music.pickFolder()} disabled={!inTauri || music.scanning}
                     style={{ marginTop: 16, height: 44, padding: "0 20px", borderRadius: 22, gap: 8, fontSize: 15, fontWeight: 700, opacity: inTauri ? 1 : 0.5 }}>
