@@ -67,13 +67,11 @@ struct NewView: View {
         let counts = tab.counts
         if let first = songs.first { hero(first) }
         if songs.count > 1 { trending(Array(songs.dropFirst()), total: counts?.songs ?? songs.count) }
-        if let fresh = tab.fresh, !fresh.isEmpty { freshThisWeek(fresh, total: counts?.fresh ?? fresh.count) }
+        // only when the chart really has new releases: one or two cards read as a broken row
+        if let fresh = tab.fresh, fresh.count >= 4 { freshThisWeek(fresh, total: counts?.fresh ?? fresh.count) }
         if let events = tab.events, !events.isEmpty { eventCard(events) }
         if let albums = tab.albums, !albums.isEmpty {
             shelf("Top albums", albums, kind: .albums, total: counts?.albums ?? albums.count, wide: false)
-        }
-        if let videos = tab.videos, !videos.isEmpty {
-            shelf("Top music videos", videos, kind: .videos, total: counts?.videos ?? videos.count, wide: true)
         }
         if let playlists = tab.playlists, !playlists.isEmpty {
             shelf("Top playlists", playlists, kind: .playlists, total: counts?.playlists ?? playlists.count, wide: false)
