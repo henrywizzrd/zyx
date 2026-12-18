@@ -2,7 +2,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { open } from "@tauri-apps/plugin-dialog";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { inTauri } from "./api";
-import { log } from "./log";
+import { log, pullRust } from "./log";
 
 export type Track = { path: string; title: string; artist: string; album: string; seconds: number };
 export type Library = { folder?: string | null; tracks: Track[] };
@@ -62,10 +62,13 @@ export function useMusic() {
   const playing = useRef(false);
   const ask = useRef(0);
   const failures = useRef(0);
+  const ticks = useRef(0);
 
   useEffect(() => {
     if (!inTauri) return;
     invoke<Library>("music_library").then(setLibrary).catch(() => {});
+    const id = window.setTimeout(() => void import("./youtube").then((m) => m.warmUp()), 1500);
+    return () => window.clearTimeout(id);
   }, []);
 
   const playAt = useCallback(async (i: number) => {
@@ -127,6 +130,7 @@ export function useMusic() {
       if (stop) return;
       try {
         const s = await invoke<Status>("music_status");
+        if (++ticks.current % 8 === 0) void pullRust();
         setStatus(s);
         if (s.path && s.ended && playing.current) {
           playing.current = false;

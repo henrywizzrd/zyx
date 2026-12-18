@@ -3,9 +3,8 @@ use rodio::{Decoder, DeviceSinkBuilder, Player};
 use serde::{Deserialize, Serialize};
 use std::fs::File;
 use std::path::{Path, PathBuf};
-use std::io::Cursor;
 use std::sync::atomic::{AtomicU64, Ordering};
-use std::sync::{mpsc, Mutex};
+use std::sync::{mpsc, Arc, Mutex};
 use std::time::Duration;
 
 const EXTENSIONS: [&str; 9] = ["mp3", "m4a", "aac", "flac", "wav", "ogg", "aif", "aiff", "alac"];
@@ -40,7 +39,7 @@ pub struct Audio {
     current: Mutex<Option<(String, f64)>>,
     library: Mutex<Library>,
     file: PathBuf,
-    ticket: AtomicU64,
+    ticket: Arc<AtomicU64>,
 }
 
 fn open_player() -> Result<Player, String> {
@@ -106,7 +105,7 @@ impl Audio {
     pub fn new(dir: PathBuf) -> Self {
         let file = dir.join("library.json");
         let library = std::fs::read(&file).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default();
-        Audio { player: Mutex::new(None), current: Mutex::new(None), library: Mutex::new(library), file, ticket: AtomicU64::new(0) }
+        Audio { player: Mutex::new(None), current: Mutex::new(None), library: Mutex::new(library), file, ticket: Arc::new(AtomicU64::new(0)) }
     }
 
     pub fn library(&self) -> Library {
@@ -172,19 +171,19 @@ impl Audio {
         self.ticket.load(Ordering::SeqCst) == ticket
     }
 
-    pub fn play_bytes(&self, ticket: u64, key: String, bytes: Vec<u8>, seconds_hint: f64) -> Result<(), String> {
+    pub fn ticket_handle(&self) -> Arc<AtomicU64> {
+        self.ticket.clone()
+    }
+
+    /// Plays a song already opened by a decoder (a YouTube song still downloading). YouTube says how long the song
+    /// is; the decoder's own figure is wrong for picture+sound files.
+    pub fn play_decoder<R>(&self, ticket: u64, key: String, decoder: Decoder<R>, seconds_hint: f64) -> Result<(), String>
+    where
+        R: std::io::Read + std::io::Seek + Send + Sync + 'static,
+    {
         if !self.is_current(ticket) {
             return Ok(());
         }
-        let len = bytes.len() as u64;
-        let decoder = Decoder::builder()
-            .with_data(Cursor::new(bytes))
-            .with_byte_len(len)
-            .with_seekable(true)
-            .with_hint("mp4")
-            .build()
-            .map_err(|e| format!("can't read this song: {e}"))?;
-        // YouTube says how long the song is; the decoder's own figure is wrong for video+audio files
         let seconds = if seconds_hint > 0.0 { seconds_hint } else { rodio::Source::total_duration(&decoder).map(|d| d.as_secs_f64()).unwrap_or(0.0) };
         self.with_player(|p| {
             p.clear();

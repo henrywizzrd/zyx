@@ -102,6 +102,10 @@ async function why(yt: Innertube, id: string): Promise<string> {
  */
 export async function playYouTube(id: string, wanted: () => boolean, log: (m: string) => void = note): Promise<void> {
   log(`youtube: play ${id}`);
+  if (await invoke<boolean>("yt_play_kept", { id }).catch(() => false)) {
+    await pullRust();
+    return;
+  }
   const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
   const first = preferred();
   const order = first ? [first, ...CLIENTS.filter((c) => c !== first)] : [...CLIENTS];
@@ -162,4 +166,10 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
     throw new Unplayable(`YouTube gave no link (${reason}) [${errors.join(" | ")}]`);
   }
   throw new Unplayable(`YouTube refused the audio [${errors.join(" | ")}]`);
+}
+
+/** Gets the YouTube session ready ahead of the first play (downloading YouTube's player code is the slow part). */
+export function warmUp() {
+  const t0 = Date.now();
+  getSession().then(() => note(`youtube: session ready in ${Date.now() - t0} ms`), (e) => note(`youtube: session failed: ${String(e)}`));
 }

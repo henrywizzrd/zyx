@@ -85,6 +85,11 @@ async fn yt_play(yt: State<'_, YouTube>, audio: State<'_, Audio>, id: String, ur
 }
 
 #[tauri::command]
+async fn yt_play_kept(yt: State<'_, YouTube>, audio: State<'_, Audio>, id: String) -> Result<bool, String> {
+    yt.play_kept(&audio, &id).await
+}
+
+#[tauri::command]
 fn yt_log(yt: State<'_, YouTube>) -> Vec<String> {
     yt.take_log()
 }
@@ -102,7 +107,7 @@ pub fn run() {
         })
         .invoke_handler(tauri::generate_handler![
             account, sign_in, sign_out, rpc, music_library, music_scan, music_cover, music_play, music_toggle, music_seek,
-            music_volume, music_status, yt_fetch, yt_body, yt_play, yt_log
+            music_volume, music_status, yt_fetch, yt_body, yt_play, yt_play_kept, yt_log
         ])
         .run(tauri::generate_context!())
         .expect("error while running ZYX");
