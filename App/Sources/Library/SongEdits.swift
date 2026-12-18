@@ -107,7 +107,7 @@ final class SongEdits {
         case .none: offline.setCover(id, jpeg: nil)
         case .fromFile: offline.restoreCover(id)
         }
-        if cover != .keep { ImageCache.forget(song: id) }
+        if cover != .keep { CoverVersions.shared.changed(id) }
         let cleanAlbum = album.trimmingCharacters(in: .whitespacesAndNewlines)
         let keptLyrics = (lyrics?.isEmpty ?? true) ? nil : lyrics.map(Self.tidy)
         let key = song.key ?? OfflineStore.makeKey(song.title, song.duration)
@@ -240,7 +240,7 @@ final class SongEdits {
                 }
                 if row.has_cover, let jpeg = try? await account.getFile(coverPath(user, row.song_key)) {
                     offline.setCover(song.id, jpeg: jpeg)
-                    ImageCache.forget(song: song.id)
+                    CoverVersions.shared.changed(song.id)
                 }
                 byID[song.id] = Edit(key: row.song_key, album: row.album, lyrics: row.lyrics, updated: theirs)
                 taken += 1

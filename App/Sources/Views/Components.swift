@@ -10,19 +10,24 @@ struct CoverImage: View {
     var large = false
     /// In the player: a new song's cover fades in over the one before instead of replacing it at once.
     var fades = false
-    /// The picture and the song it belongs to (a reused row never shows the song before's cover).
-    @State private var image: (id: String, picture: UIImage)?
-    @State private var sharp: (id: String, picture: UIImage)?
+    /// The picture and the song (and cover version) it belongs to: a reused row never shows the song before's
+    /// cover, and a cover changed in Edit song never shows the old one.
+    @State private var image: (key: String, picture: UIImage)?
+    @State private var sharp: (key: String, picture: UIImage)?
     @Environment(LibraryStore.self) private var store
     @Environment(\.dot) private var dot
 
+    /// The song plus how many times its cover was changed in Edit song: a new key loads the cover again.
+    private var key: String { "\(id)#\(CoverVersions.shared.version(id))" }
+
     /// The sharp picture when asked for and ready, otherwise the list picture.
     private var picture: UIImage? {
+        let key = self.key
         if large {
-            if let sharp, sharp.id == id { return sharp.picture }
+            if let sharp, sharp.key == key { return sharp.picture }
             if let ready = ImageCache.peek(large: id) { return ready }
         }
-        if let image, image.id == id { return image.picture }
+        if let image, image.key == key { return image.picture }
         return ImageCache.peek(song: id)
     }
 
@@ -33,26 +38,44 @@ struct CoverImage: View {
                 // a cover already in memory shows in the first frame (no grey square while the cache is asked)
                 if let picture {
                     Image(uiImage: picture).resizable().scaledToFill()
-                        .id(fades ? id : "")
+                        .id(fades ? key : "")
                         .transition(.opacity)
                 }
             }
-            .animation(fades ? .easeInOut(duration: 0.45) : nil, value: picture == nil ? "" : id)
+            .animation(fades ? .easeInOut(duration: 0.45) : nil, value: picture == nil ? "" : key)
             .clipShape(RoundedRectangle(cornerRadius: radius, style: .continuous))
-            .task(id: id) {
+            .task(id: key) {
+                let key = self.key
                 let art = store.song(id).thumb.flatMap(URL.init(string:))
                 if let ready = ImageCache.peek(song: id) {
-                    image = (id, ready)
+                    image = (key, ready)
                 } else if let loaded = await ImageCache.shared.image(for: id, art: art) {
-                    image = (id, loaded)
+                    image = (key, loaded)
                 }
                 guard large else { return }
                 if let ready = ImageCache.peek(large: id) {
-                    sharp = (id, ready)
+                    sharp = (key, ready)
                 } else if let loaded = await ImageCache.shared.largeImage(for: id, art: art) {
-                    sharp = (id, loaded)
+                    sharp = (key, loaded)
                 }
             }
+    }
+}
+
+/// How many times each song's cover was changed in Edit song while the app runs. Covers on screen read it, so
+/// the mini player and the full player load the new cover at once (18/12: they kept showing none, or the old one).
+@MainActor
+@Observable
+final class CoverVersions {
+    static let shared = CoverVersions()
+    private var counts: [String: Int] = [:]
+
+    func version(_ id: String) -> Int { counts[id] ?? 0 }
+
+    /// The cover on disk changed: drop it from memory and let every view showing it load it again.
+    func changed(_ id: String) {
+        ImageCache.forget(song: id)
+        counts[id, default: 0] += 1
     }
 }
 
