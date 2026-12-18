@@ -49,7 +49,6 @@ struct HomeView: View {
                     Group {
                         switch page {
                         case .new: NewView()
-                        case .song: songSections
                         case .feed: FeedView()
                         }
                     }
@@ -65,7 +64,6 @@ struct HomeView: View {
             .coordinateSpace(name: "home")
             .scrollIndicators(.hidden)
             .modifier(HomeScrollReader { scrolled(to: $0) })
-            .refreshable { await reload(force: true) }
             // Home tapped in the dock: back to New, at the top
             .onChange(of: ui.homeTaps) { _, _ in
                 withAnimation(.spring(duration: 0.34, bounce: 0.1)) {
@@ -82,7 +80,6 @@ struct HomeView: View {
         .themePage()
         .toolbar(.hidden, for: .navigationBar)
         .musicDestinations()
-        .task { await reload(force: false) }
     }
 
     // MARK: Header and the New / Song / Feed switch
@@ -509,13 +506,13 @@ private struct HomeScrollKey: PreferenceKey {
 }
 
 /// The three pages of Home, left to right.
+/// Song is gone (18/12, Tyson): your music is in Library, Home is New and Feed.
 enum HomePage: String, CaseIterable {
-    case new, song, feed
+    case new, feed
 
     var label: String {
         switch self {
         case .new: "New"
-        case .song: "Song"
         case .feed: "Feed"
         }
     }
@@ -523,7 +520,6 @@ enum HomePage: String, CaseIterable {
     var symbol: String {
         switch self {
         case .new: "chart.line.uptrend.xyaxis"
-        case .song: "music.note"
         case .feed: "text.bubble.fill"
         }
     }

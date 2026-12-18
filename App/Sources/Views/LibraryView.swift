@@ -36,8 +36,8 @@ struct LibraryView: View {
     @State private var query = ""
     @AppStorage("library.layout") private var layoutRaw = Layout.covers2.rawValue   // lab default: big covers
     @AppStorage("library.az") private var alphabetical = false
-    /// Offline music on: the playlists give way to music imported from Files (17/12, Tyson), in the same layouts.
-    @AppStorage("library.offline") private var offline = false
+    /// Library is Offline music only (18/12, Tyson): nothing from YouTube is shown or loaded here.
+    private let offline = true
     @State private var offlineDragging = false
     /// The part of the screen Library's page shows, for the offline cards' drag.
     @State private var visible: CGRect = .zero
@@ -88,7 +88,7 @@ struct LibraryView: View {
     /// listening to, hours this month. A notch is cut from the bottom-right corner; followers and following sit in
     /// it, pressed into the page.
     private var hero: some View {
-        let banner = engine.current ?? store.history.first?.id
+        let banner = engine.current ?? OfflineStats.shared.lastID
         let hours = store.secondsThisMonth() / 3600
         let name = (me?["display_name"] as? String) ?? account.session?.username ?? "Guest"
         let tag = me?["tag"] as? String
@@ -219,19 +219,6 @@ struct LibraryView: View {
             .padding(.horizontal, 14)
             .frame(height: 46)
             .background(DotRecessed(radius: 23))
-            Button {
-                UISelectionFeedbackGenerator().selectionChanged()
-                Log.add(.ui, "library: offline music \(offline ? "off" : "on")")
-                withAnimation(.easeOut(duration: 0.18)) { offline.toggle() }
-            } label: {
-                Image(systemName: offline ? "folder.fill" : "folder")
-                    .font(.system(size: 18, weight: .semibold)).foregroundStyle(offline ? dot.bg : dot.text)
-                    .frame(width: 46, height: 46)
-                    .background { if offline { Circle().fill(dot.text) } else { DotRaised(radius: 23) } }
-            }
-            .buttonStyle(DotPressStyle())
-            .accessibilityLabel("Offline music")
-            .accessibilityAddTraits(offline ? .isSelected : [])
             Button { withAnimation(.easeOut(duration: 0.2)) { alphabetical.toggle() } } label: {
                 Group {
                     if alphabetical {
@@ -257,13 +244,8 @@ struct LibraryView: View {
             .accessibilityLabel("Layout: \(layout.label)")
         }
 
-        if offline {
-            OfflineSection(layout: layout, alphabetical: alphabetical, query: query, visible: visible,
-                           dragging: $offlineDragging)
-                .transition(.opacity)
-        } else {
-            youTubePlaylists(layout)
-        }
+        OfflineSection(layout: layout, alphabetical: alphabetical, query: query, visible: visible,
+                       dragging: $offlineDragging)
     }
 
     /// Your playlists (from YouTube Music and your own) in the chosen layout.
