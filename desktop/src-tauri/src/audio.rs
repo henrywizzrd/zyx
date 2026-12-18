@@ -181,10 +181,11 @@ impl Audio {
             .with_data(Cursor::new(bytes))
             .with_byte_len(len)
             .with_seekable(true)
-            .with_hint("m4a")
+            .with_hint("mp4")
             .build()
             .map_err(|e| format!("can't read this song: {e}"))?;
-        let seconds = rodio::Source::total_duration(&decoder).map(|d| d.as_secs_f64()).unwrap_or(seconds_hint);
+        // YouTube says how long the song is; the decoder's own figure is wrong for video+audio files
+        let seconds = if seconds_hint > 0.0 { seconds_hint } else { rodio::Source::total_duration(&decoder).map(|d| d.as_secs_f64()).unwrap_or(0.0) };
         self.with_player(|p| {
             p.clear();
             p.append(decoder);

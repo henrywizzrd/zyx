@@ -105,14 +105,23 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
   const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
   const first = preferred();
   const order = first ? [first, ...CLIENTS.filter((c) => c !== first)] : [...CLIENTS];
+  // As ZYX Lab plays it: the 360p file that holds picture and sound together (YouTube serves that one whole; an
+  // audio-only link stops after its first megabyte). Only its sound is played. Audio-only stays as a last try.
+  const attempts: { client: Client; options: Record<string, string>; name: string }[] = [
+    ...order.map((client) => ({ client, name: `${client} 360p`, options: { type: "video+audio", quality: "360p", format: "mp4" } })),
+    ...(["IOS", "ANDROID"] as const).map((client) => ({ client, name: `${client} best`, options: { type: "video+audio", quality: "best", format: "mp4" } })),
+    ...order.map((client) => ({ client, name: `${client} audio`, options: { type: "audio", quality: "best", format: "mp4" } })),
+  ];
   const errors: string[] = [];
   let links = 0;
-  for (const client of order) {
+  const started = Date.now();
+  for (const { client, options, name } of attempts) {
+    if (Date.now() - started > 40000) break;
     if (!wanted()) return;
     const t0 = Date.now();
     try {
       const format = await withTimeout(
-        yt.getStreamingData(id, { type: "audio", quality: "best", format: "mp4", client } as never),
+        yt.getStreamingData(id, { ...options, client } as never),
         CLIENT_TIMEOUT,
         "getting the link",
       );
@@ -120,8 +129,8 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
       if (!url) throw new Error("no link");
       links += 1;
       const f = format as { approx_duration_ms?: number; content_length?: number; mime_type?: string; bitrate?: number };
-      log(`youtube: ${client} gave a link in ${Date.now() - t0} ms: ${f.mime_type}, ${f.bitrate} bps, ${f.content_length} bytes`);
-      log(`youtube: ${client} address: ${describe(url)}`);
+      log(`youtube: ${name} gave a link in ${Date.now() - t0} ms: ${f.mime_type}, ${f.bitrate} bps, ${f.content_length} bytes`);
+      log(`youtube: ${name} address: ${describe(url)}`);
       if (!wanted()) return;
       const ms = Number(f.approx_duration_ms ?? 0);
       try {
@@ -129,7 +138,7 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
       } finally {
         await pullRust();
       }
-      log(`youtube: ${client} playing`);
+      log(`youtube: ${name} playing`);
       try {
         localStorage.setItem(CLIENT_KEY, client);
       } catch {
@@ -138,8 +147,8 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
       return;
     } catch (e) {
       const msg = String((e as Error)?.message ?? e).slice(0, 60);
-      log(`youtube: ${client} failed: ${msg}`);
-      errors.push(`${client} ${msg}`);
+      log(`youtube: ${name} failed: ${msg}`);
+      errors.push(`${name} ${msg}`);
     }
   }
   if (!links) {
