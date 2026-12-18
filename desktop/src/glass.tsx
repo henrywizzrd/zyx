@@ -1,7 +1,7 @@
 import { useId, useMemo, type CSSProperties, type ReactNode } from "react";
 
 export type GlassMode = "liquid" | "frosted" | "off";
-export type Fill = "glass" | "deep" | { from: string; to: string };
+export type Fill = "glass" | "deep" | { from: string; to: string; image?: string };
 
 const mapCache = new Map<string, string>();
 
@@ -85,7 +85,9 @@ export function Panel(props: {
 
   let fillStyle: CSSProperties;
   if (isCover) {
-    fillStyle = { background: `linear-gradient(150deg, ${fill.from}, ${fill.to})` };
+    fillStyle = fill.image
+      ? { background: `linear-gradient(180deg, rgba(0,0,0,0.05) 35%, rgba(0,0,0,0.62)), center / cover no-repeat url("${fill.image}"), linear-gradient(150deg, ${fill.from}, ${fill.to})` }
+      : { background: `linear-gradient(150deg, ${fill.from}, ${fill.to})` };
   } else if (mode === "off") {
     fillStyle = { background: fill === "deep" ? "#16171b" : "#26272b" };
   } else {

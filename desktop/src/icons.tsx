@@ -18,6 +18,9 @@ const P: Record<string, string> = {
   min: "M6 12h12",
   max: "M6 6h12v12H6z",
   close: "M6 6l12 12M18 6L6 18",
+  heart: "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z",
+  comment: "M5 5h14v10H9l-4 4z",
+  person: "M12 5a4 4 0 1 1 0 8a4 4 0 0 1 0-8zM4 20c1.5-4 4.5-6 8-6s6.5 2 8 6",
 };
 
 export function Icon({ name, size = 20, stroke = 2 }: { name: keyof typeof P | string; size?: number; stroke?: number }) {

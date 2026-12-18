@@ -1,26 +1,18 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type FormEvent, type ReactNode } from "react";
 import { getCurrentWindow } from "@tauri-apps/api/window";
 import { Panel, type GlassMode } from "./glass";
 import { Icon } from "./icons";
 import { lShape, notchBottomLeft, notchBottomRight, rect } from "./shape";
+import { countryName, inTauri, region, rpc, timeAgo, useAccount, type ChartSong, type NewTab, type Post, type Profile } from "./api";
 
-const inTauri = "__TAURI_INTERNALS__" in window;
 const win = () => (inTauri ? getCurrentWindow() : null);
 
 const TINTS: [string, string][] = [
   ["#9FC8C2", "#21474F"], ["#E0A57A", "#5A2C22"], ["#A79BE0", "#2C2357"], ["#A6D9A0", "#1F4A30"],
   ["#E09AB8", "#55203E"], ["#D9CF8A", "#4B4520"], ["#8FB4E6", "#1E3256"],
 ];
-const SONGS: [string, string, string][] = [
-  ["Sóng Đêm", "Lam Phong", "3:41"], ["Mưa Tháng Sáu", "Hạ Vy", "3:20"], ["Đường Về", "Minh Khang", "4:02"],
-  ["Phố Không Đèn", "Lam Phong", "3:12"], ["Gió Mùa Cũ", "An Nhiên", "4:05"], ["Tàu Đêm", "Bảo Lâm", "2:58"],
-  ["Nắng Hai Giờ", "Hạ Vy", "3:30"], ["Biển Xa", "Minh Khang", "3:48"],
-];
-const LYRICS = [
-  "Đèn phố tắt dần sau lưng mình", "Gió kể chuyện cũ bên hiên nhà", "Mình đi qua những con sóng đêm",
-  "Không ai hỏi vì sao ta còn thức", "Tay cầm ánh trăng như giữ lời hứa", "Sáng mai biển lại xanh như chưa từng",
-];
 type Bg = "black" | "glow" | "moving";
+type Tab = "new" | "feed";
 
 function useWindowSize() {
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight });
@@ -58,12 +50,29 @@ function useFps() {
   return stat;
 }
 
-const Cover = ({ i, size, r = 12 }: { i: number; size: number; r?: number }) => (
-  <div style={{ width: size, height: size, borderRadius: r, flex: "none", background: `linear-gradient(150deg, ${TINTS[i % 7][0]}, ${TINTS[i % 7][1]})` }} />
+function useLoad<T>(key: string, load: () => Promise<T>) {
+  const [state, setState] = useState<{ data?: T; error?: string; loading: boolean }>({ loading: true });
+  useEffect(() => {
+    let live = true;
+    setState((s) => ({ ...s, loading: true }));
+    load()
+      .then((data) => live && setState({ data, loading: false }))
+      .catch((e) => live && setState({ error: String(e), loading: false }));
+    return () => {
+      live = false;
+    };
+  }, [key]);
+  return state;
+}
+
+const Art = ({ src, i, size, r = 12 }: { src?: string; i: number; size: number; r?: number }) => (
+  <div style={{ width: size, height: size, borderRadius: r, flex: "none", overflow: "hidden", background: `linear-gradient(150deg, ${TINTS[i % 7][0]}, ${TINTS[i % 7][1]})` }}>
+    {src && <img src={src} alt="" draggable={false} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />}
+  </div>
 );
 
 const RoundBtn = ({ icon, size = 40, light, label, onClick }: { icon: string; size?: number; light?: boolean; label: string; onClick?: () => void }) => (
-  <button aria-label={label} className={`round ${light ? "light" : "chip"}`} style={{ width: size, height: size }} onClick={onClick}>
+  <button type="button" aria-label={label} className={`round ${light ? "light" : "chip"}`} style={{ width: size, height: size }} onClick={onClick}>
     <Icon name={icon} size={Math.round(size * 0.45)} />
   </button>
 );
@@ -96,21 +105,110 @@ function Background({ bg }: { bg: Bg }) {
   );
 }
 
+function Face({ name, url, color, size }: { name?: string; url?: string; color?: string; size: number }) {
+  return (
+    <div className="round" style={{ width: size, height: size, overflow: "hidden", background: color || "#4B6BD6", fontSize: Math.round(size * 0.42), fontWeight: 700, color: "#fff" }}>
+      {url ? <img src={url} alt="" draggable={false} style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : (name || "?").slice(0, 1).toUpperCase()}
+    </div>
+  );
+}
+
+function changeText(s: ChartSong): string {
+  if (s.is_new) return "New on the chart";
+  if (!s.change) return "Same as yesterday";
+  return s.change > 0 ? `Up ${s.change} since yesterday` : `Down ${-s.change} since yesterday`;
+}
+
+function SignInPanel({ onSubmit, onClose }: { onSubmit: (id: string, pw: string) => Promise<void>; onClose: () => void }) {
+  const [id, setId] = useState("");
+  const [pw, setPw] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const submit = async (e: FormEvent) => {
+    e.preventDefault();
+    setBusy(true);
+    setError("");
+    try {
+      await onSubmit(id, pw);
+      onClose();
+    } catch (err) {
+      setError(String(err).replace(/^Error: /, ""));
+    } finally {
+      setBusy(false);
+    }
+  };
+  const field = { width: "100%", height: 44, borderRadius: 14, border: "1px solid rgba(255,255,255,0.14)", background: "rgba(255,255,255,0.06)", color: "var(--text)", padding: "0 14px", font: "inherit", fontSize: 15, outline: "none", userSelect: "text" } as const;
+  return (
+    <form onSubmit={submit} className="col" style={{ padding: 22, gap: 12 }}>
+      <div className="row" style={{ justifyContent: "space-between" }}>
+        <div>
+          <div style={{ fontSize: 20, fontWeight: 700 }}>Sign in to ZYX</div>
+          <div style={{ fontSize: 13, color: "var(--dim)", marginTop: 2 }}>Same account as the phone app</div>
+        </div>
+        <RoundBtn icon="close" size={32} label="Close" onClick={onClose} />
+      </div>
+      <label className="col" style={{ gap: 6, fontSize: 13, color: "var(--dim)" }}>
+        Username or email
+        <input autoFocus value={id} onChange={(e) => setId(e.target.value)} style={field} autoComplete="username" />
+      </label>
+      <label className="col" style={{ gap: 6, fontSize: 13, color: "var(--dim)" }}>
+        Password
+        <input type="password" value={pw} onChange={(e) => setPw(e.target.value)} style={field} autoComplete="current-password" />
+      </label>
+      {error && <div style={{ fontSize: 13, color: "#F09A8C" }}>{error}</div>}
+      <button type="submit" disabled={busy} className="light" style={{ height: 44, borderRadius: 22, fontSize: 15, fontWeight: 700, opacity: busy ? 0.6 : 1 }}>
+        {busy ? "Signing in" : "Sign in"}
+      </button>
+    </form>
+  );
+}
+
+function PostRow({ p }: { p: Post }) {
+  const a = p.attach;
+  return (
+    <div className="row" style={{ gap: 14, alignItems: "flex-start", padding: "16px 0", borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
+      <Face name={p.display_name} url={p.avatar_url} color={p.avatar_color} size={42} />
+      <div style={{ flex: 1, minWidth: 0 }}>
+        <div className="row" style={{ gap: 8, fontSize: 15 }}>
+          <span style={{ fontWeight: 700 }}>{p.display_name || "ZYX user"}</span>
+          <span style={{ color: "var(--faint)", fontSize: 13 }}>{timeAgo(p.created_at)}</span>
+        </div>
+        {p.body && <div style={{ fontSize: 15, lineHeight: 1.45, marginTop: 4, whiteSpace: "pre-wrap", wordBreak: "break-word", userSelect: "text" }}>{p.body}</div>}
+        {a?.title && (
+          <div className="row chip" style={{ gap: 10, marginTop: 10, padding: 8, borderRadius: 14, maxWidth: 460 }}>
+            {a.thumb?.startsWith("http") ? <Art src={a.thumb} i={0} size={40} r={9} /> : <div className="round chip" style={{ width: 40, height: 40, borderRadius: 9 }}><Icon name="note" size={18} /></div>}
+            <div style={{ minWidth: 0 }}>
+              <div style={{ fontSize: 14, fontWeight: 700, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{a.title}</div>
+              {a.subtitle && <div style={{ fontSize: 12, color: "var(--dim)" }}>{a.subtitle}</div>}
+            </div>
+          </div>
+        )}
+        <div className="row" style={{ gap: 18, marginTop: 10, fontSize: 13, color: "var(--dim)", fontVariantNumeric: "tabular-nums" }}>
+          <span className="row" style={{ gap: 5, color: p.liked ? "#F08AA0" : undefined }}><Icon name="heart" size={16} />{p.likes ?? 0}</span>
+          <span className="row" style={{ gap: 5 }}><Icon name="comment" size={16} />{p.comments ?? 0}</span>
+          <span className="row" style={{ gap: 5 }}><Icon name="repeat" size={16} />{p.reposts ?? 0}</span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function App() {
   const { w: W, h: H } = useWindowSize();
   const { fps, worst } = useFps();
   const [mode, setMode] = useState<GlassMode>("liquid");
   const [bg, setBg] = useState<Bg>("black");
-  const [tab, setTab] = useState<"new" | "feed">("new");
-  const [playing, setPlaying] = useState(true);
-  const [pos, setPos] = useState(84);
-  const timer = useRef(0);
+  const [tab, setTab] = useState<Tab>("new");
+  const [signing, setSigning] = useState(false);
+  const [menu, setMenu] = useState(false);
+  const { account, ready, signIn, signOut } = useAccount();
+  const where = region();
 
-  useEffect(() => {
-    if (!playing) return;
-    timer.current = window.setInterval(() => setPos((p) => (p + 1) % 221), 1000);
-    return () => window.clearInterval(timer.current);
-  }, [playing]);
+  const chart = useLoad<NewTab>(`new-${where}`, () => rpc<NewTab>("new_tab", { p_source: "youtube", p_region: where }));
+  const feed = useLoad<Post[]>(`feed-${account?.user_id ?? "guest"}-${tab}`, () => (tab === "feed" ? rpc<Post[]>("post_rows", { p_limit: 30 }) : Promise.resolve([])));
+  const me = useLoad<Profile[]>(`me-${account?.user_id ?? ""}`, () => (account ? rpc<Profile[]>("profile_card", { p_user: account.user_id }) : Promise.resolve([])));
+  const profile = me.data?.[0];
+  const songs = chart.data?.songs ?? [];
 
   const g = useMemo(() => {
     const M = 16, G = 12, topH = 60, railW = 80, rightTopW = 532;
@@ -125,33 +223,56 @@ export default function App() {
   }, [W, H]);
 
   const notch = { cw: 176, ch: 52, pw: 440, ph: 132 };
-  const lyricLine = Math.floor(pos / 12) % LYRICS.length;
-  const clock = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  const now = songs[0];
+  const upNext = songs.slice(3, 8);
+  const coverSize = Math.min(340, g.h2 - notch.ph - 50);
 
   const cards: ReactNode[] = [0, 1, 2].map((k) => {
     const x = g.x0 + k * (g.cardW + g.G);
     const w = k === 2 ? g.xr - x : g.cardW;
     const h = g.row1H;
-    const [t, a] = SONGS[k];
+    const s = songs[k];
     return (
       <div key={k}>
-        <Panel x={x} y={g.y0} w={w} h={h} path={notchBottomRight(w, h, notch.cw, notch.ch, 22)} fill={{ from: TINTS[k][0], to: TINTS[k][1] }} mode={mode}>
-          <div className="abs" style={{ left: 22, top: 14, fontSize: 64, fontWeight: 700, lineHeight: 1 }}>{k + 1}</div>
-          <div className="abs" style={{ right: 26, top: 22, color: "rgba(255,255,255,0.3)" }}><Icon name="note" size={56} stroke={1.5} /></div>
-          <div className="abs" style={{ left: 22, bottom: 18 }}>
-            <div style={{ fontSize: 15, color: "rgba(255,255,255,0.8)" }}>{a}</div>
-            <div style={{ fontSize: 13, color: "rgba(255,255,255,0.6)", marginTop: 2 }}>{["+2 since yesterday", "New this week", "−1 since yesterday"][k]}</div>
+        <Panel x={x} y={g.y0} w={w} h={h} path={notchBottomRight(w, h, notch.cw, notch.ch, 22)} fill={{ from: TINTS[k][0], to: TINTS[k][1], image: s?.artwork }} mode={mode}>
+          <div className="abs" style={{ left: 22, top: 14, fontSize: 64, fontWeight: 700, lineHeight: 1, textShadow: "0 2px 12px rgba(0,0,0,0.35)" }}>{k + 1}</div>
+          <div className="abs" style={{ left: 22, bottom: 18, right: notch.cw + 12, textShadow: "0 1px 8px rgba(0,0,0,0.4)" }}>
+            <div style={{ fontSize: 15, color: "rgba(255,255,255,0.9)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{s?.artist ?? (chart.loading ? "Loading" : "")}</div>
+            <div style={{ fontSize: 13, color: "rgba(255,255,255,0.7)", marginTop: 2 }}>{s ? changeText(s) : chart.error ? "Couldn't load the chart" : ""}</div>
           </div>
         </Panel>
         <Panel x={x + w - notch.cw + g.G} y={g.y0 + h - notch.ch + g.G} w={notch.cw - g.G} h={notch.ch - g.G} path={rect(notch.cw - g.G, notch.ch - g.G, 20)} fill="glass" mode={mode} z={2}>
-          <div className="row" style={{ height: "100%", justifyContent: "space-between", padding: "0 6px 0 16px", fontSize: 15, fontWeight: 700 }}>
-            <span>{t}</span>
-            <RoundBtn icon="play" size={28} light label={`Play ${t}`} />
+          <div className="row" style={{ height: "100%", gap: 8, padding: "0 6px 0 16px", fontSize: 15, fontWeight: 700 }}>
+            <span style={{ flex: 1, minWidth: 0, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }} title={s?.title}>{s?.title ?? ""}</span>
+            <RoundBtn icon="play" size={28} light label={`Play ${s?.title ?? ""}`} />
           </div>
         </Panel>
       </div>
     );
   });
+
+  const upNextList = (
+    <div className="abs col" style={{ left: 24, right: 24, top: 96, gap: 14 }}>
+      {upNext.map((s, j) => (
+        <div key={s.id} className="row" style={{ gap: 12 }}>
+          <Art src={s.artwork} i={j + 3} size={44} r={10} />
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ fontSize: 15, fontWeight: 700, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{s.title}</div>
+            <div style={{ fontSize: 13, color: "var(--dim)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{s.artist}</div>
+          </div>
+          <div style={{ fontSize: 13, color: "var(--faint)", fontVariantNumeric: "tabular-nums" }}>#{s.rank}</div>
+        </div>
+      ))}
+    </div>
+  );
+
+  const queueTop = tab === "feed" ? g.y0 : g.y2;
+  const queueH = g.yb - queueTop;
+  const captions: [string, string, () => void][] = [
+    ["min", "Minimize", () => void win()?.minimize()],
+    ["max", "Maximize", () => void win()?.toggleMaximize()],
+    ["close", "Close", () => void win()?.close()],
+  ];
 
   return (
     <div className="abs" style={{ inset: 0, background: "#000" }}>
@@ -162,7 +283,7 @@ export default function App() {
           <div style={{ fontSize: 26, fontWeight: 700, letterSpacing: -1 }}>ZYX<span style={{ display: "inline-block", width: 6, height: 6, borderRadius: 3, background: "#C8382E", verticalAlign: "top", marginLeft: 2 }} /></div>
           <Seg items={[["new", "New"], ["feed", "Feed"]]} value={tab} onChange={setTab} />
         </div>
-      <div className="abs row" style={{ right: 12, top: 13, gap: 8, fontSize: 12 }}>
+        <div className="abs row" style={{ right: 12, top: 13, gap: 8, fontSize: 12 }}>
           <div className="row chip" style={{ height: 30, padding: "0 12px", borderRadius: 15, gap: 8, fontVariantNumeric: "tabular-nums", background: "rgba(0,0,0,0.6)" }}>
             <span style={{ color: fps >= 55 ? "#7BD88F" : fps >= 40 ? "#E6C463" : "#E07A6A", fontWeight: 700 }}>{fps} fps</span>
             <span style={{ color: "var(--dim)" }}>slowest {worst} ms</span>
@@ -177,7 +298,11 @@ export default function App() {
             </button>
           ))}
         </div>
-        <div className="abs round" style={{ left: 16, bottom: 16, width: 48, height: 48, background: "#4B6BD6", fontSize: 20, fontWeight: 700 }}>T</div>
+        <button aria-label={account ? "Account" : "Sign in"} className="abs" style={{ left: 16, bottom: 16 }}
+          onClick={() => (account ? setMenu((m) => !m) : setSigning(true))}>
+          {account ? <Face name={profile?.display_name || account.username || "Z"} url={profile?.avatar_url} color={profile?.avatar_color} size={48} />
+            : <div className="round chip" style={{ width: 48, height: 48, color: ready ? "var(--text)" : "var(--faint)" }}><Icon name="person" size={22} /></div>}
+        </button>
       </Panel>
 
       <Panel x={g.xr - g.rightTopW} y={g.M} w={g.rightTopW} h={g.topH} path={rect(g.rightTopW, g.topH, 22)} fill="deep" mode={mode} drag>
@@ -188,86 +313,99 @@ export default function App() {
           <RoundBtn icon="bell" label="Notifications" />
           <RoundBtn icon="gear" label="Settings" />
           <div className="row" style={{ marginLeft: "auto" }}>
-            {[["min", "Minimize", () => win()?.minimize()], ["max", "Maximize", () => win()?.toggleMaximize()], ["close", "Close", () => win()?.close()]].map(([n, label, fn]) => (
-              <button key={n as string} aria-label={label as string} onClick={fn as () => void} className="round" style={{ width: 34, height: 30, borderRadius: 8, color: "var(--dim)" }}>
-                <Icon name={n as string} size={15} stroke={1.8} />
+            {captions.map(([n, label, fn]) => (
+              <button key={n} aria-label={label} onClick={fn} className="round" style={{ width: 34, height: 30, borderRadius: 8, color: "var(--dim)" }}>
+                <Icon name={n} size={15} stroke={1.8} />
               </button>
             ))}
           </div>
         </div>
       </Panel>
 
-      {cards}
-
-      <Panel x={g.x0} y={g.y2} w={g.pW} h={g.h2} path={notchBottomLeft(g.pW, g.h2, notch.pw, notch.ph, 22)} fill="glass" mode={mode}>
-        <div className="abs" style={{ left: 24, top: 24 }}><Cover i={0} size={Math.min(340, g.h2 - notch.ph - 50)} r={18} /></div>
-        <div className="abs" style={{ left: Math.min(340, g.h2 - notch.ph - 50) + 52, top: 28, right: 70 }}>
-          <div className="row" style={{ gap: 6 }}>
-            <div className="row light" style={{ height: 32, padding: "0 14px", borderRadius: 16, gap: 6, fontSize: 14, fontWeight: 700 }}><Icon name="lyrics" size={15} />Lyrics</div>
-            <div className="row chip" style={{ height: 32, padding: "0 14px", borderRadius: 16, gap: 6, fontSize: 14, fontWeight: 700 }}><Icon name="queue" size={15} />Queue</div>
-          </div>
-          <div className="col" style={{ gap: 14, marginTop: 30 }}>
-            {LYRICS.slice(0, 5).map((l, i) => (
-              <div key={i} style={{ fontSize: i === lyricLine ? 28 : 22, fontWeight: 700, lineHeight: 1.25, color: i === lyricLine ? "var(--text)" : "var(--faint)", transition: "color 300ms ease" }}>{l}</div>
-            ))}
-          </div>
-        </div>
-        <div className="abs chip" style={{ right: 20, bottom: notch.ph - 60, width: 28, height: 200, borderRadius: 14 }}>
-          <div className="abs light" style={{ left: 4, right: 4, bottom: 4, height: 120, borderRadius: 10 }} />
-        </div>
-        <div className="abs" style={{ right: 23, bottom: notch.ph - 100, color: "var(--dim)" }}><Icon name="volume" size={22} /></div>
-      </Panel>
-
-      <Panel x={g.x0} y={g.yb - notch.ph + g.G} w={notch.pw - g.G} h={notch.ph - g.G} path={rect(notch.pw - g.G, notch.ph - g.G, 22)} fill="glass" mode={mode} z={2}>
-        <div className="col" style={{ padding: "16px 20px", gap: 12 }}>
-          <div className="row" style={{ justifyContent: "space-between", alignItems: "flex-end" }}>
-            <div>
-              <div style={{ fontSize: 20, fontWeight: 700 }}>{SONGS[0][0]}</div>
-              <div style={{ fontSize: 14, color: "var(--dim)" }}>{SONGS[0][1]}</div>
+      {tab === "new" ? (
+        <>
+          {cards}
+          <Panel x={g.x0} y={g.y2} w={g.pW} h={g.h2} path={notchBottomLeft(g.pW, g.h2, notch.pw, notch.ph, 22)} fill="glass" mode={mode}>
+            <div className="abs" style={{ left: 24, top: 24 }}><Art src={now?.artwork} i={0} size={coverSize} r={18} /></div>
+            <div className="abs" style={{ left: coverSize + 52, top: 28, right: 40 }}>
+              <div style={{ fontSize: 14, color: "var(--dim)" }}>#1 in {countryName(where)} on YouTube Music</div>
+              <div style={{ fontSize: 34, fontWeight: 700, lineHeight: 1.15, marginTop: 8, display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{now?.title ?? (chart.loading ? "Loading the chart" : "No chart right now")}</div>
+              <div style={{ fontSize: 18, color: "var(--dim)", marginTop: 8 }}>{now?.artist}</div>
+              <div style={{ fontSize: 14, color: "var(--faint)", marginTop: 28, maxWidth: 340, lineHeight: 1.5 }}>Playback and lyrics come in the next build.</div>
             </div>
-            <div className="row" style={{ gap: 16, color: "var(--dim)" }}>
-              <button aria-label="Shuffle"><Icon name="shuffle" size={19} /></button>
-              <button aria-label="Previous"><Icon name="prev" size={19} /></button>
-              <RoundBtn icon={playing ? "pause" : "play"} size={44} light label={playing ? "Pause" : "Play"} onClick={() => setPlaying((p) => !p)} />
-              <button aria-label="Next"><Icon name="next" size={19} /></button>
-              <button aria-label="Repeat"><Icon name="repeat" size={19} /></button>
+          </Panel>
+          <Panel x={g.x0} y={g.yb - notch.ph + g.G} w={notch.pw - g.G} h={notch.ph - g.G} path={rect(notch.pw - g.G, notch.ph - g.G, 22)} fill="glass" mode={mode} z={2}>
+            <div className="col" style={{ padding: "16px 20px", gap: 12 }}>
+              <div className="row" style={{ justifyContent: "space-between", gap: 12 }}>
+                <div style={{ minWidth: 0 }}>
+                  <div style={{ fontSize: 20, fontWeight: 700, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{now?.title ?? "Nothing playing"}</div>
+                  <div style={{ fontSize: 14, color: "var(--dim)" }}>{now?.artist ?? ""}</div>
+                </div>
+                <div className="row" style={{ gap: 16, color: "var(--faint)", flex: "none" }}>
+                  <Icon name="shuffle" size={19} />
+                  <Icon name="prev" size={19} />
+                  <div className="round light" style={{ width: 44, height: 44, opacity: 0.5 }}><Icon name="play" size={20} /></div>
+                  <Icon name="next" size={19} />
+                  <Icon name="repeat" size={19} />
+                </div>
+              </div>
+              <div className="row" style={{ gap: 10, fontSize: 12, color: "var(--dim)", fontVariantNumeric: "tabular-nums" }}>
+                0:00<div style={{ flex: 1, height: 6, borderRadius: 6, background: "rgba(255,255,255,0.16)" }} />0:00
+              </div>
             </div>
+          </Panel>
+        </>
+      ) : (
+        <Panel x={g.x0} y={g.y0} w={g.pW} h={g.yb - g.y0} path={rect(g.pW, g.yb - g.y0, 22)} fill="glass" mode={mode}>
+          <div className="abs" style={{ left: 28, top: 22, fontSize: 22, fontWeight: 700 }}>Feed</div>
+          <div className="abs" style={{ left: 28, right: 28, top: 64, bottom: 0, overflowY: "auto", paddingBottom: 24 }}>
+            {feed.loading && <div style={{ color: "var(--dim)", padding: "16px 0" }}>Loading posts</div>}
+            {feed.error && <div style={{ color: "#F09A8C", padding: "16px 0" }}>Couldn't load the feed. {feed.error}</div>}
+            {!feed.loading && !feed.error && (feed.data ?? []).length === 0 && <div style={{ color: "var(--dim)", padding: "16px 0" }}>No posts yet</div>}
+            {(feed.data ?? []).map((p) => <PostRow key={p.id} p={p} />)}
           </div>
-          <div className="row" style={{ gap: 10, fontSize: 12, color: "var(--dim)", fontVariantNumeric: "tabular-nums" }}>
-            {clock(pos)}
-            <div style={{ flex: 1, height: 6, borderRadius: 6, background: "rgba(255,255,255,0.16)" }}>
-              <div className="light" style={{ width: `${(pos / 221) * 100}%`, height: 6, borderRadius: 6 }} />
-            </div>
-            3:41
-          </div>
-        </div>
-      </Panel>
+        </Panel>
+      )}
 
-      <Panel x={g.xr - g.qW} y={g.y2} w={g.qW} h={g.h2} path={rect(g.qW, g.h2, 22)} fill="deep" mode={mode}>
+      <Panel x={g.xr - g.qW} y={queueTop} w={g.qW} h={queueH} path={rect(g.qW, queueH, 22)} fill="deep" mode={mode}>
         <div className="abs" style={{ left: 24, top: 22 }}>
           <div style={{ fontSize: 22, fontWeight: 700 }}>Up next</div>
-          <div style={{ fontSize: 14, color: "var(--dim)", marginTop: 2 }}>From Chill tối</div>
+          <div style={{ fontSize: 14, color: "var(--dim)", marginTop: 2 }}>From the chart in {countryName(where)}</div>
         </div>
         <div className="abs" style={{ right: 24, top: 22 }}><RoundBtn icon="shuffle" label="Shuffle up next" /></div>
-        <div className="abs col" style={{ left: 24, right: 24, top: 96, gap: 14 }}>
-          {[3, 4, 5, 6].map((i) => (
-            <div key={i} className="row" style={{ gap: 12 }}>
-              <Cover i={i} size={44} r={10} />
-              <div style={{ flex: 1, minWidth: 0 }}>
-                <div style={{ fontSize: 15, fontWeight: 700 }}>{SONGS[i][0]}</div>
-                <div style={{ fontSize: 13, color: "var(--dim)" }}>{SONGS[i][1]}</div>
-              </div>
-              <div style={{ fontSize: 13, color: "var(--faint)", fontVariantNumeric: "tabular-nums" }}>{SONGS[i][2]}</div>
+        {upNextList}
+        {[0, 1, 2].map((k) => {
+          const s = songs[10 - k];
+          return (
+            <div key={k} className="abs" style={{ left: g.qW - 250 + k * 44, top: queueH - 210 + k * 14, transform: `rotate(${-18 + k * 9}deg)`, transformOrigin: "bottom right", borderRadius: 22, boxShadow: "0 10px 30px rgba(0,0,0,0.35)", overflow: "hidden" }}>
+              <div style={{ width: 200, height: 250, background: s?.artwork ? `center / cover no-repeat url("${s.artwork}")` : `linear-gradient(150deg, ${TINTS[(7 - k) % 7][0]}, ${TINTS[(7 - k) % 7][1]})` }} />
             </div>
-          ))}
-        </div>
-        {[0, 1, 2].map((k) => (
-          <div key={k} className="abs" style={{ left: g.qW - 250 + k * 44, top: g.h2 - 210 + k * 14, transform: `rotate(${-18 + k * 9}deg)`, transformOrigin: "bottom right", borderRadius: 22, boxShadow: "0 10px 30px rgba(0,0,0,0.35)" }}>
-            <div style={{ width: 200, height: 250, borderRadius: 22, background: `linear-gradient(150deg, ${TINTS[(7 - k) % 7][0]}, ${TINTS[(7 - k) % 7][1]})` }} />
-          </div>
-        ))}
+          );
+        })}
       </Panel>
 
+      {signing && (
+        <>
+          <div className="abs" style={{ inset: 0, zIndex: 20, background: "rgba(0,0,0,0.45)" }} onClick={() => setSigning(false)} />
+          <Panel x={g.M + g.railW + g.G} y={g.yb - 360} w={380} h={360} path={rect(380, 360, 26)} fill="deep" mode={mode} z={21}>
+            <SignInPanel onSubmit={signIn} onClose={() => setSigning(false)} />
+          </Panel>
+        </>
+      )}
+      {menu && account && (
+        <>
+          <div className="abs" style={{ inset: 0, zIndex: 20 }} onClick={() => setMenu(false)} />
+          <Panel x={g.M + g.railW + g.G} y={g.yb - 132} w={260} h={132} path={rect(260, 132, 22)} fill="deep" mode={mode} z={21}>
+            <div className="col" style={{ padding: 18, gap: 12 }}>
+              <div>
+                <div style={{ fontSize: 16, fontWeight: 700 }}>{profile?.display_name || account.username}</div>
+                {account.username && <div style={{ fontSize: 13, color: "var(--dim)" }}>@{account.username}</div>}
+              </div>
+              <button className="chip" style={{ height: 40, borderRadius: 20, fontSize: 14, fontWeight: 700 }} onClick={() => { setMenu(false); void signOut(); }}>Sign out</button>
+            </div>
+          </Panel>
+        </>
+      )}
     </div>
   );
 }
