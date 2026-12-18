@@ -8,8 +8,9 @@
 
 ## To design
 
-- Feed, New, Search, Live, Library, Settings.
-- Is Library reached only from "Your music", or does it return to the rail?
+- Feed, New, Search, Live, Settings, and the player's queue state, in Dot.
+- Confirm: Library opens from the avatar on the rail; the "This week" numbers; grey avatars.
+- A light version of Dot.
 - How Home's Trending differs from the New page.
 - Keep or drop: the "All songs" tile, the queue's Clear button, the per-row menu.
 - Do dimmed lyric lines need more contrast over the smoke?
