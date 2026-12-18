@@ -234,6 +234,7 @@ struct PostCardView: View {
 
 // MARK: Making a card
 
+@MainActor
 enum OfflineShare {
     static func time(_ minutes: Int) -> String {
         minutes >= 60 ? "\(minutes / 60) h \(minutes % 60) min" : "\(minutes) min"
