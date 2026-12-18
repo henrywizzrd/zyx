@@ -15,16 +15,9 @@ Three parts:
 
 ## Refresh the graph after code changes
 
-From a checkout of `pc`:
-
 ```bash
 pip install graphifyy
-cd desktop
-graphify update .
-graphify export obsidian --dir ../../zyx-pc-notes/graph
-cp graphify-out/GRAPH_REPORT.md graphify-out/graph.html ../../zyx-pc-notes/graph/
+tools/refresh-graph.sh /path/to/checkout-of-pc
 ```
 
-`graph.canvas` lists notes by path from the vault root, so after an export prefix each `file` entry with `graph/`.
-
-The graph is as of `pc` commit `7316f8c` (2026-12-19).
+`graph/SOURCE_COMMIT` names the `pc` commit the graph was made from. What else to update, and when, is in `notes/Update rules.md`.

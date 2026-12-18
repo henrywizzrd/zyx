@@ -3,6 +3,7 @@
 ZYX PC is the Windows version of ZYX, a music app. It is a separate app from the phone apps and shares only the Supabase backend with them.
 
 - [[Progress]] — read first: where things stand, where things are kept, what is next
+- [[Update rules]] — what to update after each piece of work
 - [[Stack]] — what it is built with and why
 - [[Code map]] — every file and what it does
 - [[YouTube playback]] — how a song gets from YouTube to the speakers

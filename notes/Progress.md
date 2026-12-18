@@ -21,7 +21,7 @@ Two tools, both run locally and need no key.
 - `graph/GRAPH_REPORT.md`: the hubs. `Audio` (34 links), `App()` (32), `Store` (19), `YouTube` (19), `playYouTube()` (9), `useMusic()` (8).
 - One note per symbol, for example `graph/playYouTube().md`, `graph/Audio.md`, `graph/YouTube.md`, `graph/useMusic().md`, `graph/App().md`. Each lists what it calls and what refers to it, with file and line.
 - `graph/graph.canvas` is the whole map; `graph/graph.html` opens in a browser.
-- Regenerate: see `README.md` at the root.
+- Regenerate: `tools/refresh-graph.sh <path to pc checkout>`. `graph/SOURCE_COMMIT` names the `pc` commit it was made from.
 
 **codegraph** — the one to ask before changing code. Nothing of it is stored here; its index rebuilds in about a second.
 ```bash
@@ -82,6 +82,8 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 4. Glass, after that.
 
 ## How the work is done
+
+- Follow [[Update rules]]: what to update and when, including this file at the end of every session.
 
 - One screen at a time, mock first, approval before the next.
 - Push or build only when asked. A commit on `pc` with `[build]` starts the Windows build.
