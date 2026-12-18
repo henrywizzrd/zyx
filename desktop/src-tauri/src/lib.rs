@@ -1,9 +1,11 @@
 mod account;
 mod audio;
+mod youtube;
 
 use account::{Account, Store};
 use audio::{Audio, Library, Status};
 use serde_json::Value;
+use youtube::{FetchAnswer, FetchRequest, YouTube};
 use tauri::{Manager, State};
 
 #[tauri::command]
@@ -67,6 +69,21 @@ fn music_status(audio: State<'_, Audio>) -> Status {
     audio.status()
 }
 
+#[tauri::command]
+async fn yt_fetch(yt: State<'_, YouTube>, request: FetchRequest) -> Result<FetchAnswer, String> {
+    yt.fetch(request).await
+}
+
+#[tauri::command]
+fn yt_body(yt: State<'_, YouTube>, id: u64) -> tauri::ipc::Response {
+    tauri::ipc::Response::new(yt.take_body(id))
+}
+
+#[tauri::command]
+async fn yt_play(yt: State<'_, YouTube>, audio: State<'_, Audio>, id: String, url: String, seconds: f64) -> Result<(), String> {
+    yt.play(&audio, &id, &url, seconds).await
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
@@ -75,11 +92,12 @@ pub fn run() {
             let dir = app.path().app_data_dir()?;
             app.manage(Store::new(dir.clone()));
             app.manage(Audio::new(dir));
+            app.manage(YouTube::new());
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
             account, sign_in, sign_out, rpc, music_library, music_scan, music_cover, music_play, music_toggle, music_seek,
-            music_volume, music_status
+            music_volume, music_status, yt_fetch, yt_body, yt_play
         ])
         .run(tauri::generate_context!())
         .expect("error while running ZYX");

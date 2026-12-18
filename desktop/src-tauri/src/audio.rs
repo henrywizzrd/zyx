@@ -3,6 +3,8 @@ use rodio::{Decoder, DeviceSinkBuilder, Player};
 use serde::{Deserialize, Serialize};
 use std::fs::File;
 use std::path::{Path, PathBuf};
+use std::io::Cursor;
+use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{mpsc, Mutex};
 use std::time::Duration;
 
@@ -38,6 +40,7 @@ pub struct Audio {
     current: Mutex<Option<(String, f64)>>,
     library: Mutex<Library>,
     file: PathBuf,
+    ticket: AtomicU64,
 }
 
 fn open_player() -> Result<Player, String> {
@@ -103,7 +106,7 @@ impl Audio {
     pub fn new(dir: PathBuf) -> Self {
         let file = dir.join("library.json");
         let library = std::fs::read(&file).ok().and_then(|b| serde_json::from_slice(&b).ok()).unwrap_or_default();
-        Audio { player: Mutex::new(None), current: Mutex::new(None), library: Mutex::new(library), file }
+        Audio { player: Mutex::new(None), current: Mutex::new(None), library: Mutex::new(library), file, ticket: AtomicU64::new(0) }
     }
 
     pub fn library(&self) -> Library {
@@ -147,6 +150,7 @@ impl Audio {
         if !known {
             return Err("That song is not in your music folder".into());
         }
+        self.begin();
         let file = File::open(path).map_err(|e| format!("can't open the file: {e}"))?;
         let decoder = Decoder::try_from(file).map_err(|e| format!("can't read this file: {e}"))?;
         let seconds = rodio::Source::total_duration(&decoder).map(|d| d.as_secs_f64()).unwrap_or(0.0);
@@ -156,6 +160,37 @@ impl Audio {
             p.play();
         })?;
         *self.current.lock().unwrap() = Some((path.to_string(), seconds));
+        Ok(())
+    }
+
+    /// A new song was asked for: an older download still running must not start playing after it.
+    pub fn begin(&self) -> u64 {
+        self.ticket.fetch_add(1, Ordering::SeqCst) + 1
+    }
+
+    pub fn is_current(&self, ticket: u64) -> bool {
+        self.ticket.load(Ordering::SeqCst) == ticket
+    }
+
+    pub fn play_bytes(&self, ticket: u64, key: String, bytes: Vec<u8>, seconds_hint: f64) -> Result<(), String> {
+        if !self.is_current(ticket) {
+            return Ok(());
+        }
+        let len = bytes.len() as u64;
+        let decoder = Decoder::builder()
+            .with_data(Cursor::new(bytes))
+            .with_byte_len(len)
+            .with_seekable(true)
+            .with_hint("m4a")
+            .build()
+            .map_err(|e| format!("can't read this song: {e}"))?;
+        let seconds = rodio::Source::total_duration(&decoder).map(|d| d.as_secs_f64()).unwrap_or(seconds_hint);
+        self.with_player(|p| {
+            p.clear();
+            p.append(decoder);
+            p.play();
+        })?;
+        *self.current.lock().unwrap() = Some((key, seconds));
         Ok(())
     }
 

@@ -3,7 +3,7 @@ import { getCurrentWindow } from "@tauri-apps/api/window";
 import { Panel, type GlassMode } from "./glass";
 import { Icon } from "./icons";
 import { lShape, notchBottomLeft, notchBottomRight, rect } from "./shape";
-import { clock, useCover, useMusic, type Track } from "./music";
+import { clock, localItem, useCover, useMusic, type Item, type Track } from "./music";
 import { countryName, inTauri, region, rpc, timeAgo, useAccount, type ChartSong, type NewTab, type Post, type Profile } from "./api";
 
 const win = () => (inTauri ? getCurrentWindow() : null);
@@ -240,12 +240,17 @@ export default function App() {
   const where = region();
   const music = useMusic();
   const playingCover = useCover(music.current?.path);
+  const shown = music.loading ?? music.current;
+  const shownArt = shown?.youtube ? shown.art : playingCover ?? undefined;
 
   const chart = useLoad<NewTab>(`new-${where}`, () => rpc<NewTab>("new_tab", { p_source: "youtube", p_region: where }));
   const feed = useLoad<Post[]>(`feed-${account?.user_id ?? "guest"}-${tab}`, () => (tab === "feed" ? rpc<Post[]>("post_rows", { p_limit: 30 }) : Promise.resolve([])));
   const me = useLoad<Profile[]>(`me-${account?.user_id ?? ""}`, () => (account ? rpc<Profile[]>("profile_card", { p_user: account.user_id }) : Promise.resolve([])));
   const profile = me.data?.[0];
   const songs = chart.data?.songs ?? [];
+  const chartItems: Item[] = songs.map((s) => ({ key: `yt:${s.id}`, title: s.title, artist: s.artist ?? "", art: s.artwork, youtube: s.id }));
+  const localItems = music.library.tracks.map(localItem);
+  const playChart = (i: number) => music.start(chartItems, i);
 
   const g = useMemo(() => {
     const M = 16, G = 12, topH = 60, railW = 80, rightTopW = 532;
@@ -281,7 +286,7 @@ export default function App() {
         <Panel x={x + w - notch.cw + g.G} y={g.y0 + h - notch.ch + g.G} w={notch.cw - g.G} h={notch.ch - g.G} path={rect(notch.cw - g.G, notch.ch - g.G, 20)} fill="glass" mode={mode} z={2}>
           <div className="row" style={{ height: "100%", gap: 8, padding: "0 6px 0 16px", fontSize: 15, fontWeight: 700 }}>
             <span style={{ flex: 1, minWidth: 0, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }} title={s?.title}>{s?.title ?? ""}</span>
-            <RoundBtn icon="play" size={28} light label={`Play ${s?.title ?? ""}`} />
+            <RoundBtn icon="play" size={28} light label={`Play ${s?.title ?? ""}`} onClick={() => s && playChart(k)} />
           </div>
         </Panel>
       </div>
@@ -291,14 +296,14 @@ export default function App() {
   const upNextList = (
     <div className="abs col" style={{ left: 24, right: 24, top: 96, gap: 14 }}>
       {upNext.map((s, j) => (
-        <div key={s.id} className="row" style={{ gap: 12 }}>
+        <button key={s.id} className="row" style={{ gap: 12, textAlign: "left", width: "100%" }} onClick={() => playChart(j + 3)}>
           <Art src={s.artwork} i={j + 3} size={44} r={10} />
           <div style={{ flex: 1, minWidth: 0 }}>
             <div style={{ fontSize: 15, fontWeight: 700, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{s.title}</div>
             <div style={{ fontSize: 13, color: "var(--dim)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{s.artist}</div>
           </div>
           <div style={{ fontSize: 13, color: "var(--faint)", fontVariantNumeric: "tabular-nums" }}>#{s.rank}</div>
-        </div>
+        </button>
       ))}
     </div>
   );
@@ -363,14 +368,14 @@ export default function App() {
         <>
           {cards}
           <Panel x={g.x0} y={g.y2} w={g.pW} h={g.h2} path={notchBottomLeft(g.pW, g.h2, notch.pw, notch.ph, 22)} fill="glass" mode={mode}>
-            <div className="abs" style={{ left: 24, top: 24 }}><Art src={music.current ? playingCover ?? undefined : now?.artwork} i={0} size={coverSize} r={18} /></div>
+            <div className="abs" style={{ left: 24, top: 24 }}><Art src={shown ? shownArt : now?.artwork} i={0} size={coverSize} r={18} /></div>
             <div className="abs" style={{ left: coverSize + 52, top: 28, right: 70 }}>
-              {music.current ? (
+              {shown ? (
                 <>
-                  <div style={{ fontSize: 14, color: "var(--dim)" }}>Playing from your music</div>
-                  <div style={{ fontSize: 34, fontWeight: 700, lineHeight: 1.15, marginTop: 8, display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{music.current.title}</div>
-                  <div style={{ fontSize: 18, color: "var(--dim)", marginTop: 8 }}>{music.current.artist || "Unknown artist"}</div>
-                  {music.current.album && <div style={{ fontSize: 14, color: "var(--faint)", marginTop: 4 }}>{music.current.album}</div>}
+                  <div style={{ fontSize: 14, color: "var(--dim)" }}>{music.loading ? "Getting the song from YouTube" : shown.youtube ? "Playing from YouTube" : "Playing from your music"}</div>
+                  <div style={{ fontSize: 34, fontWeight: 700, lineHeight: 1.15, marginTop: 8, display: "-webkit-box", WebkitLineClamp: 3, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{shown.title}</div>
+                  <div style={{ fontSize: 18, color: "var(--dim)", marginTop: 8 }}>{shown.artist || "Unknown artist"}</div>
+                  {shown.album && <div style={{ fontSize: 14, color: "var(--faint)", marginTop: 4 }}>{shown.album}</div>}
                 </>
               ) : music.library.tracks.length ? (
                 <>
@@ -381,7 +386,7 @@ export default function App() {
                 <>
                   <div style={{ fontSize: 14, color: "var(--dim)" }}>#1 in {countryName(where)} on YouTube Music</div>
                   <div style={{ fontSize: 30, fontWeight: 700, lineHeight: 1.15, marginTop: 8, display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{now?.title ?? (chart.loading ? "Loading the chart" : "No chart right now")}</div>
-                  <div style={{ fontSize: 15, color: "var(--dim)", marginTop: 22, maxWidth: 380, lineHeight: 1.5 }}>Play the music on this PC: choose the folder you keep it in. MP3, M4A, FLAC, WAV and OGG, subfolders included.</div>
+                  <div style={{ fontSize: 15, color: "var(--dim)", marginTop: 22, maxWidth: 380, lineHeight: 1.5 }}>Press play on a chart song, or play the music on this PC: choose the folder you keep it in.</div>
                   <button className="row light" onClick={() => void music.pickFolder()} disabled={!inTauri || music.scanning}
                     style={{ marginTop: 16, height: 44, padding: "0 20px", borderRadius: 22, gap: 8, fontSize: 15, fontWeight: 700, opacity: inTauri ? 1 : 0.5 }}>
                     <Icon name="lib" size={18} />{music.scanning ? "Reading your music" : "Choose music folder"}
@@ -397,13 +402,13 @@ export default function App() {
             <div className="col" style={{ padding: "16px 20px", gap: 12 }}>
               <div className="row" style={{ justifyContent: "space-between", gap: 12 }}>
                 <div style={{ minWidth: 0 }}>
-                  <div style={{ fontSize: 20, fontWeight: 700, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{music.current?.title ?? "Nothing playing"}</div>
-                  <div style={{ fontSize: 14, color: "var(--dim)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{music.current ? music.current.artist || "Unknown artist" : ""}</div>
+                  <div style={{ fontSize: 20, fontWeight: 700, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{shown?.title ?? "Nothing playing"}</div>
+                  <div style={{ fontSize: 14, color: "var(--dim)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{shown ? (music.loading ? "Loading" : shown.artist || "Unknown artist") : ""}</div>
                 </div>
                 <div className="row" style={{ gap: 16, color: "var(--dim)", flex: "none" }}>
                   <button aria-label="Previous" onClick={music.prev}><Icon name="prev" size={19} /></button>
                   <RoundBtn icon={music.status.path && !music.status.paused && !music.status.ended ? "pause" : "play"} size={44} light
-                    label={music.status.paused ? "Play" : "Pause"} onClick={() => void music.toggle()} />
+                    label={music.status.paused ? "Play" : "Pause"} onClick={() => void music.toggle(localItems.length ? localItems : chartItems)} />
                   <button aria-label="Next" onClick={music.next}><Icon name="next" size={19} /></button>
                 </div>
               </div>
@@ -421,7 +426,7 @@ export default function App() {
                     <div className="light" style={{ width: `${music.status.duration ? Math.min(100, (music.status.position / music.status.duration) * 100) : 0}%`, height: 6, borderRadius: 6 }} />
                   </div>
                 </div>
-                {clock(music.status.duration || music.current?.seconds || 0)}
+                {clock(music.status.duration || shown?.seconds || 0)}
               </div>
             </div>
           </Panel>
@@ -453,7 +458,7 @@ export default function App() {
         {music.library.tracks.length ? (
           <div className="abs" style={{ left: 12, right: 12, top: 88, bottom: 0, overflowY: "auto", paddingBottom: 16 }}>
             {music.library.tracks.map((t, i) => (
-              <TrackRow key={t.path} t={t} on={t.path === music.status.path} onPlay={() => void music.playAt(i)} />
+              <TrackRow key={t.path} t={t} on={t.path === music.current?.key} onPlay={() => music.start(localItems, i)} />
             ))}
           </div>
         ) : upNextList}

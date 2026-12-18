@@ -1,0 +1,134 @@
+import { invoke } from "@tauri-apps/api/core";
+import type { Innertube } from "youtubei.js";
+
+type Answer = { status: number; url: string; headers: [string, string][]; body: number };
+
+async function rustFetch(input: RequestInfo | URL, init?: RequestInit): Promise<Response> {
+  const isRequest = typeof Request !== "undefined" && input instanceof Request;
+  const url = isRequest ? input.url : String(input);
+  const method = init?.method ?? (isRequest ? input.method : "GET");
+  const headers = new Headers(init?.headers ?? (isRequest ? input.headers : undefined));
+  let text: string | undefined;
+  let bytes: number[] | undefined;
+  const body = init?.body ?? (isRequest && method !== "GET" && method !== "HEAD" ? await input.clone().arrayBuffer() : undefined);
+  if (typeof body === "string") text = body;
+  else if (body instanceof ArrayBuffer) bytes = Array.from(new Uint8Array(body));
+  else if (ArrayBuffer.isView(body)) bytes = Array.from(new Uint8Array(body.buffer, body.byteOffset, body.byteLength));
+  else if (body != null) text = await new Response(body as BodyInit).text();
+  if (bytes && bytes.length === 0) bytes = undefined;
+  const answer = await invoke<Answer>("yt_fetch", { request: { url, method, headers: [...headers.entries()], text, bytes } });
+  const data = await invoke<ArrayBuffer>("yt_body", { id: answer.body });
+  const empty = answer.status === 204 || answer.status === 304 || method === "HEAD";
+  const res = new Response(empty ? null : data, { status: answer.status, headers: answer.headers });
+  Object.defineProperty(res, "url", { value: answer.url });
+  return res;
+}
+
+const CLIENTS = ["IOS", "ANDROID", "TV", "YTMUSIC", "WEB"] as const;
+type Client = (typeof CLIENTS)[number];
+const CLIENT_KEY = "zyx.yt.client";
+const CLIENT_TIMEOUT = 7000;
+
+let session: Promise<Innertube> | null = null;
+
+function getSession(): Promise<Innertube> {
+  if (!session) {
+    session = import("youtubei.js").then(({ Innertube, UniversalCache }) =>
+      Innertube.create({ fetch: rustFetch as never, cache: new UniversalCache(true) }),
+    );
+    session.catch(() => {
+      session = null;
+    });
+  }
+  return session;
+}
+
+function withTimeout<T>(p: Promise<T>, ms: number, what: string): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const id = window.setTimeout(() => reject(new Error(`${what} took over ${ms / 1000} s`)), ms);
+    p.then((v) => { window.clearTimeout(id); resolve(v); }, (e) => { window.clearTimeout(id); reject(e); });
+  });
+}
+
+function preferred(): Client | null {
+  try {
+    const c = localStorage.getItem(CLIENT_KEY) as Client | null;
+    return c && CLIENTS.includes(c) ? c : null;
+  } catch {
+    return null;
+  }
+}
+
+export type Stream = { url: string; seconds: number; client: string };
+export class Unplayable extends Error {}
+
+async function why(yt: Innertube, id: string): Promise<string> {
+  try {
+    const info = await withTimeout(yt.getBasicInfo(id, { client: "IOS" } as never), 5000, "asking YouTube");
+    const ps = (info as unknown as { playability_status?: { status?: string; reason?: string } }).playability_status;
+    return [ps?.status, ps?.reason].filter(Boolean).join(": ") || "no reason given";
+  } catch {
+    return "no reason given";
+  }
+}
+
+async function once(id: string, log: (m: string) => void): Promise<Stream> {
+  const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
+  const first = preferred();
+  const order = first ? [first, ...CLIENTS.filter((c) => c !== first)] : [...CLIENTS];
+  const errors: string[] = [];
+  const start = Date.now();
+  for (const client of order) {
+    if (Date.now() - start > 25000) break;
+    const t0 = Date.now();
+    try {
+      const format = await withTimeout(
+        yt.getStreamingData(id, { type: "audio", quality: "best", format: "mp4", client } as never),
+        CLIENT_TIMEOUT,
+        "getting the link",
+      );
+      const url = (format as { url?: string }).url;
+      if (!url) throw new Error("no link");
+      const probe = await withTimeout(rustFetch(url, { headers: { Range: "bytes=0-1" } }), CLIENT_TIMEOUT, "checking the link");
+      if (!probe.ok) throw new Error(`HTTP ${probe.status}`);
+      log(`youtube: ${client} gave a link in ${Date.now() - t0} ms`);
+      try {
+        localStorage.setItem(CLIENT_KEY, client);
+      } catch {
+        /* not kept */
+      }
+      const ms = Number((format as { approx_duration_ms?: number }).approx_duration_ms ?? 0);
+      return { url, seconds: ms / 1000, client };
+    } catch (e) {
+      const msg = String((e as Error)?.message ?? e).slice(0, 120);
+      log(`youtube: ${client} failed: ${msg}`);
+      errors.push(`${client}: ${msg}`);
+    }
+  }
+  throw new Error(errors.join(" | ") || "no client answered");
+}
+
+/** The audio link of a YouTube song, the way ZYX Lab gets it: several clients, the last one that worked first. */
+export async function getStream(id: string, log: (m: string) => void = () => {}): Promise<Stream> {
+  try {
+    return await once(id, log);
+  } catch (first) {
+    let reason = "";
+    try {
+      reason = await why(await getSession(), id);
+    } catch {
+      /* no reason */
+    }
+    log(`youtube: refused: ${reason}`);
+    if (/not a bot/i.test(reason)) throw new Unplayable("YouTube asked this PC to sign in, so this song can't play here right now");
+    if (/private|removed|deleted|terminated|no longer available|not available|unavailable|copyright/i.test(reason)) {
+      throw new Unplayable("This song is no longer on YouTube");
+    }
+    session = null;
+    try {
+      return await once(id, log);
+    } catch {
+      throw new Unplayable(`YouTube didn't give this song (${reason || String((first as Error).message).slice(0, 80)})`);
+    }
+  }
+}

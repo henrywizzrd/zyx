@@ -45,43 +45,79 @@ export function clock(s: number) {
   return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`;
 }
 
+export type Item = { key: string; title: string; artist: string; album?: string; art?: string; path?: string; youtube?: string; seconds?: number };
+
+export const localItem = (t: Track): Item => ({ key: t.path, title: t.title, artist: t.artist, album: t.album, path: t.path, seconds: t.seconds });
+
 export function useMusic() {
   const [library, setLibrary] = useState<Library>({ tracks: [] });
   const [status, setStatus] = useState<Status>(idle);
   const [error, setError] = useState("");
   const [scanning, setScanning] = useState(false);
+  const [current, setCurrent] = useState<Item | null>(null);
+  const [loading, setLoading] = useState<Item | null>(null);
+  const queue = useRef<Item[]>([]);
   const index = useRef(-1);
   const playing = useRef(false);
+  const ask = useRef(0);
+  const failures = useRef(0);
 
   useEffect(() => {
     if (!inTauri) return;
     invoke<Library>("music_library").then(setLibrary).catch(() => {});
   }, []);
 
-  const playAt = useCallback(async (i: number, tracks?: Track[]) => {
-    const list = tracks ?? library.tracks;
+  const playAt = useCallback(async (i: number) => {
+    const list = queue.current;
     if (i < 0 || i >= list.length) return;
+    const item = list[i];
+    const mine = ++ask.current;
+    index.current = i;
+    playing.current = false;
+    setError("");
     try {
-      await invoke("music_play", { path: list[i].path });
-      index.current = i;
+      if (item.youtube) {
+        setLoading(item);
+        const { getStream } = await import("./youtube");
+        const stream = await getStream(item.youtube, (m) => console.log(m));
+        if (mine !== ask.current) return;
+        await invoke("yt_play", { id: item.youtube, url: stream.url, seconds: stream.seconds });
+      } else if (item.path) {
+        await invoke("music_play", { path: item.path });
+      }
+      if (mine !== ask.current) return;
+      failures.current = 0;
       playing.current = true;
-      setError("");
+      setCurrent(item);
+      setLoading(null);
     } catch (e) {
-      setError(String(e));
+      if (mine !== ask.current) return;
+      setLoading(null);
+      setError(`${item.title}: ${String((e as Error)?.message ?? e).replace(/^Error: /, "")}`);
+      failures.current += 1;
+      if (failures.current < 3 && list.length > 1) void playAt((i + 1) % list.length);
     }
-  }, [library.tracks]);
+  }, []);
+
+  const start = useCallback((items: Item[], i: number) => {
+    queue.current = items;
+    failures.current = 0;
+    void playAt(i);
+  }, [playAt]);
 
   const next = useCallback(() => {
-    const n = library.tracks.length;
+    const n = queue.current.length;
     if (n) void playAt((index.current + 1) % n);
-  }, [library.tracks.length, playAt]);
+  }, [playAt]);
 
+  const position = useRef(0);
+  position.current = status.position;
   const prev = useCallback(() => {
-    const n = library.tracks.length;
+    const n = queue.current.length;
     if (!n) return;
-    if (status.position > 3 && index.current >= 0) void playAt(index.current);
+    if (position.current > 3 && index.current >= 0) void playAt(index.current);
     else void playAt((index.current - 1 + n) % n);
-  }, [library.tracks.length, playAt, status.position]);
+  }, [playAt]);
 
   useEffect(() => {
     if (!inTauri) return;
@@ -121,18 +157,18 @@ export function useMusic() {
     }
   }, []);
 
-  const toggle = useCallback(async () => {
-    if (!status.path) {
-      if (library.tracks.length) await playAt(0);
+  const toggle = useCallback(async (fallback?: Item[]) => {
+    if (!current) {
+      const items = fallback?.length ? fallback : library.tracks.map(localItem);
+      if (items.length) start(items, 0);
       return;
     }
     await invoke("music_toggle");
     playing.current = status.paused;
-  }, [library.tracks.length, playAt, status.path, status.paused]);
+  }, [current, library.tracks, start, status.paused]);
 
   const seek = useCallback((seconds: number) => void invoke("music_seek", { seconds }).catch((e) => setError(String(e))), []);
   const volume = useCallback((v: number) => void invoke("music_volume", { volume: v }), []);
 
-  const current = library.tracks.find((t) => t.path === status.path) ?? null;
-  return { library, status, current, error, scanning, pickFolder, playAt, toggle, next, prev, seek, volume };
+  return { library, status, current, loading, error, scanning, pickFolder, start, toggle, next, prev, seek, volume };
 }
