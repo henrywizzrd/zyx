@@ -1,0 +1,4118 @@
+{
+ "nodes": [
+  {
+   "id": "g0",
+   "type": "group",
+   "label": "Community 0",
+   "x": 0,
+   "y": 0,
+   "width": 1980,
+   "height": 920,
+   "color": "1"
+  },
+  {
+   "id": "n_ref_tauri_apps_api",
+   "type": "file",
+   "file": "graph/@tauri-appsapi.md",
+   "x": 20,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_account",
+   "type": "file",
+   "file": "graph/Account.md",
+   "x": 220,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_app",
+   "type": "file",
+   "file": "graph/App().md",
+   "x": 420,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app",
+   "type": "file",
+   "file": "graph/App.tsx.md",
+   "x": 620,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_art",
+   "type": "file",
+   "file": "graph/Art().md",
+   "x": 820,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_background",
+   "type": "file",
+   "file": "graph/Background().md",
+   "x": 1020,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_bg",
+   "type": "file",
+   "file": "graph/Bg.md",
+   "x": 1220,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_chartsong",
+   "type": "file",
+   "file": "graph/ChartSong.md",
+   "x": 1420,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_face",
+   "type": "file",
+   "file": "graph/Face().md",
+   "x": 1620,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_icons_icon",
+   "type": "file",
+   "file": "graph/Icon().md",
+   "x": 20,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_item",
+   "type": "file",
+   "file": "graph/Item.md",
+   "x": 220,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_library",
+   "type": "file",
+   "file": "graph/Library.md",
+   "x": 420,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_logpanel",
+   "type": "file",
+   "file": "graph/LogPanel().md",
+   "x": 620,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_newtab",
+   "type": "file",
+   "file": "graph/NewTab.md",
+   "x": 820,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_icons_p",
+   "type": "file",
+   "file": "graph/P.md",
+   "x": 1020,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_post",
+   "type": "file",
+   "file": "graph/Post.md",
+   "x": 1220,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_postrow",
+   "type": "file",
+   "file": "graph/PostRow().md",
+   "x": 1420,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_profile",
+   "type": "file",
+   "file": "graph/Profile.md",
+   "x": 1620,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_pt",
+   "type": "file",
+   "file": "graph/Pt.md",
+   "x": 20,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_roundbtn",
+   "type": "file",
+   "file": "graph/RoundBtn().md",
+   "x": 220,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_seg",
+   "type": "file",
+   "file": "graph/Seg().md",
+   "x": 420,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_signinpanel",
+   "type": "file",
+   "file": "graph/SignInPanel().md",
+   "x": 620,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_status",
+   "type": "file",
+   "file": "graph/Status.md",
+   "x": 820,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_tints",
+   "type": "file",
+   "file": "graph/TINTS.md",
+   "x": 1020,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_tab",
+   "type": "file",
+   "file": "graph/Tab.md",
+   "x": 1220,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_track",
+   "type": "file",
+   "file": "graph/Track.md",
+   "x": 1420,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_trackrow",
+   "type": "file",
+   "file": "graph/TrackRow().md",
+   "x": 1620,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_volumebar",
+   "type": "file",
+   "file": "graph/VolumeBar().md",
+   "x": 20,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_zones",
+   "type": "file",
+   "file": "graph/ZONES.md",
+   "x": 220,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api",
+   "type": "file",
+   "file": "graph/api.ts.md",
+   "x": 420,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_background_blob_b2f838f03e07",
+   "type": "file",
+   "file": "graph/blob().md",
+   "x": 620,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_changetext",
+   "type": "file",
+   "file": "graph/changeText().md",
+   "x": 820,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_clock",
+   "type": "file",
+   "file": "graph/clock().md",
+   "x": 1020,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_logpanel_copy_92445e1bd15f",
+   "type": "file",
+   "file": "graph/copy().md",
+   "x": 1220,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_countryname",
+   "type": "file",
+   "file": "graph/countryName().md",
+   "x": 1420,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_coverurl",
+   "type": "file",
+   "file": "graph/coverURL().md",
+   "x": 1620,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_covers",
+   "type": "file",
+   "file": "graph/covers.md",
+   "x": 20,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_roundedpath_f_f9ee148566da",
+   "type": "file",
+   "file": "graph/f().md",
+   "x": 220,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_icons",
+   "type": "file",
+   "file": "graph/icons.tsx.md",
+   "x": 420,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_idle",
+   "type": "file",
+   "file": "graph/idle.md",
+   "x": 620,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_intauri",
+   "type": "file",
+   "file": "graph/inTauri.md",
+   "x": 820,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_lshape",
+   "type": "file",
+   "file": "graph/lShape().md",
+   "x": 1020,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_lines",
+   "type": "file",
+   "file": "graph/lines.md",
+   "x": 1220,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_localitem",
+   "type": "file",
+   "file": "graph/localItem().md",
+   "x": 1420,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log",
+   "type": "file",
+   "file": "graph/log.ts.md",
+   "x": 1620,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_logtext",
+   "type": "file",
+   "file": "graph/logText().md",
+   "x": 20,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_main",
+   "type": "file",
+   "file": "graph/main.tsx.md",
+   "x": 220,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music",
+   "type": "file",
+   "file": "graph/music.ts.md",
+   "x": 420,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_notchbottomleft",
+   "type": "file",
+   "file": "graph/notchBottomLeft().md",
+   "x": 620,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_notchbottomright",
+   "type": "file",
+   "file": "graph/notchBottomRight().md",
+   "x": 820,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_app_playchart_7f78cfbc17a5",
+   "type": "file",
+   "file": "graph/playChart().md",
+   "x": 1020,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_react",
+   "type": "file",
+   "file": "graph/react.md",
+   "x": 1220,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_rect",
+   "type": "file",
+   "file": "graph/rect().md",
+   "x": 1420,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref:stylesheet:src/styles.css",
+   "type": "file",
+   "file": "graph/refstylesheetsrcstyles.css.md",
+   "x": 1620,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_region",
+   "type": "file",
+   "file": "graph/region().md",
+   "x": 20,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape_roundedpath",
+   "type": "file",
+   "file": "graph/roundedPath().md",
+   "x": 220,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_rpc",
+   "type": "file",
+   "file": "graph/rpc().md",
+   "x": 420,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_volumebar_set_1111928f00ed",
+   "type": "file",
+   "file": "graph/set().md",
+   "x": 620,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_shape",
+   "type": "file",
+   "file": "graph/shape.ts.md",
+   "x": 820,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_signinpanel_submit_4beb4e1e013d",
+   "type": "file",
+   "file": "graph/submit().md",
+   "x": 1020,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_subs",
+   "type": "file",
+   "file": "graph/subs.md",
+   "x": 1220,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_t0",
+   "type": "file",
+   "file": "graph/t0.md",
+   "x": 1420,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_timeago",
+   "type": "file",
+   "file": "graph/timeAgo().md",
+   "x": 1620,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_api_useaccount",
+   "type": "file",
+   "file": "graph/useAccount().md",
+   "x": 20,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_usecover",
+   "type": "file",
+   "file": "graph/useCover().md",
+   "x": 220,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_usefps",
+   "type": "file",
+   "file": "graph/useFps().md",
+   "x": 420,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_useload",
+   "type": "file",
+   "file": "graph/useLoad().md",
+   "x": 620,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_uselog",
+   "type": "file",
+   "file": "graph/useLog().md",
+   "x": 820,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_usewindowsize",
+   "type": "file",
+   "file": "graph/useWindowSize().md",
+   "x": 1020,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_app_win",
+   "type": "file",
+   "file": "graph/win().md",
+   "x": 1220,
+   "y": 640,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g1",
+   "type": "group",
+   "label": "Community 1",
+   "x": 2060,
+   "y": 0,
+   "width": 1760,
+   "height": 820,
+   "color": "2"
+  },
+  {
+   "id": "n_src_tauri_src_account_store_account",
+   "type": "file",
+   "file": "graph/dot-account().md",
+   "x": 2080,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_current",
+   "type": "file",
+   "file": "graph/dot-current().md",
+   "x": 2280,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_fresh_token",
+   "type": "file",
+   "file": "graph/dot-fresh_token().md",
+   "x": 2480,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_from_token",
+   "type": "file",
+   "file": "graph/dot-from_token().md",
+   "x": 2680,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_new",
+   "type": "file",
+   "file": "graph/dot-new().md",
+   "x": 2880,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_post",
+   "type": "file",
+   "file": "graph/dot-post().md",
+   "x": 3080,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_rpc",
+   "type": "file",
+   "file": "graph/dot-rpc().md",
+   "x": 3280,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_save",
+   "type": "file",
+   "file": "graph/dot-save().md",
+   "x": 3480,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_sign_in",
+   "type": "file",
+   "file": "graph/dot-sign_in().md",
+   "x": 2080,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store_sign_out",
+   "type": "file",
+   "file": "graph/dot-sign_out().md",
+   "x": 2280,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_account",
+   "type": "file",
+   "file": "graph/Account_1.md",
+   "x": 2480,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_base",
+   "type": "file",
+   "file": "graph/BASE.md",
+   "x": 2680,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_rs_client",
+   "type": "file",
+   "file": "graph/Client_1.md",
+   "x": 2880,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_key",
+   "type": "file",
+   "file": "graph/KEY.md",
+   "x": 3080,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_library",
+   "type": "file",
+   "file": "graph/Library_2.md",
+   "x": 3280,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_rs_mutex",
+   "type": "file",
+   "file": "graph/Mutex.md",
+   "x": 3480,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_response",
+   "type": "file",
+   "file": "graph/Response.md",
+   "x": 2080,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_session",
+   "type": "file",
+   "file": "graph/Session.md",
+   "x": 2280,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_state",
+   "type": "file",
+   "file": "graph/State.md",
+   "x": 2480,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_status",
+   "type": "file",
+   "file": "graph/Status_2.md",
+   "x": 2680,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_store",
+   "type": "file",
+   "file": "graph/Store.md",
+   "x": 2880,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_token",
+   "type": "file",
+   "file": "graph/Token.md",
+   "x": 3080,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_tokenuser",
+   "type": "file",
+   "file": "graph/TokenUser.md",
+   "x": 3280,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_rs_value",
+   "type": "file",
+   "file": "graph/Value.md",
+   "x": 3480,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_rs_value",
+   "type": "file",
+   "file": "graph/Value_1.md",
+   "x": 2080,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_account",
+   "type": "file",
+   "file": "graph/account().md",
+   "x": 2280,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account",
+   "type": "file",
+   "file": "graph/account.rs.md",
+   "x": 2480,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_account_of",
+   "type": "file",
+   "file": "graph/account_of().md",
+   "x": 2680,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_deserialize",
+   "type": "file",
+   "file": "graph/deserialize.md",
+   "x": 2880,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_json",
+   "type": "file",
+   "file": "graph/json.md",
+   "x": 3080,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib",
+   "type": "file",
+   "file": "graph/lib.rs.md",
+   "x": 3280,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_manager",
+   "type": "file",
+   "file": "graph/manager.md",
+   "x": 3480,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_cover",
+   "type": "file",
+   "file": "graph/music_cover().md",
+   "x": 2080,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_library",
+   "type": "file",
+   "file": "graph/music_library().md",
+   "x": 2280,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_play",
+   "type": "file",
+   "file": "graph/music_play().md",
+   "x": 2480,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_scan",
+   "type": "file",
+   "file": "graph/music_scan().md",
+   "x": 2680,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_seek",
+   "type": "file",
+   "file": "graph/music_seek().md",
+   "x": 2880,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_status",
+   "type": "file",
+   "file": "graph/music_status().md",
+   "x": 3080,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_toggle",
+   "type": "file",
+   "file": "graph/music_toggle().md",
+   "x": 3280,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_music_volume",
+   "type": "file",
+   "file": "graph/music_volume().md",
+   "x": 3480,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_account_now",
+   "type": "file",
+   "file": "graph/now().md",
+   "x": 2080,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_pathbuf",
+   "type": "file",
+   "file": "graph/pathbuf.md",
+   "x": 2280,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_rpc",
+   "type": "file",
+   "file": "graph/rpc()_1.md",
+   "x": 2480,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_run",
+   "type": "file",
+   "file": "graph/run().md",
+   "x": 2680,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_serialize",
+   "type": "file",
+   "file": "graph/serialize.md",
+   "x": 2880,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_sign_in",
+   "type": "file",
+   "file": "graph/sign_in().md",
+   "x": 3080,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_sign_out",
+   "type": "file",
+   "file": "graph/sign_out().md",
+   "x": 3280,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_systemtime",
+   "type": "file",
+   "file": "graph/systemtime.md",
+   "x": 3480,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_unix_epoch",
+   "type": "file",
+   "file": "graph/unix_epoch.md",
+   "x": 2080,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_yt_body",
+   "type": "file",
+   "file": "graph/yt_body().md",
+   "x": 2280,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_yt_log",
+   "type": "file",
+   "file": "graph/yt_log().md",
+   "x": 2480,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_yt_play",
+   "type": "file",
+   "file": "graph/yt_play().md",
+   "x": 2680,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_yt_play_kept",
+   "type": "file",
+   "file": "graph/yt_play_kept().md",
+   "x": 2880,
+   "y": 560,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g2",
+   "type": "group",
+   "label": "Community 2",
+   "x": 3900,
+   "y": 0,
+   "width": 1540,
+   "height": 720,
+   "color": "3"
+  },
+  {
+   "id": "n_src_tauri_src_youtube_shared_fail",
+   "type": "file",
+   "file": "graph/dot-fail().md",
+   "x": 3920,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_fetch",
+   "type": "file",
+   "file": "graph/dot-fetch().md",
+   "x": 4120,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_shared_have",
+   "type": "file",
+   "file": "graph/dot-have().md",
+   "x": 4320,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_new",
+   "type": "file",
+   "file": "graph/dot-new()_1.md",
+   "x": 4520,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_note",
+   "type": "file",
+   "file": "graph/dot-note().md",
+   "x": 4720,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_play",
+   "type": "file",
+   "file": "graph/dot-play().md",
+   "x": 4920,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_play_kept",
+   "type": "file",
+   "file": "graph/dot-play_kept().md",
+   "x": 5120,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_shared_push",
+   "type": "file",
+   "file": "graph/dot-push().md",
+   "x": 3920,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_streamreader_read",
+   "type": "file",
+   "file": "graph/dot-read().md",
+   "x": 4120,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_streamreader_seek",
+   "type": "file",
+   "file": "graph/dot-seek().md",
+   "x": 4320,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_start",
+   "type": "file",
+   "file": "graph/dot-start().md",
+   "x": 4520,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_take_body",
+   "type": "file",
+   "file": "graph/dot-take_body().md",
+   "x": 4720,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube_take_log",
+   "type": "file",
+   "file": "graph/dot-take_log().md",
+   "x": 4920,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_rs_atomicu64",
+   "type": "file",
+   "file": "graph/AtomicU64.md",
+   "x": 5120,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_chunk",
+   "type": "file",
+   "file": "graph/CHUNK.md",
+   "x": 3920,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_rs_client",
+   "type": "file",
+   "file": "graph/Client_2.md",
+   "x": 4120,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_condvar",
+   "type": "file",
+   "file": "graph/Condvar.md",
+   "x": 4320,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_fetchanswer",
+   "type": "file",
+   "file": "graph/FetchAnswer.md",
+   "x": 4520,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_fetchrequest",
+   "type": "file",
+   "file": "graph/FetchRequest.md",
+   "x": 4720,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_max_bytes",
+   "type": "file",
+   "file": "graph/MAX_BYTES.md",
+   "x": 4920,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_rs_mutex",
+   "type": "file",
+   "file": "graph/Mutex_1.md",
+   "x": 5120,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_read",
+   "type": "file",
+   "file": "graph/Read.md",
+   "x": 3920,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_seek",
+   "type": "file",
+   "file": "graph/Seek.md",
+   "x": 4120,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_seekfrom",
+   "type": "file",
+   "file": "graph/SeekFrom.md",
+   "x": 4320,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_shared",
+   "type": "file",
+   "file": "graph/Shared.md",
+   "x": 4520,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_streamreader",
+   "type": "file",
+   "file": "graph/StreamReader.md",
+   "x": 4720,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_way",
+   "type": "file",
+   "file": "graph/Way.md",
+   "x": 4920,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_youtube",
+   "type": "file",
+   "file": "graph/YouTube.md",
+   "x": 5120,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_allowed",
+   "type": "file",
+   "file": "graph/allowed().md",
+   "x": 3920,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_arc",
+   "type": "file",
+   "file": "graph/arc.md",
+   "x": 4120,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_async_runtime_as_rt",
+   "type": "file",
+   "file": "graph/async_runtime_as_rt.md",
+   "x": 4320,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_duration",
+   "type": "file",
+   "file": "graph/duration.md",
+   "x": 4520,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_hashmap",
+   "type": "file",
+   "file": "graph/hashmap.md",
+   "x": 4720,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_hide_picture",
+   "type": "file",
+   "file": "graph/hide_picture().md",
+   "x": 4920,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_note_to",
+   "type": "file",
+   "file": "graph/note_to().md",
+   "x": 5120,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube_piece",
+   "type": "file",
+   "file": "graph/piece().md",
+   "x": 3920,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_youtube",
+   "type": "file",
+   "file": "graph/youtube.rs.md",
+   "x": 4120,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_lib_yt_fetch",
+   "type": "file",
+   "file": "graph/yt_fetch().md",
+   "x": 4320,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g3",
+   "type": "group",
+   "label": "Community 3",
+   "x": 5520,
+   "y": 0,
+   "width": 1320,
+   "height": 720,
+   "color": "4"
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_begin",
+   "type": "file",
+   "file": "graph/dot-begin().md",
+   "x": 5540,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_cover",
+   "type": "file",
+   "file": "graph/dot-cover().md",
+   "x": 5740,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_is_current",
+   "type": "file",
+   "file": "graph/dot-is_current().md",
+   "x": 5940,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_library",
+   "type": "file",
+   "file": "graph/dot-library().md",
+   "x": 6140,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_new",
+   "type": "file",
+   "file": "graph/dot-new()_2.md",
+   "x": 6340,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_play",
+   "type": "file",
+   "file": "graph/dot-play()_1.md",
+   "x": 6540,
+   "y": 80,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_play_decoder",
+   "type": "file",
+   "file": "graph/dot-play_decoder().md",
+   "x": 5540,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_scan",
+   "type": "file",
+   "file": "graph/dot-scan().md",
+   "x": 5740,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_seek",
+   "type": "file",
+   "file": "graph/dot-seek()_1.md",
+   "x": 5940,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_set_volume",
+   "type": "file",
+   "file": "graph/dot-set_volume().md",
+   "x": 6140,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_status",
+   "type": "file",
+   "file": "graph/dot-status().md",
+   "x": 6340,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_ticket_handle",
+   "type": "file",
+   "file": "graph/dot-ticket_handle().md",
+   "x": 6540,
+   "y": 160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_toggle",
+   "type": "file",
+   "file": "graph/dot-toggle().md",
+   "x": 5540,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio_with_player",
+   "type": "file",
+   "file": "graph/dot-with_player().md",
+   "x": 5740,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_rs_atomicu64",
+   "type": "file",
+   "file": "graph/AtomicU64_1.md",
+   "x": 5940,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_audio",
+   "type": "file",
+   "file": "graph/Audio.md",
+   "x": 6140,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_decoder",
+   "type": "file",
+   "file": "graph/Decoder.md",
+   "x": 6340,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_extensions",
+   "type": "file",
+   "file": "graph/EXTENSIONS.md",
+   "x": 6540,
+   "y": 240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_library",
+   "type": "file",
+   "file": "graph/Library_1.md",
+   "x": 5540,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_rs_mutex",
+   "type": "file",
+   "file": "graph/Mutex_2.md",
+   "x": 5740,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_player",
+   "type": "file",
+   "file": "graph/Player.md",
+   "x": 5940,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_status",
+   "type": "file",
+   "file": "graph/Status_1.md",
+   "x": 6140,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_track",
+   "type": "file",
+   "file": "graph/Track_1.md",
+   "x": 6340,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio",
+   "type": "file",
+   "file": "graph/audio.rs.md",
+   "x": 6540,
+   "y": 320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_devicesinkbuilder",
+   "type": "file",
+   "file": "graph/devicesinkbuilder.md",
+   "x": 5540,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_file",
+   "type": "file",
+   "file": "graph/file.md",
+   "x": 5740,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_mpsc",
+   "type": "file",
+   "file": "graph/mpsc.md",
+   "x": 5940,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_open_player",
+   "type": "file",
+   "file": "graph/open_player().md",
+   "x": 6140,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ordering",
+   "type": "file",
+   "file": "graph/ordering.md",
+   "x": 6340,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_path",
+   "type": "file",
+   "file": "graph/path.md",
+   "x": 6540,
+   "y": 400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_prelude",
+   "type": "file",
+   "file": "graph/prelude.md",
+   "x": 5540,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_read_track",
+   "type": "file",
+   "file": "graph/read_track().md",
+   "x": 5740,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_audio_walk",
+   "type": "file",
+   "file": "graph/walk().md",
+   "x": 5940,
+   "y": 480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g4",
+   "type": "group",
+   "label": "Community 4",
+   "x": 0,
+   "y": 1000,
+   "width": 1320,
+   "height": 720,
+   "color": "5"
+  },
+  {
+   "id": "n_package_dependencies_tauri_apps_api",
+   "type": "file",
+   "file": "graph/@tauri-appsapi@2.13.0.md",
+   "x": 20,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_tauri_apps_cli",
+   "type": "file",
+   "file": "graph/@tauri-appscli.md",
+   "x": 220,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies_tauri_apps_cli",
+   "type": "file",
+   "file": "graph/@tauri-appscli@2.13.1.md",
+   "x": 420,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_tauri_apps_plugin_dialog",
+   "type": "file",
+   "file": "graph/@tauri-appsplugin-dialog.md",
+   "x": 620,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_dependencies_tauri_apps_plugin_dialog",
+   "type": "file",
+   "file": "graph/@tauri-appsplugin-dialog@2.9.0.md",
+   "x": 820,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_types_react",
+   "type": "file",
+   "file": "graph/@typesreact.md",
+   "x": 1020,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_types_react_dom",
+   "type": "file",
+   "file": "graph/@typesreact-dom.md",
+   "x": 20,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies_types_react_dom",
+   "type": "file",
+   "file": "graph/@typesreact-dom@19.3.0.md",
+   "x": 220,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies_types_react",
+   "type": "file",
+   "file": "graph/@typesreact@19.3.4.md",
+   "x": 420,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_vitejs_plugin_react",
+   "type": "file",
+   "file": "graph/@vitejsplugin-react.md",
+   "x": 620,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies_vitejs_plugin_react",
+   "type": "file",
+   "file": "graph/@vitejsplugin-react@6.3.1.md",
+   "x": 820,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_scripts_build",
+   "type": "file",
+   "file": "graph/build.md",
+   "x": 1020,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_dependencies",
+   "type": "file",
+   "file": "graph/dependencies.md",
+   "x": 20,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_scripts_dev",
+   "type": "file",
+   "file": "graph/dev.md",
+   "x": 220,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies",
+   "type": "file",
+   "file": "graph/devDependencies.md",
+   "x": 420,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_name",
+   "type": "file",
+   "file": "graph/name.md",
+   "x": 620,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package",
+   "type": "file",
+   "file": "graph/package.json.md",
+   "x": 820,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_private",
+   "type": "file",
+   "file": "graph/private.md",
+   "x": 1020,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_react_dom",
+   "type": "file",
+   "file": "graph/react-dom.md",
+   "x": 20,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_dependencies_react_dom",
+   "type": "file",
+   "file": "graph/react-dom@19.3.1.md",
+   "x": 220,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_dependencies_react",
+   "type": "file",
+   "file": "graph/react@19.3.1.md",
+   "x": 420,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_scripts",
+   "type": "file",
+   "file": "graph/scripts.md",
+   "x": 620,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_scripts_tauri",
+   "type": "file",
+   "file": "graph/tauri.md",
+   "x": 820,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_type",
+   "type": "file",
+   "file": "graph/type.md",
+   "x": 1020,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_typescript",
+   "type": "file",
+   "file": "graph/typescript.md",
+   "x": 20,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies_typescript",
+   "type": "file",
+   "file": "graph/typescript@7.1.2.md",
+   "x": 220,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_version",
+   "type": "file",
+   "file": "graph/version.md",
+   "x": 420,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_vite",
+   "type": "file",
+   "file": "graph/vite.md",
+   "x": 620,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_vite_config",
+   "type": "file",
+   "file": "graph/vite.config.ts.md",
+   "x": 820,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_devdependencies_vite",
+   "type": "file",
+   "file": "graph/vite@8.4.4.md",
+   "x": 1020,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_ref_youtubei_js",
+   "type": "file",
+   "file": "graph/youtubei.js.md",
+   "x": 20,
+   "y": 1480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_package_dependencies_youtubei_js",
+   "type": "file",
+   "file": "graph/youtubei.js@18.3.0.md",
+   "x": 220,
+   "y": 1480,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g5",
+   "type": "group",
+   "label": "Community 5",
+   "x": 2060,
+   "y": 1000,
+   "width": 1100,
+   "height": 620,
+   "color": "6"
+  },
+  {
+   "id": "n_src_youtube_answer",
+   "type": "file",
+   "file": "graph/Answer.md",
+   "x": 2080,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_clients",
+   "type": "file",
+   "file": "graph/CLIENTS.md",
+   "x": 2280,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_client",
+   "type": "file",
+   "file": "graph/Client.md",
+   "x": 2480,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback_done_when",
+   "type": "file",
+   "file": "graph/Done when.md",
+   "x": 2680,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback_goal",
+   "type": "file",
+   "file": "graph/Goal.md",
+   "x": 2880,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback_rules",
+   "type": "file",
+   "file": "graph/Rules.md",
+   "x": 2080,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback_suggested_shape_on_pc",
+   "type": "file",
+   "file": "graph/Suggested shape on PC.md",
+   "x": 2280,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback_task_youtube_playback_in_zyx_pc",
+   "type": "file",
+   "file": "graph/Task YouTube playback in ZYX PC.md",
+   "x": 2480,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_unplayable",
+   "type": "file",
+   "file": "graph/Unplayable.md",
+   "x": 2680,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback_what_already_works_on_phones_reuse_it_don_t_reinvent_it",
+   "type": "file",
+   "file": "graph/What already works on phones (reuse it, don't reinvent it).md",
+   "x": 2880,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_agents",
+   "type": "file",
+   "file": "graph/agents.md",
+   "x": 2080,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_describe",
+   "type": "file",
+   "file": "graph/describe().md",
+   "x": 2280,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_getsession",
+   "type": "file",
+   "file": "graph/getSession().md",
+   "x": 2480,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_log",
+   "type": "file",
+   "file": "graph/log().md",
+   "x": 2680,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_playyoutube",
+   "type": "file",
+   "file": "graph/playYouTube().md",
+   "x": 2880,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_preferred",
+   "type": "file",
+   "file": "graph/preferred().md",
+   "x": 2080,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_log_pullrust",
+   "type": "file",
+   "file": "graph/pullRust().md",
+   "x": 2280,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_rustfetch",
+   "type": "file",
+   "file": "graph/rustFetch().md",
+   "x": 2480,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_docs_task_youtube_playback",
+   "type": "file",
+   "file": "graph/task-youtube-playback.md",
+   "x": 2680,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_music_usemusic",
+   "type": "file",
+   "file": "graph/useMusic().md",
+   "x": 2880,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_warmup",
+   "type": "file",
+   "file": "graph/warmUp().md",
+   "x": 2080,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_why",
+   "type": "file",
+   "file": "graph/why().md",
+   "x": 2280,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube_withtimeout",
+   "type": "file",
+   "file": "graph/withTimeout().md",
+   "x": 2480,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_youtube",
+   "type": "file",
+   "file": "graph/youtube.ts.md",
+   "x": 2680,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_youtubei_js",
+   "type": "file",
+   "file": "graph/youtubei.js_1.md",
+   "x": 2880,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g6",
+   "type": "group",
+   "label": "Community 6",
+   "x": 3900,
+   "y": 1000,
+   "width": 1100,
+   "height": 620,
+   "color": "1"
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_schema",
+   "type": "file",
+   "file": "graph/$schema_1.md",
+   "x": 3920,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_bundle_active",
+   "type": "file",
+   "file": "graph/active.md",
+   "x": 4120,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_app",
+   "type": "file",
+   "file": "graph/app.md",
+   "x": 4320,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_build_beforebuildcommand",
+   "type": "file",
+   "file": "graph/beforeBuildCommand.md",
+   "x": 4520,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_build_beforedevcommand",
+   "type": "file",
+   "file": "graph/beforeDevCommand.md",
+   "x": 4720,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_build",
+   "type": "file",
+   "file": "graph/build_1.md",
+   "x": 3920,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_bundle",
+   "type": "file",
+   "file": "graph/bundle.md",
+   "x": 4120,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_security_csp",
+   "type": "file",
+   "file": "graph/csp.md",
+   "x": 4320,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_build_devurl",
+   "type": "file",
+   "file": "graph/devUrl.md",
+   "x": 4520,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_build_frontenddist",
+   "type": "file",
+   "file": "graph/frontendDist.md",
+   "x": 4720,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_bundle_icon",
+   "type": "file",
+   "file": "graph/icon.md",
+   "x": 3920,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_identifier",
+   "type": "file",
+   "file": "graph/identifier_1.md",
+   "x": 4120,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_nsis_installmode",
+   "type": "file",
+   "file": "graph/installMode.md",
+   "x": 4320,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_windows_nsis",
+   "type": "file",
+   "file": "graph/nsis.md",
+   "x": 4520,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_productname",
+   "type": "file",
+   "file": "graph/productName.md",
+   "x": 4720,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_app_security",
+   "type": "file",
+   "file": "graph/security.md",
+   "x": 3920,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_bundle_targets",
+   "type": "file",
+   "file": "graph/targets.md",
+   "x": 4120,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf",
+   "type": "file",
+   "file": "graph/tauri.conf.json.md",
+   "x": 4320,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_version",
+   "type": "file",
+   "file": "graph/version_1.md",
+   "x": 4520,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_app_windows",
+   "type": "file",
+   "file": "graph/windows_1.md",
+   "x": 4720,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_tauri_conf_bundle_windows",
+   "type": "file",
+   "file": "graph/windows_2.md",
+   "x": 3920,
+   "y": 1400,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g7",
+   "type": "group",
+   "label": "Community 7",
+   "x": 5520,
+   "y": 1000,
+   "width": 880,
+   "height": 520,
+   "color": "2"
+  },
+  {
+   "id": "n_tsconfig_compileroptions",
+   "type": "file",
+   "file": "graph/compilerOptions.md",
+   "x": 5540,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_include",
+   "type": "file",
+   "file": "graph/include.md",
+   "x": 5740,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_isolatedmodules",
+   "type": "file",
+   "file": "graph/isolatedModules.md",
+   "x": 5940,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_jsx",
+   "type": "file",
+   "file": "graph/jsx.md",
+   "x": 6140,
+   "y": 1080,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_lib",
+   "type": "file",
+   "file": "graph/lib.md",
+   "x": 5540,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_module",
+   "type": "file",
+   "file": "graph/module.md",
+   "x": 5740,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_moduleresolution",
+   "type": "file",
+   "file": "graph/moduleResolution.md",
+   "x": 5940,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_nounusedlocals",
+   "type": "file",
+   "file": "graph/noUnusedLocals.md",
+   "x": 6140,
+   "y": 1160,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_nounusedparameters",
+   "type": "file",
+   "file": "graph/noUnusedParameters.md",
+   "x": 5540,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_skiplibcheck",
+   "type": "file",
+   "file": "graph/skipLibCheck.md",
+   "x": 5740,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_strict",
+   "type": "file",
+   "file": "graph/strict.md",
+   "x": 5940,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_target",
+   "type": "file",
+   "file": "graph/target.md",
+   "x": 6140,
+   "y": 1240,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig",
+   "type": "file",
+   "file": "graph/tsconfig.json.md",
+   "x": 5540,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_tsconfig_compileroptions_types",
+   "type": "file",
+   "file": "graph/types.md",
+   "x": 5740,
+   "y": 1320,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g8",
+   "type": "group",
+   "label": "Community 8",
+   "x": 0,
+   "y": 1800,
+   "width": 660,
+   "height": 420,
+   "color": "3"
+  },
+  {
+   "id": "n_src_glass_fill",
+   "type": "file",
+   "file": "graph/Fill.md",
+   "x": 20,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_glass_glassmode",
+   "type": "file",
+   "file": "graph/GlassMode.md",
+   "x": 220,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_glass_panel",
+   "type": "file",
+   "file": "graph/Panel().md",
+   "x": 420,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_glass_displacementmap",
+   "type": "file",
+   "file": "graph/displacementMap().md",
+   "x": 20,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_glass",
+   "type": "file",
+   "file": "graph/glass.tsx.md",
+   "x": 220,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_glass_mapcache",
+   "type": "file",
+   "file": "graph/mapCache.md",
+   "x": 420,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_glass_displacementmap_v_7aee2f787aff",
+   "type": "file",
+   "file": "graph/v().md",
+   "x": 20,
+   "y": 2040,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g9",
+   "type": "group",
+   "label": "Community 9",
+   "x": 2060,
+   "y": 1800,
+   "width": 660,
+   "height": 400,
+   "color": "4"
+  },
+  {
+   "id": "n_readme_build",
+   "type": "file",
+   "file": "graph/Build_2.md",
+   "x": 2080,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_readme_milestone_0_glass_test",
+   "type": "file",
+   "file": "graph/Milestone 0 glass test.md",
+   "x": 2280,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_readme",
+   "type": "file",
+   "file": "graph/README.md",
+   "x": 2480,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_readme_run_locally_needs_rust_and_the_visual_studio_c_build_tools",
+   "type": "file",
+   "file": "graph/Run locally (needs Rust and the Visual Studio C++ build tools).md",
+   "x": 2080,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_readme_zyx_pc",
+   "type": "file",
+   "file": "graph/ZYX PC.md",
+   "x": 2280,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g10",
+   "type": "group",
+   "label": "Community 10",
+   "x": 3900,
+   "y": 1800,
+   "width": 660,
+   "height": 400,
+   "color": "5"
+  },
+  {
+   "id": "n_src_tauri_capabilities_default_schema",
+   "type": "file",
+   "file": "graph/$schema.md",
+   "x": 3920,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_capabilities_default",
+   "type": "file",
+   "file": "graph/default.json.md",
+   "x": 4120,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_capabilities_default_identifier",
+   "type": "file",
+   "file": "graph/identifier.md",
+   "x": 4320,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_capabilities_default_permissions",
+   "type": "file",
+   "file": "graph/permissions.md",
+   "x": 3920,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_capabilities_default_windows",
+   "type": "file",
+   "file": "graph/windows.md",
+   "x": 4120,
+   "y": 1960,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g11",
+   "type": "group",
+   "label": "Community 11",
+   "x": 5520,
+   "y": 1800,
+   "width": 600,
+   "height": 400,
+   "color": "6"
+  },
+  {
+   "id": "n_src_tauri_build",
+   "type": "file",
+   "file": "graph/build.rs.md",
+   "x": 5540,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_build_main",
+   "type": "file",
+   "file": "graph/main().md",
+   "x": 5740,
+   "y": 1880,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g12",
+   "type": "group",
+   "label": "Community 12",
+   "x": 0,
+   "y": 2300,
+   "width": 600,
+   "height": 400,
+   "color": "1"
+  },
+  {
+   "id": "n_src_tauri_src_main_main",
+   "type": "file",
+   "file": "graph/main()_1.md",
+   "x": 20,
+   "y": 2380,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "n_src_tauri_src_main",
+   "type": "file",
+   "file": "graph/main.rs.md",
+   "x": 220,
+   "y": 2380,
+   "width": 180,
+   "height": 60
+  },
+  {
+   "id": "g13",
+   "type": "group",
+   "label": "Community 13",
+   "x": 2060,
+   "y": 2300,
+   "width": 600,
+   "height": 400,
+   "color": "2"
+  },
+  {
+   "id": "n_pkg_zyx_pc",
+   "type": "file",
+   "file": "graph/zyx-pc.md",
+   "x": 2080,
+   "y": 2380,
+   "width": 180,
+   "height": 60
+  }
+ ],
+ "edges": [
+  {
+   "id": "e_src_api_src_api_account",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_account",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_chartsong",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_chartsong",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_chartsong",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_chartsong",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_newtab",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_newtab",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_newtab",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_newtab",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_post",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_post",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_post",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_post",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_profile",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_profile",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_profile",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_profile",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_bg",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_bg",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_tab",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_tab",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_music_item",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_music_item",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_item",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_item",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_library",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_library",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_status",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_status",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_music_track",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_music_track",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_track",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_track",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_src_shape_pt",
+   "fromNode": "n_src_shape",
+   "toNode": "n_src_shape_pt",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_answer",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_answer",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_client",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_client",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_youtube_unplayable",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_youtube_unplayable",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_unplayable",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_unplayable",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_glass_src_glass_fill",
+   "fromNode": "n_src_glass",
+   "toNode": "n_src_glass_fill",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_glass_glassmode",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_glass_glassmode",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_glass_src_glass_glassmode",
+   "fromNode": "n_src_glass",
+   "toNode": "n_src_glass_glassmode",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_api_countryname",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_api_countryname",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_countryname",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_countryname",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_countryname",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_countryname",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_api_region",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_api_region",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_region",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_region",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_region",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_region",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_api_rpc",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_api_rpc",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_rpc",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_rpc",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_rpc",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_rpc",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_postrow_src_api_timeago",
+   "fromNode": "n_src_app_postrow",
+   "toNode": "n_src_api_timeago",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_timeago",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_timeago",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_timeago",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_timeago",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_api_useaccount",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_api_useaccount",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_api_useaccount",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_api_useaccount",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_api_src_api_useaccount",
+   "fromNode": "n_src_api",
+   "toNode": "n_src_api_useaccount",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_music_usemusic",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_music_usemusic",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_music_usecover",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_music_usecover",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_shape_notchbottomright",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_shape_notchbottomright",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_glass_panel",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_glass_panel",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_shape_rect",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_shape_rect",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_shape_lshape",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_shape_lshape",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_icons_icon",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_icons_icon",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_shape_notchbottomleft",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_shape_notchbottomleft",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_music_clock",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_music_clock",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_usewindowsize",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_usewindowsize",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_usefps",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_usefps",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_useload",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_useload",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_changetext",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_changetext",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_roundbtn",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_roundbtn",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_art",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_art",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_win",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_win",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_background",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_background",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_seg",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_seg",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_face",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_face",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_volumebar",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_volumebar",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_postrow",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_postrow",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_trackrow",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_trackrow",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_logpanel",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_logpanel",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_signinpanel",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_signinpanel",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_app_app_playchart_7f78cfbc17a5",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_app_app_playchart_7f78cfbc17a5",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_main_src_app_app",
+   "fromNode": "n_src_main",
+   "toNode": "n_src_app_app",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_app",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_app",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_app_src_music_localitem",
+   "fromNode": "n_src_app_app",
+   "toNode": "n_src_music_localitem",
+   "label": "indirect_call [INFERRED]"
+  },
+  {
+   "id": "e_src_app_postrow_src_app_art",
+   "fromNode": "n_src_app_postrow",
+   "toNode": "n_src_app_art",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_art",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_art",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_background_src_app_background_blob_b2f838f03e07",
+   "fromNode": "n_src_app_background",
+   "toNode": "n_src_app_background_blob_b2f838f03e07",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_background",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_background",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_changetext",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_changetext",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_postrow_src_app_face",
+   "fromNode": "n_src_app_postrow",
+   "toNode": "n_src_app_face",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_face",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_face",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_logpanel_src_log_uselog",
+   "fromNode": "n_src_app_logpanel",
+   "toNode": "n_src_log_uselog",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_logpanel_src_app_roundbtn",
+   "fromNode": "n_src_app_logpanel",
+   "toNode": "n_src_app_roundbtn",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_logpanel_src_app_logpanel_copy_92445e1bd15f",
+   "fromNode": "n_src_app_logpanel",
+   "toNode": "n_src_app_logpanel_copy_92445e1bd15f",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_logpanel",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_logpanel",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_logpanel_copy_92445e1bd15f_src_log_logtext",
+   "fromNode": "n_src_app_logpanel_copy_92445e1bd15f",
+   "toNode": "n_src_log_logtext",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_postrow_src_icons_icon",
+   "fromNode": "n_src_app_postrow",
+   "toNode": "n_src_icons_icon",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_postrow",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_postrow",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_roundbtn_src_icons_icon",
+   "fromNode": "n_src_app_roundbtn",
+   "toNode": "n_src_icons_icon",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_signinpanel_src_app_roundbtn",
+   "fromNode": "n_src_app_signinpanel",
+   "toNode": "n_src_app_roundbtn",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_roundbtn",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_roundbtn",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_seg",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_seg",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_signinpanel",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_signinpanel",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_signinpanel_src_app_signinpanel_submit_4beb4e1e013d",
+   "fromNode": "n_src_app_signinpanel",
+   "toNode": "n_src_app_signinpanel_submit_4beb4e1e013d",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_trackrow_src_music_clock",
+   "fromNode": "n_src_app_trackrow",
+   "toNode": "n_src_music_clock",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_trackrow",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_trackrow",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_usefps",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_usefps",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_useload_src_log_log",
+   "fromNode": "n_src_app_useload",
+   "toNode": "n_src_log_log",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_useload",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_useload",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_usewindowsize",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_usewindowsize",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_volumebar",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_volumebar",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_volumebar_src_app_volumebar_set_1111928f00ed",
+   "fromNode": "n_src_app_volumebar",
+   "toNode": "n_src_app_volumebar_set_1111928f00ed",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_app_win",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_app_win",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_icons_icon",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_icons_icon",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_icons_src_icons_icon",
+   "fromNode": "n_src_icons",
+   "toNode": "n_src_icons_icon",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_log_logtext",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_log_logtext",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_log_src_log_logtext",
+   "fromNode": "n_src_log",
+   "toNode": "n_src_log_logtext",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_log_uselog",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_log_uselog",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_log_src_log_uselog",
+   "fromNode": "n_src_log",
+   "toNode": "n_src_log_uselog",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_music_clock",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_music_clock",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_clock",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_clock",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_usecover_src_music_coverurl",
+   "fromNode": "n_src_music_usecover",
+   "toNode": "n_src_music_coverurl",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_coverurl",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_coverurl",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_music_localitem",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_music_localitem",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_localitem",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_localitem",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_usemusic_src_music_localitem",
+   "fromNode": "n_src_music_usemusic",
+   "toNode": "n_src_music_localitem",
+   "label": "indirect_call [INFERRED]"
+  },
+  {
+   "id": "e_src_app_src_music_usecover",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_music_usecover",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_usecover",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_usecover",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_lshape_src_shape_roundedpath",
+   "fromNode": "n_src_shape_lshape",
+   "toNode": "n_src_shape_roundedpath",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_shape_lshape",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_shape_lshape",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_src_shape_lshape",
+   "fromNode": "n_src_shape",
+   "toNode": "n_src_shape_lshape",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_notchbottomleft_src_shape_roundedpath",
+   "fromNode": "n_src_shape_notchbottomleft",
+   "toNode": "n_src_shape_roundedpath",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_shape_notchbottomleft",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_shape_notchbottomleft",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_src_shape_notchbottomleft",
+   "fromNode": "n_src_shape",
+   "toNode": "n_src_shape_notchbottomleft",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_notchbottomright_src_shape_roundedpath",
+   "fromNode": "n_src_shape_notchbottomright",
+   "toNode": "n_src_shape_roundedpath",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_shape_notchbottomright",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_shape_notchbottomright",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_src_shape_notchbottomright",
+   "fromNode": "n_src_shape",
+   "toNode": "n_src_shape_notchbottomright",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_rect_src_shape_roundedpath",
+   "fromNode": "n_src_shape_rect",
+   "toNode": "n_src_shape_roundedpath",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_shape_rect",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_shape_rect",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_src_shape_rect",
+   "fromNode": "n_src_shape",
+   "toNode": "n_src_shape_rect",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_roundedpath_src_shape_roundedpath_f_f9ee148566da",
+   "fromNode": "n_src_shape_roundedpath",
+   "toNode": "n_src_shape_roundedpath_f_f9ee148566da",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_shape_src_shape_roundedpath",
+   "fromNode": "n_src_shape",
+   "toNode": "n_src_shape_roundedpath",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_usemusic_src_log_log",
+   "fromNode": "n_src_music_usemusic",
+   "toNode": "n_src_log_log",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_log_log",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_log_log",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_log_pullrust_src_log_log",
+   "fromNode": "n_src_log_pullrust",
+   "toNode": "n_src_log_log",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_rustfetch_src_log_log",
+   "fromNode": "n_src_youtube_rustfetch",
+   "toNode": "n_src_log_log",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_warmup_src_log_log",
+   "fromNode": "n_src_youtube_warmup",
+   "toNode": "n_src_log_log",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_log_log",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_log_log",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_log_log",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_log_log",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_log_log",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_log_log",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_log_src_log_log",
+   "fromNode": "n_src_log",
+   "toNode": "n_src_log_log",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_usemusic_src_log_pullrust",
+   "fromNode": "n_src_music_usemusic",
+   "toNode": "n_src_log_pullrust",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_log_pullrust",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_log_pullrust",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_log_pullrust",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_log_pullrust",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_log_pullrust",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_log_pullrust",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_log_src_log_pullrust",
+   "fromNode": "n_src_log",
+   "toNode": "n_src_log_pullrust",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_usemusic_src_youtube",
+   "fromNode": "n_src_music_usemusic",
+   "toNode": "n_src_youtube",
+   "label": "imports_from [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_music_usemusic",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_music_usemusic",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_music_src_music_usemusic",
+   "fromNode": "n_src_music",
+   "toNode": "n_src_music_usemusic",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_docs_task_youtube_playback_suggested_shape_on_pc_src_music_usemusic",
+   "fromNode": "n_docs_task_youtube_playback_suggested_shape_on_pc",
+   "toNode": "n_src_music_usemusic",
+   "label": "references [INFERRED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_youtube_describe",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_youtube_describe",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_describe",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_describe",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_youtube_getsession",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_youtube_getsession",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_warmup_src_youtube_getsession",
+   "fromNode": "n_src_youtube_warmup",
+   "toNode": "n_src_youtube_getsession",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_getsession_ref_youtubei_js",
+   "fromNode": "n_src_youtube_getsession",
+   "toNode": "n_ref_youtubei_js",
+   "label": "imports_from [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_getsession",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_getsession",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_docs_task_youtube_playback_what_already_works_on_phones_reuse_it_don_t_reinvent_it_src_youtube_getsession",
+   "fromNode": "n_docs_task_youtube_playback_what_already_works_on_phones_reuse_it_don_t_reinvent_it",
+   "toNode": "n_src_youtube_getsession",
+   "label": "references [INFERRED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_youtube_withtimeout",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_youtube_withtimeout",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_youtube_preferred",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_youtube_preferred",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_playyoutube_src_youtube_why",
+   "fromNode": "n_src_youtube_playyoutube",
+   "toNode": "n_src_youtube_why",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_playyoutube",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_playyoutube",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_preferred",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_preferred",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_rustfetch",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_rustfetch",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_warmup",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_warmup",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_why_src_youtube_withtimeout",
+   "fromNode": "n_src_youtube_why",
+   "toNode": "n_src_youtube_withtimeout",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_why",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_why",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_youtube_src_youtube_withtimeout",
+   "fromNode": "n_src_youtube",
+   "toNode": "n_src_youtube_withtimeout",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_glass_panel_src_glass_displacementmap",
+   "fromNode": "n_src_glass_panel",
+   "toNode": "n_src_glass_displacementmap",
+   "label": "calls [EXTRACTED]"
+  },
+  {
+   "id": "e_src_glass_displacementmap_src_glass_displacementmap_v_7aee2f787aff",
+   "fromNode": "n_src_glass_displacementmap",
+   "toNode": "n_src_glass_displacementmap_v_7aee2f787aff",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_glass_src_glass_displacementmap",
+   "fromNode": "n_src_glass",
+   "toNode": "n_src_glass_displacementmap",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_app_src_glass_panel",
+   "fromNode": "n_src_app",
+   "toNode": "n_src_glass_panel",
+   "label": "imports [EXTRACTED]"
+  },
+  {
+   "id": "e_src_glass_src_glass_panel",
+   "fromNode": "n_src_glass",
+   "toNode": "n_src_glass_panel",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_account_src_tauri_src_account_account",
+   "fromNode": "n_src_tauri_src_account_store_account",
+   "toNode": "n_src_tauri_src_account_account",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_sign_in_src_tauri_src_account_account",
+   "fromNode": "n_src_tauri_src_account_store_sign_in",
+   "toNode": "n_src_tauri_src_account_account",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_account_of_src_tauri_src_account_account",
+   "fromNode": "n_src_tauri_src_account_account_of",
+   "toNode": "n_src_tauri_src_account_account",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_src_tauri_src_account_account",
+   "fromNode": "n_src_tauri_src_account",
+   "toNode": "n_src_tauri_src_account_account",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_session",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_session",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_current_src_tauri_src_account_session",
+   "fromNode": "n_src_tauri_src_account_store_current",
+   "toNode": "n_src_tauri_src_account_session",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_save_src_tauri_src_account_session",
+   "fromNode": "n_src_tauri_src_account_store_save",
+   "toNode": "n_src_tauri_src_account_session",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_account_of_src_tauri_src_account_session",
+   "fromNode": "n_src_tauri_src_account_account_of",
+   "toNode": "n_src_tauri_src_account_session",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_from_token_src_tauri_src_account_session",
+   "fromNode": "n_src_tauri_src_account_store_from_token",
+   "toNode": "n_src_tauri_src_account_session",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_src_tauri_src_account_session",
+   "fromNode": "n_src_tauri_src_account",
+   "toNode": "n_src_tauri_src_account_session",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_rs_client",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_rs_client",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_rs_mutex",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_rs_mutex",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_lib_account_src_tauri_src_account_store",
+   "fromNode": "n_src_tauri_src_lib_account",
+   "toNode": "n_src_tauri_src_account_store",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_lib_rpc_src_tauri_src_account_store",
+   "fromNode": "n_src_tauri_src_lib_rpc",
+   "toNode": "n_src_tauri_src_account_store",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_lib_sign_in_src_tauri_src_account_store",
+   "fromNode": "n_src_tauri_src_lib_sign_in",
+   "toNode": "n_src_tauri_src_account_store",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_lib_sign_out_src_tauri_src_account_store",
+   "fromNode": "n_src_tauri_src_lib_sign_out",
+   "toNode": "n_src_tauri_src_account_store",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_lib_src_tauri_src_account_store",
+   "fromNode": "n_src_tauri_src_lib",
+   "toNode": "n_src_tauri_src_account_store",
+   "label": "imports_from [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_src_tauri_src_account_store",
+   "fromNode": "n_src_tauri_src_account",
+   "toNode": "n_src_tauri_src_account_store",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_from_token",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_from_token",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_fresh_token",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_fresh_token",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_rpc",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_rpc",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_sign_in",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_sign_in",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_sign_out",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_sign_out",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_new",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_new",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_save",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_save",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_current",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_current",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_account",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_account",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_src_tauri_src_account_store_post",
+   "fromNode": "n_src_tauri_src_account_store",
+   "toNode": "n_src_tauri_src_account_store_post",
+   "label": "method [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_token_src_tauri_src_account_tokenuser",
+   "fromNode": "n_src_tauri_src_account_token",
+   "toNode": "n_src_tauri_src_account_tokenuser",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_store_from_token_src_tauri_src_account_token",
+   "fromNode": "n_src_tauri_src_account_store_from_token",
+   "toNode": "n_src_tauri_src_account_token",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_src_tauri_src_account_token",
+   "fromNode": "n_src_tauri_src_account",
+   "toNode": "n_src_tauri_src_account_token",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_account_src_tauri_src_account_tokenuser",
+   "fromNode": "n_src_tauri_src_account",
+   "toNode": "n_src_tauri_src_account_tokenuser",
+   "label": "contains [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_lib_yt_fetch_src_tauri_src_youtube_fetchanswer",
+   "fromNode": "n_src_tauri_src_lib_yt_fetch",
+   "toNode": "n_src_tauri_src_youtube_fetchanswer",
+   "label": "references [EXTRACTED]"
+  },
+  {
+   "id": "e_src_tauri_src_youtube_youtube_fetch_src_tauri_src_youtube_fetchanswer",
+   "fromNode": "n_src_tauri_src_youtube_youtube_fetch",
+   "toNode": "n_src_tauri_src_youtube_fetchanswer",
+   "label": "references [EXTRACTED]"
+  }
+ ]
+}
