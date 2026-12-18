@@ -15,6 +15,7 @@ struct NewView: View {
     @State private var failed = false
     @State private var picked: NewPick?
     @State private var artist: NewArtistRoute?
+    @State private var eventId: String?
 
     /// The last answer, so coming back to New shows it at once while a fresh one loads.
     @MainActor private static var cached: NewTab?
@@ -66,6 +67,18 @@ struct NewView: View {
         let counts = tab.counts
         if let first = songs.first { hero(first) }
         if songs.count > 1 { trending(Array(songs.dropFirst()), total: counts?.songs ?? songs.count) }
+        if let fresh = tab.fresh, !fresh.isEmpty { freshThisWeek(fresh, total: counts?.fresh ?? fresh.count) }
+        if let events = tab.events, !events.isEmpty { eventCard(events) }
+        if let albums = tab.albums, !albums.isEmpty {
+            shelf("Top albums", albums, kind: .albums, total: counts?.albums ?? albums.count, wide: false)
+        }
+        if let videos = tab.videos, !videos.isEmpty {
+            shelf("Top music videos", videos, kind: .videos, total: counts?.videos ?? videos.count, wide: true)
+        }
+        if let playlists = tab.playlists, !playlists.isEmpty {
+            shelf("Top playlists", playlists, kind: .playlists, total: counts?.playlists ?? playlists.count, wide: false)
+        }
+        if let genres = tab.genres, !genres.isEmpty { byGenre(genres) }
         if let artists = tab.artists, !artists.isEmpty { topArtists(artists, total: counts?.artists ?? artists.count) }
         if let rising = tab.rising, !rising.isEmpty { risingFast(rising, total: counts?.rising ?? rising.count) }
         if let fresh = tab.newToday, !fresh.isEmpty { newToday(fresh, total: counts?.newToday ?? fresh.count) }
@@ -93,9 +106,12 @@ struct NewView: View {
         }
     }
 
+    /// Apple Music only rows say so when New reads YouTube.
+    private var fromApple: String? { source == .apple ? nil : "From Apple Music" }
+
     /// The pressed-in "See all N" bar, as under Home's other sections.
-    private func seeAll(_ count: Int?, _ kind: NewListKind) -> some View {
-        NavigationLink(value: NewListRoute(kind: kind, source: source, region: region)) {
+    private func seeAll(_ count: Int?, _ kind: NewListKind, arg: String? = nil, label: String? = nil) -> some View {
+        NavigationLink(value: NewListRoute(kind: kind, source: source, region: region, arg: arg, label: label)) {
             Text(count.map { "See all \($0)" } ?? "See all").font(.dot(17, bold: true)).foregroundStyle(dot.text)
                 .frame(maxWidth: .infinity, minHeight: 44).background(DotRecessed(radius: 22))
         }
@@ -313,6 +329,155 @@ struct NewView: View {
         }
     }
 
+    // MARK: Fresh this week (released in the last 14 days and already on the chart)
+
+    private func freshThisWeek(_ songs: [NewTab.Song], total: Int) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            title("Fresh this week", sub: [fromApple, "Released in the last two weeks"].compactMap { $0 }.joined(separator: " · "))
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 10) {
+                    ForEach(songs.prefix(10)) { song in
+                        Button { picked = NewPick(song, source: .apple) } label: {
+                            VStack(alignment: .leading, spacing: 6) {
+                                RemoteImage(url: song.artworkURL, radius: 14).frame(width: 126, height: 126)
+                                Text(song.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                Text(NewSource.released(song.releaseDate) ?? song.artist ?? "")
+                                    .font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            .padding(7)
+                            .frame(width: 140)
+                            .background(DotRaised(radius: 20))
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+                .padding(.vertical, 4)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+            if total > 10 { seeAll(total, .fresh) }
+        }
+    }
+
+    // MARK: Event (Christmas, Tết...): chips when two overlap, new songs first
+
+    private func eventCard(_ events: [NewTab.Event]) -> some View {
+        let event = events.first { $0.id == eventId } ?? events[0]
+        let fresh = event.fresh ?? []
+        let shown = fresh.isEmpty ? (event.top ?? []) : fresh
+        return VStack(alignment: .leading, spacing: 12) {
+            title(event.name, sub: event.when)
+            if events.count > 1 {
+                HStack(spacing: 8) {
+                    ForEach(events) { item in
+                        Button { eventId = item.id } label: {
+                            Text(item.name).font(.dot(14, bold: true))
+                                .foregroundStyle(item.id == event.id ? dot.bg : dot.text)
+                                .padding(.horizontal, 14).frame(height: 36)
+                                .background {
+                                    if item.id == event.id { Capsule().fill(dot.text) } else { DotRecessed(radius: 18) }
+                                }
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+            }
+            Text(fresh.isEmpty ? "Most played this season" : "New this season").font(.dot(14)).foregroundStyle(dot.text2)
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 10) {
+                    ForEach(shown.prefix(8)) { song in
+                        Button { picked = NewPick(song) } label: {
+                            VStack(alignment: .leading, spacing: 6) {
+                                RemoteImage(url: song.artworkURL, radius: 14).frame(width: 126, height: 126)
+                                Text(song.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                Text(song.artist ?? "").font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            .padding(7)
+                            .frame(width: 140)
+                            .background(DotRaised(radius: 20))
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+                .padding(.vertical, 4)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+            NavigationLink(value: NewListRoute(kind: .event, source: source, region: region, arg: event.id, label: event.name)) {
+                Text("See more").font(.dot(17, bold: true)).foregroundStyle(dot.text)
+                    .frame(maxWidth: .infinity, minHeight: 44).background(DotRecessed(radius: 22))
+            }
+            .buttonStyle(DotPressStyle())
+        }
+    }
+
+    // MARK: Top albums, music videos, playlists (Apple Music)
+
+    private func shelf(_ name: String, _ items: [NewTab.Song], kind: NewListKind, total: Int, wide: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            title(name, sub: fromApple)
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 10) {
+                    ForEach(items.prefix(10)) { item in
+                        Button { picked = NewPick(item, source: .apple) } label: {
+                            VStack(alignment: .leading, spacing: 6) {
+                                RemoteImage(url: item.artworkURL, radius: 14)
+                                    .frame(width: wide ? 226 : 126, height: wide ? 127 : 126)
+                                HStack(spacing: 6) {
+                                    Text("\(item.rank)").foregroundStyle(dot.text2)
+                                    Text(item.title).foregroundStyle(dot.text)
+                                }
+                                .font(.dot(15, bold: true))
+                                .lineLimit(1)
+                                Text(item.artist ?? "").font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            .padding(7)
+                            .frame(width: wide ? 240 : 140)
+                            .background(DotRaised(radius: 20))
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+                .padding(.vertical, 4)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+            if total > 10 { seeAll(total, kind) }
+        }
+    }
+
+    // MARK: Top by genre: one chip per genre on today's chart
+
+    private func byGenre(_ genres: [NewTab.Genre]) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            title("Top by genre", sub: fromApple)
+            ScrollView(.horizontal) {
+                HStack(spacing: 8) {
+                    ForEach(genres.prefix(12), id: \.name) { genre in
+                        NavigationLink(value: NewListRoute(kind: .genre, source: source, region: region, arg: genre.name, label: genre.name)) {
+                            HStack(spacing: 6) {
+                                Text(genre.name).foregroundStyle(dot.text)
+                                Text("\(genre.count)").foregroundStyle(dot.text2)
+                            }
+                            .font(.dot(15, bold: true))
+                            .padding(.horizontal, 16)
+                            .frame(height: 44)
+                            .background(DotRaised(radius: 22))
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+                .padding(.vertical, 4)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+        }
+    }
+
     // MARK: Loading
 
     private func load() async {
@@ -416,6 +581,16 @@ enum NewSource: String, CaseIterable, Hashable {
         return "\(minutes / 1440)d ago"
     }
 
+    /// "2026-12-05" → "Out 5 Dec"
+    static func released(_ day: String?) -> String? {
+        guard let day, day.count >= 10 else { return nil }
+        let parser = DateFormatter()
+        parser.locale = Locale(identifier: "en_US_POSIX")
+        parser.dateFormat = "yyyy-MM-dd"
+        guard let date = parser.date(from: String(day.prefix(10))) else { return nil }
+        return "Out " + date.formatted(.dateTime.day().month(.abbreviated))
+    }
+
     /// "OSAD & Hà An Huy", "A, B feat. C", "A x B" → one name each, as the server's chart_artist_names does.
     static func names(_ credit: String?) -> [String] {
         guard let credit, !credit.isEmpty else { return [] }
@@ -439,6 +614,12 @@ struct NewTab: Decodable {
     let newToday: [Song]?
     let world: [World]?
     let shared: [Shared]?
+    let fresh: [Song]?
+    let events: [Event]?
+    let albums: [Song]?
+    let videos: [Song]?
+    let playlists: [Song]?
+    let genres: [Genre]?
     let counts: Counts?
 
     static var decoder: JSONDecoder {
@@ -457,6 +638,48 @@ struct NewTab: Decodable {
         let rising: Int?
         let newToday: Int?
         let shared: Int?
+        let fresh: Int?
+        let albums: Int?
+        let videos: Int?
+        let playlists: Int?
+    }
+
+    struct Genre: Decodable, Hashable {
+        let name: String
+        let count: Int
+    }
+
+    /// A season on New (Christmas, Tết...): server function new_event.
+    struct Event: Decodable, Hashable, Identifiable {
+        let id: String
+        let name: String
+        let daysTo: Int?
+        let running: Bool?
+        let top: [EventSong]?
+        let fresh: [EventSong]?
+        let climber: Song?
+
+        var when: String {
+            if running == true { return "On now" }
+            guard let days = daysTo else { return "Coming up" }
+            return days == 1 ? "Tomorrow" : "In \(days) days"
+        }
+    }
+
+    /// A song for an event, from Apple Music charts or its new releases.
+    struct EventSong: Decodable, Hashable, Identifiable {
+        let id: String
+        let title: String
+        let artist: String?
+        let artistId: String?
+        let artwork: String?
+        let link: String?
+        let anyLink: String?
+        let rank: Int?
+        let best: Int?
+        let countries: Int?
+        let releaseDate: String?
+        var artworkURL: URL? { artwork.flatMap(URL.init(string:)) }
     }
 
     struct Song: Decodable, Identifiable, Hashable {
@@ -471,6 +694,7 @@ struct NewTab: Decodable {
         let change: Int?
         let isNew: Bool?
         let from: Int?
+        let releaseDate: String?
         var artworkURL: URL? { artwork.flatMap(URL.init(string:)) }
     }
 
@@ -546,6 +770,12 @@ struct NewPick: Identifiable {
     init?(_ item: NewTab.World, source: NewSource) {
         guard let link = item.link.flatMap(URL.init(string:)) else { return nil }
         self.init(title: item.title, artist: item.artist, artistId: item.artistId, art: item.artworkURL, link: link, source: source)
+    }
+
+    /// Event songs are Apple Music songs: the country's own link, else the one from another storefront.
+    init?(_ song: NewTab.EventSong) {
+        guard let link = (song.link ?? song.anyLink).flatMap(URL.init(string:)) else { return nil }
+        self.init(title: song.title, artist: song.artist, artistId: song.artistId, art: song.artworkURL, link: link, source: .apple)
     }
 
     /// Songs shared on the Feed are YouTube songs whatever the chart source is.

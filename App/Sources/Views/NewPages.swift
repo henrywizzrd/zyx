@@ -5,12 +5,28 @@ import SwiftUI
 
 enum NewListKind: String, Hashable {
     case songs, artists, rising, newToday = "new", world, shared
+    case fresh, albums, videos, playlists, genre, event
+
+    /// These lists exist on Apple Music only, so their songs open there whatever New reads.
+    var appleOnly: Bool { [.fresh, .albums, .videos, .playlists, .genre, .event, .artists].contains(self) }
 }
 
 struct NewListRoute: Hashable {
     let kind: NewListKind
     let source: NewSource
     let region: String
+    /// The genre name or event id for .genre and .event, and the name to show for it.
+    var arg: String? = nil
+    var label: String? = nil
+
+    /// What the RPC new_list calls this list.
+    var serverKind: String {
+        switch kind {
+        case .genre: "genre:\(arg ?? "")"
+        case .event: "event:\(arg ?? "")"
+        default: kind.rawValue
+        }
+    }
 }
 
 struct NewArtistRoute: Hashable, Identifiable {
@@ -29,6 +45,8 @@ struct NewListView: View {
     @State private var artists: [NewTab.Artist] = []
     @State private var shared: [NewTab.Shared] = []
     @State private var world: [NewTab.World] = []
+    @State private var eventSongs: [NewTab.EventSong] = []
+    @State private var event: NewTab.Event?
     @State private var loading = false
     @State private var done = false
     @State private var failed = false
@@ -65,8 +83,16 @@ struct NewListView: View {
         case .newToday: "New today"
         case .world: "#1 around the world"
         case .shared: "Most shared on ZYX"
+        case .fresh: "Fresh this week"
+        case .albums: "Top albums"
+        case .videos: "Top music videos"
+        case .playlists: "Top playlists"
+        case .genre: route.label ?? "Genre"
+        case .event: route.label ?? "This season"
         }
     }
+
+    private var pickSource: NewSource { route.kind.appleOnly ? .apple : route.source }
 
     private var subheading: String {
         switch route.kind {
@@ -76,6 +102,10 @@ struct NewListView: View {
         case .newToday: "\(country) · just entered the chart"
         case .world: "\(world.count) countries · \(route.source.chartName)"
         case .shared: "From the Feed this week"
+        case .fresh: "\(country) · released in the last two weeks · Apple Music"
+        case .albums, .videos, .playlists: "\(country) · Apple Music"
+        case .genre: "\(country) · on today's Apple Music top 100"
+        case .event: [event?.when, "\(country) first, then the world · Apple Music"].compactMap { $0 }.joined(separator: " · ")
         }
     }
 
@@ -87,6 +117,10 @@ struct NewListView: View {
         case .newToday: newPage
         case .world: worldPage
         case .shared: sharedPage
+        case .fresh, .genre: plainPage
+        case .albums, .playlists: gridPage(wide: false)
+        case .videos: gridPage(wide: true)
+        case .event: eventPage
         }
     }
 
@@ -448,11 +482,144 @@ struct NewListView: View {
         }
     }
 
+    // MARK: Fresh, genre: the list with dates
+
+    @ViewBuilder private var plainPage: some View {
+        ForEach(songs) { song in
+            Button { picked = NewPick(song, source: pickSource) } label: {
+                NewListRow(rank: song.rank, art: song.artworkURL, round: false, title: song.title,
+                           sub: [song.artist, NewSource.released(song.releaseDate)].compactMap { $0 }.joined(separator: " · "),
+                           change: song.change)
+            }
+            .buttonStyle(DotPressStyle())
+        }
+    }
+
+    // MARK: Albums, playlists (squares), music videos (wide)
+
+    @ViewBuilder private func gridPage(wide: Bool) -> some View {
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 10), count: wide ? 1 : 2), spacing: 10) {
+            ForEach(songs) { item in
+                Button { picked = NewPick(item, source: .apple) } label: {
+                    VStack(alignment: .leading, spacing: 6) {
+                        RemoteImage(url: item.artworkURL, radius: 14).aspectRatio(wide ? 16 / 9 : 1, contentMode: .fit)
+                        HStack(alignment: .lastTextBaseline, spacing: 8) {
+                            Text("\(item.rank)").font(.dot(item.rank <= 3 ? 34 : 18, bold: true)).foregroundStyle(dot.text)
+                            VStack(alignment: .leading, spacing: 0) {
+                                Text(item.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                Text(item.artist ?? "").font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                        }
+                        .padding(.horizontal, 4)
+                    }
+                    .padding(8)
+                    .background(DotRaised(radius: 20))
+                }
+                .buttonStyle(DotPressStyle())
+            }
+        }
+    }
+
+    // MARK: Event (layout A): most played as the poster, the fastest climber under it, new songs, then the top list
+
+    @ViewBuilder private var eventPage: some View {
+        if let first = eventSongs.first {
+            Button { picked = NewPick(first) } label: { eventPoster(first) }
+                .buttonStyle(DotPressStyle())
+        }
+        if let climber = event?.climber {
+            Button { picked = NewPick(climber, source: .apple) } label: {
+                HStack(spacing: 12) {
+                    RemoteImage(url: climber.artworkURL, radius: 10).frame(width: 52, height: 52)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Climbing fastest").font(.dot(13)).foregroundStyle(dot.text2)
+                        Text(climber.title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                        Text(climb(climber)).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                    }
+                    Spacer(minLength: 0)
+                    Text("+\(climber.change ?? 0)").font(.dot(26, bold: true)).foregroundStyle(Color(hex: 0x2F7D4B))
+                        .padding(.trailing, 6)
+                }
+                .padding(8)
+                .background(DotRaised(radius: 18))
+            }
+            .buttonStyle(DotPressStyle())
+        }
+        let fresh = event?.fresh ?? []
+        if !fresh.isEmpty { freshShelf("New this season", Array(fresh.prefix(6))) }
+        if eventSongs.count > 1 {
+            DotSectionTitle(text: "Top songs this season").padding(.top, 6)
+        }
+        ForEach(Array(eventSongs.dropFirst().enumerated()), id: \.element.id) { index, song in
+            Button { picked = NewPick(song) } label: {
+                NewListRow(rank: index + 2, art: song.artworkURL, round: false, title: song.title, sub: eventLine(song))
+            }
+            .buttonStyle(DotPressStyle())
+            // the rest of the season's new songs, mixed into the list so it does not read as one long chart
+            if index == 7, fresh.count > 6 { freshShelf("Also new", Array(fresh.dropFirst(6).prefix(6))) }
+        }
+    }
+
+    private func eventPoster(_ song: NewTab.EventSong) -> some View {
+        VStack(alignment: .leading, spacing: 12) {
+            RemoteImage(url: song.artworkURL, radius: 20).frame(height: 250)
+            HStack(alignment: .lastTextBaseline, spacing: 14) {
+                Text("1").font(.dot(88, bold: true)).foregroundStyle(dot.text)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Most played this season").font(.dot(13)).foregroundStyle(dot.text2)
+                    Text(song.title).font(.dot(24, bold: true)).foregroundStyle(dot.text).lineLimit(2)
+                    Text(eventLine(song)).font(.dot(15)).foregroundStyle(dot.text2).lineLimit(1)
+                }
+            }
+            .padding(.horizontal, 6)
+        }
+        .padding(10)
+        .background(DotRaised(radius: 28))
+    }
+
+    private func eventLine(_ song: NewTab.EventSong) -> String {
+        var parts: [String] = [song.artist ?? ""]
+        if let rank = song.rank { parts.append("#\(rank) in \(country)") }
+        else if let best = song.best { parts.append("best #\(best)") }
+        if let n = song.countries, n > 1 { parts.append("charting in \(n) countries") }
+        return parts.joined(separator: " · ")
+    }
+
+    private func freshShelf(_ name: String, _ items: [NewTab.EventSong]) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            DotSectionTitle(text: name)
+            ScrollView(.horizontal) {
+                LazyHStack(alignment: .top, spacing: 10) {
+                    ForEach(items) { song in
+                        Button { picked = NewPick(song) } label: {
+                            VStack(alignment: .leading, spacing: 6) {
+                                RemoteImage(url: song.artworkURL, radius: 14).frame(width: 126, height: 126)
+                                Text(song.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                                Text(NewSource.released(song.releaseDate) ?? song.artist ?? "")
+                                    .font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                            }
+                            .padding(7)
+                            .frame(width: 140)
+                            .background(DotRaised(radius: 20))
+                        }
+                        .buttonStyle(DotPressStyle())
+                    }
+                }
+                .padding(.horizontal, 18)
+                .padding(.vertical, 4)
+            }
+            .scrollIndicators(.hidden)
+            .padding(.horizontal, -18)
+        }
+        .padding(.vertical, 6)
+    }
+
     // MARK: Loading
 
     private var loaded: Int {
         switch route.kind {
-        case .songs, .rising, .newToday: songs.count
+        case .songs, .rising, .newToday, .fresh, .albums, .videos, .playlists, .genre: songs.count
+        case .event: eventSongs.count
         case .artists: artists.count
         case .shared: shared.count
         case .world: world.count
@@ -471,8 +638,12 @@ struct NewListView: View {
                 Log.add(.net, "new: #1 in \(world.count) countries")
                 return
             }
+            if route.kind == .event, event == nil, let id = route.arg {
+                let data = try await account.api("rest/v1/rpc/new_event", body: ["p_id": id, "p_region": route.region])
+                event = try NewTab.decoder.decode(NewTab.Event.self, from: data)
+            }
             let body: [String: Any] = ["p_source": route.source.rawValue, "p_region": route.region,
-                                       "p_kind": route.kind.rawValue, "p_offset": loaded, "p_limit": Self.page]
+                                       "p_kind": route.serverKind, "p_offset": loaded, "p_limit": Self.page]
             let data = try await account.api("rest/v1/rpc/new_list", body: body)
             let got: Int
             switch route.kind {
@@ -484,6 +655,11 @@ struct NewListView: View {
                 let page = try NewTab.decoder.decode([NewTab.Shared].self, from: data)
                 shared += page
                 got = page.count
+            case .event:
+                let page = try NewTab.decoder.decode([NewTab.EventSong].self, from: data)
+                let known = Set(eventSongs.map(\.id))
+                eventSongs += page.filter { !known.contains($0.id) }
+                got = page.count
             default:
                 let page = try NewTab.decoder.decode([NewTab.Song].self, from: data)
                 let known = Set(songs.map(\.id))
@@ -491,11 +667,11 @@ struct NewListView: View {
                 got = page.count
             }
             if got < Self.page { done = true }
-            Log.add(.net, "new: \(route.kind.rawValue) +\(got) (now \(loaded))")
+            Log.add(.net, "new: \(route.serverKind) +\(got) (now \(loaded))")
         } catch {
             if Task.isCancelled { return }
             failed = true
-            Log.add(.net, "new: \(route.kind.rawValue) list failed: \(error.localizedDescription)")
+            Log.add(.net, "new: \(route.serverKind) list failed: \(error.localizedDescription)")
         }
     }
 }
@@ -826,7 +1002,7 @@ struct NewArtistView: View {
         } catch {
             Log.add(.net, "new: artist charts failed: \(error.localizedDescription)")
         }
-        await next.loadCatalog(name: route.name, storefront: region.lowercased())
+        await next.loadCatalog(name: route.name, storefront: region.lowercased(), account: account)
         info = next
         Self.cache[route.name] = next
         Log.add(.net, "new: artist \(route.name) · \(next.charts.count) on charts, \(next.songs.count) songs, \(next.albums.count) albums, \(next.singles.count) singles, \(next.videos.count) videos, \(next.appearsOn.count) appears on")
@@ -883,6 +1059,19 @@ struct NewArtistInfo {
         let results: [Entry]
     }
 
+    /// The same iTunes entries, read through our server (Edge Function artist-page), which keeps each artist for a
+    /// day and shares it with every phone. limited: iTunes is refusing the server, so the phone asks iTunes itself.
+    private struct ServerPage: Decodable {
+        let id: String?
+        let limited: Bool?
+        let error: String?
+        let songs: [Entry]?
+        let albums: [Entry]?
+        let videos: [Entry]?
+        let appears: [Entry]?
+        let cached: Bool?
+    }
+
     private struct Entry: Decodable {
         let wrapperType: String?
         let kind: String?
@@ -928,12 +1117,28 @@ struct NewArtistInfo {
         name.replacingOccurrences(of: " - Single", with: "").replacingOccurrences(of: " - EP", with: "")
     }
 
-    /// Finds the artist's Apple id by name when the chart did not give one, then reads their page in parallel.
-    mutating func loadCatalog(name: String, storefront: String) async {
+    /// Reads the artist's page from our server's shared copy, or from iTunes directly when the server can't.
+    /// Only an exact name match opens a page: a near match would show someone else.
+    mutating func loadCatalog(name: String, storefront: String, account: AccountStore) async {
+        let timer = Log.timer()
+        var body: [String: Any] = ["name": name, "sf": storefront]
+        if let appleId { body["id"] = appleId }
+        if let data = try? await account.api("functions/v1/artist-page", body: body),
+           let page = try? JSONDecoder().decode(ServerPage.self, from: data), page.limited != true, page.error == nil {
+            guard let id = page.id else {
+                Log.add(.net, "new: no Apple Music artist named exactly \(name) in \(storefront)")
+                return
+            }
+            appleId = id
+            Log.add(.net, "new: artist page from server (\(page.cached == true ? "shared copy" : "fresh"), \(timer.ms) ms)")
+            build(name: name, id: id, storefront: storefront, songs: page.songs ?? [], albums: page.albums ?? [],
+                  videos: page.videos ?? [], appears: page.appears ?? [])
+            return
+        }
+        Log.add(.net, "new: artist page server unavailable, asking iTunes from the phone")
         if appleId == nil {
-            let found = await Self.get("search", ["term": name, "entity": "musicArtist", "country": storefront, "limit": "5"])
-            let exact = found.first { $0.artistName?.caseInsensitiveCompare(name) == .orderedSame } ?? found.first
-            appleId = exact?.artistId.map(String.init)
+            let found = await Self.get("search", ["term": name, "entity": "musicArtist", "country": storefront, "limit": "10"])
+            appleId = found.first { $0.artistName?.caseInsensitiveCompare(name) == .orderedSame }?.artistId.map(String.init)
         }
         guard let id = appleId else { return }
         async let songsCall = Self.get("lookup", ["id": id, "entity": "song", "limit": "25", "country": storefront])
@@ -941,6 +1146,11 @@ struct NewArtistInfo {
         async let videosCall = Self.get("lookup", ["id": id, "entity": "musicVideo", "limit": "10", "country": storefront])
         async let appearsCall = Self.get("search", ["term": name, "entity": "song", "attribute": "artistTerm", "limit": "50", "country": storefront])
         let (songs, albums, videos, appears) = await (songsCall, albumsCall, videosCall, appearsCall)
+        build(name: name, id: id, storefront: storefront, songs: songs, albums: albums, videos: videos, appears: appears)
+    }
+
+    private mutating func build(name: String, id: String, storefront: String,
+                                songs: [Entry], albums: [Entry], videos: [Entry], appears: [Entry]) {
 
         if let me = (songs + albums).first(where: { $0.wrapperType == "artist" }) {
             genre = me.primaryGenreName
@@ -983,7 +1193,7 @@ struct NewArtistInfo {
         var seen = Set<Int>()
         appearsOn = appears.filter { e in
             guard e.kind == "song", String(e.artistId ?? 0) != id, let credit = e.artistName,
-                  NewSource.names(credit).contains(where: { $0.lowercased() == me }) || (e.trackName ?? "").lowercased().contains(me),
+                  NewSource.names(credit).contains(where: { $0.lowercased() == me }),
                   let album = e.collectionId, !seen.contains(album) else { return false }
             seen.insert(album)
             return true
