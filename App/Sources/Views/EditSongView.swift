@@ -20,7 +20,6 @@ struct EditSongView: View {
     @State private var preview: UIImage?
     @State private var photo: PhotosPickerItem?
     @State private var choosingPhoto = false
-    @State private var coverMenu = false
     @State private var sharing: SharedFile?
     @State private var restoring = false
     @State private var loaded = false
@@ -56,19 +55,6 @@ struct EditSongView: View {
         .onAppear(perform: fill)
         .photosPicker(isPresented: $choosingPhoto, selection: $photo, matching: .images)
         .onChange(of: photo) { _, item in Task { await usePhoto(item) } }
-        .confirmationDialog("Cover", isPresented: $coverMenu, titleVisibility: .visible) {
-            Button("Choose from Photos") { choosingPhoto = true }
-            if OfflineStore.shared.hasOriginalCover(id) {
-                Button("Use the cover in the file") {
-                    cover = .fromFile
-                    preview = UIImage(contentsOfFile: OfflineStore.originalCoverURL(id).path)
-                }
-            }
-            Button("Remove cover", role: .destructive) {
-                cover = .none
-                preview = nil
-            }
-        }
         .confirmationDialog("Restore from the file?", isPresented: $restoring, titleVisibility: .visible) {
             Button("Restore", role: .destructive) {
                 SongEdits.shared.restore(id, library: library, account: account)
@@ -116,7 +102,21 @@ struct EditSongView: View {
             }
             .frame(width: 210, height: 210)
             .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
-            Button { coverMenu = true } label: {
+            Menu {
+                Button { choosingPhoto = true } label: { Label("Choose from Photos", systemImage: "photo") }
+                if OfflineStore.shared.hasOriginalCover(id) {
+                    Button {
+                        cover = .fromFile
+                        preview = UIImage(contentsOfFile: OfflineStore.originalCoverURL(id).path)
+                    } label: { Label("Use the cover in the file", systemImage: "music.note") }
+                }
+                if preview != nil || (cover == .keep && song?.hasCover == true) {
+                    Button(role: .destructive) {
+                        cover = .none
+                        preview = nil
+                    } label: { Label("Remove cover", systemImage: "trash") }
+                }
+            } label: {
                 HStack(spacing: 6) {
                     Image(systemName: "camera").font(.system(size: 14, weight: .semibold))
                     Text("Change").font(.dot(15, bold: true))
@@ -126,7 +126,6 @@ struct EditSongView: View {
                 .frame(height: 44)
                 .background(Capsule().fill(dot.text))
             }
-            .buttonStyle(DotPressStyle())
             .offset(x: 10, y: 10)
             .accessibilityLabel("Change cover")
         }

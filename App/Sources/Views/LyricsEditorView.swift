@@ -44,6 +44,8 @@ struct LyricsEditorView: View {
         }
         .padding(.horizontal, 18)
         .background(dot.bg.ignoresSafeArea())
+        // the keyboard covers the transport instead of pushing the page up under the status bar
+        .ignoresSafeArea(.keyboard, edges: .bottom)
         .toolbar(.hidden, for: .navigationBar)
         .onAppear(perform: fill)
         .task { peaks = await Waveform.load(id) }
@@ -165,6 +167,7 @@ struct LyricsEditorView: View {
                     .position(x: mid, y: 9)
             }
             .frame(width: w, height: 140, alignment: .topLeading)
+            .coordinateSpace(.named("lyricTimeline"))
             .contentShape(Rectangle())
             .gesture(scrubbing)
             .simultaneousGesture(zooming)
@@ -284,7 +287,8 @@ struct LyricsEditorView: View {
             .frame(width: 28, height: 38)
             .contentShape(Rectangle())
             .offset(x: start ? -10 : 10)
-            .highPriorityGesture(DragGesture(minimumDistance: 2)
+            // measured on the timeline: the handle moves with the edge, so its own space made the edge shake
+            .highPriorityGesture(DragGesture(minimumDistance: 2, coordinateSpace: .named("lyricTimeline"))
                 .onChanged { g in
                     guard let k = lines.firstIndex(where: { $0.id == line.id }) else { return }
                     if edgeFrom == nil { edgeFrom = start ? lines[k].start : lines[k].end }
@@ -366,7 +370,17 @@ struct LyricsEditorView: View {
         let line = lines[k]
         let words = Binding<String>(
             get: { lines.first { $0.id == lineID }?.text ?? "" },
-            set: { value in if let i = lines.firstIndex(where: { $0.id == lineID }) { lines[i].text = value } })
+            set: { value in
+                // Return ends the line (a line has no line breaks): the words are kept, the block closes
+                let done = value.contains("\n")
+                if let i = lines.firstIndex(where: { $0.id == lineID }) {
+                    lines[i].text = value.replacingOccurrences(of: "\n", with: " ").trimmingCharacters(in: .newlines)
+                }
+                if done {
+                    typing = false
+                    selected = nil
+                }
+            })
         return VStack(alignment: .leading, spacing: 12) {
             HStack {
                 Text("Line \(lineNumber(k))").font(.dot(13)).foregroundStyle(dot.text2)
@@ -375,14 +389,15 @@ struct LyricsEditorView: View {
                 Button("Close") { selected = nil; typing = false }.font(.dot(14, bold: true)).foregroundStyle(dot.text)
                     .padding(.leading, 12)
             }
-            TextField("Type the words", text: words)
+            TextField("Type the words", text: words, axis: .vertical)
                 .font(.dot(19, bold: true))
                 .foregroundStyle(dot.text)
+                .lineLimit(1...6)
                 .focused($typing)
-                .submitLabel(.next)
-                .onSubmit { selected = nil; typing = false }
+                .submitLabel(.done)
                 .padding(.horizontal, 12)
-                .frame(height: 48)
+                .padding(.vertical, 12)
+                .frame(minHeight: 48)
                 .background(DotRecessed(radius: 16))
             HStack(spacing: 10) {
                 stepper("Starts", value: line.start) { delta in move(lineID, start: true, by: delta) }
