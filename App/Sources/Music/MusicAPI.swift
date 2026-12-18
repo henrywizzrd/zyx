@@ -195,6 +195,10 @@ enum LyricsService {
     /// Same order as the main app (src/music/lyrics.ts): YouTube Music's timed lyrics for this video, SimpMusic's
     /// lyrics timed by the community for this video, LRCLIB by name and real length, then plain text.
     static func find(id: String, title: String?, artist: String?, duration: Double) async -> Lyrics? {
+        // lyrics the person added in Edit song come first, and are never replaced by a lookup
+        if OfflineStore.isLocal(id), let mine = await MainActor.run(body: { SongEdits.shared.lyrics(for: id) }) {
+            return mine
+        }
         var plain: Lyrics?
         // a song imported from Files has no YouTube video: only LRCLIB, by its name, can know its lyrics
         let local = OfflineStore.isLocal(id)

@@ -166,12 +166,12 @@ final class AccountStore {
 
     /// A PostgREST call as the signed-in user (or as a guest when not signed in). Returns the raw answer.
     @discardableResult
-    func api(_ path: String, method: String = "POST", body: Any? = nil) async throws -> Data {
+    func api(_ path: String, method: String = "POST", body: Any? = nil, prefer: String? = nil) async throws -> Data {
         let token = session == nil ? nil : try await validToken()
         var request = request(path, token: token)
         request.httpMethod = method
         if let body { request.httpBody = try JSONSerialization.data(withJSONObject: body) }
-        if method != "GET" && !path.contains("/rpc/") { request.setValue("return=minimal", forHTTPHeaderField: "Prefer") }
+        if method != "GET" && !path.contains("/rpc/") { request.setValue(prefer ?? "return=minimal", forHTTPHeaderField: "Prefer") }
         let timer = Log.timer()
         let name = path.split(separator: "?").first.map(String.init) ?? path
         do {
@@ -183,6 +183,38 @@ final class AccountStore {
             if !Task.isCancelled { Log.add(.net, "supabase \(method) \(name): failed after \(timer.ms) ms: \(error.localizedDescription)") }
             throw error
         }
+    }
+
+    /// The signed-in account's id (its folder in Storage), nil when signed out.
+    var userID: String? { session?.userID }
+
+    /// Puts a file in Supabase Storage as the signed-in user, replacing one already there ("bucket/folder/name").
+    func putFile(_ path: String, data: Data, type: String) async throws {
+        let token = try await validToken()
+        var request = request("storage/v1/object/\(path)", token: token)
+        request.setValue(type, forHTTPHeaderField: "Content-Type")
+        request.setValue("true", forHTTPHeaderField: "x-upsert")
+        request.httpBody = data
+        let (answer, response) = try await URLSession.shared.data(for: request)
+        try check(response, answer)
+    }
+
+    /// A private file from Supabase Storage, read as the signed-in user.
+    func getFile(_ path: String) async throws -> Data {
+        let token = try await validToken()
+        var request = request("storage/v1/object/authenticated/\(path)", token: token)
+        request.httpMethod = "GET"
+        let (data, response) = try await URLSession.shared.data(for: request)
+        try check(response, data)
+        return data
+    }
+
+    func deleteFile(_ path: String) async throws {
+        let token = try await validToken()
+        var request = request("storage/v1/object/\(path)", token: token)
+        request.httpMethod = "DELETE"
+        let (data, response) = try await URLSession.shared.data(for: request)
+        try check(response, data)
     }
 
     func signOut() {

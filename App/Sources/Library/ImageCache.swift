@@ -30,6 +30,12 @@ actor ImageCache {
         memory.object(forKey: ("song:" + id) as NSString)
     }
 
+    /// Drops a song's cover from memory, so the next look reads the new one from disk (Edit song).
+    nonisolated static func forget(song id: String) {
+        memory.removeObject(forKey: ("song:" + id) as NSString)
+        memory.removeObject(forKey: ("large:" + id) as NSString)
+    }
+
     /// Cover for a song by video ID. `art` is its YouTube Music picture when known.
     func image(for id: String, art: URL?) async -> UIImage? {
         var candidates: [URL] = [DownloadManager.coverURL(id)]

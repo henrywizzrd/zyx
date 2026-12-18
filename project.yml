@@ -64,6 +64,20 @@ targets:
         UIAppFonts: [ZyxDot-Regular.ttf, ZyxDot-Bold.ttf]
         # Let custom drawing run at 120 Hz on ProMotion iPhones (otherwise capped at 60)
         CADisableMinimumFrameDurationOnPhone: true
+        # Edit song: a .zyxsong file (a song's cover and lyrics, never the music) opens in ZYX
+        LSSupportsOpeningDocumentsInPlace: false
+        UTExportedTypeDeclarations:
+          - UTTypeIdentifier: com.henrywizzrd.zyx.song
+            UTTypeDescription: ZYX song edits
+            UTTypeConformsTo: [public.data, public.content]
+            UTTypeTagSpecification:
+              public.filename-extension: [zyxsong]
+              public.mime-type: [application/x-zyxsong]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: ZYX song edits
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Owner
+            LSItemContentTypes: [com.henrywizzrd.zyx.song]
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
           - UIInterfaceOrientationLandscapeLeft

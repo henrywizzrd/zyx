@@ -88,6 +88,7 @@ struct OfflineSection: View {
                 Text(report ?? "")
             }
             .confirmationDialog(songActionsTitle, isPresented: songActionsShown, titleVisibility: .visible) {
+                Button("Edit song") { SongEdits.shared.startEditing(songActions) }
                 Button("Delete from this iPhone", role: .destructive, action: deleteChosenSong)
             } message: {
                 Text("Drag the song onto another song or a playlist to group them.")
@@ -217,6 +218,7 @@ struct OfflineSection: View {
                 .modifier(Measured(key: key, frames: frames))
                 .overlay { if hover == key { dropRing } }
                 .accessibilityAddTraits(.isButton)
+                .accessibilityAction(named: "Edit song") { SongEdits.shared.startEditing(song.id) }
                 .accessibilityAction(named: "Delete from this iPhone") { songActions = song.id }
         }
     }
@@ -577,6 +579,7 @@ struct OfflineListView: View {
         }
         .buttonStyle(DotPressStyle())
         .contextMenu {
+            Button { SongEdits.shared.startEditing(song.id) } label: { Label("Edit song", systemImage: "pencil") }
             Button { withAnimation { store.takeOut(song.id, from: id) } } label: {
                 Label("Take out of playlist", systemImage: "arrow.up.right.square")
             }

@@ -120,6 +120,12 @@ public struct Library: Codable, Equatable, Sendable {
         edit(id) { $0.title = clean }
     }
 
+    /// The artist a person typed for a song they imported (Edit song). Empty clears it.
+    public mutating func setArtist(_ artist: String, for id: String) {
+        let clean = artist.trimmingCharacters(in: .whitespacesAndNewlines)
+        edit(id) { $0.artist = clean.isEmpty ? nil : clean }
+    }
+
     /// Facts from a search result or album: filled in only where we know nothing yet (except a better cover).
     public mutating func remember(_ id: String, title: String?, artist: String?, duration: Double?, thumb: URL?) {
         edit(id) { song in

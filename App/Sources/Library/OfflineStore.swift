@@ -22,6 +22,12 @@ final class OfflineStore {
         /// The file had a cover picture (kept next to it); without one the page shows a note.
         var hasCover: Bool
         let added: Date
+        /// The same song on another phone or in a friend's Offline music: its original file name and length
+        /// ("song-dem-final|221"). Set at import; older songs get one from their name when loaded.
+        var key: String?
+        /// Name and artist as read from the file, for Edit song's Restore.
+        var fileTitle: String?
+        var fileArtist: String?
     }
 
     struct List: Codable, Equatable, Identifiable {
@@ -64,6 +70,15 @@ final class OfflineStore {
             songs = saved.songs
             lists = saved.lists
         }
+        // songs imported before Edit song: their key and original facts from what they have now
+        var filled = false
+        for k in songs.indices where songs[k].key == nil {
+            songs[k].key = Self.makeKey(songs[k].title, songs[k].duration)
+            songs[k].fileTitle = songs[k].title
+            songs[k].fileArtist = songs[k].artist
+            filled = true
+        }
+        if filled { save() }
         Log.add(.data, "offline music loaded: \(songs.count) songs, \(lists.count) playlists")
     }
 
@@ -131,7 +146,10 @@ final class OfflineStore {
                             duration: facts.duration,
                             file: target.lastPathComponent,
                             hasCover: facts.cover,
-                            added: Date())
+                            added: Date(),
+                            key: Self.makeKey(fallback, facts.duration),
+                            fileTitle: facts.title?.nonEmpty ?? fallback,
+                            fileArtist: facts.artist?.nonEmpty ?? "Unknown artist")
             songs.append(song)
             result.added.append(song)
         }
@@ -182,10 +200,68 @@ final class OfflineStore {
 
     // MARK: Changes
 
+    /// "Sóng Đêm (final).m4a", 221.4 s → "sóng đêm (final)|221"
+    nonisolated static func makeKey(_ name: String, _ duration: Double?) -> String {
+        let clean = name.lowercased().trimmingCharacters(in: .whitespacesAndNewlines)
+        return "\(clean)|\(Int((duration ?? 0).rounded()))"
+    }
+
+    /// The file's original cover, kept aside the first time a person changes it (Edit song's Restore).
+    nonisolated static func originalCoverURL(_ id: String) -> URL { folder.appendingPathComponent("\(id).orig.jpg") }
+
+    /// Name and artist from Edit song.
+    func rename(_ id: String, title: String, artist: String) {
+        guard let k = songs.firstIndex(where: { $0.id == id }) else { return }
+        let t = title.trimmingCharacters(in: .whitespacesAndNewlines)
+        let a = artist.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !t.isEmpty { songs[k].title = t }
+        songs[k].artist = a.isEmpty ? "Unknown artist" : a
+        save()
+    }
+
+    /// A new cover (nil: none). The file's own cover is kept aside the first time, so it can be put back.
+    func setCover(_ id: String, jpeg: Data?) {
+        guard let k = songs.firstIndex(where: { $0.id == id }) else { return }
+        let url = Self.coverURL(id)
+        let original = Self.originalCoverURL(id)
+        if FileManager.default.fileExists(atPath: url.path), !FileManager.default.fileExists(atPath: original.path) {
+            try? FileManager.default.copyItem(at: url, to: original)
+        }
+        if let jpeg {
+            try? FileManager.default.createDirectory(at: Self.folder, withIntermediateDirectories: true)
+            try? jpeg.write(to: url, options: .atomic)
+            songs[k].hasCover = true
+        } else {
+            try? FileManager.default.removeItem(at: url)
+            songs[k].hasCover = false
+        }
+        save()
+    }
+
+    /// Puts the file's own cover back (or none, when it came without one).
+    func restoreCover(_ id: String) {
+        guard let k = songs.firstIndex(where: { $0.id == id }) else { return }
+        let url = Self.coverURL(id)
+        let original = Self.originalCoverURL(id)
+        if FileManager.default.fileExists(atPath: original.path) {
+            try? FileManager.default.removeItem(at: url)
+            try? FileManager.default.copyItem(at: original, to: url)
+            songs[k].hasCover = true
+        } else if FileManager.default.fileExists(atPath: url.path) {
+            songs[k].hasCover = true
+        }
+        save()
+    }
+
+    func hasOriginalCover(_ id: String) -> Bool {
+        FileManager.default.fileExists(atPath: Self.originalCoverURL(id).path)
+    }
+
     /// Removes the song and its files from the phone (and from any playlist).
     func delete(_ id: String) {
         if let url = Self.audioURL(id) { try? FileManager.default.removeItem(at: url) }
         try? FileManager.default.removeItem(at: Self.coverURL(id))
+        try? FileManager.default.removeItem(at: Self.originalCoverURL(id))
         songs.removeAll { $0.id == id }
         for k in lists.indices { lists[k].songIDs.removeAll { $0 == id } }
         save()

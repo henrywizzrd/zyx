@@ -227,6 +227,11 @@ struct AppShell: View {
         .fullScreenCover(item: $ui.route) { route in
             PanelCover(route: route).zyx(model)
         }
+        // Edit song and a friend's .zyxsong file, on a view of their own (one cover per view)
+        .background { SongEditHost() }
+        .onOpenURL { url in
+            if url.pathExtension.lowercased() == "zyxsong" { SongEdits.shared.open(url) }
+        }
         .onChange(of: ui.tab) { _, _ in ui.dockCollapsed = false }
         .onChange(of: ui.paths[ui.tab]?.count ?? 0) { old, new in
             ui.dockCollapsed = false

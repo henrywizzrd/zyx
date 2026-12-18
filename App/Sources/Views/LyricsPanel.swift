@@ -136,15 +136,21 @@ struct LyricsPanel: View {
         let past = synced && index < (current ?? -1)
         return HStack(alignment: .top, spacing: 10) {
             Circle().fill(dot.red).frame(width: 8, height: 8).padding(.top, 11).opacity(on ? 1 : 0)
-            // The line being sung is drawn bigger without being laid out again (a bigger font would re-wrap it and push
-            // the lines under it around). The room it grows into is kept free on the right of every line.
-            Text(line.text.isEmpty ? " " : line.text)
-                .font(.dot(26, bold: true))
-                .foregroundStyle(!synced || on ? dot.text : dot.text2.opacity(past ? 0.45 : 0.9))
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .scaleEffect(on ? 1.12 : 1, anchor: .leading)
-                .animation(.easeOut(duration: 0.22), value: on)
-                .padding(.trailing, 32)
+            if line.text == SongEdits.musicMark {
+                // a part with no words (lyrics added in Edit song): three dots that fill up until the next line
+                MusicDots(start: line.time ?? 0, end: nextTime(after: index), on: on)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            } else {
+                // The line being sung is drawn bigger without being laid out again (a bigger font would re-wrap it and push
+                // the lines under it around). The room it grows into is kept free on the right of every line.
+                Text(line.text.isEmpty ? " " : line.text)
+                    .font(.dot(26, bold: true))
+                    .foregroundStyle(!synced || on ? dot.text : dot.text2.opacity(past ? 0.45 : 0.9))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .scaleEffect(on ? 1.12 : 1, anchor: .leading)
+                    .animation(.easeOut(duration: 0.22), value: on)
+                    .padding(.trailing, 32)
+            }
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 11)
@@ -152,6 +158,11 @@ struct LyricsPanel: View {
         .onTapGesture { if let t = line.time { engine.seek(to: t) } }
         .onGeometryChange(for: CGRect.self) { $0.frame(in: .named("lyricLines")) } action: { frames[index] = $0 }
         .id(index)
+    }
+
+    private func nextTime(after index: Int) -> Double {
+        guard let lines = lyrics?.lines, index + 1 < lines.count, let t = lines[index + 1].time else { return engine.duration }
+        return t
     }
 
     /// The slot goes to the line being sung on the app's own 120 Hz steps, with the dock's spring.
@@ -268,5 +279,28 @@ struct LyricsLift: ViewModifier {
 
     func body(content: Content) -> some View {
         content.offset(y: (1 - min(1, max(0, open.value))) * height)
+    }
+}
+
+/// A part of the song with no words: three dots that light up one by one until the next line starts.
+private struct MusicDots: View {
+    let start: Double
+    let end: Double
+    let on: Bool
+    @Environment(PlayerEngine.self) private var engine
+    @Environment(\.dot) private var dot
+
+    var body: some View {
+        let k = on ? min(1, max(0, (engine.position - start) / max(end - start, 0.1))) : 0
+        HStack(spacing: 10) {
+            ForEach(0..<3, id: \.self) { i in
+                Circle()
+                    .fill(on ? dot.text : dot.text2)
+                    .frame(width: 14, height: 14)
+                    .opacity(on ? max(0.25, min(1, k * 3 - Double(i))) : 0.35)
+            }
+        }
+        .frame(height: 34)
+        .accessibilityLabel("Music, no words")
     }
 }
