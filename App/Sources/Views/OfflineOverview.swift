@@ -156,9 +156,6 @@ struct LibraryEventRow: View {
     @AppStorage(NewSource.key) private var sourceRaw = NewSource.youtube.rawValue
     @Environment(\.dot) private var dot
 
-    /// The last answer for each region, kept for half an hour: Library asks once, not on every visit.
-    @MainActor private static var cached: [String: (at: Date, event: NewTab.Event?)] = [:]
-
     var body: some View {
         let source = NewSource(rawValue: sourceRaw) ?? .youtube
         let region = NewSource.region(country)
@@ -184,17 +181,28 @@ struct LibraryEventRow: View {
 
     /// The first event New shows for this region, from the same answer New uses (RPC new_tab).
     static func load(account: AccountStore, source: NewSource, region: String) async -> NewTab.Event? {
+        let event = await NewTabCache.load(account: account, source: source, region: region)?.events?.first
+        Log.add(.net, "library: event line \(event?.id ?? "none") for \(region)")
+        return event
+    }
+}
+
+/// New's answer (RPC new_tab) kept for half an hour, for the pages outside New that read it: Library's event line
+/// and Search's On New.
+@MainActor
+enum NewTabCache {
+    private static var cached: [String: (at: Date, tab: NewTab)] = [:]
+
+    static func load(account: AccountStore, source: NewSource, region: String) async -> NewTab? {
         let key = "\(source.rawValue)-\(region)"
-        if let hit = cached[key], Date().timeIntervalSince(hit.at) < 1800 { return hit.event }
+        if let hit = cached[key], Date().timeIntervalSince(hit.at) < 1800 { return hit.tab }
         do {
             let data = try await account.api("rest/v1/rpc/new_tab", body: ["p_source": source.rawValue, "p_region": region])
             let answer = try NewTab.decoder.decode(NewTab.self, from: data)
-            let event = answer.events?.first
-            cached[key] = (Date(), event)
-            Log.add(.net, "library: event line \(event?.id ?? "none") for \(region)")
-            return event
+            cached[key] = (Date(), answer)
+            return answer
         } catch {
-            Log.add(.net, "library: event line failed: \(error.localizedDescription)")
+            Log.add(.net, "new_tab (outside New) failed: \(error.localizedDescription)")
             return nil
         }
     }
