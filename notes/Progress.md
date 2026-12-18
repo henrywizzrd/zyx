@@ -46,6 +46,12 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
+### 2026-12-19 — Dot queue; Feed, New, Search under discussion
+
+- D4 · Player: queue drawn in Dot: the queue sits on a dark raised panel over the smoke, rows in a recessed tray, the next song raised and marked "Next", the dock's queue button pressed in with the red dot.
+- Feed, New and Search: layouts proposed in words, waiting for answers before drawing. New keeps its data from Apple Music (RSS charts, iTunes Search).
+- Asked: where Rust could make the app faster. Proposals listed in [[Open items]].
+
 ### 2026-12-19 — Dot becomes the look, Library designed
 
 - Decision: the app's default look is **Dot**. Glass is put aside and discussed later.
@@ -77,7 +83,7 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 ## Next, in order
 
 1. Get answers on the three open Dot points above.
-2. Dot versions of the player's queue state, then Feed, New, Search, Live, one screen at a time, each approved before the next.
+2. Agree the Feed, New and Search layouts, then draw them in Dot one at a time, then Live.
 3. Only when the screens are approved: rebuild `desktop/src/App.tsx` to the Dot design. Push with `[build]` only when asked.
 4. Glass, after that.
 

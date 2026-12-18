@@ -46,10 +46,10 @@ Opened from the avatar at the bottom of the rail (to confirm). The rail keeps it
 
 On the design canvas, page "PC (Windows)".
 
-- Dot set, current: D1 · Home, D2 · Library, D3 · Player.
+- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue.
 - Earlier flat set, kept for comparison: 1 · Home, 2 · Player: lyrics, 3 · Player: queue.
 - 2b · Player in glass, see [[Glass]].
 
 ## Not designed yet
 
-Feed, New, Search, Live, Settings; the player's queue state in Dot. See [[Open items]].
+Feed, New, Search, Live, Settings. Feed, New and Search are being discussed before drawing (2026-12-19). See [[Open items]].

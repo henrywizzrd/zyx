@@ -20,6 +20,15 @@
 
 - The latest YouTube build on a real PC. See [[YouTube playback]].
 
+## Rust candidates (proposed 2026-12-19, not approved)
+
+- Covers: `music_cover` sends the full embedded picture every time; make small thumbnails in Rust and keep them in a disk cache.
+- Status: `music.ts` asks `music_status` every 250 ms; Rust could send an event only when something changes.
+- Search over the local library done in Rust as you type.
+- Lyrics: parse and time them in Rust, send the current line as an event.
+- Disk cache for chart, feed and search answers, so pages open instantly and refresh behind.
+- Not proposed: drawing the interface itself in Rust (drops the WebView, a full rewrite).
+
 ## Later
 
 - Google sign-in.
