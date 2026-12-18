@@ -44,6 +44,9 @@ struct LoopPost: View {
     @State private var comments: [(String, String)] = []
     /// The cover of the author's public copy of a playlist that lives on their phone.
     @State private var sharedCover: URL?
+    /// A song on the post was tapped: open it in YouTube Music or the browser (18/12, Tyson: the native app does
+    /// not play YouTube songs).
+    @State private var picked: NewPick?
 
     /// The picture for whatever the post carries (useAttachCover in LoopPost.tsx): a song's cover, a web picture
     /// as is, or the public copy's cover for a playlist kept on the author's phone.
@@ -132,14 +135,23 @@ struct LoopPost: View {
             await loadSharedCover()
             await loadComments()
         }
+        .sheet(item: $picked) { pick in
+            NewOpenSheet(pick: pick).presentationDetents([.height(400)])
+        }
+    }
+
+    private func open(_ song: MusicItem) {
+        guard let link = URL(string: "https://music.youtube.com/watch?v=\(song.id)") else { return }
+        Log.add(.ui, "feed: song on a post tapped")
+        picked = NewPick(title: song.title, artist: song.artist, artistId: nil, art: song.thumbnail, link: link, source: .youtube)
     }
 
     private var picture: some View {
         ZStack(alignment: .topLeading) {
             if let song = post.song {
-                Button { engine.play(items: [song]) } label: { coverArt }
+                Button { open(song) } label: { coverArt }
                     .buttonStyle(.plain)
-                    .accessibilityLabel("Play \(song.title)")
+                    .accessibilityLabel("Open \(song.title)")
             } else if let route = attachRoute {
                 NavigationLink(value: route) { coverArt }
                     .buttonStyle(.plain)

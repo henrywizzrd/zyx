@@ -493,8 +493,11 @@ struct OneHandPlayer: View {
         let id = engine.current ?? ""
         let liked = Likes.isLiked(id, in: store)
         return HStack(spacing: 0) {
-            small(liked ? "heart.fill" : "heart", liked ? "Remove from Liked" : "Like", color: liked ? dot.red : dot.text) {
-                Likes.toggle(id, in: store)
+            // offline songs only: liking YouTube songs is gone from the native app (18/12)
+            if OfflineStore.isLocal(id) {
+                small(liked ? "heart.fill" : "heart", liked ? "Remove from Liked" : "Like", color: liked ? dot.red : dot.text) {
+                    Likes.toggle(id, in: store)
+                }
             }
             small("quote.bubble", "Lyrics") { openLyrics() }
             small("list.bullet", "Queue") { showQueue = true }

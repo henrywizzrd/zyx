@@ -122,11 +122,9 @@ enum Likes {
         OfflineStore.isLocal(id) ? OfflineStore.shared.isLiked(id) : store.song(id).isLiked
     }
 
+    /// Only offline songs can be liked in the native app (18/12, Tyson: liking YouTube songs is gone).
     static func toggle(_ id: String, in store: LibraryStore) {
-        if OfflineStore.isLocal(id) {
-            OfflineStore.shared.toggleLike(id)
-        } else {
-            _ = store.update { $0.toggleLike(id) }
-        }
+        guard OfflineStore.isLocal(id) else { return }
+        OfflineStore.shared.toggleLike(id)
     }
 }

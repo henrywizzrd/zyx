@@ -105,12 +105,14 @@ struct VinylPlayerView: View {
                     .padding(.horizontal, 64)
                     .padding(.bottom, 4)
                     HStack(spacing: 0) {
-                        Button { Likes.toggle(id, in: store) } label: {
-                            Image(systemName: Likes.isLiked(id, in: store) ? "heart.fill" : "heart").font(.system(size: 21, weight: .medium))
-                                .foregroundStyle(Likes.isLiked(id, in: store) ? accent : Self.ink)
-                                .frame(width: 52, height: 46)
+                        if OfflineStore.isLocal(id) {
+                            Button { Likes.toggle(id, in: store) } label: {
+                                Image(systemName: Likes.isLiked(id, in: store) ? "heart.fill" : "heart").font(.system(size: 21, weight: .medium))
+                                    .foregroundStyle(Likes.isLiked(id, in: store) ? accent : Self.ink)
+                                    .frame(width: 52, height: 46)
+                            }
+                            .accessibilityLabel(Likes.isLiked(id, in: store) ? "Remove from Liked" : "Like")
                         }
-                        .accessibilityLabel(Likes.isLiked(id, in: store) ? "Remove from Liked" : "Like")
                         Rectangle().fill(.white.opacity(0.28)).frame(width: 1, height: 20)
                         Button { openAudio() } label: {
                             Image(systemName: "headphones").font(.system(size: 20, weight: .medium))

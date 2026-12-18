@@ -184,19 +184,7 @@ struct SongMenu<Label: View>: View {
         let song = store.song(id)
         Button { prepare(); engine.playNext(id) } label: { SwiftUI.Label("Play next", systemImage: "text.insert") }
         Button { prepare(); engine.addToQueue(id) } label: { SwiftUI.Label("Add to queue", systemImage: "text.append") }
-        Button {
-            prepare()
-            store.update { $0.toggleLike(id) }
-        } label: {
-            SwiftUI.Label(song.isLiked ? "Remove from Liked" : "Like", systemImage: song.isLiked ? "heart.slash" : "heart")
-        }
-        if downloads.isDownloading(id) {
-            Button(role: .destructive) { downloads.cancel(id) } label: { SwiftUI.Label("Stop download", systemImage: "xmark.circle") }
-        } else if song.isDownloaded {
-            Button(role: .destructive) { downloads.remove(id) } label: { SwiftUI.Label("Remove download", systemImage: "trash") }
-        } else {
-            Button { prepare(); downloads.download(id) } label: { SwiftUI.Label("Download", systemImage: "arrow.down.circle") }
-        }
+        // Like and Download are gone from the native app (18/12, Tyson): both were YouTube's
         Menu {
             Button { naming = true } label: { SwiftUI.Label("New playlist…", systemImage: "plus") }
             ForEach(store.library.playlists) { list in
