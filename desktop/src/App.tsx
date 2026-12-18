@@ -4,6 +4,7 @@ import { Panel, type GlassMode } from "./glass";
 import { Icon } from "./icons";
 import { lShape, notchBottomLeft, notchBottomRight, rect } from "./shape";
 import { clock, localItem, useCover, useMusic, type Item, type Track } from "./music";
+import { logText, useLog } from "./log";
 import { countryName, inTauri, region, rpc, timeAgo, useAccount, type ChartSong, type NewTab, type Post, type Profile } from "./api";
 
 const win = () => (inTauri ? getCurrentWindow() : null);
@@ -198,6 +199,33 @@ function VolumeBar({ value, onChange, bottom }: { value: number; onChange: (v: n
   );
 }
 
+function LogPanel({ onClose }: { onClose: () => void }) {
+  const lines = useLog();
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(logText());
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
+  };
+  return (
+    <>
+      <div className="row" style={{ justifyContent: "space-between" }}>
+        <div style={{ fontSize: 20, fontWeight: 700 }}>Log</div>
+        <div className="row" style={{ gap: 8 }}>
+          <button className="light" style={{ height: 36, padding: "0 16px", borderRadius: 18, fontSize: 14, fontWeight: 700 }} onClick={() => void copy()}>{copied ? "Copied" : "Copy all"}</button>
+          <RoundBtn icon="close" size={36} label="Close" onClick={onClose} />
+        </div>
+      </div>
+      <pre style={{ flex: 1, margin: 0, overflow: "auto", fontFamily: "Consolas, monospace", fontSize: 12, lineHeight: 1.5, color: "var(--dim)", whiteSpace: "pre-wrap", wordBreak: "break-all", userSelect: "text", cursor: "text" }}>
+        {lines.length ? lines.join("\n") : "Nothing yet. Press play on a song, then open this again."}
+      </pre>
+    </>
+  );
+}
+
 function PostRow({ p }: { p: Post }) {
   const a = p.attach;
   return (
@@ -236,6 +264,7 @@ export default function App() {
   const [tab, setTab] = useState<Tab>("new");
   const [signing, setSigning] = useState(false);
   const [menu, setMenu] = useState(false);
+  const [logOpen, setLogOpen] = useState(false);
   const { account, ready, signIn, signOut } = useAccount();
   const where = region();
   const music = useMusic();
@@ -330,6 +359,7 @@ export default function App() {
             <span style={{ color: fps >= 55 ? "#7BD88F" : fps >= 40 ? "#E6C463" : "#E07A6A", fontWeight: 700 }}>{fps} fps</span>
             <span style={{ color: "var(--dim)" }}>slowest {worst} ms</span>
           </div>
+          <button className="chip" style={{ height: 30, padding: "0 12px", borderRadius: 15, fontSize: 13, fontWeight: 700 }} onClick={() => setLogOpen(true)}>Log</button>
           <Seg items={[["liquid", "Liquid"], ["frosted", "Frosted"], ["off", "Solid"]]} value={mode} onChange={setMode} />
           <Seg items={[["black", "Black"], ["glow", "Glow"], ["moving", "Moving"]]} value={bg} onChange={setBg} />
         </div>
@@ -472,6 +502,14 @@ export default function App() {
         })}
       </Panel>
 
+      {logOpen && (
+        <>
+          <div className="abs" style={{ inset: 0, zIndex: 30, background: "rgba(0,0,0,0.5)" }} onClick={() => setLogOpen(false)} />
+          <div className="abs col" style={{ zIndex: 31, left: 80, right: 80, top: 60, bottom: 60, borderRadius: 22, background: "#121316", border: "1px solid rgba(255,255,255,0.14)", padding: 18, gap: 12 }}>
+            <LogPanel onClose={() => setLogOpen(false)} />
+          </div>
+        </>
+      )}
       {signing && (
         <>
           <div className="abs" style={{ inset: 0, zIndex: 20, background: "rgba(0,0,0,0.45)" }} onClick={() => setSigning(false)} />

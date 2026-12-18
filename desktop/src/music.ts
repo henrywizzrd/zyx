@@ -2,6 +2,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { open } from "@tauri-apps/plugin-dialog";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { inTauri } from "./api";
+import { log } from "./log";
 
 export type Track = { path: string; title: string; artist: string; album: string; seconds: number };
 export type Library = { folder?: string | null; tracks: Track[] };
@@ -79,9 +80,10 @@ export function useMusic() {
       if (item.youtube) {
         setLoading(item);
         const { playYouTube } = await import("./youtube");
-        await playYouTube(item.youtube, () => mine === ask.current, (m) => console.log(m));
+        await playYouTube(item.youtube, () => mine === ask.current);
       } else if (item.path) {
         await invoke("music_play", { path: item.path });
+        log(`player: local file "${item.title}"`);
       }
       if (mine !== ask.current) return;
       failures.current = 0;
@@ -92,6 +94,7 @@ export function useMusic() {
       if (mine !== ask.current) return;
       setLoading(null);
       setError(`${item.title}: ${String((e as Error)?.message ?? e).replace(/^Error: /, "")}`);
+      log(`player: "${item.title}" failed: ${String((e as Error)?.message ?? e)}`);
       failures.current += 1;
       if (failures.current < 2 && list.length > 1) void playAt((i + 1) % list.length);
     }

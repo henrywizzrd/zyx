@@ -1,5 +1,6 @@
 import { invoke } from "@tauri-apps/api/core";
 import type { Innertube } from "youtubei.js";
+import { log as note, pullRust } from "./log";
 
 type Answer = { status: number; url: string; headers: [string, string][]; body: number };
 
@@ -16,7 +17,12 @@ async function rustFetch(input: RequestInfo | URL, init?: RequestInit): Promise<
   else if (ArrayBuffer.isView(body)) bytes = Array.from(new Uint8Array(body.buffer, body.byteOffset, body.byteLength));
   else if (body != null) text = await new Response(body as BodyInit).text();
   if (bytes && bytes.length === 0) bytes = undefined;
-  const answer = await invoke<Answer>("yt_fetch", { request: { url, method, headers: [...headers.entries()], text, bytes } });
+  const t0 = Date.now();
+  const answer = await invoke<Answer>("yt_fetch", { request: { url, method, headers: [...headers.entries()], text, bytes } }).catch((e) => {
+    note(`fetch: ${method} ${url.split("?")[0].slice(0, 90)} failed: ${String(e)}`);
+    throw e;
+  });
+  note(`fetch: ${method} ${url.split("?")[0].slice(0, 90)} -> ${answer.status} in ${Date.now() - t0} ms`);
   const data = await invoke<ArrayBuffer>("yt_body", { id: answer.body });
   const empty = answer.status === 204 || answer.status === 304 || method === "HEAD";
   const res = new Response(empty ? null : data, { status: answer.status, headers: answer.headers });
@@ -30,10 +36,26 @@ const CLIENT_KEY = "zyx.yt.client";
 const CLIENT_TIMEOUT = 7000;
 
 let session: Promise<Innertube> | null = null;
+let agents: Record<string, string> = {};
+
+function describe(url: string): string {
+  try {
+    const u = new URL(url);
+    const q = u.searchParams;
+    const has = (k: string) => (q.has(k) ? k : `no ${k}`);
+    return `${u.host} c=${q.get("c")} itag=${q.get("itag")} mime=${q.get("mime")} clen=${q.get("clen")} expire=${q.get("expire")} ${has("sig")} ${has("lsig")} ${has("n")} ${has("pot")}`;
+  } catch {
+    return "unreadable address";
+  }
+}
 
 function getSession(): Promise<Innertube> {
   if (!session) {
-    session = import("youtubei.js").then(({ Innertube, UniversalCache, Platform }) => {
+    session = import("youtubei.js").then(({ Innertube, UniversalCache, Platform, Constants }) => {
+      agents = {
+        IOS: Constants.CLIENTS.IOS.USER_AGENT,
+        ANDROID: Constants.CLIENTS.ANDROID.USER_AGENT,
+      };
       // youtubei.js ships no JavaScript runner for decoding stream links; the same one ZYX Lab gives it
       Platform.shim.eval = async (data: { output: string }) => new Function(data.output)();
       return Innertube.create({ fetch: rustFetch as never, cache: new UniversalCache(true) });
@@ -78,7 +100,8 @@ async function why(yt: Innertube, id: string): Promise<string> {
  * hands the link to the Rust player, which downloads and plays it. A link that YouTube refuses part-way (403) moves
  * on to the next client. `wanted` is false once another song was asked for.
  */
-export async function playYouTube(id: string, wanted: () => boolean, log: (m: string) => void = () => {}): Promise<void> {
+export async function playYouTube(id: string, wanted: () => boolean, log: (m: string) => void = note): Promise<void> {
+  log(`youtube: play ${id}`);
   const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
   const first = preferred();
   const order = first ? [first, ...CLIENTS.filter((c) => c !== first)] : [...CLIENTS];
@@ -96,10 +119,17 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
       const url = (format as { url?: string }).url;
       if (!url) throw new Error("no link");
       links += 1;
-      log(`youtube: ${client} gave a link in ${Date.now() - t0} ms`);
+      const f = format as { approx_duration_ms?: number; content_length?: number; mime_type?: string; bitrate?: number };
+      log(`youtube: ${client} gave a link in ${Date.now() - t0} ms: ${f.mime_type}, ${f.bitrate} bps, ${f.content_length} bytes`);
+      log(`youtube: ${client} address: ${describe(url)}`);
       if (!wanted()) return;
-      const ms = Number((format as { approx_duration_ms?: number }).approx_duration_ms ?? 0);
-      await invoke("yt_play", { id, url, seconds: ms / 1000 });
+      const ms = Number(f.approx_duration_ms ?? 0);
+      try {
+        await invoke("yt_play", { id, url, seconds: ms / 1000, agent: agents[client] ?? navigator.userAgent, size: f.content_length ?? null });
+      } finally {
+        await pullRust();
+      }
+      log(`youtube: ${client} playing`);
       try {
         localStorage.setItem(CLIENT_KEY, client);
       } catch {
@@ -114,6 +144,7 @@ export async function playYouTube(id: string, wanted: () => boolean, log: (m: st
   }
   if (!links) {
     const reason = await why(yt, id);
+    log(`youtube: no client gave a link; YouTube says: ${reason}`);
     if (/not a bot/i.test(reason)) throw new Unplayable("YouTube asked this PC to sign in, so this song can't play here right now");
     if (/private|removed|deleted|terminated|no longer available|not available|unavailable|copyright/i.test(reason)) {
       throw new Unplayable("This song is no longer on YouTube");
