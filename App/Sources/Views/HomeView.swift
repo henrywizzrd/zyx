@@ -525,41 +525,49 @@ enum HomePage: String, CaseIterable {
     }
 }
 
-/// New / Song / Feed (src/components/HomeSwitcher.tsx on lab): a raised track holding one pressed-in knob, as the
-/// dock marks its open tab. The open side shows icon + name on the knob, the others only their icon.
+/// New / Feed (src/components/HomeSwitcher.tsx on lab): a raised track holding one pressed-in knob, as the dock
+/// marks its open tab. The open side shows icon + name on the knob, the others only their icon.
+/// Every side has a set width and the knob's place is worked out from them (18/12, Tyson: the knob measured from
+/// the sides slid past Feed and stuck out of the track; the sides and the knob now move on the same numbers).
 struct HomeSwitch: View {
     @Binding var page: HomePage
     let small: Bool
     let onOpen: () -> Void
-    /// Where the knob sits: the open side's frame, measured. It only changes when the open side's frame does, and
-    /// every change moves with the switch's motion, so the knob slides straight from one side to the other.
-    @State private var knob = CGRect.zero
     @Environment(\.dot) private var dot
-    private static let space = "homeSwitch"
     /// One motion for the knob, the sides and the track together, as Lab's switch (240 ms, strong ease-out).
     static let motion = Animation.timingCurve(0.23, 1, 0.32, 1, duration: 0.24)
+    static let openWidth: CGFloat = 112
+    static let closedWidth: CGFloat = 42
+    static let gap: CGFloat = 2
+
+    private func width(_ p: HomePage) -> CGFloat {
+        if p == page { return Self.openWidth }
+        return small ? 0 : Self.closedWidth
+    }
+
+    private var knobX: CGFloat {
+        var x: CGFloat = 0
+        for p in HomePage.allCases {
+            if p == page { break }
+            x += width(p) + (small ? 0 : Self.gap)
+        }
+        return x
+    }
 
     var body: some View {
-        HStack(spacing: small ? 0 : 2) {
+        HStack(spacing: small ? 0 : Self.gap) {
             ForEach(HomePage.allCases, id: \.self) { side($0) }
         }
-        .coordinateSpace(.named(Self.space))
-        .background(alignment: .topLeading) { knobView }
+        .background(alignment: .leading) {
+            DotRecessed(radius: 21)
+                .environment(\.insideFloatingGlass, true)
+                .frame(width: Self.openWidth, height: 42)
+                .offset(x: knobX)
+        }
         .padding(5)
         .background(DotRaised(radius: 26))
         .animation(Self.motion, value: page)
         .animation(Self.motion, value: small)
-    }
-
-    // One knob for the whole switch, outside the sides, pressed in like the dock's open tab. It used to follow a
-    // matchedGeometryEffect and slid past Feed's edge before settling (18/12).
-    @ViewBuilder private var knobView: some View {
-        if knob != .zero {
-            DotRecessed(radius: 21)
-                .environment(\.insideFloatingGlass, true)
-                .frame(width: knob.width, height: knob.height)
-                .offset(x: knob.minX, y: knob.minY)
-        }
     }
 
     private func side(_ p: HomePage) -> some View {
@@ -576,32 +584,21 @@ struct HomeSwitch: View {
             HStack(spacing: 6) {
                 Image(systemName: p.symbol).font(.system(size: 17, weight: .semibold))
                 if on {
-                    Text(p.label).font(.dot(18, bold: true)).fixedSize()
+                    Text(p.label).font(.dot(18, bold: true)).lineLimit(1).fixedSize()
                         .transition(.opacity)
                 }
             }
             .foregroundStyle(on ? dot.text : dot.text2)
-            .padding(.horizontal, on ? 14 : 0)
-            .frame(width: on ? nil : 42, height: 42)
-            .onGeometryChange(for: CGRect.self) { $0.frame(in: .named(Self.space)) } action: { r in
-                if on { place(r) }
-            }
+            .frame(width: width(p), height: 42)
             .contentShape(Capsule())
         }
         .buttonStyle(DotPressStyle())
-        .frame(width: folded ? 0 : nil)
-        .opacity(folded ? 0 : 1)
         .clipped()
+        .opacity(folded ? 0 : 1)
         .allowsHitTesting(!folded)
         .accessibilityHidden(folded)
         .accessibilityLabel(p.label)
         .accessibilityAddTraits(on ? .isSelected : [])
-    }
-
-    /// The first measure places the knob without motion; later ones move it with the switch's motion.
-    private func place(_ r: CGRect) {
-        guard r != knob else { return }
-        if knob == .zero { knob = r } else { withAnimation(Self.motion) { knob = r } }
     }
 }
 

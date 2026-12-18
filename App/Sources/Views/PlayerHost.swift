@@ -214,6 +214,8 @@ struct OneHandPlayer: View {
     @Environment(\.playerHold) private var hold
     @Environment(\.playerInsets) private var hostInsets
     @State private var showQueue = false
+    /// Share from the player: a song or lyrics card (offline songs).
+    @State private var sharing: String?
     /// The lyric panel: 0 = below the screen, 1 = over the player. Built on first use, taken away once it is down.
     @State private var lyricsOpen = StepSpring()
     @State private var lyricsBuilt = false
@@ -356,6 +358,9 @@ struct OneHandPlayer: View {
             .ignoresSafeArea()
         }
         .sheet(isPresented: $showQueue) { QueueSheet().zyx(model).presentationDetents([.medium, .large]) }
+        .sheet(item: Binding(get: { sharing.map { ShareTarget(id: $0) } }, set: { sharing = $0?.id })) { target in
+            ShareCardSheet(songID: target.id).zyx(model).presentationDetents([.large]).presentationCornerRadius(40)
+        }
     }
 
     /// The lyric panel slides up over the player on the app's own 120 Hz steps.
@@ -500,6 +505,9 @@ struct OneHandPlayer: View {
                 }
             }
             small("quote.bubble", "Lyrics") { openLyrics() }
+            if OfflineStore.isLocal(id) {
+                small("square.and.arrow.up", "Share") { sharing = id }
+            }
             small("list.bullet", "Queue") { showQueue = true }
             RoutePicker(tint: UIColor(dot.text)).frame(maxWidth: .infinity).frame(height: 44)
                 .accessibilityLabel("Audio output")
@@ -601,4 +609,9 @@ struct DotVolumeBar: View {
             holder.set(level)
         }
     }
+}
+
+/// The song a share card is made for.
+struct ShareTarget: Identifiable {
+    let id: String
 }

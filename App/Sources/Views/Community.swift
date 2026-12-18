@@ -28,6 +28,10 @@ struct FeedPost: Identifiable, Equatable {
     /// The attachment's picture when it is a web address (a path on the author's phone is no use here).
     let attachThumb: URL?
     let attachOwner: String?
+    /// The reader follows the author (post_rows `following`), for the Following tab.
+    let following: Bool
+    /// A share card (a song or lyrics card from the player, or someone's week), drawn instead of a cover.
+    let card: PostCard?
 
     init?(_ row: [String: Any]) {
         guard let id = row["id"] as? String, let user = row["user_id"] as? String else { return nil }
@@ -53,6 +57,8 @@ struct FeedPost: Identifiable, Equatable {
         attachSource = attach?["source"] as? String
         attachOwner = attach?["ownerId"] as? String
         if let thumb = attach?["thumb"] as? String, thumb.lowercased().hasPrefix("http") { attachThumb = URL(string: thumb) } else { attachThumb = nil }
+        following = row["following"] as? Bool ?? false
+        card = attach.flatMap(PostCard.init)
         if let track = attach?["track"] as? [String: Any], let vid = track["id"] as? String, YouTubeLink.isID(vid) {
             song = MusicItem(kind: .song, id: vid, title: track["title"] as? String ?? attachTitle ?? "", artist: track["artist"] as? String,
                              duration: (track["duration"] as? NSNumber)?.doubleValue,
@@ -93,15 +99,19 @@ struct FeedView: View {
     @State private var draft = ""
     @State private var openComments: FeedPost?
     @Environment(AppModel.self) private var model
+    /// Following / Everyone above the feed (mock FeedFollowing / FeedEveryone, 18/12, Tyson).
+    @AppStorage("feed.tab") private var tab = "following"
 
     var body: some View {
         LazyVStack(alignment: .leading, spacing: 18) {
+            if userID == nil { tabs }
             if showsComposer, account.isSignedIn { composer }
-            if userID == nil, posts?.isEmpty == false {
-                DotSectionTitle(text: "New from people you follow")
-            }
-            if let posts {
-                if posts.isEmpty { Text("No posts yet.").font(.dot(16)).foregroundStyle(dot.text2) }
+            if let posts = shown {
+                if posts.isEmpty {
+                    Text(userID == nil && tab == "following" ? "Nothing from people you follow yet. Everyone shows all posts."
+                                                             : "No posts yet.")
+                        .font(.dot(16)).foregroundStyle(dot.text2)
+                }
                 ForEach(posts) { post in
                     LoopPost(post: post,
                              onLike: { Task { await toggleLike(post) } },
@@ -116,6 +126,34 @@ struct FeedView: View {
         }
         .task(id: (account.session?.userID ?? "") + (userID ?? "") + (reposts ? "r" : "")) { await load() }
         .sheet(item: $openComments) { post in CommentsSheet(post: post).zyx(model).presentationDetents([.medium, .large]) }
+    }
+
+    /// Following: posts by people you follow and your own; Everyone: all of them.
+    private var shown: [FeedPost]? {
+        guard let posts else { return nil }
+        guard userID == nil, tab == "following" else { return posts }
+        let me = account.session?.userID
+        return posts.filter { $0.following || $0.userID == me }
+    }
+
+    private var tabs: some View {
+        HStack(spacing: 6) {
+            ForEach([("following", "Following"), ("everyone", "Everyone")], id: \.0) { key, label in
+                let on = tab == key
+                Button {
+                    UISelectionFeedbackGenerator().selectionChanged()
+                    withAnimation(.easeOut(duration: 0.18)) { tab = key }
+                } label: {
+                    Text(label).font(.dot(15, bold: true)).foregroundStyle(on ? dot.bg : dot.text2)
+                        .padding(.horizontal, 16).frame(height: 38)
+                        .background { if on { Capsule().fill(dot.text) } }
+                        .contentShape(Capsule())
+                }
+                .buttonStyle(DotPressStyle())
+                .accessibilityAddTraits(on ? .isSelected : [])
+            }
+            Spacer()
+        }
     }
 
     private var composer: some View {
@@ -134,7 +172,7 @@ struct FeedView: View {
                 if let current = engine.current {
                     HStack(spacing: 6) {
                         Image(systemName: "music.note").font(.system(size: 13, weight: .semibold))
-                        Text(store.song(current).title ?? "This song").font(.dot(15)).lineLimit(1)
+                        Text(OfflineStore.shared.song(current)?.title ?? store.song(current).title ?? "This song").font(.dot(15)).lineLimit(1)
                     }
                     .foregroundStyle(dot.text)
                     .padding(.horizontal, 12)
@@ -190,7 +228,10 @@ struct FeedView: View {
 
     private func post() async {
         var body: [String: Any] = ["body": draft.trimmingCharacters(in: .whitespacesAndNewlines)]
-        if let id = engine.current {
+        if let id = engine.current, OfflineStore.isLocal(id), let song = OfflineStore.shared.song(id) {
+            // a song from Files: its name only (no link, the file stays on this phone)
+            body["attach"] = ["kind": "song", "id": id, "title": song.title, "subtitle": song.artist, "source": "file"]
+        } else if let id = engine.current {
             let song = store.song(id)
             body["attach"] = ["kind": "song", "id": id, "title": song.title ?? "", "subtitle": song.artist ?? "", "thumb": song.thumb ?? "",
                               "source": "yt", "track": ["id": id, "title": song.title ?? "", "artist": song.artist ?? "",

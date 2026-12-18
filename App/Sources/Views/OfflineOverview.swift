@@ -514,6 +514,8 @@ struct OfflineMostPlayedView: View {
     @Environment(\.dot) private var dot
     @Environment(\.dismiss) private var dismiss
     @State private var period = OfflineStats.Period.week
+    @State private var sharingWeek = false
+    @Environment(AppModel.self) private var model
 
     var body: some View {
         let stats = OfflineStats.shared
@@ -526,7 +528,7 @@ struct OfflineMostPlayedView: View {
                     Spacer()
                     Text("Most played").font(.dot(22, bold: true)).foregroundStyle(dot.text)
                     Spacer()
-                    Color.clear.frame(width: 46, height: 46)
+                    DotRoundButton(symbol: "square.and.arrow.up", label: "Share my week") { sharingWeek = true }
                 }
                 .padding(.top, 6)
                 periods
@@ -561,6 +563,7 @@ struct OfflineMostPlayedView: View {
         .dockCollapsesOnScroll()
         .themePage()
         .toolbar(.hidden, for: .navigationBar)
+        .sheet(isPresented: $sharingWeek) { ShareWeekSheet().zyx(model).presentationDetents([.large]) }
     }
 
     private var periods: some View {

@@ -3,14 +3,16 @@ import ZYXCore
 
 /// The image's outline with the notch cut from its bottom-left corner (notchPath in src/components/feed/LoopPost.tsx).
 struct NotchShape: Shape {
-    static let cutW: CGFloat = 176
-    static let cutH: CGFloat = 52
+    static let cutW: CGFloat = 206
+    static let cutH: CGFloat = 54
     static let r: CGFloat = 22
     static let ro: CGFloat = 26
+    var width: CGFloat = NotchShape.cutW
+    var height: CGFloat = NotchShape.cutH
 
     func path(in rect: CGRect) -> Path {
         let w = rect.width, h = rect.height
-        let (cw, ch, r, ro) = (Self.cutW, Self.cutH, Self.r, Self.ro)
+        let (cw, ch, r, ro) = (width, height, Self.r, Self.ro)
         var p = Path()
         p.move(to: CGPoint(x: 0, y: ro))
         p.addArc(center: CGPoint(x: ro, y: ro), radius: ro, startAngle: .degrees(180), endAngle: .degrees(270), clockwise: false)
@@ -58,6 +60,26 @@ struct LoopPost: View {
         return sharedCover
     }
 
+    private var hasPicture: Bool { cover != nil || post.card != nil }
+
+    /// A share card (mock FeedShared, 18/12, Tyson): the card is the picture; like, comment and repost with their
+    /// counts sit in the notch at the bottom left, ZYX at the bottom right.
+    private func cardPicture(_ card: PostCard) -> some View {
+        PostCardView(card: card, notch: true)
+            .clipShape(NotchShape())
+            .overlay(alignment: .bottomLeading) {
+                actions
+                    .frame(width: NotchShape.cutW - 8, height: NotchShape.cutH - 8)
+                    .background(DotRecessed(radius: 20))
+            }
+            .overlay(alignment: .topTrailing) {
+                NavigationLink(value: ProfileRoute(id: post.userID, name: post.name)) { face(30) }
+                    .buttonStyle(.plain)
+                    .padding(12)
+                    .accessibilityLabel(post.name)
+            }
+    }
+
     private var attachLine: String {
         "♪ \(post.attachTitle ?? post.song?.title ?? "")\((post.attachSubtitle ?? post.song?.artist).flatMap { $0.isEmpty ? nil : " — " + $0 } ?? "")"
     }
@@ -80,7 +102,9 @@ struct LoopPost: View {
                     .font(.dot(15)).foregroundStyle(dot.text2)
                     .padding(.horizontal, 6).padding(.bottom, 8)
             }
-            if cover != nil {
+            if let card = post.card {
+                cardPicture(card)
+            } else if cover != nil {
                 picture
             } else {
                 NavigationLink(value: ProfileRoute(id: post.userID, name: post.name)) {
@@ -89,7 +113,7 @@ struct LoopPost: View {
                 .buttonStyle(.plain)
                 .padding(.horizontal, 6)
             }
-            if cover != nil {
+            if hasPicture {
                 VStack(alignment: .leading, spacing: 2) {
                     nameLine
                 }
@@ -99,14 +123,14 @@ struct LoopPost: View {
             if !post.body.isEmpty {
                 Text(post.body).font(.dot(17)).foregroundStyle(dot.text).padding(.horizontal, 6).padding(.top, 2)
             }
-            if cover == nil {
+            if !hasPicture {
                 if post.attachKind != nil {
                     Text(attachLine).font(.dot(15)).foregroundStyle(dot.text2).lineLimit(1)
                         .padding(.horizontal, 12).frame(maxWidth: .infinity, minHeight: 40, alignment: .leading)
                         .background(DotRecessed(radius: 20))
                         .padding(.top, 8)
                 }
-                actions.frame(maxWidth: 200).padding(.top, 8)
+                actions.frame(maxWidth: 250).padding(.top, 8)
             }
             if !comments.isEmpty {
                 VStack(alignment: .leading, spacing: 3) {
@@ -173,15 +197,6 @@ struct LoopPost: View {
             .buttonStyle(.plain)
             .padding(12)
 
-            if post.likes > 0 {
-                HStack(spacing: 5) {
-                    Image(systemName: "heart.fill").font(.system(size: 12))
-                    Text("\(post.likes) liked").font(.dot(16, bold: true))
-                }
-                .foregroundStyle(.white)
-                .padding(14)
-                .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomTrailing)
-            }
         }
         .frame(height: 254)
         .clipShape(NotchShape())
@@ -201,27 +216,30 @@ struct LoopPost: View {
 
     private var actions: some View {
         HStack(spacing: 0) {
-            action(post.liked ? "heart.fill" : "heart", "Like", tint: post.liked ? dot.red : dot.text, enabled: account.isSignedIn, onLike)
-            action("bubble.left", "Comment", tint: dot.text, enabled: true, onComments)
-            action("arrow.2.squarepath", "Repost", tint: post.reposted ? dot.red : dot.text, enabled: account.isSignedIn, onRepost)
-            if let song = post.song, let url = URL(string: "https://music.youtube.com/watch?v=\(song.id)") {
-                ShareLink(item: url) {
-                    Image(systemName: "paperplane").font(.system(size: 19, weight: .semibold)).foregroundStyle(dot.text)
-                        .frame(maxWidth: .infinity, minHeight: 40)
-                }
-                .accessibilityLabel("Share")
-            }
+            // the counts sit next to their buttons, inside the notch (18/12, Tyson)
+            action(post.liked ? "heart.fill" : "heart", "Like", count: post.likes, tint: post.liked ? dot.red : dot.text,
+                   enabled: account.isSignedIn, onLike)
+            action("bubble.left", "Comment", count: post.comments, tint: dot.text, enabled: true, onComments)
+            action("arrow.2.squarepath", "Repost", count: post.reposts, tint: post.reposted ? dot.red : dot.text,
+                   enabled: account.isSignedIn, onRepost)
         }
     }
 
-    private func action(_ symbol: String, _ label: String, tint: Color, enabled: Bool, _ run: @escaping () -> Void) -> some View {
+    private func action(_ symbol: String, _ label: String, count: Int, tint: Color, enabled: Bool,
+                        _ run: @escaping () -> Void) -> some View {
         Button(action: run) {
-            Image(systemName: symbol).font(.system(size: 19, weight: .semibold)).foregroundStyle(tint)
-                .frame(maxWidth: .infinity, minHeight: 40)
+            HStack(spacing: 4) {
+                Image(systemName: symbol).font(.system(size: 17, weight: .semibold)).foregroundStyle(tint)
+                if count > 0 {
+                    Text("\(count)").font(.dot(14, bold: true)).foregroundStyle(dot.text).monospacedDigit()
+                }
+            }
+            .frame(maxWidth: .infinity, minHeight: 40)
+            .contentShape(Rectangle())
         }
         .buttonStyle(DotPressStyle())
         .disabled(!enabled)
-        .accessibilityLabel(label)
+        .accessibilityLabel(count > 0 ? "\(label), \(count)" : label)
     }
 
     private var nameLine: some View {

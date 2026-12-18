@@ -27,7 +27,12 @@ final class OfflineStats {
         var plays: [String: [Date]] = [:]
         var lastID: String?
         var lastPosition: Double = 0
+        /// Seconds listened each day ("2026-12-18"), for My week. Optional so older files still load.
+        var daily: [String: Double]?
     }
+
+    /// Seconds listened each day, by "yyyy-MM-dd".
+    @ObservationIgnored private(set) var daily: [String: Double] = [:]
 
     /// When each song was played, oldest first.
     private(set) var plays: [String: [Date]] = [:]
@@ -50,6 +55,7 @@ final class OfflineStats {
             plays = saved.plays
             lastID = saved.lastID
             lastPosition = saved.lastPosition
+            daily = saved.daily ?? [:]
         }
     }
 
@@ -64,7 +70,10 @@ final class OfflineStats {
         }
         if id != lastID { lastID = id }
         let step = position - previous
-        if playing, step > 0, step < 2 { runSeconds += step }
+        if playing, step > 0, step < 2 {
+            runSeconds += step
+            daily[Self.dayKey(Date()), default: 0] += step
+        }
         previous = position
         lastPosition = position
         if !runCounted, runSeconds >= Self.countAfter {
@@ -93,6 +102,28 @@ final class OfflineStats {
 
     func count(_ id: String) -> Int { plays[id]?.count ?? 0 }
 
+    nonisolated static func dayKey(_ date: Date) -> String {
+        let c = Calendar.current.dateComponents([.year, .month, .day], from: date)
+        return String(format: "%04d-%02d-%02d", c.year ?? 0, c.month ?? 0, c.day ?? 0)
+    }
+
+    /// Minutes listened on each of the last 7 days, oldest first.
+    func lastSevenDays() -> [(day: Date, minutes: Int)] {
+        let cal = Calendar.current
+        let today = cal.startOfDay(for: Date())
+        return (0..<7).reversed().compactMap { back in
+            guard let day = cal.date(byAdding: .day, value: -back, to: today) else { return nil }
+            return (day, Int(((daily[Self.dayKey(day)] ?? 0) / 60).rounded()))
+        }
+    }
+
+    /// Minutes listened since the start of the period.
+    func minutes(_ period: Period) -> Int {
+        let since = Self.dayKey(Self.start(of: period))
+        let total = daily.filter { $0.key >= since }.values.reduce(0, +)
+        return Int((total / 60).rounded())
+    }
+
     /// The last 7 days, the calendar month so far, or everything.
     static func start(of period: Period) -> Date {
         let cal = Calendar.current
@@ -105,7 +136,7 @@ final class OfflineStats {
 
     private func save() {
         savedAt = Date()
-        let snapshot = Saved(plays: plays, lastID: lastID, lastPosition: lastPosition)
+        let snapshot = Saved(plays: plays, lastID: lastID, lastPosition: lastPosition, daily: daily)
         do {
             try FileManager.default.createDirectory(at: LibraryStore.folder, withIntermediateDirectories: true)
             try JSONEncoder().encode(snapshot).write(to: Self.fileURL, options: .atomic)
