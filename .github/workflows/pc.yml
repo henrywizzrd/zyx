@@ -1,0 +1,68 @@
+# ZYX PC (Windows): builds the Tauri app and its NSIS installer.
+# Runs only for a push to pc whose commit message contains [build], or by hand from the Actions tab.
+name: ZYX PC
+
+on:
+  push:
+    branches: [pc]
+  workflow_dispatch:
+
+concurrency:
+  group: pc-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[build]')
+    runs-on: windows-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: desktop/package-lock.json
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: desktop/src-tauri
+
+      - name: Install
+        run: npm ci
+
+      - name: Build the installer
+        run: npx tauri build --bundles nsis
+
+      - name: Collect the installer
+        shell: bash
+        run: |
+          mkdir -p out
+          cp src-tauri/target/release/bundle/nsis/*-setup.exe out/ZYX-PC-setup.exe
+          cp src-tauri/target/release/zyx-pc.exe out/ZYX-PC-portable.exe
+          ls -la out
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZYX-PC
+          path: desktop/out/*
+
+      # One "ZYX PC test" pre-release, replaced on every build, so the files download directly.
+      - name: Replace the "ZYX PC test" pre-release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete pc-latest --repo "$GITHUB_REPOSITORY" --cleanup-tag --yes || true
+          gh release create pc-latest out/ZYX-PC-setup.exe out/ZYX-PC-portable.exe \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "ZYX PC test" --notes "Test build of the ZYX PC app (Windows). Not a stable release."
