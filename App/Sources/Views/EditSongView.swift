@@ -21,6 +21,8 @@ struct EditSongView: View {
     @State private var photo: PhotosPickerItem?
     @State private var choosingPhoto = false
     @State private var sharing: SharedFile?
+    @State private var postNote: String?
+    @State private var posting = false
     @State private var restoring = false
     @State private var loaded = false
 
@@ -37,6 +39,7 @@ struct EditSongView: View {
                     field("Album", text: $album, prompt: "None")
                     lyricsRow
                     shareRow
+                    postRow
                     footer
                 }
                 .padding(.horizontal, 20)
@@ -169,6 +172,35 @@ struct EditSongView: View {
             .background(DotRaised(radius: 20))
         }
         .buttonStyle(DotPressStyle())
+    }
+
+    /// Post these edits on ZYX (mock FeedGet): friends with the song tap Get lyrics & cover.
+    private var postRow: some View {
+        Button {
+            guard account.isSignedIn else { postNote = "Sign in to post on ZYX"; return }
+            guard let card = OfflineShare.editsCard(id) else { postNote = "Save your edits first"; return }
+            posting = true
+            Task {
+                let ok = await OfflineShare.post(card, text: "", account: account)
+                posting = false
+                postNote = ok ? "Posted on ZYX" : "Couldn't post. Try again."
+            }
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "text.bubble").font(.system(size: 18, weight: .semibold)).foregroundStyle(dot.text)
+                    .frame(width: 42, height: 42).background(DotRecessed(radius: 21))
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Post these edits on ZYX").font(.dot(18, bold: true)).foregroundStyle(dot.text)
+                    Text(postNote ?? "Friends with this song get your cover and lyrics").font(.dot(14)).foregroundStyle(dot.text2)
+                }
+                Spacer(minLength: 0)
+                if posting { ProgressView() }
+            }
+            .padding(12)
+            .background(DotRaised(radius: 20))
+        }
+        .buttonStyle(DotPressStyle())
+        .disabled(posting)
     }
 
     private var shareRow: some View {

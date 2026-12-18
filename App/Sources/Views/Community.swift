@@ -104,7 +104,12 @@ struct FeedView: View {
 
     var body: some View {
         LazyVStack(alignment: .leading, spacing: 18) {
-            if userID == nil { tabs }
+            if userID == nil {
+                tabs
+                if account.isSignedIn {
+                    if tab == "following" { FollowingRow() } else { ListeningNowRow() }
+                }
+            }
             if showsComposer, account.isSignedIn { composer }
             if let posts = shown {
                 if posts.isEmpty {

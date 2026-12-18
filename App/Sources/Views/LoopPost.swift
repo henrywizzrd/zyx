@@ -65,7 +65,16 @@ struct LoopPost: View {
     /// A share card (mock FeedShared, 18/12, Tyson): the card is the picture; like, comment and repost with their
     /// counts sit in the notch at the bottom left, ZYX at the bottom right.
     private func cardPicture(_ card: PostCard) -> some View {
-        PostCardView(card: card, notch: true)
+        var get: (() -> Void)?
+        if card.kind == .zyxsong {
+            get = {
+                if let shared = card.sharedEdits {
+                    Log.add(.ui, "feed: Get lyrics & cover")
+                    SongEdits.shared.incoming = shared
+                }
+            }
+        }
+        return PostCardView(card: card, notch: true, onGet: get)
             .clipShape(NotchShape())
             .overlay(alignment: .bottomLeading) {
                 actions

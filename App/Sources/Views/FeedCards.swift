@@ -7,7 +7,7 @@ import ZYXCore
 /// from the player, or someone's week from Most played. Kept in the post's `attach` (kind "lyrics", "songcard" or
 /// "week"), with the song's cover as a small JPEG so friends see it without the file.
 struct PostCard: Equatable {
-    enum Kind: String { case lyrics, songcard, week }
+    enum Kind: String { case lyrics, songcard, week, zyxsong }
 
     let kind: Kind
     let title: String
@@ -22,6 +22,10 @@ struct PostCard: Equatable {
     var minutes: Int?
     var days: [Int] = []
     var top: [[String]] = []
+    /// Lyrics file posts: the edits (SongEdits.Shared as JSON), for Get lyrics & cover.
+    var shared: Data?
+
+    var sharedEdits: SongEdits.Shared? { shared.flatMap { try? JSONDecoder().decode(SongEdits.Shared.self, from: $0) } }
 
     init(kind: Kind, title: String, artist: String) {
         self.kind = kind
@@ -41,6 +45,9 @@ struct PostCard: Equatable {
         minutes = (attach["minutes"] as? NSNumber)?.intValue
         days = (attach["days"] as? [NSNumber])?.map(\.intValue) ?? []
         top = attach["top"] as? [[String]] ?? []
+        if let edits = attach["edits"], JSONSerialization.isValidJSONObject(edits) {
+            shared = try? JSONSerialization.data(withJSONObject: edits)
+        }
     }
 
     var attach: [String: Any] {
@@ -53,6 +60,7 @@ struct PostCard: Equatable {
             out["days"] = days
             out["top"] = top
         }
+        if let shared, let edits = try? JSONSerialization.jsonObject(with: shared) { out["edits"] = edits }
         return out
     }
 
@@ -68,6 +76,8 @@ struct PostCard: Equatable {
 struct PostCardView: View {
     let card: PostCard
     var notch = false
+    /// Lyrics file posts: Get lyrics & cover.
+    var onGet: (() -> Void)? = nil
 
     private let ink = Color(hex: 0x0E0E0E)
 
@@ -77,12 +87,13 @@ struct PostCardView: View {
             case .lyrics: lyrics
             case .songcard: song
             case .week: week
+            case .zyxsong: edits
             }
         }
         .padding(20)
         .padding(.bottom, notch ? NotchShape.cutH - 4 : 0)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(card.kind == .week ? Color(hex: 0x0E0E0E) : PostCard.color(card.tint))
+        .background(card.kind == .week ? Color(hex: 0x0E0E0E) : card.kind == .zyxsong ? Color(hex: 0xE6E6E2) : PostCard.color(card.tint))
         .overlay(alignment: .bottomTrailing) { logo.padding(18) }
         .clipShape(RoundedRectangle(cornerRadius: 26, style: .continuous))
     }
@@ -138,6 +149,51 @@ struct PostCardView: View {
             .foregroundStyle(ink)
             .padding(.bottom, notch ? 4 : 30)
         }
+    }
+
+    /// "Made lyrics for a song" (mock FeedGet): the song, what comes with it, the first lines, Get lyrics & cover.
+    private var edits: some View {
+        let shared = card.sharedEdits
+        let lyrics = shared?.lyrics
+        let first = lyrics.map { l in
+            (l.timed && !l.lines.isEmpty ? l.lines.sorted { $0.start < $1.start }.map(\.text) : l.text.components(separatedBy: .newlines))
+                .filter { !$0.trimmingCharacters(in: .whitespaces).isEmpty && $0 != SongEdits.musicMark }
+        } ?? []
+        var parts: [String] = []
+        if let lyrics { parts.append(lyrics.timed ? "Timed lyrics · \(lyrics.lines.count) lines" : "Lyrics") }
+        if shared?.cover != nil { parts.append("cover") }
+        return VStack(alignment: .leading, spacing: 12) {
+            HStack(spacing: 12) {
+                art.frame(width: 76, height: 76).clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(card.title).font(.dot(17, bold: true)).lineLimit(2)
+                    Text([card.artist, shared?.duration.map { Core.clock($0) }].compactMap { $0 }.joined(separator: " · "))
+                        .font(.dot(12)).opacity(0.7).lineLimit(1)
+                    if !parts.isEmpty {
+                        Text(parts.joined(separator: ", ")).font(.dot(11, bold: true))
+                            .padding(.horizontal, 8).padding(.vertical, 2)
+                            .background(Capsule().fill(ink.opacity(0.08)))
+                    }
+                }
+            }
+            if !first.isEmpty {
+                Text(first.prefix(2).joined(separator: "\n")).font(.dot(13)).opacity(0.7).lineLimit(2)
+            }
+            if let onGet {
+                Button(action: onGet) {
+                    HStack(spacing: 8) {
+                        Image(systemName: "doc.badge.plus").font(.system(size: 15, weight: .semibold))
+                        Text("Get lyrics & cover").font(.dot(15, bold: true))
+                    }
+                    .foregroundStyle(.white)
+                    .frame(maxWidth: .infinity).frame(height: 46)
+                    .background(Capsule().fill(ink))
+                }
+                .buttonStyle(DotPressStyle())
+            }
+        }
+        .foregroundStyle(ink)
+        .padding(.bottom, notch ? 6 : 30)
     }
 
     private var week: some View {
@@ -201,9 +257,8 @@ enum OfflineShare {
     }
 
     /// A small JPEG of the cover for the post (about 200 px).
-    static func smallCover(_ image: UIImage?) -> String? {
+    static func smallCover(_ image: UIImage?, side: CGFloat = 200) -> String? {
         guard let image else { return nil }
-        let side: CGFloat = 200
         let small = UIGraphicsImageRenderer(size: CGSize(width: side, height: side)).image { _ in
             let scale = max(side / image.size.width, side / image.size.height)
             let size = CGSize(width: image.size.width * scale, height: image.size.height * scale)
@@ -224,6 +279,18 @@ enum OfflineShare {
             ? lyrics.lines.sorted { $0.start < $1.start }.map(\.text)
             : lyrics.text.components(separatedBy: .newlines)
         return raw.map { $0.trimmingCharacters(in: .whitespaces) }.filter { !$0.isEmpty && $0 != SongEdits.musicMark }
+    }
+
+    /// A song's saved edits as a post: the same as a .zyxsong file, with the cover made small.
+    @MainActor static func editsCard(_ id: String) -> PostCard? {
+        guard let song = OfflineStore.shared.song(id), let edit = SongEdits.shared.edit(id) else { return nil }
+        let small = smallCover(coverImage(id), side: 400)
+        let shared = SongEdits.Shared(key: song.key ?? OfflineStore.makeKey(song.title, song.duration), title: song.title,
+                                      artist: song.artist, album: edit.album, duration: song.duration, lyrics: edit.lyrics, cover: small)
+        var card = PostCard(kind: .zyxsong, title: song.title, artist: song.artist)
+        card.cover = smallCover(coverImage(id))
+        card.shared = try? JSONEncoder().encode(shared)
+        return card
     }
 
     @MainActor static func render(_ card: PostCard) -> UIImage? {

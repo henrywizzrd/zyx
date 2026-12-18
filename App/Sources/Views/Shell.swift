@@ -229,6 +229,7 @@ struct AppShell: View {
         }
         // Edit song and a friend's .zyxsong file, on a view of their own (one cover per view)
         .background { SongEditHost() }
+        .background { PresenceDriver() }
         .onOpenURL { url in
             if url.pathExtension.lowercased() == "zyxsong" { SongEdits.shared.open(url) }
         }
