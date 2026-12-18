@@ -59,7 +59,6 @@ function preferred(): Client | null {
   }
 }
 
-export type Stream = { url: string; seconds: number; client: string };
 export class Unplayable extends Error {}
 
 async function why(yt: Innertube, id: string): Promise<string> {
@@ -72,14 +71,19 @@ async function why(yt: Innertube, id: string): Promise<string> {
   }
 }
 
-async function once(id: string, log: (m: string) => void): Promise<Stream> {
+/**
+ * Plays a YouTube song: asks each client for the audio link (the last one that worked first, as ZYX Lab does) and
+ * hands the link to the Rust player, which downloads and plays it. A link that YouTube refuses part-way (403) moves
+ * on to the next client. `wanted` is false once another song was asked for.
+ */
+export async function playYouTube(id: string, wanted: () => boolean, log: (m: string) => void = () => {}): Promise<void> {
   const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
   const first = preferred();
   const order = first ? [first, ...CLIENTS.filter((c) => c !== first)] : [...CLIENTS];
   const errors: string[] = [];
-  const start = Date.now();
+  let links = 0;
   for (const client of order) {
-    if (Date.now() - start > 25000) break;
+    if (!wanted()) return;
     const t0 = Date.now();
     try {
       const format = await withTimeout(
@@ -89,46 +93,31 @@ async function once(id: string, log: (m: string) => void): Promise<Stream> {
       );
       const url = (format as { url?: string }).url;
       if (!url) throw new Error("no link");
-      const probe = await withTimeout(rustFetch(url, { headers: { Range: "bytes=0-1" } }), CLIENT_TIMEOUT, "checking the link");
-      if (!probe.ok) throw new Error(`HTTP ${probe.status}`);
+      links += 1;
       log(`youtube: ${client} gave a link in ${Date.now() - t0} ms`);
+      if (!wanted()) return;
+      const ms = Number((format as { approx_duration_ms?: number }).approx_duration_ms ?? 0);
+      await invoke("yt_play", { id, url, seconds: ms / 1000 });
       try {
         localStorage.setItem(CLIENT_KEY, client);
       } catch {
         /* not kept */
       }
-      const ms = Number((format as { approx_duration_ms?: number }).approx_duration_ms ?? 0);
-      return { url, seconds: ms / 1000, client };
+      return;
     } catch (e) {
-      const msg = String((e as Error)?.message ?? e).slice(0, 120);
+      const msg = String((e as Error)?.message ?? e).slice(0, 60);
       log(`youtube: ${client} failed: ${msg}`);
-      errors.push(`${client}: ${msg}`);
+      errors.push(`${client} ${msg}`);
     }
   }
-  throw new Error(errors.join(" | ") || "no client answered");
-}
-
-/** The audio link of a YouTube song, the way ZYX Lab gets it: several clients, the last one that worked first. */
-export async function getStream(id: string, log: (m: string) => void = () => {}): Promise<Stream> {
-  try {
-    return await once(id, log);
-  } catch (first) {
-    let reason = "";
-    try {
-      reason = await why(await getSession(), id);
-    } catch {
-      /* no reason */
-    }
-    log(`youtube: refused: ${reason}`);
+  if (!links) {
+    const reason = await why(yt, id);
     if (/not a bot/i.test(reason)) throw new Unplayable("YouTube asked this PC to sign in, so this song can't play here right now");
     if (/private|removed|deleted|terminated|no longer available|not available|unavailable|copyright/i.test(reason)) {
       throw new Unplayable("This song is no longer on YouTube");
     }
     session = null;
-    try {
-      return await once(id, log);
-    } catch {
-      throw new Unplayable(`YouTube didn't give this song (${reason || String((first as Error).message).slice(0, 80)})`);
-    }
+    throw new Unplayable(`YouTube gave no link (${reason}) [${errors.join(" | ")}]`);
   }
+  throw new Unplayable(`YouTube refused the audio [${errors.join(" | ")}]`);
 }

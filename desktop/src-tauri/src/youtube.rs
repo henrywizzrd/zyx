@@ -87,17 +87,23 @@ impl YouTube {
         self.bodies.lock().unwrap().remove(&id).unwrap_or_default()
     }
 
-    async fn range(&self, url: &str, from: u64, to: u64) -> Result<(Vec<u8>, Option<u64>), String> {
+    /// One piece of the audio; `to` None asks for everything from `from` on.
+    async fn range(&self, url: &str, from: u64, to: Option<u64>) -> Result<(Vec<u8>, Option<u64>), String> {
+        let range = match to {
+            Some(to) => format!("bytes={from}-{to}"),
+            None => format!("bytes={from}-"),
+        };
         let res = self
             .http
             .get(url)
-            .header("Range", format!("bytes={from}-{to}"))
+            .header("Range", range)
+            .timeout(Duration::from_secs(if to.is_some() { 30 } else { 180 }))
             .send()
             .await
             .map_err(|e| format!("network error: {e}"))?;
         let status = res.status().as_u16();
         if status != 206 && status != 200 {
-            return Err(format!("YouTube answered {status}"));
+            return Err(format!("{status} at byte {from}"));
         }
         let total = res
             .headers()
@@ -116,7 +122,10 @@ impl YouTube {
             return Err("address not allowed".into());
         }
         let ticket = audio.begin();
-        let (mut data, total) = self.range(url, 0, CHUNK - 1).await?;
+        let (mut data, total) = match self.range(url, 0, Some(CHUNK - 1)).await {
+            Ok(v) => v,
+            Err(_) => self.range(url, 0, None).await?,
+        };
         let total = total.unwrap_or(data.len() as u64);
         if total > MAX_BYTES {
             return Err("This one is too long to play yet".into());
@@ -126,7 +135,10 @@ impl YouTube {
                 return Ok(());
             }
             let from = data.len() as u64;
-            let (more, _) = self.range(url, from, (from + CHUNK - 1).min(total - 1)).await?;
+            let (more, _) = match self.range(url, from, Some((from + CHUNK - 1).min(total - 1))).await {
+                Ok(v) => v,
+                Err(_) => self.range(url, from, None).await?,
+            };
             if more.is_empty() {
                 return Err("The download stopped early".into());
             }

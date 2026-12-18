@@ -78,10 +78,8 @@ export function useMusic() {
     try {
       if (item.youtube) {
         setLoading(item);
-        const { getStream } = await import("./youtube");
-        const stream = await getStream(item.youtube, (m) => console.log(m));
-        if (mine !== ask.current) return;
-        await invoke("yt_play", { id: item.youtube, url: stream.url, seconds: stream.seconds });
+        const { playYouTube } = await import("./youtube");
+        await playYouTube(item.youtube, () => mine === ask.current, (m) => console.log(m));
       } else if (item.path) {
         await invoke("music_play", { path: item.path });
       }
@@ -95,7 +93,7 @@ export function useMusic() {
       setLoading(null);
       setError(`${item.title}: ${String((e as Error)?.message ?? e).replace(/^Error: /, "")}`);
       failures.current += 1;
-      if (failures.current < 3 && list.length > 1) void playAt((i + 1) % list.length);
+      if (failures.current < 2 && list.length > 1) void playAt((i + 1) % list.length);
     }
   }, []);
 
