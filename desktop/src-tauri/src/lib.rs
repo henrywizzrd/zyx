@@ -1,6 +1,8 @@
 mod account;
+mod audio;
 
 use account::{Account, Store};
+use audio::{Audio, Library, Status};
 use serde_json::Value;
 use tauri::{Manager, State};
 
@@ -25,15 +27,60 @@ async fn rpc(store: State<'_, Store>, name: String, body: Value) -> Result<Value
     store.rpc(&name, body).await
 }
 
+#[tauri::command]
+fn music_library(audio: State<'_, Audio>) -> Library {
+    audio.library()
+}
+
+#[tauri::command]
+async fn music_scan(audio: State<'_, Audio>, folder: String) -> Result<Library, String> {
+    audio.scan(&folder)
+}
+
+#[tauri::command]
+async fn music_cover(audio: State<'_, Audio>, path: String) -> Result<tauri::ipc::Response, String> {
+    audio.cover(&path).map(tauri::ipc::Response::new).ok_or_else(|| "no cover".to_string())
+}
+
+#[tauri::command]
+fn music_play(audio: State<'_, Audio>, path: String) -> Result<(), String> {
+    audio.play(&path)
+}
+
+#[tauri::command]
+fn music_toggle(audio: State<'_, Audio>) -> Result<(), String> {
+    audio.toggle()
+}
+
+#[tauri::command]
+fn music_seek(audio: State<'_, Audio>, seconds: f64) -> Result<(), String> {
+    audio.seek(seconds)
+}
+
+#[tauri::command]
+fn music_volume(audio: State<'_, Audio>, volume: f32) -> Result<(), String> {
+    audio.set_volume(volume)
+}
+
+#[tauri::command]
+fn music_status(audio: State<'_, Audio>) -> Status {
+    audio.status()
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
+        .plugin(tauri_plugin_dialog::init())
         .setup(|app| {
             let dir = app.path().app_data_dir()?;
-            app.manage(Store::new(dir));
+            app.manage(Store::new(dir.clone()));
+            app.manage(Audio::new(dir));
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![account, sign_in, sign_out, rpc])
+        .invoke_handler(tauri::generate_handler![
+            account, sign_in, sign_out, rpc, music_library, music_scan, music_cover, music_play, music_toggle, music_seek,
+            music_volume, music_status
+        ])
         .run(tauri::generate_context!())
         .expect("error while running ZYX");
 }
