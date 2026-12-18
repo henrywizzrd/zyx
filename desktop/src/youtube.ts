@@ -33,9 +33,11 @@ let session: Promise<Innertube> | null = null;
 
 function getSession(): Promise<Innertube> {
   if (!session) {
-    session = import("youtubei.js").then(({ Innertube, UniversalCache }) =>
-      Innertube.create({ fetch: rustFetch as never, cache: new UniversalCache(true) }),
-    );
+    session = import("youtubei.js").then(({ Innertube, UniversalCache, Platform }) => {
+      // youtubei.js ships no JavaScript runner for decoding stream links; the same one ZYX Lab gives it
+      Platform.shim.eval = async (data: { output: string }) => new Function(data.output)();
+      return Innertube.create({ fetch: rustFetch as never, cache: new UniversalCache(true) });
+    });
     session.catch(() => {
       session = null;
     });
