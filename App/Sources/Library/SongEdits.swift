@@ -310,25 +310,73 @@ final class SongEdits {
         OfflineStore.shared.songs.first { $0.key == shared.key }
     }
 
-    /// The closest songs by name and length, for the person to pick from.
+    /// A song's name for comparing: no accents or case, no "(live)" or "[remix]", no "- artist" or "by artist" or
+    /// "ft. someone" after it (18/12, Tyson: "Love Me Not by NR" and "Love Me Not" are the same song).
+    nonisolated static func plainName(_ name: String) -> String {
+        var s = name.folding(options: [.diacriticInsensitive, .caseInsensitive], locale: nil).lowercased()
+        for pattern in [#"\([^)]*\)"#, #"\[[^\]]*\]"#, #"\s+(by|ft\.?|feat\.?)\s+.*$"#, #"\s+-\s+.*$"#] {
+            s = s.replacingOccurrences(of: pattern, with: " ", options: .regularExpression)
+        }
+        s = s.replacingOccurrences(of: #"[^a-z0-9 ]"#, with: " ", options: .regularExpression)
+        return s.split(separator: " ").joined(separator: " ")
+    }
+
+    /// The song on this phone the edits most likely belong to: the same file, or else a song with the same plain
+    /// name (the one closest in length). Nil when nothing looks like it.
+    func likely(_ shared: Shared) -> (song: OfflineStore.Song, sameFile: Bool)? {
+        if let exact = match(shared) { return (exact, true) }
+        let name = Self.plainName(shared.title)
+        guard !name.isEmpty else { return nil }
+        let same = OfflineStore.shared.songs.filter { Self.plainName($0.title) == name }
+        let best = same.min { abs(($0.duration ?? 0) - (shared.duration ?? 0)) < abs(($1.duration ?? 0) - (shared.duration ?? 0)) }
+        return best.map { ($0, false) }
+    }
+
+    /// Every song on this phone, the likeliest first: the same file, the same plain name, shared words, then the
+    /// closest length.
     func closest(_ shared: Shared) -> [OfflineStore.Song] {
-        let name = shared.key.components(separatedBy: "|").first ?? shared.title.lowercased()
+        let name = Self.plainName(shared.title)
+        let words = Set(name.split(separator: " "))
         func score(_ song: OfflineStore.Song) -> Double {
-            let a = (song.key?.components(separatedBy: "|").first ?? song.title.lowercased())
-            let same = Set(a.split(separator: " ")).intersection(Set(name.split(separator: " "))).count
+            if song.key == shared.key { return 10_000 }
+            let mine = Self.plainName(song.title)
             let gap = abs((song.duration ?? 0) - (shared.duration ?? 0))
-            return Double(same) * 10 - min(gap, 60)
+            let same = mine == name ? 1000.0 : 0
+            let overlap = Double(Set(mine.split(separator: " ")).intersection(words).count) * 10
+            return same + overlap - min(gap, 60)
         }
         return OfflineStore.shared.songs.sorted { score($0) > score($1) }
     }
 
-    /// Puts a friend's edits on one of this phone's songs.
-    func apply(_ shared: Shared, to id: String, library: LibraryStore, account: AccountStore) {
-        let cover: CoverChange = shared.cover.flatMap { Data(base64Encoded: $0) }.map { .picture($0) } ?? .keep
-        save(id, title: shared.title, artist: shared.artist, album: shared.album ?? "", lyrics: shared.lyrics,
-             cover: cover, library: library, account: account)
+    /// What to take from a friend's edits.
+    struct Take {
+        var lyrics = true
+        var cover = true
+        var names = false
+        /// Timed lyrics put on as plain text (the songs differ too much in length for the times to fit).
+        var asText = false
+    }
+
+    /// Puts a friend's edits on one of this phone's songs; what is not taken stays as it was.
+    func apply(_ shared: Shared, to id: String, take: Take = Take(), library: LibraryStore, account: AccountStore) {
+        guard let song = OfflineStore.shared.song(id) else { return }
+        let mine = byID[id]
+        var lyrics = mine?.lyrics
+        if take.lyrics, var theirs = shared.lyrics {
+            if take.asText, theirs.timed {
+                let text = theirs.lines.sorted { $0.start < $1.start }.map(\.text).joined(separator: "\n")
+                theirs = EditLyrics(timed: false, text: text.isEmpty ? theirs.text : text, lines: [])
+            }
+            lyrics = theirs
+        }
+        let cover: CoverChange = take.cover ? (shared.cover.flatMap { Data(base64Encoded: $0) }.map { .picture($0) } ?? .keep) : .keep
+        save(id,
+             title: take.names ? shared.title : song.title,
+             artist: take.names ? shared.artist : song.artist,
+             album: take.names ? (shared.album ?? mine?.album ?? "") : (mine?.album ?? ""),
+             lyrics: lyrics, cover: cover, library: library, account: account)
         incoming = nil
-        Log.add(.ui, "edit song: a friend's edits added")
+        Log.add(.ui, "edit song: a friend's edits added (lyrics \(take.lyrics ? (take.asText ? "as text" : "yes") : "no"), cover \(take.cover ? "yes" : "no"), names \(take.names ? "yes" : "no"), \(song.key == shared.key ? "same file" : "another file"))")
     }
 }
 

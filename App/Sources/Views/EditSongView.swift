@@ -269,74 +269,221 @@ struct SharedEditsSheet: View {
     @Environment(AccountStore.self) private var account
     @Environment(\.dot) private var dot
     @Environment(\.dismiss) private var dismiss
-    @State private var chosen: String?
-    @State private var picking = false
+    @State private var step = Step.start
+    @State private var query = ""
+    @State private var take = SongEdits.Take()
+
+    /// Mock boards FeedGet, FeedGetPick, FeedGetApply (18/12, Tyson): the likeliest song first, any other song
+    /// through a search, then what to take and a warning when the two songs differ in length.
+    private enum Step: Equatable {
+        case start
+        case pick
+        case confirm(String)
+    }
 
     var body: some View {
-        let match = SongEdits.shared.match(shared)
         VStack(alignment: .leading, spacing: 14) {
-            Text(match == nil || picking ? "Pick the song" : "Add these edits?").font(.dot(22, bold: true)).foregroundStyle(dot.text)
-            HStack(spacing: 14) {
-                sharedCover.frame(width: 72, height: 72).clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(shared.title).font(.dot(18, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                    Text(contents).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(2)
-                }
-                Spacer(minLength: 0)
+            switch step {
+            case .start: start
+            case .pick: pick
+            case .confirm(let id): confirm(id)
             }
-            .padding(12)
-            .background(DotRaised(radius: 20))
-            if let match, !picking {
-                Text("Goes on this song in your Offline music").font(.dot(13)).foregroundStyle(dot.text2)
-                songRow(match, on: true)
-                Button("Not this one? Choose another song") { picking = true }
-                    .font(.dot(14)).underline().foregroundStyle(dot.text2)
-            } else {
-                Text(match == nil ? "This phone doesn't have \(shared.title) in Offline music. Pick the song these edits are for, or add the song first."
-                                  : "Pick the song these edits are for.")
-                    .font(.dot(15)).foregroundStyle(dot.text2)
-                ScrollView {
-                    VStack(spacing: 8) {
-                        ForEach(SongEdits.shared.closest(shared).prefix(30)) { song in
-                            Button { chosen = song.id } label: { songRow(song, on: chosen == song.id) }
-                                .buttonStyle(DotPressStyle())
-                        }
-                    }
-                }
-            }
-            Spacer(minLength: 0)
-            HStack(spacing: 10) {
-                Button("Cancel") {
-                    SongEdits.shared.incoming = nil
-                    dismiss()
-                }
-                .font(.dot(16, bold: true)).foregroundStyle(dot.text)
-                .frame(maxWidth: .infinity).frame(height: 52).background(DotRaised(radius: 26))
-                Button("Add cover and lyrics") {
-                    let target = picking || match == nil ? chosen : (chosen ?? match?.id)
-                    guard let target else { return }
-                    SongEdits.shared.apply(shared, to: target, library: library, account: account)
-                    dismiss()
-                }
-                .font(.dot(16, bold: true)).foregroundStyle(dot.bg)
-                .frame(maxWidth: .infinity).frame(height: 52).background(Capsule().fill(dot.text))
-                .opacity(canAdd(match) ? 1 : 0.4)
-                .disabled(!canAdd(match))
+        }
+        .padding(20)
+        .frame(maxHeight: .infinity, alignment: .top)
+        .background(dot.bg.ignoresSafeArea())
+        .animation(.easeOut(duration: 0.2), value: step)
+        .onAppear { if SongEdits.shared.likely(shared) == nil { step = .pick } }
+    }
+
+    // MARK: Start: the likeliest song
+
+    @ViewBuilder private var start: some View {
+        Text("Use these edits").font(.dot(22, bold: true)).foregroundStyle(dot.text)
+        sharedCard
+        if let likely = SongEdits.shared.likely(shared) {
+            Text("Looks like this on your iPhone").font(.dot(13, bold: true)).foregroundStyle(dot.text2)
+            songRow(likely.song, tag: likely.sameFile ? "Same file" : "Same name")
+                .padding(6)
+                .background(DotRaised(radius: 22))
+            Button { open(likely.song.id) } label: {
+                Text("Use for \(likely.song.title)").font(.dot(16, bold: true)).foregroundStyle(dot.bg).lineLimit(1)
+                    .padding(.horizontal, 16)
+                    .frame(maxWidth: .infinity).frame(height: 52).background(Capsule().fill(dot.text))
             }
             .buttonStyle(DotPressStyle())
         }
-        .padding(20)
-        .background(dot.bg.ignoresSafeArea())
+        Button { step = .pick } label: {
+            HStack(spacing: 8) {
+                Image(systemName: "magnifyingglass")
+                Text("Use for another song…")
+            }
+            .font(.dot(16, bold: true)).foregroundStyle(dot.text)
+            .frame(maxWidth: .infinity).frame(height: 52).background(DotRaised(radius: 26))
+        }
+        .buttonStyle(DotPressStyle())
+        Button("Not now") { close() }
+            .font(.dot(15, bold: true)).foregroundStyle(dot.text)
+            .frame(maxWidth: .infinity, minHeight: 44)
     }
 
-    private func canAdd(_ match: OfflineStore.Song?) -> Bool {
-        (match != nil && !picking) || chosen != nil
+    // MARK: Pick: every song, likeliest first, with search
+
+    @ViewBuilder private var pick: some View {
+        HStack {
+            Button(SongEdits.shared.likely(shared) == nil ? "Cancel" : "Back") {
+                if SongEdits.shared.likely(shared) == nil { close() } else { step = .start }
+            }
+            .font(.dot(16, bold: true)).foregroundStyle(dot.text).frame(minHeight: 44)
+            Spacer()
+            Text("Use for…").font(.dot(18, bold: true)).foregroundStyle(dot.text)
+            Spacer()
+            Color.clear.frame(width: 50, height: 1)
+        }
+        if SongEdits.shared.likely(shared) == nil {
+            Text("Nothing on this iPhone looks like \(shared.title). Pick the song these edits are for.")
+                .font(.dot(14)).foregroundStyle(dot.text2)
+        }
+        HStack(spacing: 10) {
+            Image(systemName: "magnifyingglass").foregroundStyle(dot.text)
+            TextField("Search your songs", text: $query).font(.dot(16)).foregroundStyle(dot.text)
+                .textInputAutocapitalization(.never).autocorrectionDisabled()
+        }
+        .padding(.horizontal, 14).frame(height: 46).background(DotRecessed(radius: 23))
+        Text("Best match first · theirs is \(shared.duration.map { Core.clock($0) } ?? "–")")
+            .font(.dot(12, bold: true)).foregroundStyle(dot.text2).padding(.horizontal, 4)
+        ScrollView {
+            LazyVStack(spacing: 2) {
+                ForEach(candidates) { song in
+                    Button { open(song.id) } label: { songRow(song, tag: tag(for: song)) }
+                        .buttonStyle(DotPressStyle())
+                }
+            }
+            .padding(6)
+            .background(DotRaised(radius: 22))
+        }
+        .scrollIndicators(.hidden)
+    }
+
+    private var candidates: [OfflineStore.Song] {
+        let all = SongEdits.shared.closest(shared)
+        let text = query.trimmingCharacters(in: .whitespaces)
+        guard !text.isEmpty else { return all }
+        return all.filter { $0.title.localizedStandardContains(text) || $0.artist.localizedStandardContains(text) }
+    }
+
+    private func tag(for song: OfflineStore.Song) -> String? {
+        if song.key == shared.key { return "Same file" }
+        if SongEdits.plainName(song.title) == SongEdits.plainName(shared.title) { return "Same name" }
+        return nil
+    }
+
+    // MARK: Confirm: what to take
+
+    @ViewBuilder private func confirm(_ id: String) -> some View {
+        if let song = OfflineStore.shared.song(id) {
+            let gap = (song.duration ?? 0) - (shared.duration ?? 0)
+            let timed = shared.lyrics?.timed == true && !(shared.lyrics?.lines.isEmpty ?? true)
+            Text("Apply these edits to \u{201C}\(song.title)\u{201D}?").font(.dot(21, bold: true)).foregroundStyle(dot.text)
+            HStack(spacing: 10) {
+                side(theirs: true, song: nil)
+                Image(systemName: "arrow.right").font(.system(size: 14, weight: .bold)).foregroundStyle(dot.text2)
+                side(theirs: false, song: song)
+            }
+            VStack(spacing: 0) {
+                if let lyrics = shared.lyrics {
+                    check("Lyrics", lyrics.timed ? "Timed, \(lyrics.lines.count) lines" : "Text", on: $take.lyrics)
+                }
+                if timed, take.lyrics {
+                    check("Lyrics as text only", "The lines don't follow the song", on: $take.asText)
+                }
+                if shared.cover != nil { check("Cover", song.hasCover ? "Replaces yours" : "Your song has none", on: $take.cover) }
+                check("Name and artist", "Becomes \u{201C}\(shared.title) · \(shared.artist)\u{201D}", on: $take.names)
+            }
+            .padding(.horizontal, 10).padding(.vertical, 4)
+            .background(DotRaised(radius: 20))
+            if timed, take.lyrics, !take.asText, abs(gap) >= 1 { lengthNote(gap) }
+            Button { applyTo(id) } label: {
+                Text("Apply").font(.dot(16, bold: true)).foregroundStyle(dot.bg)
+                    .frame(maxWidth: .infinity).frame(height: 52).background(Capsule().fill(dot.text))
+            }
+            .buttonStyle(DotPressStyle())
+            .disabled(!take.lyrics && !take.cover && !take.names)
+            .opacity(!take.lyrics && !take.cover && !take.names ? 0.4 : 1)
+            Button("Cancel") { step = SongEdits.shared.likely(shared) == nil ? .pick : .start }
+                .font(.dot(15, bold: true)).foregroundStyle(dot.text)
+                .frame(maxWidth: .infinity, minHeight: 44)
+        }
+    }
+
+    private func lengthNote(_ gap: Double) -> some View {
+        let seconds = Int(abs(gap).rounded())
+        let way = gap < 0 ? "shorter" : "longer"
+        let far = abs(gap) > 10
+        return Text(far
+                    ? "Your song is \(seconds) seconds \(way). The timed lines won't line up; turn on Lyrics as text only, or nudge them in Edit song › Lyrics after."
+                    : "Your song is \(seconds) second\(seconds == 1 ? "" : "s") \(way). The lines may come a little early or late. You can nudge them all at once in Edit song › Lyrics.")
+            .font(.dot(13)).foregroundStyle(Color(hex: 0x3A2A10))
+            .padding(12)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color(hex: 0xF6E7D2)))
+    }
+
+    private func side(theirs: Bool, song: OfflineStore.Song?) -> some View {
+        HStack(spacing: 8) {
+            Group {
+                if theirs { sharedCover } else if let song { OfflineCover(song: song) }
+            }
+            .frame(width: 36, height: 36).clipShape(RoundedRectangle(cornerRadius: 8, style: .continuous))
+            VStack(alignment: .leading, spacing: 0) {
+                Text(theirs ? "Theirs" : "Yours").font(.dot(12, bold: true)).foregroundStyle(dot.text)
+                Text((theirs ? shared.duration : song?.duration).map { Core.clock($0) } ?? "–").font(.dot(11)).foregroundStyle(dot.text2)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(8)
+        .frame(maxWidth: .infinity)
+        .background { if theirs { DotRecessed(radius: 16) } else { DotRaised(radius: 16) } }
+    }
+
+    private func check(_ title: String, _ sub: String, on: Binding<Bool>) -> some View {
+        Button { on.wrappedValue.toggle() } label: {
+            HStack(spacing: 12) {
+                Image(systemName: on.wrappedValue ? "checkmark.square.fill" : "square")
+                    .font(.system(size: 22)).foregroundStyle(on.wrappedValue ? dot.text : dot.text2)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(title).font(.dot(15, bold: true)).foregroundStyle(dot.text)
+                    Text(sub).font(.dot(12)).foregroundStyle(dot.text2).lineLimit(2)
+                }
+                Spacer(minLength: 0)
+            }
+            .padding(.vertical, 8)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityAddTraits(on.wrappedValue ? .isSelected : [])
+    }
+
+    // MARK: Pieces
+
+    private var sharedCard: some View {
+        HStack(spacing: 12) {
+            sharedCover.frame(width: 56, height: 56).clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(shared.title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                Text(contents).font(.dot(12)).foregroundStyle(dot.text2).lineLimit(2)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(10)
+        .background(DotRecessed(radius: 20))
     }
 
     private var contents: String {
         var parts = [shared.artist]
-        if shared.cover != nil { parts.append("cover") }
+        if let d = shared.duration { parts.append(Core.clock(d)) }
         if let l = shared.lyrics { parts.append(l.timed ? "timed lyrics" : "lyrics") }
+        if shared.cover != nil { parts.append("cover") }
         return parts.joined(separator: " · ")
     }
 
@@ -348,20 +495,46 @@ struct SharedEditsSheet: View {
         }
     }
 
-    private func songRow(_ song: OfflineStore.Song, on: Bool) -> some View {
+    private func songRow(_ song: OfflineStore.Song, tag: String?) -> some View {
         HStack(spacing: 12) {
             OfflineCover(song: song).frame(width: 46, height: 46).clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
             VStack(alignment: .leading, spacing: 2) {
-                Text(song.title).font(.dot(16, bold: true)).foregroundStyle(dot.text).lineLimit(1)
-                Text(song.duration.map { Core.clock($0) } ?? song.artist).font(.dot(13)).foregroundStyle(dot.text2).lineLimit(1)
+                HStack(spacing: 6) {
+                    Text(song.title).font(.dot(15, bold: true)).foregroundStyle(dot.text).lineLimit(1)
+                    if let tag {
+                        Text(tag).font(.dot(10, bold: true)).foregroundStyle(dot.bg)
+                            .padding(.horizontal, 7).padding(.vertical, 2).background(Capsule().fill(dot.text))
+                    }
+                }
+                Text("\(song.artist) · \(song.duration.map { Core.clock($0) } ?? "–")").font(.dot(12)).foregroundStyle(dot.text2).lineLimit(1)
             }
             Spacer(minLength: 0)
-            if on {
-                Image(systemName: "checkmark.circle.fill").font(.system(size: 24)).foregroundStyle(Color(hex: 0x2F7D4B))
-            }
         }
         .padding(8)
-        .background(DotRecessed(radius: 16))
+        .contentShape(Rectangle())
+    }
+
+    // MARK: Actions
+
+    private func open(_ id: String) {
+        guard let song = OfflineStore.shared.song(id) else { return }
+        var fresh = SongEdits.Take()
+        fresh.lyrics = shared.lyrics != nil
+        fresh.cover = shared.cover != nil
+        // far apart in length: timed lines would not fit, so text is offered first
+        fresh.asText = abs((song.duration ?? 0) - (shared.duration ?? 0)) > 10
+        take = fresh
+        step = .confirm(id)
+    }
+
+    private func applyTo(_ id: String) {
+        SongEdits.shared.apply(shared, to: id, take: take, library: library, account: account)
+        dismiss()
+    }
+
+    private func close() {
+        SongEdits.shared.incoming = nil
+        dismiss()
     }
 }
 
