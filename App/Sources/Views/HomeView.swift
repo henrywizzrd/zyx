@@ -16,7 +16,8 @@ struct HomeView: View {
     @AppStorage("about.job") private var job = ""
     @AppStorage("home.hidden") private var hidden = ""
     @AppStorage("dockStyle") private var dockStyle = "zyx"
-    @State private var page: HomePage = .song
+    /// New is the first page the app opens on (18/12, Tyson).
+    @State private var page: HomePage = .new
     @State private var trending: HomeData.Trending? = HomeData.cachedTrending
     @State private var moments: [HomeData.Card]?
     @State private var picks: [HomeData.Card] = HomeData.cachedPicks
@@ -65,10 +66,10 @@ struct HomeView: View {
             .scrollIndicators(.hidden)
             .modifier(HomeScrollReader { scrolled(to: $0) })
             .refreshable { await reload(force: true) }
-            // Home tapped in the dock: back to Song, at the top
+            // Home tapped in the dock: back to New, at the top
             .onChange(of: ui.homeTaps) { _, _ in
                 withAnimation(.spring(duration: 0.34, bounce: 0.1)) {
-                    page = .song
+                    page = .new
                     small = false
                 }
                 ui.dockCollapsed = false   // lab: Home pressed again scrolls to the top and shows the dock

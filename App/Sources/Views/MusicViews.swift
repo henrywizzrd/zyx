@@ -41,7 +41,8 @@ extension View {
         }
         .navigationDestination(for: ProfileRoute.self) { ProfileView(route: $0) }
         .navigationDestination(for: ChartRoute.self) { ChartListView(route: $0).logsShown("chart") }
-        .navigationDestination(for: NewRoute.self) { NewListView(route: $0).logsShown("new list") }
+        .navigationDestination(for: NewListRoute.self) { NewListView(route: $0).logsShown("new \($0.kind.rawValue)") }
+        .navigationDestination(for: NewArtistRoute.self) { NewArtistView(route: $0).logsShown("artist (new)") }
         .navigationDestination(for: CardsRoute.self) { CardGridView(route: $0).logsShown("cards") }
         .navigationDestination(for: TopArtistsRoute.self) { _ in TopArtistsView().logsShown("top artists") }
         .navigationDestination(for: SongListKind.self) { SongListView(kind: $0).logsShown("songs") }
