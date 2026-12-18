@@ -66,6 +66,9 @@ struct PlayerView: View {
     @Environment(UIState.self) private var ui
     @Environment(\.colorScheme) private var scheme
     @AppStorage("player.look") private var lookRaw = PlayerLook.vinyl.rawValue
+    @AppStorage(AppTheme.styleKey) private var style: AppTheme.Style = .dot
+    @AppStorage(AppTheme.dotSchemeKey) private var dotScheme: AppTheme.DotScheme = .system
+    @AppStorage(AppTheme.glassBackgroundKey) private var glassBackground: AppTheme.GlassBackground = .dark
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var browsing = false
     @State private var zoom: CGFloat = 0      // 0 = the player full screen, 1 = the picker
@@ -80,7 +83,8 @@ struct PlayerView: View {
     private var spring: Animation { reduceMotion ? .easeOut(duration: 0.2) : .spring(response: 0.42, dampingFraction: 0.86) }
 
     var body: some View {
-        let sys = SystemScheme.current
+        // Light or dark as chosen in Theme; the phone's own setting only when Theme says System
+        let sys = AppTheme.scheme(style: style, dot: dotScheme, glass: glassBackground) ?? SystemScheme.current
         GeometryReader { geo in
             let ins = insets ?? geo.safeAreaInsets
             let W = screen?.width ?? geo.size.width + ins.leading + ins.trailing
