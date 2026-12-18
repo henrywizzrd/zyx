@@ -10,7 +10,8 @@ Python scripts that write the PC boards of the design canvas ("ZYX Offline music
 | `gen40.py` | `PcPlayerGlass` — 2b · Player in glass |
 | `gen41.py` | `PcDotHome`, `PcDotLibrary`, `PcDotPlayer` — the Dot set |
 | `gen42.py` | `PcDotQueue` — D4 · Player, queue (Dot) |
-| `gen43.py` | `PcDotFeed`, `PcDotFeedComments` — D5, D6 · Feed (Dot) |
+| `gen43.py` | first Feed draft (kept: `gen44.py` builds on it) |
+| `gen44.py` | `PcDotFeed`, `PcDotFeedComments` (D5, D6, richer cards), `PcDotNew` (D7), `PcDotSearch` (D8), `PcDotSearchResults` (D9) |
 
 Shared pieces: `gen.py` (page shell, icons), `gen32.py` (PC helpers: sizes, covers, avatars), `smoke.py` (the ZYX smoke shader ported to numpy). Later scripts load earlier ones by file name, so keep them side by side.
 

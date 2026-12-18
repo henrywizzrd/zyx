@@ -46,6 +46,11 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
+### 2026-12-19 — Feed cards richer; New and Search drawn
+
+- Feed was OK but the post cards felt empty; redrawn with a dot waveform, Play and Queue on the song card and a bigger lyrics card.
+- D7 New, D8 Search before typing, D9 Search results drawn in Dot. Waiting for feedback.
+
 ### 2026-12-19 — Dot queue and Feed; New and Search agreed in words
 
 - Feed: three columns approved to try; comments open on the right. D5 and D6 drawn.
@@ -88,7 +93,7 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 ## Next, in order
 
 1. Get answers on the three open Dot points above.
-2. Get feedback on Feed (D5, D6). Then draw New, then Search, then Live, each approved before the next.
+2. Get feedback on D5–D9 (Feed, New, Search). Then Live.
 3. Only when the screens are approved: rebuild `desktop/src/App.tsx` to the Dot design. Push with `[build]` only when asked.
 4. Glass, after that.
 

@@ -45,27 +45,30 @@ Opened from the avatar at the bottom of the rail (to confirm). The rail keeps it
 ## Feed (mocked in Dot, 2026-12-19)
 
 - Three columns. Left: Following, people with a green dot when online (opened ZYX in the last 5 minutes). Centre: one column of posts under a Following / Everyone switch and a Share button. Right: Listening now (with "Show mine") and the Share my week card.
-- Share cards as on phones: song card or lyrics card, like / comment / repost with counts in the card's notch, the ZYX mark bottom-right.
+- Share cards as on phones: song card or lyrics card. The song card was too empty, so it now carries a dot-matrix waveform of the song with how far it was played, times, Play and Queue buttons, and a line such as "Played 14 times this week"; the lyrics card shows the shared line bright between dimmer lines, with the cover large and tilted on the right. Both have a faint dot pattern.
+- Counts: like / comment / repost with counts in the card's notch, the ZYX mark bottom-right.
 - Comments open in the right column, replacing Listening now; the post being discussed is outlined.
 
-## New (agreed 2026-12-19, not drawn)
+## New (mocked in Dot, D7, 2026-12-19)
 
 - Data from Apple Music (RSS charts, iTunes Search). Songs play inside the app by finding the same song on YouTube (see [[Open items]]).
-- Proposed: country and Songs / Albums on top, the full top 50 as a table on the left, #1, Rising fast, New today and #1 around the world on the right.
+- Top bar: country picker, Songs / Albums, the chart's source and age, the event button when there is one.
+- Left: Top 50 as a table (rank, change: up, down, same or NEW with the red dot, cover, title and artist, album, time), Play all and shuffle.
+- Right: #1 with "Plays from YouTube Music" and a "Wrong song?" link, Rising fast, New today.
 
-## Search (agreed 2026-12-19, not drawn)
+## Search (mocked in Dot, D8 and D9, 2026-12-19)
 
 - Sources: YouTube and YouTube Music only. Searching your own files stays in Library.
-- Ctrl+K from anywhere. Before typing: recent searches in a recessed tray (Delete all; "Nothing here" when empty), trending searches on the right. While typing: Top result (cover left, text right, never overlapping), Songs, Artists, Albums, Playlists.
+- Ctrl+K from anywhere. Before typing: recent searches in a recessed tray (Delete all; "Nothing here" when empty), trending searches (numbered, two columns), your artists, moods and genres on the right; a YouTube Music / YouTube switch next to the field. While typing: Top result (cover left, text right, never overlapping), Songs, Artists, Albums, Playlists.
 
 ## Mocks
 
 On the design canvas, page "PC (Windows)".
 
-- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue, D5 · Feed, D6 · Feed with comments.
+- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue, D5 · Feed, D6 · Feed with comments, D7 · New, D8 · Search, D9 · Search results.
 - Earlier flat set, kept for comparison: 1 · Home, 2 · Player: lyrics, 3 · Player: queue.
 - 2b · Player in glass, see [[Glass]].
 
 ## Not designed yet
 
-New, Search, Live, Settings. See [[Open items]].
+Live, Settings. See [[Open items]].
