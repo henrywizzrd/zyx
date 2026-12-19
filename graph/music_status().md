@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/lib.rs"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # music_status()
@@ -17,4 +17,4 @@ tags:
 - [[Status_2]] - `references` [EXTRACTED]
 - [[lib.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

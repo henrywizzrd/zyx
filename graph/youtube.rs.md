@@ -1,18 +1,18 @@
 ---
 source_file: "src-tauri/src/youtube.rs"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # youtube.rs
 
 ## Connections
-- [[AtomicU64]] - `imports_from` [EXTRACTED]
+- [[AtomicU64_1]] - `imports_from` [EXTRACTED]
 - [[Audio]] - `imports_from` [EXTRACTED]
 - [[CHUNK]] - `contains` [EXTRACTED]
 - [[Condvar]] - `imports_from` [EXTRACTED]
@@ -20,7 +20,7 @@ tags:
 - [[FetchAnswer]] - `contains` [EXTRACTED]
 - [[FetchRequest]] - `contains` [EXTRACTED]
 - [[MAX_BYTES]] - `contains` [EXTRACTED]
-- [[Mutex_1]] - `imports_from` [EXTRACTED]
+- [[Mutex]] - `imports_from` [EXTRACTED]
 - [[Read]] - `imports_from` [EXTRACTED]
 - [[Seek]] - `imports_from` [EXTRACTED]
 - [[SeekFrom]] - `imports_from` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[piece()]] - `contains` [EXTRACTED]
 - [[serialize]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

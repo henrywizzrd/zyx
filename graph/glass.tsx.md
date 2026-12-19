@@ -1,18 +1,17 @@
 ---
 source_file: "src/glass.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_10
 ---
 
 # glass.tsx
 
 ## Connections
-- [[App.tsx]] - `imports_from` [EXTRACTED]
 - [[Fill]] - `contains` [EXTRACTED]
 - [[GlassMode]] - `contains` [EXTRACTED]
 - [[Panel()]] - `contains` [EXTRACTED]
@@ -20,4 +19,4 @@ tags:
 - [[mapCache]] - `contains` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_10

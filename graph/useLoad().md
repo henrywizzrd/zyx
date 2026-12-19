@@ -1,19 +1,22 @@
 ---
-source_file: "src/App.tsx"
+source_file: "src/data.ts"
 type: "code"
-community: "Community 0"
-location: "L55"
+community: "Community 1"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # useLoad()
 
 ## Connections
 - [[App()]] - `calls` [EXTRACTED]
-- [[App.tsx]] - `contains` [EXTRACTED]
+- [[App.tsx]] - `imports` [EXTRACTED]
+- [[Feed()]] - `calls` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
+- [[feed.tsx]] - `imports` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

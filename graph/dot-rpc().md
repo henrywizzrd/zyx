@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/account.rs"
 type: "code"
-community: "Community 1"
+community: "Community 3"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # .rpc()
@@ -15,6 +15,6 @@ tags:
 - [[dot-fresh_token()]] - `calls` [EXTRACTED]
 - [[dot-post()]] - `calls` [EXTRACTED]
 - [[Store]] - `method` [EXTRACTED]
-- [[Value]] - `references` [EXTRACTED]
+- [[Value_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

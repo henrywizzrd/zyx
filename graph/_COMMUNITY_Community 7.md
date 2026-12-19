@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 7
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[compilerOptions]] - code - tsconfig.json
-- [[include]] - code - tsconfig.json
-- [[isolatedModules]] - code - tsconfig.json
-- [[jsx]] - code - tsconfig.json
-- [[lib]] - code - tsconfig.json
-- [[module]] - code - tsconfig.json
-- [[moduleResolution]] - code - tsconfig.json
-- [[noUnusedLocals]] - code - tsconfig.json
-- [[noUnusedParameters]] - code - tsconfig.json
-- [[skipLibCheck]] - code - tsconfig.json
-- [[strict]] - code - tsconfig.json
-- [[target]] - code - tsconfig.json
-- [[tsconfig.json]] - code - tsconfig.json
-- [[types]] - code - tsconfig.json
+- [[dot-askSignIn()]] - code - src/data.ts
+- [[dot-go()]] - code - src/data.ts
+- [[dot-openPlayer()]] - code - src/data.ts
+- [[dot-retryChart()]] - code - src/data.ts
+- [[dot-signOut()]] - code - src/data.ts
+- [[dot-toast()]] - code - src/data.ts
+- [[Ctx]] - code - src/data.ts
+- [[NAV_1]] - code - src/pages/settings.tsx
+- [[Row()]] - code - src/pages/settings.tsx
+- [[Section]] - code - src/pages/settings.tsx
+- [[Settings()]] - code - src/pages/settings.tsx
+- [[Theme()]] - code - src/pages/settings.tsx
+- [[Track()]] - code - src/ui.tsx
+- [[at()_1]] - code - src/ui.tsx
+- [[box()]] - code - src/pages/settings.tsx
+- [[logText()]] - code - src/log.ts
+- [[settings.tsx]] - code - src/pages/settings.tsx
+- [[useLog()]] - code - src/log.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +33,14 @@ members: 14
 TABLE source_file, type FROM #community/Community_7
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 25 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[settings.tsx]] - degree 20, connects to 2 communities
+- [[Ctx]] - degree 15, connects to 2 communities
+- [[Settings()]] - degree 12, connects to 1 community
+- [[Track()]] - degree 7, connects to 1 community
+- [[logText()]] - degree 3, connects to 1 community

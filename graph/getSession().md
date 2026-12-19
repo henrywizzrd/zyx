@@ -1,21 +1,24 @@
 ---
 source_file: "src/youtube.ts"
 type: "code"
-community: "Community 5"
+community: "Community 4"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_4
 ---
 
 # getSession()
 
 ## Connections
 - [[What already works on phones (reuse it, don't reinvent it)]] - `references` [INFERRED]
+- [[albumSongs()]] - `calls` [EXTRACTED]
 - [[playYouTube()]] - `calls` [EXTRACTED]
+- [[searchMusic()]] - `calls` [EXTRACTED]
+- [[searchVideos()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `calls` [EXTRACTED]
 - [[youtube.ts]] - `contains` [EXTRACTED]
-- [[youtubei.js]] - `imports_from` [EXTRACTED]
+- [[youtubei.js_1]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_4

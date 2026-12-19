@@ -1,18 +1,18 @@
 ---
-source_file: "src-tauri/src/audio.rs"
+source_file: "src-tauri/src/youtube.rs"
 type: "code"
-community: "Community 3"
-location: "L201"
+community: "Community 0"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_0
 ---
 
 # .seek()
 
 ## Connections
-- [[dot-with_player()]] - `calls` [EXTRACTED]
-- [[Audio]] - `method` [EXTRACTED]
+- [[SeekFrom]] - `references` [EXTRACTED]
+- [[StreamReader]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_0

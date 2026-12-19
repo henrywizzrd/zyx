@@ -1,18 +1,21 @@
 ---
 type: community
-members: 5
+members: 8
 ---
 
 # Community 9
 
-**Members:** 5 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Build_2]] - document - README.md
-- [[Milestone 0 glass test]] - document - README.md
-- [[README]] - document - README.md
-- [[Run locally (needs Rust and the Visual Studio C++ build tools)]] - document - README.md
-- [[ZYX PC]] - document - README.md
+- [[Pt]] - code - src/shape.ts
+- [[f()]] - code - src/shape.ts
+- [[lShape()]] - code - src/shape.ts
+- [[notchBottomLeft()]] - code - src/shape.ts
+- [[notchBottomRight()]] - code - src/shape.ts
+- [[rect()]] - code - src/shape.ts
+- [[roundedPath()]] - code - src/shape.ts
+- [[shape.ts]] - code - src/shape.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +23,10 @@ members: 5
 TABLE source_file, type FROM #community/Community_9
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 3 edges to [[_COMMUNITY_Community 1]]
+
+## Top bridge nodes
+- [[shape.ts]] - degree 7, connects to 1 community
+- [[notchBottomLeft()]] - degree 4, connects to 1 community

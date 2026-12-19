@@ -12,6 +12,6 @@ tags:
 # frontendDist
 
 ## Connections
-- [[build_1]] - `contains` [EXTRACTED]
+- [[build_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

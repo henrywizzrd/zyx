@@ -1,18 +1,20 @@
 ---
 type: community
-members: 5
+members: 7
 ---
 
 # Community 10
 
-**Members:** 5 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[$schema]] - code - src-tauri/capabilities/default.json
-- [[default.json]] - code - src-tauri/capabilities/default.json
-- [[identifier]] - code - src-tauri/capabilities/default.json
-- [[permissions]] - code - src-tauri/capabilities/default.json
-- [[windows]] - code - src-tauri/capabilities/default.json
+- [[Fill]] - code - src/glass.tsx
+- [[GlassMode]] - code - src/glass.tsx
+- [[Panel()]] - code - src/glass.tsx
+- [[displacementMap()]] - code - src/glass.tsx
+- [[glass.tsx]] - code - src/glass.tsx
+- [[mapCache]] - code - src/glass.tsx
+- [[v()]] - code - src/glass.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,3 +22,9 @@ members: 5
 TABLE source_file, type FROM #community/Community_10
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[glass.tsx]] - degree 6, connects to 1 community

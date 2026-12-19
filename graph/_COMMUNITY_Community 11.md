@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 11
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[build.rs]] - code - src-tauri/build.rs
-- [[main()]] - code - src-tauri/build.rs
+- [[Build]] - document - README.md
+- [[Milestone 0 glass test]] - document - README.md
+- [[README]] - document - README.md
+- [[Run locally (needs Rust and the Visual Studio C++ build tools)]] - document - README.md
+- [[ZYX PC]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
 

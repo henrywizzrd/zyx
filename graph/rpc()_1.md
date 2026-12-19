@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/lib.rs"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # rpc()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[State]] - `references` [EXTRACTED]
 - [[Store]] - `references` [EXTRACTED]
-- [[Value_1]] - `references` [EXTRACTED]
+- [[Value]] - `references` [EXTRACTED]
 - [[lib.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

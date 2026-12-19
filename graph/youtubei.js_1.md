@@ -1,16 +1,20 @@
 ---
-source_file: "youtubei.js"
-type: "code"
-community: "Community 5"
+source_file: "package.json"
+type: "concept"
+community: "Community 4"
+location: "L16"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_4
 ---
 
 # youtubei.js
 
 ## Connections
-- [[youtube.ts]] - `dynamic_import` [EXTRACTED]
+- [[getSession()]] - `imports_from` [EXTRACTED]
+- [[package.json]] - `imports` [EXTRACTED]
+- [[youtube.ts]] - `imports_from` [EXTRACTED]
+- [[youtubei.js@18.3.0]] - `declares` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_4

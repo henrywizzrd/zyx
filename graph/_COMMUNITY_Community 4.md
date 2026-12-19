@@ -1,44 +1,49 @@
 ---
 type: community
-members: 32
+members: 37
 ---
 
 # Community 4
 
-**Members:** 32 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[@tauri-appsapi@2.13.0]] - code - package.json
-- [[@tauri-appscli]] - concept - package.json
-- [[@tauri-appscli@2.13.1]] - code - package.json
-- [[@tauri-appsplugin-dialog]] - concept - package.json
-- [[@tauri-appsplugin-dialog@2.9.0]] - code - package.json
-- [[@typesreact]] - concept - package.json
-- [[@typesreact-dom]] - concept - package.json
-- [[@typesreact-dom@19.3.0]] - code - package.json
-- [[@typesreact@19.3.4]] - code - package.json
-- [[@vitejsplugin-react]] - concept - package.json
-- [[@vitejsplugin-react@6.3.1]] - code - package.json
-- [[build]] - code - package.json
-- [[dependencies]] - code - package.json
-- [[dev]] - code - package.json
-- [[devDependencies]] - code - package.json
-- [[name]] - code - package.json
-- [[package.json]] - code - package.json
-- [[private]] - code - package.json
-- [[react-dom]] - concept - package.json
-- [[react-dom@19.3.1]] - code - package.json
-- [[react@19.3.1]] - code - package.json
-- [[scripts]] - code - package.json
-- [[tauri]] - code - package.json
-- [[type]] - code - package.json
-- [[typescript]] - concept - package.json
-- [[typescript@7.1.2]] - code - package.json
-- [[version]] - code - package.json
-- [[vite]] - concept - package.json
-- [[vite.config.ts]] - code - vite.config.ts
-- [[vite@8.4.4]] - code - package.json
-- [[youtubei.js]] - concept - package.json
+- [[dot-next()]] - code - src/music.ts
+- [[Answer]] - code - src/youtube.ts
+- [[CLIENTS]] - code - src/youtube.ts
+- [[Client]] - code - src/youtube.ts
+- [[Done when]] - document - docs/task-youtube-playback.md
+- [[Found]] - code - src/youtube.ts
+- [[Goal]] - document - docs/task-youtube-playback.md
+- [[Rules]] - document - docs/task-youtube-playback.md
+- [[Suggested shape on PC]] - document - docs/task-youtube-playback.md
+- [[Task YouTube playback in ZYX PC]] - document - docs/task-youtube-playback.md
+- [[Unplayable]] - code - src/youtube.ts
+- [[What already works on phones (reuse it, don't reinvent it)]] - document - docs/task-youtube-playback.md
+- [[agents]] - code - src/youtube.ts
+- [[albumSongs()]] - code - src/youtube.ts
+- [[describe()]] - code - src/youtube.ts
+- [[findSong()]] - code - src/youtube.ts
+- [[getSession()]] - code - src/youtube.ts
+- [[log()]] - code - src/log.ts
+- [[names()]] - code - src/youtube.ts
+- [[playYouTube()]] - code - src/youtube.ts
+- [[preferred()]] - code - src/youtube.ts
+- [[pullRust()]] - code - src/log.ts
+- [[readShelf()]] - code - src/youtube.ts
+- [[rustFetch()]] - code - src/youtube.ts
+- [[searchMusic()]] - code - src/youtube.ts
+- [[searchVideos()]] - code - src/youtube.ts
+- [[task-youtube-playback]] - document - docs/task-youtube-playback.md
+- [[text()]] - code - src/youtube.ts
+- [[thumb()]] - code - src/youtube.ts
+- [[useMusic()]] - code - src/music.ts
+- [[warmUp()]] - code - src/youtube.ts
+- [[why()]] - code - src/youtube.ts
+- [[withTimeout()]] - code - src/youtube.ts
+- [[youtube.ts]] - code - src/youtube.ts
+- [[youtubei.js]] - code - youtubei.js
+- [[youtubei.js_1]] - concept - package.json
 - [[youtubei.js@18.3.0]] - code - package.json
 
 ## Live Query (requires Dataview plugin)
@@ -49,12 +54,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[package.json]] - degree 18, connects to 1 community
-- [[youtubei.js]] - degree 4, connects to 1 community
-- [[react-dom]] - degree 3, connects to 1 community
-- [[@tauri-appsplugin-dialog]] - degree 3, connects to 1 community
-- [[react@19.3.1]] - degree 2, connects to 1 community
+- [[youtube.ts]] - degree 35, connects to 2 communities
+- [[log()]] - degree 13, connects to 2 communities
+- [[useMusic()]] - degree 10, connects to 2 communities
+- [[pullRust()]] - degree 6, connects to 1 community
+- [[youtubei.js_1]] - degree 4, connects to 1 community

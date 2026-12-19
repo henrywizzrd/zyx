@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/youtube.rs"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # FetchAnswer
@@ -17,4 +17,4 @@ tags:
 - [[youtube.rs]] - `contains` [EXTRACTED]
 - [[yt_fetch()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

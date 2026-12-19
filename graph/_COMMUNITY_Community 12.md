@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 12
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[main()_1]] - code - src-tauri/src/main.rs
-- [[main.rs]] - code - src-tauri/src/main.rs
+- [[$schema]] - code - src-tauri/capabilities/default.json
+- [[default.json]] - code - src-tauri/capabilities/default.json
+- [[identifier]] - code - src-tauri/capabilities/default.json
+- [[permissions]] - code - src-tauri/capabilities/default.json
+- [[windows]] - code - src-tauri/capabilities/default.json
 
 ## Live Query (requires Dataview plugin)
 

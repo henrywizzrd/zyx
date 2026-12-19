@@ -11,18 +11,28 @@ Everything is under `desktop/` on the `pc` branch. The generated notes in `graph
 | `audio.rs` | `Audio`: scans a folder up to 6 levels deep, reads tags, keeps `library.json`, plays scanned files, reports `Status` (path, position, duration, paused, ended, volume). A ticket counter tells a stale playback request from the current one |
 | `youtube.rs` | `YouTube`: the fetch bridge for `youtubei.js`, the piece-by-piece download, the streaming reader, hiding the video track, the last three songs kept in memory, the log |
 
-## UI — `desktop/src/`
+## UI — `desktop/src/` (Dot look since 91f970d)
 
 | File | What it does |
 |---|---|
-| `main.tsx`, `styles.css` | Entry, fonts, base styles |
-| `App.tsx` | The whole screen today: test layout, sign-in, chart, feed, player, log panel |
-| `api.ts` | `rpc`, `useAccount`, types, `region()` from the time zone, `timeAgo` |
-| `music.ts` | `useMusic()`: library, status polling every 250 ms, queue, next on end, stops after two failures in a row |
-| `youtube.ts` | Builds the YouTube session, picks a stream, calls `yt_play` |
-| `log.ts` | In-app log, also drains the Rust log |
-| `glass.tsx`, `shape.ts` | Glass panels and the path shapes they use |
-| `icons.tsx` | Icons |
+| `main.tsx`, `styles.css`, `dot.css` | Entry, fonts, base styles; `dot.css` holds the Dot depth classes (`up`, `up2`, `down`, `white`) and helpers |
+| `App.tsx` | The shell: rail, page switch, five-piece dock, window buttons, Ctrl+K, Space, toast, sign-in gate |
+| `ui.tsx` | Dot building blocks: `Round`, `Pill`, `Switch`, `Track` (slider), `Art` (cover, local or URL), `Face`, `Tray`, `Toggle`, `Head`, `Wave`, `useSize` |
+| `data.ts` | `useLoad` (with a localStorage copy), the `Ctx` passed to every page, `chartItem`, `Page` |
+| `smoke.tsx` | The ZYX smoke shader in WebGL, drawn at 360 px wide and scaled up, about 30 fps |
+| `pages/home.tsx` | Trending hero, Top songs, Your music (albums from local files), Your artists, Recently played; `groupBy`, `changeText` |
+| `pages/library.tsx` | Profile column and local songs with search and sort, Most played, Recently added |
+| `pages/player.tsx` | Smoke stage, cover, Up next (lyrics are not on PC yet, so the queue always shows) |
+| `pages/feed.tsx` | Following (`following_online`), posts (`post_rows`), Listening now (`listening_now`), Play in ZYX via a YouTube Music match |
+| `pages/new.tsx` | Chart table, #1, Rising fast, New on the chart |
+| `pages/search.tsx` | YouTube Music and YouTube search, recent searches, album playback |
+| `pages/settings.tsx` | Account, Appearance, Playback, Music folders, Log, About |
+| `pages/signin.tsx` | Sign in, or continue without an account |
+| `api.ts` | `rpc`, `useAccount`, types, `region()`, `timeAgo` |
+| `music.ts` | `useMusic()`: library, status polling, queue, shuffle, repeat, play next, history and play counts in localStorage |
+| `youtube.ts` | YouTube session and playback; `searchMusic`, `searchVideos`, `albumSongs`, `findSong` |
+| `log.ts`, `icons.tsx` | Log and icons |
+| `glass.tsx`, `shape.ts` | Glass panels (unused while Dot is the look, kept for glass later); `shape.ts` also gives the feed card its notch |
 
 ## Other
 

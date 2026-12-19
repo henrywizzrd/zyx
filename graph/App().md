@@ -1,12 +1,12 @@
 ---
 source_file: "src/App.tsx"
 type: "code"
-community: "Community 0"
-location: "L278"
+community: "Community 1"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # App()
@@ -14,35 +14,28 @@ tags:
 ## Connections
 - [[App.tsx]] - `contains` [EXTRACTED]
 - [[Art()]] - `calls` [EXTRACTED]
-- [[Background()]] - `calls` [EXTRACTED]
+- [[Captions()]] - `calls` [EXTRACTED]
 - [[Face()]] - `calls` [EXTRACTED]
+- [[Feed()]] - `calls` [EXTRACTED]
+- [[Home()]] - `calls` [EXTRACTED]
 - [[Icon()]] - `calls` [EXTRACTED]
-- [[LogPanel()]] - `calls` [EXTRACTED]
-- [[Panel()]] - `calls` [EXTRACTED]
-- [[PostRow()]] - `calls` [EXTRACTED]
-- [[RoundBtn()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
-- [[SignInPanel()]] - `calls` [EXTRACTED]
-- [[TrackRow()]] - `calls` [EXTRACTED]
-- [[VolumeBar()]] - `calls` [EXTRACTED]
-- [[changeText()]] - `calls` [EXTRACTED]
+- [[Library()]] - `calls` [EXTRACTED]
+- [[New()]] - `calls` [EXTRACTED]
+- [[Player()]] - `calls` [EXTRACTED]
+- [[RailButton()]] - `calls` [EXTRACTED]
+- [[RedDot()]] - `calls` [EXTRACTED]
+- [[Round()]] - `calls` [EXTRACTED]
+- [[Search()]] - `calls` [EXTRACTED]
+- [[Settings()]] - `calls` [EXTRACTED]
+- [[SignIn()]] - `calls` [EXTRACTED]
+- [[Track()]] - `calls` [EXTRACTED]
+- [[Tray()]] - `calls` [EXTRACTED]
 - [[clock()]] - `calls` [EXTRACTED]
-- [[countryName()]] - `calls` [EXTRACTED]
-- [[lShape()]] - `calls` [EXTRACTED]
-- [[localItem()]] - `indirect_call` [INFERRED]
 - [[main.tsx]] - `imports` [EXTRACTED]
-- [[notchBottomLeft()]] - `calls` [EXTRACTED]
-- [[notchBottomRight()]] - `calls` [EXTRACTED]
-- [[playChart()]] - `contains` [EXTRACTED]
-- [[rect()]] - `calls` [EXTRACTED]
 - [[region()]] - `calls` [EXTRACTED]
 - [[rpc()]] - `calls` [EXTRACTED]
 - [[useAccount()]] - `calls` [EXTRACTED]
-- [[useCover()]] - `calls` [EXTRACTED]
-- [[useFps()]] - `calls` [EXTRACTED]
 - [[useLoad()]] - `calls` [EXTRACTED]
 - [[useMusic()]] - `calls` [EXTRACTED]
-- [[useWindowSize()]] - `calls` [EXTRACTED]
-- [[win()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -12,7 +12,7 @@ tags:
 # audio.rs
 
 ## Connections
-- [[AtomicU64_1]] - `imports_from` [EXTRACTED]
+- [[AtomicU64]] - `imports_from` [EXTRACTED]
 - [[Audio]] - `contains` [EXTRACTED]
 - [[Decoder]] - `imports_from` [EXTRACTED]
 - [[EXTENSIONS]] - `contains` [EXTRACTED]

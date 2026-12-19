@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[$schema_1]] - `contains` [EXTRACTED]
 - [[app]] - `contains` [EXTRACTED]
-- [[build_1]] - `contains` [EXTRACTED]
+- [[build_2]] - `contains` [EXTRACTED]
 - [[bundle]] - `contains` [EXTRACTED]
 - [[identifier_1]] - `contains` [EXTRACTED]
 - [[productName]] - `contains` [EXTRACTED]

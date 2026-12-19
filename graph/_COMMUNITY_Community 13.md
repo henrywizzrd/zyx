@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Community 13
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[zyx-pc]] - code - src-tauri/Cargo.toml
+- [[build.rs]] - code - src-tauri/build.rs
+- [[main()]] - code - src-tauri/build.rs
 
 ## Live Query (requires Dataview plugin)
 

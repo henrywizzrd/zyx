@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/account.rs"
 type: "code"
-community: "Community 1"
+community: "Community 3"
 location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # .fresh_token()
@@ -20,4 +20,4 @@ tags:
 - [[Store]] - `method` [EXTRACTED]
 - [[now()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

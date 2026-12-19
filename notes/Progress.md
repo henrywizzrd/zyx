@@ -46,6 +46,13 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
+### 2026-12-19 — Dot built into the app, test build
+
+- Asked to build and get a test copy. The UI was rewritten to the Dot mocks (commit `91f970d` on `pc`, build run 50457094476, success).
+- Works with real data: sign in or continue as guest, chart (YouTube Music chart, as before), Feed with Following, posts and Listening now, local library, YouTube Music and YouTube search, album playback, queue, shuffle, repeat, history, Settings.
+- Not in this build (mocked only): Apple Music chart with matching, lyrics, Live, comments and posting, Share to Feed, edit profile, follows, import, artist and playlist pages, the Windows settings, listening modes, opening links in a browser (needs a plugin that is not approved). The five Rust items are not done yet.
+- Checked in a browser at 1440×900 and 1100×720 (without the server, so data was empty); not yet run on a real PC.
+
 ### 2026-12-19 — row F, the remaining screens
 
 - Row E judged OK. Asked to list and draw everything left.
@@ -105,8 +112,8 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 ## Next, in order
 
 1. Get answers on the three open Dot points above.
-2. Get feedback on row F. Then start coding the Dot design (see step 3); Live when the owner is ready.
-3. Only when the screens are approved: rebuild `desktop/src/App.tsx` to the Dot design. Push with `[build]` only when asked.
+2. Owner tests build 91f970d and sends feedback and the log.
+3. Next code: the five approved Rust items, Apple Music chart with matching, then the mocked screens not yet built (see the log entry above). Push with `[build]` only when asked.
 4. Glass, after that.
 
 ## How the work is done

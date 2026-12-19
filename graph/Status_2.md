@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 1"
+community: "Community 0"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # Status
@@ -14,4 +14,4 @@ tags:
 - [[lib.rs]] - `imports_from` [EXTRACTED]
 - [[music_status()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

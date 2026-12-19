@@ -1,17 +1,18 @@
 ---
-source_file: "src/App.tsx"
+source_file: "src/pages/signin.tsx"
 type: "code"
-community: "Community 0"
-location: "L148"
+community: "Community 1"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # submit()
 
 ## Connections
-- [[SignInPanel()]] - `contains` [EXTRACTED]
+- [[SignIn()]] - `contains` [EXTRACTED]
+- [[cleanError()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

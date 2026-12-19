@@ -1,51 +1,60 @@
 ---
 type: community
-members: 38
+members: 47
 ---
 
 # Community 2
 
-**Members:** 38 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[dot-fail()]] - code - src-tauri/src/youtube.rs
-- [[dot-fetch()]] - code - src-tauri/src/youtube.rs
-- [[dot-have()]] - code - src-tauri/src/youtube.rs
-- [[dot-new()_1]] - code - src-tauri/src/youtube.rs
-- [[dot-note()]] - code - src-tauri/src/youtube.rs
-- [[dot-play()]] - code - src-tauri/src/youtube.rs
-- [[dot-play_kept()]] - code - src-tauri/src/youtube.rs
-- [[dot-push()]] - code - src-tauri/src/youtube.rs
-- [[dot-read()]] - code - src-tauri/src/youtube.rs
-- [[dot-seek()]] - code - src-tauri/src/youtube.rs
-- [[dot-start()]] - code - src-tauri/src/youtube.rs
-- [[dot-take_body()]] - code - src-tauri/src/youtube.rs
-- [[dot-take_log()]] - code - src-tauri/src/youtube.rs
-- [[AtomicU64]] - code
-- [[CHUNK]] - code - src-tauri/src/youtube.rs
-- [[Client_2]] - code
-- [[Condvar]] - code
-- [[FetchAnswer]] - code - src-tauri/src/youtube.rs
-- [[FetchRequest]] - code - src-tauri/src/youtube.rs
-- [[MAX_BYTES]] - code - src-tauri/src/youtube.rs
-- [[Mutex_1]] - code
-- [[Read]] - code
-- [[Seek]] - code
-- [[SeekFrom]] - code
-- [[Shared]] - code - src-tauri/src/youtube.rs
-- [[StreamReader]] - code - src-tauri/src/youtube.rs
-- [[Way]] - code - src-tauri/src/youtube.rs
-- [[YouTube]] - code - src-tauri/src/youtube.rs
-- [[allowed()]] - code - src-tauri/src/youtube.rs
-- [[arc]] - concept
-- [[async_runtime_as_rt]] - concept
-- [[duration]] - concept
-- [[hashmap]] - concept
-- [[hide_picture()]] - code - src-tauri/src/youtube.rs
-- [[note_to()]] - code - src-tauri/src/youtube.rs
-- [[piece()]] - code - src-tauri/src/youtube.rs
-- [[youtube.rs]] - code - src-tauri/src/youtube.rs
-- [[yt_fetch()]] - code - src-tauri/src/lib.rs
+- [[@tauri-appsapi]] - concept - package.json
+- [[@tauri-appsapi@2.13.0]] - code - package.json
+- [[@tauri-appsplugin-dialog]] - concept - package.json
+- [[@tauri-appsplugin-dialog@2.9.0]] - code - package.json
+- [[ACCENT]] - code - src/smoke.tsx
+- [[Account]] - code - src/api.ts
+- [[BASE]] - code - src/smoke.tsx
+- [[ChartSong]] - code - src/api.ts
+- [[Item]] - code - src/music.ts
+- [[Library]] - code - src/music.ts
+- [[Listening]] - code - src/data.ts
+- [[Loaded]] - code - src/data.ts
+- [[Music_1]] - code - src/music.ts
+- [[NewTab]] - code - src/api.ts
+- [[Online]] - code - src/data.ts
+- [[Page]] - code - src/data.ts
+- [[Post]] - code - src/api.ts
+- [[Profile]] - code - src/api.ts
+- [[RGB]] - code - src/smoke.tsx
+- [[Repeat]] - code - src/music.ts
+- [[Status]] - code - src/music.ts
+- [[Track]] - code - src/music.ts
+- [[ZONES]] - code - src/api.ts
+- [[api.ts]] - code - src/api.ts
+- [[coverURL()]] - code - src/music.ts
+- [[covers]] - code - src/music.ts
+- [[data.ts]] - code - src/data.ts
+- [[dependencies]] - code - package.json
+- [[idle]] - code - src/music.ts
+- [[inTauri]] - code - src/api.ts
+- [[lines]] - code - src/log.ts
+- [[log.ts]] - code - src/log.ts
+- [[main.tsx]] - code - src/main.tsx
+- [[music.ts]] - code - src/music.ts
+- [[playCounts()]] - code - src/music.ts
+- [[react]] - concept - package.json
+- [[react-dom]] - concept - package.json
+- [[react-dom@19.3.1]] - code - package.json
+- [[react@19.3.1]] - code - package.json
+- [[readJSON()]] - code - src/music.ts
+- [[refstylesheetsrcdot.css]] - concept
+- [[refstylesheetsrcstyles.css]] - concept
+- [[remember()]] - code - src/music.ts
+- [[smoke.tsx]] - code - src/smoke.tsx
+- [[subs]] - code - src/log.ts
+- [[t0]] - code - src/log.ts
+- [[useCover()]] - code - src/music.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,12 +64,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 3]]
+- 59 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[youtube.rs]] - degree 27, connects to 2 communities
-- [[YouTube]] - degree 19, connects to 1 community
-- [[dot-play()]] - degree 11, connects to 1 community
-- [[dot-start()]] - degree 6, connects to 1 community
-- [[yt_fetch()]] - degree 5, connects to 1 community
+- [[react]] - degree 17, connects to 4 communities
+- [[data.ts]] - degree 28, connects to 3 communities
+- [[log.ts]] - degree 16, connects to 3 communities
+- [[@tauri-appsapi]] - degree 7, connects to 3 communities
+- [[music.ts]] - degree 33, connects to 2 communities

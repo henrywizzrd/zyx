@@ -1,22 +1,22 @@
 ---
 source_file: "src-tauri/src/youtube.rs"
 type: "code"
-community: "Community 2"
+community: "Community 0"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # note_to()
 
 ## Connections
 - [[dot-note()]] - `calls` [EXTRACTED]
-- [[dot-play()]] - `calls` [EXTRACTED]
+- [[dot-play()_1]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `calls` [EXTRACTED]
-- [[Mutex_1]] - `references` [EXTRACTED]
+- [[Mutex]] - `references` [EXTRACTED]
 - [[piece()]] - `calls` [EXTRACTED]
 - [[youtube.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/lib.rs"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # lib.rs
@@ -19,7 +19,7 @@ tags:
 - [[State]] - `imports_from` [EXTRACTED]
 - [[Status_2]] - `imports_from` [EXTRACTED]
 - [[Store]] - `imports_from` [EXTRACTED]
-- [[Value_1]] - `imports_from` [EXTRACTED]
+- [[Value]] - `imports_from` [EXTRACTED]
 - [[YouTube]] - `imports_from` [EXTRACTED]
 - [[account()]] - `contains` [EXTRACTED]
 - [[account.rs]] - `imports_from` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[yt_play()]] - `contains` [EXTRACTED]
 - [[yt_play_kept()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

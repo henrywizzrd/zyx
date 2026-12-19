@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "code"
-community: "Community 4"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_5
 ---
 
 # package.json
@@ -29,6 +29,6 @@ tags:
 - [[typescript]] - `imports` [EXTRACTED]
 - [[version]] - `contains` [EXTRACTED]
 - [[vite]] - `imports` [EXTRACTED]
-- [[youtubei.js]] - `imports` [EXTRACTED]
+- [[youtubei.js_1]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_5

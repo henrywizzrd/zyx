@@ -1,12 +1,12 @@
 ---
 source_file: "src/glass.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 10"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_10
 ---
 
 # v()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[displacementMap()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_10
