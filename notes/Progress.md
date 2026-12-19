@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-19)
 
-- Branch `lab` at `4f13eaf` (2026-12-19); last Lab build from `ceb72c5`, 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
+- Branch `lab` at `df98908` (2026-12-19); last Lab build from `ceb72c5`, 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
 - ZYX Lab is the private test app and the closed-beta app (the separate "ZYX Beta" app was dropped on 2026-12-11/12). Lab is meant to go straight up to stable.
 - Since v1.4.0, Lab gained: the Wrap yearly recap (`WrapScreen.tsx`, `WrapPill.tsx`), SoundCloud playlist import (`music/soundcloudImport.ts`), the account panel and sign-in redesign, glass speed-up work (`glass/engine.ts`, `glass/blurTarget.ts`, the "Test glass" section in Theme Studio), and migration `025_player_wanted_light.sql`.
 - Glass: the real iOS glass was dropped on 2026-12-16; "Liquid" is now drawn with the app's own glass. Android glass still needs a smoother take on the ColorOS 17 look.
@@ -18,6 +18,10 @@
 3. Widgets and Wrap for v1.4.1 users (Wrap is OK for the owner).
 
 ## Log
+
+### 2026-12-19 (Library tiles)
+- `aeb6739` [update]: FrostFill uses GlassFill in Glass for all. On the owner's iPhone, in-page Apple glass (Library cards, Profile/Playlists track) is not drawn at all, Clear or Frosted; only the dock (outside the tabs) is. Suspects: glass created while the tab fades in, or Library being hidden (display none + Freeze) while Home is only parked. Not confirmed; diagnostic log lines and an instant tab switch in Glass for all were proposed.
+- `df98908` [update]: Library two-column playlists use Home's playlist tile (GlassFill, cover 50, name, song count; New playlist as an accent tile).
 
 ### 2026-12-19 (glass for all)
 - `4f13eaf` [update]: Glass type has a fourth choice, Glass for all (`material 'all'`): every GlassFill is Apple's glass on iOS 26+ (re-created after fades via `useLiquidEpochIf`), ColorOS 17 elsewhere; any Tap button that paints a background or outline gets a glass face (`Tap.tsx`), colourful ones tinted with their colour (Android: colour at 55% over the glass, buttons without refraction). Test glass section removed; `engine.ts` returns all switches off. To check on device: glass vanishing after tab switch / page / player, Library scroll fps, text contrast on tinted buttons.
