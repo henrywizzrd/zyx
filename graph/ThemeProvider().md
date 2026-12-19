@@ -1,0 +1,42 @@
+---
+source_file: "src/theme/ThemeProvider.tsx"
+type: "code"
+community: "Community 44"
+location: "L282"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_44
+---
+
+# ThemeProvider()
+
+## Connections
+- [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
+- [[derive()]] - `calls` [EXTRACTED]
+- [[deviceCountry()]] - `calls` [EXTRACTED]
+- [[deviceTrendingRegion()]] - `calls` [EXTRACTED]
+- [[isLightBg()]] - `calls` [EXTRACTED]
+- [[isSkin()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[markBackupDirty()]] - `calls` [EXTRACTED]
+- [[merge()]] - `calls` [EXTRACTED]
+- [[migrate()]] - `calls` [EXTRACTED]
+- [[noteOrientation()]] - `calls` [EXTRACTED]
+- [[orient()]] - `calls` [EXTRACTED]
+- [[popSystemTheme()]] - `calls` [EXTRACTED]
+- [[sanitize()]] - `calls` [EXTRACTED]
+- [[setAutoLensHandler()]] - `calls` [EXTRACTED]
+- [[setAutoLensState()]] - `calls` [EXTRACTED]
+- [[setPopMode()]] - `calls` [EXTRACTED]
+- [[setSkinMode()]] - `calls` [EXTRACTED]
+- [[skinPalette()]] - `calls` [EXTRACTED]
+- [[systemPreset()]] - `calls` [EXTRACTED]
+- [[themeUsesCover()]] - `calls` [EXTRACTED]
+- [[toastBridge.ts]] - `imports_from` [EXTRACTED]
+- [[useCountry()]] - `calls` [EXTRACTED]
+- [[useCoverTint()]] - `calls` [EXTRACTED]
+- [[useScreenSize()]] - `calls` [EXTRACTED]
+- [[withCover()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_44

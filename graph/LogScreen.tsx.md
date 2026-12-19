@@ -1,0 +1,88 @@
+---
+source_file: "src/screens/LogScreen.tsx"
+type: "code"
+community: "Community 3"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_3
+---
+
+# LogScreen.tsx
+
+## Connections
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[DayMeta]] - `imports` [EXTRACTED]
+- [[EMPTY]] - `contains` [EXTRACTED]
+- [[FILTERS]] - `contains` [EXTRACTED]
+- [[Filter_1]] - `contains` [EXTRACTED]
+- [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassLab()]] - `imports` [EXTRACTED]
+- [[GlassLab.tsx]] - `imports_from` [EXTRACTED]
+- [[IS_LAB]] - `imports` [EXTRACTED]
+- [[KEEP_DAYS]] - `imports` [EXTRACTED]
+- [[LogCalendar()]] - `imports` [EXTRACTED]
+- [[LogDayList()]] - `imports` [EXTRACTED]
+- [[LogLine]] - `imports` [EXTRACTED]
+- [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
+- [[LogScreen()]] - `contains` [EXTRACTED]
+- [[LogTag]] - `imports` [EXTRACTED]
+- [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PERF_FLAGS]] - `imports` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[TAG_COLOR]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[VINYL_FLAGS]] - `imports` [EXTRACTED]
+- [[ViewToggle()]] - `imports` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[bench.ts]] - `imports_from` [EXTRACTED]
+- [[blackBoxSnapshot()]] - `imports` [EXTRACTED]
+- [[blackbox.ts]] - `imports_from` [EXTRACTED]
+- [[channel.ts]] - `imports_from` [EXTRACTED]
+- [[clearLog()]] - `imports` [EXTRACTED]
+- [[copyDay()]] - `imports` [EXTRACTED]
+- [[dayOf()]] - `imports` [EXTRACTED]
+- [[db.ts]] - `imports_from` [EXTRACTED]
+- [[fmtTime()]] - `imports` [EXTRACTED]
+- [[getDayLines()]] - `imports` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isStableBuild()]] - `imports` [EXTRACTED]
+- [[kvGet()]] - `imports` [EXTRACTED]
+- [[kvSet()]] - `imports` [EXTRACTED]
+- [[listLogDays()]] - `imports` [EXTRACTED]
+- [[logShare.ts]] - `imports_from` [EXTRACTED]
+- [[logToText()]] - `imports` [EXTRACTED]
+- [[perfFlags.ts]] - `imports_from` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_sentry_react_native]] - `imports_from` [EXTRACTED]
+- [[resetPerfFlags()]] - `imports` [EXTRACTED]
+- [[resetVinylFlags()]] - `imports` [EXTRACTED]
+- [[runBench()]] - `imports` [EXTRACTED]
+- [[sendDayFile()]] - `imports` [EXTRACTED]
+- [[sendDayToDeveloper()]] - `imports` [EXTRACTED]
+- [[setPerfFlag()]] - `imports` [EXTRACTED]
+- [[setVinylFlag()]] - `imports` [EXTRACTED]
+- [[squareRadius()]] - `imports` [EXTRACTED]
+- [[styles_24]] - `contains` [EXTRACTED]
+- [[useActionSheet()]] - `imports` [EXTRACTED]
+- [[useAnimatedBack()]] - `imports` [EXTRACTED]
+- [[useContentInsets()]] - `imports` [EXTRACTED]
+- [[useEntered()]] - `imports` [EXTRACTED]
+- [[useLog()]] - `imports` [EXTRACTED]
+- [[useNav()]] - `imports` [EXTRACTED]
+- [[usePerfFlags()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+- [[useVinylFlags()]] - `imports` [EXTRACTED]
+- [[variant.ts]] - `imports_from` [EXTRACTED]
+- [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_3

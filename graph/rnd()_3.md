@@ -1,0 +1,24 @@
+---
+source_file: "src/theme/effects/Ambient.tsx"
+type: "code"
+community: "Community 95"
+location: "L324"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_95
+---
+
+# rnd()
+
+## Connections
+- [[Ambient.tsx]] - `contains` [EXTRACTED]
+- [[CoffeeBeans()]] - `calls` [EXTRACTED]
+- [[LeafCanvas()]] - `calls` [EXTRACTED]
+- [[MeteorShower()]] - `calls` [EXTRACTED]
+- [[OceanCanvas()]] - `calls` [EXTRACTED]
+- [[SakuraPetals()]] - `calls` [EXTRACTED]
+- [[SnowCanvas()]] - `calls` [EXTRACTED]
+- [[StarryDrift()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_95

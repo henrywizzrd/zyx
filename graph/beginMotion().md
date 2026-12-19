@@ -1,0 +1,25 @@
+---
+source_file: "src/components/JankMonitor.tsx"
+type: "code"
+community: "Community 34"
+location: "L81"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_34
+---
+
+# beginMotion()
+
+## Connections
+- [[JankMonitor()]] - `calls` [EXTRACTED]
+- [[JankMonitor.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition()]] - `calls` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports` [EXTRACTED]
+- [[beginMotionAny()]] - `indirect_call` [INFERRED]
+- [[endMotion()]] - `calls` [EXTRACTED]
+- [[jsTick()]] - `indirect_call` [INFERRED]
+- [[onActivate()]] - `indirect_call` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_34

@@ -1,0 +1,58 @@
+---
+source_file: "src/nav/SwipeBack.tsx"
+type: "code"
+community: "Community 41"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_41
+---
+
+# SwipeBack.tsx
+
+## Connections
+- [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[AppBackground.tsx]] - `imports_from` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[BackContext]] - `contains` [EXTRACTED]
+- [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[EASE_SHEET]] - `imports` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[EnteredContext]] - `contains` [EXTRACTED]
+- [[FadeLayer()]] - `contains` [EXTRACTED]
+- [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
+- [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PageBackdrop()]] - `imports` [EXTRACTED]
+- [[PageHeader()]] - `imports_from` [EXTRACTED]
+- [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeBack()]] - `contains` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[beginMotion()]] - `imports` [EXTRACTED]
+- [[endMotion()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[motion.ts]] - `imports_from` [EXTRACTED]
+- [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[swipeLog()]] - `contains` [EXTRACTED]
+- [[useAnimatedBack()]] - `contains` [EXTRACTED]
+- [[useEntered()]] - `contains` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_41

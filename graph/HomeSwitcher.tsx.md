@@ -1,0 +1,50 @@
+---
+source_file: "src/components/HomeSwitcher.tsx"
+type: "code"
+community: "Community 52"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_52
+---
+
+# HomeSwitcher.tsx
+
+## Connections
+- [[EASE_1]] - `contains` [EXTRACTED]
+- [[FeedIcon()]] - `imports` [EXTRACTED]
+- [[ForYouIcon()]] - `imports` [EXTRACTED]
+- [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassFill()]] - `imports` [EXTRACTED]
+- [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
+- [[HomeTabId]] - `imports` [EXTRACTED]
+- [[Icon()]] - `contains` [EXTRACTED]
+- [[KEY]] - `contains` [EXTRACTED]
+- [[ORDER]] - `contains` [EXTRACTED]
+- [[RoomIcon()]] - `imports` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ZyxIcons.tsx]] - `imports_from` [EXTRACTED]
+- [[glassShadow()]] - `imports` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[pop.ts]] - `imports_from` [EXTRACTED]
+- [[popMode]] - `imports` [EXTRACTED]
+- [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[skinMode]] - `imports` [EXTRACTED]
+- [[styles_47]] - `contains` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_52

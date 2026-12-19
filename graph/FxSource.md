@@ -1,0 +1,23 @@
+---
+source_file: "src/player/fxEngine.ts"
+type: "code"
+community: "Community 125"
+location: "L686"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_125
+---
+
+# FxSource
+
+## Connections
+- [[dot-close()]] - `method` [EXTRACTED]
+- [[dot-ended()]] - `method` [EXTRACTED]
+- [[dot-pause()]] - `method` [EXTRACTED]
+- [[dot-play()]] - `method` [EXTRACTED]
+- [[dot-pos()]] - `method` [EXTRACTED]
+- [[dot-setRate()]] - `method` [EXTRACTED]
+- [[fxEngine.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_125

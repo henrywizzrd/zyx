@@ -1,0 +1,23 @@
+---
+source_file: "src/data/backup.ts"
+type: "code"
+community: "Community 29"
+location: "L140"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_29
+---
+
+# startBackup()
+
+## Connections
+- [[CHECKED()]] - `calls` [EXTRACTED]
+- [[backup.ts]] - `contains` [EXTRACTED]
+- [[cacheGet()]] - `calls` [EXTRACTED]
+- [[cacheSet()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[restore()]] - `calls` [EXTRACTED]
+- [[schedule()_1]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_29

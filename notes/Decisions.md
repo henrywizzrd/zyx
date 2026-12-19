@@ -1,0 +1,10 @@
+# Decisions
+
+Taken from the owner's decisions; newest wins.
+
+- 2026-12-16 — Real iOS glass dropped; "Liquid" drawn with the app's own glass. Glass speed-up trials live in Theme Studio › Default › "Test glass" and must not affect the existing glass.
+- 2026-12-16 — Android glass: keep the ColorOS 17 look and make it smoother; a generic frosted look was rejected.
+- 2026-12-15 — Bug fixes for v1.4.0 go out as a v1.4.1 build, not as an OTA update.
+- 2026-12-12 — Kept out of stable (Lab only): space lyrics test, ring player, the "fps" section of the Log screen, profile frames; Log and Audio log rows hidden in stable (Sentry reports errors).
+- 2026-12-11 — The separate "ZYX Beta" app is dropped; closed-beta testers get ZYX Lab (with the remote lock, `data/appGate.ts`).
+- 2026-12-07 — ZYX Lab gets its own update server on Supabase because Expo OTA quota ran out.

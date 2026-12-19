@@ -1,0 +1,21 @@
+---
+source_file: "src/theme/effects/snowflakes.ts"
+type: "code"
+community: "Community 123"
+location: "L57"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_123
+---
+
+# drawFlake()
+
+## Connections
+- [[Ambient.tsx]] - `imports` [EXTRACTED]
+- [[EffectOverlay()]] - `calls` [EXTRACTED]
+- [[EffectOverlay.tsx]] - `imports` [EXTRACTED]
+- [[SnowCanvas()]] - `calls` [EXTRACTED]
+- [[snowflakes.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_123

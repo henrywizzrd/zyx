@@ -1,0 +1,22 @@
+---
+source_file: "src/data/downloads.ts"
+type: "code"
+community: "Community 47"
+location: "L245"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_47
+---
+
+# setOnlyDownloaded()
+
+## Connections
+- [[CollectionScreen()]] - `calls` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
+- [[downloads.ts]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_47

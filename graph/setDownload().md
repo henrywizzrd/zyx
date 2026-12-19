@@ -1,0 +1,23 @@
+---
+source_file: "src/data/db.ts"
+type: "code"
+community: "Community 40"
+location: "L533"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_40
+---
+
+# setDownload()
+
+## Connections
+- [[changed()]] - `calls` [EXTRACTED]
+- [[db.ts]] - `contains` [EXTRACTED]
+- [[download()]] - `calls` [EXTRACTED]
+- [[downloads.ts]] - `imports` [EXTRACTED]
+- [[removeDownload()]] - `calls` [EXTRACTED]
+- [[safe()]] - `calls` [EXTRACTED]
+- [[saveTrack()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_40

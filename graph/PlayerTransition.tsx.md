@@ -1,0 +1,70 @@
+---
+source_file: "src/components/PlayerTransition.tsx"
+type: "code"
+community: "Community 63"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_63
+---
+
+# PlayerTransition.tsx
+
+## Connections
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
+- [[ArtSlab()]] - `imports` [EXTRACTED]
+- [[BackdropBlur.tsx]] - `imports_from` [EXTRACTED]
+- [[Blur.tsx]] - `imports_from` [EXTRACTED]
+- [[BlurView()]] - `imports` [EXTRACTED]
+- [[CloseCfg]] - `contains` [EXTRACTED]
+- [[CloseZone()]] - `contains` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[Ctx_2]] - `contains` [EXTRACTED]
+- [[FADE_LAND]] - `contains` [EXTRACTED]
+- [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[Freeze()]] - `imports` [EXTRACTED]
+- [[Freeze.tsx]] - `imports_from` [EXTRACTED]
+- [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassInside()]] - `imports` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[NoLens()]] - `imports` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerTransition()]] - `contains` [EXTRACTED]
+- [[Rect_1]] - `contains` [EXTRACTED]
+- [[SPRING_1]] - `contains` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeTransition()]] - `imports_from` [EXTRACTED]
+- [[TransitionContext_1]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
+- [[beginMotion()]] - `imports` [EXTRACTED]
+- [[endMotion()]] - `imports` [EXTRACTED]
+- [[glassShadow()]] - `imports` [EXTRACTED]
+- [[hapticSnap()]] - `imports` [EXTRACTED]
+- [[haptics.ts]] - `imports_from` [EXTRACTED]
+- [[playerOrigin]] - `contains` [EXTRACTED]
+- [[playerProgress]] - `contains` [EXTRACTED]
+- [[playerShotHide]] - `contains` [EXTRACTED]
+- [[prewarmPlayer()]] - `contains` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[styles_62]] - `contains` [EXTRACTED]
+- [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[usePlayerTransition()]] - `contains` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+- [[vinylArt]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_63

@@ -1,0 +1,20 @@
+---
+source_file: "src/screens/HaloPlayer.tsx"
+type: "code"
+community: "Community 20"
+location: "L217"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_20
+---
+
+# Volume
+
+## Connections
+- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Slider()]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_20

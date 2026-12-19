@@ -1,0 +1,46 @@
+---
+source_file: "src/debug/perfFlags.ts"
+type: "code"
+community: "Community 43"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_43
+---
+
+# perfFlags.ts
+
+## Connections
+- [[Alex.tsx]] - `imports_from` [EXTRACTED]
+- [[DEFAULTS]] - `contains` [EXTRACTED]
+- [[Flags]] - `contains` [EXTRACTED]
+- [[FpsMeter.tsx]] - `imports_from` [EXTRACTED]
+- [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
+- [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PERF_FLAGS]] - `contains` [EXTRACTED]
+- [[PerfFlag]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
+- [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[bench.ts]] - `imports_from` [EXTRACTED]
+- [[db.ts]] - `imports_from` [EXTRACTED]
+- [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
+- [[dockShrinkOn]] - `contains` [EXTRACTED]
+- [[flags_2]] - `contains` [EXTRACTED]
+- [[getPerfFlags()]] - `contains` [EXTRACTED]
+- [[kvGet()]] - `imports` [EXTRACTED]
+- [[kvSet()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[perfFlag()]] - `contains` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[resetPerfFlags()]] - `contains` [EXTRACTED]
+- [[safeGet()]] - `contains` [EXTRACTED]
+- [[save()_1]] - `contains` [EXTRACTED]
+- [[setPerfFlag()]] - `contains` [EXTRACTED]
+- [[setPerfFlagsQuiet()]] - `contains` [EXTRACTED]
+- [[subs_18]] - `contains` [EXTRACTED]
+- [[usePerfFlags()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_43

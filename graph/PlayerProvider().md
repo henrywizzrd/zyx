@@ -1,0 +1,49 @@
+---
+source_file: "src/player/PlayerProvider.tsx"
+type: "code"
+community: "Community 26"
+location: "L157"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_26
+---
+
+# PlayerProvider()
+
+## Connections
+- [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
+- [[bigThumb()]] - `calls` [EXTRACTED]
+- [[blackbox.ts]] - `imports_from` [EXTRACTED]
+- [[cachedUrl()]] - `calls` [EXTRACTED]
+- [[checkFrameLoop()]] - `calls` [EXTRACTED]
+- [[engineOn()]] - `calls` [EXTRACTED]
+- [[enqueue()]] - `calls` [EXTRACTED]
+- [[flog()]] - `calls` [EXTRACTED]
+- [[fxPrefetch()]] - `calls` [EXTRACTED]
+- [[fxTick()]] - `calls` [EXTRACTED]
+- [[getLikedIds()]] - `calls` [EXTRACTED]
+- [[getLiveRate()]] - `calls` [EXTRACTED]
+- [[isOnline()]] - `calls` [EXTRACTED]
+- [[localUri()]] - `calls` [EXTRACTED]
+- [[makeStore()]] - `calls` [EXTRACTED]
+- [[makeT()]] - `calls` [EXTRACTED]
+- [[noteListen()]] - `calls` [EXTRACTED]
+- [[nowPlayingMeta()]] - `calls` [EXTRACTED]
+- [[recordPlay()]] - `calls` [EXTRACTED]
+- [[resolveUrl()]] - `calls` [EXTRACTED]
+- [[setFxResolver()]] - `calls` [EXTRACTED]
+- [[setLastPlaySecs()]] - `calls` [EXTRACTED]
+- [[setLiked()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
+- [[single()]] - `calls` [EXTRACTED]
+- [[sleepBlocksCrossfade()]] - `calls` [EXTRACTED]
+- [[sleepTick()]] - `calls` [EXTRACTED]
+- [[suggestNext()]] - `calls` [EXTRACTED]
+- [[toTrack()]] - `calls` [EXTRACTED]
+- [[useOffline()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+- [[ytmusic()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_26

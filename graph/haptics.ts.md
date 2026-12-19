@@ -1,0 +1,37 @@
+---
+source_file: "src/components/haptics.ts"
+type: "code"
+community: "Community 1"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_1
+---
+
+# haptics.ts
+
+## Connections
+- [[AboutStep.tsx]] - `imports_from` [EXTRACTED]
+- [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
+- [[DetentSlider.tsx]] - `imports_from` [EXTRACTED]
+- [[GenresStep.tsx]] - `imports_from` [EXTRACTED]
+- [[H]] - `contains` [EXTRACTED]
+- [[InsideStep.tsx]] - `imports_from` [EXTRACTED]
+- [[LookStep.tsx]] - `imports_from` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[NeedleStep.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
+- [[Slider.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
+- [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
+- [[h()]] - `contains` [EXTRACTED]
+- [[hapticPress()]] - `contains` [EXTRACTED]
+- [[hapticSnap()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `contains` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,0 +1,61 @@
+---
+source_file: "src/components/AppleDockLand.tsx"
+type: "code"
+community: "Community 53"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_53
+---
+
+# AppleDockLand.tsx
+
+## Connections
+- [[AM]] - `imports` [EXTRACTED]
+- [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
+- [[AppleDockLand()]] - `contains` [EXTRACTED]
+- [[Cell()]] - `imports` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[DockGlyph()]] - `imports` [EXTRACTED]
+- [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
+- [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassFill()]] - `imports` [EXTRACTED]
+- [[LAND_COL]] - `imports` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
+- [[SNAP_1]] - `contains` [EXTRACTED]
+- [[SQUISH_2]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[Tab_2]] - `contains` [EXTRACTED]
+- [[TabId]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ViewRef]] - `imports` [EXTRACTED]
+- [[ZX]] - `imports` [EXTRACTED]
+- [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
+- [[amBottom()]] - `imports` [EXTRACTED]
+- [[glassShadow()]] - `imports` [EXTRACTED]
+- [[hapticTick()]] - `imports` [EXTRACTED]
+- [[haptics.ts]] - `imports_from` [EXTRACTED]
+- [[hasLiquidGlass]] - `imports` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[landDockStrip()]] - `imports` [EXTRACTED]
+- [[layout.ts]] - `imports_from` [EXTRACTED]
+- [[playerOrigin]] - `imports` [EXTRACTED]
+- [[playerProgress]] - `imports` [EXTRACTED]
+- [[prewarmPlayer()]] - `imports` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
+- [[requestSearchFocus()]] - `imports` [EXTRACTED]
+- [[searchFocus.ts]] - `imports_from` [EXTRACTED]
+- [[styles_49]] - `contains` [EXTRACTED]
+- [[types.ts]] - `imports_from` [EXTRACTED]
+- [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_53

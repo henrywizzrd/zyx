@@ -1,0 +1,33 @@
+---
+source_file: "src/theme/motion.ts"
+type: "code"
+community: "Community 61"
+location: "L15"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_61
+---
+
+# EASE_OUT
+
+## Connections
+- [[AlexBubble.tsx]] - `imports` [EXTRACTED]
+- [[AlexMessage.tsx]] - `imports` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
+- [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
+- [[Flow.tsx]] - `imports` [EXTRACTED]
+- [[HomeBento.tsx]] - `imports` [EXTRACTED]
+- [[InsideStep.tsx]] - `imports` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
+- [[LoopPost.tsx]] - `imports` [EXTRACTED]
+- [[NeedleStep.tsx]] - `imports` [EXTRACTED]
+- [[OfflineBanner.tsx]] - `imports` [EXTRACTED]
+- [[PopKit.tsx]] - `imports` [EXTRACTED]
+- [[ReactButton.tsx]] - `imports` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports` [EXTRACTED]
+- [[SettingsUI.tsx]] - `imports` [EXTRACTED]
+- [[kit.tsx]] - `imports` [EXTRACTED]
+- [[motion.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_61

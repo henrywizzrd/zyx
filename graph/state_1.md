@@ -1,0 +1,17 @@
+---
+source_file: "src/debug/bench.ts"
+type: "code"
+community: "Community 43"
+location: "L22"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_43
+---
+
+# state
+
+## Connections
+- [[bench.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_43

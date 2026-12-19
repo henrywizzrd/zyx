@@ -1,0 +1,55 @@
+---
+source_file: "src/data/alexBrain.ts"
+type: "code"
+community: "Community 13"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_13
+---
+
+# alexBrain.ts
+
+## Connections
+- [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
+- [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
+- [[AlexMood]] - `imports` [EXTRACTED]
+- [[AlexPhase]] - `contains` [EXTRACTED]
+- [[BASE_EN]] - `contains` [EXTRACTED]
+- [[BASE_VI]] - `contains` [EXTRACTED]
+- [[Card]] - `imports` [EXTRACTED]
+- [[ENGLISH_HOME]] - `contains` [EXTRACTED]
+- [[alex.ts]] - `imports_from` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[baseFor()]] - `contains` [EXTRACTED]
+- [[country.ts]] - `imports_from` [EXTRACTED]
+- [[countryName()]] - `imports` [EXTRACTED]
+- [[dayKey()]] - `imports` [EXTRACTED]
+- [[db.ts]] - `imports_from` [EXTRACTED]
+- [[getCountry()]] - `imports` [EXTRACTED]
+- [[getPlayCountSince()]] - `imports` [EXTRACTED]
+- [[getTopArtists()]] - `imports` [EXTRACTED]
+- [[inflight_1]] - `contains` [EXTRACTED]
+- [[isStudent()]] - `contains` [EXTRACTED]
+- [[kvGet()]] - `imports` [EXTRACTED]
+- [[kvSet()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[moodAt()]] - `contains` [EXTRACTED]
+- [[now]] - `contains` [EXTRACTED]
+- [[phaseAt()]] - `contains` [EXTRACTED]
+- [[pickFor()]] - `contains` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[searchPlaylists()]] - `imports` [EXTRACTED]
+- [[start()]] - `contains` [EXTRACTED]
+- [[streak.ts]] - `imports_from` [EXTRACTED]
+- [[subs_6]] - `contains` [EXTRACTED]
+- [[taste()]] - `contains` [EXTRACTED]
+- [[tick()]] - `contains` [EXTRACTED]
+- [[useAlexNow()]] - `contains` [EXTRACTED]
+- [[useAlexSay()]] - `contains` [EXTRACTED]
+- [[useCountry()]] - `imports` [EXTRACTED]
+- [[ytmusic.ts]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_13

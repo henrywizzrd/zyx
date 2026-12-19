@@ -1,0 +1,23 @@
+---
+source_file: "src/components/ActionSheet.tsx"
+type: "code"
+community: "Community 18"
+location: "L560"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_18
+---
+
+# BentoTile()
+
+## Connections
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
+- [[ChipsRow()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[isLightBg()]] - `calls` [EXTRACTED]
+- [[popupFill()]] - `calls` [EXTRACTED]
+- [[renderBody()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_18

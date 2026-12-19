@@ -1,0 +1,31 @@
+---
+source_file: "src/theme/types.ts"
+type: "code"
+community: "Community 74"
+location: "L44"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_74
+---
+
+# Theme
+
+## Connections
+- [[AccentId]] - `references` [EXTRACTED]
+- [[AmbientPresetId]] - `references` [EXTRACTED]
+- [[DropPreview.tsx]] - `imports` [EXTRACTED]
+- [[GlassMaterial]] - `references` [EXTRACTED]
+- [[Language]] - `references` [EXTRACTED]
+- [[LensMaterial]] - `references` [EXTRACTED]
+- [[Palette]] - `references` [EXTRACTED]
+- [[PopSettings]] - `references` [EXTRACTED]
+- [[SmokeTone]] - `references` [EXTRACTED]
+- [[ThemeContextValue]] - `references` [EXTRACTED]
+- [[ThemePresetId]] - `references` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
+- [[defaultTheme.ts]] - `imports` [EXTRACTED]
+- [[layout.ts]] - `imports` [EXTRACTED]
+- [[types.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_74

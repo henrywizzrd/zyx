@@ -1,0 +1,86 @@
+---
+source_file: "src/screens/MyCollectionScreen.tsx"
+type: "code"
+community: "Community 1"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_1
+---
+
+# MyCollectionScreen.tsx
+
+## Connections
+- [[Blur.tsx]] - `imports_from` [EXTRACTED]
+- [[BlurView()]] - `imports` [EXTRACTED]
+- [[CAPACITY]] - `imports` [EXTRACTED]
+- [[CollectionItem]] - `imports` [EXTRACTED]
+- [[CollectionList]] - `imports` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[Globe]] - `imports` [EXTRACTED]
+- [[Globe.tsx]] - `imports_from` [EXTRACTED]
+- [[GlobeHandle]] - `imports` [EXTRACTED]
+- [[GlobeTexture]] - `imports` [EXTRACTED]
+- [[LibraryEntry]] - `imports` [EXTRACTED]
+- [[LibrarySheet()]] - `contains` [EXTRACTED]
+- [[ListPopup()]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
+- [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[Thumb()]] - `contains` [EXTRACTED]
+- [[Track]] - `imports` [EXTRACTED]
+- [[addToCollection()]] - `imports` [EXTRACTED]
+- [[collection.ts]] - `imports_from` [EXTRACTED]
+- [[collectionHas()]] - `imports` [EXTRACTED]
+- [[db.ts]] - `imports_from` [EXTRACTED]
+- [[getCollection()]] - `imports` [EXTRACTED]
+- [[getLikedTracks()]] - `imports` [EXTRACTED]
+- [[getPlaylistTracks()]] - `imports` [EXTRACTED]
+- [[globeTexture.ts]] - `imports_from` [EXTRACTED]
+- [[hapticPress()]] - `imports` [EXTRACTED]
+- [[hapticSnap()]] - `imports` [EXTRACTED]
+- [[hapticTick()]] - `imports` [EXTRACTED]
+- [[haptics.ts]] - `imports_from` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[itemKey()]] - `imports` [EXTRACTED]
+- [[landDockStrip()]] - `imports` [EXTRACTED]
+- [[layout.ts]] - `imports_from` [EXTRACTED]
+- [[lazy.ts]] - `imports_from` [EXTRACTED]
+- [[library.ts]] - `imports_from` [EXTRACTED]
+- [[listOf()]] - `contains` [EXTRACTED]
+- [[mock.ts]] - `imports_from` [EXTRACTED]
+- [[musicSupported]] - `imports` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
+- [[removeFromCollection()]] - `imports` [EXTRACTED]
+- [[showToast()]] - `imports` [EXTRACTED]
+- [[songOf()]] - `imports` [EXTRACTED]
+- [[styles_1]] - `contains` [EXTRACTED]
+- [[swapPlaces()]] - `imports` [EXTRACTED]
+- [[toTrack()]] - `imports` [EXTRACTED]
+- [[toastBridge.ts]] - `imports_from` [EXTRACTED]
+- [[trackOf()]] - `imports` [EXTRACTED]
+- [[useAnimatedBack()]] - `imports` [EXTRACTED]
+- [[useCollection()]] - `imports` [EXTRACTED]
+- [[useLibrary()]] - `imports` [EXTRACTED]
+- [[useNav()]] - `imports` [EXTRACTED]
+- [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+- [[ytmusic()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_1

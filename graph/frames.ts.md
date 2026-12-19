@@ -1,0 +1,85 @@
+---
+source_file: "src/data/frames.ts"
+type: "code"
+community: "Community 31"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_31
+---
+
+# frames.ts
+
+## Connections
+- [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
+- [[AvatarFrame.tsx]] - `imports_from` [EXTRACTED]
+- [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[CARD_FRAMES]] - `contains` [EXTRACTED]
+- [[CardFrame]] - `contains` [EXTRACTED]
+- [[CardFrame.tsx]] - `imports_from` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FRAMES_ON]] - `contains` [EXTRACTED]
+- [[FRAME_FX]] - `contains` [EXTRACTED]
+- [[FRAME_IDS]] - `contains` [EXTRACTED]
+- [[FRAME_SWINGS]] - `contains` [EXTRACTED]
+- [[FREE_FRAMES]] - `contains` [EXTRACTED]
+- [[FX_SPRITES]] - `contains` [EXTRACTED]
+- [[FrameFx]] - `contains` [EXTRACTED]
+- [[FrameId]] - `contains` [EXTRACTED]
+- [[IMG]] - `contains` [EXTRACTED]
+- [[IS_LAB]] - `imports` [EXTRACTED]
+- [[LAYERED_CARDS]] - `contains` [EXTRACTED]
+- [[LAYERED_FRAMES]] - `contains` [EXTRACTED]
+- [[LayeredCard]] - `imports` [EXTRACTED]
+- [[LayeredFrame]] - `imports` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PREMIUM_FRAMES]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
+- [[Swing]] - `contains` [EXTRACTED]
+- [[WHITE_ROSE_CARD]] - `imports` [EXTRACTED]
+- [[WHITE_ROSE_LAYERS]] - `imports` [EXTRACTED]
+- [[current_1]] - `contains` [EXTRACTED]
+- [[db.ts]] - `imports_from` [EXTRACTED]
+- [[frameImage()]] - `contains` [EXTRACTED]
+- [[frameLayers.ts]] - `imports_from` [EXTRACTED]
+- [[frameScale()]] - `contains` [EXTRACTED]
+- [[hasCardFrame()]] - `contains` [EXTRACTED]
+- [[isPremiumFrame()]] - `contains` [EXTRACTED]
+- [[kvGet()]] - `imports` [EXTRACTED]
+- [[kvSet()]] - `imports` [EXTRACTED]
+- [[ownedFrames()]] - `contains` [EXTRACTED]
+- [[ref_assets_frames_christmas_216_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_486_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_bell0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_bell1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_card_bell0_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_card_bell1_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_card_bottom_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_card_mid_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_card_sock_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_christmas_card_top_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_fx_butterfly_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_fx_glow_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_fx_petal_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_fx_sleigh_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_fx_star_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_golden_laurel_192_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_golden_laurel_432_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_midnight_butterfly_192_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_midnight_butterfly_432_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_rose_ribbon_192_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_rose_ribbon_432_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_sakura_breeze_192_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_sakura_breeze_432_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_white_rose_216_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_frames_white_rose_486_webp]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[subs_12]] - `contains` [EXTRACTED]
+- [[useFrame()_1]] - `contains` [EXTRACTED]
+- [[usesLargeFrame()]] - `contains` [EXTRACTED]
+- [[variant.ts]] - `re_exports` [EXTRACTED]
+- [[wearFrame()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_31

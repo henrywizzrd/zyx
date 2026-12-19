@@ -1,0 +1,27 @@
+---
+source_file: "src/components/Skeleton.tsx"
+type: "code"
+community: "Community 79"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_79
+---
+
+# Skeleton.tsx
+
+## Connections
+- [[Bone()]] - `contains` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
+- [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[Pulse()_2]] - `contains` [EXTRACTED]
+- [[RowBones()]] - `contains` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_79

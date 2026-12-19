@@ -1,0 +1,55 @@
+---
+source_file: "src/components/JankMonitor.tsx"
+type: "code"
+community: "Community 34"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_34
+---
+
+# JankMonitor.tsx
+
+## Connections
+- [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[JankMonitor()]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
+- [[M]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[P_1]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
+- [[Prof()]] - `contains` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[beginMotion()]] - `contains` [EXTRACTED]
+- [[beginMotionAny()]] - `contains` [EXTRACTED]
+- [[crumb()]] - `imports` [EXTRACTED]
+- [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
+- [[endMotion()]] - `contains` [EXTRACTED]
+- [[endMotionAny()]] - `contains` [EXTRACTED]
+- [[getLogContext()]] - `imports` [EXTRACTED]
+- [[heapMB()]] - `contains` [EXTRACTED]
+- [[jsTick()]] - `contains` [EXTRACTED]
+- [[justResumed()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[markRender()]] - `contains` [EXTRACTED]
+- [[marks]] - `contains` [EXTRACTED]
+- [[perfFlush()]] - `contains` [EXTRACTED]
+- [[recent()_1]] - `contains` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[report()_2]] - `contains` [EXTRACTED]
+- [[setPerfInfo()]] - `contains` [EXTRACTED]
+- [[useRenderProbe()]] - `contains` [EXTRACTED]
+- [[winStart]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_34
