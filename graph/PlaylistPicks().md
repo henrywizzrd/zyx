@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 0"
 location: "L737"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_0
 ---
 
 # PlaylistPicks()
@@ -21,10 +21,10 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[explore()]] - `calls` [EXTRACTED]
 - [[homeFeed()]] - `calls` [EXTRACTED]
-- [[open()_8]] - `contains` [EXTRACTED]
+- [[open()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useRemote()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_0

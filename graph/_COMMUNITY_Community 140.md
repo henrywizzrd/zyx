@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 140
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
-- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs_6]] - code - scripts/ci/build-number.js
+- [[j_3]] - code - scripts/ci/build-number.js
+- [[n]] - code - scripts/ci/build-number.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[public.set_room_cover()]] - degree 2, connects to 1 community
+- [[build-number.js]] - degree 4, connects to 1 community

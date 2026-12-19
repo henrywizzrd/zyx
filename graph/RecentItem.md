@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 17"
+community: "Community 6"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_6
 ---
 
 # RecentItem
@@ -20,4 +20,4 @@ tags:
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_6

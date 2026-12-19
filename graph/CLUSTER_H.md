@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 32"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_32
 ---
 
 # CLUSTER_H
@@ -16,4 +16,4 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_32

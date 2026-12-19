@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # ytmusic()
@@ -64,4 +64,4 @@ tags:
 - [[warmUp()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

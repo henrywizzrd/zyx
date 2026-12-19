@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 67"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_67
 ---
 
 # ReactMenu()
@@ -16,6 +16,6 @@ tags:
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[ReactButton()]] - `calls` [EXTRACTED]
 - [[ReactButton.tsx]] - `contains` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
+- [[close()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_67

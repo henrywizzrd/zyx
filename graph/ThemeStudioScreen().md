@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 9"
-location: "L126"
+community: "Community 11"
+location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_11
 ---
 
 # ThemeStudioScreen()
@@ -19,22 +19,20 @@ tags:
 - [[MediaTile()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
-- [[Row()_6]] - `calls` [EXTRACTED]
-- [[Seg()_3]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[Toggle()_5]] - `calls` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
 - [[ToneChip()]] - `calls` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[pickBg()]] - `contains` [EXTRACTED]
-- [[setGlassEngine()]] - `calls` [EXTRACTED]
 - [[systemPreset()]] - `calls` [EXTRACTED]
 - [[themeUsesCover()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
-- [[useGlassEngine()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useRenderProbe()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
@@ -43,4 +41,4 @@ tags:
 - [[useThemeTransition()]] - `calls` [EXTRACTED]
 - [[useThrottle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_11

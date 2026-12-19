@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 2"
+community: "Community 14"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_14
 ---
 
 # useT()
@@ -157,7 +157,7 @@ tags:
 - [[QueueSheet()]] - `calls` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[RangeChips()]] - `calls` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[Recommended()]] - `calls` [EXTRACTED]
 - [[RegionButton()]] - `calls` [EXTRACTED]
 - [[RegionPicker()]] - `calls` [EXTRACTED]
@@ -224,4 +224,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_14

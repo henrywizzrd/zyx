@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 96"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_96
 ---
 
 # Glass.tsx
@@ -49,7 +49,7 @@ tags:
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_7]] - `contains` [EXTRACTED]
+- [[MaskedView_12]] - `contains` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NoLens()]] - `contains` [EXTRACTED]
@@ -117,7 +117,7 @@ tags:
 - [[useGlassA11y()]] - `imports` [EXTRACTED]
 - [[useGlassBackdrop()]] - `imports` [EXTRACTED]
 - [[useGlassEngine()]] - `imports` [EXTRACTED]
-- [[useLiquidEpoch()]] - `imports` [EXTRACTED]
+- [[useLiquidEpochIf()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_96

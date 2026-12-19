@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 16"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_16
 ---
 
 # usePal()
@@ -19,4 +19,4 @@ tags:
 - [[useCoverTint()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_11
 ---
 
 # ThemeStudioScreen.tsx
@@ -49,18 +49,18 @@ tags:
 - [[Palette]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Row()]] - `imports` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_3]] - `imports` [EXTRACTED]
+- [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
 - [[SmokeTone]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeArt()]] - `imports` [EXTRACTED]
@@ -69,12 +69,11 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_5]] - `imports` [EXTRACTED]
+- [[Toggle()]] - `imports` [EXTRACTED]
 - [[ToneChip()]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `imports` [EXTRACTED]
-- [[deleteAppFile()]] - `imports` [EXTRACTED]
-- [[engine.ts]] - `imports_from` [EXTRACTED]
+- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[hasLiquidGlass]] - `imports` [EXTRACTED]
@@ -91,15 +90,13 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[rgbHex()]] - `contains` [EXTRACTED]
-- [[setGlassEngine()]] - `imports` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
-- [[styles_58]] - `contains` [EXTRACTED]
+- [[styles_8]] - `contains` [EXTRACTED]
 - [[systemPreset()]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
-- [[useGlassEngine()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
@@ -108,4 +105,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_11

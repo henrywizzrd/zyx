@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 41"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_41
 ---
 
 # useEntered()
@@ -24,4 +24,4 @@ tags:
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_41

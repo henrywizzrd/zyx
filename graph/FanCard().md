@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 27"
 location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_27
 ---
 
 # FanCard()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[coverEdge()]] - `calls` [EXTRACTED]
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_27

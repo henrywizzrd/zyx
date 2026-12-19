@@ -1,56 +1,55 @@
 ---
 type: community
-members: 43
+members: 42
 ---
 
 # Community 28
 
-**Members:** 43 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[host]] - code
-- [[m_1]] - code
-- [[me]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[choose()]] - code - src/components/AppleDock.tsx
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[justResumed()]] - code - src/data/applog.ts
+- [[loop()]] - code - src/data/applog.ts
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[pick()_6]] - code - src/components/AppleDock.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[release()_1]] - code - src/components/AppleDock.tsx
+- [[report()]] - code - src/components/JankMonitor.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[squish()_2]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,15 +59,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 118]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 10 edges to [[_COMMUNITY_Community 35]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[public.rooms]] - degree 25, connects to 3 communities
-- [[public.rooms_cleanup()]] - degree 9, connects to 2 communities
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
-- [[public.send_room_message()]] - degree 7, connects to 1 community
+- [[JankMonitor.tsx]] - degree 39, connects to 17 communities
+- [[AppleDock()]] - degree 27, connects to 9 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[endMotion()]] - degree 14, connects to 4 communities
+- [[setDockCollapsed()]] - degree 9, connects to 4 communities

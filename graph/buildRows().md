@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 51"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_51
 ---
 
 # buildRows()
@@ -16,4 +16,4 @@ tags:
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 - [[singFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_51

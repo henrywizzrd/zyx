@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/FrostFill.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_2
 ---
 
 # FrostFill.tsx
@@ -68,4 +68,4 @@ tags:
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "src/components/kit/EdgeFade.tsx"
 type: "code"
-community: "Community 49"
-location: "L18"
+community: "Community 76"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_76
 ---
 
 # MaskedView
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
-- [[LyricsViewInner()]] - `calls` [EXTRACTED]
+- [[EdgeFade()]] - `calls` [EXTRACTED]
+- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_76

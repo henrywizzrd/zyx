@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 76"
+community: "Community 70"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_70
 ---
 
 # Burst()
@@ -16,4 +16,4 @@ tags:
 - [[SquareBox()]] - `calls` [EXTRACTED]
 - [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_70

@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 102
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[flake()]] - code - src/components/ThemeArt.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[audio()]] - code - src/music/lazy.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[run()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
+- [[transition()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,21 +30,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 47]]
-- 8 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 111]]
+- 8 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 
 ## Top bridge nodes
-- [[presets.ts]] - degree 17, connects to 8 communities
-- [[ThemePresetId]] - degree 9, connects to 5 communities
-- [[ThemeArt.tsx]] - degree 7, connects to 3 communities
-- [[PRESETS]] - degree 5, connects to 3 communities
-- [[defaultTheme.ts]] - degree 6, connects to 2 communities
+- [[audio()]] - degree 20, connects to 8 communities
+- [[AppUpdater.tsx]] - degree 13, connects to 6 communities
+- [[AppUpdater()]] - degree 7, connects to 4 communities
+- [[engineSetSpeed()]] - degree 11, connects to 2 communities
+- [[engineSetMode()]] - degree 6, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchRail.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 16"
-location: "L40"
+community: "Community 15"
+location: "L452"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_15
 ---
 
 # styles
 
 ## Connections
-- [[SearchRail.tsx]] - `contains` [EXTRACTED]
+- [[AuthScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_15

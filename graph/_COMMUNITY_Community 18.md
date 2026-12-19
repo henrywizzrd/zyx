@@ -1,71 +1,60 @@
 ---
 type: community
-members: 58
+members: 47
 ---
 
 # Community 18
 
-**Members:** 58 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[native]] - code - src/data/appIcons.ts
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_2]] - code - src/screens/VinylPlayer.tsx
+- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[FALLBACK]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[Geo]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[MOVE]] - code - src/screens/VinylPlayer.tsx
+- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
+- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
+- [[Shape()]] - code - src/components/PlayerIcons.tsx
+- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
+- [[bar()_1]] - code - src/components/PlayerIcons.tsx
+- [[build()_1]] - code - src/theme/effects/discImage.ts
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[discOpen]] - code - src/screens/VinylPlayer.tsx
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
+- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
+- [[k()]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[mem]] - code - src/theme/effects/discImage.ts
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[pending_2]] - code - src/theme/effects/discImage.ts
+- [[ring()]] - code - src/screens/VinylPlayer.tsx
+- [[styles_19]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[tri()]] - code - src/components/PlayerIcons.tsx
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,19 +64,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 132]]
+- 19 edges to [[_COMMUNITY_Community 16]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[appIcons.ts]] - degree 83, connects to 11 communities
-- [[ref_expo]] - degree 2, connects to 1 community
+- [[VinylPlayer.tsx]] - degree 74, connects to 26 communities
+- [[VinylPlayer]] - degree 23, connects to 6 communities
+- [[PlayerIcons.tsx]] - degree 19, connects to 5 communities
+- [[PlayPauseGlyph()]] - degree 12, connects to 4 communities
+- [[SkipGlyph()]] - degree 12, connects to 4 communities

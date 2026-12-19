@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 9"
+community: "Community 45"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_45
 ---
 
 # checkNameTag()
@@ -20,6 +20,6 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[save()_2]] - `calls` [EXTRACTED]
-- [[sb()_6]] - `calls` [EXTRACTED]
+- [[sb()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,15 +1,18 @@
 ---
 type: community
-members: 2
+members: 5
 ---
 
 # Community 139
 
-**Members:** 2 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
-- [[public.app_gate]] - code - supabase/010_app_gate.sql
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +20,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_139
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 24]]
+
+## Top bridge nodes
+- [[Bridge]] - degree 5, connects to 1 community

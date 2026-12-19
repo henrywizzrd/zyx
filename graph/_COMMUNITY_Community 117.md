@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 117
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Rgb]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()]] - code - src/components/ZyxDock.tsx
+- [[squish()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[smokeTones.ts]] - degree 16, connects to 6 communities
-- [[SmokeTone]] - degree 6, connects to 3 communities
-- [[SMOKE_TONES]] - degree 3, connects to 2 communities
-- [[smokePalette()]] - degree 5, connects to 1 community
-- [[SMOKE_COLORS]] - degree 2, connects to 1 community
+- [[ZyxDock()]] - degree 20, connects to 8 communities
+- [[DockTab()]] - degree 4, connects to 2 communities
+- [[onBubbleHold()]] - degree 2, connects to 1 community

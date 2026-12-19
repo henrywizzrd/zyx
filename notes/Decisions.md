@@ -2,6 +2,8 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-19 — Test glass section removed. Glass type gains "Glass for all" (4th choice): cards and every button, coloured ones too, are glass; Android uses ColorOS 17 for all. iOS dock and mini player in Liquid use Apple's glass as in the native app.
+
 - 2026-12-16 — Real iOS glass dropped; "Liquid" drawn with the app's own glass. Glass speed-up trials live in Theme Studio › Default › "Test glass" and must not affect the existing glass.
 - 2026-12-16 — Android glass: keep the ColorOS 17 look and make it smoother; a generic frosted look was rejected.
 - 2026-12-15 — Bug fixes for v1.4.0 go out as a v1.4.1 build, not as an OTA update.

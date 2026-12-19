@@ -8,29 +8,29 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_1]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
+- [[Donation]] - code - src/data/donations.ts
+- [[Funding]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
+- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[build()_2]] - code - src/data/donations.ts
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[note()]] - code - src/screens/SupportScreen.tsx
+- [[num()_1]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[plain()_1]] - code - src/screens/SupportScreen.tsx
+- [[readFundingCache()]] - code - src/data/donations.ts
+- [[ref_assets_support_vcb_qr_only_png]] - concept
+- [[sb()_8]] - code - src/data/donations.ts
+- [[skin()]] - code - src/screens/SupportScreen.tsx
+- [[statementHint()]] - code - src/screens/SupportScreen.tsx
+- [[styles_76]] - code - src/screens/SupportScreen.tsx
+- [[title()]] - code - src/screens/SupportScreen.tsx
+- [[usd()_1]] - code - src/screens/SupportScreen.tsx
+- [[wayTile()]] - code - src/screens/SupportScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,37 +40,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 63, connects to 25 communities
-- [[SmokeSky()]] - degree 9, connects to 3 communities
-- [[LeafCanvas()]] - degree 12, connects to 2 communities
-- [[SnowCanvas()]] - degree 11, connects to 2 communities
-- [[OceanCanvas()]] - degree 9, connects to 2 communities
+- [[SupportScreen.tsx]] - degree 41, connects to 14 communities
+- [[SupportScreen()]] - degree 18, connects to 4 communities
+- [[donations.ts]] - degree 15, connects to 3 communities
+- [[fetchFunding()]] - degree 10, connects to 2 communities
+- [[readFundingCache()]] - degree 6, connects to 2 communities

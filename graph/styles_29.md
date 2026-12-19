@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/FeedScreen.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
 community: "Community 2"
-location: "L75"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[FeedScreen.tsx]] - `contains` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/channel.ts"
 type: "code"
-community: "Community 57"
+community: "Community 25"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_25
 ---
 
 # channel.ts
@@ -15,4 +15,4 @@ tags:
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[isStableBuild()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_25

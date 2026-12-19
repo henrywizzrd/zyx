@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 81"
+community: "Community 86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_86
 ---
 
 # public.device_logs
@@ -15,4 +15,4 @@ tags:
 - [[public.refresh_player_wanted()]] - `reads_from` [EXTRACTED]
 - [[public.upload_problem_log()]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_86

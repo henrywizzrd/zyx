@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 13"
+community: "Community 59"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_59
 ---
 
 # hapticTick()
@@ -18,7 +18,7 @@ tags:
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[DetentSlider()]] - `indirect_call` [INFERRED]
 - [[DetentSlider.tsx]] - `imports` [EXTRACTED]
 - [[GenresStep.tsx]] - `imports` [EXTRACTED]
@@ -31,14 +31,14 @@ tags:
 - [[Story()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_5]] - `calls` [EXTRACTED]
-- [[follow()]] - `indirect_call` [INFERRED]
+- [[add()_3]] - `calls` [EXTRACTED]
+- [[follow()_1]] - `indirect_call` [INFERRED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
-- [[seg()]] - `calls` [EXTRACTED]
-- [[set()_1]] - `indirect_call` [INFERRED]
-- [[toggle()_4]] - `calls` [EXTRACTED]
+- [[seg()_3]] - `calls` [EXTRACTED]
+- [[set()_5]] - `indirect_call` [INFERRED]
+- [[toggle()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 105
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[PRESETS]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
+- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[face()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[flake()]] - code - src/components/ThemeArt.tsx
+- [[presets.ts]] - code - src/theme/presets.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,24 +30,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 16, connects to 8 communities
-- [[ref_expo_image]] - degree 6, connects to 5 communities
-- [[PageBackdrop()]] - degree 8, connects to 2 communities
-- [[isSkin()]] - degree 8, connects to 2 communities
-- [[PopPattern()]] - degree 5, connects to 2 communities
+- [[presets.ts]] - degree 17, connects to 9 communities
+- [[Palette]] - degree 8, connects to 6 communities
+- [[ThemePresetId]] - degree 9, connects to 5 communities
+- [[ThemeArt.tsx]] - degree 7, connects to 3 communities
+- [[AmbientPresetId]] - degree 6, connects to 3 communities

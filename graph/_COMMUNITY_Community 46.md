@@ -1,41 +1,45 @@
 ---
 type: community
-members: 28
+members: 32
 ---
 
 # Community 46
 
-**Members:** 28 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[ProfileCard]] - code - src/data/community.ts
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[UserRow]] - code - src/data/community.ts
-- [[add()_2]] - code - src/components/QrScanner.tsx
-- [[add()_3]] - code - src/components/QrSheet.tsx
-- [[cam()]] - code - src/components/QrScanner.tsx
-- [[follow()_1]] - code - src/components/RoomsPanel.tsx
-- [[ref_expo_camera]] - concept
-- [[ref_expo_clipboard]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[set()_4]] - code - src/components/QrScanner.tsx
-- [[set()_5]] - code - src/components/QrSheet.tsx
-- [[setFollow()]] - code - src/data/community.ts
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[styles_59]] - code - src/components/QrScanner.tsx
-- [[styles_60]] - code - src/components/QrSheet.tsx
-- [[subs_14]] - code - src/components/QrScanner.tsx
-- [[subs_15]] - code - src/components/QrSheet.tsx
-- [[toggle()_3]] - code - src/components/RoomPopups.tsx
-- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
-- [[useOpen()]] - code - src/components/QrScanner.tsx
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
+- [[Cell()_1]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_6]] - code - src/components/Reorderable.tsx
+- [[Props_7]] - code - src/components/ReorderableScrollView.tsx
+- [[Rect]] - code - src/components/gridLayout.ts
+- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
+- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
+- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[Size]] - code - src/components/ScreenSize.tsx
+- [[SizeContext]] - code - src/components/ScreenSize.tsx
+- [[begin()_2]] - code - src/components/Reorderable.tsx
+- [[cell()_2]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[styles_64]] - code - src/components/Reorderable.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,33 +49,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 8 edges to [[_COMMUNITY_Community 65]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[QrSheet.tsx]] - degree 45, connects to 20 communities
-- [[QrScanner.tsx]] - degree 33, connects to 11 communities
-- [[setFollow()]] - degree 16, connects to 5 communities
-- [[ProfileCard]] - degree 5, connects to 2 communities
-- [[QrSheetHost()]] - degree 4, connects to 2 communities
+- [[ScreenSize.tsx]] - degree 30, connects to 22 communities
+- [[Reorderable.tsx]] - degree 30, connects to 10 communities
+- [[ReorderableScrollView.tsx]] - degree 19, connects to 9 communities
+- [[Reorderable()]] - degree 18, connects to 8 communities
+- [[ReorderableScrollView()]] - degree 13, connects to 7 communities

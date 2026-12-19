@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 48"
+community: "Community 46"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_46
 ---
 
 # ScreenSizeProvider()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ScreenSize.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[ImportScreen.tsx]] - `contains` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

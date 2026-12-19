@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 52"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_52
 ---
 
 # CardDeck()
@@ -18,8 +18,8 @@ tags:
 - [[MuseumScreen()]] - `calls` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyPlaylists()_1]] - `calls` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_52

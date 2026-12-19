@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 99"
+community: "Community 62"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_62
 ---
 
 # donations.ts
@@ -18,7 +18,7 @@ tags:
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TopDonor]] - `contains` [EXTRACTED]
-- [[build()_3]] - `contains` [EXTRACTED]
+- [[build()_2]] - `contains` [EXTRACTED]
 - [[cacheGet()]] - `imports` [EXTRACTED]
 - [[cacheSet()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
@@ -26,6 +26,6 @@ tags:
 - [[num()_1]] - `contains` [EXTRACTED]
 - [[opt()]] - `contains` [EXTRACTED]
 - [[readFundingCache()]] - `contains` [EXTRACTED]
-- [[sb()_12]] - `contains` [EXTRACTED]
+- [[sb()_8]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_62

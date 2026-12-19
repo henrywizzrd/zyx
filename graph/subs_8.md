@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 32"
-location: "L39"
+community: "Community 25"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_25
 ---
 
 # subs
 
 ## Connections
-- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[perfFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_25

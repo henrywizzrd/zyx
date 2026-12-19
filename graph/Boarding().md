@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 1"
 location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_1
 ---
 
 # Boarding()
 
 ## Connections
-- [[Avatar()_1]] - `calls` [EXTRACTED]
+- [[Avatar()]] - `calls` [EXTRACTED]
 - [[Bars()]] - `calls` [EXTRACTED]
 - [[CountUp()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[usePal()]] - `calls` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_1

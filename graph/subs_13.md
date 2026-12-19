@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/homeEvents.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 45"
-location: "L2"
+community: "Community 34"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_34
 ---
 
 # subs
 
 ## Connections
-- [[homeEvents.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_34

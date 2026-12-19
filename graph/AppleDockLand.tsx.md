@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 35"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_35
 ---
 
 # AppleDockLand.tsx
@@ -27,9 +27,9 @@ tags:
 - [[SNAP_1]] - `contains` [EXTRACTED]
 - [[SQUISH_2]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
-- [[Tab_3]] - `contains` [EXTRACTED]
+- [[Tab_2]] - `contains` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ViewRef]] - `imports` [EXTRACTED]
@@ -52,10 +52,10 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[requestSearchFocus()]] - `imports` [EXTRACTED]
 - [[searchFocus.ts]] - `imports_from` [EXTRACTED]
-- [[styles_43]] - `contains` [EXTRACTED]
+- [[styles_54]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_35

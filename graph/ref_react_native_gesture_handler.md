@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 26"
+community: "Community 107"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_107
 ---
 
 # ref_react_native_gesture_handler
@@ -34,4 +34,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Community_107

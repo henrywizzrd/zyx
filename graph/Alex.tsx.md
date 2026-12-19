@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_82
 ---
 
 # Alex.tsx
@@ -47,4 +47,4 @@ tags:
 - [[useAlexReaction()]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_82

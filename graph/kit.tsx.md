@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_23
 ---
 
 # kit.tsx
@@ -25,7 +25,7 @@ tags:
 - [[DotPill()]] - `contains` [EXTRACTED]
 - [[DotTitle()]] - `contains` [EXTRACTED]
 - [[DotTray()]] - `contains` [EXTRACTED]
-- [[Dots()_1]] - `contains` [EXTRACTED]
+- [[Dots()]] - `contains` [EXTRACTED]
 - [[EASE_IN_OUT]] - `imports` [EXTRACTED]
 - [[EASE_OUT]] - `imports` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[NeedleStep.tsx]] - `imports_from` [EXTRACTED]
 - [[OB]] - `contains` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
-- [[PopButton()_1]] - `contains` [EXTRACTED]
+- [[PopButton()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Vinyl()]] - `contains` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_12]] - `contains` [EXTRACTED]
+- [[styles_33]] - `contains` [EXTRACTED]
 - [[useDot()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_23

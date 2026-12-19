@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1089"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # usePlayerPick()
@@ -72,7 +72,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sync()]] - `calls` [EXTRACTED]
+- [[Sync()_1]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -88,4 +88,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

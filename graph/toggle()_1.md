@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L114"
+community: "Community 14"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_14
 ---
 
 # toggle()
 
 ## Connections
-- [[CreateRoomScreen()]] - `contains` [EXTRACTED]
+- [[EditHome()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_14

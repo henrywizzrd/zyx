@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/theme/effects/shaders.ts"
 type: "code"
-community: "Community 64"
-location: "L12"
+community: "Community 43"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_43
 ---
 
 # cache
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[shaders.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_43

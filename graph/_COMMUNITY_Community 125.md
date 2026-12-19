@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 125
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
-- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
-- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
-- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
-- [[dot-toast()]] - code - src/components/ActionSheet.tsx
-- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
+- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
+- [[pick()_3]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[Ctx_1]] - degree 6, connects to 1 community
+- [[AppIconScreen()]] - degree 17, connects to 5 communities
+- [[pick()_3]] - degree 6, connects to 2 communities
+- [[wordIconId()]] - degree 5, connects to 2 communities
+- [[appIconPending()]] - degree 3, connects to 2 communities
+- [[iconTile()]] - degree 5, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 50"
 location: "L374"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_50
 ---
 
 # PopupHeader()
@@ -17,11 +17,11 @@ tags:
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[PeoplePopup()]] - `calls` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[QueuePopup()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_50

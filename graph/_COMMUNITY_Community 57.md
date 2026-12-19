@@ -1,37 +1,39 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # Community 57
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
-- [[Filter_2]] - code - src/screens/LogScreen.tsx
-- [[Flags_1]] - code - src/debug/vinylFlags.ts
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[flags_3]] - code - src/debug/vinylFlags.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()_1]] - code - src/debug/vinylFlags.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[styles_72]] - code - src/screens/LogScreen.tsx
-- [[subs_18]] - code - src/debug/vinylFlags.ts
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[ACCENTS]] - code - src/theme/accents.ts
+- [[ACCENT_IDS]] - code - src/theme/accents.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[Edge]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Shade]] - code - src/theme/accents.ts
+- [[Side]] - code - src/theme/types.ts
+- [[TabId]] - code - src/theme/types.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[accents.ts]] - code - src/theme/accents.ts
+- [[types.ts]] - code - src/theme/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,36 +43,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 58]]
-- 9 edges to [[_COMMUNITY_Community 54]]
-- 9 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 91]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 19 edges to [[_COMMUNITY_Community 38]]
+- 11 edges to [[_COMMUNITY_Community 105]]
+- 8 edges to [[_COMMUNITY_Community 64]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 128]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 21 communities
-- [[vinylFlags.ts]] - degree 19, connects to 8 communities
-- [[ref_expo_updates]] - degree 8, connects to 5 communities
-- [[useVinylFlags()]] - degree 7, connects to 3 communities
-- [[ref_sentry_react_native]] - degree 6, connects to 3 communities
+- [[types.ts]] - degree 54, connects to 17 communities
+- [[accents.ts]] - degree 15, connects to 8 communities
+- [[Theme]] - degree 15, connects to 5 communities
+- [[MiniAnchor]] - degree 8, connects to 5 communities
+- [[GlassMaterial]] - degree 7, connects to 4 communities

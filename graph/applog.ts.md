@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 54"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_13
 ---
 
 # applog.ts
@@ -74,7 +74,7 @@ tags:
 - [[discImage.ts]] - `imports_from` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[flushLog()]] - `contains` [EXTRACTED]
-- [[fmtTime()_1]] - `contains` [EXTRACTED]
+- [[fmtTime()]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getDayLines()]] - `contains` [EXTRACTED]
@@ -95,10 +95,10 @@ tags:
 - [[markCrash()]] - `contains` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
-- [[notify()_1]] - `contains` [EXTRACTED]
+- [[notify()]] - `contains` [EXTRACTED]
 - [[p2()]] - `contains` [EXTRACTED]
 - [[pad()]] - `contains` [EXTRACTED]
-- [[pending_2]] - `contains` [EXTRACTED]
+- [[pending_1]] - `contains` [EXTRACTED]
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
 - [[persistPending()]] - `contains` [EXTRACTED]
 - [[previousSession]] - `contains` [EXTRACTED]
@@ -116,10 +116,10 @@ tags:
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_17]] - `contains` [EXTRACTED]
+- [[subs_5]] - `contains` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useLog()]] - `contains` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_13

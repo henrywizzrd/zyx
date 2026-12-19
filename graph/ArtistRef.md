@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # ArtistRef
@@ -16,4 +16,4 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[homeData.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

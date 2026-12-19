@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[MaskedView_11]] - code - src/screens/UserScreen.tsx
-- [[Post]] - code - src/data/social.ts
-- [[UserScreen()]] - code - src/screens/UserScreen.tsx
-- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
-- [[applyPatch()]] - code - src/data/community.ts
-- [[cover()_3]] - code - src/screens/UserScreen.tsx
-- [[feedKey()]] - code - src/components/FeedList.tsx
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[listenTogether()]] - code - src/screens/UserScreen.tsx
-- [[load()_3]] - code - src/screens/UserScreen.tsx
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[score()_2]] - code - src/components/FeedList.tsx
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[styles_80]] - code - src/screens/UserScreen.tsx
-- [[useFeed()]] - code - src/components/FeedList.tsx
-- [[userLink()]] - code - src/data/shareLink.ts
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[listeners_5]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[oauthRedirect()]] - code - src/data/auth.ts
+- [[ref_expo_application]] - concept
+- [[setState()_1]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[styles_79]] - code - src/components/AppGateLock.tsx
+- [[subscribe()_1]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,37 +38,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 41]]
-- 12 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 80]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[UserScreen.tsx]] - degree 60, connects to 25 communities
-- [[UserScreen()]] - degree 28, connects to 12 communities
-- [[FeedList.tsx]] - degree 13, connects to 5 communities
-- [[Post]] - degree 11, connects to 5 communities
-- [[userLink()]] - degree 9, connects to 5 communities
+- [[AppGateLock.tsx]] - degree 22, connects to 10 communities
+- [[appGate.ts]] - degree 23, connects to 7 communities
+- [[AppGateLock()]] - degree 10, connects to 4 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[loadSavedGate()]] - degree 6, connects to 1 community

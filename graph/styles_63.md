@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FollowerStack.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 5"
-location: "L69"
+community: "Community 45"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_45
 ---
 
 # styles
 
 ## Connections
-- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_45

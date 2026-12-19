@@ -1,18 +1,27 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 66"
-location: "L16"
+community: "Community 4"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_4
 ---
 
 # start()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `calls` [EXTRACTED]
+- [[ImportScreen()]] - `contains` [EXTRACTED]
+- [[addToPlaylist()]] - `calls` [EXTRACTED]
+- [[createPlaylist()]] - `calls` [EXTRACTED]
+- [[fetchSoundCloudList()]] - `calls` [EXTRACTED]
+- [[fetchSpotifyList()]] - `calls` [EXTRACTED]
+- [[importYouTube()]] - `calls` [EXTRACTED]
+- [[isSoundCloudLink()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[matchAll()]] - `calls` [EXTRACTED]
+- [[parseYouTubeList()]] - `calls` [EXTRACTED]
+- [[setPlaylistDescription()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_4

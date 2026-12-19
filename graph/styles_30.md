@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/kit/LibrarySwitch.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
 community: "Community 20"
-location: "L163"
+location: "L888"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

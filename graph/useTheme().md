@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 14"
 location: "L472"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_14
 ---
 
 # useTheme()
@@ -28,7 +28,7 @@ tags:
 - [[AlexScreen()]] - `calls` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[Ambient.tsx]] - `imports` [EXTRACTED]
-- [[AmbientEffect()]] - `calls` [EXTRACTED]
+- [[AmbientEffect()_1]] - `calls` [EXTRACTED]
 - [[AppBackground()]] - `calls` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports` [EXTRACTED]
 - [[AppGateLock()]] - `calls` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[Chip()_1]] - `calls` [EXTRACTED]
+- [[Chip()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CloseIcon()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
@@ -72,8 +72,8 @@ tags:
 - [[CountryPicker()]] - `calls` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[CoverBackdrop()]] - `calls` [EXTRACTED]
-- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverCropper()]] - `calls` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
@@ -154,7 +154,7 @@ tags:
 - [[MediaCard()]] - `calls` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
-- [[Mini()]] - `calls` [EXTRACTED]
+- [[Mini()_1]] - `calls` [EXTRACTED]
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
 - [[MomentsSection()]] - `calls` [EXTRACTED]
@@ -190,7 +190,7 @@ tags:
 - [[PlaylistRow()]] - `calls` [EXTRACTED]
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
@@ -215,7 +215,7 @@ tags:
 - [[QueueSheet()]] - `calls` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[RangeChips()]] - `calls` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[RecentCard()]] - `calls` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[Recommended()]] - `calls` [EXTRACTED]
@@ -233,7 +233,7 @@ tags:
 - [[RoomTicket.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_6]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -247,7 +247,7 @@ tags:
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
-- [[Seg()_3]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
@@ -272,6 +272,8 @@ tags:
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ThemePreview()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
 - [[ThemeScene()]] - `calls` [EXTRACTED]
@@ -280,7 +282,7 @@ tags:
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
-- [[Toggle()_5]] - `calls` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -306,4 +308,4 @@ tags:
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_14

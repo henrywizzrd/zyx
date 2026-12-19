@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 120"
+community: "Community 131"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_131
 ---
 
 # ref_supabase_supabase_js
@@ -16,4 +16,4 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_120
+#graphify/concept #graphify/EXTRACTED #community/Community_131

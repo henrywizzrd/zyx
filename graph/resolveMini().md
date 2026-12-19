@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 25"
+community: "Community 64"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_64
 ---
 
 # resolveMini()
@@ -22,4 +22,4 @@ tags:
 - [[miniSize()]] - `calls` [EXTRACTED]
 - [[out()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_64

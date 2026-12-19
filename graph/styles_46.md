@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 3"
-location: "L109"
+community: "Community 31"
+location: "L354"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_31
 ---
 
 # styles
 
 ## Connections
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_31

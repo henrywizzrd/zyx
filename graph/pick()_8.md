@@ -1,19 +1,20 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 78"
-location: "L199"
+community: "Community 52"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_52
 ---
 
 # pick()
 
 ## Connections
-- [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[chooseUsername()]] - `calls` [EXTRACTED]
-- [[errText()]] - `calls` [EXTRACTED]
+- [[EditProfileScreen()]] - `contains` [EXTRACTED]
+- [[holdPortrait()]] - `calls` [EXTRACTED]
+- [[pickProfileImage()]] - `calls` [EXTRACTED]
+- [[releasePortrait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_52

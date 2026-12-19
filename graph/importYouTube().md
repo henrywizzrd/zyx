@@ -17,7 +17,7 @@ tags:
 - [[createPlaylist()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[setPlaylistDescription()]] - `calls` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 97"
-location: "L74"
+community: "Community 4"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_4
 ---
 
 # rename()
 
 ## Connections
-- [[AlexScreen()]] - `contains` [EXTRACTED]
-- [[setAlexLook()]] - `calls` [EXTRACTED]
+- [[CollectionScreen()]] - `contains` [EXTRACTED]
+- [[renamePlaylist()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_4

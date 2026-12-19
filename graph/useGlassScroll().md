@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/scrollContext.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 88"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_88
 ---
 
 # useGlassScroll()
@@ -16,4 +16,4 @@ tags:
 - [[Lens.tsx]] - `imports` [EXTRACTED]
 - [[scrollContext.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_88

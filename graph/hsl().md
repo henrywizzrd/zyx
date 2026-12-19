@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/collection/globeTexture.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 7"
-location: "L35"
+community: "Community 103"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_103
 ---
 
 # hsl()
 
 ## Connections
-- [[dot-paintCard()]] - `calls` [EXTRACTED]
-- [[f()_4]] - `contains` [EXTRACTED]
-- [[globeTexture.ts]] - `contains` [EXTRACTED]
+- [[build()]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[f()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_103

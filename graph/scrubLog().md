@@ -15,6 +15,6 @@ tags:
 - [[blackbox.ts]] - `contains` [EXTRACTED]
 - [[dayText()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
-- [[send()_4]] - `calls` [EXTRACTED]
+- [[send()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

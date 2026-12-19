@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 54"
+community: "Community 13"
 location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_13
 ---
 
 # clearLog()
@@ -17,8 +17,8 @@ tags:
 - [[cacheDel()]] - `calls` [EXTRACTED]
 - [[cacheSet()]] - `calls` [EXTRACTED]
 - [[chunkKey()]] - `calls` [EXTRACTED]
-- [[clear()_1]] - `indirect_call` [INFERRED]
+- [[clear()]] - `indirect_call` [INFERRED]
 - [[loadDays()]] - `calls` [EXTRACTED]
-- [[notify()_1]] - `calls` [EXTRACTED]
+- [[notify()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_13

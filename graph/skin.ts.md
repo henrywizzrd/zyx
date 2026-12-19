@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 98"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_2
 ---
 
 # skin.ts
@@ -55,11 +55,12 @@ tags:
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_6]] - `contains` [EXTRACTED]
+- [[cache_3]] - `contains` [EXTRACTED]
 - [[isMat()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `contains` [EXTRACTED]
 - [[matChip()]] - `contains` [EXTRACTED]
@@ -73,4 +74,4 @@ tags:
 - [[skinMode]] - `contains` [EXTRACTED]
 - [[skinPalette()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_2

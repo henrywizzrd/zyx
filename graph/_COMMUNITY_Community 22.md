@@ -1,63 +1,58 @@
 ---
 type: community
-members: 50
+members: 45
 ---
 
 # Community 22
 
-**Members:** 50 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_1]] - code - src/screens/VinylPlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE]] - code - src/screens/VinylPlayer.tsx
-- [[Rgb_1]] - code - src/theme/coverGradient.ts
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[build()]] - code - src/theme/effects/discImage.ts
-- [[cache_2]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/theme/coverGradient.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[f()_2]] - code - src/theme/coverGradient.ts
-- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()]] - code - src/screens/VinylPlayer.tsx
-- [[styles_37]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[toHsl()]] - code - src/theme/coverGradient.ts
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()]] - code - src/music/ytmusic.ts
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[clean()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,32 +62,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 12]]
-- 10 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_Community 121]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 20 communities
-- [[VinylPlayer]] - degree 23, connects to 6 communities
-- [[VinylArc]] - degree 12, connects to 4 communities
-- [[coverGradient.ts]] - degree 15, connects to 3 communities
-- [[discImage.ts]] - degree 10, connects to 3 communities
+- [[ytmusic.ts]] - degree 81, connects to 14 communities
+- [[searchPlaylists()]] - degree 7, connects to 2 communities
+- [[getBrowseSession()]] - degree 14, connects to 1 community
+- [[getUpNext()]] - degree 4, connects to 1 community
+- [[rawShelves()]] - degree 3, connects to 1 community

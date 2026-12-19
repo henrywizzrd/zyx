@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/toastBridge.ts"
 type: "code"
-community: "Community 34"
+community: "Community 21"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_21
 ---
 
 # setToastImpl()
@@ -16,4 +16,4 @@ tags:
 - [[ActionSheetProvider()]] - `calls` [EXTRACTED]
 - [[toastBridge.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_21

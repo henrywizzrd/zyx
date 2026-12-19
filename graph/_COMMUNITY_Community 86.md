@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 86
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[GateState]] - code - src/data/appGate.ts
-- [[OPEN]] - code - src/data/appGate.ts
-- [[Saved]] - code - src/data/appGate.ts
-- [[appBuildNumber()]] - code - src/data/appGate.ts
-- [[appGate.ts]] - code - src/data/appGate.ts
-- [[channelName()]] - code - src/data/appGate.ts
-- [[check()]] - code - src/data/appGate.ts
-- [[getState()]] - code - src/data/appGate.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[listeners_6]] - code - src/data/appGate.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[ref_expo_application]] - concept
-- [[setState()_1]] - code - src/data/appGate.ts
-- [[subscribe()_2]] - code - src/data/appGate.ts
-- [[useAppGate()]] - code - src/data/appGate.ts
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[authenticated]] - code
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,20 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[appGate.ts]] - degree 23, connects to 8 communities
-- [[check()]] - degree 7, connects to 3 communities
-- [[useAppGate()]] - degree 5, connects to 1 community
-- [[appBuildNumber()]] - degree 4, connects to 1 community
-- [[channelName()]] - degree 4, connects to 1 community
+- [[authenticated]] - degree 3, connects to 2 communities
+- [[public.note_player_wanted()]] - degree 6, connects to 1 community

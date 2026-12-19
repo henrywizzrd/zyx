@@ -1,20 +1,22 @@
 ---
 type: community
-members: 7
+members: 9
 ---
 
 # Community 119
 
-**Members:** 7 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[ref_expo_video]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,19 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 9, connects to 7 communities
-- [[getAudioOnce()]] - degree 6, connects to 2 communities
-- [[getAudio()]] - degree 4, connects to 2 communities
-- [[loadPreferredClient()]] - degree 3, connects to 1 community
-- [[rememberClient()]] - degree 3, connects to 1 community
+- [[AppBackground.tsx]] - degree 16, connects to 7 communities
+- [[PageBackdrop()]] - degree 8, connects to 2 communities
+- [[isSkin()]] - degree 8, connects to 2 communities
+- [[PopPattern()]] - degree 5, connects to 2 communities
+- [[AppBackground()]] - degree 8, connects to 1 community

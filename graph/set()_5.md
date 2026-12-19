@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 46"
-location: "L31"
+community: "Community 36"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_36
 ---
 
 # set()
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[Slider()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_36

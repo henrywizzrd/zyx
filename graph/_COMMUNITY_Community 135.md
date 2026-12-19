@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 135
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[squish()_1]] - degree 3, connects to 1 community
+- [[Ctx_1]] - degree 6, connects to 1 community

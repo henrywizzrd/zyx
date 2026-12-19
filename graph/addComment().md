@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 41"
+community: "Community 8"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_8
 ---
 
 # addComment()
@@ -15,7 +15,7 @@ tags:
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[requireAccount()]] - `calls` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
-- [[send()_2]] - `calls` [EXTRACTED]
+- [[sb()_10]] - `calls` [EXTRACTED]
+- [[send()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_8

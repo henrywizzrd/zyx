@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/GenreScreen.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 41"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_41
 ---
 
 # GenreScreen()
@@ -15,11 +15,11 @@ tags:
 - [[GenreScreen.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[cachedGenre()]] - `calls` [EXTRACTED]
 - [[loadGenre()]] - `calls` [EXTRACTED]
-- [[openCard()_2]] - `contains` [EXTRACTED]
+- [[openCard()_1]] - `contains` [EXTRACTED]
 - [[playGenre()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_41

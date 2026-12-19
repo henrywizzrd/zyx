@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 53"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_53
 ---
 
 # CardFrameOverlay()
@@ -23,4 +23,4 @@ tags:
 - [[SwingPart()]] - `calls` [EXTRACTED]
 - [[useFxClock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_53

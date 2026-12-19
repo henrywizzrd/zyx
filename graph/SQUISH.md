@@ -2,7 +2,7 @@
 source_file: "src/components/Tap.tsx"
 type: "code"
 community: "Community 2"
-location: "L24"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED

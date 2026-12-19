@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 88
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[EYES_1]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_2]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[PressScaleCtx]] - code - src/components/pressScale.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
+- [[pressScale.ts]] - code - src/components/pressScale.ts
+- [[show()]] - code - src/components/glass/Lens.tsx
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,20 +33,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
-- [[fxClock.ts]] - degree 7, connects to 4 communities
-- [[AlexPixel]] - degree 6, connects to 3 communities
-- [[tabFade.ts]] - degree 6, connects to 3 communities
-- [[Alex2D]] - degree 8, connects to 2 communities
+- [[materials.ts]] - degree 18, connects to 7 communities
+- [[Lens.tsx]] - degree 20, connects to 6 communities
+- [[pressScale.ts]] - degree 5, connects to 2 communities
+- [[useGlassLayer()]] - degree 4, connects to 2 communities
+- [[Lens()]] - degree 6, connects to 1 community

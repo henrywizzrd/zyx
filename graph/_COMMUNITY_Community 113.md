@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 113
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[DUR]] - code - src/theme/motion.ts
-- [[EASE_OUT]] - code - src/theme/motion.ts
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[popIn()_1]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[timing]] - code - src/theme/motion.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[card()_1]] - code - src/components/AccountDrawer.tsx
+- [[close()]] - code - src/components/AccountDrawer.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
+- [[finish()_1]] - code - src/components/AccountDrawer.tsx
+- [[go()_1]] - code - src/components/AccountDrawer.tsx
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_1]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_1]] - code - src/components/AccountDrawer.tsx
+- [[row()_1]] - code - src/components/AccountDrawer.tsx
+- [[tile()]] - code - src/components/AccountDrawer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,25 +28,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[motion.ts]] - degree 25, connects to 12 communities
-- [[EASE_OUT]] - degree 17, connects to 12 communities
-- [[EASE_SHEET]] - degree 3, connects to 2 communities
-- [[popIn()_1]] - degree 2, connects to 1 community
-- [[SPRING_SETTLE]] - degree 2, connects to 1 community
+- [[AccountDrawer()]] - degree 30, connects to 10 communities
+- [[tile()]] - degree 6, connects to 1 community
+- [[mini()]] - degree 5, connects to 1 community
+- [[row()_1]] - degree 2, connects to 1 community

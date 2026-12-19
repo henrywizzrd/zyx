@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ArtistCard.tsx"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 53"
-location: "L77"
+community: "Community 5"
+location: "L451"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_5

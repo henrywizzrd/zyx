@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
-- [[add()_1]] - `contains` [EXTRACTED]
+- [[add()_2]] - `contains` [EXTRACTED]
 - [[getLikedTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]

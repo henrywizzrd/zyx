@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 14"
 location: "L907"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_14
 ---
 
 # HomeScreen()
@@ -37,7 +37,7 @@ tags:
 - [[onHomeReselect()]] - `calls` [EXTRACTED]
 - [[openHomeFilter()]] - `contains` [EXTRACTED]
 - [[registerBenchScroll()]] - `calls` [EXTRACTED]
-- [[render()_1]] - `contains` [EXTRACTED]
+- [[render()]] - `contains` [EXTRACTED]
 - [[setDockCollapsed()]] - `calls` [EXTRACTED]
 - [[setTab()]] - `contains` [EXTRACTED]
 - [[switchEnter()]] - `contains` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_14

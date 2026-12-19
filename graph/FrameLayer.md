@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frameLayers.ts"
 type: "code"
-community: "Community 68"
+community: "Community 72"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_72
 ---
 
 # FrameLayer
@@ -15,4 +15,4 @@ tags:
 - [[AvatarFrame.tsx]] - `imports` [EXTRACTED]
 - [[frameLayers.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_72

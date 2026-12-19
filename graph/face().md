@@ -1,21 +1,18 @@
 ---
-source_file: "src/components/T.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L15"
+community: "Community 105"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_105
 ---
 
 # face()
 
 ## Connections
-- [[LoopPost]] - `calls` [EXTRACTED]
-- [[T.tsx]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[TextInput()]] - `calls` [EXTRACTED]
-- [[fontsLoaded()]] - `calls` [EXTRACTED]
+- [[GlassTile()]] - `contains` [EXTRACTED]
+- [[ThemeArt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_105

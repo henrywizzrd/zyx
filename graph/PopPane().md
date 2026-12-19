@@ -1,29 +1,29 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 9"
-location: "L564"
+community: "Community 11"
+location: "L550"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_11
 ---
 
 # PopPane()
 
 ## Connections
 - [[Group()]] - `calls` [EXTRACTED]
-- [[Row()_6]] - `calls` [EXTRACTED]
-- [[Seg()_3]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
+- [[Seg()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[Toggle()_5]] - `calls` [EXTRACTED]
-- [[pick()_9]] - `contains` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
+- [[pick()_2]] - `contains` [EXTRACTED]
 - [[popSystemTheme()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_11

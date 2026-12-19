@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/sleepTimerSheet.ts"
 type: "code"
-community: "Community 15"
+community: "Community 9"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_9
 ---
 
 # PRESETS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[sleepTimerSheet.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_9

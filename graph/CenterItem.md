@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 45"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_45
 ---
 
 # CenterItem
 
 ## Connections
-- [[dot-run()]] - `method` [EXTRACTED]
+- [[dot-run()_3]] - `method` [EXTRACTED]
 - [[CenterMenu.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_45

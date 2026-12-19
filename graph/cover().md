@@ -1,20 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 29"
-location: "L283"
+community: "Community 104"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_104
 ---
 
 # cover()
 
 ## Connections
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[iconCover()]] - `calls` [EXTRACTED]
-- [[popThumb()]] - `calls` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
+- [[card()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_104

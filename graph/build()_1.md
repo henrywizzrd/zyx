@@ -1,24 +1,21 @@
 ---
-source_file: "src/components/SpaceLyrics.tsx"
+source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 75"
-location: "L70"
+community: "Community 18"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_18
 ---
 
 # build()
 
 ## Connections
-- [[SpaceLyrics()]] - `calls` [EXTRACTED]
-- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
-- [[mul()]] - `calls` [EXTRACTED]
-- [[rnd()_3]] - `calls` [EXTRACTED]
-- [[rx()]] - `calls` [EXTRACTED]
-- [[ry()]] - `calls` [EXTRACTED]
-- [[rz()]] - `calls` [EXTRACTED]
-- [[tr()]] - `calls` [EXTRACTED]
+- [[discImage()]] - `calls` [EXTRACTED]
+- [[discImage.ts]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_18

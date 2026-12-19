@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 22"
+community: "Community 18"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_18
 ---
 
 # discPad
@@ -15,4 +15,4 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[discImage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_18

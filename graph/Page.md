@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 108"
+community: "Community 34"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_34
 ---
 
 # Page
@@ -15,4 +15,4 @@ tags:
 - [[Nav.tsx]] - `contains` [EXTRACTED]
 - [[shareLink.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_34

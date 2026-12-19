@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 124
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Branch]] - code - src/theme/effects/snowflakes.ts
-- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
-- [[arm()]] - code - src/theme/effects/snowflakes.ts
-- [[f()_1]] - code - src/theme/effects/snowflakes.ts
-- [[flake()_1]] - code - src/theme/effects/snowflakes.ts
-- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
-- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexScroll]] - code - src/data/alexEyes.ts
+- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
+- [[subs_4]] - code - src/data/alexEyes.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +25,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[snowflakes.ts]] - degree 9, connects to 2 communities
-- [[FLAKE_SVGS]] - degree 3, connects to 2 communities
+- [[alexEyes.ts]] - degree 16, connects to 8 communities
+- [[scrollContext.tsx]] - degree 13, connects to 8 communities
+- [[alexScroll]] - degree 4, connects to 2 communities
+- [[useAlexReaction()]] - degree 3, connects to 1 community
+- [[AlexReaction]] - degree 2, connects to 1 community

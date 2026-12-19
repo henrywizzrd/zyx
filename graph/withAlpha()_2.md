@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/PostCard.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 70"
-location: "L262"
+community: "Community 80"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_80
 ---
 
 # withAlpha()
 
 ## Connections
-- [[PostCard()]] - `calls` [EXTRACTED]
-- [[PostCard.tsx]] - `contains` [EXTRACTED]
+- [[FloatingDock()]] - `calls` [EXTRACTED]
+- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_80

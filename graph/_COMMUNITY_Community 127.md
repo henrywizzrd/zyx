@@ -1,19 +1,21 @@
 ---
 type: community
-members: 6
+members: 8
 ---
 
 # Community 127
 
-**Members:** 6 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_2]] - code - src/theme/effects/snowflakes.ts
+- [[flake()_1]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[public.comment_likes]] - degree 4, connects to 1 community
-- [[post_comments_same_post]] - degree 3, connects to 1 community
-- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
-- [[post_comments_parent]] - degree 2, connects to 1 community
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[drawFlake()]] - degree 5, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 109
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_1]] - code - src/data/notifications.ts
-- [[set()]] - code - src/data/notifications.ts
-- [[subs]] - code - src/data/notifications.ts
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[EYES_1]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[rgbOf()]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,18 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[notifications.ts]] - degree 20, connects to 7 communities
-- [[markAllRead()]] - degree 7, connects to 3 communities
-- [[fetchNotifications()]] - degree 5, connects to 2 communities
-- [[refreshUnread()]] - degree 4, connects to 2 communities
-- [[sb()_1]] - degree 5, connects to 1 community
+- [[AlexFlat.tsx]] - degree 23, connects to 8 communities
+- [[AlexPixel]] - degree 6, connects to 3 communities
+- [[Alex2D]] - degree 8, connects to 2 communities

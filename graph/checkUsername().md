@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 78"
+community: "Community 15"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_15
 ---
 
 # checkUsername()
@@ -15,4 +15,4 @@ tags:
 - [[AuthScreen()]] - `contains` [EXTRACTED]
 - [[usernameExists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_15

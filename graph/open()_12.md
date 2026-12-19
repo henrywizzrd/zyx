@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 61"
-location: "L119"
+community: "Community 83"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_83
 ---
 
 # open()
 
 ## Connections
-- [[PlayerItem()]] - `contains` [EXTRACTED]
+- [[AlexBubble()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_83

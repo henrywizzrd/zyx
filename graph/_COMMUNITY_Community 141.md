@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 141
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
+- [[dot-onClose()_1]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_141
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[Props_2]] - degree 4, connects to 1 community

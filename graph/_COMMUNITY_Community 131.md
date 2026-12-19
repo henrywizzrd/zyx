@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 131
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[db_1]] - code - scripts/ci/lab-prune.js
+- [[fs_5]] - code - scripts/ci/lab-prune.js
+- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
+- [[listAll()]] - code - scripts/ci/lab-prune.js
+- [[manifest()]] - code - scripts/ci/lab-prune.js
+- [[ref_supabase_supabase_js]] - concept
+- [[{ createClient }]] - code - scripts/ci/lab-prune.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[UpdateNotice.tsx]] - degree 10, connects to 5 communities
-- [[UpdateNotice()]] - degree 4, connects to 2 communities
-- [[installedNativeVersion()]] - degree 3, connects to 1 community
+- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
+- [[lab-prune.js]] - degree 7, connects to 1 community

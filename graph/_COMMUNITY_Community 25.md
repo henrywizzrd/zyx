@@ -1,60 +1,57 @@
 ---
 type: community
-members: 47
+members: 44
 ---
 
 # Community 25
 
-**Members:** 47 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniRect]] - code - src/components/layout.ts
-- [[Rect]] - code - src/components/layout.ts
-- [[Rect_1]] - code - src/components/useDraggable.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[Target]] - code - src/components/useDraggable.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()_1]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[finish()_3]] - code - src/components/useDraggable.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[layout.ts]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[out()]] - code - src/components/layout.ts
-- [[pick()_3]] - code - src/components/useDraggable.ts
-- [[place()]] - code - src/components/layout.ts
-- [[reset()]] - code - src/components/useDraggable.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS]] - code - src/screens/LogScreen.tsx
+- [[Filter_1]] - code - src/screens/LogScreen.tsx
+- [[Flags]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[Target]] - code - src/debug/bench.ts
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[flags_2]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()]] - code - src/debug/perfFlags.ts
+- [[save()_1]] - code - src/debug/perfFlags.ts
+- [[set()_1]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_2]] - code - src/debug/bench.ts
+- [[styles_36]] - code - src/debug/FpsMeter.tsx
+- [[styles_37]] - code - src/screens/LogScreen.tsx
+- [[subs_7]] - code - src/debug/bench.ts
+- [[subs_8]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,30 +61,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 47]]
-- 15 edges to [[_COMMUNITY_Community 61]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 21 edges to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[layout.ts]] - degree 47, connects to 14 communities
-- [[useDraggable.ts]] - degree 36, connects to 13 communities
-- [[useDraggable()]] - degree 21, connects to 5 communities
-- [[computeLayout()]] - degree 6, connects to 2 communities
-- [[DropPreview()]] - degree 5, connects to 2 communities
+- [[LogScreen.tsx]] - degree 72, connects to 22 communities
+- [[perfFlags.ts]] - degree 30, connects to 10 communities
+- [[bench.ts]] - degree 26, connects to 6 communities
+- [[usePerfFlags()]] - degree 13, connects to 6 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 5 communities

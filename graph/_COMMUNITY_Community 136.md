@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 136
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[NativeIcons]] - code - src/data/appIcons.ts
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[set()]] - code - src/theme/a11y.ts
+- [[start()]] - code - src/theme/a11y.ts
+- [[state_1]] - code - src/theme/a11y.ts
+- [[subs_6]] - code - src/theme/a11y.ts
+- [[subscribe()]] - code - src/theme/a11y.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[NativeIcons]] - degree 3, connects to 1 community
+- [[a11y.ts]] - degree 11, connects to 3 communities
+- [[subscribe()]] - degree 3, connects to 1 community

@@ -1,18 +1,17 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 4"
-location: "L48"
+community: "Community 80"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_80
 ---
 
 # open()
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
-- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
+- [[PlayerItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_80

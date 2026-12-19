@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 44"
-location: "L501"
+community: "Community 11"
+location: "L487"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_11
 ---
 
 # rgbHex()
@@ -15,4 +15,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
 - [[ToneChip()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_11

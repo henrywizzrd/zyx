@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 90"
+community: "Community 94"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_94
 ---
 
 # asset()
@@ -17,4 +17,4 @@ tags:
 - [[publicUrl()]] - `calls` [EXTRACTED]
 - [[put()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_94

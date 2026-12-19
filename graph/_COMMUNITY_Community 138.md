@@ -1,16 +1,19 @@
 ---
 type: community
-members: 3
+members: 6
 ---
 
 # Community 138
 
-**Members:** 3 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Lazy()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[lazyScreen.tsx]] - degree 2, connects to 1 community
+- [[public.comment_likes]] - degree 4, connects to 1 community
+- [[post_comments_same_post]] - degree 3, connects to 1 community
+- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
+- [[post_comments_parent]] - degree 2, connects to 1 community

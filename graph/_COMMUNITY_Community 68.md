@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 68
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_1]] - code - src/components/AvatarFrame.tsx
-- [[run()_2]] - code - src/components/fxClock.ts
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[Pane]] - code - src/screens/RoomScreen.tsx
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[RoomPlaylist]] - code - src/data/rooms.ts
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
+- [[Skin]] - code - src/screens/RoomScreen.tsx
+- [[control()]] - code - src/screens/RoomScreen.tsx
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
+- [[hostControl()]] - code - src/data/rooms.ts
+- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
+- [[nearest()_1]] - code - src/screens/RoomScreen.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[send()_2]] - code - src/screens/RoomScreen.tsx
+- [[song()]] - code - src/screens/RoomScreen.tsx
+- [[styles_78]] - code - src/screens/RoomScreen.tsx
+- [[toggle()_4]] - code - src/components/RoomPopups.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +39,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 52]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 16 edges to [[_COMMUNITY_Community 17]]
+- 15 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 55]]
+- 8 edges to [[_COMMUNITY_Community 67]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 39, connects to 9 communities
-- [[useFxClock()]] - degree 9, connects to 2 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
-- [[SwayLayer()]] - degree 4, connects to 1 community
+- [[RoomScreen.tsx]] - degree 88, connects to 33 communities
+- [[RoomScreen()]] - degree 36, connects to 16 communities
+- [[PeoplePopup()]] - degree 15, connects to 8 communities
+- [[playClock]] - degree 5, connects to 4 communities
+- [[RoomPlaylist]] - degree 4, connects to 3 communities

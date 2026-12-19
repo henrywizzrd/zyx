@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 38"
-location: "L220"
+community: "Community 35"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_35
 ---
 
 # styles
 
 ## Connections
-- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_35

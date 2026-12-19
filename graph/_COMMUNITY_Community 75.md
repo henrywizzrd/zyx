@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 75
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Data]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()]] - code - src/components/SpaceLyrics.tsx
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_1]] - code - src/components/SpaceLyrics.tsx
-- [[dot()]] - code - src/components/SpaceLyrics.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS_2]] - code - src/components/HomeBento.tsx
+- [[TabIcon()]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[line()]] - code - src/components/ZyxIcons.tsx
+- [[styles_82]] - code - src/components/HomeBento.tsx
+- [[styles_83]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,20 +37,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[SpaceLyrics.tsx]] - degree 30, connects to 11 communities
-- [[getLiveRate()]] - degree 7, connects to 3 communities
-- [[SpaceLyrics()]] - degree 13, connects to 1 community
+- [[HomeBento.tsx]] - degree 37, connects to 15 communities
+- [[HomeSwitcher.tsx]] - degree 34, connects to 13 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
+- [[TabTile()]] - degree 8, connects to 5 communities
+- [[RoomIcon()]] - degree 10, connects to 2 communities

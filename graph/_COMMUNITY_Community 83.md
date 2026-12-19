@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 83
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_9]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[LENS_1]] - code - src/components/glass/materials.ts
+- [[MaskedView_11]] - code - src/components/AlexBubble.tsx
+- [[Skin_1]] - code - src/components/AlexBubble.tsx
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[open()_12]] - code - src/components/AlexBubble.tsx
+- [[styles_89]] - code - src/components/AlexBubble.tsx
+- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,24 +34,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 54]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[cacheSet()]] - degree 26, connects to 8 communities
-- [[backup.ts]] - degree 24, connects to 7 communities
-- [[persistPending()]] - degree 7, connects to 4 communities
-- [[upload()]] - degree 10, connects to 3 communities
-- [[startBackup()]] - degree 7, connects to 2 communities
+- [[AlexBubble.tsx]] - degree 61, connects to 27 communities
+- [[AlexBubble()]] - degree 21, connects to 8 communities
+- [[isLens()]] - degree 9, connects to 5 communities
+- [[useGlass()]] - degree 9, connects to 4 communities
+- [[useGlassA11y()]] - degree 9, connects to 4 communities

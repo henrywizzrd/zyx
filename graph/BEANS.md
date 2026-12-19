@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/beans.ts"
 type: "code"
-community: "Community 33"
+community: "Community 39"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_39
 ---
 
 # BEANS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[beans.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_39

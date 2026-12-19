@@ -1,19 +1,19 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 45"
+community: "Community 0"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_0
 ---
 
 # onTabShown()
 
 ## Connections
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[homeEvents.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_0

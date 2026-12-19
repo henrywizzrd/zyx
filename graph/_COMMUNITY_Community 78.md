@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[create()_2]] - code - src/screens/AuthScreen.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[field()_1]] - code - src/screens/AuthScreen.tsx
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[pick()_8]] - code - src/screens/AuthScreen.tsx
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()_1]] - code - src/screens/AuthScreen.tsx
-- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[COUNTRIES]] - code - supabase/functions/trending-sync/index.ts
+- [[Hit]] - code - supabase/functions/trending-sync/index.ts
+- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
+- [[admin]] - code - supabase/functions/reset-password/index.ts
+- [[cors]] - code - supabase/functions/reset-password/index.ts
+- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
+- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
+- [[json()]] - code - supabase/functions/reset-password/index.ts
+- [[mask()]] - code - supabase/functions/reset-password/index.ts
+- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
+- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
+- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
+- [[ref_npm_supabase]] - concept
+- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
+- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
+- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
+- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
+- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
+- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,18 +34,3 @@ members: 19
 TABLE source_file, type FROM #community/Community_78
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 36]]
-- 12 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-
-## Top bridge nodes
-- [[AuthScreen()]] - degree 33, connects to 5 communities
-- [[cleanUsername()]] - degree 6, connects to 2 communities
-- [[field()_1]] - degree 3, connects to 2 communities
-- [[quickSignIn()]] - degree 6, connects to 1 community
-- [[create()_2]] - degree 4, connects to 1 community

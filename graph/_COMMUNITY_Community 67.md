@@ -1,34 +1,36 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 67
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_1]] - code - src/components/glass/backdrop.tsx
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[ref_shopify_react_native_skia]] - concept
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[PopButton()_1]] - code - src/components/PopKit.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[close()_4]] - code - src/components/ReactButton.tsx
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[pick()_10]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()_2]] - code - src/components/ReactButton.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,31 +40,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[ref_shopify_react_native_skia]] - degree 23, connects to 11 communities
-- [[backdrop.tsx]] - degree 25, connects to 8 communities
-- [[useCoverTint()]] - degree 12, connects to 6 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 3 communities
-- [[smokeShader()]] - degree 8, connects to 3 communities
+- [[ReactButton.tsx]] - degree 27, connects to 11 communities
+- [[PopButton()_1]] - degree 25, connects to 10 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 4 communities
+- [[ReactButton()]] - degree 11, connects to 2 communities
+- [[ReactionGlyph()]] - degree 6, connects to 2 communities

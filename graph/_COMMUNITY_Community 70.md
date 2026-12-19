@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[alexReact()]] - code - src/data/alexEyes.ts
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_82]] - code - src/components/PostCard.tsx
-- [[subs_22]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
+- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onLayout()]] - code - src/components/RoomTicket.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[piece()]] - code - src/components/TicketPost.tsx
+- [[ref_react_native_svg]] - concept
+- [[styles_80]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,35 +38,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 41]]
-- 10 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 80]]
-- 7 edges to [[_COMMUNITY_Community 76]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 60, connects to 22 communities
-- [[PostCard()]] - degree 27, connects to 7 communities
-- [[alexReact()]] - degree 12, connects to 6 communities
-- [[readPosts.ts]] - degree 10, connects to 4 communities
-- [[emitPostPatch()]] - degree 11, connects to 2 communities
+- [[ref_react_native_svg]] - degree 18, connects to 15 communities
+- [[TicketPost.tsx]] - degree 32, connects to 9 communities
+- [[RoomTicket.tsx]] - degree 9, connects to 4 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[RoomTicket()]] - degree 4, connects to 1 community

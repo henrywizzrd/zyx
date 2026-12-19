@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
 community: "Community 0"
-location: "L392"
+location: "L339"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -48,7 +48,7 @@ members: 41
 - [[ref_assets_frames_sakura_breeze_432_webp]] - concept
 - [[ref_assets_frames_white_rose_216_webp]] - concept
 - [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_6]] - code - src/data/frames.ts
+- [[subs_9]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,16 +58,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 9 edges to [[_COMMUNITY_Community 72]]
+- 9 edges to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes

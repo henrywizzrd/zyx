@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/OfflineBanner.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 20"
-location: "L37"
+community: "Community 21"
+location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_21
 ---
 
 # styles
 
 ## Connections
-- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_21

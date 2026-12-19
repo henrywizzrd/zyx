@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 95
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[build()_2]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_5]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()_2]] - code - src/theme/coverTint.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[pick()_10]] - code - src/theme/coverTint.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_26]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_1]] - code - src/theme/coverTint.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[deleteAppFile()_1]] - code - src/data/files.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[files.ts]] - code - src/data/files.ts
+- [[fs()_1]] - code - src/data/rangeDownload.ts
+- [[fs()_2]] - code - src/player/fxEngine.ts
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[rebaseAppFile()]] - code - src/data/files.ts
+- [[ref_expo_file_system]] - concept
+- [[safeName()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,24 +31,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 24, connects to 11 communities
-- [[thumbCandidates()]] - degree 8, connects to 5 communities
-- [[updateCoverTint()]] - degree 6, connects to 2 communities
-- [[CoverTint]] - degree 2, connects to 1 community
+- [[ref_expo_file_system]] - degree 18, connects to 10 communities
+- [[files.ts]] - degree 8, connects to 5 communities
+- [[rebaseAppFile()]] - degree 8, connects to 4 communities
+- [[fileFor()]] - degree 8, connects to 3 communities
+- [[pickBg()]] - degree 5, connects to 2 communities

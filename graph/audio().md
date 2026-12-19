@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 11"
+community: "Community 102"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_102
 ---
 
 # audio()
@@ -31,6 +31,6 @@ tags:
 - [[setMix()]] - `calls` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports` [EXTRACTED]
 - [[stopMusic()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_102

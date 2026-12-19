@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/effects/shaders.ts"
 type: "code"
-community: "Community 56"
+community: "Community 43"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_43
 ---
 
 # shaders.ts
 
 ## Connections
 - [[EffectOverlay.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
 - [[coffeeRevealShader()]] - `contains` [EXTRACTED]
 - [[inkRevealShader()]] - `contains` [EXTRACTED]
 - [[leafRevealShader()]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[snowRevealShader()]] - `contains` [EXTRACTED]
 - [[sunRevealShader()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,34 +1,36 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 65
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[AmbientEffect()_1]] - code - src/components/AmbientLayer.tsx
-- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
-- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
-- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[Props_7]] - code - src/components/kit/Blur.tsx
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[SPRING_6]] - code - src/components/Slider.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[ref_react]] - concept
-- [[ref_react_native]] - concept
-- [[skinMode]] - code - src/theme/skin.ts
+- [[Cover()_2]] - code - src/components/Cover.tsx
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[DetentSlider.tsx]] - code - src/components/DetentSlider.tsx
+- [[MaskedView_8]] - code - src/components/QueueSheet.tsx
+- [[QueueItem]] - code - src/player/PlayerProvider.tsx
+- [[QueueSheet()]] - code - src/components/QueueSheet.tsx
+- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
+- [[SPRING_4]] - code - src/components/DetentSlider.tsx
+- [[SPRING_5]] - code - src/components/QueueSheet.tsx
+- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
+- [[follow()_1]] - code - src/components/DetentSlider.tsx
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[nearest()]] - code - src/components/DetentSlider.tsx
+- [[onBegin()]] - code - src/components/QueueSheet.tsx
+- [[onDeactivate()_3]] - code - src/components/QueueSheet.tsx
+- [[onUpdate()_3]] - code - src/components/QueueSheet.tsx
+- [[preview()_1]] - code - src/components/DetentSlider.tsx
+- [[ref_react_native_worklets]] - concept
+- [[row()_5]] - code - src/components/QueueSheet.tsx
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[styles_77]] - code - src/components/QueueSheet.tsx
+- [[toP()]] - code - src/components/DetentSlider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,100 +40,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 2]]
-- 20 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 13]]
-- 18 edges to [[_COMMUNITY_Community 20]]
-- 15 edges to [[_COMMUNITY_Community 31]]
-- 15 edges to [[_COMMUNITY_Community 9]]
-- 13 edges to [[_COMMUNITY_Community 53]]
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 12 edges to [[_COMMUNITY_Community 16]]
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 27]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 50]]
-- 8 edges to [[_COMMUNITY_Community 66]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 98]]
-- 6 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 96]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 46]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[ref_react]] - degree 207, connects to 84 communities
-- [[ref_react_native]] - degree 184, connects to 81 communities
-- [[skinMode]] - degree 36, connects to 23 communities
-- [[Blur.tsx]] - degree 23, connects to 11 communities
-- [[Slider.tsx]] - degree 15, connects to 7 communities
+- [[ref_react_native_worklets]] - degree 29, connects to 24 communities
+- [[QueueSheet.tsx]] - degree 40, connects to 18 communities
+- [[QueueSheet()]] - degree 22, connects to 8 communities
+- [[DetentSlider.tsx]] - degree 11, connects to 5 communities
+- [[Cover()_2]] - degree 8, connects to 3 communities

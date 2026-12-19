@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # HomeScreen.tsx
@@ -74,7 +74,7 @@ tags:
 - [[Prof()]] - `imports` [EXTRACTED]
 - [[REGIONS]] - `contains` [EXTRACTED]
 - [[REGION_FLAG]] - `contains` [EXTRACTED]
-- [[Recent()_1]] - `contains` [EXTRACTED]
+- [[Recent()]] - `contains` [EXTRACTED]
 - [[RecentCard()]] - `imports` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
@@ -99,7 +99,7 @@ tags:
 - [[TUCKED]] - `contains` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -171,7 +171,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_6]] - `contains` [EXTRACTED]
+- [[styles_1]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -196,4 +196,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

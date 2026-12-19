@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_33
 ---
 
 # Flow.tsx
@@ -20,7 +20,7 @@ tags:
 - [[AlexPixel]] - `imports` [EXTRACTED]
 - [[AuthGate.tsx]] - `imports_from` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[COUNTRIES]] - `imports` [EXTRACTED]
+- [[COUNTRIES_1]] - `imports` [EXTRACTED]
 - [[Cta()]] - `contains` [EXTRACTED]
 - [[DotChoice()]] - `imports` [EXTRACTED]
 - [[DotTitle()]] - `imports` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[deviceLanguage()]] - `contains` [EXTRACTED]
 - [[deviceRegion.ts]] - `imports_from` [EXTRACTED]
 - [[dotText()]] - `imports` [EXTRACTED]
-- [[fold()_2]] - `contains` [EXTRACTED]
+- [[fold()_1]] - `contains` [EXTRACTED]
 - [[getCountry()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
@@ -56,10 +56,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[saveAbout()]] - `imports` [EXTRACTED]
-- [[styles_36]] - `contains` [EXTRACTED]
+- [[styles_50]] - `contains` [EXTRACTED]
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useWelcomeScale()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_33

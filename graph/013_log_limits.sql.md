@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/013_log_limits.sql"
 type: "code"
-community: "Community 81"
+community: "Community 86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_86
 ---
 
 # 013_log_limits.sql
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.upload_problem_log()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_86

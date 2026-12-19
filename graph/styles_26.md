@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/components/PlaylistRows.tsx"
 type: "code"
 community: "Community 2"
-location: "L359"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

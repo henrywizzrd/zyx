@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 41"
-location: "L89"
+community: "Community 68"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_68
 ---
 
 # send()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
-- [[addComment()]] - `calls` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[RoomScreen()]] - `contains` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_68

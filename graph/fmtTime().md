@@ -1,18 +1,23 @@
 ---
-source_file: "src/screens/RoomScreen.tsx"
+source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 0"
-location: "L47"
+community: "Community 13"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_13
 ---
 
 # fmtTime()
 
 ## Connections
-- [[CoverRing()]] - `calls` [EXTRACTED]
-- [[RoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[LogScreen()]] - `calls` [EXTRACTED]
+- [[LogScreen.tsx]] - `imports` [EXTRACTED]
+- [[applog.ts]] - `contains` [EXTRACTED]
+- [[installAppLog()]] - `calls` [EXTRACTED]
+- [[logToText()]] - `calls` [EXTRACTED]
+- [[pad()]] - `calls` [EXTRACTED]
+- [[renderItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_13

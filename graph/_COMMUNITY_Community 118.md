@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 118
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[anon]] - code
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFish()]] - code - src/theme/effects/ocean.ts
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +27,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 9 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[public]] - degree 8, connects to 4 communities
-- [[anon]] - degree 6, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
-- [[public.handle_new_user()]] - degree 2, connects to 1 community
+- [[ocean.ts]] - degree 12, connects to 3 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[drawFish()]] - degree 3, connects to 1 community
+- [[FISH_BODY]] - degree 2, connects to 1 community
+- [[FISH_COLORS]] - degree 2, connects to 1 community

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AttachPicker()]] - `calls` [EXTRACTED]
 - [[PostComposer.tsx]] - `contains` [EXTRACTED]
-- [[add()]] - `contains` [EXTRACTED]
+- [[add()_1]] - `contains` [EXTRACTED]
 - [[getLikedTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]

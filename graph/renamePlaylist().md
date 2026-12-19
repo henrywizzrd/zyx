@@ -15,7 +15,7 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[changed()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
-- [[rename()]] - `calls` [EXTRACTED]
+- [[rename()_1]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

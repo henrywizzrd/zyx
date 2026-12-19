@@ -1,86 +1,69 @@
 ---
 type: community
-members: 73
+members: 56
 ---
 
 # Community 9
 
-**Members:** 73 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
-- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Chevron()]] - code - src/components/SettingsUI.tsx
-- [[Chip()_1]] - code - src/screens/AdminScreen.tsx
-- [[DOT]] - code - src/screens/AdminScreen.tsx
-- [[Device]] - code - src/screens/AdminScreen.tsx
-- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
-- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
-- [[Dot()_1]] - code - src/screens/AdminScreen.tsx
-- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
-- [[Group()]] - code - src/components/SettingsUI.tsx
-- [[Health]] - code - src/screens/AdminScreen.tsx
-- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
-- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
-- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
-- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
-- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
-- [[POP_ACCENTS]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[PageHeader()]] - code - src/components/SettingsUI.tsx
-- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Row()_6]] - code - src/components/SettingsUI.tsx
-- [[Seg()_3]] - code - src/components/SettingsUI.tsx
-- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
-- [[Status_2]] - code - src/screens/AdminScreen.tsx
-- [[Step_2]] - code - src/screens/ImportScreen.tsx
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Toggle()_5]] - code - src/components/SettingsUI.tsx
-- [[ago()]] - code - src/screens/AdminScreen.tsx
-- [[ask()]] - code - src/screens/AdminScreen.tsx
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
-- [[openPlaylist()]] - code - src/screens/ImportScreen.tsx
-- [[pick()_9]] - code - src/screens/ThemeStudioScreen.tsx
-- [[plain()_1]] - code - src/screens/SupportScreen.tsx
-- [[popEdge()]] - code - src/theme/pop.ts
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[ref_expo_constants]] - concept
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[save()_2]] - code - src/screens/EditProfileScreen.tsx
-- [[sb()_11]] - code - src/screens/AdminScreen.tsx
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[statusOf()]] - code - src/screens/AdminScreen.tsx
-- [[styles_89]] - code - src/components/SettingsUI.tsx
-- [[styles_90]] - code - src/screens/AdminScreen.tsx
-- [[styles_91]] - code - src/screens/SettingsScreen.tsx
-- [[styles_92]] - code - src/screens/SupportScreen.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[updateProfile()]] - code - src/data/profile.ts
-- [[usd()]] - code - src/screens/SettingsScreen.tsx
-- [[usd()_1]] - code - src/screens/SupportScreen.tsx
-- [[useContentInsets()]] - code - src/components/FloatingDock.tsx
-- [[useCrossfade()]] - code - src/player/crossfade.ts
-- [[useDisplayFont()]] - code - src/theme/fonts.ts
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useHistoryPaused()]] - code - src/data/historyPause.ts
-- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
-- [[useProfileSyncError()]] - code - src/data/profile.ts
-- [[useSession()]] - code - src/data/auth.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
-- [[view()]] - code - src/screens/AdminScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[Label()_4]] - code - src/components/SoundSheet.tsx
+- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_1]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
+- [[Piece()_1]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS_1]] - code - src/components/SoundSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[Tile()_2]] - code - src/components/SoundSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_6]] - code - src/components/AudioModeSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[finish()_5]] - code - src/components/AudioModeSheet.tsx
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[phone()]] - code - src/components/AudioModeSheet.tsx
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[ref_react_airplay]] - concept
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_3]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
+- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
+- [[styles_90]] - code - src/components/AudioModeSheet.tsx
+- [[subs_22]] - code - src/components/AudioModeSheet.tsx
+- [[subs_23]] - code - src/player/sleepTimer.ts
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useFxMode()]] - code - src/player/fxEngine.ts
+- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -90,71 +73,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 5]]
-- 41 edges to [[_COMMUNITY_Community 2]]
-- 38 edges to [[_COMMUNITY_Community 29]]
-- 31 edges to [[_COMMUNITY_Community 20]]
-- 25 edges to [[_COMMUNITY_Community 0]]
-- 20 edges to [[_COMMUNITY_Community 44]]
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 15 edges to [[_COMMUNITY_Community 65]]
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 16]]
-- 14 edges to [[_COMMUNITY_Community 51]]
-- 11 edges to [[_COMMUNITY_Community 99]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 58]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 9 edges to [[_COMMUNITY_Community 26]]
-- 9 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 128]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 101]]
+- 18 edges to [[_COMMUNITY_Community 16]]
+- 18 edges to [[_COMMUNITY_Community 2]]
+- 17 edges to [[_COMMUNITY_Community 17]]
+- 11 edges to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 48]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 8 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[SettingsScreen.tsx]] - degree 99, connects to 34 communities
-- [[useContentInsets()]] - degree 63, connects to 25 communities
-- [[SupportScreen.tsx]] - degree 41, connects to 16 communities
-- [[SettingsScreen()]] - degree 44, connects to 14 communities
-- [[ImportScreen.tsx]] - degree 45, connects to 13 communities
+- [[useActionSheet()]] - degree 56, connects to 27 communities
+- [[AudioModeSheet.tsx]] - degree 57, connects to 14 communities
+- [[SoundSheet.tsx]] - degree 37, connects to 9 communities
+- [[sleepTimer.ts]] - degree 21, connects to 5 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 5 communities

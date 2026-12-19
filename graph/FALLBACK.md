@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 14"
-location: "L160"
+community: "Community 18"
+location: "L807"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_18
 ---
 
 # FALLBACK
 
 ## Connections
-- [[spotifyImport.ts]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_18
