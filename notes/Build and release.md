@@ -14,3 +14,11 @@ Stable is cut from `lab`; `main` is never edited by hand.
 v1.4.1 work stays on branch `v1.4.1` with no trigger tags. `main` stays untouched until the owner releases. In `/tmp/z141`-style checkouts, `node_modules` may be a symlink: never `git add` it.
 
 Before any app commit: `npx tsc --noEmit`, `npx expo export --platform ios --output-dir /tmp/zexp`, `ls .env* out.png` (empty).
+
+## How each ZYX app gets new code (19/12, owner's rule)
+
+| App | How users get a change |
+|---|---|
+| ZYX stable | Only by installing a new build over the old one (next: v1.4.1 from branch `v1.4.1`). No OTA for stable users. |
+| ZYX Lab | In the app: every push to `lab` without `[build]` publishes a Lab update. A `[build]` commit skips it. See `lab-notes`. |
+| ZYX iOS (native) | Install the new IPA over the old one (`ios-native-latest`). See `ios-notes`. |
