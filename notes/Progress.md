@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-19)
 
-- Branch `lab` at `a23f46d` (2026-12-19); last Lab build from `ceb72c5`, 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
+- Branch `lab` at `84f9961` (2026-12-19); last Lab build from `ceb72c5` (later changes went out as Lab updates), stable `main` at `82a7f4c` (v1.4.0).
 - ZYX Lab is the private test app and the closed-beta app (the separate "ZYX Beta" app was dropped on 2026-12-11/12). Lab is meant to go straight up to stable.
 - Since v1.4.0, Lab gained: the Wrap yearly recap (`WrapScreen.tsx`, `WrapPill.tsx`), SoundCloud playlist import (`music/soundcloudImport.ts`), the account panel and sign-in redesign, glass speed-up work (`glass/engine.ts`, `glass/blurTarget.ts`, the "Test glass" section in Theme Studio), and migration `025_player_wanted_light.sql`.
 - Glass: the real iOS glass was dropped on 2026-12-16; "Liquid" is now drawn with the app's own glass. Android glass still needs a smoother take on the ColorOS 17 look.
@@ -18,6 +18,16 @@
 3. Widgets and Wrap for v1.4.1 users (Wrap is OK for the owner).
 
 ## Log
+
+### 2026-12-19 (night): why Apple's glass was missing in Library, and the fix
+- Symptom: in Glass for all on iOS, Home and the dock had Apple's glass, Library had none (tiles, Profile / Playlists switch, search field, round buttons).
+- Cause, found with numbered glass probes (`GlassProbe.tsx`, now removed) over nine Lab updates: iOS never draws Apple's glass for a view inside a scroll view if that view was FIRST built under something see-through, and nothing done later brings it back. Home is built at launch, on screen and opaque. Every other tab was built at opacity 0 (built ahead while hidden, or on the tap before its fade-in), so all glass inside its lists was missing. Glass outside a scroll view survived when the tab was opened before the build-ahead started and not otherwise, which made the tab-level probe red in some runs only.
+- Fix (`84f9961`, `App.tsx` `TabStage` / `TabPane`, only in Glass for all on iOS): every tab starts at opacity 1 while parked off screen, and is kept as Home is (never `display: none`, never frozen). A tab that is not on screen is no longer faded out on a tab switch. `Glass.tsx` `useGlassArmed`: glass inside a tab gets its effect only while the tab's fade value is 1.
+- Confirmed by the owner on his iPhone (update `7b02e86c`, Library only): every probe red, tiles and controls with glass, still there after switching tabs back and forth. `84f9961` applies the same to Search, Live and Settings and removes the probes; not yet checked on the phone.
+- Ruled out on the way (each with a probe or the log): the time the effect is given (alone), re-creating the view by key, taking the effect off and on, `display: none` versus parked (alone), the gesture detector around Library's list (hook API and builder API alike), `ReorderableScrollView` itself.
+- Not tested apart: whether "never frozen" and the late effect are needed once a tab is first built opaque. Cost today: hidden tabs stay live in this mode; fps not measured.
+- v1.2.0 / v1.3.0 checked: Library's cards had glass then, but the app's own glass (blur + tint + rim, later the Skia looks); Apple's glass was dock and mini player only, cards only behind the "Liquid cards" switch (off by default).
+- Library redesign: the owner's sketch mocked on a Design canvas (name on top, cover card with the avatar over its lower left, hours line, followers / following, one row of glass chips Playlist / Album / Artist + search + filter-and-sort, glass tiles as on Home). Posts chip dropped for now. Not built yet.
 
 ### 2026-12-19 (Library glass)
 - Owner: Home's glass draws, Library's does not, ColorOS is fine. Cause: iOS does not draw Apple glass inside a view that was display: none (Library is hidden with display none + Freeze, Home is only parked). `a23f46d` [update]: in Glass for all on iOS, Library uses keepLayout like Home (`App.tsx` TabStage). Search and Live may need the same.
