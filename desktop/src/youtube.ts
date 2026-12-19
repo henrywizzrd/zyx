@@ -173,3 +173,65 @@ export function warmUp() {
   const t0 = Date.now();
   getSession().then(() => note(`youtube: session ready in ${Date.now() - t0} ms`), (e) => note(`youtube: session failed: ${String(e)}`));
 }
+
+export type Found = { kind: "song" | "video" | "artist" | "album" | "playlist"; id: string; title: string; sub: string; art?: string; seconds?: number; time?: string };
+
+const thumb = (t: any): string | undefined => {
+  const list: any[] = t?.contents ?? t ?? [];
+  const pick = Array.isArray(list) && list.length ? list[list.length - 1] : undefined;
+  return typeof pick?.url === "string" ? pick.url : undefined;
+};
+const names = (a: any): string => (Array.isArray(a) ? a.map((x: any) => x?.name).filter(Boolean).join(", ") : "");
+const text = (t: any): string => (t == null ? "" : typeof t === "string" ? t : String(t.text ?? t.toString?.() ?? ""));
+
+function readShelf(shelf: any, kind: Found["kind"]): Found[] {
+  const items: any[] = shelf?.contents ?? [];
+  return items.map((it: any): Found | null => {
+    const id = it?.id ?? it?.endpoint?.payload?.browseId ?? it?.endpoint?.payload?.videoId;
+    const title = it?.title ?? it?.name ?? text(it?.flex_columns?.[0]?.title);
+    if (!id || !title) return null;
+    const by = names(it?.artists) || names(it?.authors) || it?.author?.name || "";
+    const sub = kind === "artist" ? (it?.subscribers ? `${it.subscribers}` : "Artist") : [by, it?.album?.name].filter(Boolean).join(" · ");
+    return { kind, id, title: String(title), sub, art: thumb(it?.thumbnail), seconds: it?.duration?.seconds, time: it?.duration?.text };
+  }).filter((x): x is Found => x !== null);
+}
+
+/** Searches YouTube Music: songs, artists, albums and playlists. */
+export async function searchMusic(q: string) {
+  const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
+  const res: any = await withTimeout(yt.music.search(q), 15000, "Searching YouTube Music");
+  const out = {
+    songs: readShelf(res.songs, "song"),
+    artists: readShelf(res.artists, "artist"),
+    albums: readShelf(res.albums, "album"),
+    playlists: readShelf(res.playlists, "playlist"),
+  };
+  note(`search: "${q}" -> ${out.songs.length} songs, ${out.artists.length} artists, ${out.albums.length} albums`);
+  return out;
+}
+
+/** Searches YouTube for videos; ZYX plays only their sound. */
+export async function searchVideos(q: string): Promise<Found[]> {
+  const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
+  const res: any = await withTimeout(yt.search(q, { type: "video" } as never), 15000, "Searching YouTube");
+  const vids: any[] = res?.videos ?? [];
+  return vids.map((v: any): Found | null => {
+    if (!v?.id) return null;
+    const views = text(v.short_view_count) || text(v.view_count);
+    return { kind: "video", id: v.id, title: text(v.title), sub: [v.author?.name, views].filter(Boolean).join(" · "), art: v.thumbnails?.[0]?.url, seconds: v.duration?.seconds, time: v.duration?.text };
+  }).filter((x): x is Found => x !== null);
+}
+
+/** The songs of a YouTube Music album, ready to play. */
+export async function albumSongs(id: string): Promise<Found[]> {
+  const yt = await withTimeout(getSession(), 45000, "Starting YouTube");
+  const al: any = await withTimeout(yt.music.getAlbum(id), 15000, "Opening the album");
+  const art = thumb(al?.header?.thumbnail);
+  return readShelf({ contents: al?.contents ?? [] }, "song").map((s) => ({ ...s, art: s.art ?? art }));
+}
+
+/** Finds the YouTube Music song for a title and artist (used for songs shared from other people's files). */
+export async function findSong(title: string, artist?: string): Promise<Found | null> {
+  const r = await searchMusic([title, artist].filter(Boolean).join(" "));
+  return r.songs[0] ?? null;
+}
