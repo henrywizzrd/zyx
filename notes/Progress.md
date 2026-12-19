@@ -17,4 +17,5 @@
 ## Log
 
 ### 2026-12-19
+- graphify SQL reader installed on the working machine (owner approved); the install line in Update rules now includes it.
 - Notes branch created: code map and graph from `ios-native@1700472`. graphify reported syntax-error regions in `MusicAPI.swift` (line 29) and `HomeView.swift` (line 411); those files are only partly in the graph.

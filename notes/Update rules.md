@@ -18,7 +18,7 @@ What must be brought up to date, and when. The next person to pick up ZYX iOS re
 ## Tools on the working machine
 
 ```bash
-pip install graphifyy                      # code graph export; CLI is `graphify`
+pip install "graphifyy[sql]"               # code graph export incl. SQL migrations; CLI is `graphify`
 npm i -g @colbymchenry/codegraph           # callers and impact
 codegraph telemetry off
 cd <ios-native checkout> && codegraph init .   # rebuild after pulling
