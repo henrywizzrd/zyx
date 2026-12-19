@@ -30,6 +30,7 @@
 - Library redesign: the owner's sketch mocked on a Design canvas (name on top, cover card with the avatar over its lower left, hours line, followers / following, one row of glass chips Playlist / Album / Artist + search + filter-and-sort, glass tiles as on Home). Posts chip dropped for now. Not built yet.
 
 ### 2026-12-19 (Library glass)
+- Superseded: the cause given in this entry was wrong. See "2026-12-19 (night)" above.
 - Owner: Home's glass draws, Library's does not, ColorOS is fine. Cause: iOS does not draw Apple glass inside a view that was display: none (Library is hidden with display none + Freeze, Home is only parked). `a23f46d` [update]: in Glass for all on iOS, Library uses keepLayout like Home (`App.tsx` TabStage). Search and Live may need the same.
 
 ### 2026-12-19 (Library tiles)
