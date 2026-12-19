@@ -61,11 +61,21 @@ Opened from the avatar at the bottom of the rail (to confirm). The rail keeps it
 - Sources: YouTube and YouTube Music only. Searching your own files stays in Library.
 - Ctrl+K from anywhere. Before typing: recent searches in a recessed tray (Delete all; "Nothing here" when empty), trending searches (numbered, two columns), your artists, moods and genres on the right; a YouTube Music / YouTube switch next to the field. While typing: Top result (cover left, text right, never overlapping), Songs, Artists, Albums, Playlists.
 
+## Screens reached from the main pages (mocked in Dot, row E, 2026-12-19)
+
+- **Playlist (E1):** left column with the cover (four-cover grid for a playlist), name, owner, count and length, a short description, Play, shuffle, A–Z, add. Right: search in the playlist, sort chip, the songs as a table (title, album, added, time). Albums use the same layout.
+- **Artist (E2):** the content sheet lies over the artist photo with rounded top corners, as on phones. Play, shuffle, Following; Popular, Albums and singles, Fans also like. Data from YouTube Music. Mocks show a grey placeholder, never a real photo.
+- **Another user's profile (E3):** opened from Feed. Profile column like Library's with Following and share, what they are playing now, their top songs this month; right: Posts / Playlists, public playlists, recent posts.
+- **Share to Feed (E4):** popup over Feed. Song card / Lyrics card / My week, live preview of the card, the song (playing now, can be changed), a caption, who can see it, Post.
+- **Popups (E5):** Listening now (cover the person set, who is listening, Play in ZYX, YouTube Music, Apple Music); the song menu on every row (play next, add to queue, add to playlist, go to artist, go to album, share to Feed, remove); Wrong song? from New (pick the right YouTube Music match or search yourself).
+- **Settings (E6):** sections on the left (Account, Appearance, Playback, Music folders, Notifications, Windows, Language, Log, About). Appearance: theme tiles Dot (default), Material, Pop, Glass (later); Dot light/dark; text size. Playback: output device, crossfade, same loudness for every song.
+- Not drawn yet: Edit profile, followers and following lists, Import, Music folders, Windows options, the YouTube tab of Search, the album chart of New.
+
 ## Mocks
 
 On the design canvas, page "PC (Windows)".
 
-- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue, D5 · Feed, D6 · Feed with comments, D7 · New, D8 · Search, D9 · Search results.
+- Dot set, current: D1 · Home, D2 · Library, D3 · Player, D4 · Player: queue, D5 · Feed, D6 · Feed with comments, D7 · New, D8 · Search, D9 · Search results; E1 to E6 as above.
 - Earlier flat set, kept for comparison: 1 · Home, 2 · Player: lyrics, 3 · Player: queue.
 - 2b · Player in glass, see [[Glass]].
 

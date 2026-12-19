@@ -46,6 +46,12 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
+### 2026-12-19 — follow-on screens
+
+- D5 to D9 judged OK. Live is put off for later.
+- Row E drawn: playlist, artist, another user's profile, Share to Feed, popups (Listening now, song menu, wrong song), Settings. Waiting for feedback.
+- Additions to confirm: "Play in ZYX" in the Listening now popup (phones only had the two Find buttons); Windows section in Settings; Glass shown as a coming theme.
+
 ### 2026-12-19 — Feed cards richer; New and Search drawn
 
 - Feed was OK but the post cards felt empty; redrawn with a dot waveform, Play and Queue on the song card and a bigger lyrics card.
@@ -93,7 +99,7 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 ## Next, in order
 
 1. Get answers on the three open Dot points above.
-2. Get feedback on D5–D9 (Feed, New, Search). Then Live.
+2. Get feedback on row E. Then the screens still undrawn (see [[Design]]), then Live when the owner is ready.
 3. Only when the screens are approved: rebuild `desktop/src/App.tsx` to the Dot design. Push with `[build]` only when asked.
 4. Glass, after that.
 
