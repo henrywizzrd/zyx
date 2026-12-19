@@ -1,0 +1,56 @@
+---
+type: community
+members: 31
+---
+
+# Community 46
+
+**Members:** 31 nodes
+
+## Members
+- [[CROSSFADE_SEC]] - code - src/music/audioPlayer.ts
+- [[applyVolume()]] - code - src/music/audioPlayer.ts
+- [[audioBusy()]] - code - src/music/audioPlayer.ts
+- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
+- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
+- [[endCrossfade()]] - code - src/music/audioPlayer.ts
+- [[getPlayer()]] - code - src/music/audioPlayer.ts
+- [[getSleepFade()]] - code - src/music/audioPlayer.ts
+- [[getUserVolume()]] - code - src/music/audioPlayer.ts
+- [[hasNext()]] - code - src/music/audioPlayer.ts
+- [[keys]] - code - src/music/audioPlayer.ts
+- [[onTrackChange()]] - code - src/music/audioPlayer.ts
+- [[onUserVolume()]] - code - src/music/audioPlayer.ts
+- [[ref_expo_audio]] - concept
+- [[releaseForReload()]] - code - src/music/audioPlayer.ts
+- [[releaseTail()]] - code - src/music/audioPlayer.ts
+- [[setCrossfadeEnabled()]] - code - src/music/audioPlayer.ts
+- [[setDuck()]] - code - src/music/audioPlayer.ts
+- [[setFxMix()]] - code - src/music/audioPlayer.ts
+- [[setLoopOne()]] - code - src/music/audioPlayer.ts
+- [[setNext()]] - code - src/music/audioPlayer.ts
+- [[setRate()]] - code - src/music/audioPlayer.ts
+- [[setSleepFade()]] - code - src/music/audioPlayer.ts
+- [[setUserVolume()]] - code - src/music/audioPlayer.ts
+- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
+- [[startTrack()]] - code - src/music/audioPlayer.ts
+- [[stepFade()]] - code - src/music/audioPlayer.ts
+- [[uris]] - code - src/music/audioPlayer.ts
+- [[v()]] - code - src/music/audioPlayer.ts
+- [[volListeners]] - code - src/music/audioPlayer.ts
+- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_46
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+
+## Top bridge nodes
+- [[audioPlayer.ts]] - degree 32, connects to 3 communities

@@ -1,0 +1,27 @@
+---
+source_file: "src/components/toastBridge.ts"
+type: "code"
+community: "Community 4"
+location: "L13"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_4
+---
+
+# showToast()
+
+## Connections
+- [[AppIconScreen.tsx]] - `imports` [EXTRACTED]
+- [[LibrarySheet()]] - `calls` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[PlayerProvider()]] - `calls` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
+- [[fxEngine.ts]] - `imports` [EXTRACTED]
+- [[loadTrack()]] - `calls` [EXTRACTED]
+- [[pick()_2]] - `calls` [EXTRACTED]
+- [[setFxMode()]] - `calls` [EXTRACTED]
+- [[setFxSpeed()]] - `calls` [EXTRACTED]
+- [[toastBridge.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_4

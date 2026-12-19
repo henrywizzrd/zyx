@@ -1,0 +1,18 @@
+---
+source_file: "src/screens/LibraryScreen.tsx"
+type: "code"
+community: "Community 14"
+location: "L69"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_14
+---
+
+# lum()
+
+## Connections
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_14

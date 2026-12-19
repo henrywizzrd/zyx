@@ -1,0 +1,77 @@
+---
+source_file: "src/screens/CollectionScreen.tsx"
+type: "code"
+community: "Community 34"
+location: "L62"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_34
+---
+
+# CollectionScreen()
+
+## Connections
+- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[FadeBottom()]] - `calls` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[GlassScroll()]] - `calls` [EXTRACTED]
+- [[Reorderable()]] - `calls` [EXTRACTED]
+- [[ReorderableScrollView()]] - `calls` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[SongRow]] - `calls` [EXTRACTED]
+- [[Stagger()]] - `calls` [EXTRACTED]
+- [[StretchyBg()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[batchOf()]] - `calls` [EXTRACTED]
+- [[changeCover()]] - `contains` [EXTRACTED]
+- [[chipSkin()]] - `contains` [EXTRACTED]
+- [[confirmDelete()]] - `contains` [EXTRACTED]
+- [[downloadProgress()]] - `calls` [EXTRACTED]
+- [[downloadState()]] - `calls` [EXTRACTED]
+- [[editDescription()]] - `contains` [EXTRACTED]
+- [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
+- [[fmtTotal()]] - `calls` [EXTRACTED]
+- [[getLikedTracks()]] - `calls` [EXTRACTED]
+- [[getPlaylist()]] - `calls` [EXTRACTED]
+- [[getPlaylistTracks()]] - `calls` [EXTRACTED]
+- [[glassShadow()]] - `calls` [EXTRACTED]
+- [[isDownloaded()]] - `calls` [EXTRACTED]
+- [[isSaved()]] - `calls` [EXTRACTED]
+- [[kvGet()]] - `calls` [EXTRACTED]
+- [[loadTrendingSummed()]] - `calls` [EXTRACTED]
+- [[menuFor()]] - `contains` [EXTRACTED]
+- [[onDownloadAll()]] - `contains` [EXTRACTED]
+- [[openMore()]] - `contains` [EXTRACTED]
+- [[openOwner()]] - `contains` [EXTRACTED]
+- [[parseTrendingId()]] - `calls` [EXTRACTED]
+- [[removeCover()]] - `contains` [EXTRACTED]
+- [[rename()]] - `contains` [EXTRACTED]
+- [[reorderLiked()]] - `calls` [EXTRACTED]
+- [[reorderPlaylist()]] - `calls` [EXTRACTED]
+- [[roundGlass()_1]] - `contains` [EXTRACTED]
+- [[setOnlyDownloaded()]] - `calls` [EXTRACTED]
+- [[squareRadius()]] - `calls` [EXTRACTED]
+- [[toTrack()]] - `indirect_call` [INFERRED]
+- [[toggleAz()]] - `contains` [EXTRACTED]
+- [[toggleSaved()]] - `contains` [EXTRACTED]
+- [[useActionSheet()]] - `calls` [EXTRACTED]
+- [[useAnimatedBack()]] - `calls` [EXTRACTED]
+- [[useContentInsets()]] - `calls` [EXTRACTED]
+- [[useDbVersion()]] - `calls` [EXTRACTED]
+- [[useDockCollapse()]] - `calls` [EXTRACTED]
+- [[useDownloadVersion()]] - `calls` [EXTRACTED]
+- [[useEntered()]] - `calls` [EXTRACTED]
+- [[useNav()]] - `calls` [EXTRACTED]
+- [[useOffline()]] - `calls` [EXTRACTED]
+- [[useOnlyDownloaded()]] - `calls` [EXTRACTED]
+- [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useScreenSize()]] - `calls` [EXTRACTED]
+- [[useSongMenu()]] - `calls` [EXTRACTED]
+- [[useStretchScroll()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+- [[ytmusic()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_34

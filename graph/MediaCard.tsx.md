@@ -1,0 +1,34 @@
+---
+source_file: "src/components/kit/MediaCard.tsx"
+type: "code"
+community: "Community 3"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_3
+---
+
+# MediaCard.tsx
+
+## Connections
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[MEDIA_W]] - `contains` [EXTRACTED]
+- [[MediaCard()]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[coverEdge()]] - `imports` [EXTRACTED]
+- [[pill.ts]] - `imports_from` [EXTRACTED]
+- [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[styles_29]] - `contains` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,0 +1,37 @@
+---
+source_file: "src/components/CenterMenu.tsx"
+type: "code"
+community: "Community 3"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_3
+---
+
+# CenterMenu.tsx
+
+## Connections
+- [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
+- [[Blur.tsx]] - `imports_from` [EXTRACTED]
+- [[BlurView()]] - `imports` [EXTRACTED]
+- [[CenterItem]] - `contains` [EXTRACTED]
+- [[CenterMenu()]] - `contains` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[styles_23]] - `contains` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_3

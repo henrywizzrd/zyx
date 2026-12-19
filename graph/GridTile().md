@@ -1,0 +1,23 @@
+---
+source_file: "src/screens/SectionScreen.tsx"
+type: "code"
+community: "Community 12"
+location: "L401"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_12
+---
+
+# GridTile()
+
+## Connections
+- [[SectionScreen()]] - `calls` [EXTRACTED]
+- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[coverEdge()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_12

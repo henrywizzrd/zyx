@@ -1,0 +1,27 @@
+---
+source_file: "src/screens/HomeScreen.tsx"
+type: "code"
+community: "Community 6"
+location: "L194"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_6
+---
+
+# Downloaded()
+
+## Connections
+- [[HomeScreen()]] - `calls` [EXTRACTED]
+- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[SectionTitle()]] - `calls` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[getDownloadedTracks()]] - `calls` [EXTRACTED]
+- [[useDbVersion()]] - `calls` [EXTRACTED]
+- [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_6

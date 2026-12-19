@@ -1,0 +1,17 @@
+---
+source_file: "src/screens/GenreScreen.tsx"
+type: "code"
+community: "Community 99"
+location: "L161"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_99
+---
+
+# styles
+
+## Connections
+- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_99

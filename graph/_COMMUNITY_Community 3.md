@@ -1,0 +1,200 @@
+---
+type: community
+members: 75
+---
+
+# Community 3
+
+**Members:** 75 nodes
+
+## Members
+- [[dot-onPress()_3]] - code - src/components/kit/HeroPager.tsx
+- [[dot-onPress()_4]] - code - src/components/PlaylistRows.tsx
+- [[dot-run()_1]] - code - src/components/CenterMenu.tsx
+- [[APressable]] - code - src/components/Tap.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[AmbientEffect()_1]] - code - src/components/AmbientLayer.tsx
+- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[Cover.tsx]] - code - src/components/Cover.tsx
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[Item_3]] - code - src/components/RoomCoverPicker.tsx
+- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
+- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MaskedView_6]] - code - src/components/kit/EdgeFade.tsx
+- [[MaskedView_7]] - code - src/components/QueueSheet.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[PlaylistRowItem]] - code - src/components/PlaylistRows.tsx
+- [[PlaylistRows.tsx]] - code - src/components/PlaylistRows.tsx
+- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
+- [[Props_4]] - code - src/components/kit/Blur.tsx
+- [[Props_5]] - code - src/components/Tap.tsx
+- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[SPRING_2]] - code - src/components/kit/CardDeck.tsx
+- [[SPRING_3]] - code - src/components/QueueSheet.tsx
+- [[SQUISH_3]] - code - src/components/Tap.tsx
+- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
+- [[Step]] - code - src/components/RoomCoverPicker.tsx
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[T.tsx]] - code - src/components/T.tsx
+- [[Tap.tsx]] - code - src/components/Tap.tsx
+- [[TapKind]] - code - src/components/Tap.tsx
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[popMode]] - code - src/theme/pop.ts
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[ref_expo_blur]] - concept
+- [[ref_expo_linear_gradient]] - concept
+- [[ref_expo_vector_icons]] - concept
+- [[ref_react]] - concept
+- [[ref_react_native]] - concept
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[rise()]] - code - src/components/Count.tsx
+- [[styles_23]] - code - src/components/CenterMenu.tsx
+- [[styles_24]] - code - src/components/FollowerStack.tsx
+- [[styles_25]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_26]] - code - src/components/kit/CardDeck.tsx
+- [[styles_27]] - code - src/components/kit/HeroPager.tsx
+- [[styles_28]] - code - src/components/kit/LibrarySwitch.tsx
+- [[styles_29]] - code - src/components/kit/MediaCard.tsx
+- [[styles_30]] - code - src/components/kit/PickCard.tsx
+- [[styles_31]] - code - src/components/kit/RecentCard.tsx
+- [[styles_32]] - code - src/components/PlaylistRows.tsx
+- [[styles_33]] - code - src/components/ProfileEditSheet.tsx
+- [[styles_34]] - code - src/components/QueueSheet.tsx
+- [[styles_35]] - code - src/components/RoomCoverPicker.tsx
+- [[styles_36]] - code - src/components/search/SearchRail.tsx
+- [[styles_37]] - code - src/components/Stretchy.tsx
+- [[styles_38]] - code - src/screens/LogOverview.tsx
+
+## Live Query (requires Dataview plugin)
+
+```dataview
+TABLE source_file, type FROM #community/Community_3
+SORT file.name ASC
+```
+
+## Connections to other communities
+- 68 edges to [[_COMMUNITY_Community 7]]
+- 64 edges to [[_COMMUNITY_Community 12]]
+- 32 edges to [[_COMMUNITY_Community 6]]
+- 28 edges to [[_COMMUNITY_Community 1]]
+- 26 edges to [[_COMMUNITY_Community 30]]
+- 26 edges to [[_COMMUNITY_Community 0]]
+- 24 edges to [[_COMMUNITY_Community 53]]
+- 24 edges to [[_COMMUNITY_Community 19]]
+- 22 edges to [[_COMMUNITY_Community 9]]
+- 22 edges to [[_COMMUNITY_Community 50]]
+- 21 edges to [[_COMMUNITY_Community 37]]
+- 18 edges to [[_COMMUNITY_Community 16]]
+- 17 edges to [[_COMMUNITY_Community 65]]
+- 17 edges to [[_COMMUNITY_Community 52]]
+- 17 edges to [[_COMMUNITY_Community 86]]
+- 16 edges to [[_COMMUNITY_Community 42]]
+- 16 edges to [[_COMMUNITY_Community 14]]
+- 16 edges to [[_COMMUNITY_Community 66]]
+- 15 edges to [[_COMMUNITY_Community 61]]
+- 15 edges to [[_COMMUNITY_Community 34]]
+- 15 edges to [[_COMMUNITY_Community 58]]
+- 15 edges to [[_COMMUNITY_Community 35]]
+- 14 edges to [[_COMMUNITY_Community 45]]
+- 14 edges to [[_COMMUNITY_Community 32]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 63]]
+- 13 edges to [[_COMMUNITY_Community 10]]
+- 13 edges to [[_COMMUNITY_Community 76]]
+- 13 edges to [[_COMMUNITY_Community 56]]
+- 13 edges to [[_COMMUNITY_Community 51]]
+- 13 edges to [[_COMMUNITY_Community 36]]
+- 12 edges to [[_COMMUNITY_Community 21]]
+- 12 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 11 edges to [[_COMMUNITY_Community 99]]
+- 10 edges to [[_COMMUNITY_Community 47]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 39]]
+- 10 edges to [[_COMMUNITY_Community 67]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 84]]
+- 8 edges to [[_COMMUNITY_Community 31]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 78]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 96]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 127]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+
+## Top bridge nodes
+- [[ref_react]] - degree 202, connects to 89 communities
+- [[ref_react_native]] - degree 181, connects to 83 communities
+- [[T.tsx]] - degree 109, connects to 55 communities
+- [[Tap.tsx]] - degree 100, connects to 45 communities
+- [[ref_expo_vector_icons]] - degree 76, connects to 42 communities

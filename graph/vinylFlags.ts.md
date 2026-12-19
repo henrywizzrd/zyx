@@ -1,0 +1,35 @@
+---
+source_file: "src/debug/vinylFlags.ts"
+type: "code"
+community: "Community 39"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_39
+---
+
+# vinylFlags.ts
+
+## Connections
+- [[ALL_ON]] - `contains` [EXTRACTED]
+- [[Flags]] - `contains` [EXTRACTED]
+- [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[VINYL_FLAGS]] - `contains` [EXTRACTED]
+- [[VinylFlag]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[db.ts]] - `imports_from` [EXTRACTED]
+- [[flags_2]] - `contains` [EXTRACTED]
+- [[kvGet()]] - `imports` [EXTRACTED]
+- [[kvSet()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[resetVinylFlags()]] - `contains` [EXTRACTED]
+- [[safeGet()]] - `contains` [EXTRACTED]
+- [[setVinylFlag()]] - `contains` [EXTRACTED]
+- [[subs_14]] - `contains` [EXTRACTED]
+- [[useVinylFlags()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -1,0 +1,59 @@
+---
+source_file: "src/components/SettingsLook.tsx"
+type: "code"
+community: "Community 67"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_67
+---
+
+# SettingsLook.tsx
+
+## Connections
+- [[APP_ICONS]] - `imports` [EXTRACTED]
+- [[DockPreview()]] - `contains` [EXTRACTED]
+- [[FrostFill()]] - `imports` [EXTRACTED]
+- [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
+- [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassFill()]] - `imports` [EXTRACTED]
+- [[IS_LAB]] - `imports` [EXTRACTED]
+- [[IconPreview()]] - `contains` [EXTRACTED]
+- [[LookTiles()]] - `contains` [EXTRACTED]
+- [[Mini()]] - `contains` [EXTRACTED]
+- [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[POP_THEME_NAMES]] - `imports` [EXTRACTED]
+- [[PlayerPreview()]] - `contains` [EXTRACTED]
+- [[ProfileHero()]] - `contains` [EXTRACTED]
+- [[SEASONAL_ICONS]] - `imports` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SupportCard()]] - `contains` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemePreview()]] - `contains` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeT]] - `contains` [EXTRACTED]
+- [[WORD_PREVIEWS]] - `imports` [EXTRACTED]
+- [[appIcons.ts]] - `imports_from` [EXTRACTED]
+- [[appIconsAvailable()]] - `imports` [EXTRACTED]
+- [[currentAppIcon()]] - `imports` [EXTRACTED]
+- [[glassShadow()]] - `imports` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[lookSkin()]] - `contains` [EXTRACTED]
+- [[parseWordIcon()]] - `imports` [EXTRACTED]
+- [[pop.ts]] - `imports_from` [EXTRACTED]
+- [[popMode]] - `imports` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[styles_76]] - `contains` [EXTRACTED]
+- [[useIconNow()]] - `contains` [EXTRACTED]
+- [[useNavStack()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+- [[variant.ts]] - `imports_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_67

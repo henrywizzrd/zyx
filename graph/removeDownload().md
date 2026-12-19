@@ -1,0 +1,24 @@
+---
+source_file: "src/data/downloads.ts"
+type: "code"
+community: "Community 48"
+location: "L108"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_48
+---
+
+# removeDownload()
+
+## Connections
+- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
+- [[downloads.ts]] - `contains` [EXTRACTED]
+- [[emit()_1]] - `calls` [EXTRACTED]
+- [[fs()]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
+- [[removeAll()]] - `calls` [EXTRACTED]
+- [[setDownload()]] - `calls` [EXTRACTED]
+- [[songActions()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_48

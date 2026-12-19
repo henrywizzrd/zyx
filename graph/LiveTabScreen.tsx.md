@@ -1,0 +1,66 @@
+---
+source_file: "src/screens/LiveTabScreen.tsx"
+type: "code"
+community: "Community 84"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_84
+---
+
+# LiveTabScreen.tsx
+
+## Connections
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
+- [[Bone()]] - `imports` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[HEADER_GAP]] - `imports` [EXTRACTED]
+- [[HEADER_H]] - `imports` [EXTRACTED]
+- [[LIVE_RED]] - `imports` [EXTRACTED]
+- [[LiveTabScreen()]] - `contains` [EXTRACTED]
+- [[Nav.tsx]] - `imports_from` [EXTRACTED]
+- [[PopKit.tsx]] - `imports_from` [EXTRACTED]
+- [[Pulse()_2]] - `imports` [EXTRACTED]
+- [[Room]] - `imports` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
+- [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[StringKey]] - `imports` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[TabHeader()]] - `imports` [EXTRACTED]
+- [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[community.ts]] - `imports_from` [EXTRACTED]
+- [[cover()_3]] - `contains` [EXTRACTED]
+- [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
+- [[fmt()_3]] - `contains` [EXTRACTED]
+- [[getFollowingIds()]] - `imports` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[joinRoomByCode()]] - `imports` [EXTRACTED]
+- [[listPublicRooms()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[pop.ts]] - `imports_from` [EXTRACTED]
+- [[popMode]] - `imports` [EXTRACTED]
+- [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[rooms.ts]] - `imports_from` [EXTRACTED]
+- [[styles_87]] - `contains` [EXTRACTED]
+- [[useActionSheet()]] - `imports` [EXTRACTED]
+- [[useActiveRoom()]] - `imports` [EXTRACTED]
+- [[useContentInsets()]] - `imports` [EXTRACTED]
+- [[useDockCollapse()]] - `imports` [EXTRACTED]
+- [[useNav()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_84

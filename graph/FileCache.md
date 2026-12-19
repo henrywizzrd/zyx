@@ -1,0 +1,25 @@
+---
+source_file: "src/music/ytCache.ts"
+type: "code"
+community: "Community 108"
+location: "L22"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_108
+---
+
+# FileCache
+
+## Connections
+- [[dot-fetchRemote()]] - `method` [EXTRACTED]
+- [[dot-file()]] - `method` [EXTRACTED]
+- [[dot-get()]] - `method` [EXTRACTED]
+- [[dot-has()]] - `method` [EXTRACTED]
+- [[dot-isPlayerKey()]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `method` [EXTRACTED]
+- [[dot-set()]] - `method` [EXTRACTED]
+- [[ICache]] - `implements` [EXTRACTED]
+- [[ytCache.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_108

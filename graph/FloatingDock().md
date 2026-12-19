@@ -1,0 +1,32 @@
+---
+source_file: "src/components/FloatingDock.tsx"
+type: "code"
+community: "Community 10"
+location: "L156"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_10
+---
+
+# FloatingDock()
+
+## Connections
+- [[DockIcon()]] - `calls` [EXTRACTED]
+- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
+- [[PlayerItem()]] - `calls` [EXTRACTED]
+- [[TabIcon()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[computeLayout()]] - `calls` [EXTRACTED]
+- [[detachPlayer()]] - `contains` [EXTRACTED]
+- [[dockCell()]] - `calls` [EXTRACTED]
+- [[glassShadow()]] - `calls` [EXTRACTED]
+- [[isVertical()]] - `calls` [EXTRACTED]
+- [[useDraggable()]] - `calls` [EXTRACTED]
+- [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+- [[withAlpha()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_10

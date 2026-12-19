@@ -1,0 +1,19 @@
+---
+source_file: "src/nav/SwipeBack.tsx"
+type: "code"
+community: "Community 26"
+location: "L99"
+tags:
+  - graphify/code
+  - graphify/INFERRED
+  - community/Community_26
+---
+
+# onActivate()
+
+## Connections
+- [[SwipeBack()]] - `contains` [EXTRACTED]
+- [[beginMotion()]] - `indirect_call` [INFERRED]
+- [[swipeLog()]] - `indirect_call` [INFERRED]
+
+#graphify/code #graphify/INFERRED #community/Community_26

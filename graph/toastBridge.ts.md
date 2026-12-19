@@ -1,0 +1,28 @@
+---
+source_file: "src/components/toastBridge.ts"
+type: "code"
+community: "Community 22"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_22
+---
+
+# toastBridge.ts
+
+## Connections
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[AppIconScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[StringKey]] - `imports` [EXTRACTED]
+- [[ThemeProvider()]] - `imports_from` [EXTRACTED]
+- [[fxEngine.ts]] - `imports_from` [EXTRACTED]
+- [[getToastImpl()]] - `contains` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[pushProfile()]] - `imports_from` [EXTRACTED]
+- [[setToastImpl()]] - `contains` [EXTRACTED]
+- [[showToast()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_22

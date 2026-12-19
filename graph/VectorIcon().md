@@ -1,0 +1,27 @@
+---
+source_file: "src/components/VectorIcon.tsx"
+type: "code"
+community: "Community 1"
+location: "L73"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_1
+---
+
+# VectorIcon()
+
+## Connections
+- [[DockGlyph()]] - `calls` [EXTRACTED]
+- [[DockIcons.tsx]] - `imports` [EXTRACTED]
+- [[LyricsIcon()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[PlayerIcons.tsx]] - `imports` [EXTRACTED]
+- [[QueueIcon()]] - `calls` [EXTRACTED]
+- [[RepeatIcon()]] - `calls` [EXTRACTED]
+- [[Shape()]] - `calls` [EXTRACTED]
+- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[render()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_1

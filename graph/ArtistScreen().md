@@ -1,0 +1,49 @@
+---
+source_file: "src/screens/ArtistScreen.tsx"
+type: "code"
+community: "Community 12"
+location: "L48"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_12
+---
+
+# ArtistScreen()
+
+## Connections
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
+- [[GlassScroll()]] - `calls` [EXTRACTED]
+- [[MaskedView_2]] - `calls` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[StretchyBg()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[actionsEl()]] - `contains` [EXTRACTED]
+- [[getArtistListening()]] - `calls` [EXTRACTED]
+- [[isSaved()]] - `calls` [EXTRACTED]
+- [[lastDay()]] - `contains` [EXTRACTED]
+- [[openCard()]] - `contains` [EXTRACTED]
+- [[openMore()_1]] - `contains` [EXTRACTED]
+- [[shelfKind()]] - `contains` [EXTRACTED]
+- [[shelvesEl()]] - `contains` [EXTRACTED]
+- [[squareRadius()]] - `calls` [EXTRACTED]
+- [[toTrack()]] - `indirect_call` [INFERRED]
+- [[toggleFollow()]] - `contains` [EXTRACTED]
+- [[useActionSheet()]] - `calls` [EXTRACTED]
+- [[useAnimatedBack()]] - `calls` [EXTRACTED]
+- [[useContentInsets()]] - `calls` [EXTRACTED]
+- [[useDbVersion()]] - `calls` [EXTRACTED]
+- [[useEntered()]] - `calls` [EXTRACTED]
+- [[useNav()]] - `calls` [EXTRACTED]
+- [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useScreenSize()]] - `calls` [EXTRACTED]
+- [[useSongMenu()]] - `calls` [EXTRACTED]
+- [[useStretchScroll()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+- [[ytmusic()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_12

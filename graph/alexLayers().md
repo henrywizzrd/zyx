@@ -1,0 +1,20 @@
+---
+source_file: "src/data/alex.ts"
+type: "code"
+community: "Community 80"
+location: "L121"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_80
+---
+
+# alexLayers()
+
+## Connections
+- [[dot-eyes()]] - `method` [EXTRACTED]
+- [[Alex.tsx]] - `imports` [EXTRACTED]
+- [[AlexLive()]] - `calls` [EXTRACTED]
+- [[alex.ts]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_80

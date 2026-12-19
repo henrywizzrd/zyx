@@ -1,0 +1,87 @@
+---
+source_file: "src/components/Glass.tsx"
+type: "code"
+community: "Community 7"
+location: "L167"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_7
+---
+
+# GlassFill()
+
+## Connections
+- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
+- [[AlexScreen()]] - `calls` [EXTRACTED]
+- [[AlexScreen.tsx]] - `imports` [EXTRACTED]
+- [[AppleDock()]] - `calls` [EXTRACTED]
+- [[AppleDock.tsx]] - `imports` [EXTRACTED]
+- [[AppleDockLand()]] - `calls` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
+- [[ArtistScreen()]] - `calls` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
+- [[BordersScreen.tsx]] - `imports` [EXTRACTED]
+- [[Btn()_2]] - `calls` [EXTRACTED]
+- [[Card()_1]] - `calls` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
+- [[FloatingDock()]] - `calls` [EXTRACTED]
+- [[FloatingDock.tsx]] - `imports` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[FrostFill.tsx]] - `imports` [EXTRACTED]
+- [[GenreTile()]] - `calls` [EXTRACTED]
+- [[Glass.tsx]] - `contains` [EXTRACTED]
+- [[GlassLab()]] - `calls` [EXTRACTED]
+- [[GlassLab.tsx]] - `imports` [EXTRACTED]
+- [[HeaderCircle()]] - `calls` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
+- [[HomeSwitcher()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
+- [[Lens()]] - `calls` [EXTRACTED]
+- [[LibraryCornerPill()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
+- [[LikeRow()]] - `calls` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
+- [[NotificationsScreen()]] - `calls` [EXTRACTED]
+- [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
+- [[PageHeader()]] - `calls` [EXTRACTED]
+- [[PillButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopInput()]] - `calls` [EXTRACTED]
+- [[PopKit.tsx]] - `imports` [EXTRACTED]
+- [[PopPressFill()]] - `calls` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[RegionButton()]] - `calls` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports` [EXTRACTED]
+- [[SectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[SettingsLook.tsx]] - `imports` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
+- [[SettingsUI.tsx]] - `imports` [EXTRACTED]
+- [[SkinFill()]] - `calls` [EXTRACTED]
+- [[StatsScreen.tsx]] - `imports` [EXTRACTED]
+- [[SupportScreen.tsx]] - `imports` [EXTRACTED]
+- [[TabHeader.tsx]] - `imports` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[UserScreen.tsx]] - `imports` [EXTRACTED]
+- [[ZyxDock()]] - `calls` [EXTRACTED]
+- [[ZyxDock.tsx]] - `imports` [EXTRACTED]
+- [[actionsEl()]] - `calls` [EXTRACTED]
+- [[inner()]] - `calls` [EXTRACTED]
+- [[isLens()]] - `calls` [EXTRACTED]
+- [[popShadowOffset()]] - `calls` [EXTRACTED]
+- [[renderItems()]] - `calls` [EXTRACTED]
+- [[rimShadow()]] - `calls` [EXTRACTED]
+- [[roundGlass()_1]] - `calls` [EXTRACTED]
+- [[tile()_2]] - `calls` [EXTRACTED]
+- [[useGlass()]] - `calls` [EXTRACTED]
+- [[useGlassA11y()]] - `calls` [EXTRACTED]
+- [[useGlassBackdrop()]] - `calls` [EXTRACTED]
+- [[useLiquidEpoch()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_7

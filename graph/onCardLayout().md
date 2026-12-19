@@ -1,0 +1,17 @@
+---
+source_file: "src/components/ActionSheet.tsx"
+type: "code"
+community: "Community 22"
+location: "L154"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_22
+---
+
+# onCardLayout()
+
+## Connections
+- [[ActionSheetProvider()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_22

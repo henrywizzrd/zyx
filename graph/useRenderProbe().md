@@ -1,0 +1,33 @@
+---
+source_file: "src/components/JankMonitor.tsx"
+type: "code"
+community: "Community 0"
+location: "L35"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_0
+---
+
+# useRenderProbe()
+
+## Connections
+- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[HomeScreen()]] - `calls` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
+- [[JankMonitor.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[SearchScreen()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports` [EXTRACTED]
+- [[SettingsScreen()]] - `calls` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
+- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
+- [[VinylNowPlaying()]] - `calls` [EXTRACTED]
+- [[justResumed()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[markRender()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_0

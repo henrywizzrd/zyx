@@ -1,0 +1,35 @@
+---
+source_file: "src/screens/GenreScreen.tsx"
+type: "code"
+community: "Community 24"
+location: "L29"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_24
+---
+
+# GenreScreen()
+
+## Connections
+- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[StretchyBg()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[cachedGenre()]] - `calls` [EXTRACTED]
+- [[loadGenre()]] - `calls` [EXTRACTED]
+- [[openCard()_1]] - `contains` [EXTRACTED]
+- [[playGenre()]] - `contains` [EXTRACTED]
+- [[squareRadius()]] - `calls` [EXTRACTED]
+- [[useActionSheet()]] - `calls` [EXTRACTED]
+- [[useAnimatedBack()]] - `calls` [EXTRACTED]
+- [[useContentInsets()]] - `calls` [EXTRACTED]
+- [[useEntered()]] - `calls` [EXTRACTED]
+- [[useNav()]] - `calls` [EXTRACTED]
+- [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useStretchScroll()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_24
