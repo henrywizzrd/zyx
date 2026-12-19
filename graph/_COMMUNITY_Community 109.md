@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 109
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Sync()]] - code - src/components/RoomSync.tsx
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[useActiveRoom()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[Rgb]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[cache]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/theme/coverGradient.ts
+- [[f()_1]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[toHsl()_1]] - code - src/theme/coverGradient.ts
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,27 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[useActiveRoom()]] - degree 12, connects to 8 communities
-- [[RoomSync.tsx]] - degree 18, connects to 7 communities
-- [[roomPlaylistTracks()]] - degree 8, connects to 4 communities
-- [[playClock]] - degree 5, connects to 4 communities
-- [[useRoom()]] - degree 7, connects to 3 communities
+- [[coverGradient.ts]] - degree 15, connects to 5 communities
+- [[coverGradient()]] - degree 7, connects to 2 communities
+- [[CoverGradient]] - degree 3, connects to 2 communities
+- [[useCoverGradient()]] - degree 4, connects to 1 community

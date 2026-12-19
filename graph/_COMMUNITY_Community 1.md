@@ -1,11 +1,11 @@
 ---
 type: community
-members: 88
+members: 86
 ---
 
 # Community 1
 
-**Members:** 88 nodes
+**Members:** 86 nodes
 
 ## Members
 - [[Avatar()]] - code - src/screens/WrapScreen.tsx
@@ -20,7 +20,7 @@ members: 88
 - [[DotLine()]] - code - src/screens/WrapScreen.tsx
 - [[EASE]] - code - src/screens/WrapScreen.tsx
 - [[FOIL]] - code - src/screens/WrapScreen.tsx
-- [[Field()]] - code - src/screens/WrapScreen.tsx
+- [[Field()_1]] - code - src/screens/WrapScreen.tsx
 - [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
 - [[Flyover()]] - code - src/screens/WrapScreen.tsx
 - [[Gap()]] - code - src/screens/WrapScreen.tsx
@@ -69,7 +69,7 @@ members: 88
 - [[date()]] - code - src/screens/WrapScreen.tsx
 - [[dur()]] - code - src/screens/WrapScreen.tsx
 - [[durWords()]] - code - src/screens/WrapScreen.tsx
-- [[getWrapData()]] - code - src/data/db.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
 - [[handle()]] - code - src/screens/WrapScreen.tsx
 - [[io3()]] - code - src/screens/WrapScreen.tsx
 - [[longDay()]] - code - src/screens/WrapScreen.tsx
@@ -87,15 +87,13 @@ members: 88
 - [[spark()]] - code - src/screens/WrapScreen.tsx
 - [[stat()]] - code - src/screens/WrapScreen.tsx
 - [[state]] - code - src/screens/WrapScreen.tsx
-- [[styles_16]] - code - src/components/WrapPill.tsx
+- [[styles_3]] - code - src/components/WrapPill.tsx
 - [[subs_1]] - code - src/screens/WrapScreen.tsx
 - [[useLand()]] - code - src/screens/WrapScreen.tsx
 - [[usePal()]] - code - src/screens/WrapScreen.tsx
 - [[useRoomy()]] - code - src/screens/WrapScreen.tsx
 - [[useWrapState()]] - code - src/screens/WrapScreen.tsx
-- [[wrapReady()]] - code - src/data/db.ts
 - [[wrapYear()]] - code - src/screens/WrapScreen.tsx
-- [[yearSpan()]] - code - src/data/db.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -105,27 +103,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 10]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 11 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[WrapScreen.tsx]] - degree 102, connects to 14 communities
-- [[WrapPill.tsx]] - degree 20, connects to 6 communities
-- [[WrapPill()]] - degree 9, connects to 3 communities
-- [[Cabin()]] - degree 28, connects to 2 communities
-- [[WrapHost()]] - degree 10, connects to 2 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 20 communities
+- [[WrapPill.tsx]] - degree 20, connects to 8 communities
+- [[WrapPill()]] - degree 9, connects to 4 communities
+- [[fontsLoaded()]] - degree 7, connects to 4 communities
+- [[WrapHost()]] - degree 10, connects to 3 communities

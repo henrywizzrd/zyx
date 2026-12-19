@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 124
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[db_1]] - code - scripts/ci/lab-prune.js
-- [[fs_5]] - code - scripts/ci/lab-prune.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[ref_supabase_supabase_js]] - concept
-- [[{ createClient }]] - code - scripts/ci/lab-prune.js
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_7]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,11 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[lab-prune.js]] - degree 7, connects to 1 community
+- [[engine.ts]] - degree 15, connects to 6 communities
+- [[useGlassEngine()]] - degree 9, connects to 4 communities
+- [[setGlassEngine()]] - degree 5, connects to 3 communities
+- [[getGlassEngine()]] - degree 4, connects to 1 community

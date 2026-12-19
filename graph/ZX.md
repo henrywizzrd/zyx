@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 25"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_25
 ---
 
 # ZX
@@ -15,4 +15,4 @@ tags:
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_25

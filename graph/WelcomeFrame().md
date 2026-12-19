@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Onboarding.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 0"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_0
 ---
 
 # WelcomeFrame()
@@ -22,4 +22,4 @@ tags:
 - [[WelcomeStep()]] - `calls` [EXTRACTED]
 - [[useDot()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_0

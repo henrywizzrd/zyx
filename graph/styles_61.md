@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 47"
-location: "L28"
+community: "Community 51"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_51
 ---
 
 # styles
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_51

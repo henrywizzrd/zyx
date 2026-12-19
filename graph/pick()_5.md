@@ -1,17 +1,20 @@
 ---
-source_file: "src/theme/ThemeProvider.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 23"
-location: "L134"
+community: "Community 21"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_21
 ---
 
 # pick()
 
 ## Connections
-- [[sanitizePop()]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[close()_2]] - `calls` [EXTRACTED]
+- [[fromFile()]] - `calls` [EXTRACTED]
+- [[fromPhone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_21

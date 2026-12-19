@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName]] - code - src/components/TicketPost.tsx
-- [[Look]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[piece()]] - code - src/components/TicketPost.tsx
-- [[styles_20]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[pick()_2]] - code - src/screens/EditProfileScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +29,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[TicketPost.tsx]] - degree 32, connects to 11 communities
-- [[Burst()]] - degree 3, connects to 1 community
-- [[PieceSvg()]] - degree 3, connects to 1 community
+- [[images.ts]] - degree 12, connects to 6 communities
+- [[saveToApp()]] - degree 5, connects to 3 communities
+- [[releasePortrait()]] - degree 9, connects to 2 communities
+- [[pickSquareImage()]] - degree 8, connects to 2 communities
+- [[holdPortrait()]] - degree 7, connects to 2 communities

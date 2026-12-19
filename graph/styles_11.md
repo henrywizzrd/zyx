@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 0"
-location: "L335"
+community: "Community 118"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_118
 ---
 
 # styles
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_118

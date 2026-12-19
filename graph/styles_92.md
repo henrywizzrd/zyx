@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 9"
-location: "L247"
+community: "Community 94"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_94
 ---
 
 # styles
 
 ## Connections
-- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_94

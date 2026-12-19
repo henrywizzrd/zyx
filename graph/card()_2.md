@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 4"
-location: "L165"
+community: "Community 19"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_19
 ---
 
 # card()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
-- [[mini()]] - `calls` [EXTRACTED]
-- [[tile()_1]] - `calls` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[StatsScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 - [[ChipsRow()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]

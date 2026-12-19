@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/shareLink.ts"
 type: "code"
-community: "Community 20"
+community: "Community 82"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_82
 ---
 
 # pageForLink()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[shareLink.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_82

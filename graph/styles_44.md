@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/HeroPager.tsx"
+source_file: "src/components/Stretchy.tsx"
 type: "code"
-community: "Community 27"
-location: "L80"
+community: "Community 34"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[HeroPager.tsx]] - `contains` [EXTRACTED]
+- [[Stretchy.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_34

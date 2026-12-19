@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[anon]] - code
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_4]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_2]] - code - scripts/ci/android-release-tuning.js
+- [[ref_path]] - concept
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[public]] - degree 8, connects to 4 communities
-- [[anon]] - degree 6, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
-- [[public.handle_new_user()]] - degree 2, connects to 1 community
+- [[ref_path]] - degree 3, connects to 2 communities
+- [[android-release-tuning.js]] - degree 8, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Freeze.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 64"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_64
 ---
 
 # .resolve()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Pending]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_64

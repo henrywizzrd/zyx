@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 68"
 location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_68
 ---
 
 # onHold()
@@ -15,4 +15,4 @@ tags:
 - [[MyCollectionScreen()]] - `contains` [EXTRACTED]
 - [[hapticPress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_68

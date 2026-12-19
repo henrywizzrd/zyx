@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 49
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
 - [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[FollowRow.tsx]] - code - src/components/feed/FollowRow.tsx
-- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView]] - code - src/components/feed/LoopPost.tsx
-- [[Person]] - code - src/components/feed/FollowRow.tsx
-- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[emitPostPatch()]] - code - src/data/community.ts
 - [[getPlaylist()]] - code - src/data/db.ts
-- [[like()]] - code - src/components/feed/InlineComments.tsx
-- [[load()_1]] - code - src/components/feed/InlineComments.tsx
-- [[notchPath()]] - code - src/components/feed/LoopPost.tsx
-- [[patch()]] - code - src/components/feed/InlineComments.tsx
-- [[renderPost()]] - code - src/screens/FeedScreen.tsx
-- [[row()_5]] - code - src/components/feed/InlineComments.tsx
-- [[send()_2]] - code - src/components/feed/InlineComments.tsx
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()_1]] - code - src/components/PostCard.tsx
+- [[load()_3]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[pulse()_2]] - code - src/components/TicketPost.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[row()_5]] - code - src/components/PostComposer.tsx
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
 - [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[styles_62]] - code - src/components/feed/FollowRow.tsx
-- [[styles_63]] - code - src/components/feed/LoopPost.tsx
-- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_59]] - code - src/components/PostCard.tsx
+- [[subs_20]] - code - src/data/readPosts.ts
 - [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
-- [[useProfile()]] - code - src/data/profile.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[withAlpha()_2]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,54 +47,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 22]]
-- 24 edges to [[_COMMUNITY_Community 37]]
-- 19 edges to [[_COMMUNITY_Community 0]]
-- 15 edges to [[_COMMUNITY_Community 4]]
-- 13 edges to [[_COMMUNITY_Community 63]]
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 12 edges to [[_COMMUNITY_Community 53]]
-- 11 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 50]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 113]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 132]]
+- 14 edges to [[_COMMUNITY_Community 48]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 118]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 95]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[useActionSheet()]] - degree 56, connects to 26 communities
-- [[LoopPost.tsx]] - degree 68, connects to 24 communities
-- [[FollowRow.tsx]] - degree 46, connects to 20 communities
-- [[useProfile()]] - degree 41, connects to 20 communities
-- [[LoopPost]] - degree 35, connects to 10 communities
+- [[PostCard.tsx]] - degree 60, connects to 24 communities
+- [[PostCard()]] - degree 27, connects to 9 communities
+- [[getPlaylist()]] - degree 11, connects to 5 communities
+- [[AttachmentCard()]] - degree 10, connects to 5 communities
+- [[emitPostPatch()]] - degree 11, connects to 4 communities

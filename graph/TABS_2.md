@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeBento.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 78"
-location: "L21"
+community: "Community 77"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_77
 ---
 
 # TABS
 
 ## Connections
-- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/onboarding/GenresStep.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
 community: "Community 15"
-location: "L80"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,6 @@ tags:
 # toggle()
 
 ## Connections
-- [[GenresStep()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
-- [[onEnd()]] - `calls` [EXTRACTED]
+- [[CreateRoomScreen()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_15

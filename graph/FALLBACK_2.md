@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DockIcons.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 80"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_80
 ---
 
 # FALLBACK
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DockIcons.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_80

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 10"
+community: "Community 68"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_68
 ---
 
 # hapticSnap()
@@ -22,7 +22,7 @@ tags:
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[add()_5]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[afterLanding()]] - `calls` [EXTRACTED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[open()]] - `calls` [EXTRACTED]
 - [[release()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_68

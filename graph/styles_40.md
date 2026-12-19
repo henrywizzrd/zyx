@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 22"
-location: "L236"
+community: "Community 30"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_30
 ---
 
 # styles
 
 ## Connections
-- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_30

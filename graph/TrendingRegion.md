@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 23"
+community: "Community 6"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_6
 ---
 
 # TrendingRegion
@@ -19,4 +19,4 @@ tags:
 - [[trending.ts]] - `imports` [EXTRACTED]
 - [[types.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_6

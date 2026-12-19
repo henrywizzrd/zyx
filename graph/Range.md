@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 7"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_7
 ---
 
 # Range
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[StatsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_7

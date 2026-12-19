@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 132
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
-- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[applyOnLeave()]] - code - src/data/appIcons.ts
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[nativeIcon()]] - code - src/data/appIcons.ts
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[setAppIcon()]] - code - src/data/appIcons.ts
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[useNavStack()]] - code - src/nav/Nav.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,20 +24,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[LiveTabScreen()]] - degree 21, connects to 11 communities
-- [[join()_1]] - degree 4, connects to 1 community
-- [[goLive()]] - degree 2, connects to 1 community
+- [[currentAppIcon()]] - degree 6, connects to 4 communities
+- [[setAppIcon()]] - degree 6, connects to 4 communities
+- [[parseWordIcon()]] - degree 5, connects to 4 communities
+- [[useNavStack()]] - degree 5, connects to 3 communities
+- [[applyOnLeave()]] - degree 3, connects to 2 communities

@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 139
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,13 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[RoomTicket.tsx]] - degree 9, connects to 6 communities
-- [[RoomTicket()]] - degree 4, connects to 1 community
+- [[public.comment_likes]] - degree 4, connects to 1 community
+- [[post_comments_same_post]] - degree 3, connects to 1 community
+- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
+- [[post_comments_parent]] - degree 2, connects to 1 community

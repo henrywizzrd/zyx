@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 96"
+community: "Community 90"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_90
 ---
 
 # lab-publish.js
@@ -29,4 +29,4 @@ tags:
 - [[ref_supabase_supabase_js]] - `imports_from` [EXTRACTED]
 - [[{ createClient }_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_90

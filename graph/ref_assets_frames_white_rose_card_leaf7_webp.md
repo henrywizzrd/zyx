@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 3"
+community: "Community 2"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # ref_assets_frames_white_rose_card_leaf7_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[frameLayers.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_2

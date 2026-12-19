@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 20"
-location: "L30"
+community: "Community 131"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_131
 ---
 
 # subs
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[alexEyes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_131

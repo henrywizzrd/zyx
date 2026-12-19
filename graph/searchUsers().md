@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 22"
+community: "Community 48"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_48
 ---
 
 # searchUsers()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
-- [[nameOf()]] - `calls` [EXTRACTED]
+- [[nameOf()_1]] - `calls` [EXTRACTED]
 - [[runUsers()]] - `calls` [EXTRACTED]
-- [[sb()_2]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_48

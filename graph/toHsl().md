@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
+- [[pick()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[follow()]] - code - src/components/DetentSlider.tsx
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[nearest()]] - code - src/components/DetentSlider.tsx
-- [[preview()]] - code - src/components/DetentSlider.tsx
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[toP()]] - code - src/components/DetentSlider.tsx
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[DetentSlider()]] - degree 13, connects to 2 communities
-- [[follow()]] - degree 3, connects to 1 community
+- [[loadFonts()]] - degree 9, connects to 2 communities

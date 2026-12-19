@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 45"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_45
 ---
 
 # onCode()
@@ -16,4 +16,4 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[getProfileCard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_45

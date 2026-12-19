@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 95"
+community: "Community 3"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_3
 ---
 
 # useCollection()
@@ -20,4 +20,4 @@ tags:
 - [[collection.ts]] - `contains` [EXTRACTED]
 - [[read()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_3

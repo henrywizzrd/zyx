@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 15"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_15
 ---
 
 # TextInput()
@@ -55,6 +55,6 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `contains` [EXTRACTED]
 - [[face()_1]] - `calls` [EXTRACTED]
-- [[field()_1]] - `calls` [EXTRACTED]
+- [[field()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 75
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M_1]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[loop()]] - code - src/data/applog.ts
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[report()_2]] - code - src/components/JankMonitor.tsx
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[AlexPhase]] - code - src/data/alexBrain.ts
+- [[BASE_EN]] - code - src/data/alexBrain.ts
+- [[BASE_VI]] - code - src/data/alexBrain.ts
+- [[Card]] - code - src/music/ytmusic.ts
+- [[ENGLISH_HOME]] - code - src/data/alexBrain.ts
+- [[alexBrain.ts]] - code - src/data/alexBrain.ts
+- [[baseFor()]] - code - src/data/alexBrain.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[inflight_2]] - code - src/data/alexBrain.ts
+- [[isStudent()]] - code - src/data/alexBrain.ts
+- [[moodAt()]] - code - src/data/alexBrain.ts
+- [[now]] - code - src/data/alexBrain.ts
+- [[phaseAt()]] - code - src/data/alexBrain.ts
+- [[pickFor()_1]] - code - src/data/alexBrain.ts
+- [[start()_1]] - code - src/data/alexBrain.ts
+- [[subs_23]] - code - src/data/alexBrain.ts
+- [[taste()]] - code - src/data/alexBrain.ts
+- [[tick()]] - code - src/data/alexBrain.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,28 +35,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[JankMonitor.tsx]] - degree 39, connects to 14 communities
-- [[Prof()]] - degree 6, connects to 4 communities
-- [[checkFrameLoop()]] - degree 8, connects to 3 communities
-- [[JankMonitor()]] - degree 9, connects to 2 communities
-- [[justResumed()]] - degree 9, connects to 2 communities
+- [[alexBrain.ts]] - degree 39, connects to 13 communities
+- [[Card]] - degree 8, connects to 7 communities
+- [[pickFor()_1]] - degree 10, connects to 5 communities
+- [[countryName()]] - degree 6, connects to 2 communities
+- [[taste()]] - degree 4, connects to 2 communities

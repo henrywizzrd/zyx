@@ -1,40 +1,43 @@
 ---
 type: community
-members: 27
+members: 30
 ---
 
 # Community 53
 
-**Members:** 27 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[MaskedView_8]] - code - src/screens/UserScreen.tsx
-- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[Tab_1]] - code - src/components/ProfileFeed.tsx
-- [[UserScreen()]] - code - src/screens/UserScreen.tsx
-- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
-- [[applyPatch()]] - code - src/data/community.ts
-- [[cover()_3]] - code - src/screens/UserScreen.tsx
-- [[empty()]] - code - src/components/ProfileFeed.tsx
-- [[feedKey()]] - code - src/components/FeedList.tsx
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[listenTogether()]] - code - src/screens/UserScreen.tsx
-- [[load()_3]] - code - src/screens/UserScreen.tsx
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[popInner()]] - code - src/theme/pop.ts
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[score()_1]] - code - src/components/FeedList.tsx
-- [[styles_68]] - code - src/components/ProfileFeed.tsx
-- [[styles_69]] - code - src/screens/UserScreen.tsx
-- [[useFeed()]] - code - src/components/FeedList.tsx
-- [[useListening()]] - code - src/data/presence.ts
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.post_rows()_2]] - code - supabase/006_reposts_shared.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,39 +47,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 37]]
-- 20 edges to [[_COMMUNITY_Community 22]]
-- 16 edges to [[_COMMUNITY_Community 4]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 50]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 128]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 138]]
+- 5 edges to [[_COMMUNITY_Community 139]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[UserScreen.tsx]] - degree 60, connects to 23 communities
-- [[ProfileFeed.tsx]] - degree 45, connects to 20 communities
-- [[UserScreen()]] - degree 28, connects to 11 communities
-- [[ProfileFeed()]] - degree 24, connects to 11 communities
-- [[FeedList.tsx]] - degree 13, connects to 5 communities
+- [[public.profiles]] - degree 37, connects to 6 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.free_tag()]] - degree 5, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 1 community

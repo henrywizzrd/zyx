@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 45"
-location: "L573"
+community: "Community 112"
+location: "L592"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_112
 ---
 
 # rawShelves()
 
 ## Connections
 - [[getGenre()]] - `calls` [EXTRACTED]
-- [[walk()]] - `contains` [EXTRACTED]
+- [[walk()_1]] - `contains` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_112

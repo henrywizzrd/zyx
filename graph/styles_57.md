@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchRail.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 4"
-location: "L40"
+community: "Community 47"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_47
 ---
 
 # styles
 
 ## Connections
-- [[SearchRail.tsx]] - `contains` [EXTRACTED]
+- [[LookStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_47

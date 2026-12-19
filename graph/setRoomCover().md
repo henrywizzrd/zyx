@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 79"
+community: "Community 11"
 location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_11
 ---
 
 # setRoomCover()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[goLive()_1]] - `calls` [EXTRACTED]
+- [[goLive()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_4]] - `calls` [EXTRACTED]
+- [[sb()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_11

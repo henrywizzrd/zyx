@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 96"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_96
 ---
 
 # LOCKED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AlexScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_96

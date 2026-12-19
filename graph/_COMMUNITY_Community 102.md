@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
-- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
-- [[Pick]] - code - src/screens/MuseumScreen.tsx
-- [[capKey()]] - code - src/screens/MuseumScreen.tsx
-- [[cell()]] - code - src/screens/MuseumScreen.tsx
-- [[dayKey()]] - code - src/screens/MuseumScreen.tsx
-- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
-- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
-- [[styles_18]] - code - src/screens/MuseumScreen.tsx
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_2]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_3]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,36 +30,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[MuseumScreen.tsx]] - degree 58, connects to 26 communities
-- [[MuseumScreen()]] - degree 31, connects to 13 communities
-- [[cell()]] - degree 7, connects to 2 communities
-- [[DeckItem]] - degree 3, connects to 2 communities
-- [[getListeningStreak()]] - degree 4, connects to 1 community
+- [[presence.ts]] - degree 24, connects to 9 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[sb()_2]] - degree 7, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities

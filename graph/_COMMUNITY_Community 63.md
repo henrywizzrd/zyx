@@ -1,37 +1,35 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 63
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[pulse()_1]] - code - src/components/TicketPost.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_78]] - code - src/components/PostCard.tsx
-- [[subs_18]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_5]] - code - src/components/AudioModeSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_2]] - code - src/player/sleepTimer.ts
+- [[subs_22]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,33 +39,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 22]]
-- 13 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 105]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 16 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 60, connects to 22 communities
-- [[PostCard()]] - degree 27, connects to 6 communities
-- [[readPosts.ts]] - degree 10, connects to 4 communities
-- [[ActionBox()]] - degree 7, connects to 4 communities
-- [[emitPostPatch()]] - degree 11, connects to 2 communities
+- [[sleepTimer.ts]] - degree 21, connects to 6 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
+- [[useSleepTimerSheet()]] - degree 13, connects to 3 communities
+- [[SheetAction]] - degree 5, connects to 3 communities
+- [[ExtraAction]] - degree 4, connects to 2 communities

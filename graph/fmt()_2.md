@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 4"
-location: "L34"
+community: "Community 35"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_35
 ---
 
 # fmt()
 
 ## Connections
-- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
-- [[card()_3]] - `calls` [EXTRACTED]
+- [[VinylArc]] - `calls` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_35

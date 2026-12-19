@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/pill.ts"
 type: "code"
-community: "Community 27"
+community: "Community 81"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_81
 ---
 
 # TRAY_PAD
@@ -16,4 +16,4 @@ tags:
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[pill.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_81

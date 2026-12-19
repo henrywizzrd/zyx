@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 9"
-location: "L287"
+community: "Community 95"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_95
 ---
 
 # styles
 
 ## Connections
-- [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
+- [[PostComposer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_95

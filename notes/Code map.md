@@ -200,6 +200,7 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `files.ts` | (comment in Vietnamese; read the file) |
 | `frameLayers.ts` | GENERATED from the Blender layer renders (blender/frames/flora_layers.py): do not edit by hand. |
 | `frames.ts` | Avatar frames (08/12): decorative frames around the avatar, like Discord's avatar decorations — ONE transparent |
+| `historyPause.ts` | Settings › Pause listening history: while on, played songs are not written to the play history. |
 | `homeData.ts` | Data the Home blocks and the section pages (··· on a Home block) share: YouTube Music shelves loaded once and |
 | `images.ts` | (comment in Vietnamese; read the file) |
 | `library.ts` | (comment in Vietnamese; read the file) |

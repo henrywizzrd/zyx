@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 49"
-location: "L359"
+community: "Community 57"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_57
 ---
 
 # styles
 
 ## Connections
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_57

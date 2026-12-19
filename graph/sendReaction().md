@@ -15,7 +15,7 @@ tags:
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[isReaction()]] - `calls` [EXTRACTED]
-- [[pick()_8]] - `calls` [EXTRACTED]
+- [[pick()_10]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[tap()_2]] - `calls` [EXTRACTED]
 

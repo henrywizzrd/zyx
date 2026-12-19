@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 54
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath]] - code - src/screens/HaloPlayer.tsx
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[MOVE_1]] - code - src/screens/HaloPlayer.tsx
-- [[MaskedView_9]] - code - src/screens/HaloPlayer.tsx
-- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[fmt()_3]] - code - src/screens/HaloPlayer.tsx
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[styles_70]] - code - src/screens/HaloPlayer.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_10]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_62]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,37 +46,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[HaloPlayer.tsx]] - degree 81, connects to 27 communities
-- [[HaloNowPlaying()]] - degree 31, connects to 15 communities
-- [[useProgress()]] - degree 8, connects to 3 communities
-- [[CloseZone()]] - degree 7, connects to 3 communities
-- [[TimeText]] - degree 6, connects to 1 community
+- [[LyricsView.tsx]] - degree 47, connects to 18 communities
+- [[LyricsViewInner()]] - degree 23, connects to 4 communities
+- [[usePlayerTransition()]] - degree 10, connects to 4 communities
+- [[playClock]] - degree 5, connects to 4 communities
+- [[LyricsView()]] - degree 9, connects to 3 communities

@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 107
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomPrivacy]] - code - src/data/rooms.ts
-- [[canCopy()]] - code - src/components/PopKit.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyText()]] - code - src/components/PopKit.tsx
-- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
-- [[ref_expo_clipboard]] - concept
-- [[reserveRoomCode()]] - code - src/data/rooms.ts
-- [[styles_22]] - code - src/screens/CreateRoomScreen.tsx
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[ref_sentry_react_native]] - concept
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[subs_4]] - code - src/data/crashReports.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,39 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 8]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 37]]
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[CreateRoomScreen.tsx]] - degree 67, connects to 28 communities
-- [[CreateRoomPopup.tsx]] - degree 46, connects to 20 communities
-- [[reserveRoomCode()]] - degree 6, connects to 3 communities
-- [[RoomPlaylist]] - degree 4, connects to 3 communities
-- [[canCopy()]] - degree 6, connects to 2 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
+- [[crashReports.ts]] - degree 11, connects to 5 communities
+- [[ref_sentry_react_native]] - degree 6, connects to 2 communities
+- [[crashReportsOn()]] - degree 5, connects to 2 communities
+- [[UpdateNotice()]] - degree 4, connects to 2 communities

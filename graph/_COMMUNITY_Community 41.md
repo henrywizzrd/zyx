@@ -1,47 +1,48 @@
 ---
 type: community
-members: 34
+members: 35
 ---
 
 # Community 41
 
-**Members:** 34 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_1]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[hex()_2]] - code - src/music/spotifyImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
+- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
+- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[BEANS]] - code - src/theme/effects/beans.ts
+- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
+- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
+- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
+- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
+- [[Sheet]] - code - src/theme/effects/Ambient.tsx
+- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[beans.ts]] - code - src/theme/effects/beans.ts
+- [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[drawFish()]] - code - src/theme/effects/ocean.ts
+- [[f()_5]] - code - src/theme/effects/scenes.ts
+- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
+- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[scenes.ts]] - code - src/theme/effects/scenes.ts
+- [[seeded()]] - code - src/theme/effects/scenes.ts
+- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
+- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
+- [[slowClock]] - code - src/theme/effects/Ambient.tsx
+- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
+- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,21 +52,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 25 edges to [[_COMMUNITY_Community 61]]
+- 11 edges to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 11 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 3 communities
-- [[clientToken()]] - degree 6, connects to 3 communities
-- [[webInfo()]] - degree 6, connects to 3 communities
+- [[Ambient.tsx]] - degree 76, connects to 14 communities
+- [[ocean.ts]] - degree 12, connects to 2 communities
+- [[AmbientEffect()]] - degree 3, connects to 2 communities
+- [[scenes.ts]] - degree 8, connects to 1 community
+- [[auroraSkySvg()]] - degree 5, connects to 1 community

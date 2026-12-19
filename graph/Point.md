@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeTransition.tsx"
 type: "code"
-community: "Community 117"
+community: "Community 106"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_106
 ---
 
 # Point
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ThemeTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_106

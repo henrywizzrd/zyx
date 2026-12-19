@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-19)
 
-- Branch `lab` at `3187245` (last commit 2026-12-16), 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
+- Branch `lab` at `3df056c` (2026-12-19), 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
 - ZYX Lab is the private test app and the closed-beta app (the separate "ZYX Beta" app was dropped on 2026-12-11/12). Lab is meant to go straight up to stable.
 - Since v1.4.0, Lab gained: the Wrap yearly recap (`WrapScreen.tsx`, `WrapPill.tsx`), SoundCloud playlist import (`music/soundcloudImport.ts`), the account panel and sign-in redesign, glass speed-up work (`glass/engine.ts`, `glass/blurTarget.ts`, the "Test glass" section in Theme Studio), and migration `025_player_wanted_light.sql`.
 - Glass: the real iOS glass was dropped on 2026-12-16; "Liquid" is now drawn with the app's own glass. Android glass still needs a smoother take on the ColorOS 17 look.
@@ -11,11 +11,19 @@
 
 ## Next, in order
 
+0. Next Lab `[build]` (owner's call): needed for the Android notification permission line in `app.json` to take effect.
+
 1. Owner decides when to release v1.4.1, and whether Lab's glass work goes in.
 2. Android glass: smoother ColorOS 17 look (not a generic frosted look).
 3. Widgets and Wrap for v1.4.1 users (Wrap is OK for the owner).
 
 ## Log
+
+### 2026-12-19 (afternoon)
+- Checked Lab against the #stable-bug reports. Already fixed on Lab: new song starting at the old song's second, album "No songs", album artist missing, queue run-through when YouTube refuses a network, real reason logged for "Couldn't play".
+- `3df056c` [update] published to Lab: v1.4.1's Android notification permission and slow-network link fix brought over; Play next / Add to queue: songs no longer next leave the player at once (`audioPlayer.trimNext`) and an older next-link request can no longer put them back; Android blur panels (account panel) are a frosted sheet, real blur when the blur target exists (`kit/Blur.tsx`); Settings › Playback › Pause listening history (`data/historyPause.ts`).
+- Not fixable by rule: songs that only play over a VPN, and "Couldn't load" on Recommended (YouTube gives that network no link).
+- Waiting: Bảo's log to confirm the Play next fix; Sentry stable-wide issues (JS freezes while fetching links, Android Bitmap OOM, TransactionTooLargeException).
 
 ### 2026-12-19
 - graphify SQL reader installed (owner approved); graph rebuilt with the Supabase migrations.

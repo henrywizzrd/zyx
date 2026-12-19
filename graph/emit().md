@@ -1,18 +1,19 @@
 ---
-source_file: "src/player/sleepTimer.ts"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 12"
-location: "L15"
+community: "Community 33"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_33
 ---
 
 # emit()
 
 ## Connections
-- [[setSleepTimer()]] - `calls` [EXTRACTED]
-- [[sleepTimer.ts]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[close()_4]] - `calls` [EXTRACTED]
+- [[showAlexMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_33

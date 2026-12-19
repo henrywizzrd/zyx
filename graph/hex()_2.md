@@ -1,17 +1,18 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 41"
-location: "L214"
+community: "Community 20"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_20
 ---
 
 # hex()
 
 ## Connections
-- [[clientToken()]] - `contains` [EXTRACTED]
+- [[smokePalette()]] - `calls` [EXTRACTED]
+- [[smokeTones.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_20

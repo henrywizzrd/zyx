@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/mock.ts"
 type: "code"
-community: "Community 19"
+community: "Community 24"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_24
 ---
 
 # profile
@@ -15,4 +15,4 @@ tags:
 - [[mock.ts]] - `contains` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_24

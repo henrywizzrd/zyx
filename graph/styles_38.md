@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 20"
-location: "L229"
+community: "Community 30"
+location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_30
 ---
 
 # styles
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_30

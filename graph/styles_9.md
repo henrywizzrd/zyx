@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlaylistRows.tsx"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L37"
+community: "Community 111"
+location: "L175"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_111
 ---
 
 # styles
 
 ## Connections
-- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
+- [[AppIconScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_111

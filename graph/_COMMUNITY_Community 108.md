@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 108
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[close()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_1]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[Shimmer()]] - code - src/components/AccountDrawer.tsx
+- [[card()]] - code - src/components/AccountDrawer.tsx
+- [[close()]] - code - src/components/AccountDrawer.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
+- [[finish()_1]] - code - src/components/AccountDrawer.tsx
+- [[go()_1]] - code - src/components/AccountDrawer.tsx
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
+- [[row()]] - code - src/components/AccountDrawer.tsx
+- [[tile()]] - code - src/components/AccountDrawer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +29,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[setBgPick()]] - degree 7, connects to 5 communities
-- [[pickRoomFile()]] - degree 5, connects to 2 communities
-- [[pickRoomPhoto()]] - degree 5, connects to 2 communities
-- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
-- [[pick()_1]] - degree 4, connects to 1 community
+- [[AccountDrawer()]] - degree 30, connects to 11 communities
+- [[tile()]] - degree 6, connects to 2 communities
+- [[mini()]] - degree 5, connects to 2 communities
+- [[row()]] - degree 2, connects to 1 community
+- [[Shimmer()]] - degree 2, connects to 1 community

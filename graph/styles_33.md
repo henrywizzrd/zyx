@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 18"
-location: "L854"
+community: "Community 25"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_25
 ---
 
 # styles
 
 ## Connections
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_25

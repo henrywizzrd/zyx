@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[Place]] - code - src/data/collection.ts
-- [[hueOf()]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[GENRE_QUERY]] - code - src/music/recommend.ts
+- [[Song]] - code - src/music/ytmusic.ts
+- [[SuggestReason]] - code - src/music/recommend.ts
+- [[Suggestion]] - code - src/music/recommend.ts
+- [[VERSION_GENRES]] - code - src/music/recommend.ts
+- [[artistKey()]] - code - src/music/recommend.ts
+- [[genreCache]] - code - src/music/recommend.ts
+- [[genreQuery()]] - code - src/music/recommend.ts
+- [[genreSongs()]] - code - src/music/recommend.ts
+- [[noteListen()]] - code - src/music/recommend.ts
+- [[radioCache]] - code - src/music/recommend.ts
+- [[recommend.ts]] - code - src/music/recommend.ts
+- [[sessionArtistSkips]] - code - src/music/recommend.ts
+- [[sessionPlayed]] - code - src/music/recommend.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 85]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 101]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[itemKey()]] - degree 9, connects to 3 communities
-- [[CollectionItem]] - degree 8, connects to 3 communities
-- [[GlobeTexture]] - degree 13, connects to 2 communities
-- [[Place]] - degree 4, connects to 2 communities
-- [[dot-paintCard()]] - degree 8, connects to 1 community
+- [[recommend.ts]] - degree 26, connects to 7 communities
+- [[Song]] - degree 6, connects to 4 communities
+- [[genreSongs()]] - degree 4, connects to 2 communities
+- [[noteListen()]] - degree 4, connects to 1 community
+- [[Suggestion]] - degree 3, connects to 1 community

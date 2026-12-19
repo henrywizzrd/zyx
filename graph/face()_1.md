@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 40"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_40
 ---
 
 # face()
@@ -18,4 +18,4 @@ tags:
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[fontsLoaded()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_40

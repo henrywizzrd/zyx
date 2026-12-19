@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 30"
+community: "Community 36"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_36
 ---
 
 # ref_expo_file_system
@@ -30,4 +30,4 @@ tags:
 - [[setRoomCover()]] - `imports_from` [EXTRACTED]
 - [[uploadImage()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_30
+#graphify/concept #graphify/EXTRACTED #community/Community_36

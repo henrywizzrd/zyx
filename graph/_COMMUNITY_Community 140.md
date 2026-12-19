@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 140
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[matchAll()]] - degree 6, connects to 3 communities
+- [[Bridge]] - degree 5, connects to 1 community

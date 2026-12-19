@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/RoomPopups.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L297"
+community: "Community 50"
+location: "L800"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_50
 ---
 
 # toggle()
 
 ## Connections
-- [[PeoplePopup()]] - `contains` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
+- [[EditHome()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_50

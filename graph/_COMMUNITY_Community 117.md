@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext_1]] - code - src/theme/ThemeTransition.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app]] - code - scripts/ci/android-signing.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[fs_3]] - code - scripts/ci/android-signing.js
+- [[g]] - code - scripts/ci/android-signing.js
+- [[gradleFile]] - code - scripts/ci/android-signing.js
+- [[path_1]] - code - scripts/ci/android-signing.js
+- [[rel]] - code - scripts/ci/android-signing.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
-- [[useThemeTransition()]] - degree 3, connects to 2 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[android-signing.js]] - degree 10, connects to 2 communities

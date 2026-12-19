@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 34"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_34
 ---
 
 # CollectionScreen()
@@ -22,7 +22,7 @@ tags:
 - [[SongRow]] - `calls` [EXTRACTED]
 - [[Stagger()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[batchOf()]] - `calls` [EXTRACTED]
 - [[changeCover()]] - `contains` [EXTRACTED]
@@ -43,14 +43,14 @@ tags:
 - [[loadTrendingSummed()]] - `calls` [EXTRACTED]
 - [[menuFor()]] - `contains` [EXTRACTED]
 - [[onDownloadAll()]] - `contains` [EXTRACTED]
-- [[openMore()]] - `contains` [EXTRACTED]
+- [[openMore()_1]] - `contains` [EXTRACTED]
 - [[openOwner()]] - `contains` [EXTRACTED]
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
 - [[removeCover()]] - `contains` [EXTRACTED]
 - [[rename()]] - `contains` [EXTRACTED]
 - [[reorderLiked()]] - `calls` [EXTRACTED]
 - [[reorderPlaylist()]] - `calls` [EXTRACTED]
-- [[roundGlass()]] - `contains` [EXTRACTED]
+- [[roundGlass()_1]] - `contains` [EXTRACTED]
 - [[setOnlyDownloaded()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
@@ -74,4 +74,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_34

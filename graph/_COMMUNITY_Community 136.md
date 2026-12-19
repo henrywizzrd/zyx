@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 136
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_3]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[ThemeTransition()]] - degree 8, connects to 5 communities
-- [[loadSkiaImage()]] - degree 4, connects to 3 communities
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

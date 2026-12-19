@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 50"
-location: "L236"
+community: "Community 57"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_57
 ---
 
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_57

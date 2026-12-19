@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/trending.ts"
 type: "code"
-community: "Community 18"
+community: "Community 24"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_24
 ---
 
 # loadTrendingSummed()
@@ -20,4 +20,4 @@ tags:
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 - [[trending.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_24

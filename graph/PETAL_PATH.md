@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/scenes.ts"
 type: "code"
-community: "Community 38"
+community: "Community 41"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_41
 ---
 
 # PETAL_PATH
@@ -15,4 +15,4 @@ tags:
 - [[Ambient.tsx]] - `imports` [EXTRACTED]
 - [[scenes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/RoomSync.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 80"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_80
 ---
 
 # myPosition()
 
 ## Connections
 - [[RoomSync.tsx]] - `contains` [EXTRACTED]
-- [[Sync()]] - `calls` [EXTRACTED]
+- [[Sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_80

@@ -1,49 +1,51 @@
 ---
 type: community
-members: 36
+members: 38
 ---
 
 # Community 35
 
-**Members:** 36 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_12]] - code - src/data/frames.ts
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[Geo]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[MOVE_1]] - code - src/screens/VinylPlayer.tsx
+- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
+- [[build()_1]] - code - src/theme/effects/discImage.ts
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[discOpen]] - code - src/screens/VinylPlayer.tsx
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[fmt()_2]] - code - src/screens/VinylPlayer.tsx
+- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
+- [[k()]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[mem_1]] - code - src/theme/effects/discImage.ts
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[pending_1]] - code - src/theme/effects/discImage.ts
+- [[ring()]] - code - src/screens/VinylPlayer.tsx
+- [[styles_46]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,20 +55,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 67]]
-- 9 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 11 communities
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
-- [[current_1]] - degree 2, connects to 1 community
+- [[VinylPlayer.tsx]] - degree 74, connects to 29 communities
+- [[VinylPlayer]] - degree 23, connects to 9 communities
+- [[markRender()]] - degree 7, connects to 4 communities
+- [[VinylArc]] - degree 12, connects to 3 communities
+- [[discImage.ts]] - degree 10, connects to 3 communities

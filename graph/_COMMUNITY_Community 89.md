@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 89
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_11]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[AttachKind]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[createPost()]] - code - src/data/social.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_2]] - code - src/data/social.ts
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_11]] - code - src/data/social.ts
+- [[social.ts]] - code - src/data/social.ts
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,21 +32,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 
 ## Top bridge nodes
-- [[backup.ts]] - degree 24, connects to 9 communities
-- [[upload()]] - degree 10, connects to 4 communities
-- [[startBackup()]] - degree 7, connects to 3 communities
-- [[markBackupDirty()]] - degree 6, connects to 2 communities
-- [[restore()]] - degree 6, connects to 1 community
+- [[social.ts]] - degree 40, connects to 14 communities
+- [[useMyPosts()]] - degree 5, connects to 3 communities
+- [[syncPosts()]] - degree 9, connects to 2 communities
+- [[deletePost()]] - degree 8, connects to 2 communities
+- [[createPost()]] - degree 7, connects to 2 communities

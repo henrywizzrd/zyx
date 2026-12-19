@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 127
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[MaskedView]] - code - src/screens/ArtistScreen.tsx
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()]] - code - src/screens/ArtistScreen.tsx
+- [[openMore()]] - code - src/screens/ArtistScreen.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[toggleFollow()]] - code - src/screens/ArtistScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 - 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[ArtistScreen()]] - degree 33, connects to 13 communities
+- [[shelvesEl()]] - degree 8, connects to 3 communities
+- [[openCard()]] - degree 3, connects to 1 community
+- [[openMore()]] - degree 2, connects to 1 community
+- [[toggleFollow()]] - degree 2, connects to 1 community

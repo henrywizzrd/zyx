@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/leaves.ts"
 type: "code"
-community: "Community 118"
+community: "Community 120"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_120
 ---
 
 # leaves.ts
@@ -18,10 +18,10 @@ tags:
 - [[LEAF_SVGS]] - `contains` [EXTRACTED]
 - [[almond()]] - `contains` [EXTRACTED]
 - [[drawLeaf()]] - `contains` [EXTRACTED]
-- [[f()_1]] - `contains` [EXTRACTED]
+- [[f()_2]] - `contains` [EXTRACTED]
 - [[makeLeafPaths()]] - `contains` [EXTRACTED]
 - [[midrib()]] - `contains` [EXTRACTED]
 - [[serrated()]] - `contains` [EXTRACTED]
 - [[sideVeins()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_120

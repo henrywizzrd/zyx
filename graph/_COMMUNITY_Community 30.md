@@ -1,53 +1,54 @@
 ---
 type: community
-members: 40
+members: 41
 ---
 
 # Community 30
 
-**Members:** 40 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[CoverTone]] - code - src/data/profile.ts
-- [[CropRect_1]] - code - src/data/profile.ts
-- [[PENDING()]] - code - src/data/profile.ts
-- [[PickResult]] - code - src/data/profile.ts
-- [[Profile]] - code - src/data/profile.ts
-- [[SESSION_EXPIRED]] - code - src/data/profile.ts
-- [[SYNC_ERR()]] - code - src/data/profile.ts
-- [[TEXT_REGION]] - code - src/data/profile.ts
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[currentAccount()]] - code - src/data/auth.ts
-- [[deleteAppFile()_1]] - code - src/data/files.ts
-- [[deleteFile()]] - code - src/data/profile.ts
-- [[ensureCoverTone()]] - code - src/data/profile.ts
-- [[files.ts]] - code - src/data/files.ts
-- [[getProfile()]] - code - src/data/profile.ts
-- [[key()]] - code - src/data/profile.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[measureCoverTone()]] - code - src/data/profile.ts
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[onCode()]] - code - src/components/QrScanner.tsx
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pickProfileImage()]] - code - src/data/profile.ts
-- [[profile.ts]] - code - src/data/profile.ts
-- [[pushProfile()]] - code - src/data/profile.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[ref_expo_file_system]] - concept
-- [[ref_expo_image_manipulator]] - concept
-- [[removeProfileImage()]] - code - src/data/profile.ts
-- [[removeRemote()]] - code - src/data/profile.ts
-- [[save()]] - code - src/screens/EditProfileScreen.tsx
-- [[saveCroppedCover()]] - code - src/data/profile.ts
-- [[saveImage()]] - code - src/data/profile.ts
-- [[sb()_3]] - code - src/data/profile.ts
-- [[syncProfile()]] - code - src/data/profile.ts
-- [[toRow()]] - code - src/data/profile.ts
-- [[updateProfile()]] - code - src/data/profile.ts
-- [[uploadImage()]] - code - src/data/profile.ts
-- [[useProfileSyncError()]] - code - src/data/profile.ts
-- [[writeLocal()]] - code - src/data/profile.ts
+- [[dot-run()]] - code - src/components/CenterMenu.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
+- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[Count()]] - code - src/components/Count.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
+- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
+- [[FRAMES_ON]] - code - src/data/frames.ts
+- [[IS_LAB]] - code - src/data/variant.ts
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[Label()_3]] - code - src/screens/EditProfileScreen.tsx
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[isPremiumFrame()]] - code - src/data/frames.ts
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[ownedFrames()]] - code - src/data/frames.ts
+- [[rise()]] - code - src/components/Count.tsx
+- [[styles_38]] - code - src/components/AccountDrawer.tsx
+- [[styles_39]] - code - src/components/CenterMenu.tsx
+- [[styles_40]] - code - src/components/StreakAvatar.tsx
+- [[styles_41]] - code - src/screens/BordersScreen.tsx
+- [[styles_42]] - code - src/screens/EditProfileScreen.tsx
+- [[subs_12]] - code - src/components/AccountDrawer.tsx
+- [[useFrame()]] - code - src/data/frames.ts
+- [[useProfile()]] - code - src/data/profile.ts
+- [[useStreak()]] - code - src/data/streak.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,67 +58,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 94]]
-- 13 edges to [[_COMMUNITY_Community 62]]
-- 12 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 9 edges to [[_COMMUNITY_Community 56]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 103]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 108]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 83]]
+- 23 edges to [[_COMMUNITY_Community 19]]
+- 23 edges to [[_COMMUNITY_Community 7]]
+- 16 edges to [[_COMMUNITY_Community 15]]
+- 16 edges to [[_COMMUNITY_Community 33]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 16 edges to [[_COMMUNITY_Community 36]]
+- 15 edges to [[_COMMUNITY_Community 40]]
+- 13 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 18]]
+- 12 edges to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 87]]
+- 12 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 84]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 57]]
+- 8 edges to [[_COMMUNITY_Community 100]]
+- 8 edges to [[_COMMUNITY_Community 91]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 108]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 126]]
+- 5 edges to [[_COMMUNITY_Community 105]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 49]]
 - 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[kvGet()]] - degree 90, connects to 35 communities
-- [[currentAccount()]] - degree 81, connects to 25 communities
-- [[profile.ts]] - degree 62, connects to 20 communities
-- [[ref_expo_file_system]] - degree 18, connects to 10 communities
-- [[files.ts]] - degree 8, connects to 4 communities
+- [[AccountDrawer.tsx]] - degree 61, connects to 28 communities
+- [[EditProfileScreen.tsx]] - degree 65, connects to 25 communities
+- [[BordersScreen.tsx]] - degree 45, connects to 19 communities
+- [[useProfile()]] - degree 41, connects to 17 communities
+- [[StreakAvatar.tsx]] - degree 41, connects to 17 communities

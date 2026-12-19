@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 141
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[add()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[apply()]] - code - src/player/crossfade.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners]] - code - src/player/crossfade.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,10 +22,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[searchYouTube()]] - degree 4, connects to 2 communities
-- [[videoSong()]] - degree 2, connects to 1 community
-- [[youtubeId()]] - degree 2, connects to 1 community
+- [[crossfade.ts]] - degree 10, connects to 5 communities
+- [[audio()]] - degree 3, connects to 1 community
+- [[setCrossfade()]] - degree 3, connects to 1 community

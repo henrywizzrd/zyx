@@ -8,39 +8,39 @@ members: 33
 **Members:** 33 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_2]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()]] - code - src/data/downloads.ts
-- [[fs()_1]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_4]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MaskedView_8]] - code - src/components/Glass.tsx
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[Rect_1]] - code - src/components/useDraggable.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[finish()_5]] - code - src/components/useDraggable.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[pick()_7]] - code - src/components/useDraggable.ts
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[ref_react_native_gesture_handler]] - concept
+- [[reset()_1]] - code - src/components/useDraggable.ts
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[styles_50]] - code - src/components/MiniPlayer.tsx
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[useFrame()_1]] - code - src/components/layout.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,24 +50,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 21]]
+- 22 edges to [[_COMMUNITY_Community 29]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 9]]
 - 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 54, connects to 12 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[known()]] - degree 9, connects to 2 communities
-- [[fs()]] - degree 8, connects to 2 communities
+- [[ref_react_native_gesture_handler]] - degree 22, connects to 18 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 13 communities
+- [[useDraggable.ts]] - degree 36, connects to 12 communities
+- [[useFrame()_1]] - degree 12, connects to 5 communities
+- [[MiniPlayer()]] - degree 12, connects to 5 communities

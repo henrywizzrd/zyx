@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/MediaCard.tsx"
+source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 27"
-location: "L61"
+community: "Community 34"
+location: "L854"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[MediaCard.tsx]] - `contains` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_34

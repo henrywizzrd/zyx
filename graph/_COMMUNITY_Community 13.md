@@ -1,67 +1,70 @@
 ---
 type: community
-members: 54
+members: 57
 ---
 
 # Community 13
 
-**Members:** 54 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_1]] - code - src/screens/VinylPlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE]] - code - src/screens/VinylPlayer.tsx
-- [[Rgb_1]] - code - src/theme/coverGradient.ts
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[build()_1]] - code - src/theme/effects/discImage.ts
-- [[cache]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/theme/coverGradient.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[f()_3]] - code - src/theme/coverGradient.ts
-- [[fmt()]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[onPressIn()]] - code - src/components/PlayerIcons.tsx
-- [[onPressOut()]] - code - src/components/PlayerIcons.tsx
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()]] - code - src/screens/VinylPlayer.tsx
-- [[styles_24]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[toHsl()_1]] - code - src/theme/coverGradient.ts
-- [[useBounce()]] - code - src/components/PlayerIcons.tsx
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[dot-open()]] - code - src/screens/HomeScreen.tsx
+- [[dot-retry()]] - code - src/data/homeData.ts
+- [[Downloaded()]] - code - src/screens/HomeScreen.tsx
+- [[Failed()]] - code - src/screens/HomeScreen.tsx
+- [[HOME_TABS]] - code - src/screens/HomeScreen.tsx
+- [[HRow()]] - code - src/screens/HomeScreen.tsx
+- [[HomeScreen.tsx]] - code - src/screens/HomeScreen.tsx
+- [[HomeTab]] - code - src/screens/HomeScreen.tsx
+- [[MyPlaylists()]] - code - src/screens/HomeScreen.tsx
+- [[PlEntry]] - code - src/screens/HomeScreen.tsx
+- [[PlaylistPicks()]] - code - src/screens/HomeScreen.tsx
+- [[REGIONS]] - code - src/screens/HomeScreen.tsx
+- [[REGION_FLAG]] - code - src/screens/HomeScreen.tsx
+- [[Recent()]] - code - src/screens/HomeScreen.tsx
+- [[Recommended()]] - code - src/screens/HomeScreen.tsx
+- [[ScrollViewRef]] - code - src/screens/HomeScreen.tsx
+- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
+- [[SearchFocus.tsx]] - code - src/components/search/SearchFocus.tsx
+- [[SectionTitle()]] - code - src/screens/HomeScreen.tsx
+- [[Skeleton()]] - code - src/screens/HomeScreen.tsx
+- [[SongSections]] - code - src/screens/HomeScreen.tsx
+- [[TUCKED]] - code - src/screens/HomeScreen.tsx
+- [[TopArtists()]] - code - src/screens/HomeScreen.tsx
+- [[Trending()]] - code - src/screens/HomeScreen.tsx
+- [[artistRefKey()]] - code - src/data/homeData.ts
+- [[cover()_1]] - code - src/screens/HomeScreen.tsx
+- [[explore()]] - code - src/data/homeData.ts
+- [[findArtist()]] - code - src/data/homeData.ts
+- [[getTopArtists()]] - code - src/data/db.ts
+- [[homeFeed()]] - code - src/data/homeData.ts
+- [[iconCover()]] - code - src/screens/HomeScreen.tsx
+- [[lists()]] - code - src/screens/SectionScreen.tsx
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[noRefresh()]] - code - src/screens/HomeScreen.tsx
+- [[onTabShown()]] - code - src/nav/homeEvents.ts
+- [[once()]] - code - src/data/homeData.ts
+- [[open()_1]] - code - src/screens/HomeScreen.tsx
+- [[open()_2]] - code - src/screens/SectionScreen.tsx
+- [[popIn()]] - code - src/screens/HomeScreen.tsx
+- [[popThumb()]] - code - src/theme/pop.ts
+- [[reload()]] - code - src/screens/HomeScreen.tsx
+- [[sig()]] - code - src/screens/HomeScreen.tsx
+- [[songItem()]] - code - src/screens/SectionScreen.tsx
+- [[styles_12]] - code - src/components/search/SearchFocus.tsx
+- [[styles_13]] - code - src/screens/HomeScreen.tsx
+- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
+- [[useArtistsModel()]] - code - src/screens/SectionScreen.tsx
+- [[useDbVersion()]] - code - src/data/db.ts
+- [[useForYouModel()]] - code - src/screens/SectionScreen.tsx
+- [[useOpenArtist()]] - code - src/screens/HomeScreen.tsx
+- [[useOpenContext()]] - code - src/screens/openContext.ts
+- [[usePicksModel()]] - code - src/screens/SectionScreen.tsx
+- [[useRemote()]] - code - src/data/homeData.ts
+- [[useSection()]] - code - src/screens/SectionScreen.tsx
+- [[useTrendingModel()]] - code - src/screens/SectionScreen.tsx
+- [[withRef()]] - code - src/screens/HomeScreen.tsx
+- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,32 +74,60 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 69]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 37]]
+- 42 edges to [[_COMMUNITY_Community 10]]
+- 35 edges to [[_COMMUNITY_Community 24]]
+- 32 edges to [[_COMMUNITY_Community 15]]
+- 20 edges to [[_COMMUNITY_Community 40]]
+- 20 edges to [[_COMMUNITY_Community 19]]
+- 18 edges to [[_COMMUNITY_Community 4]]
+- 16 edges to [[_COMMUNITY_Community 7]]
+- 14 edges to [[_COMMUNITY_Community 50]]
+- 13 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 10 edges to [[_COMMUNITY_Community 77]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 94]]
+- 8 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 19 communities
-- [[VinylPlayer]] - degree 23, connects to 8 communities
-- [[usePlayerTransition()]] - degree 10, connects to 5 communities
-- [[VinylArc]] - degree 12, connects to 4 communities
-- [[coverGradient.ts]] - degree 15, connects to 3 communities
+- [[HomeScreen.tsx]] - degree 183, connects to 47 communities
+- [[SearchFocus.tsx]] - degree 26, connects to 17 communities
+- [[useDbVersion()]] - degree 37, connects to 16 communities
+- [[Recent()]] - degree 22, connects to 9 communities
+- [[Trending()]] - degree 18, connects to 7 communities

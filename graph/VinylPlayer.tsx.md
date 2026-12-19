@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 35"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_35
 ---
 
 # VinylPlayer.tsx
@@ -20,13 +20,13 @@ tags:
 - [[CoverGradient]] - `imports` [EXTRACTED]
 - [[DiscOver_1]] - `contains` [EXTRACTED]
 - [[DiscUnder]] - `contains` [EXTRACTED]
-- [[FALLBACK]] - `contains` [EXTRACTED]
+- [[FALLBACK_1]] - `contains` [EXTRACTED]
 - [[Frost()]] - `contains` [EXTRACTED]
 - [[Geo]] - `contains` [EXTRACTED]
 - [[GhostArc]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LandPanel()]] - `contains` [EXTRACTED]
-- [[MOVE]] - `contains` [EXTRACTED]
+- [[MOVE_1]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[discImageCached()]] - `imports` [EXTRACTED]
 - [[discOpen]] - `contains` [EXTRACTED]
 - [[discPad]] - `imports` [EXTRACTED]
-- [[fmt()]] - `contains` [EXTRACTED]
+- [[fmt()_2]] - `contains` [EXTRACTED]
 - [[fromColor()]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[labelAt()]] - `contains` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[ring()]] - `contains` [EXTRACTED]
 - [[smoke.ts]] - `imports_from` [EXTRACTED]
 - [[smokeShader()]] - `imports` [EXTRACTED]
-- [[styles_24]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 - [[svgArc()]] - `contains` [EXTRACTED]
 - [[swapDX()]] - `contains` [EXTRACTED]
 - [[swapDY()]] - `contains` [EXTRACTED]
@@ -87,4 +87,4 @@ tags:
 - [[vinylArt]] - `imports` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_35

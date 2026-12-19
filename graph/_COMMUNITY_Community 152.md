@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[009_shared_playlists_grant.sql]] - code - supabase/009_shared_playlists_grant.sql
+- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
 
 ## Live Query (requires Dataview plugin)
 

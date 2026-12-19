@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rangeDownload.ts"
 type: "code"
-community: "Community 43"
+community: "Community 38"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_38
 ---
 
 # fetchRange()
@@ -15,4 +15,4 @@ tags:
 - [[rangeDownload()]] - `calls` [EXTRACTED]
 - [[rangeDownload.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_38

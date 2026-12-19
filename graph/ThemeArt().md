@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeArt.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 20"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_20
 ---
 
 # ThemeArt()
@@ -15,6 +15,6 @@ tags:
 - [[ThemeArt.tsx]] - `contains` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
-- [[flake()_1]] - `calls` [EXTRACTED]
+- [[flake()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_20

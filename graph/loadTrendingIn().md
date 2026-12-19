@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 55"
+community: "Community 24"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_24
 ---
 
 # loadTrendingIn()
@@ -16,9 +16,9 @@ tags:
 - [[homeData.ts]] - `contains` [EXTRACTED]
 - [[loadTrending()]] - `calls` [EXTRACTED]
 - [[loadTrendingSummed()]] - `calls` [EXTRACTED]
-- [[score()_2]] - `contains` [EXTRACTED]
+- [[score()_1]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 - [[trendingId()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_24

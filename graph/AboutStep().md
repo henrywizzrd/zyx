@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 47"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_47
 ---
 
 # AboutStep()
@@ -15,15 +15,15 @@ tags:
 - [[AboutStep.tsx]] - `contains` [EXTRACTED]
 - [[BackButton()]] - `calls` [EXTRACTED]
 - [[Chip()]] - `calls` [EXTRACTED]
-- [[Dots()]] - `calls` [EXTRACTED]
+- [[Dots()_1]] - `calls` [EXTRACTED]
 - [[Headline()]] - `calls` [EXTRACTED]
 - [[Onboarding()]] - `calls` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[back()]] - `contains` [EXTRACTED]
+- [[back()_1]] - `contains` [EXTRACTED]
 - [[next()]] - `contains` [EXTRACTED]
 - [[skip()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_47

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 8"
-location: "L359"
+community: "Community 83"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_83
 ---
 
 # styles
 
 ## Connections
-- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
+- [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_83

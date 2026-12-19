@@ -1,32 +1,29 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 80
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MaskedView_12]] - code - src/components/kit/EdgeFade.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[Pulse()_3]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[open()_12]] - code - src/components/MomentsSection.tsx
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[styles_87]] - code - src/components/MomentsSection.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
+- [[ICONS_1]] - code - src/components/DockIcons.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()_1]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,32 +33,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 14 edges to [[_COMMUNITY_Community 55]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 44, connects to 17 communities
-- [[MomentsSection()]] - degree 18, connects to 9 communities
-- [[Skeleton.tsx]] - degree 11, connects to 5 communities
-- [[EdgeFade.tsx]] - degree 8, connects to 4 communities
-- [[Bone()]] - degree 7, connects to 3 communities
+- [[DockIcons.tsx]] - degree 26, connects to 13 communities
+- [[RoomSync.tsx]] - degree 18, connects to 8 communities
+- [[useActiveRoom()]] - degree 12, connects to 3 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
+- [[Sync()_1]] - degree 10, connects to 2 communities

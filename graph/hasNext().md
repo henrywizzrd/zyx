@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 36"
-location: "L197"
+community: "Community 42"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_42
 ---
 
 # hasNext()
@@ -15,4 +15,4 @@ tags:
 - [[audioPlayer.ts]] - `contains` [EXTRACTED]
 - [[getPlayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_42

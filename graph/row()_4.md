@@ -1,20 +1,22 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 4"
-location: "L229"
+community: "Community 40"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_40
 ---
 
 # row()
 
 ## Connections
-- [[AttachPicker()]] - `contains` [EXTRACTED]
-- [[AttachThumb()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[InlineComments()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[like()]] - `calls` [EXTRACTED]
+- [[row()_4]] - `calls` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 22"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_48
 ---
 
 # community.ts
@@ -62,12 +62,12 @@ tags:
 - [[getFollowingIds()]] - `contains` [EXTRACTED]
 - [[getMyFollowers()]] - `contains` [EXTRACTED]
 - [[getProfileCard()]] - `contains` [EXTRACTED]
-- [[listeners_1]] - `contains` [EXTRACTED]
+- [[listeners_5]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `dynamic_import` [EXTRACTED]
-- [[nameOf()]] - `contains` [EXTRACTED]
+- [[nameOf()_1]] - `contains` [EXTRACTED]
 - [[onPostPatch()]] - `contains` [EXTRACTED]
 - [[requireAccount()]] - `contains` [EXTRACTED]
-- [[sb()_2]] - `contains` [EXTRACTED]
+- [[sb()_4]] - `contains` [EXTRACTED]
 - [[searchUsers()]] - `contains` [EXTRACTED]
 - [[setCommentLike()]] - `contains` [EXTRACTED]
 - [[setFollow()]] - `contains` [EXTRACTED]
@@ -77,4 +77,4 @@ tags:
 - [[sharedPlaylistCover()]] - `contains` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_48

@@ -1,54 +1,56 @@
 ---
 type: community
-members: 41
+members: 43
 ---
 
 # Community 28
 
-**Members:** 41 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[choose()]] - code - src/components/CountryPicker.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[countryPicked()]] - code - src/data/country.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[finish()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[getCountry()]] - code - src/data/country.ts
-- [[go()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[picked]] - code - src/data/country.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[styles_49]] - code - src/screens/onboarding/Flow.tsx
-- [[subs_9]] - code - src/data/country.ts
-- [[useCountry()]] - code - src/data/country.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
+- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
+- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
+- [[CloseIcon()]] - code - src/components/PopKit.tsx
+- [[CoverBox()_1]] - code - src/components/PopKit.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[FloatPopup()]] - code - src/components/PopKit.tsx
+- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[PopButton()]] - code - src/components/PopKit.tsx
+- [[PopCard()]] - code - src/components/PopKit.tsx
+- [[PopKit.tsx]] - code - src/components/PopKit.tsx
+- [[PopupHeader()]] - code - src/components/PopKit.tsx
+- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomPlaylist]] - code - src/data/rooms.ts
+- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[TapHaptic]] - code - src/components/Tap.tsx
+- [[alpha()]] - code - src/components/PopKit.tsx
+- [[canCopy()]] - code - src/components/PopKit.tsx
+- [[close()_3]] - code - src/components/PopKit.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
+- [[copyText()]] - code - src/components/PopKit.tsx
+- [[create()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
+- [[fmtDur()]] - code - src/components/RoomPopups.tsx
+- [[hhmm()]] - code - src/components/RoomPopups.tsx
+- [[inner()]] - code - src/components/PopKit.tsx
+- [[label()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[ref_expo]] - concept
+- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[row()_3]] - code - src/components/RoomPopups.tsx
+- [[sameGroup()]] - code - src/components/RoomPopups.tsx
+- [[send()_1]] - code - src/components/RoomPopups.tsx
+- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[styles_35]] - code - src/components/PopKit.tsx
+- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,29 +60,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 94]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 23]]
-- 10 edges to [[_COMMUNITY_Community 82]]
-- 10 edges to [[_COMMUNITY_Community 46]]
-- 9 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 47 edges to [[_COMMUNITY_Community 15]]
+- 17 edges to [[_COMMUNITY_Community 19]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 12 edges to [[_COMMUNITY_Community 55]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 62]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 4 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 13 communities
-- [[country.ts]] - degree 25, connects to 7 communities
-- [[about.ts]] - degree 23, connects to 6 communities
-- [[AboutFlow()]] - degree 22, connects to 6 communities
-- [[useDot()]] - degree 17, connects to 5 communities
+- [[CreateRoomPopup.tsx]] - degree 46, connects to 22 communities
+- [[RoomPopups.tsx]] - degree 49, connects to 21 communities
+- [[PopKit.tsx]] - degree 54, connects to 19 communities
+- [[PopButton()]] - degree 25, connects to 9 communities
+- [[CreateRoomPopup()]] - degree 25, connects to 7 communities

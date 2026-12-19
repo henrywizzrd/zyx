@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[007_trending.sql]] - code - supabase/007_trending.sql
-- [[public.trending_top()]] - code - supabase/007_trending.sql
-- [[public.trending_weekly]] - code - supabase/007_trending.sql
-- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,11 @@ members: 4
 TABLE source_file, type FROM #community/Community_143
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+
+## Top bridge nodes
+- [[matchAll()]] - degree 6, connects to 3 communities

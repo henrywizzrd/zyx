@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 65"
+community: "Community 20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_20
 ---
 
 # ref_react_native_svg
@@ -30,4 +30,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_65
+#graphify/concept #graphify/EXTRACTED #community/Community_20

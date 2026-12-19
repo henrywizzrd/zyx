@@ -8,46 +8,46 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[Data]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()]] - code - src/components/SpaceLyrics.tsx
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Status_1]] - code - src/music/lyrics.ts
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_2]] - code - src/components/SpaceLyrics.tsx
-- [[cache_3]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[inflight]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[norm()]] - code - src/music/zing.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[ref_noble_hashes]] - concept
-- [[rnd()]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[sign()]] - code - src/music/zing.ts
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[timed()]] - code - src/music/zing.ts
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[justResumed()]] - code - src/data/applog.ts
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDock.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[pick()_6]] - code - src/components/AppleDock.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[release()]] - code - src/components/AppleDock.tsx
+- [[report()_1]] - code - src/components/JankMonitor.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[squish()_1]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,24 +57,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 12 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[SpaceLyrics.tsx]] - degree 30, connects to 8 communities
-- [[lyrics.ts]] - degree 22, connects to 7 communities
-- [[getLiveRate()]] - degree 7, connects to 3 communities
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[fetchLyrics()]] - degree 9, connects to 2 communities
+- [[JankMonitor.tsx]] - degree 39, connects to 17 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[AppleDock()]] - degree 27, connects to 8 communities
+- [[endMotion()]] - degree 14, connects to 5 communities
+- [[setDockCollapsed()]] - degree 9, connects to 4 communities

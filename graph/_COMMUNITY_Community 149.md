@@ -8,8 +8,8 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
-- [[public.app_gate]] - code - supabase/010_app_gate.sql
+- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
+- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +17,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_149
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 27]]
+
+## Top bridge nodes
+- [[public.set_room_cover()]] - degree 2, connects to 1 community

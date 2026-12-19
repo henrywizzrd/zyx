@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/data/country.ts"
 type: "code"
 community: "Community 0"
-location: "L43"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
+- [[country.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

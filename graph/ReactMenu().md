@@ -16,6 +16,6 @@ tags:
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[ReactButton()]] - `calls` [EXTRACTED]
 - [[ReactButton.tsx]] - `contains` [EXTRACTED]
-- [[close()_5]] - `contains` [EXTRACTED]
+- [[close()_6]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_70

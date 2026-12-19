@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 41"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_11
 ---
 
 # spotifyImport.ts
 
 ## Connections
 - [[Cached]] - `contains` [EXTRACTED]
-- [[FALLBACK_1]] - `contains` [EXTRACTED]
+- [[FALLBACK]] - `contains` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MATCH_MIN]] - `contains` [EXTRACTED]
 - [[PfAnswer]] - `contains` [EXTRACTED]
@@ -45,7 +45,7 @@ tags:
 - [[matchAll()]] - `contains` [EXTRACTED]
 - [[matchTrack()]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()]] - `contains` [EXTRACTED]
 - [[overlap()]] - `contains` [EXTRACTED]
 - [[parseRef()]] - `contains` [EXTRACTED]
 - [[pathfinderPage()]] - `contains` [EXTRACTED]
@@ -56,10 +56,10 @@ tags:
 - [[splitArtists()]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[versionOf()]] - `contains` [EXTRACTED]
-- [[walk()_1]] - `contains` [EXTRACTED]
+- [[walk()]] - `contains` [EXTRACTED]
 - [[webInfo()]] - `contains` [EXTRACTED]
 - [[words()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_41
 ---
 
 # Ambient.tsx
 
 ## Connections
 - [[AURORA_BANDS]] - `contains` [EXTRACTED]
-- [[AmbientEffect()_1]] - `contains` [EXTRACTED]
+- [[AmbientEffect()]] - `contains` [EXTRACTED]
 - [[AmbientLayer.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[AuroraRibbons()]] - `contains` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[whitePaint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_41

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FeedScreen.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 40"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_40
 ---
 
 # renderPost()
@@ -15,4 +15,4 @@ tags:
 - [[FeedScreen.tsx]] - `contains` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_40

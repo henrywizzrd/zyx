@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 36"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_42
 ---
 
 # audioPlayer.ts
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[CROSSFADE_SEC]] - `contains` [EXTRACTED]
 - [[applyVolume()]] - `contains` [EXTRACTED]
+- [[askNotifyOnce()]] - `contains` [EXTRACTED]
 - [[audio()_1]] - `imports_from` [EXTRACTED]
 - [[audio()]] - `imports_from` [EXTRACTED]
 - [[audioBusy()]] - `contains` [EXTRACTED]
@@ -41,8 +42,9 @@ tags:
 - [[showNowPlaying()]] - `contains` [EXTRACTED]
 - [[startTrack()]] - `contains` [EXTRACTED]
 - [[stepFade()]] - `contains` [EXTRACTED]
+- [[trimNext()]] - `contains` [EXTRACTED]
 - [[uris]] - `contains` [EXTRACTED]
 - [[volListeners]] - `contains` [EXTRACTED]
 - [[volumeDebug()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_42

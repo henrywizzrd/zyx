@@ -1,32 +1,29 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 81
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[ENGLISH_HOME]] - code - src/data/alexBrain.ts
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[getPlayCountSince()]] - code - src/data/db.ts
-- [[inflight_2]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[start()_2]] - code - src/data/alexBrain.ts
-- [[subs_25]] - code - src/data/alexBrain.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
+- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[pageCache]] - code - src/screens/ArtistScreen.tsx
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[styles_83]] - code - src/components/kit/PickCard.tsx
+- [[styles_84]] - code - src/components/kit/RecentCard.tsx
+- [[styles_85]] - code - src/screens/ArtistScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,24 +33,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 10]]
+- 11 edges to [[_COMMUNITY_Community 94]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 100]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 127]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[alexBrain.ts]] - degree 39, connects to 14 communities
-- [[pickFor()_1]] - degree 10, connects to 6 communities
-- [[useAlexSay()]] - degree 8, connects to 4 communities
-- [[taste()]] - degree 4, connects to 2 communities
-- [[useAlexNow()]] - degree 5, connects to 1 community
+- [[ArtistScreen.tsx]] - degree 79, connects to 30 communities
+- [[RecentCard.tsx]] - degree 19, connects to 10 communities
+- [[PickCard.tsx]] - degree 19, connects to 9 communities
+- [[pill.ts]] - degree 23, connects to 8 communities
+- [[PickCard()]] - degree 12, connects to 5 communities

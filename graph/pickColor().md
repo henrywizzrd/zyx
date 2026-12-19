@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AppIconScreen()]] - `contains` [EXTRACTED]
-- [[pick()_2]] - `calls` [EXTRACTED]
+- [[pick()_3]] - `calls` [EXTRACTED]
 - [[wordIconId()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_125

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CenterMenu.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
 community: "Community 0"
-location: "L58"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CenterMenu.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

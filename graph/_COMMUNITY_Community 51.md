@@ -1,41 +1,43 @@
 ---
 type: community
-members: 28
+members: 30
 ---
 
 # Community 51
 
-**Members:** 28 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Count()]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[noteStreak()]] - code - src/data/alexEyes.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_6]] - code - src/data/notifications.ts
-- [[set()_5]] - code - src/data/notifications.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_66]] - code - src/components/StreakAvatar.tsx
-- [[styles_67]] - code - src/components/TopCluster.tsx
-- [[subs_16]] - code - src/data/notifications.ts
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
-- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
+- [[FREE]] - code - src/components/MomentsSection.tsx
+- [[GRADS]] - code - src/components/MomentsSection.tsx
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
+- [[MaskedView_9]] - code - src/components/kit/EdgeFade.tsx
+- [[MomentId]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
+- [[OFFICE]] - code - src/components/MomentsSection.tsx
+- [[Pulse()_3]] - code - src/components/Skeleton.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[STUDENT]] - code - src/components/MomentsSection.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[Slot]] - code - src/components/MomentsSection.tsx
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[card()_4]] - code - src/screens/LiveTabScreen.tsx
+- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[dayFor()]] - code - src/components/MomentsSection.tsx
+- [[fmt()_3]] - code - src/screens/LiveTabScreen.tsx
+- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[open()_7]] - code - src/components/MomentsSection.tsx
+- [[open()_8]] - code - src/screens/LiveTabScreen.tsx
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[slotNow()]] - code - src/components/MomentsSection.tsx
+- [[styles_60]] - code - src/components/MomentsSection.tsx
+- [[styles_61]] - code - src/screens/LiveTabScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,39 +47,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 113]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 18]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 100]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 47]]
 - 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[StreakAvatar.tsx]] - degree 41, connects to 16 communities
-- [[TopCluster.tsx]] - degree 20, connects to 7 communities
-- [[StreakAvatar()]] - degree 15, connects to 7 communities
-- [[notifications.ts]] - degree 20, connects to 6 communities
-- [[Count()]] - degree 8, connects to 4 communities
+- [[LiveTabScreen.tsx]] - degree 50, connects to 26 communities
+- [[MomentsSection.tsx]] - degree 44, connects to 20 communities
+- [[LiveTabScreen()]] - degree 21, connects to 10 communities
+- [[MomentsSection()]] - degree 18, connects to 8 communities
+- [[Skeleton.tsx]] - degree 11, connects to 6 communities

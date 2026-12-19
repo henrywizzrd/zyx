@@ -15,7 +15,7 @@ members: 13
 - [[getCoverTint()]] - code - src/theme/coverTint.ts
 - [[hex()]] - code - src/theme/coverTint.ts
 - [[hsl()]] - code - src/theme/coverTint.ts
-- [[pick()]] - code - src/theme/coverTint.ts
+- [[pick()_1]] - code - src/theme/coverTint.ts
 - [[rgba()]] - code - src/theme/coverTint.ts
 - [[subs_2]] - code - src/theme/coverTint.ts
 - [[thumbCandidates()]] - code - src/components/Cover.tsx
@@ -30,23 +30,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 100]]
 - 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 24, connects to 9 communities
-- [[thumbCandidates()]] - degree 8, connects to 6 communities
+- [[coverTint.ts]] - degree 24, connects to 10 communities
+- [[thumbCandidates()]] - degree 8, connects to 5 communities
 - [[updateCoverTint()]] - degree 6, connects to 2 communities
 - [[CoverTint]] - degree 2, connects to 1 community

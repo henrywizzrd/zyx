@@ -1,58 +1,62 @@
 ---
 type: community
-members: 45
+members: 49
 ---
 
 # Community 20
 
-**Members:** 45 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[ArtistPage]] - code - src/nav/Nav.tsx
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[ProfileCard]] - code - src/data/community.ts
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[UserRow]] - code - src/data/community.ts
-- [[cam()]] - code - src/components/QrScanner.tsx
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[openMore()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[ref_expo_camera]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[set()]] - code - src/components/QrScanner.tsx
-- [[set()_1]] - code - src/components/QrSheet.tsx
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[styles_37]] - code - src/components/QrScanner.tsx
-- [[styles_38]] - code - src/components/QrSheet.tsx
-- [[subs_7]] - code - src/components/QrScanner.tsx
-- [[subs_8]] - code - src/components/QrSheet.tsx
-- [[useOpen()]] - code - src/components/QrScanner.tsx
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
-- [[userLink()]] - code - src/data/shareLink.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[POP_LINES]] - code - src/theme/pop.ts
+- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
+- [[POP_PATTERNS]] - code - src/theme/pop.ts
+- [[POP_SHADOWS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[POP_THEMES]] - code - src/theme/pop.ts
+- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
+- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
+- [[PRESETS_1]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PopLine]] - code - src/theme/pop.ts
+- [[PopPattern]] - code - src/theme/pop.ts
+- [[PopShadow]] - code - src/theme/pop.ts
+- [[PopShadowColor]] - code - src/theme/pop.ts
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[Rgb_1]] - code - src/theme/smokeTones.ts
+- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
+- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
+- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
+- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dark()]] - code - src/theme/pop.ts
+- [[face()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[flake()_2]] - code - src/components/ThemeArt.tsx
+- [[hex()_2]] - code - src/theme/smokeTones.ts
+- [[light()]] - code - src/theme/pop.ts
+- [[onLayout()]] - code - src/components/RoomTicket.tsx
+- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[pop.ts]] - code - src/theme/pop.ts
+- [[presets.ts]] - code - src/theme/presets.ts
+- [[ref_react_native_svg]] - concept
+- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[styles_25]] - code - src/screens/ThemeStudioScreen.tsx
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,48 +66,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 58]]
+- 42 edges to [[_COMMUNITY_Community 6]]
+- 29 edges to [[_COMMUNITY_Community 19]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 68]]
 - 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 102]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 70]]
 - 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[Nav.tsx]] - degree 56, connects to 28 communities
-- [[QrSheet.tsx]] - degree 45, connects to 17 communities
-- [[QrScanner.tsx]] - degree 33, connects to 10 communities
-- [[shareLink.ts]] - degree 21, connects to 10 communities
-- [[linkForMyPlaylist()]] - degree 9, connects to 4 communities
+- [[pop.ts]] - degree 83, connects to 31 communities
+- [[ThemeStudioScreen.tsx]] - degree 95, connects to 23 communities
+- [[ref_react_native_svg]] - degree 18, connects to 14 communities
+- [[presets.ts]] - degree 17, connects to 5 communities
+- [[RoomTicket.tsx]] - degree 9, connects to 5 communities

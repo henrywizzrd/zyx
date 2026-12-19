@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 128
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Branch]] - code - src/theme/effects/snowflakes.ts
-- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
-- [[arm()]] - code - src/theme/effects/snowflakes.ts
-- [[f()_2]] - code - src/theme/effects/snowflakes.ts
-- [[flake()]] - code - src/theme/effects/snowflakes.ts
-- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
-- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[anon]] - code
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 53]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[snowflakes.ts]] - degree 9, connects to 2 communities
-- [[FLAKE_SVGS]] - degree 3, connects to 2 communities
+- [[public]] - degree 8, connects to 4 communities
+- [[anon]] - degree 6, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community
+- [[public.handle_new_user()]] - degree 2, connects to 1 community

@@ -1,74 +1,73 @@
 ---
 type: community
-members: 61
+members: 60
 ---
 
 # Community 8
 
-**Members:** 61 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[AText]] - code - src/components/T.tsx
-- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
-- [[Avatar()_1]] - code - src/components/PopKit.tsx
-- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
-- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
-- [[CloseIcon()]] - code - src/components/PopKit.tsx
-- [[CoverBox()_1]] - code - src/components/PopKit.tsx
-- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
-- [[Digit()]] - code - src/components/PopKit.tsx
-- [[FloatPopup()]] - code - src/components/PopKit.tsx
-- [[HostChip()]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
-- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
-- [[PopButton()_1]] - code - src/components/PopKit.tsx
-- [[PopCard()]] - code - src/components/PopKit.tsx
-- [[PopInput()]] - code - src/components/PopKit.tsx
-- [[PopKit.tsx]] - code - src/components/PopKit.tsx
-- [[PopupHeader()]] - code - src/components/PopKit.tsx
-- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
-- [[RollingNumber()]] - code - src/components/PopKit.tsx
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[TapHaptic]] - code - src/components/Tap.tsx
-- [[TextInput()]] - code - src/components/T.tsx
-- [[alpha()_1]] - code - src/components/PopKit.tsx
-- [[close()_6]] - code - src/components/PopKit.tsx
-- [[colorFor()]] - code - src/components/PopKit.tsx
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[face()_1]] - code - src/components/T.tsx
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[fmtDur()]] - code - src/components/RoomPopups.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[hhmm()]] - code - src/components/RoomPopups.tsx
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[inner()]] - code - src/components/PopKit.tsx
-- [[label()_4]] - code - src/components/CreateRoomPopup.tsx
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[open()_11]] - code - src/components/RoomsPanel.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[real()]] - code - src/components/RoomPopups.tsx
-- [[ref_expo]] - concept
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[row()_6]] - code - src/components/RoomPopups.tsx
-- [[sameGroup()]] - code - src/components/RoomPopups.tsx
-- [[section()_1]] - code - src/components/RoomsPanel.tsx
-- [[send()_4]] - code - src/components/RoomPopups.tsx
-- [[sig()_1]] - code - src/components/RoomPopups.tsx
-- [[song()]] - code - src/screens/RoomScreen.tsx
-- [[styles_85]] - code - src/components/PopKit.tsx
-- [[styles_86]] - code - src/components/RoomsPanel.tsx
-- [[toggle()_3]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_4]] - code - src/components/RoomPopups.tsx
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[activeAt]] - code - src/data/applog.ts
+- [[applog.ts]] - code - src/data/applog.ts
+- [[blackBox()]] - code - src/data/applog.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[cacheDel()]] - code - src/data/db.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[chunkKey()]] - code - src/data/applog.ts
+- [[clear()_1]] - code - src/screens/LogScreen.tsx
+- [[clearLog()]] - code - src/data/applog.ts
+- [[crumbs]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[flushLog()]] - code - src/data/applog.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[installAppLog()]] - code - src/data/applog.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[load()_4]] - code - src/data/applog.ts
+- [[loadDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[loop()]] - code - src/data/applog.ts
+- [[markCrash()]] - code - src/data/applog.ts
+- [[notify()_1]] - code - src/data/applog.ts
+- [[p2()]] - code - src/data/applog.ts
+- [[pending_2]] - code - src/data/applog.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[previousSession]] - code - src/data/applog.ts
+- [[pruneDays()]] - code - src/data/applog.ts
+- [[rafAt]] - code - src/data/applog.ts
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[safeJson()]] - code - src/data/applog.ts
+- [[sb()_8]] - code - src/data/deviceReport.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()_4]] - code - src/data/blackbox.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[startRaf()]] - code - src/data/applog.ts
+- [[subs_24]] - code - src/data/applog.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
+- [[wrap()]] - code - src/data/applog.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -78,50 +77,68 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 4]]
-- 35 edges to [[_COMMUNITY_Community 0]]
-- 27 edges to [[_COMMUNITY_Community 37]]
-- 22 edges to [[_COMMUNITY_Community 107]]
-- 21 edges to [[_COMMUNITY_Community 50]]
-- 20 edges to [[_COMMUNITY_Community 58]]
-- 16 edges to [[_COMMUNITY_Community 42]]
-- 15 edges to [[_COMMUNITY_Community 22]]
-- 12 edges to [[_COMMUNITY_Community 49]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 10 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 104]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 43 edges to [[_COMMUNITY_Community 37]]
+- 23 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 97]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[RoomsPanel.tsx]] - degree 66, connects to 24 communities
-- [[RoomPopups.tsx]] - degree 49, connects to 19 communities
-- [[TextInput()]] - degree 44, connects to 19 communities
-- [[PopKit.tsx]] - degree 54, connects to 18 communities
-- [[RoomScreen()]] - degree 36, connects to 16 communities
+- [[applog.ts]] - degree 109, connects to 50 communities
+- [[cacheGet()]] - degree 30, connects to 12 communities
+- [[cacheSet()]] - degree 26, connects to 10 communities
+- [[deviceReport.ts]] - degree 22, connects to 5 communities
+- [[logShare.ts]] - degree 22, connects to 5 communities

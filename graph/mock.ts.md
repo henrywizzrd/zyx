@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/mock.ts"
 type: "code"
-community: "Community 19"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_24
 ---
 
 # mock.ts
@@ -36,7 +36,7 @@ tags:
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[fetchSharedPlaylist()]] - `imports_from` [EXTRACTED]
 - [[followers]] - `contains` [EXTRACTED]
-- [[genres_1]] - `contains` [EXTRACTED]
+- [[genres]] - `contains` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
@@ -56,4 +56,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_24

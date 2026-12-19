@@ -1,21 +1,19 @@
 ---
-source_file: "src/data/notifications.ts"
+source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 51"
-location: "L10"
+community: "Community 59"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_59
 ---
 
 # sb()
 
 ## Connections
-- [[fetchNotifications()]] - `calls` [EXTRACTED]
-- [[markAllRead()]] - `calls` [EXTRACTED]
-- [[notifications.ts]] - `contains` [EXTRACTED]
-- [[refreshUnread()]] - `calls` [EXTRACTED]
+- [[donations.ts]] - `contains` [EXTRACTED]
+- [[fetchFunding()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_59

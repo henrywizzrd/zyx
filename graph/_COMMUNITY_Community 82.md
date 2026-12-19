@@ -1,32 +1,29 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 82
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[create()_2]] - code - src/screens/AuthScreen.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[field()_1]] - code - src/screens/AuthScreen.tsx
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[pick()_9]] - code - src/screens/AuthScreen.tsx
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()_1]] - code - src/screens/AuthScreen.tsx
-- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[Page]] - code - src/nav/Nav.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[openComposer()]] - code - src/components/PostComposer.tsx
+- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[sb()_9]] - code - src/data/sharedSync.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[ytLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,17 +33,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[AuthScreen()]] - degree 33, connects to 6 communities
-- [[cleanUsername()]] - degree 6, connects to 2 communities
-- [[field()_1]] - degree 3, connects to 2 communities
-- [[quickSignIn()]] - degree 6, connects to 1 community
-- [[create()_2]] - degree 4, connects to 1 community
+- [[shareLink.ts]] - degree 21, connects to 9 communities
+- [[openComposer()]] - degree 9, connects to 8 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
+- [[linkForMyPlaylist()]] - degree 9, connects to 4 communities

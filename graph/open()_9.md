@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/openContext.ts"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
 community: "Community 55"
-location: "L27"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # open()
 
 ## Connections
-- [[startMix()]] - `calls` [EXTRACTED]
-- [[useOpenContext()]] - `contains` [EXTRACTED]
+- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

@@ -12,7 +12,7 @@ tags:
 # Seg()
 
 ## Connections
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[ViewToggle()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_37

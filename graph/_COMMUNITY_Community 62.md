@@ -1,37 +1,35 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 62
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
-- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[Label()_3]] - code - src/screens/EditProfileScreen.tsx
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[band()]] - code - src/components/CoverCropper.tsx
-- [[begin()]] - code - src/components/CoverCropper.tsx
-- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[draw()]] - code - src/components/CoverCropper.tsx
-- [[end()_1]] - code - src/components/CoverCropper.tsx
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[ownedFrames()]] - code - src/data/frames.ts
-- [[settle()_1]] - code - src/components/CoverCropper.tsx
-- [[styles_76]] - code - src/screens/BordersScreen.tsx
-- [[styles_77]] - code - src/screens/EditProfileScreen.tsx
-- [[useFrame()_1]] - code - src/data/frames.ts
-- [[useStreak()]] - code - src/data/streak.ts
-- [[variant.ts]] - code - src/data/variant.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[HomeBento]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS_1]] - code - src/components/HomeBento.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[line()]] - code - src/components/ZyxIcons.tsx
+- [[ref_expo_haptics]] - concept
+- [[styles_68]] - code - src/components/HomeBento.tsx
+- [[styles_69]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,43 +39,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 4]]
-- 14 edges to [[_COMMUNITY_Community 37]]
-- 14 edges to [[_COMMUNITY_Community 50]]
-- 13 edges to [[_COMMUNITY_Community 14]]
-- 13 edges to [[_COMMUNITY_Community 30]]
-- 13 edges to [[_COMMUNITY_Community 34]]
-- 10 edges to [[_COMMUNITY_Community 51]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 97]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[EditProfileScreen.tsx]] - degree 65, connects to 22 communities
-- [[BordersScreen.tsx]] - degree 45, connects to 18 communities
-- [[EditProfileScreen()]] - degree 31, connects to 12 communities
-- [[useStreak()]] - degree 17, connects to 9 communities
-- [[BordersScreen()]] - degree 19, connects to 7 communities
+- [[HomeBento.tsx]] - degree 37, connects to 18 communities
+- [[HomeSwitcher.tsx]] - degree 34, connects to 17 communities
+- [[ref_expo_haptics]] - degree 17, connects to 11 communities
+- [[HomeBento]] - degree 9, connects to 7 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
