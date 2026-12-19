@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 92"
+community: "Community 39"
 location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_39
 ---
 
 # Alex2D
@@ -21,4 +21,4 @@ tags:
 - [[shade()]] - `calls` [EXTRACTED]
 - [[useFlatGaze()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_39

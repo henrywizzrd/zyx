@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 37"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_37
 ---
 
 # useAnimatedBack()
@@ -48,4 +48,4 @@ tags:
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_37

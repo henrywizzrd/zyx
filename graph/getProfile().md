@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 38"
+community: "Community 30"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_30
 ---
 
 # getProfile()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[ensureCoverTone()]] - `calls` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
+- [[key()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[rebaseAppFile()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[uploadImage()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_30

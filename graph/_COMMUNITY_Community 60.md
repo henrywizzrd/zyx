@@ -8,31 +8,31 @@ members: 25
 **Members:** 25 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[Edge]] - code - src/theme/types.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[Rect]] - code - src/components/useDraggable.ts
-- [[Target_1]] - code - src/components/useDraggable.ts
-- [[afterMerge()]] - code - src/components/useDraggable.ts
-- [[anchorKey()]] - code - src/components/useDraggable.ts
-- [[arm()_1]] - code - src/components/useDraggable.ts
-- [[cancel()]] - code - src/components/useDraggable.ts
-- [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[finish()_4]] - code - src/components/useDraggable.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[onTarget()]] - code - src/components/useDraggable.ts
-- [[pick()_9]] - code - src/components/useDraggable.ts
-- [[reset()_1]] - code - src/components/useDraggable.ts
-- [[snapBack()]] - code - src/components/useDraggable.ts
-- [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_4]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,25 +42,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 88]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 128]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 15 communities
-- [[useDraggable()]] - degree 21, connects to 6 communities
-- [[MiniAnchor]] - degree 8, connects to 6 communities
-- [[Edge]] - degree 4, connects to 3 communities
-- [[dockCell()]] - degree 6, connects to 2 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities

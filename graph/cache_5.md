@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 73"
-location: "L12"
+community: "Community 69"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_69
 ---
 
 # cache
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_69

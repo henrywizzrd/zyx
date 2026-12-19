@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 32"
 location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_32
 ---
 
 # DiscoverGrid()
@@ -21,4 +21,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_32

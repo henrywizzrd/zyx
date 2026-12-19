@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 48"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_56
 ---
 
 # PostComposer.tsx
@@ -57,7 +57,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_42]] - `contains` [EXTRACTED]
+- [[styles_71]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[trackToAttach()]] - `contains` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
@@ -66,4 +66,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_56

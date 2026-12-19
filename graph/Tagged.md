@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 91"
+community: "Community 15"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_15
 ---
 
 # Tagged
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GenresStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_15

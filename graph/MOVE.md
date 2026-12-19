@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 20"
-location: "L51"
+community: "Community 13"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_13
 ---
 
 # MOVE
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_13

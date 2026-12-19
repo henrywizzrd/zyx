@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 8"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_8
 ---
 
 # RoomScreen()
@@ -36,7 +36,7 @@ tags:
 - [[landDockStrip()]] - `calls` [EXTRACTED]
 - [[leaveRoom()]] - `calls` [EXTRACTED]
 - [[onReaction()]] - `calls` [EXTRACTED]
-- [[send()_4]] - `contains` [EXTRACTED]
+- [[send()_1]] - `contains` [EXTRACTED]
 - [[song()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -49,4 +49,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_8

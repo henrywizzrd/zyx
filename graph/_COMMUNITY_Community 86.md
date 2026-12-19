@@ -1,32 +1,29 @@
 ---
 type: community
-members: 19
+members: 16
 ---
 
 # Community 86
 
-**Members:** 19 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[pulse()_3]] - code - src/components/TicketPost.tsx
-- [[styles_87]] - code - src/components/TicketPost.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[authenticated]] - code
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,24 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[TicketPost.tsx]] - degree 32, connects to 14 communities
-- [[SquareBox()]] - degree 8, connects to 3 communities
-- [[ActionBox()]] - degree 7, connects to 3 communities
-- [[TicketShell()]] - degree 8, connects to 2 communities
-- [[useTicketLook()]] - degree 3, connects to 1 community
+- [[authenticated]] - degree 3, connects to 2 communities
+- [[public.note_player_wanted()]] - degree 6, connects to 1 community

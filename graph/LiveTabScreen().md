@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 132"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_132
 ---
 
 # LiveTabScreen()
@@ -14,17 +14,17 @@ tags:
 ## Connections
 - [[Bone()]] - `calls` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
-- [[Pulse()_2]] - `calls` [EXTRACTED]
+- [[Pulse()_3]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[askCode()]] - `contains` [EXTRACTED]
-- [[card()_4]] - `contains` [EXTRACTED]
+- [[card()_3]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[goLive()_1]] - `contains` [EXTRACTED]
+- [[goLive()]] - `contains` [EXTRACTED]
 - [[join()_1]] - `contains` [EXTRACTED]
 - [[listPublicRooms()]] - `calls` [EXTRACTED]
-- [[open()_11]] - `contains` [EXTRACTED]
+- [[open()_2]] - `contains` [EXTRACTED]
 - [[refresh()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useActiveRoom()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_132

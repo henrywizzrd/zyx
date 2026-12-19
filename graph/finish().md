@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 103"
-location: "L130"
+community: "Community 10"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_10
 ---
 
 # finish()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[leaveWorklet()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_10

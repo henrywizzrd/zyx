@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[pick()]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[styles_2]] - code - src/screens/AlexScreen.tsx
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[build()]] - code - src/theme/coverTint.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[f()]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[hex()]] - code - src/theme/coverTint.ts
+- [[hsl()]] - code - src/theme/coverTint.ts
+- [[pick()]] - code - src/theme/coverTint.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_2]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()]] - code - src/theme/coverTint.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,30 +30,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[AlexScreen.tsx]] - degree 49, connects to 20 communities
-- [[setAlexLook()]] - degree 5, connects to 2 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
-- [[AlexSolid]] - degree 2, connects to 1 community
+- [[coverTint.ts]] - degree 24, connects to 9 communities
+- [[thumbCandidates()]] - degree 8, connects to 6 communities
+- [[updateCoverTint()]] - degree 6, connects to 2 communities
+- [[CoverTint]] - degree 2, connects to 1 community

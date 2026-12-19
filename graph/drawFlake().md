@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/snowflakes.ts"
 type: "code"
-community: "Community 123"
+community: "Community 60"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_123
+  - community/Community_60
 ---
 
 # drawFlake()
@@ -18,4 +18,4 @@ tags:
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 - [[snowflakes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_123
+#graphify/code #graphify/EXTRACTED #community/Community_60

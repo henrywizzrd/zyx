@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 88"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_9
 ---
 
 # FloatingDock.tsx
@@ -19,7 +19,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DOCK_GAP]] - `imports` [EXTRACTED]
@@ -86,7 +86,7 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_88]] - `contains` [EXTRACTED]
+- [[styles_91]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useContentInsets()]] - `contains` [EXTRACTED]
 - [[useDraggable()]] - `imports` [EXTRACTED]
@@ -94,7 +94,7 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
-- [[withAlpha()_2]] - `contains` [EXTRACTED]
+- [[withAlpha()_1]] - `contains` [EXTRACTED]
 - [[zxEndPadding()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_9

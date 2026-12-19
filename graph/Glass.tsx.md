@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_29
 ---
 
 # Glass.tsx
@@ -48,7 +48,7 @@ tags:
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_12]] - `contains` [EXTRACTED]
+- [[MaskedView_5]] - `contains` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NoLens()]] - `contains` [EXTRACTED]
@@ -116,4 +116,4 @@ tags:
 - [[useGlassEngine()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_29

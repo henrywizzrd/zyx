@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/readPosts.ts"
+source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 68"
-location: "L9"
+community: "Community 79"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_79
 ---
 
 # subs
 
 ## Connections
-- [[readPosts.ts]] - `contains` [EXTRACTED]
+- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_79

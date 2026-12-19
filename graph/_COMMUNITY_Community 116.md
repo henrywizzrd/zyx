@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[Rgb_1]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[hex()_1]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,16 +26,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[smokeTones.ts]] - degree 16, connects to 6 communities
-- [[SmokeTone]] - degree 6, connects to 4 communities
-- [[SMOKE_TONES]] - degree 3, connects to 2 communities
-- [[smokePalette()]] - degree 5, connects to 1 community
-- [[hexToRgb01()]] - degree 2, connects to 1 community
+- [[walk()]] - degree 6, connects to 1 community
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community
+- [[getGenres()]] - degree 4, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/vinylFlags.ts"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 54"
-location: "L26"
+community: "Community 65"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_65
 ---
 
 # subs
 
 ## Connections
-- [[vinylFlags.ts]] - `contains` [EXTRACTED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_65

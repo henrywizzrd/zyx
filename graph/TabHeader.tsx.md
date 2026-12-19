@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_58
 ---
 
 # TabHeader.tsx
@@ -23,7 +23,7 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_1]] - `contains` [EXTRACTED]
+- [[MaskedView_10]] - `contains` [EXTRACTED]
 - [[ScrollEdge()]] - `contains` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -46,8 +46,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_19]] - `contains` [EXTRACTED]
+- [[styles_72]] - `contains` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_58

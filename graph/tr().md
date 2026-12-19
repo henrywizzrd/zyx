@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 31"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_31
 ---
 
 # tr()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[SpaceLyrics()]] - `calls` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
-- [[build()_3]] - `calls` [EXTRACTED]
+- [[build()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_31

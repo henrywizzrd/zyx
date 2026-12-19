@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 87"
+community: "Community 20"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_20
 ---
 
 # NavContext
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Nav.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_20

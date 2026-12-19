@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 57
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Avatar()_1]] - code - src/components/PopKit.tsx
-- [[HostChip()]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[colorFor()]] - code - src/components/PopKit.tsx
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[open()_9]] - code - src/components/RoomsPanel.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[section()_1]] - code - src/components/RoomsPanel.tsx
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[styles_54]] - code - src/components/RoomsPanel.tsx
-- [[subs_20]] - code - src/nav/homeEvents.ts
-- [[tabSubs]] - code - src/nav/homeEvents.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[Edge]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[types.ts]] - code - src/theme/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,39 +42,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 16]]
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 79]]
-- 9 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 19 edges to [[_COMMUNITY_Community 23]]
+- 16 edges to [[_COMMUNITY_Community 40]]
+- 15 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[RoomsPanel.tsx]] - degree 66, connects to 24 communities
-- [[RoomsPanel()]] - degree 29, connects to 8 communities
-- [[HostChip()]] - degree 12, connects to 6 communities
-- [[Avatar()_1]] - degree 15, connects to 5 communities
-- [[homeEvents.ts]] - degree 15, connects to 5 communities
+- [[types.ts]] - degree 54, connects to 12 communities
+- [[ThemePresetId]] - degree 9, connects to 4 communities
+- [[GlassMaterial]] - degree 7, connects to 4 communities
+- [[Theme]] - degree 15, connects to 3 communities
+- [[MiniAnchor]] - degree 8, connects to 3 communities

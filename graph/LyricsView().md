@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 47"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_47
 ---
 
 # LyricsView()
@@ -22,4 +22,4 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_47

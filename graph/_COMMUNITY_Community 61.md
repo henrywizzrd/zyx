@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[EASE_IN_OUT]] - code - src/theme/motion.ts
-- [[EASE_OUT]] - code - src/theme/motion.ts
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[fontEpoch]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[ref_expo_font]] - concept
-- [[styles_59]] - code - src/screens/onboarding/kit.tsx
-- [[styles_60]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[waiting]] - code - src/theme/fonts.ts
+- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
+- [[Donation]] - code - src/data/donations.ts
+- [[Funding]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
+- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[build()_3]] - code - src/data/donations.ts
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[note()]] - code - src/screens/SupportScreen.tsx
+- [[num()_1]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[plain()_1]] - code - src/screens/SupportScreen.tsx
+- [[readFundingCache()]] - code - src/data/donations.ts
+- [[ref_assets_support_vcb_qr_only_png]] - concept
+- [[sb()_8]] - code - src/data/donations.ts
+- [[skin()]] - code - src/screens/SupportScreen.tsx
+- [[statementHint()]] - code - src/screens/SupportScreen.tsx
+- [[styles_75]] - code - src/screens/SupportScreen.tsx
+- [[title()]] - code - src/screens/SupportScreen.tsx
+- [[usd()_1]] - code - src/screens/SupportScreen.tsx
+- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
+- [[wayTile()]] - code - src/screens/SupportScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,43 +41,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 35]]
-- 9 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 17 edges to [[_COMMUNITY_Community 16]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 29, connects to 16 communities
-- [[EASE_OUT]] - degree 17, connects to 14 communities
-- [[kit.tsx]] - degree 39, connects to 12 communities
-- [[NeedleStep.tsx]] - degree 21, connects to 7 communities
-- [[EASE_IN_OUT]] - degree 6, connects to 4 communities
+- [[SupportScreen.tsx]] - degree 41, connects to 15 communities
+- [[SupportScreen()]] - degree 18, connects to 5 communities
+- [[donations.ts]] - degree 15, connects to 4 communities
+- [[fetchFunding()]] - degree 10, connects to 2 communities
+- [[readFundingCache()]] - degree 6, connects to 2 communities

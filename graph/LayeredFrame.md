@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frameLayers.ts"
 type: "code"
-community: "Community 64"
+community: "Community 67"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_67
 ---
 
 # LayeredFrame
@@ -16,4 +16,4 @@ tags:
 - [[frameLayers.ts]] - `contains` [EXTRACTED]
 - [[frames.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_67

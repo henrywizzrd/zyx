@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 121"
+community: "Community 106"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_106
 ---
 
 # appIconPending()
@@ -16,4 +16,4 @@ tags:
 - [[AppIconScreen.tsx]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_106

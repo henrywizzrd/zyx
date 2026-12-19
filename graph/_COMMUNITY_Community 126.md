@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[FxSource]] - degree 7, connects to 1 community

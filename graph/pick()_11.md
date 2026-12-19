@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 78"
-location: "L122"
+community: "Community 87"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_87
 ---
 
 # pick()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[close()_6]] - `calls` [EXTRACTED]
-- [[fromFile()]] - `calls` [EXTRACTED]
-- [[fromPhone()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_87

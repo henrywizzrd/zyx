@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_1]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_1]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[ref_react_native_view_shot]] - concept
-- [[styles_62]] - code - src/components/PlayerTransition.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[emitPostPatch()]] - code - src/data/community.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()_1]] - code - src/components/PostCard.tsx
+- [[load()_4]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[pulse()_1]] - code - src/components/TicketPost.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_78]] - code - src/components/PostCard.tsx
+- [[subs_18]] - code - src/data/readPosts.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[withAlpha()_2]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,32 +41,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 19 edges to [[_COMMUNITY_Community 22]]
+- 13 edges to [[_COMMUNITY_Community 49]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 105]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 54, connects to 20 communities
-- [[PlayerTransition()]] - degree 17, connects to 8 communities
-- [[ThemeTransition()]] - degree 8, connects to 5 communities
-- [[Freeze.tsx]] - degree 5, connects to 1 community
-- [[GlassInside()]] - degree 3, connects to 1 community
+- [[PostCard.tsx]] - degree 60, connects to 22 communities
+- [[PostCard()]] - degree 27, connects to 6 communities
+- [[readPosts.ts]] - degree 10, connects to 4 communities
+- [[ActionBox()]] - degree 7, connects to 4 communities
+- [[emitPostPatch()]] - degree 11, connects to 2 communities

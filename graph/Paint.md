@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/ocean.ts"
 type: "code"
-community: "Community 46"
+community: "Community 38"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_38
 ---
 
 # Paint
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ocean.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_38

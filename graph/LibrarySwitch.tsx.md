@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_0
 ---
 
 # LibrarySwitch.tsx
@@ -44,7 +44,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_5]] - `contains` [EXTRACTED]
+- [[styles_7]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/pill.ts"
 type: "code"
-community: "Community 7"
+community: "Community 27"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_27
 ---
 
 # coverEdge()
@@ -23,4 +23,4 @@ tags:
 - [[coverEdgeSunk()]] - `calls` [EXTRACTED]
 - [[pill.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_27

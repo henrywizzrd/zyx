@@ -1,67 +1,64 @@
 ---
 type: community
-members: 54
+members: 51
 ---
 
 # Community 15
 
-**Members:** 54 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[ACC]] - code - src/data/alex.ts
-- [[ALEX_GLOW]] - code - src/data/alex.ts
-- [[DEFAULT]] - code - src/data/alex.ts
-- [[EYES]] - code - src/data/alex.ts
-- [[ORB]] - code - src/data/alex.ts
-- [[SOLID]] - code - src/data/alex.ts
-- [[SOLID_GLOW]] - code - src/data/alex.ts
-- [[alex.ts]] - code - src/data/alex.ts
-- [[getAlexLook()]] - code - src/data/alex.ts
-- [[look_1]] - code - src/data/alex.ts
-- [[ref_assets_alex_eyes_asleep_126_png]] - concept
-- [[ref_assets_alex_eyes_asleep_510_png]] - concept
-- [[ref_assets_alex_eyes_blink_126_png]] - concept
-- [[ref_assets_alex_eyes_blink_510_png]] - concept
-- [[ref_assets_alex_eyes_happy_126_png]] - concept
-- [[ref_assets_alex_eyes_happy_510_png]] - concept
-- [[ref_assets_alex_eyes_heart_126_png]] - concept
-- [[ref_assets_alex_eyes_heart_510_png]] - concept
-- [[ref_assets_alex_eyes_note_126_png]] - concept
-- [[ref_assets_alex_eyes_note_510_png]] - concept
-- [[ref_assets_alex_eyes_open_126_png]] - concept
-- [[ref_assets_alex_eyes_open_510_png]] - concept
-- [[ref_assets_alex_eyes_repost_126_png]] - concept
-- [[ref_assets_alex_eyes_repost_510_png]] - concept
-- [[ref_assets_alex_eyes_sad_126_png]] - concept
-- [[ref_assets_alex_eyes_sad_510_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
-- [[ref_assets_alex_hat_noel_126_webp]] - concept
-- [[ref_assets_alex_hat_noel_510_webp]] - concept
-- [[ref_assets_alex_hat_shadow_126_webp]] - concept
-- [[ref_assets_alex_hat_shadow_510_webp]] - concept
-- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_noel_126_webp]] - concept
-- [[ref_assets_alex_orb_noel_510_webp]] - concept
-- [[ref_assets_alex_orb_ocean_126_webp]] - concept
-- [[ref_assets_alex_orb_ocean_510_webp]] - concept
-- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_sunset_126_webp]] - concept
-- [[ref_assets_alex_orb_sunset_510_webp]] - concept
-- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_126_webp]] - concept
-- [[ref_assets_alex_orb_violet_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
-- [[ref_assets_alex_phones_ocean_126_webp]] - concept
-- [[ref_assets_alex_phones_ocean_510_webp]] - concept
-- [[ref_assets_alex_phones_shadow_126_webp]] - concept
-- [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_8]] - code - src/data/alex.ts
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Chip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[Dots()]] - code - src/screens/onboarding/kit.tsx
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[OB]] - code - src/screens/onboarding/kit.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Preview()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[card()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[lum()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_26]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_27]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_28]] - code - src/screens/onboarding/LookStep.tsx
+- [[toggle()]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,13 +68,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 101]]
-- 7 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 26 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 4]]
+- 19 edges to [[_COMMUNITY_Community 33]]
+- 11 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 7 communities
+- [[Onboarding.tsx]] - degree 31, connects to 10 communities
+- [[LookStep.tsx]] - degree 34, connects to 7 communities
+- [[AboutStep.tsx]] - degree 28, connects to 7 communities
+- [[GenresStep.tsx]] - degree 24, connects to 6 communities
+- [[Headline()]] - degree 12, connects to 3 communities

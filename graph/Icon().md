@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 78"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_78
 ---
 
 # Icon()
@@ -18,4 +18,4 @@ tags:
 - [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 - [[RoomIcon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_78

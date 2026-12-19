@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDockLand.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 19"
-location: "L100"
+community: "Community 84"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_84
 ---
 
 # openFromMini()
 
 ## Connections
-- [[AppleDockLand()]] - `contains` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_84

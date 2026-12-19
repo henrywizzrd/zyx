@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 25"
-location: "L1127"
+community: "Community 107"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_107
 ---
 
 # styles
 
 ## Connections
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_107

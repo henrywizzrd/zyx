@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 67"
+community: "Community 16"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_16
 ---
 
 # popEdge()
@@ -27,6 +27,6 @@ tags:
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
-- [[tabBtn()_2]] - `calls` [EXTRACTED]
+- [[tabBtn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_16

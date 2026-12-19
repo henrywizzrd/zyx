@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/searchFocus.ts"
 type: "code"
-community: "Community 53"
+community: "Community 9"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_9
 ---
 
 # requestSearchFocus()
@@ -19,4 +19,4 @@ tags:
 - [[requestPeopleSearch()]] - `calls` [EXTRACTED]
 - [[searchFocus.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_9

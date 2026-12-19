@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 80"
+community: "Community 28"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_28
 ---
 
 # getCountry()
@@ -18,8 +18,8 @@ tags:
 - [[alexBrain.ts]] - `imports` [EXTRACTED]
 - [[country.ts]] - `contains` [EXTRACTED]
 - [[deviceCountry()]] - `calls` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
+- [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[pushAbout()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_28

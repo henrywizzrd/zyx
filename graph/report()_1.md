@@ -1,18 +1,20 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 30"
-location: "L495"
+community: "Community 73"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_73
 ---
 
 # report()
 
 ## Connections
-- [[matchAll()]] - `contains` [EXTRACTED]
-- [[worker()]] - `calls` [EXTRACTED]
+- [[GlassLayer()]] - `indirect_call` [INFERRED]
+- [[GlassLayer.tsx]] - `contains` [EXTRACTED]
+- [[getLogContext()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_73

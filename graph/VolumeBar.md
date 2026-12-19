@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 24"
 location: "L1189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_24
 ---
 
 # VolumeBar
@@ -16,6 +16,6 @@ tags:
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
-- [[audio()]] - `calls` [EXTRACTED]
+- [[audio()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_24

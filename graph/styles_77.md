@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/BordersScreen.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 76"
-location: "L124"
+community: "Community 62"
+location: "L266"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_62
 ---
 
 # styles
 
 ## Connections
-- [[BordersScreen.tsx]] - `contains` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_62

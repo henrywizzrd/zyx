@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 62"
-location: "L73"
+community: "Community 58"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_58
 ---
 
 # Skin
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_58

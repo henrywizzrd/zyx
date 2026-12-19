@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 106"
+community: "Community 84"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_84
 ---
 
 # armHold()
@@ -15,4 +15,4 @@ tags:
 - [[AppleDock()]] - `contains` [EXTRACTED]
 - [[startLensUI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_84

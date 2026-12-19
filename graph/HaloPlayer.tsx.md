@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 54"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_54
 ---
 
 # HaloPlayer.tsx
@@ -24,8 +24,8 @@ tags:
 - [[HaloNowPlaying()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE]] - `contains` [EXTRACTED]
-- [[MaskedView]] - `contains` [EXTRACTED]
+- [[MOVE_1]] - `contains` [EXTRACTED]
+- [[MaskedView_9]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Pal_1]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -48,9 +48,9 @@ tags:
 - [[TimeText]] - `contains` [EXTRACTED]
 - [[Volume]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()]] - `contains` [EXTRACTED]
+- [[fmt()_3]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[setScrubSec()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[styles_16]] - `contains` [EXTRACTED]
+- [[styles_70]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -94,4 +94,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_54

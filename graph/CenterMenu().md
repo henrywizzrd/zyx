@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 62"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_62
 ---
 
 # CenterMenu()
@@ -27,4 +27,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_62

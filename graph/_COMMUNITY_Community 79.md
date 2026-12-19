@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 79
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[Pulse()_2]] - code - src/components/Skeleton.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[card()_4]] - code - src/screens/LiveTabScreen.tsx
-- [[cover()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[fmt()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_11]] - code - src/screens/LiveTabScreen.tsx
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_81]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_82]] - code - src/screens/NotificationsScreen.tsx
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
+- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
+- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
+- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
+- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
+- [[log()]] - code - src/data/applog.ts
+- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[subs_24]] - code - src/components/glass/liquidEpoch.ts
+- [[subscribe()_1]] - code - src/components/glass/liquidEpoch.ts
+- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
+- [[timers]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,44 +36,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 10 edges to [[_COMMUNITY_Community 57]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 39]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 90]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 41]]
+- 9 edges to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 61, connects to 27 communities
-- [[LiveTabScreen.tsx]] - degree 50, connects to 22 communities
-- [[LiveTabScreen()]] - degree 21, connects to 9 communities
-- [[Skeleton.tsx]] - degree 11, connects to 6 communities
-- [[Room]] - degree 6, connects to 5 communities
+- [[log()]] - degree 143, connects to 52 communities
+- [[goLive()_1]] - degree 7, connects to 5 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 4 communities
+- [[setRoomCover()]] - degree 7, connects to 3 communities
+- [[WebInfo]] - degree 4, connects to 3 communities

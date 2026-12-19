@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 94
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[GENRE_QUERY]] - code - src/music/recommend.ts
-- [[Song]] - code - src/music/ytmusic.ts
-- [[SuggestReason]] - code - src/music/recommend.ts
-- [[Suggestion]] - code - src/music/recommend.ts
-- [[VERSION_GENRES]] - code - src/music/recommend.ts
-- [[artistKey()]] - code - src/music/recommend.ts
-- [[genreCache]] - code - src/music/recommend.ts
-- [[genreQuery()]] - code - src/music/recommend.ts
-- [[genreSongs()]] - code - src/music/recommend.ts
-- [[getTaste()]] - code - src/data/db.ts
-- [[noteListen()]] - code - src/music/recommend.ts
-- [[radioCache]] - code - src/music/recommend.ts
-- [[recommend.ts]] - code - src/music/recommend.ts
-- [[sessionArtistSkips]] - code - src/music/recommend.ts
-- [[sessionPlayed]] - code - src/music/recommend.ts
-- [[suggestNext()]] - code - src/music/recommend.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[Stage]] - code - src/screens/AuthGate.tsx
+- [[finish()_5]] - code - src/screens/onboarding/Onboarding.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[sb()_12]] - code - src/data/about.ts
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[syncSession()]] - code - src/data/auth.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +32,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 22 edges to [[_COMMUNITY_Community 28]]
+- 14 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 46]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[recommend.ts]] - degree 26, connects to 7 communities
-- [[Song]] - degree 6, connects to 4 communities
-- [[suggestNext()]] - degree 8, connects to 3 communities
-- [[getTaste()]] - degree 5, connects to 2 communities
-- [[genreSongs()]] - degree 4, connects to 1 community
+- [[kvSet()]] - degree 95, connects to 35 communities
+- [[AuthGate.tsx]] - degree 29, connects to 9 communities
+- [[AuthGate()]] - degree 15, connects to 5 communities
+- [[syncSession()]] - degree 7, connects to 3 communities
+- [[pushAbout()]] - degree 9, connects to 2 communities

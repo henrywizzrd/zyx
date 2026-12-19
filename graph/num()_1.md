@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 21"
+community: "Community 61"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_61
 ---
 
 # num()
@@ -15,4 +15,4 @@ tags:
 - [[donations.ts]] - `contains` [EXTRACTED]
 - [[fetchFunding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_61

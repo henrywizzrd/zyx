@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 80
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[Stage]] - code - src/screens/AuthGate.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[finish()_5]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()_11]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[FREE]] - code - src/components/MomentsSection.tsx
+- [[GRADS]] - code - src/components/MomentsSection.tsx
+- [[MaskedView_12]] - code - src/components/kit/EdgeFade.tsx
+- [[MomentId]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
+- [[OFFICE]] - code - src/components/MomentsSection.tsx
+- [[Pulse()_3]] - code - src/components/Skeleton.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[STUDENT]] - code - src/components/MomentsSection.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[Slot]] - code - src/components/MomentsSection.tsx
+- [[dayFor()]] - code - src/components/MomentsSection.tsx
+- [[open()_12]] - code - src/components/MomentsSection.tsx
+- [[slotNow()]] - code - src/components/MomentsSection.tsx
+- [[styles_87]] - code - src/components/MomentsSection.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,24 +36,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 75]]
-- 13 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 89]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[AuthGate.tsx]] - degree 29, connects to 11 communities
-- [[about.ts]] - degree 23, connects to 8 communities
-- [[AuthGate()]] - degree 15, connects to 6 communities
-- [[getCountry()]] - degree 9, connects to 3 communities
-- [[pushAbout()]] - degree 9, connects to 2 communities
+- [[MomentsSection.tsx]] - degree 44, connects to 17 communities
+- [[MomentsSection()]] - degree 18, connects to 9 communities
+- [[Skeleton.tsx]] - degree 11, connects to 5 communities
+- [[EdgeFade.tsx]] - degree 8, connects to 4 communities
+- [[Bone()]] - degree 7, connects to 3 communities

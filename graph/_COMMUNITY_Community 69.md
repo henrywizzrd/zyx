@@ -8,28 +8,28 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[close()_5]] - code - src/components/ReactButton.tsx
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[pick()_10]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[strip()]] - code - src/components/ReactIcons.tsx
-- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
+- [[Shape()]] - code - src/components/PlayerIcons.tsx
+- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[VectorIcon()]] - code - src/components/VectorIcon.tsx
+- [[VectorIcon.tsx]] - code - src/components/VectorIcon.tsx
+- [[VectorOp]] - code - src/components/VectorIcon.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[bar()_2]] - code - src/components/PlayerIcons.tsx
+- [[cache_5]] - code - src/components/VectorIcon.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
+- [[render()]] - code - src/components/VectorIcon.tsx
+- [[squish()]] - code - src/components/ZyxDock.tsx
+- [[tri()]] - code - src/components/PlayerIcons.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,25 +39,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 15 edges to [[_COMMUNITY_Community 9]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[ReactButton.tsx]] - degree 27, connects to 12 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
-- [[ReactButton()]] - degree 11, connects to 3 communities
-- [[ReactionGlyph()]] - degree 6, connects to 2 communities
-- [[sendReaction()]] - degree 6, connects to 2 communities
+- [[ZyxDock()]] - degree 20, connects to 8 communities
+- [[PlayerIcons.tsx]] - degree 19, connects to 5 communities
+- [[PlayPauseGlyph()]] - degree 12, connects to 4 communities
+- [[SkipGlyph()]] - degree 12, connects to 4 communities
+- [[VectorIcon()]] - degree 11, connects to 4 communities

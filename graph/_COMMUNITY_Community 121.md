@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
-- [[pick()_4]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[follow()]] - code - src/components/DetentSlider.tsx
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[nearest()]] - code - src/components/DetentSlider.tsx
+- [[preview()]] - code - src/components/DetentSlider.tsx
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[toP()]] - code - src/components/DetentSlider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,18 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[AppIconScreen()]] - degree 17, connects to 5 communities
-- [[pick()_4]] - degree 6, connects to 2 communities
-- [[wordIconId()]] - degree 5, connects to 2 communities
-- [[appIconPending()]] - degree 3, connects to 2 communities
-- [[iconTile()]] - degree 5, connects to 1 community
+- [[DetentSlider()]] - degree 13, connects to 2 communities
+- [[follow()]] - degree 3, connects to 1 community

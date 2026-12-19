@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/files.ts"
 type: "code"
-community: "Community 38"
+community: "Community 30"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_30
 ---
 
 # rebaseAppFile()
@@ -21,4 +21,4 @@ tags:
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_30

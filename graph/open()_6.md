@@ -1,18 +1,17 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 27"
-location: "L47"
+community: "Community 2"
+location: "L704"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_2
 ---
 
 # open()
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
-- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
+- [[usePicksModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_2

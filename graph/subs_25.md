@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/country.ts"
+source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 89"
-location: "L31"
+community: "Community 81"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_81
 ---
 
 # subs
 
 ## Connections
-- [[country.ts]] - `contains` [EXTRACTED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_81

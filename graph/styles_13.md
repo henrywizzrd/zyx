@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlaylistRows.tsx"
+source_file: "src/components/search/SearchFocus.tsx"
 type: "code"
-community: "Community 18"
-location: "L37"
+community: "Community 0"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
+- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_0

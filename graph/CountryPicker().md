@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 4"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_4
 ---
 
 # CountryPicker()
@@ -19,11 +19,11 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[choose()_1]] - `contains` [EXTRACTED]
+- [[choose()]] - `contains` [EXTRACTED]
 - [[countryPicked()]] - `calls` [EXTRACTED]
-- [[fold()_2]] - `calls` [EXTRACTED]
+- [[fold()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_4

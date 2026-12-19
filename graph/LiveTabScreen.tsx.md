@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_58
 ---
 
 # LiveTabScreen.tsx
@@ -23,7 +23,7 @@ tags:
 - [[LiveTabScreen()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
-- [[Pulse()_2]] - `imports` [EXTRACTED]
+- [[Pulse()_3]] - `imports` [EXTRACTED]
 - [[Room]] - `imports` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
-- [[cover()_1]] - `contains` [EXTRACTED]
+- [[cover()_2]] - `contains` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
 - [[fmt()_2]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `imports` [EXTRACTED]
@@ -54,7 +54,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
-- [[styles_81]] - `contains` [EXTRACTED]
+- [[styles_73]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -63,4 +63,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_58

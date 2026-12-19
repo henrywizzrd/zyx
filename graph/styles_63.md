@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppGateLock.tsx"
+source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 66"
-location: "L68"
+community: "Community 49"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_49
 ---
 
 # styles
 
 ## Connections
-- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
+- [[LoopPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_49

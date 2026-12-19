@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 4"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_4
 ---
 
 # Scanner()
@@ -18,7 +18,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[add()_1]] - `contains` [EXTRACTED]
 - [[again()]] - `contains` [EXTRACTED]
-- [[btn()]] - `contains` [EXTRACTED]
+- [[btn()_2]] - `contains` [EXTRACTED]
 - [[cam()]] - `calls` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[onCode()]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_4

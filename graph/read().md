@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 1"
+community: "Community 95"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_95
 ---
 
 # read()
@@ -22,4 +22,4 @@ tags:
 - [[swapPlaces()]] - `calls` [EXTRACTED]
 - [[useCollection()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_95

@@ -1,20 +1,20 @@
 ---
 source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 104"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_104
 ---
 
 # GlassLab()
 
 ## Connections
-- [[Btn()_1]] - `calls` [EXTRACTED]
+- [[Btn()]] - `calls` [EXTRACTED]
 - [[Busy()]] - `calls` [EXTRACTED]
-- [[Card()_2]] - `calls` [EXTRACTED]
+- [[Card()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[GlassLab.tsx]] - `contains` [EXTRACTED]
 - [[LogScreen()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[RimTest()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_104

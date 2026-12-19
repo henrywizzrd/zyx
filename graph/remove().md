@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 22"
 location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_22
 ---
 
 # remove()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[CommentsPopup()]] - `contains` [EXTRACTED]
 - [[deleteComment()]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 77
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
-- [[NeedAccount]] - code - src/data/community.ts
-- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[alexReact()]] - code - src/data/alexEyes.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
-- [[requireAccount()]] - code - src/data/community.ts
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[styles_78]] - code - src/components/feed/LoopPost.tsx
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[ref_sentry_react_native]] - concept
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()_3]] - code - src/data/blackbox.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[subs_23]] - code - src/data/crashReports.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,46 +36,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 36]]
-- 14 edges to [[_COMMUNITY_Community 68]]
-- 11 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 64]]
+- 8 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[LoopPost.tsx]] - degree 68, connects to 28 communities
-- [[LoopPost]] - degree 35, connects to 12 communities
-- [[alexReact()]] - degree 12, connects to 6 communities
-- [[NeedAccount]] - degree 10, connects to 6 communities
-- [[getPlaylist()]] - degree 11, connects to 5 communities
+- [[crashReports.ts]] - degree 11, connects to 6 communities
+- [[blackbox.ts]] - degree 17, connects to 4 communities
+- [[logToText()]] - degree 8, connects to 4 communities
+- [[ref_sentry_react_native]] - degree 6, connects to 3 communities
+- [[blackBoxSnapshot()]] - degree 5, connects to 2 communities

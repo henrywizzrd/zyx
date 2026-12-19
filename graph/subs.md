@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
 community: "Community 0"
-location: "L37"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

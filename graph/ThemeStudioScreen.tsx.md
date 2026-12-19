@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_40
 ---
 
 # ThemeStudioScreen.tsx
@@ -49,11 +49,11 @@ tags:
 - [[Palette]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `imports` [EXTRACTED]
+- [[Row()_2]] - `imports` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_3]] - `imports` [EXTRACTED]
+- [[Seg()_1]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
@@ -69,11 +69,11 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_4]] - `imports` [EXTRACTED]
+- [[Toggle()_1]] - `imports` [EXTRACTED]
 - [[ToneChip()]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `imports` [EXTRACTED]
-- [[deleteAppFile()]] - `imports` [EXTRACTED]
+- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
 - [[engine.ts]] - `imports_from` [EXTRACTED]
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
@@ -93,7 +93,7 @@ tags:
 - [[rgbHex()]] - `contains` [EXTRACTED]
 - [[setGlassEngine()]] - `imports` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
-- [[styles_57]] - `contains` [EXTRACTED]
+- [[styles_58]] - `contains` [EXTRACTED]
 - [[systemPreset()]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
@@ -108,4 +108,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_40

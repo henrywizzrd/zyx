@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 1"
+community: "Community 85"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_85
 ---
 
 # CAPACITY
@@ -16,4 +16,4 @@ tags:
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[collection.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_85

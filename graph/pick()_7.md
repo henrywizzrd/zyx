@@ -1,20 +1,18 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 51"
-location: "L93"
+community: "Community 7"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_7
 ---
 
 # pick()
 
 ## Connections
-- [[EditProfileScreen()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[AlexScreen()]] - `contains` [EXTRACTED]
+- [[setAlexLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_7

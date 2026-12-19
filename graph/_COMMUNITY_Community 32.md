@@ -1,50 +1,53 @@
 ---
 type: community
-members: 37
+members: 40
 ---
 
 # Community 32
 
-**Members:** 37 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[APressable]] - code - src/components/Tap.tsx
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[Props_4]] - code - src/components/Tap.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[SQUISH]] - code - src/components/Tap.tsx
-- [[Tap.tsx]] - code - src/components/Tap.tsx
-- [[TapHaptic]] - code - src/components/Tap.tsx
-- [[TapKind]] - code - src/components/Tap.tsx
-- [[add()_1]] - code - src/components/QrScanner.tsx
-- [[add()_2]] - code - src/components/QrSheet.tsx
-- [[back()]] - code - src/components/QrSheet.tsx
-- [[cam()]] - code - src/components/QrScanner.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[find()]] - code - src/components/QrSheet.tsx
-- [[findByCode()]] - code - src/data/community.ts
-- [[follow()]] - code - src/components/RoomsPanel.tsx
-- [[ref_expo_camera]] - concept
-- [[ref_expo_clipboard]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[set()_2]] - code - src/components/QrScanner.tsx
-- [[set()_3]] - code - src/components/QrSheet.tsx
-- [[setFollow()]] - code - src/data/community.ts
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[styles_25]] - code - src/components/QrScanner.tsx
-- [[styles_26]] - code - src/components/QrSheet.tsx
-- [[subs_13]] - code - src/components/QrScanner.tsx
-- [[subs_14]] - code - src/components/QrSheet.tsx
-- [[toggle()_3]] - code - src/components/RoomPopups.tsx
-- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
-- [[useOpen()]] - code - src/components/QrScanner.tsx
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
+- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
+- [[EnterFrom]] - code - src/components/rotateEnter.ts
+- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
+- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
+- [[KINDS]] - code - src/screens/SearchScreen.tsx
+- [[MaskedView_6]] - code - src/screens/SearchScreen.tsx
+- [[Pulse()]] - code - src/screens/SearchScreen.tsx
+- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
+- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
+- [[SplitPane()]] - code - src/components/SplitPane.tsx
+- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
+- [[addHistory()]] - code - src/screens/SearchScreen.tsx
+- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
+- [[cached()]] - code - src/screens/SearchScreen.tsx
+- [[clear()]] - code - src/screens/SearchScreen.tsx
+- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
+- [[getResults()]] - code - src/screens/SearchScreen.tsx
+- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
+- [[iconFor()]] - code - src/screens/SearchScreen.tsx
+- [[matRow()]] - code - src/screens/SearchScreen.tsx
+- [[norm()_1]] - code - src/screens/SearchScreen.tsx
+- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
+- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
+- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
+- [[openCard()]] - code - src/screens/SearchScreen.tsx
+- [[openLib()]] - code - src/screens/SearchScreen.tsx
+- [[play()]] - code - src/screens/SearchScreen.tsx
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
+- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
+- [[runSearch()]] - code - src/screens/SearchScreen.tsx
+- [[runUsers()]] - code - src/screens/SearchScreen.tsx
+- [[searchCache]] - code - src/screens/SearchScreen.tsx
+- [[styles_51]] - code - src/screens/SearchScreen.tsx
+- [[suggestCache]] - code - src/screens/SearchScreen.tsx
+- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
+- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,69 +57,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 16]]
-- 14 edges to [[_COMMUNITY_Community 18]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 11 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 77]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 20 edges to [[_COMMUNITY_Community 4]]
+- 16 edges to [[_COMMUNITY_Community 16]]
+- 14 edges to [[_COMMUNITY_Community 55]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 50]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Tap.tsx]] - degree 100, connects to 53 communities
-- [[QrSheet.tsx]] - degree 45, connects to 20 communities
-- [[QrScanner.tsx]] - degree 33, connects to 15 communities
-- [[QrCard()]] - degree 16, connects to 7 communities
-- [[setFollow()]] - degree 16, connects to 7 communities
+- [[SearchScreen.tsx]] - degree 121, connects to 33 communities
+- [[SearchScreen()]] - degree 55, connects to 17 communities
+- [[SplitPane.tsx]] - degree 13, connects to 6 communities
+- [[SearchFocus()]] - degree 11, connects to 6 communities
+- [[GenreTile()]] - degree 10, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 30"
+community: "Community 41"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_41
 ---
 
 # fromEmbed()
@@ -15,6 +15,6 @@ tags:
 - [[fetchEmbed()]] - `calls` [EXTRACTED]
 - [[splitArtists()]] - `calls` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
-- [[walk()]] - `calls` [EXTRACTED]
+- [[walk()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_41

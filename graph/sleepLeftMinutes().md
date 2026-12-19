@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/sleepTimerSheet.ts"
 type: "code"
-community: "Community 6"
+community: "Community 12"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_12
 ---
 
 # sleepLeftMinutes()
@@ -21,4 +21,4 @@ tags:
 - [[sleepTimerSheet.ts]] - `contains` [EXTRACTED]
 - [[useSleepTimerSheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_12

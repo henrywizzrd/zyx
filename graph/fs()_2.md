@@ -1,24 +1,20 @@
 ---
-source_file: "src/data/downloads.ts"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 40"
-location: "L28"
+community: "Community 6"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_6
 ---
 
 # fs()
 
 ## Connections
-- [[dir()]] - `calls` [EXTRACTED]
-- [[download()]] - `calls` [EXTRACTED]
-- [[downloads.ts]] - `contains` [EXTRACTED]
-- [[localCover()]] - `calls` [EXTRACTED]
-- [[localUri()]] - `calls` [EXTRACTED]
+- [[cacheDir()]] - `calls` [EXTRACTED]
+- [[fileFor()]] - `calls` [EXTRACTED]
+- [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
-- [[removeDownload()]] - `calls` [EXTRACTED]
-- [[saveCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 72"
+community: "Community 29"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_29
 ---
 
 # ref_expo_blur
@@ -22,4 +22,4 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_72
+#graphify/concept #graphify/EXTRACTED #community/Community_29

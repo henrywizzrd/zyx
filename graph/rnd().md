@@ -1,17 +1,19 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 1"
-location: "L29"
+community: "Community 31"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_31
 ---
 
 # rnd()
 
 ## Connections
-- [[buildPlaces()]] - `contains` [EXTRACTED]
+- [[Sky()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[build()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_31

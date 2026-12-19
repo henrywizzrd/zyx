@@ -1,21 +1,17 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 69"
-location: "L127"
+community: "Community 84"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_84
 ---
 
 # pick()
 
 ## Connections
-- [[ReactButton()]] - `contains` [EXTRACTED]
-- [[cacheSet()]] - `calls` [EXTRACTED]
-- [[popIcon()]] - `calls` [EXTRACTED]
-- [[reactionEmoji()]] - `calls` [EXTRACTED]
-- [[sendReaction()]] - `calls` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_84

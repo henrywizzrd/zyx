@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 44
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[TABS]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[noteOrientation()]] - code - src/components/rotateEnter.ts
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[pick()_6]] - code - src/theme/ThemeProvider.tsx
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[flags_2]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()]] - code - src/debug/perfFlags.ts
+- [[save()_1]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_2]] - code - src/debug/bench.ts
+- [[styles_59]] - code - src/debug/FpsMeter.tsx
+- [[subs_14]] - code - src/debug/bench.ts
+- [[subs_15]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,84 +50,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 74]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 89]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 84]]
-- 8 edges to [[_COMMUNITY_Community 59]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 116]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 10]]
 - 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 195, connects to 73 communities
-- [[ThemeProvider()]] - degree 26, connects to 10 communities
-- [[autoLens.ts]] - degree 10, connects to 4 communities
-- [[derive()]] - degree 8, connects to 4 communities
-- [[sanitize()]] - degree 10, connects to 3 communities
+- [[perfFlags.ts]] - degree 30, connects to 12 communities
+- [[usePerfFlags()]] - degree 13, connects to 8 communities
+- [[bench.ts]] - degree 26, connects to 7 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 3 communities
+- [[runBench()]] - degree 8, connects to 3 communities

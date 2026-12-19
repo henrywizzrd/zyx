@@ -1,53 +1,57 @@
 ---
 type: community
-members: 40
+members: 44
 ---
 
 # Community 25
 
-**Members:** 40 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_2]] - code - src/screens/VinylPlayer.tsx
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE_1]] - code - src/screens/VinylPlayer.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[build()_2]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem_1]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()]] - code - src/screens/VinylPlayer.tsx
-- [[styles_22]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[dot-subscribe()]] - code - src/player/PlayerProvider.tsx
+- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
+- [[DragContext]] - code - src/player/PlayerProvider.tsx
+- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
+- [[DragState]] - code - src/player/PlayerProvider.tsx
+- [[IDLE]] - code - src/player/PlayerProvider.tsx
+- [[MyPlaylists()]] - code - src/screens/HomeScreen.tsx
+- [[PlayContext]] - code - src/data/db.ts
+- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
+- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
+- [[QueueItem]] - code - src/player/PlayerProvider.tsx
+- [[Repeat]] - code - src/player/PlayerProvider.tsx
+- [[SavedSession]] - code - src/player/PlayerProvider.tsx
+- [[Store]] - code - src/player/PlayerProvider.tsx
+- [[StoreContext]] - code - src/player/PlayerProvider.tsx
+- [[bigThumb()]] - code - src/components/Cover.tsx
+- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
+- [[checkNetwork()]] - code - src/data/net.ts
+- [[cover()_1]] - code - src/screens/HomeScreen.tsx
+- [[enqueue()]] - code - src/player/PlayerProvider.tsx
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getOffline()]] - code - src/data/net.ts
+- [[iconCover()]] - code - src/screens/HomeScreen.tsx
+- [[isOnline()]] - code - src/data/net.ts
+- [[listeners_2]] - code - src/data/net.ts
+- [[localUri()]] - code - src/data/downloads.ts
+- [[makeStore()]] - code - src/player/PlayerProvider.tsx
+- [[makeT()]] - code - src/i18n/index.ts
+- [[net.ts]] - code - src/data/net.ts
+- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
+- [[popThumb()]] - code - src/theme/pop.ts
+- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
+- [[schedule()]] - code - src/data/net.ts
+- [[set()_3]] - code - src/data/net.ts
+- [[setFxResolver()]] - code - src/player/fxEngine.ts
+- [[setLastPlaySecs()]] - code - src/data/db.ts
+- [[single()]] - code - src/player/PlayerProvider.tsx
+- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
+- [[urlCache]] - code - src/player/PlayerProvider.tsx
+- [[urlPending]] - code - src/player/PlayerProvider.tsx
+- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,34 +61,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 14 edges to [[_COMMUNITY_Community 19]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 20 communities
-- [[VinylPlayer]] - degree 23, connects to 5 communities
-- [[VinylArc]] - degree 12, connects to 4 communities
-- [[usePlayerTransition()]] - degree 10, connects to 4 communities
-- [[discImage.ts]] - degree 10, connects to 3 communities
+- [[PlayerProvider.tsx]] - degree 114, connects to 39 communities
+- [[PlayerProvider()]] - degree 33, connects to 10 communities
+- [[net.ts]] - degree 19, connects to 9 communities
+- [[MyPlaylists()]] - degree 14, connects to 7 communities
+- [[popThumb()]] - degree 9, connects to 4 communities

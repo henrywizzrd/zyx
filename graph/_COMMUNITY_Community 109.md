@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 109
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,24 +28,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 98]]
+- 13 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 16, connects to 8 communities
-- [[ref_expo_image]] - degree 6, connects to 5 communities
-- [[PageBackdrop()]] - degree 8, connects to 3 communities
-- [[isSkin()]] - degree 8, connects to 2 communities
-- [[PopPattern()]] - degree 5, connects to 2 communities
+- [[useActiveRoom()]] - degree 12, connects to 8 communities
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 4 communities
+- [[playClock]] - degree 5, connects to 4 communities
+- [[useRoom()]] - degree 7, connects to 3 communities

@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[anon]] - code
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,17 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 48]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 10 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[public]] - degree 8, connects to 4 communities
+- [[anon]] - degree 6, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community
+- [[public.handle_new_user()]] - degree 2, connects to 1 community

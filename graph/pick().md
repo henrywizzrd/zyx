@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/theme/coverTint.ts"
 type: "code"
 community: "Community 101"
-location: "L73"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,8 @@ tags:
 # pick()
 
 ## Connections
-- [[AlexScreen()]] - `contains` [EXTRACTED]
-- [[setAlexLook()]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[toHsl()]] - `calls` [EXTRACTED]
+- [[updateCoverTint()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_101

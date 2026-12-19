@@ -18,4 +18,5 @@
 ## Log
 
 ### 2026-12-19
+- graphify SQL reader installed (owner approved); graph rebuilt with the Supabase migrations.
 - Notes branch created: code map from the files' own comments, graph exported from `lab@3187245`.

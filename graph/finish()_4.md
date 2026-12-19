@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 60"
+community: "Community 5"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_5
 ---
 
 # finish()
@@ -16,8 +16,8 @@ tags:
 - [[anchorKey()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[mergeSlot()]] - `calls` [EXTRACTED]
-- [[reset()_1]] - `calls` [EXTRACTED]
+- [[reset()]] - `calls` [EXTRACTED]
 - [[snapBack()]] - `calls` [EXTRACTED]
 - [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_5

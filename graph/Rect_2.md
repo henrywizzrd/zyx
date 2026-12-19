@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/layout.ts"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 65"
-location: "L74"
+community: "Community 5"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_5
 ---
 
 # Rect
 
 ## Connections
-- [[layout.ts]] - `contains` [EXTRACTED]
+- [[useDraggable.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 33"
+community: "Community 36"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_36
 ---
 
 # applyVolume()
@@ -22,4 +22,4 @@ tags:
 - [[setUserVolume()]] - `calls` [EXTRACTED]
 - [[stepFade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,44 +1,43 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # Community 46
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()]] - code - src/components/AmbientLayer.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[AuthError]] - code - src/data/auth.ts
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[Current]] - code - src/data/auth.ts
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Session]] - code - src/data/auth.ts
+- [[Step_2]] - code - src/screens/AuthScreen.tsx
+- [[USERNAME_RE]] - code - src/data/auth.ts
+- [[auth.ts]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[ref_expo_web_browser]] - concept
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_5]] - code - src/data/auth.ts
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signOut()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[styles_60]] - code - src/screens/AuthScreen.tsx
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,27 +47,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 95]]
-- 6 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 16 edges to [[_COMMUNITY_Community 82]]
+- 12 edges to [[_COMMUNITY_Community 94]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Ambient.tsx]] - degree 76, connects to 17 communities
-- [[ocean.ts]] - degree 12, connects to 2 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
-- [[AmbientLayer.tsx]] - degree 4, connects to 2 communities
-- [[AmbientEffect()_1]] - degree 3, connects to 2 communities
+- [[auth.ts]] - degree 69, connects to 29 communities
+- [[AuthScreen.tsx]] - degree 43, connects to 9 communities
+- [[changeUsername()]] - degree 7, connects to 3 communities
+- [[sb()_5]] - degree 15, connects to 2 communities
+- [[signIn()]] - degree 8, connects to 2 communities

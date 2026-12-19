@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 58
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[KINDS]] - code - src/screens/SearchScreen.tsx
-- [[MaskedView_6]] - code - src/screens/SearchScreen.tsx
-- [[Pulse()]] - code - src/screens/SearchScreen.tsx
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[addHistory()]] - code - src/screens/SearchScreen.tsx
-- [[cached()]] - code - src/screens/SearchScreen.tsx
-- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
-- [[getResults()]] - code - src/screens/SearchScreen.tsx
-- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
-- [[iconFor()]] - code - src/screens/SearchScreen.tsx
-- [[matRow()]] - code - src/screens/SearchScreen.tsx
-- [[norm()_1]] - code - src/screens/SearchScreen.tsx
-- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
-- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
-- [[runSearch()]] - code - src/screens/SearchScreen.tsx
-- [[runUsers()]] - code - src/screens/SearchScreen.tsx
-- [[searchCache]] - code - src/screens/SearchScreen.tsx
-- [[styles_55]] - code - src/screens/SearchScreen.tsx
-- [[suggestCache]] - code - src/screens/SearchScreen.tsx
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
+- [[MaskedView_10]] - code - src/components/TabHeader.tsx
+- [[Pane]] - code - src/screens/RoomScreen.tsx
+- [[Room]] - code - src/data/rooms.ts
+- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[Skin]] - code - src/screens/RoomScreen.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
+- [[nearest()_1]] - code - src/screens/RoomScreen.tsx
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[popMode]] - code - src/theme/pop.ts
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[styles_72]] - code - src/components/TabHeader.tsx
+- [[styles_73]] - code - src/screens/LiveTabScreen.tsx
+- [[styles_74]] - code - src/screens/RoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,48 +42,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 19]]
-- 14 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 30 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 42]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[SearchScreen.tsx]] - degree 121, connects to 38 communities
-- [[getResults()]] - degree 6, connects to 2 communities
-- [[runSearch()]] - degree 6, connects to 2 communities
-- [[getSuggest()]] - degree 5, connects to 2 communities
-- [[runUsers()]] - degree 4, connects to 2 communities
+- [[RoomScreen.tsx]] - degree 88, connects to 31 communities
+- [[popMode]] - degree 48, connects to 25 communities
+- [[LiveTabScreen.tsx]] - degree 50, connects to 23 communities
+- [[TabHeader.tsx]] - degree 37, connects to 14 communities
+- [[TabHeader()]] - degree 13, connects to 8 communities

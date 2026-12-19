@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/shareLink.ts"
 type: "code"
-community: "Community 87"
+community: "Community 20"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_20
 ---
 
 # sharedLink()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
-- [[openMore()_1]] - `calls` [EXTRACTED]
+- [[openMore()]] - `calls` [EXTRACTED]
 - [[shareLink.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_20

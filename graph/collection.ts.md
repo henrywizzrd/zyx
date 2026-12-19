@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 1"
+community: "Community 95"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_95
 ---
 
 # collection.ts
@@ -43,10 +43,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[removeFromCollection()]] - `contains` [EXTRACTED]
 - [[songOf()]] - `contains` [EXTRACTED]
-- [[subs_1]] - `contains` [EXTRACTED]
+- [[subs_26]] - `contains` [EXTRACTED]
 - [[swapPlaces()]] - `contains` [EXTRACTED]
 - [[trackOf()]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `contains` [EXTRACTED]
 - [[write()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_95

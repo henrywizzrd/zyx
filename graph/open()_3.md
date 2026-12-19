@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
 community: "Community 14"
-location: "L704"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # open()
 
 ## Connections
-- [[usePicksModel()]] - `contains` [EXTRACTED]
+- [[LibraryScreen()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

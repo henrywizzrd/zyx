@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 137
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs_6]] - code - scripts/ci/build-number.js
+- [[j_3]] - code - scripts/ci/build-number.js
+- [[n]] - code - scripts/ci/build-number.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +19,9 @@ members: 1
 TABLE source_file, type FROM #community/Community_137
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 110]]
+
+## Top bridge nodes
+- [[build-number.js]] - degree 4, connects to 1 community

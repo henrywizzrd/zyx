@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 113
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[getPlaylistTracks()]] - code - src/data/db.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[sb()]] - code - src/data/sharedSync.ts
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
+- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
+- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
+- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
+- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
+- [[join()]] - code - src/screens/NotificationsScreen.tsx
+- [[open()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[pill()]] - code - src/screens/NotificationsScreen.tsx
+- [[row()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,27 +27,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[getPlaylistTracks()]] - degree 18, connects to 8 communities
-- [[sharedSync.ts]] - degree 16, connects to 8 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
-- [[hasDownloads()]] - degree 4, connects to 3 communities
-- [[coverUrl()]] - degree 7, connects to 2 communities
+- [[NotificationsScreen()]] - degree 29, connects to 12 communities
+- [[row()_1]] - degree 8, connects to 2 communities
+- [[findFriends()]] - degree 3, connects to 2 communities
+- [[glassCircle()]] - degree 3, connects to 2 communities
+- [[join()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 3"
+community: "Community 77"
 location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_77
 ---
 
 # getLog()
@@ -15,6 +15,6 @@ tags:
 - [[applog.ts]] - `contains` [EXTRACTED]
 - [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
 - [[blackbox.ts]] - `imports` [EXTRACTED]
-- [[load()]] - `calls` [EXTRACTED]
+- [[load()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_77

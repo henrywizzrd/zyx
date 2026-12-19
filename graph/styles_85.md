@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
 community: "Community 8"
-location: "L488"
+location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[Reorderable.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/zing.ts"
 type: "code"
-community: "Community 73"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_31
 ---
 
 # zing.ts
@@ -19,11 +19,11 @@ tags:
 - [[h256()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()]] - `contains` [EXTRACTED]
 - [[ref_noble_hashes]] - `imports_from` [EXTRACTED]
 - [[sign()]] - `contains` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
 - [[warm()]] - `contains` [EXTRACTED]
 - [[zingLyrics()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_31

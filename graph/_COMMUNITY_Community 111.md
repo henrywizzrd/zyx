@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[f()_3]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[CtlBtn()]] - code - src/screens/NowPlayingScreen.tsx
+- [[MaskedView]] - code - src/components/QueueSheet.tsx
+- [[QueueSheet()]] - code - src/components/QueueSheet.tsx
+- [[RepeatIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[VinylNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
+- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
+- [[onBegin()]] - code - src/components/QueueSheet.tsx
+- [[onDeactivate()_1]] - code - src/components/QueueSheet.tsx
+- [[onUpdate()_1]] - code - src/components/QueueSheet.tsx
+- [[row()]] - code - src/components/QueueSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +27,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 15 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[makeLeafPaths()]] - degree 5, connects to 3 communities
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[QueueSheet()]] - degree 22, connects to 10 communities
+- [[VinylNowPlaying()]] - degree 21, connects to 10 communities
+- [[CtlBtn()]] - degree 6, connects to 3 communities
+- [[RepeatIcon()]] - degree 6, connects to 3 communities
+- [[row()]] - degree 3, connects to 2 communities

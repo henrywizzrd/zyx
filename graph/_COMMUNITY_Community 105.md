@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[build()]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_2]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()]] - code - src/theme/coverTint.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[pick()_1]] - code - src/theme/coverTint.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_2]] - code - src/theme/coverTint.ts
-- [[toHsl()_1]] - code - src/theme/coverTint.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName]] - code - src/components/TicketPost.tsx
+- [[Look]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[piece()]] - code - src/components/TicketPost.tsx
+- [[styles_20]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,18 +29,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 24, connects to 10 communities
-- [[updateCoverTint()]] - degree 6, connects to 3 communities
-- [[CoverTint]] - degree 2, connects to 1 community
+- [[TicketPost.tsx]] - degree 32, connects to 11 communities
+- [[Burst()]] - degree 3, connects to 1 community
+- [[PieceSvg()]] - degree 3, connects to 1 community

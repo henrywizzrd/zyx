@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 89
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES_1]] - code - src/data/country.ts
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[choose()_1]] - code - src/components/CountryPicker.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryPicked()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[fold()_2]] - code - src/components/CountryPicker.tsx
-- [[picked]] - code - src/data/country.ts
-- [[styles_89]] - code - src/components/CountryPicker.tsx
-- [[subs_25]] - code - src/data/country.ts
-- [[useCountry()]] - code - src/data/country.ts
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_11]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,28 +33,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 44]]
-- 7 edges to [[_COMMUNITY_Community 80]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[CountryPicker.tsx]] - degree 24, connects to 11 communities
-- [[country.ts]] - degree 25, connects to 9 communities
-- [[CountryPicker()]] - degree 13, connects to 6 communities
-- [[useCountry()]] - degree 10, connects to 5 communities
-- [[deviceRegion.ts]] - degree 9, connects to 4 communities
+- [[backup.ts]] - degree 24, connects to 9 communities
+- [[upload()]] - degree 10, connects to 4 communities
+- [[startBackup()]] - degree 7, connects to 3 communities
+- [[markBackupDirty()]] - degree 6, connects to 2 communities
+- [[restore()]] - degree 6, connects to 1 community

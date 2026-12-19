@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 103
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[Shimmer()]] - code - src/components/AccountDrawer.tsx
-- [[card()]] - code - src/components/AccountDrawer.tsx
-- [[close()]] - code - src/components/AccountDrawer.tsx
-- [[fade()]] - code - src/components/AccountDrawer.tsx
-- [[finish()]] - code - src/components/AccountDrawer.tsx
-- [[go()]] - code - src/components/AccountDrawer.tsx
-- [[mini()]] - code - src/components/AccountDrawer.tsx
-- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
-- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
-- [[row()]] - code - src/components/AccountDrawer.tsx
-- [[tile()]] - code - src/components/AccountDrawer.tsx
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_3]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,22 +30,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 16]]
 - 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[AccountDrawer()]] - degree 30, connects to 12 communities
-- [[tile()]] - degree 6, connects to 1 community
-- [[mini()]] - degree 5, connects to 1 community
-- [[row()]] - degree 2, connects to 1 community
-- [[Shimmer()]] - degree 2, connects to 1 community
+- [[presence.ts]] - degree 24, connects to 9 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[sb()]] - degree 7, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities

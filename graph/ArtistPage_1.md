@@ -1,18 +1,18 @@
 ---
-source_file: "src/nav/Nav.tsx"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 87"
-location: "L17"
+community: "Community 45"
+location: "L891"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_45
 ---
 
 # ArtistPage
 
 ## Connections
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[Nav.tsx]] - `contains` [EXTRACTED]
+- [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_45

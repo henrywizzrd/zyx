@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 21"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_21
 ---
 
 # ActionSheetProvider()
@@ -15,7 +15,7 @@ tags:
 - [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Thumb()_1]] - `calls` [EXTRACTED]
+- [[Thumb()]] - `calls` [EXTRACTED]
 - [[getToastImpl()]] - `calls` [EXTRACTED]
 - [[goArtist()]] - `contains` [EXTRACTED]
 - [[headerOf()]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[inflight]] - code - src/music/genreCache.ts
-- [[key()]] - code - src/music/genreCache.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[mem]] - code - src/music/genreCache.ts
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[ref_expo_video]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,19 +26,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[genreCache.ts]] - degree 19, connects to 7 communities
-- [[loadGenre()]] - degree 8, connects to 4 communities
-- [[Shelf]] - degree 5, connects to 4 communities
-- [[cachedGenre()]] - degree 6, connects to 2 communities
-- [[warmGenres()]] - degree 5, connects to 2 communities
+- [[AppBackground.tsx]] - degree 16, connects to 7 communities
+- [[PageBackdrop()]] - degree 8, connects to 2 communities
+- [[isSkin()]] - degree 8, connects to 2 communities
+- [[PopPattern()]] - degree 5, connects to 2 communities
+- [[AppBackground()]] - degree 8, connects to 1 community

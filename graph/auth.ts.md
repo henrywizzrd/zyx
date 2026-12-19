@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 17"
+community: "Community 46"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_46
 ---
 
 # auth.ts
@@ -67,7 +67,7 @@ tags:
 - [[resetFinish()]] - `contains` [EXTRACTED]
 - [[resetStart()]] - `contains` [EXTRACTED]
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
-- [[sb()_1]] - `contains` [EXTRACTED]
+- [[sb()_5]] - `contains` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
 - [[sharedSync.ts]] - `imports_from` [EXTRACTED]
 - [[signIn()]] - `contains` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[usernameExists()]] - `contains` [EXTRACTED]
 - [[verifyCode()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_46

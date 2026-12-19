@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabIcon.tsx"
 type: "code"
-community: "Community 88"
+community: "Community 9"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_9
 ---
 
 # TabIcon()
@@ -17,4 +17,4 @@ tags:
 - [[FloatingDock.tsx]] - `imports` [EXTRACTED]
 - [[TabIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_9

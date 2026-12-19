@@ -1,0 +1,20 @@
+---
+source_file: "supabase/005_name_tag.sql"
+type: "code"
+community: "Community 48"
+location: "L119"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_48
+---
+
+# public.profile_card()
+
+## Connections
+- [[005_name_tag.sql]] - `contains` [EXTRACTED]
+- [[public.follows]] - `reads_from` [EXTRACTED]
+- [[public.posts]] - `reads_from` [EXTRACTED]
+- [[public.profiles]] - `reads_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_48

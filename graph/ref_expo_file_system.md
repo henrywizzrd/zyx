@@ -1,26 +1,26 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 38"
+community: "Community 30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_30
 ---
 
 # ref_expo_file_system
 
 ## Connections
 - [[dot-file()]] - `imports_from` [EXTRACTED]
-- [[build()_2]] - `imports_from` [EXTRACTED]
+- [[build()_1]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `imports_from` [EXTRACTED]
 - [[coverUrl()]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()]] - `imports_from` [EXTRACTED]
 - [[deleteAppFile()_1]] - `imports_from` [EXTRACTED]
+- [[deleteAppFile()]] - `imports_from` [EXTRACTED]
 - [[deleteFile()]] - `imports_from` [EXTRACTED]
-- [[fs()_2]] - `imports_from` [EXTRACTED]
-- [[fs()_1]] - `imports_from` [EXTRACTED]
 - [[fs()]] - `imports_from` [EXTRACTED]
+- [[fs()_1]] - `imports_from` [EXTRACTED]
+- [[fs()_2]] - `imports_from` [EXTRACTED]
 - [[loadSkiaImage()]] - `imports_from` [EXTRACTED]
 - [[rangeDownload.ts]] - `imports_from` [EXTRACTED]
 - [[rebaseAppFile()]] - `imports_from` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[setRoomCover()]] - `imports_from` [EXTRACTED]
 - [[uploadImage()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_38
+#graphify/concept #graphify/EXTRACTED #community/Community_30

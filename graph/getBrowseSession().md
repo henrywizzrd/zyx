@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 4"
+community: "Community 45"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_45
 ---
 
 # getBrowseSession()
@@ -23,8 +23,8 @@ tags:
 - [[getUpNext()]] - `calls` [EXTRACTED]
 - [[getYTLyrics()]] - `calls` [EXTRACTED]
 - [[searchMusic()]] - `calls` [EXTRACTED]
-- [[searchPlaylists()]] - `calls` [EXTRACTED]
+- [[searchPlaylists()_1]] - `calls` [EXTRACTED]
 - [[searchSongs()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 131
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,17 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[SmokeSky()]] - degree 9, connects to 6 communities
-- [[Canvas]] - degree 7, connects to 3 communities
-- [[StarrySky()]] - degree 5, connects to 3 communities
-- [[SvgScene()]] - degree 5, connects to 3 communities
-- [[ThemeScene()]] - degree 5, connects to 2 communities
+- [[materials.ts]] - degree 18, connects to 6 communities
+- [[LensLook]] - degree 2, connects to 1 community
+- [[lensPeak()]] - degree 2, connects to 1 community
+- [[GLASS_MATERIALS]] - degree 2, connects to 1 community
+- [[GLASS_TYPES]] - degree 2, connects to 1 community

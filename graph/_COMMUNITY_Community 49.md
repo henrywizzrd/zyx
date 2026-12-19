@@ -1,40 +1,42 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # Community 49
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[Colors]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[SPRING]] - code - src/components/ActionSheet.tsx
-- [[SheetAction]] - code - src/components/ActionSheet.tsx
-- [[SheetColors]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[Thumb()_1]] - code - src/components/ActionSheet.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[styles_43]] - code - src/components/ActionSheet.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[FollowRow.tsx]] - code - src/components/feed/FollowRow.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView]] - code - src/components/feed/LoopPost.tsx
+- [[Person]] - code - src/components/feed/FollowRow.tsx
+- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[like()]] - code - src/components/feed/InlineComments.tsx
+- [[load()_1]] - code - src/components/feed/InlineComments.tsx
+- [[notchPath()]] - code - src/components/feed/LoopPost.tsx
+- [[patch()]] - code - src/components/feed/InlineComments.tsx
+- [[renderPost()]] - code - src/screens/FeedScreen.tsx
+- [[row()_5]] - code - src/components/feed/InlineComments.tsx
+- [[send()_2]] - code - src/components/feed/InlineComments.tsx
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[styles_62]] - code - src/components/feed/FollowRow.tsx
+- [[styles_63]] - code - src/components/feed/LoopPost.tsx
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[useProfile()]] - code - src/data/profile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,55 +46,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 24 edges to [[_COMMUNITY_Community 22]]
+- 24 edges to [[_COMMUNITY_Community 37]]
+- 19 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 13 edges to [[_COMMUNITY_Community 63]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 12 edges to [[_COMMUNITY_Community 53]]
+- 11 edges to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 50]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 24]]
 - 2 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 109, connects to 41 communities
-- [[ActionSheetProvider()]] - degree 23, connects to 8 communities
-- [[toastBridge.ts]] - degree 13, connects to 8 communities
-- [[SheetAction]] - degree 5, connects to 3 communities
-- [[ExtraAction]] - degree 4, connects to 2 communities
+- [[useActionSheet()]] - degree 56, connects to 26 communities
+- [[LoopPost.tsx]] - degree 68, connects to 24 communities
+- [[FollowRow.tsx]] - degree 46, connects to 20 communities
+- [[useProfile()]] - degree 41, connects to 20 communities
+- [[LoopPost]] - degree 35, connects to 10 communities

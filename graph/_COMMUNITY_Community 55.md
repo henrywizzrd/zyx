@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 55
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
-- [[FollowRow]] - code - src/components/feed/FollowRow.tsx
-- [[FollowRow.tsx]] - code - src/components/feed/FollowRow.tsx
-- [[Person]] - code - src/components/feed/FollowRow.tsx
-- [[PersonPopup()]] - code - src/components/feed/FollowRow.tsx
-- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[Tab_3]] - code - src/components/ProfileFeed.tsx
-- [[applyPatch()]] - code - src/data/community.ts
-- [[empty()]] - code - src/components/ProfileFeed.tsx
-- [[feedKey()]] - code - src/components/FeedList.tsx
-- [[fetchFollowing24h()]] - code - src/data/community.ts
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[openComposer()]] - code - src/components/PostComposer.tsx
-- [[openMore()]] - code - src/screens/ArtistScreen.tsx
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[renderPost()]] - code - src/screens/FeedScreen.tsx
-- [[score()_2]] - code - src/components/FeedList.tsx
-- [[styles_50]] - code - src/components/feed/FollowRow.tsx
-- [[styles_51]] - code - src/components/ProfileFeed.tsx
-- [[styles_52]] - code - src/screens/FeedScreen.tsx
-- [[useFeed()]] - code - src/components/FeedList.tsx
-- [[useProfile()]] - code - src/data/profile.ts
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[Shelf]] - code - src/music/ytmusic.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[inflight_1]] - code - src/music/genreCache.ts
+- [[key()_1]] - code - src/music/genreCache.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[mem_1]] - code - src/music/genreCache.ts
+- [[open()_9]] - code - src/screens/openContext.ts
+- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
+- [[persistPending()]] - code - src/data/applog.ts
+- [[play()_2]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[score()_2]] - code - src/data/homeData.ts
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,54 +42,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 19]]
-- 17 edges to [[_COMMUNITY_Community 18]]
-- 17 edges to [[_COMMUNITY_Community 48]]
-- 14 edges to [[_COMMUNITY_Community 36]]
-- 12 edges to [[_COMMUNITY_Community 16]]
-- 11 edges to [[_COMMUNITY_Community 77]]
-- 10 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 31 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 19]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 52]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[FollowRow.tsx]] - degree 46, connects to 24 communities
-- [[ProfileFeed.tsx]] - degree 45, connects to 23 communities
-- [[useProfile()]] - degree 41, connects to 18 communities
-- [[FeedScreen.tsx]] - degree 29, connects to 14 communities
-- [[ProfileFeed()]] - degree 24, connects to 10 communities
+- [[ytmusic()]] - degree 51, connects to 19 communities
+- [[toTrack()]] - degree 38, connects to 16 communities
+- [[cacheSet()]] - degree 26, connects to 9 communities
+- [[genreCache.ts]] - degree 19, connects to 6 communities
+- [[persistPending()]] - degree 7, connects to 3 communities

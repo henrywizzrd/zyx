@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 132
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
+- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[open()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[LiveTabScreen()]] - degree 21, connects to 11 communities
+- [[join()_1]] - degree 4, connects to 1 community
+- [[goLive()]] - degree 2, connects to 1 community

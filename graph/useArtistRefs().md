@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 2"
 location: "L553"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_2
 ---
 
 # useArtistRefs()
@@ -20,4 +20,4 @@ tags:
 - [[useForYouModel()]] - `calls` [EXTRACTED]
 - [[withRef()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_2

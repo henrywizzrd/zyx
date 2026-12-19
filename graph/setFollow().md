@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 32"
+community: "Community 22"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_22
 ---
 
 # setFollow()
@@ -22,11 +22,11 @@ tags:
 - [[add()_2]] - `calls` [EXTRACTED]
 - [[alexReact()]] - `calls` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
+- [[follow()_1]] - `calls` [EXTRACTED]
 - [[followBack()]] - `calls` [EXTRACTED]
 - [[requireAccount()]] - `calls` [EXTRACTED]
-- [[sb()_6]] - `calls` [EXTRACTED]
-- [[toggle()_3]] - `calls` [EXTRACTED]
+- [[sb()_2]] - `calls` [EXTRACTED]
+- [[toggle()_4]] - `calls` [EXTRACTED]
 - [[toggleFollow()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_22

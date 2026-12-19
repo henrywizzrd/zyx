@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 111"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_111
 ---
 
 # QueueSheet()
@@ -17,7 +17,7 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
-- [[MaskedView_8]] - `calls` [EXTRACTED]
+- [[MaskedView]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
@@ -27,12 +27,12 @@ tags:
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 - [[enableScrollLater()]] - `contains` [EXTRACTED]
 - [[onBegin()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_3]] - `contains` [EXTRACTED]
-- [[onUpdate()_3]] - `contains` [EXTRACTED]
+- [[onDeactivate()_1]] - `contains` [EXTRACTED]
+- [[onUpdate()_1]] - `contains` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
-- [[row()_6]] - `contains` [EXTRACTED]
+- [[row()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_111

@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 95
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_3]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[add()_5]] - code - src/screens/MyCollectionScreen.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[getCollection()]] - code - src/data/collection.ts
+- [[read()]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()_3]] - code - src/data/collection.ts
+- [[subs_26]] - code - src/data/collection.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[useCollection()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +32,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 46]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 17 edges to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 93]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[LeafCanvas()]] - degree 12, connects to 4 communities
-- [[SnowCanvas()]] - degree 11, connects to 3 communities
-- [[StarryDrift()]] - degree 9, connects to 3 communities
-- [[AuroraRibbons()]] - degree 5, connects to 3 communities
-- [[pickEffect()]] - degree 11, connects to 2 communities
+- [[collection.ts]] - degree 36, connects to 9 communities
+- [[useCollection()]] - degree 7, connects to 3 communities
+- [[add()_5]] - degree 7, connects to 3 communities
+- [[collectionHas()]] - degree 6, connects to 2 communities
+- [[write()]] - degree 6, connects to 2 communities

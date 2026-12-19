@@ -8,62 +8,62 @@ members: 56
 **Members:** 56 nodes
 
 ## Members
-- [[Api]] - code - src/player/fxEngine.ts
-- [[Buf]] - code - src/player/fxEngine.ts
-- [[Ctx_3]] - code - src/player/fxEngine.ts
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node]] - code - src/player/fxEngine.ts
-- [[SPEED_RATE]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[applyMode()]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[context()]] - code - src/player/fxEngine.ts
-- [[crossfadeSource()]] - code - src/player/fxEngine.ts
-- [[dropSource()]] - code - src/player/fxEngine.ts
-- [[engineOn()]] - code - src/player/fxEngine.ts
-- [[engineSetMode()]] - code - src/player/fxEngine.ts
-- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
-- [[expected()]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[flog()]] - code - src/player/fxEngine.ts
-- [[fs()]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[fxTick()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[glideTo()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[loadTrack()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[rampDuck()]] - code - src/player/fxEngine.ts
-- [[rate()]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[reopen()]] - code - src/player/fxEngine.ts
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
-- [[run()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[setMix()]] - code - src/player/fxEngine.ts
-- [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
-- [[stuck]] - code - src/player/fxEngine.ts
-- [[sync()]] - code - src/player/fxEngine.ts
-- [[transition()]] - code - src/player/fxEngine.ts
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[Label()]] - code - src/components/SoundSheet.tsx
+- [[PRESETS]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_1]] - code - src/components/sleepTimerSheet.ts
+- [[Piece()_1]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS_1]] - code - src/components/SoundSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[Tile()]] - code - src/components/SoundSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_1]] - code - src/components/AudioModeSheet.tsx
+- [[emit()]] - code - src/player/sleepTimer.ts
+- [[finish()_1]] - code - src/components/AudioModeSheet.tsx
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[ref_react_airplay]] - concept
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_1]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
+- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
+- [[styles_23]] - code - src/components/AudioModeSheet.tsx
+- [[subs_4]] - code - src/components/AudioModeSheet.tsx
+- [[subs_5]] - code - src/player/sleepTimer.ts
+- [[useFxMode()]] - code - src/player/fxEngine.ts
+- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,30 +73,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 6]]
+- 16 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 121]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 84, connects to 17 communities
-- [[loadTrack()]] - degree 13, connects to 2 communities
-- [[flog()]] - degree 12, connects to 2 communities
-- [[context()]] - degree 7, connects to 2 communities
-- [[applyMode()]] - degree 16, connects to 1 community
+- [[AudioModeSheet.tsx]] - degree 57, connects to 14 communities
+- [[SoundSheet.tsx]] - degree 37, connects to 10 communities
+- [[showToast()]] - degree 13, connects to 8 communities
+- [[Stack()]] - degree 22, connects to 5 communities
+- [[sleepTimer.ts]] - degree 21, connects to 5 communities

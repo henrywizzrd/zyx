@@ -1,51 +1,53 @@
 ---
 type: community
-members: 38
+members: 40
 ---
 
 # Community 29
 
-**Members:** 38 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[activeAt]] - code - src/data/applog.ts
-- [[applog.ts]] - code - src/data/applog.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[cacheDel()]] - code - src/data/db.ts
-- [[cacheGet()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[chunkKey()]] - code - src/data/applog.ts
-- [[clear()_1]] - code - src/screens/LogScreen.tsx
-- [[clearLog()]] - code - src/data/applog.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[crumbs]] - code - src/data/applog.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[load()]] - code - src/data/applog.ts
-- [[loadDays()]] - code - src/data/applog.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[markCrash()]] - code - src/data/applog.ts
-- [[notify()_1]] - code - src/data/applog.ts
-- [[pending_2]] - code - src/data/applog.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[previousSession]] - code - src/data/applog.ts
-- [[pruneDays()]] - code - src/data/applog.ts
-- [[rafAt]] - code - src/data/applog.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_4]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[setLogContext()]] - code - src/data/applog.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[subs_10]] - code - src/data/applog.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[useLog()]] - code - src/data/applog.ts
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[EDGE_1]] - code - src/components/Glass.tsx
+- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
+- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[LENS]] - code - src/components/glass/materials.ts
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[MaskedView_5]] - code - src/components/Glass.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[PopPressFill()]] - code - src/components/Glass.tsx
+- [[Range]] - code - src/screens/StatsScreen.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
+- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[c()]] - code - src/theme/skin.ts
+- [[cache_2]] - code - src/theme/skin.ts
+- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
+- [[material()]] - code - src/theme/skin.ts
+- [[popShadowOffset()]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
+- [[ref_expo_blur]] - concept
+- [[ref_material_material_color_utilities]] - concept
+- [[rgb()]] - code - src/theme/skin.ts
+- [[rimShadow()]] - code - src/components/glass/materials.ts
+- [[skin.ts]] - code - src/theme/skin.ts
+- [[skinMode]] - code - src/theme/skin.ts
+- [[styles_50]] - code - src/screens/StatsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,69 +57,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 31 edges to [[_COMMUNITY_Community 3]]
-- 21 edges to [[_COMMUNITY_Community 54]]
-- 14 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 43]]
+- 45 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 27]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 12 edges to [[_COMMUNITY_Community 37]]
+- 10 edges to [[_COMMUNITY_Community 65]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 104]]
+- 9 edges to [[_COMMUNITY_Community 50]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 58]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 - 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[applog.ts]] - degree 109, connects to 49 communities
-- [[cacheGet()]] - degree 30, connects to 13 communities
-- [[cacheSet()]] - degree 26, connects to 11 communities
-- [[backup.ts]] - degree 24, connects to 6 communities
-- [[useGenres()]] - degree 6, connects to 4 communities
+- [[Glass.tsx]] - degree 103, connects to 36 communities
+- [[skin.ts]] - degree 60, connects to 28 communities
+- [[FrostFill.tsx]] - degree 55, connects to 26 communities
+- [[skinMode]] - degree 36, connects to 20 communities
+- [[StatsScreen.tsx]] - degree 40, connects to 16 communities

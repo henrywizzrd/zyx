@@ -1,39 +1,38 @@
 ---
 type: community
-members: 26
+members: 25
 ---
 
 # Community 56
 
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[DIM]] - code - src/components/LyricsView.tsx
-- [[InkCtx]] - code - src/components/LyricsView.tsx
-- [[KText]] - code - src/components/T.tsx
-- [[LineState]] - code - src/components/LyricsView.tsx
-- [[LyricLine_1]] - code - src/components/LyricsView.tsx
-- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
-- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
-- [[MarkCtx]] - code - src/components/LyricsView.tsx
-- [[MaskedView_5]] - code - src/components/LyricsView.tsx
-- [[MusicNotes()]] - code - src/components/LyricsView.tsx
-- [[PopMarker()]] - code - src/components/LyricsView.tsx
-- [[Row_1]] - code - src/components/LyricsView.tsx
-- [[ScaleCtx]] - code - src/components/LyricsView.tsx
-- [[buildRows()]] - code - src/components/LyricsView.tsx
-- [[cancelBack()]] - code - src/components/LyricsView.tsx
-- [[currentIndex()]] - code - src/components/LyricsView.tsx
-- [[inkA()]] - code - src/components/LyricsView.tsx
-- [[readTime()]] - code - src/components/LyricsView.tsx
-- [[scheduleBack()]] - code - src/components/LyricsView.tsx
-- [[scrollToLine()]] - code - src/components/LyricsView.tsx
-- [[singFor()]] - code - src/components/LyricsView.tsx
-- [[startBrowse()]] - code - src/components/LyricsView.tsx
-- [[stateFor()]] - code - src/components/LyricsView.tsx
-- [[stopBrowse()]] - code - src/components/LyricsView.tsx
-- [[styles_53]] - code - src/components/LyricsView.tsx
-- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[POST_MAX]] - code - src/data/social.ts
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[add()_3]] - code - src/components/PostComposer.tsx
+- [[add()_4]] - code - src/components/RoomCoverPicker.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[sb()_7]] - code - src/data/sharedSync.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[styles_71]] - code - src/components/PostComposer.tsx
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,32 +42,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 17]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 85]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 112]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 107]]
 - 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[LyricsView.tsx]] - degree 47, connects to 23 communities
-- [[LyricsViewInner()]] - degree 23, connects to 6 communities
-- [[KText]] - degree 3, connects to 1 community
-- [[readTime()]] - degree 2, connects to 1 community
+- [[PostComposer.tsx]] - degree 53, connects to 21 communities
+- [[getPlaylists()]] - degree 23, connects to 10 communities
+- [[getLikedTracks()]] - degree 19, connects to 7 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[getPlaylistTracks()]] - degree 18, connects to 6 communities

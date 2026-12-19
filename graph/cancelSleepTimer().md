@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 6"
+community: "Community 12"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_12
 ---
 
 # cancelSleepTimer()
@@ -19,4 +19,4 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports` [EXTRACTED]
 - [[useSleepTimerSheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_12

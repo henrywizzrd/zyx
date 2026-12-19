@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 19"
-location: "L132"
+community: "Community 55"
+location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_55
 ---
 
 # play()
 
 ## Connections
-- [[AlexPopup()]] - `contains` [EXTRACTED]
-- [[dismiss()]] - `calls` [EXTRACTED]
+- [[AlexBubble()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[toTrack()]] - `indirect_call` [INFERRED]
+- [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_55

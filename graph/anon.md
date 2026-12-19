@@ -1,0 +1,21 @@
+---
+source_file: ""
+type: "code"
+community: "Community 122"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_122
+---
+
+# anon
+
+## Connections
+- [[public.change_username()]] - `reads_from` [EXTRACTED]
+- [[public.free_tag()]] - `reads_from` [EXTRACTED]
+- [[public.note_player_wanted()]] - `reads_from` [EXTRACTED]
+- [[public.rooms_cleanup()]] - `reads_from` [EXTRACTED]
+- [[public.send_room_message()]] - `reads_from` [EXTRACTED]
+- [[public.set_room_tracks()]] - `reads_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_122

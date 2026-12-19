@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/glass/engine.ts"
+source_file: "src/data/country.ts"
 type: "code"
 community: "Community 28"
-location: "L19"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[engine.ts]] - `contains` [EXTRACTED]
+- [[country.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28
