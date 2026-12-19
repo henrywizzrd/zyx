@@ -46,6 +46,12 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
+### 2026-12-19 — row F, the remaining screens
+
+- Row E judged OK. Asked to list and draw everything left.
+- Row F drawn (12 boards): sign in, first-run questions, first run, import, edit profile, follows, three Settings sections, Search YouTube tab, New albums, Your playlists.
+- Proposals in row F to confirm: Windows settings list; Music folders options (watch folders, .lrc lyrics, ignore short files); Account › Your data.
+
 ### 2026-12-19 — follow-on screens
 
 - D5 to D9 judged OK. Live is put off for later.
@@ -99,7 +105,7 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 ## Next, in order
 
 1. Get answers on the three open Dot points above.
-2. Get feedback on row E. Then the screens still undrawn (see [[Design]]), then Live when the owner is ready.
+2. Get feedback on row F. Then start coding the Dot design (see step 3); Live when the owner is ready.
 3. Only when the screens are approved: rebuild `desktop/src/App.tsx` to the Dot design. Push with `[build]` only when asked.
 4. Glass, after that.
 
