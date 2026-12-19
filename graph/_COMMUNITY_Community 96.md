@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 96
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[pick()_11]] - code - src/screens/AlexScreen.tsx
-- [[rename()_1]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[styles_94]] - code - src/screens/AlexScreen.tsx
+- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[FREE]] - code - src/components/MomentsSection.tsx
+- [[GRADS]] - code - src/components/MomentsSection.tsx
+- [[MaskedView_12]] - code - src/components/kit/EdgeFade.tsx
+- [[MomentId]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
+- [[OFFICE]] - code - src/components/MomentsSection.tsx
+- [[STUDENT]] - code - src/components/MomentsSection.tsx
+- [[Slot]] - code - src/components/MomentsSection.tsx
+- [[dayFor()]] - code - src/components/MomentsSection.tsx
+- [[slotNow()]] - code - src/components/MomentsSection.tsx
+- [[styles_93]] - code - src/components/MomentsSection.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,33 +30,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 107]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[AlexScreen.tsx]] - degree 49, connects to 20 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[setAlexLook()]] - degree 5, connects to 2 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
+- [[MomentsSection.tsx]] - degree 44, connects to 20 communities
+- [[EdgeFade.tsx]] - degree 8, connects to 4 communities
+- [[EdgeFade()]] - degree 6, connects to 3 communities
+- [[slotNow()]] - degree 3, connects to 1 community
+- [[MomentId]] - degree 2, connects to 1 community

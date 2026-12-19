@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 16"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_16
 ---
 
 # SearchScreen.tsx
@@ -32,7 +32,7 @@ tags:
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KINDS]] - `contains` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
-- [[MaskedView_4]] - `contains` [EXTRACTED]
+- [[MaskedView_2]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Pulse()_1]] - `contains` [EXTRACTED]
@@ -54,7 +54,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -108,7 +108,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_30]] - `contains` [EXTRACTED]
+- [[styles_18]] - `contains` [EXTRACTED]
 - [[suggestCache]] - `contains` [EXTRACTED]
 - [[takePeopleRequest()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -117,7 +117,7 @@ tags:
 - [[useDiscover()]] - `imports` [EXTRACTED]
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useGenres()]] - `contains` [EXTRACTED]
 - [[useGlass()]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
@@ -134,4 +134,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_16

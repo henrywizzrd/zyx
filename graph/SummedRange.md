@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/trending.ts"
 type: "code"
-community: "Community 24"
+community: "Community 8"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_8
 ---
 
 # SummedRange
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[trending.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_8

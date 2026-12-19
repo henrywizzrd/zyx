@@ -1,24 +1,24 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 3"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # usePal()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[Bars()]] - `calls` [EXTRACTED]
 - [[Boarding()]] - `calls` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
 - [[Destinations()]] - `calls` [EXTRACTED]
-- [[Field()_1]] - `calls` [EXTRACTED]
+- [[Field()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
 - [[Landed()]] - `calls` [EXTRACTED]
 - [[MostFlown()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[Well()]] - `calls` [EXTRACTED]
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

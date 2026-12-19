@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/ThemeTransition.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 106"
-location: "L23"
+community: "Community 38"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_38
 ---
 
 # TransitionContext
 
 ## Connections
-- [[ThemeTransition.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_38

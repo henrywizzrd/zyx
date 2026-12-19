@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 11"
+community: "Community 54"
 location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_54
 ---
 
 # setLogContext()
@@ -15,4 +15,4 @@ tags:
 - [[applog.ts]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_54

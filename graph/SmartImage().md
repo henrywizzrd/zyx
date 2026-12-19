@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 5"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_5
 ---
 
 # SmartImage()
@@ -30,10 +30,10 @@ tags:
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverRing()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -79,7 +79,7 @@ tags:
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[QueueThumb()]] - `calls` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[RecentCard()]] - `calls` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
@@ -99,9 +99,9 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[card()_4]] - `calls` [EXTRACTED]
-- [[cell()]] - `calls` [EXTRACTED]
-- [[cover()_1]] - `calls` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
+- [[cover()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 62"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_62
 ---
 
 # useScreenSize()
@@ -74,6 +74,6 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
 - [[layout.ts]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `calls` [EXTRACTED]
+- [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_62

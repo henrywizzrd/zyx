@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 71"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_71
 ---
 
 # FeedIcon()
@@ -21,4 +21,4 @@ tags:
 - [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
 - [[line()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_71

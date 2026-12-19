@@ -8,29 +8,29 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_2]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[Cover()_2]] - code - src/components/Cover.tsx
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[ICONS]] - code - src/components/DockIcons.tsx
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[Origin_1]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[TabIcon()]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[circle()_1]] - code - src/components/TabIcon.tsx
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[open()_12]] - code - src/components/FloatingDock.tsx
+- [[row()_5]] - code - src/components/QueueSheet.tsx
+- [[styles_76]] - code - src/components/FloatingDock.tsx
+- [[withAlpha()_1]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,36 +40,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 15 edges to [[_COMMUNITY_Community 27]]
+- 15 edges to [[_COMMUNITY_Community 25]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 63, connects to 25 communities
-- [[SmokeSky()]] - degree 9, connects to 3 communities
-- [[LeafCanvas()]] - degree 12, connects to 2 communities
-- [[SnowCanvas()]] - degree 11, connects to 2 communities
-- [[OceanCanvas()]] - degree 9, connects to 2 communities
+- [[FloatingDock.tsx]] - degree 84, connects to 31 communities
+- [[DockIcons.tsx]] - degree 26, connects to 12 communities
+- [[FloatingDock()]] - degree 16, connects to 6 communities
+- [[DockGlyph()]] - degree 14, connects to 5 communities
+- [[TabIcon.tsx]] - degree 13, connects to 4 communities

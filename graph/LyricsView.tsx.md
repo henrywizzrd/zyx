@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_49
 ---
 
 # LyricsView.tsx
@@ -23,14 +23,14 @@ tags:
 - [[LyricsView()]] - `contains` [EXTRACTED]
 - [[LyricsViewInner()]] - `contains` [EXTRACTED]
 - [[MarkCtx]] - `contains` [EXTRACTED]
-- [[MaskedView_10]] - `contains` [EXTRACTED]
+- [[MaskedView_9]] - `contains` [EXTRACTED]
 - [[MusicNotes()]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PopMarker()]] - `contains` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Row_1]] - `contains` [EXTRACTED]
+- [[Row]] - `contains` [EXTRACTED]
 - [[ScaleCtx]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[usePlayerTransition()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_49

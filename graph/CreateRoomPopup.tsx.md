@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_0
 ---
 
 # CreateRoomPopup.tsx
@@ -40,7 +40,7 @@ tags:
 - [[getPlaylists()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
-- [[myPlaylists()_1]] - `contains` [EXTRACTED]
+- [[myPlaylists()]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popIn()_1]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -59,4 +59,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_0

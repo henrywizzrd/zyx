@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 29"
 location: "L862"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_29
 ---
 
 # SongSections
@@ -15,9 +15,9 @@ tags:
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[MomentsSection()]] - `calls` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[PlaylistPicks()]] - `calls` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[Recommended()]] - `calls` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_29

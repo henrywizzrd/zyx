@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 109
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[Rgb]] - code - src/theme/coverGradient.ts
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[cache]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/theme/coverGradient.ts
-- [[f()_1]] - code - src/theme/coverGradient.ts
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[toHsl()_1]] - code - src/theme/coverGradient.ts
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[Noti]] - code - src/data/notifications.ts
+- [[NotiKind]] - code - src/data/notifications.ts
+- [[fetchNotifications()]] - code - src/data/notifications.ts
+- [[markAllRead()]] - code - src/data/notifications.ts
+- [[notifications.ts]] - code - src/data/notifications.ts
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[refreshUnread()]] - code - src/data/notifications.ts
+- [[sb()_1]] - code - src/data/notifications.ts
+- [[set()]] - code - src/data/notifications.ts
+- [[subs]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,15 +27,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[coverGradient.ts]] - degree 15, connects to 5 communities
-- [[coverGradient()]] - degree 7, connects to 2 communities
-- [[CoverGradient]] - degree 3, connects to 2 communities
-- [[useCoverGradient()]] - degree 4, connects to 1 community
+- [[notifications.ts]] - degree 20, connects to 7 communities
+- [[markAllRead()]] - degree 7, connects to 3 communities
+- [[fetchNotifications()]] - degree 5, connects to 2 communities
+- [[refreshUnread()]] - degree 4, connects to 2 communities
+- [[sb()_1]] - degree 5, connects to 1 community

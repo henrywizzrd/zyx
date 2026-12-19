@@ -1,30 +1,32 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 76
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[OB]] - code - src/screens/onboarding/kit.tsx
-- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_79]] - code - src/screens/onboarding/GenresStep.tsx
-- [[toggle()_5]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[pulse()_3]] - code - src/components/TicketPost.tsx
+- [[styles_86]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +36,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[GenresStep.tsx]] - degree 24, connects to 9 communities
-- [[GenresStep()]] - degree 15, connects to 3 communities
-- [[OB]] - degree 6, connects to 3 communities
-- [[toggle()_5]] - degree 3, connects to 1 community
-- [[Pill()_1]] - degree 3, connects to 1 community
+- [[TicketPost.tsx]] - degree 32, connects to 11 communities
+- [[SquareBox()]] - degree 8, connects to 3 communities
+- [[ActionBox()]] - degree 7, connects to 3 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[useTicketLook()]] - degree 3, connects to 1 community

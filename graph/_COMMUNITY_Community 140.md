@@ -1,18 +1,15 @@
 ---
 type: community
-members: 5
+members: 2
 ---
 
 # Community 140
 
-**Members:** 5 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
+- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community
+- [[public.set_room_cover()]] - degree 2, connects to 1 community

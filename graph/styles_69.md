@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 62"
-location: "L234"
+community: "Community 53"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_53
 ---
 
 # styles
 
 ## Connections
-- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_53

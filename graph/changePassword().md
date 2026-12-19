@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 78"
 location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_78
 ---
 
 # changePassword()
@@ -16,4 +16,4 @@ tags:
 - [[errText()]] - `calls` [EXTRACTED]
 - [[resetFinish()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_78

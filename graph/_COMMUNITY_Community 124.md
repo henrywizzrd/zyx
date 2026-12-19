@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 124
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_7]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_1]] - code - src/theme/effects/snowflakes.ts
+- [[flake()_1]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[engine.ts]] - degree 15, connects to 6 communities
-- [[useGlassEngine()]] - degree 9, connects to 4 communities
-- [[setGlassEngine()]] - degree 5, connects to 3 communities
-- [[getGlassEngine()]] - degree 4, connects to 1 community
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

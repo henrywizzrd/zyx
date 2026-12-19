@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomTicket.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 65"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_65
 ---
 
 # RoomTicket.tsx
@@ -22,4 +22,4 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_65

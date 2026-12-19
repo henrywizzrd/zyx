@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/018_comment_threads.sql"
 type: "code"
-community: "Community 139"
+community: "Community 127"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_127
 ---
 
 # public.comment_likes
@@ -17,4 +17,4 @@ tags:
 - [[public.post_comments]] - `references` [EXTRACTED]
 - [[public.profiles]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_127

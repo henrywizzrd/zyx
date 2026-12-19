@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 41"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_41
 ---
 
 # find()
@@ -15,4 +15,4 @@ tags:
 - [[QrCard()]] - `contains` [EXTRACTED]
 - [[findByCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_41

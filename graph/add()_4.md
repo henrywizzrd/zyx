@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 45"
-location: "L83"
+community: "Community 55"
+location: "L833"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_55
 ---
 
 # add()
 
 ## Connections
-- [[Scanner()]] - `contains` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
+- [[searchYouTube()]] - `contains` [EXTRACTED]
+- [[videoSong()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
 community: "Community 15"
-location: "L385"
+location: "L345"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_15

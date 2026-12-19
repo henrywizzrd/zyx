@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 2"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_2
 ---
 
 # LoopPost
@@ -22,20 +22,20 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[InlineComments()]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `contains` [EXTRACTED]
-- [[MaskView_2]] - `calls` [EXTRACTED]
+- [[MaskView]] - `calls` [EXTRACTED]
 - [[PersonPopup()]] - `calls` [EXTRACTED]
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
 - [[RepostIcon()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[face()_1]] - `calls` [EXTRACTED]
-- [[notchPath()_1]] - `calls` [EXTRACTED]
+- [[face()]] - `calls` [EXTRACTED]
+- [[notchPath()]] - `calls` [EXTRACTED]
 - [[renderPost()]] - `calls` [EXTRACTED]
 - [[setLike()]] - `calls` [EXTRACTED]
 - [[setRepost()]] - `calls` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_2

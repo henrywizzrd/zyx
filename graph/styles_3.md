@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L109"
+community: "Community 0"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,23 +1,17 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 43"
-location: "L151"
+community: "Community 31"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_31
 ---
 
 # finish()
 
 ## Connections
-- [[afterMerge()]] - `calls` [EXTRACTED]
-- [[anchorKey()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[mergeSlot()]] - `calls` [EXTRACTED]
-- [[reset()_1]] - `calls` [EXTRACTED]
-- [[snapBack()]] - `calls` [EXTRACTED]
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frameLayers.ts"
 type: "code"
-community: "Community 32"
+community: "Community 30"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_30
 ---
 
 # WHITE_ROSE_CARD
@@ -15,4 +15,4 @@ tags:
 - [[frameLayers.ts]] - `contains` [EXTRACTED]
 - [[frames.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_30

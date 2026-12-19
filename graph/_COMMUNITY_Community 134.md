@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 134
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-close()]] - code - src/player/fxEngine.ts
-- [[dot-ended()]] - code - src/player/fxEngine.ts
-- [[dot-pause()]] - code - src/player/fxEngine.ts
-- [[dot-play()]] - code - src/player/fxEngine.ts
-- [[dot-pos()]] - code - src/player/fxEngine.ts
-- [[dot-setRate()]] - code - src/player/fxEngine.ts
-- [[FxSource]] - code - src/player/fxEngine.ts
+- [[014_donations.sql]] - code - supabase/014_donations.sql
+- [[donations_received_on_idx]] - code - supabase/014_donations.sql
+- [[public.donation_milestones]] - code - supabase/014_donations.sql
+- [[public.donations]] - code - supabase/014_donations.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +19,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_134
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 5]]
-
-## Top bridge nodes
-- [[FxSource]] - degree 7, connects to 1 community

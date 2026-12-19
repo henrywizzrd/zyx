@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 58"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_56
 ---
 
 # EffectOverlay.tsx
@@ -40,11 +40,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[rippleRevealShader()]] - `indirect_call` [INFERRED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()]] - `contains` [EXTRACTED]
 - [[shaderOf()]] - `contains` [EXTRACTED]
 - [[shaders.ts]] - `imports_from` [EXTRACTED]
 - [[snowRevealShader()]] - `indirect_call` [INFERRED]
 - [[snowflakes.ts]] - `imports_from` [EXTRACTED]
 - [[sunRevealShader()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_56

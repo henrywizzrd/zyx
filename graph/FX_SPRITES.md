@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 17"
+community: "Community 52"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_52
 ---
 
 # FX_SPRITES
@@ -16,4 +16,4 @@ tags:
 - [[CardFrame.tsx]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_52

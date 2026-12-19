@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 9"
+community: "Community 66"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_66
 ---
 
 # set()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_66

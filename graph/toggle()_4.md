@@ -1,17 +1,19 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 50"
-location: "L800"
+community: "Community 82"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_82
 ---
 
 # toggle()
 
 ## Connections
-- [[EditHome()]] - `contains` [EXTRACTED]
+- [[GenresStep()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
+- [[onEnd()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_82

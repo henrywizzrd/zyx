@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # WrapScreen.tsx
 
 ## Connections
-- [[Avatar()]] - `contains` [EXTRACTED]
+- [[Avatar()_1]] - `contains` [EXTRACTED]
 - [[Bars()]] - `contains` [EXTRACTED]
 - [[Boarding()]] - `contains` [EXTRACTED]
 - [[Cabin()]] - `contains` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[DotLine()]] - `contains` [EXTRACTED]
 - [[EASE]] - `contains` [EXTRACTED]
 - [[FOIL]] - `contains` [EXTRACTED]
-- [[Field()_1]] - `contains` [EXTRACTED]
+- [[Field()]] - `contains` [EXTRACTED]
 - [[FlyLetter()]] - `contains` [EXTRACTED]
 - [[Flyover()]] - `indirect_call` [INFERRED]
 - [[Gap()]] - `contains` [EXTRACTED]
@@ -100,13 +100,13 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[seg()]] - `contains` [EXTRACTED]
+- [[seg()_2]] - `contains` [EXTRACTED]
 - [[setState()]] - `contains` [EXTRACTED]
 - [[shortDate()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[state]] - `contains` [EXTRACTED]
-- [[subs_1]] - `contains` [EXTRACTED]
+- [[state_1]] - `contains` [EXTRACTED]
+- [[subs_5]] - `contains` [EXTRACTED]
 - [[useLand()]] - `contains` [EXTRACTED]
 - [[usePal()]] - `contains` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
@@ -115,4 +115,4 @@ tags:
 - [[useWrapState()]] - `contains` [EXTRACTED]
 - [[wrapYear()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

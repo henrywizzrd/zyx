@@ -1,53 +1,54 @@
 ---
 type: community
-members: 40
+members: 41
 ---
 
 # Community 31
 
-**Members:** 40 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M_1]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_1]] - code - src/components/AppleDock.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[choose()_1]] - code - src/components/AppleDock.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDock.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[pick()_6]] - code - src/components/AppleDock.tsx
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[release()]] - code - src/components/AppleDock.tsx
-- [[report()_1]] - code - src/components/JankMonitor.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[squish()_1]] - code - src/components/AppleDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
+- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Count()]] - code - src/components/Count.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[Icon]] - code - src/components/AccountDrawer.tsx
+- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
+- [[Shimmer()]] - code - src/components/AccountDrawer.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[close()_4]] - code - src/components/AccountDrawer.tsx
+- [[finish()_5]] - code - src/components/AccountDrawer.tsx
+- [[go()_2]] - code - src/components/AccountDrawer.tsx
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[onDeactivate()_2]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_2]] - code - src/components/AccountDrawer.tsx
+- [[open()_10]] - code - src/components/AlexBubble.tsx
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[rise()]] - code - src/components/Count.tsx
+- [[row()_3]] - code - src/components/AccountDrawer.tsx
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_47]] - code - src/components/AccountDrawer.tsx
+- [[styles_48]] - code - src/components/StreakAvatar.tsx
+- [[styles_49]] - code - src/components/TopCluster.tsx
+- [[styles_50]] - code - src/screens/BordersScreen.tsx
+- [[subs_7]] - code - src/components/AccountDrawer.tsx
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useFrame()_1]] - code - src/data/frames.ts
+- [[useProfile()]] - code - src/data/profile.ts
+- [[useStreak()]] - code - src/data/streak.ts
+- [[useUnreadCount()]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,39 +58,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 39 edges to [[_COMMUNITY_Community 2]]
+- 25 edges to [[_COMMUNITY_Community 5]]
+- 17 edges to [[_COMMUNITY_Community 60]]
+- 15 edges to [[_COMMUNITY_Community 65]]
+- 13 edges to [[_COMMUNITY_Community 20]]
+- 12 edges to [[_COMMUNITY_Community 32]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 66]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[JankMonitor.tsx]] - degree 39, connects to 17 communities
-- [[dockCollapse.ts]] - degree 18, connects to 9 communities
-- [[AppleDock()]] - degree 27, connects to 8 communities
-- [[endMotion()]] - degree 14, connects to 5 communities
-- [[setDockCollapsed()]] - degree 9, connects to 4 communities
+- [[AccountDrawer.tsx]] - degree 61, connects to 25 communities
+- [[BordersScreen.tsx]] - degree 45, connects to 18 communities
+- [[StreakAvatar.tsx]] - degree 41, connects to 17 communities
+- [[useProfile()]] - degree 41, connects to 13 communities
+- [[AccountDrawer()]] - degree 30, connects to 8 communities

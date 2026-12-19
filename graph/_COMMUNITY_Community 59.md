@@ -8,30 +8,30 @@ members: 24
 **Members:** 24 nodes
 
 ## Members
-- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[Funding]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[build()_2]] - code - src/data/donations.ts
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[plain()_1]] - code - src/screens/SupportScreen.tsx
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[sb()_6]] - code - src/data/donations.ts
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[styles_67]] - code - src/screens/SupportScreen.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[usd()_1]] - code - src/screens/SupportScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_3]] - code - src/components/RoomCoverPicker.tsx
+- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
+- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
+- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[cleanTag()]] - code - src/components/ProfileEditSheet.tsx
+- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[option()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[save()_1]] - code - src/components/ProfileEditSheet.tsx
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[styles_73]] - code - src/components/ProfileEditSheet.tsx
+- [[styles_74]] - code - src/components/RoomCoverPicker.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,30 +41,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 5]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[SupportScreen.tsx]] - degree 41, connects to 18 communities
-- [[SupportScreen()]] - degree 18, connects to 5 communities
-- [[donations.ts]] - degree 15, connects to 3 communities
-- [[wayTile()]] - degree 5, connects to 3 communities
-- [[fetchFunding()]] - degree 10, connects to 2 communities
+- [[RoomCoverPicker.tsx]] - degree 37, connects to 11 communities
+- [[ProfileEditSheet.tsx]] - degree 23, connects to 9 communities
+- [[ProfileEditSheet()]] - degree 15, connects to 7 communities
+- [[RoomCoverPicker()]] - degree 19, connects to 6 communities
+- [[setBgPick()]] - degree 7, connects to 5 communities

@@ -1,60 +1,64 @@
 ---
 type: community
-members: 47
+members: 51
 ---
 
 # Community 21
 
-**Members:** 47 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[ActionRow()]] - code - src/components/ActionSheet.tsx
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[BentoTile()]] - code - src/components/ActionSheet.tsx
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[ChipsRow()]] - code - src/components/ActionSheet.tsx
-- [[Colors]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[Item_3]] - code - src/components/RoomCoverPicker.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[SPRING_3]] - code - src/components/ActionSheet.tsx
-- [[SheetColors]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
-- [[StringKey]] - code - src/i18n/strings.ts
-- [[Thumb()]] - code - src/components/ActionSheet.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[close()_2]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_5]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[ref_expo_document_picker]] - concept
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[styles_26]] - code - src/components/ActionSheet.tsx
-- [[styles_27]] - code - src/components/RoomCoverPicker.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
-- [[titleBar()]] - code - src/components/ActionSheet.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[Stage]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[choose()_1]] - code - src/components/CountryPicker.tsx
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[finish()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[go()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[picked]] - code - src/data/country.ts
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_2]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_36]] - code - src/screens/onboarding/Flow.tsx
+- [[subs_4]] - code - src/data/country.ts
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,63 +68,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 15]]
-- 16 edges to [[_COMMUNITY_Community 10]]
-- 15 edges to [[_COMMUNITY_Community 4]]
-- 11 edges to [[_COMMUNITY_Community 19]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 126]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 63]]
+- 22 edges to [[_COMMUNITY_Community 36]]
+- 16 edges to [[_COMMUNITY_Community 13]]
+- 12 edges to [[_COMMUNITY_Community 78]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 9]]
 - 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 109, connects to 42 communities
-- [[RoomCoverPicker.tsx]] - degree 37, connects to 16 communities
-- [[StringKey]] - degree 16, connects to 11 communities
-- [[ActionSheetProvider()]] - degree 23, connects to 10 communities
-- [[toastBridge.ts]] - degree 13, connects to 8 communities
+- [[Flow.tsx]] - degree 49, connects to 12 communities
+- [[country.ts]] - degree 25, connects to 10 communities
+- [[AuthGate.tsx]] - degree 29, connects to 9 communities
+- [[about.ts]] - degree 23, connects to 6 communities
+- [[AuthGate()]] - degree 15, connects to 6 communities

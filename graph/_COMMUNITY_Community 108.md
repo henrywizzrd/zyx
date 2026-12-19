@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 108
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[Shimmer()]] - code - src/components/AccountDrawer.tsx
-- [[card()]] - code - src/components/AccountDrawer.tsx
-- [[close()]] - code - src/components/AccountDrawer.tsx
-- [[fade()]] - code - src/components/AccountDrawer.tsx
-- [[finish()_1]] - code - src/components/AccountDrawer.tsx
-- [[go()_1]] - code - src/components/AccountDrawer.tsx
-- [[mini()]] - code - src/components/AccountDrawer.tsx
-- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
-- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
-- [[row()]] - code - src/components/AccountDrawer.tsx
-- [[tile()]] - code - src/components/AccountDrawer.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[openMore()]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[ytLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,21 +27,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[AccountDrawer()]] - degree 30, connects to 11 communities
-- [[tile()]] - degree 6, connects to 2 communities
-- [[mini()]] - degree 5, connects to 2 communities
-- [[row()]] - degree 2, connects to 1 community
-- [[Shimmer()]] - degree 2, connects to 1 community
+- [[shareLink.ts]] - degree 21, connects to 10 communities
+- [[getPlaylist()]] - degree 11, connects to 5 communities
+- [[linkForMyPlaylist()]] - degree 9, connects to 3 communities
+- [[openMore()]] - degree 7, connects to 3 communities
+- [[findSharedPlaylist()]] - degree 6, connects to 3 communities

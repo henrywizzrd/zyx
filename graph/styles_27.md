@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 21"
-location: "L222"
+community: "Community 2"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
+- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 112
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[f()]] - code - src/theme/effects/leaves.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 4 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[getGenre()]] - degree 5, connects to 1 community
+- [[leaves.ts]] - degree 11, connects to 2 communities
+- [[LEAF_COLORS]] - degree 3, connects to 2 communities
+- [[LEAF_SVGS]] - degree 3, connects to 2 communities

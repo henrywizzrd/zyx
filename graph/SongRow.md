@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 8"
 location: "L787"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_8
 ---
 
 # SongRow
@@ -16,10 +16,10 @@ tags:
 - [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 - [[DotMark()]] - `calls` [EXTRACTED]
 - [[DownloadMark()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[popRow()]] - `calls` [EXTRACTED]
 - [[popThumb()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_8

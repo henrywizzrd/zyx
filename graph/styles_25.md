@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 20"
-location: "L484"
+community: "Community 2"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_2

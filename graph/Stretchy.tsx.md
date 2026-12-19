@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Stretchy.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_24
 ---
 
 # Stretchy.tsx
@@ -20,7 +20,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_44]] - `contains` [EXTRACTED]
+- [[styles_39]] - `contains` [EXTRACTED]
 - [[useStretchScroll()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_24

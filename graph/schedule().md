@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/net.ts"
 type: "code"
-community: "Community 39"
+community: "Community 17"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_17
 ---
 
 # schedule()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[isOnline()]] - `calls` [EXTRACTED]
 - [[net.ts]] - `contains` [EXTRACTED]
-- [[set()_1]] - `calls` [EXTRACTED]
+- [[set()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_17

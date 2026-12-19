@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 93
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[EYES_1]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_2]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[020_notifications.sql]] - code - supabase/020_notifications.sql
+- [[notifications_user_new]] - code - supabase/020_notifications.sql
+- [[notify_comment]] - code - supabase/020_notifications.sql
+- [[notify_follow]] - code - supabase/020_notifications.sql
+- [[notify_live]] - code - supabase/020_notifications.sql
+- [[notify_repost]] - code - supabase/020_notifications.sql
+- [[owner]] - code
+- [[public.notifications]] - code - supabase/020_notifications.sql
+- [[public.notify_comment()]] - code - supabase/020_notifications.sql
+- [[public.notify_follow()]] - code - supabase/020_notifications.sql
+- [[public.notify_live()]] - code - supabase/020_notifications.sql
+- [[public.notify_repost()]] - code - supabase/020_notifications.sql
+- [[public.read_notifications()]] - code - supabase/020_notifications.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,21 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 9 communities
-- [[fxClock.ts]] - degree 7, connects to 3 communities
-- [[tabFade.ts]] - degree 6, connects to 3 communities
-- [[Alex2D]] - degree 8, connects to 2 communities
-- [[TabFadeCtx]] - degree 4, connects to 1 community
+- [[public.notifications]] - degree 8, connects to 1 community
+- [[public.notify_comment()]] - degree 5, connects to 1 community
+- [[public.notify_repost()]] - degree 5, connects to 1 community
+- [[public.notify_live()]] - degree 4, connects to 1 community
+- [[notify_comment]] - degree 3, connects to 1 community

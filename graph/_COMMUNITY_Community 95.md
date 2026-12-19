@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 95
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AttachPicker()]] - code - src/components/PostComposer.tsx
-- [[Attachment]] - code - src/data/social.ts
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[POST_MAX]] - code - src/data/social.ts
-- [[PostComposer()]] - code - src/components/PostComposer.tsx
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[has()]] - code - src/components/PostComposer.tsx
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[section()_1]] - code - src/components/PostComposer.tsx
-- [[styles_93]] - code - src/components/PostComposer.tsx
-- [[tabBtn()_2]] - code - src/components/PostComposer.tsx
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[CoverTint]] - code - src/theme/coverTint.ts
+- [[build()_2]] - code - src/theme/coverTint.ts
+- [[coverTint.ts]] - code - src/theme/coverTint.ts
+- [[f()_5]] - code - src/theme/coverTint.ts
+- [[getCoverTint()]] - code - src/theme/coverTint.ts
+- [[hex()_2]] - code - src/theme/coverTint.ts
+- [[hsl()_1]] - code - src/theme/coverTint.ts
+- [[pick()_10]] - code - src/theme/coverTint.ts
+- [[rgba()]] - code - src/theme/coverTint.ts
+- [[subs_26]] - code - src/theme/coverTint.ts
+- [[thumbCandidates()]] - code - src/components/Cover.tsx
+- [[toHsl()_1]] - code - src/theme/coverTint.ts
+- [[updateCoverTint()]] - code - src/theme/coverTint.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,36 +30,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 53, connects to 25 communities
-- [[AttachPicker()]] - degree 16, connects to 7 communities
-- [[PostComposer()]] - degree 13, connects to 7 communities
-- [[Attachment]] - degree 5, connects to 4 communities
-- [[tabBtn()_2]] - degree 4, connects to 3 communities
+- [[coverTint.ts]] - degree 24, connects to 11 communities
+- [[thumbCandidates()]] - degree 8, connects to 5 communities
+- [[updateCoverTint()]] - degree 6, connects to 2 communities
+- [[CoverTint]] - degree 2, connects to 1 community

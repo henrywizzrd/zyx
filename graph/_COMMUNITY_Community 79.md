@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 79
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect_1]] - code - src/components/CoverCropper.tsx
-- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[SPRING_6]] - code - src/components/CoverCropper.tsx
-- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
-- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
-- [[Size]] - code - src/components/ScreenSize.tsx
-- [[SizeContext]] - code - src/components/ScreenSize.tsx
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_82]] - code - src/components/CoverCropper.tsx
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fontEpoch]] - code - src/theme/fonts.ts
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_expo_font]] - concept
+- [[useFontsReady()]] - code - src/theme/fonts.ts
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,46 +35,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 9]]
 - 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[ScreenSize.tsx]] - degree 30, connects to 23 communities
-- [[CoverCropper.tsx]] - degree 23, connects to 17 communities
-- [[ReorderableScrollView.tsx]] - degree 19, connects to 11 communities
-- [[ReorderableScrollView()]] - degree 13, connects to 6 communities
-- [[registerBenchScroll()]] - degree 5, connects to 3 communities
+- [[fonts.ts]] - degree 29, connects to 13 communities
+- [[fontsLoaded()]] - degree 7, connects to 4 communities
+- [[fontEpoch]] - degree 3, connects to 2 communities
+- [[loadFonts()]] - degree 9, connects to 1 community
+- [[DISPLAY_FONT]] - degree 2, connects to 1 community

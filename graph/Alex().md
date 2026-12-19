@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 32"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_32
 ---
 
 # Alex()
@@ -25,4 +25,4 @@ tags:
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_32

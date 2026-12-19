@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/FpsMeter.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 44"
-location: "L97"
+community: "Community 32"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_32
 ---
 
 # styles
 
 ## Connections
-- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_32

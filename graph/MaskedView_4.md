@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
 community: "Community 23"
-location: "L38"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # MaskedView
 
 ## Connections
-- [[SearchScreen()]] - `calls` [EXTRACTED]
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

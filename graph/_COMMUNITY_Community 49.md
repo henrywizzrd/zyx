@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 49
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[load()_3]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[popInner()]] - code - src/theme/pop.ts
-- [[pulse()_2]] - code - src/components/TicketPost.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[row()_5]] - code - src/components/PostComposer.tsx
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_59]] - code - src/components/PostCard.tsx
-- [[subs_20]] - code - src/data/readPosts.ts
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_9]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[crumb()]] - code - src/data/applog.ts
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_62]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,37 +45,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 48]]
-- 11 edges to [[_COMMUNITY_Community 57]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 118]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 95]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 60, connects to 24 communities
-- [[PostCard()]] - degree 27, connects to 9 communities
-- [[getPlaylist()]] - degree 11, connects to 5 communities
-- [[AttachmentCard()]] - degree 10, connects to 5 communities
-- [[emitPostPatch()]] - degree 11, connects to 4 communities
+- [[LyricsView.tsx]] - degree 47, connects to 18 communities
+- [[crumb()]] - degree 10, connects to 5 communities
+- [[LyricsViewInner()]] - degree 23, connects to 4 communities
+- [[markRender()]] - degree 7, connects to 2 communities
+- [[KText]] - degree 3, connects to 1 community

@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # Community 143
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,11 +16,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_143
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-
-## Top bridge nodes
-- [[matchAll()]] - degree 6, connects to 3 communities

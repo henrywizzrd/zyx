@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 120
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[f()_2]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[db_1]] - code - scripts/ci/lab-prune.js
+- [[fs_5]] - code - scripts/ci/lab-prune.js
+- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
+- [[listAll()]] - code - scripts/ci/lab-prune.js
+- [[manifest()]] - code - scripts/ci/lab-prune.js
+- [[ref_supabase_supabase_js]] - concept
+- [[{ createClient }]] - code - scripts/ci/lab-prune.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +24,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
+- [[lab-prune.js]] - degree 7, connects to 1 community

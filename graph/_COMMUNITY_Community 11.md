@@ -1,71 +1,80 @@
 ---
 type: community
-members: 58
+members: 67
 ---
 
 # Community 11
 
-**Members:** 58 nodes
+**Members:** 67 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK]] - code - src/music/spotifyImport.ts
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[finish()_2]] - code - src/screens/onboarding/Onboarding.tsx
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
-- [[hex()_1]] - code - src/music/spotifyImport.ts
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[log()]] - code - src/data/applog.ts
-- [[norm()]] - code - src/music/spotifyImport.ts
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[score()]] - code - src/music/spotifyImport.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[setLogContext()]] - code - src/data/applog.ts
-- [[setRoomCover()]] - code - src/data/rooms.ts
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[subs_5]] - code - src/debug/vinylFlags.ts
-- [[suggestNext()]] - code - src/music/recommend.ts
-- [[syncSession()]] - code - src/data/auth.ts
-- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
-- [[walk()]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[Api]] - code - src/player/fxEngine.ts
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[Buf]] - code - src/player/fxEngine.ts
+- [[Ctx_3]] - code - src/player/fxEngine.ts
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[LOG_1]] - code - src/player/fxEngine.ts
+- [[Node]] - code - src/player/fxEngine.ts
+- [[SPEED_RATE]] - code - src/player/fxEngine.ts
+- [[Src]] - code - src/player/fxEngine.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[audio()]] - code - src/music/lazy.ts
+- [[bgStats]] - code - src/data/applog.ts
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[bury()]] - code - src/player/fxEngine.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[context()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[fileOrder]] - code - src/player/fxEngine.ts
+- [[filePending]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[flushLog()]] - code - src/data/applog.ts
+- [[fs()_1]] - code - src/player/fxEngine.ts
+- [[fxEngine.ts]] - code - src/player/fxEngine.ts
+- [[fxPrefetch()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[getFxMode()]] - code - src/player/fxEngine.ts
+- [[getFxSpeed()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[graveyard]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[impulses]] - code - src/player/fxEngine.ts
+- [[keep()]] - code - src/player/fxEngine.ts
+- [[last]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
+- [[modeListeners]] - code - src/player/fxEngine.ts
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[prog]] - code - src/player/fxEngine.ts
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[ref_react_native_audio_api]] - concept
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[reopenLog]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[run()]] - code - src/player/fxEngine.ts
+- [[safeName()]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[stuck]] - code - src/player/fxEngine.ts
+- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,80 +84,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 0]]
-- 23 edges to [[_COMMUNITY_Community 8]]
-- 14 edges to [[_COMMUNITY_Community 33]]
-- 13 edges to [[_COMMUNITY_Community 36]]
-- 11 edges to [[_COMMUNITY_Community 52]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 37]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 9 edges to [[_COMMUNITY_Community 44]]
-- 8 edges to [[_COMMUNITY_Community 67]]
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 8 edges to [[_COMMUNITY_Community 75]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 55]]
-- 7 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 98]]
-- 6 edges to [[_COMMUNITY_Community 107]]
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 124]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 15]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 65]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[log()]] - degree 143, connects to 48 communities
-- [[kvSet()]] - degree 95, connects to 30 communities
-- [[kvGet()]] - degree 90, connects to 30 communities
-- [[spotifyImport.ts]] - degree 49, connects to 7 communities
-- [[vinylFlags.ts]] - degree 19, connects to 6 communities
+- [[fxEngine.ts]] - degree 84, connects to 15 communities
+- [[audio()]] - degree 20, connects to 6 communities
+- [[AppUpdater.tsx]] - degree 13, connects to 5 communities
+- [[flushLog()]] - degree 12, connects to 4 communities
+- [[AppUpdater()]] - degree 7, connects to 3 communities

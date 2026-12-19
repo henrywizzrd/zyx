@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/liquidEpoch.ts"
+source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 110"
-location: "L28"
+community: "Community 30"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_30
 ---
 
 # subs
 
 ## Connections
-- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
+- [[frames.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_30

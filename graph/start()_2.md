@@ -1,18 +1,19 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 9"
-location: "L16"
+community: "Community 77"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_77
 ---
 
 # start()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
-- [[subscribe()_2]] - `calls` [EXTRACTED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
+- [[tick()]] - `calls` [EXTRACTED]
+- [[useAlexNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/screens/openContext.ts"
 type: "code"
 community: "Community 1"
-location: "L64"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # open()
 
 ## Connections
-- [[WrapPill()]] - `contains` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[startMix()]] - `calls` [EXTRACTED]
+- [[useOpenContext()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

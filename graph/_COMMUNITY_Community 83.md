@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[styles_86]] - code - src/components/TicketPost.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_9]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,22 +33,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[TicketPost.tsx]] - degree 32, connects to 13 communities
-- [[TicketShell()]] - degree 8, connects to 2 communities
-- [[Burst()]] - degree 3, connects to 1 community
-- [[useTicketLook()]] - degree 3, connects to 1 community
+- [[cacheSet()]] - degree 26, connects to 8 communities
+- [[backup.ts]] - degree 24, connects to 7 communities
+- [[persistPending()]] - degree 7, connects to 4 communities
+- [[upload()]] - degree 10, connects to 3 communities
+- [[startBackup()]] - degree 7, connects to 2 communities

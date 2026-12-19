@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 95"
-location: "L305"
+community: "Community 96"
+location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_96
 ---
 
 # styles
 
 ## Connections
-- [[PostComposer.tsx]] - `contains` [EXTRACTED]
+- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_96

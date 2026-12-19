@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/openContext.ts"
 type: "code"
-community: "Community 13"
+community: "Community 1"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_1
 ---
 
 # useOpenContext()
@@ -15,12 +15,12 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[MuseumScreen()]] - `calls` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[Recommended()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[TopArtists()]] - `calls` [EXTRACTED]
-- [[open()_4]] - `contains` [EXTRACTED]
+- [[open()]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `contains` [EXTRACTED]
 - [[startMix()]] - `contains` [EXTRACTED]
 - [[useArtistsModel()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_1

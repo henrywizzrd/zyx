@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 116
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[ref_expo_video]] - concept
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
+- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
+- [[pick()_2]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,21 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 16, connects to 8 communities
-- [[PageBackdrop()]] - degree 8, connects to 3 communities
-- [[isSkin()]] - degree 8, connects to 2 communities
-- [[PopPattern()]] - degree 5, connects to 2 communities
-- [[AppBackground()]] - degree 8, connects to 1 community
+- [[AppIconScreen()]] - degree 17, connects to 6 communities
+- [[pick()_2]] - degree 6, connects to 2 communities
+- [[wordIconId()]] - degree 5, connects to 2 communities
+- [[appIconPending()]] - degree 3, connects to 2 communities
+- [[iconTile()]] - degree 5, connects to 1 community

@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 97
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_12]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[LOCKED]] - code - src/screens/AlexScreen.tsx
+- [[MOODS]] - code - src/screens/AlexScreen.tsx
+- [[pick()_11]] - code - src/screens/AlexScreen.tsx
+- [[rename()_1]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
+- [[styles_94]] - code - src/screens/AlexScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,18 +30,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[backup.ts]] - degree 24, connects to 6 communities
-- [[upload()]] - degree 10, connects to 4 communities
-- [[startBackup()]] - degree 7, connects to 2 communities
-- [[markBackupDirty()]] - degree 6, connects to 2 communities
-- [[restore()]] - degree 6, connects to 2 communities
+- [[AlexScreen.tsx]] - degree 49, connects to 20 communities
+- [[setAlexLook()]] - degree 5, connects to 2 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community

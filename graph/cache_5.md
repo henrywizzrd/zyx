@@ -1,8 +1,8 @@
 ---
-source_file: "src/theme/skin.ts"
+source_file: "scripts/ci/player-cache.mjs"
 type: "code"
 community: "Community 87"
-location: "L102"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # cache
 
 ## Connections
-- [[skin.ts]] - `contains` [EXTRACTED]
+- [[player-cache.mjs]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_87

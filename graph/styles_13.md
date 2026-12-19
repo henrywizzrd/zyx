@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
 community: "Community 13"
-location: "L1195"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[LookStep.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

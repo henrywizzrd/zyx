@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/gridLayout.ts"
 type: "code"
-community: "Community 69"
+community: "Community 48"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_48
 ---
 
 # slotIndexAt()
@@ -16,4 +16,4 @@ tags:
 - [[Reorderable.tsx]] - `imports` [EXTRACTED]
 - [[gridLayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_48

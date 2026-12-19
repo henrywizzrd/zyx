@@ -1,17 +1,18 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 50"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_50
 ---
 
 # Glass.tsx
 
 ## Connections
+- [[AG]] - `contains` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -25,7 +26,7 @@ tags:
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[EDGE_1]] - `contains` [EXTRACTED]
+- [[EDGE_2]] - `contains` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -48,7 +49,7 @@ tags:
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LogOverview.tsx]] - `imports_from` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_8]] - `contains` [EXTRACTED]
+- [[MaskedView_7]] - `contains` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NoLens()]] - `contains` [EXTRACTED]
@@ -87,8 +88,10 @@ tags:
 - [[blurTarget.ts]] - `imports_from` [EXTRACTED]
 - [[engine.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `contains` [EXTRACTED]
+- [[hasIosDockGlass]] - `contains` [EXTRACTED]
 - [[hasLiquidGlass]] - `contains` [EXTRACTED]
 - [[isLens()]] - `imports` [EXTRACTED]
+- [[liquidEpoch.ts]] - `imports_from` [EXTRACTED]
 - [[liquidGlassModule]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[materials.ts]] - `re_exports` [EXTRACTED]
@@ -114,6 +117,7 @@ tags:
 - [[useGlassA11y()]] - `imports` [EXTRACTED]
 - [[useGlassBackdrop()]] - `imports` [EXTRACTED]
 - [[useGlassEngine()]] - `imports` [EXTRACTED]
+- [[useLiquidEpoch()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,46 +1,43 @@
 ---
 type: community
-members: 33
+members: 30
 ---
 
 # Community 42
 
-**Members:** 33 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[CROSSFADE_SEC]] - code - src/music/audioPlayer.ts
-- [[applyVolume()]] - code - src/music/audioPlayer.ts
-- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
-- [[audioBusy()]] - code - src/music/audioPlayer.ts
-- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
-- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
-- [[endCrossfade()]] - code - src/music/audioPlayer.ts
-- [[getPlayer()]] - code - src/music/audioPlayer.ts
-- [[getSleepFade()]] - code - src/music/audioPlayer.ts
-- [[getUserVolume()]] - code - src/music/audioPlayer.ts
-- [[hasNext()]] - code - src/music/audioPlayer.ts
-- [[keys]] - code - src/music/audioPlayer.ts
-- [[onTrackChange()]] - code - src/music/audioPlayer.ts
-- [[onUserVolume()]] - code - src/music/audioPlayer.ts
-- [[ref_expo_audio]] - concept
-- [[releaseForReload()]] - code - src/music/audioPlayer.ts
-- [[releaseTail()]] - code - src/music/audioPlayer.ts
-- [[setCrossfadeEnabled()]] - code - src/music/audioPlayer.ts
-- [[setDuck()]] - code - src/music/audioPlayer.ts
-- [[setFxMix()]] - code - src/music/audioPlayer.ts
-- [[setLoopOne()]] - code - src/music/audioPlayer.ts
-- [[setNext()]] - code - src/music/audioPlayer.ts
-- [[setRate()]] - code - src/music/audioPlayer.ts
-- [[setSleepFade()]] - code - src/music/audioPlayer.ts
-- [[setUserVolume()]] - code - src/music/audioPlayer.ts
-- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
-- [[startTrack()]] - code - src/music/audioPlayer.ts
-- [[stepFade()]] - code - src/music/audioPlayer.ts
-- [[trimNext()]] - code - src/music/audioPlayer.ts
-- [[uris]] - code - src/music/audioPlayer.ts
-- [[v()]] - code - src/music/audioPlayer.ts
-- [[volListeners]] - code - src/music/audioPlayer.ts
-- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+- [[ACircle]] - code - src/screens/HaloPlayer.tsx
+- [[APath]] - code - src/screens/HaloPlayer.tsx
+- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
+- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
+- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
+- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[MOVE_1]] - code - src/screens/HaloPlayer.tsx
+- [[MaskedView_8]] - code - src/screens/HaloPlayer.tsx
+- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
+- [[Ring]] - code - src/screens/HaloPlayer.tsx
+- [[TimeText]] - code - src/screens/HaloPlayer.tsx
+- [[Volume]] - code - src/screens/HaloPlayer.tsx
+- [[corner()]] - code - src/screens/HaloPlayer.tsx
+- [[fmt()_2]] - code - src/screens/HaloPlayer.tsx
+- [[onInk()]] - code - src/screens/HaloPlayer.tsx
+- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
+- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
+- [[round()]] - code - src/screens/HaloPlayer.tsx
+- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
+- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[styles_57]] - code - src/screens/HaloPlayer.tsx
+- [[useLyrics()]] - code - src/music/lyrics.ts
+- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,9 +47,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 21 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[audioPlayer.ts]] - degree 34, connects to 3 communities
+- [[HaloPlayer.tsx]] - degree 81, connects to 29 communities
+- [[HaloNowPlaying()]] - degree 31, connects to 10 communities
+- [[usePlayerTransition()]] - degree 10, connects to 4 communities
+- [[useLyrics()]] - degree 10, connects to 4 communities
+- [[usePal()_1]] - degree 6, connects to 4 communities

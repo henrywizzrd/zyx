@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "supabase/functions/trending-sync/index.ts"
 type: "code"
-community: "Community 54"
-location: "L131"
+community: "Community 73"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_73
 ---
 
 # Row
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[trending-syncindex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_73

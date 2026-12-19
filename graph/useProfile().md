@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 30"
+community: "Community 31"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_31
 ---
 
 # useProfile()
@@ -16,7 +16,7 @@ tags:
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
 - [[AlexBubble()]] - `calls` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports` [EXTRACTED]
-- [[Avatar()]] - `calls` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_31

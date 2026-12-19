@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 11"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_14
 ---
 
 # spotifyImport.ts
@@ -51,15 +51,15 @@ tags:
 - [[pathfinderPage()]] - `contains` [EXTRACTED]
 - [[queryRe()]] - `contains` [EXTRACTED]
 - [[resolveLink()]] - `contains` [EXTRACTED]
-- [[score()]] - `contains` [EXTRACTED]
+- [[score()_1]] - `contains` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[splitArtists()]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[versionOf()]] - `contains` [EXTRACTED]
-- [[walk()]] - `contains` [EXTRACTED]
+- [[walk()_1]] - `contains` [EXTRACTED]
 - [[webInfo()]] - `contains` [EXTRACTED]
 - [[words()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,66 +1,73 @@
 ---
 type: community
-members: 53
+members: 60
 ---
 
 # Community 16
 
-**Members:** 53 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[Airplay]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[DetentSlider.tsx]] - code - src/components/DetentSlider.tsx
-- [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[Label()_1]] - code - src/components/SoundSheet.tsx
-- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS]] - code - src/components/AudioModeSheet.tsx
-- [[Piece()]] - code - src/components/AudioModeSheet.tsx
-- [[Route]] - code - src/components/AudioModeSheet.tsx
-- [[SPRING_2]] - code - src/components/DetentSlider.tsx
-- [[STOPS]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Stack()]] - code - src/components/AudioModeSheet.tsx
-- [[Tile()_1]] - code - src/components/SoundSheet.tsx
-- [[airplay()]] - code - src/components/AudioModeSheet.tsx
-- [[finish()_4]] - code - src/components/AudioModeSheet.tsx
-- [[follow()]] - code - src/components/DetentSlider.tsx
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[nearest()_1]] - code - src/components/DetentSlider.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[phone()]] - code - src/components/AudioModeSheet.tsx
-- [[preview()]] - code - src/components/DetentSlider.tsx
-- [[ref_react_airplay]] - concept
-- [[ref_react_native_worklets]] - concept
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[segment()]] - code - src/components/SoundSheet.tsx
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
-- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
-- [[styles_17]] - code - src/components/AudioModeSheet.tsx
-- [[subs_10]] - code - src/components/AudioModeSheet.tsx
-- [[toP()]] - code - src/components/DetentSlider.tsx
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[EnterFrom]] - code - src/components/rotateEnter.ts
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
+- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[KINDS]] - code - src/screens/SearchScreen.tsx
+- [[MaskedView_1]] - code - src/components/TabHeader.tsx
+- [[MaskedView_2]] - code - src/screens/SearchScreen.tsx
+- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
+- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
+- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
+- [[SplitPane()]] - code - src/components/SplitPane.tsx
+- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[addHistory()]] - code - src/screens/SearchScreen.tsx
+- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
+- [[cached()]] - code - src/screens/SearchScreen.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[clear()]] - code - src/screens/SearchScreen.tsx
+- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
+- [[getResults()]] - code - src/screens/SearchScreen.tsx
+- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
+- [[iconFor()]] - code - src/screens/SearchScreen.tsx
+- [[matChip()]] - code - src/theme/skin.ts
+- [[matRow()]] - code - src/screens/SearchScreen.tsx
+- [[norm()_1]] - code - src/screens/SearchScreen.tsx
+- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
+- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
+- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
+- [[openCard()]] - code - src/screens/SearchScreen.tsx
+- [[openLib()]] - code - src/screens/SearchScreen.tsx
+- [[play()_1]] - code - src/screens/SearchScreen.tsx
+- [[ref_expo_blur]] - concept
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
+- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
+- [[runSearch()]] - code - src/screens/SearchScreen.tsx
+- [[runUsers()]] - code - src/screens/SearchScreen.tsx
+- [[searchCache]] - code - src/screens/SearchScreen.tsx
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[styles_16]] - code - src/components/search/SearchRail.tsx
+- [[styles_17]] - code - src/components/TabHeader.tsx
+- [[styles_18]] - code - src/screens/SearchScreen.tsx
+- [[suggestCache]] - code - src/screens/SearchScreen.tsx
+- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
+- [[useFrame()]] - code - src/components/layout.ts
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,46 +77,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 63]]
-- 14 edges to [[_COMMUNITY_Community 5]]
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 68]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 37 edges to [[_COMMUNITY_Community 1]]
+- 25 edges to [[_COMMUNITY_Community 5]]
+- 19 edges to [[_COMMUNITY_Community 20]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 29]]
+- 12 edges to [[_COMMUNITY_Community 65]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 24]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[ref_react_native_worklets]] - degree 29, connects to 25 communities
-- [[AudioModeSheet.tsx]] - degree 57, connects to 18 communities
-- [[SoundSheet.tsx]] - degree 37, connects to 14 communities
-- [[Stack()]] - degree 22, connects to 5 communities
-- [[DetentSlider.tsx]] - degree 11, connects to 4 communities
+- [[SearchScreen.tsx]] - degree 121, connects to 31 communities
+- [[TabHeader.tsx]] - degree 37, connects to 17 communities
+- [[SearchScreen()]] - degree 55, connects to 15 communities
+- [[TabHeader()]] - degree 13, connects to 8 communities
+- [[usePerfFlags()]] - degree 13, connects to 8 communities

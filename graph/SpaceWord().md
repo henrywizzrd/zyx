@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 72"
+community: "Community 75"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_75
 ---
 
 # SpaceWord()
@@ -17,4 +17,4 @@ tags:
 - [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/ThemeProvider.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L134"
+community: "Community 9"
+location: "L572"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_9
 ---
 
 # pick()
 
 ## Connections
-- [[sanitizePop()]] - `contains` [EXTRACTED]
+- [[PopPane()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_9

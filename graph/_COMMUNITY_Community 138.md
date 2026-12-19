@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 138
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[Lazy()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[006_reposts_shared.sql]] - degree 6, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[lazyScreen.tsx]] - degree 2, connects to 1 community

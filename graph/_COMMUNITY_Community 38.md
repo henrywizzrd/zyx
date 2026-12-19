@@ -1,49 +1,46 @@
 ---
 type: community
-members: 36
+members: 33
 ---
 
 # Community 38
 
-**Members:** 36 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()]] - code - src/data/downloads.ts
-- [[fs()_1]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_1]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MaskedView_7]] - code - src/components/Glass.tsx
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect_2]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_4]] - code - src/components/PlayerTransition.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[TransitionContext]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[styles_54]] - code - src/components/MiniPlayer.tsx
+- [[styles_55]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,24 +50,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 12 edges to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 54, connects to 10 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[songActions()]] - degree 6, connects to 3 communities
-- [[known()]] - degree 9, connects to 2 communities
+- [[PlayerTransition.tsx]] - degree 54, connects to 23 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 16 communities
+- [[PlayerTransition()]] - degree 17, connects to 8 communities
+- [[MiniPlayer()]] - degree 12, connects to 6 communities
+- [[ArtSlab()]] - degree 9, connects to 3 communities

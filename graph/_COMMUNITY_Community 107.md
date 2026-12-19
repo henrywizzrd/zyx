@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 107
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[ref_sentry_react_native]] - concept
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[subs_4]] - code - src/data/crashReports.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
+- [[Pulse()]] - code - src/components/Skeleton.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[open()_4]] - code - src/screens/LiveTabScreen.tsx
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,20 +27,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
-- [[crashReports.ts]] - degree 11, connects to 5 communities
-- [[ref_sentry_react_native]] - degree 6, connects to 2 communities
-- [[crashReportsOn()]] - degree 5, connects to 2 communities
-- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[MomentsSection()]] - degree 18, connects to 10 communities
+- [[LiveTabScreen()]] - degree 21, connects to 9 communities
+- [[Skeleton.tsx]] - degree 11, connects to 7 communities
+- [[Bone()]] - degree 7, connects to 3 communities
+- [[Pulse()]] - degree 6, connects to 2 communities

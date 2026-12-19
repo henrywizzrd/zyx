@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-19)
 
-- Branch `lab` at `3df056c` (2026-12-19), 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
+- Branch `lab` at `ceb72c5` (2026-12-19), Lab build made from it, 43 commits ahead of stable `main` (`82a7f4c`, v1.4.0).
 - ZYX Lab is the private test app and the closed-beta app (the separate "ZYX Beta" app was dropped on 2026-12-11/12). Lab is meant to go straight up to stable.
 - Since v1.4.0, Lab gained: the Wrap yearly recap (`WrapScreen.tsx`, `WrapPill.tsx`), SoundCloud playlist import (`music/soundcloudImport.ts`), the account panel and sign-in redesign, glass speed-up work (`glass/engine.ts`, `glass/blurTarget.ts`, the "Test glass" section in Theme Studio), and migration `025_player_wanted_light.sql`.
 - Glass: the real iOS glass was dropped on 2026-12-16; "Liquid" is now drawn with the app's own glass. Android glass still needs a smoother take on the ColorOS 17 look.
@@ -11,13 +11,16 @@
 
 ## Next, in order
 
-0. Next Lab `[build]` (owner's call): needed for the Android notification permission line in `app.json` to take effect.
+0. Owner tests build `ceb72c5`: Apple glass dock (Liquid type, iOS 26+), Android notification permission, Play next.
 
 1. Owner decides when to release v1.4.1, and whether Lab's glass work goes in.
 2. Android glass: smoother ColorOS 17 look (not a generic frosted look).
 3. Widgets and Wrap for v1.4.1 users (Wrap is OK for the owner).
 
 ## Log
+
+### 2026-12-19 (later)
+- `ceb72c5` [update] [build]: iOS dock and mini player in the Liquid type use Apple's glass as the native app does (`glassEffect` Clear / Frosted → expo-glass-effect `GlassView` `clear` / `regular`, no tint, no clip, corner radius through the library). The 06–16/12 tries looked solid because of a tint and an `overflow: hidden` clip. `liquidEpoch.ts` is on again, for the dock only ('all' bumps). Lab build run 50466235565 succeeded (artifacts Zyx-ios, Zyx-android).
 
 ### 2026-12-19 (afternoon)
 - Checked Lab against the #stable-bug reports. Already fixed on Lab: new song starting at the old song's second, album "No songs", album artist missing, queue run-through when YouTube refuses a network, real reason logged for "Couldn't play".

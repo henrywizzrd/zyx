@@ -1,45 +1,42 @@
 ---
 type: community
-members: 32
+members: 29
 ---
 
 # Community 44
 
-**Members:** 32 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
-- [[set()_2]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_1]] - code - src/debug/bench.ts
-- [[styles_51]] - code - src/debug/FpsMeter.tsx
-- [[subs_16]] - code - src/debug/bench.ts
-- [[subs_17]] - code - src/debug/perfFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[POP_LINES]] - code - src/theme/pop.ts
+- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
+- [[POP_PATTERNS]] - code - src/theme/pop.ts
+- [[POP_SHADOWS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[POP_THEMES]] - code - src/theme/pop.ts
+- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
+- [[PopLine]] - code - src/theme/pop.ts
+- [[PopPattern]] - code - src/theme/pop.ts
+- [[PopShadow]] - code - src/theme/pop.ts
+- [[PopShadowColor]] - code - src/theme/pop.ts
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dark()]] - code - src/theme/pop.ts
+- [[light()]] - code - src/theme/pop.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
+- [[pop.ts]] - code - src/theme/pop.ts
+- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[shapeMode]] - code - src/theme/pop.ts
+- [[styles_58]] - code - src/screens/ThemeStudioScreen.tsx
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,28 +46,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 20 edges to [[_COMMUNITY_Community 9]]
+- 18 edges to [[_COMMUNITY_Community 35]]
+- 15 edges to [[_COMMUNITY_Community 47]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 102]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 117]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 11 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 8 communities
-- [[bench.ts]] - degree 26, connects to 7 communities
-- [[runBench()]] - degree 8, connects to 2 communities
-- [[setPerfFlag()]] - degree 5, connects to 2 communities
+- [[pop.ts]] - degree 83, connects to 29 communities
+- [[ThemeStudioScreen.tsx]] - degree 95, connects to 24 communities
+- [[materials.ts]] - degree 18, connects to 6 communities
+- [[LensMaterial]] - degree 6, connects to 2 communities
+- [[POP_THEME_ORDER]] - degree 4, connects to 2 communities

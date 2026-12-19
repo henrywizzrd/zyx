@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 57
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[FollowRow.tsx]] - code - src/components/feed/FollowRow.tsx
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
-- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
-- [[Person]] - code - src/components/feed/FollowRow.tsx
-- [[Post]] - code - src/data/social.ts
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[Tab_3]] - code - src/components/ProfileFeed.tsx
-- [[getMyFollowers()]] - code - src/data/community.ts
-- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
-- [[popMode]] - code - src/theme/pop.ts
-- [[ref_expo_vector_icons]] - concept
-- [[ref_react_native_safe_area_context]] - concept
-- [[styles_63]] - code - src/components/feed/FollowRow.tsx
-- [[styles_64]] - code - src/components/feed/LoopPost.tsx
-- [[styles_65]] - code - src/components/FollowerStack.tsx
-- [[styles_66]] - code - src/components/ProfileFeed.tsx
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
+- [[Filter_2]] - code - src/screens/LogScreen.tsx
+- [[Flags_1]] - code - src/debug/vinylFlags.ts
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[flags_3]] - code - src/debug/vinylFlags.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()_1]] - code - src/debug/vinylFlags.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[styles_72]] - code - src/screens/LogScreen.tsx
+- [[subs_18]] - code - src/debug/vinylFlags.ts
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,72 +41,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 40]]
-- 20 edges to [[_COMMUNITY_Community 7]]
-- 17 edges to [[_COMMUNITY_Community 48]]
-- 14 edges to [[_COMMUNITY_Community 19]]
-- 13 edges to [[_COMMUNITY_Community 18]]
-- 13 edges to [[_COMMUNITY_Community 10]]
-- 13 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 49]]
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 100]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 118]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 91]]
-- 5 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 25]]
+- 13 edges to [[_COMMUNITY_Community 58]]
+- 9 edges to [[_COMMUNITY_Community 54]]
+- 9 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 91]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 26]]
 - 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[ref_expo_vector_icons]] - degree 78, connects to 44 communities
-- [[popMode]] - degree 48, connects to 27 communities
-- [[LoopPost.tsx]] - degree 68, connects to 26 communities
-- [[ref_react_native_safe_area_context]] - degree 31, connects to 25 communities
-- [[FollowRow.tsx]] - degree 46, connects to 24 communities
+- [[LogScreen.tsx]] - degree 72, connects to 21 communities
+- [[vinylFlags.ts]] - degree 19, connects to 8 communities
+- [[ref_expo_updates]] - degree 8, connects to 5 communities
+- [[useVinylFlags()]] - degree 7, connects to 3 communities
+- [[ref_sentry_react_native]] - degree 6, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/functions/reset-password/index.ts"
 type: "code"
-community: "Community 71"
+community: "Community 73"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_73
 ---
 
 # mask()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[reset-passwordindex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_73

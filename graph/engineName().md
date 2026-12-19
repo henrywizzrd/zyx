@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/engine.ts"
 type: "code"
-community: "Community 60"
+community: "Community 40"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_40
 ---
 
 # engineName()
@@ -16,4 +16,4 @@ tags:
 - [[GlassLayer.tsx]] - `imports` [EXTRACTED]
 - [[engine.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_40

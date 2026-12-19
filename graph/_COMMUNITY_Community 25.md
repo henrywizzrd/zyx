@@ -1,58 +1,60 @@
 ---
 type: community
-members: 45
+members: 47
 ---
 
 # Community 25
 
-**Members:** 45 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[Cell()_1]] - code - src/components/AppleDock.tsx
-- [[DockGlyph()]] - code - src/components/DockIcons.tsx
-- [[Fn]] - code - src/screens/searchFocus.ts
-- [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[LENS]] - code - src/components/AppleDock.tsx
-- [[SNAP]] - code - src/components/AppleDock.tsx
-- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
-- [[SNAP_2]] - code - src/components/ZyxDock.tsx
-- [[SQUISH]] - code - src/components/AppleDock.tsx
-- [[SQUISH_1]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_2]] - code - src/components/ZyxDock.tsx
-- [[Tab]] - code - src/components/AppleDock.tsx
-- [[Tab_1]] - code - src/components/AppleDockLand.tsx
-- [[Tab_2]] - code - src/components/ZyxDock.tsx
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[amBottom()]] - code - src/components/AppleDock.tsx
-- [[amEndPadding()]] - code - src/components/AppleDock.tsx
-- [[contentInsets()]] - code - src/components/FloatingDock.tsx
-- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
-- [[lastRef]] - code - src/components/AppleDock.tsx
-- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
-- [[openFromMini()]] - code - src/components/AppleDockLand.tsx
-- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
-- [[playerProgress]] - code - src/components/PlayerTransition.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
-- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
-- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
-- [[squish()]] - code - src/components/AppleDockLand.tsx
-- [[styles_31]] - code - src/components/AppleDock.tsx
-- [[styles_32]] - code - src/components/AppleDockLand.tsx
-- [[styles_33]] - code - src/components/ZyxDock.tsx
-- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
-- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Rect]] - code - src/components/layout.ts
+- [[Rect_1]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[finish()_3]] - code - src/components/useDraggable.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[out()]] - code - src/components/layout.ts
+- [[pick()_3]] - code - src/components/useDraggable.ts
+- [[place()]] - code - src/components/layout.ts
+- [[reset()]] - code - src/components/useDraggable.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,39 +64,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 68]]
-- 12 edges to [[_COMMUNITY_Community 29]]
-- 12 edges to [[_COMMUNITY_Community 31]]
-- 11 edges to [[_COMMUNITY_Community 74]]
-- 10 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 6 edges to [[_COMMUNITY_Community 100]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 15 edges to [[_COMMUNITY_Community 47]]
+- 15 edges to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[AppleDock.tsx]] - degree 62, connects to 20 communities
-- [[ZyxDock.tsx]] - degree 54, connects to 18 communities
-- [[AppleDockLand.tsx]] - degree 45, connects to 15 communities
-- [[DockGlyph()]] - degree 14, connects to 7 communities
-- [[AppleDockLand()]] - degree 15, connects to 6 communities
+- [[layout.ts]] - degree 47, connects to 14 communities
+- [[useDraggable.ts]] - degree 36, connects to 13 communities
+- [[useDraggable()]] - degree 21, connects to 5 communities
+- [[computeLayout()]] - degree 6, connects to 2 communities
+- [[DropPreview()]] - degree 5, connects to 2 communities

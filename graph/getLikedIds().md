@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[PlayerProvider()]] - `calls` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]

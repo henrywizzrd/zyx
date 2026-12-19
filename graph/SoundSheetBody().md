@@ -1,23 +1,23 @@
 ---
 source_file: "src/components/SoundSheet.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 15"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_15
 ---
 
 # SoundSheetBody()
 
 ## Connections
 - [[DetentSlider()]] - `calls` [EXTRACTED]
-- [[Label()_1]] - `calls` [EXTRACTED]
+- [[Label()]] - `calls` [EXTRACTED]
 - [[SleepTile()]] - `calls` [EXTRACTED]
 - [[SoundSheet.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Tile()_1]] - `calls` [EXTRACTED]
+- [[Tile()]] - `calls` [EXTRACTED]
 - [[fxLogText()]] - `calls` [EXTRACTED]
 - [[segment()]] - `contains` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[useSleepTimerSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_15

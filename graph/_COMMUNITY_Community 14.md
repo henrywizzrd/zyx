@@ -1,67 +1,77 @@
 ---
 type: community
-members: 54
+members: 64
 ---
 
 # Community 14
 
-**Members:** 54 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[ACC]] - code - src/data/alex.ts
-- [[ALEX_GLOW]] - code - src/data/alex.ts
-- [[DEFAULT]] - code - src/data/alex.ts
-- [[EYES]] - code - src/data/alex.ts
-- [[ORB]] - code - src/data/alex.ts
-- [[SOLID]] - code - src/data/alex.ts
-- [[SOLID_GLOW]] - code - src/data/alex.ts
-- [[alex.ts]] - code - src/data/alex.ts
-- [[getAlexLook()]] - code - src/data/alex.ts
-- [[look_1]] - code - src/data/alex.ts
-- [[ref_assets_alex_eyes_asleep_126_png]] - concept
-- [[ref_assets_alex_eyes_asleep_510_png]] - concept
-- [[ref_assets_alex_eyes_blink_126_png]] - concept
-- [[ref_assets_alex_eyes_blink_510_png]] - concept
-- [[ref_assets_alex_eyes_happy_126_png]] - concept
-- [[ref_assets_alex_eyes_happy_510_png]] - concept
-- [[ref_assets_alex_eyes_heart_126_png]] - concept
-- [[ref_assets_alex_eyes_heart_510_png]] - concept
-- [[ref_assets_alex_eyes_note_126_png]] - concept
-- [[ref_assets_alex_eyes_note_510_png]] - concept
-- [[ref_assets_alex_eyes_open_126_png]] - concept
-- [[ref_assets_alex_eyes_open_510_png]] - concept
-- [[ref_assets_alex_eyes_repost_126_png]] - concept
-- [[ref_assets_alex_eyes_repost_510_png]] - concept
-- [[ref_assets_alex_eyes_sad_126_png]] - concept
-- [[ref_assets_alex_eyes_sad_510_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
-- [[ref_assets_alex_hat_noel_126_webp]] - concept
-- [[ref_assets_alex_hat_noel_510_webp]] - concept
-- [[ref_assets_alex_hat_shadow_126_webp]] - concept
-- [[ref_assets_alex_hat_shadow_510_webp]] - concept
-- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_noel_126_webp]] - concept
-- [[ref_assets_alex_orb_noel_510_webp]] - concept
-- [[ref_assets_alex_orb_ocean_126_webp]] - concept
-- [[ref_assets_alex_orb_ocean_510_webp]] - concept
-- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_sunset_126_webp]] - concept
-- [[ref_assets_alex_orb_sunset_510_webp]] - concept
-- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_126_webp]] - concept
-- [[ref_assets_alex_orb_violet_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
-- [[ref_assets_alex_phones_ocean_126_webp]] - concept
-- [[ref_assets_alex_phones_ocean_510_webp]] - concept
-- [[ref_assets_alex_phones_shadow_126_webp]] - concept
-- [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_9]] - code - src/data/alex.ts
+- [[CUTS]] - code - src/music/soundcloudImport.ts
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK]] - code - src/music/spotifyImport.ts
+- [[FILLER]] - code - src/music/soundcloudImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
+- [[ScPage]] - code - src/music/soundcloudImport.ts
+- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
+- [[ScTrack]] - code - src/music/soundcloudImport.ts
+- [[ScUser]] - code - src/music/soundcloudImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
+- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[best()]] - code - src/music/soundcloudImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[cleanLine()]] - code - src/music/soundcloudImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[headOf()]] - code - src/music/soundcloudImport.ts
+- [[hex()_1]] - code - src/music/spotifyImport.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[look()]] - code - src/music/soundcloudImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[norm()]] - code - src/music/spotifyImport.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[pageUrl()]] - code - src/music/soundcloudImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
+- [[partsOf()]] - code - src/music/soundcloudImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[plain()]] - code - src/music/soundcloudImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[remixerOf()]] - code - src/music/soundcloudImport.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()_1]] - code - src/music/spotifyImport.ts
+- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
+- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[toWanted()]] - code - src/music/soundcloudImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
+- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,16 +81,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 96]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 14 edges to [[_COMMUNITY_Community 26]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 10 communities
+- [[spotifyImport.ts]] - degree 49, connects to 10 communities
+- [[soundcloudImport.ts]] - degree 36, connects to 7 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
+- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
+- [[fetchByPathfinder()]] - degree 8, connects to 3 communities

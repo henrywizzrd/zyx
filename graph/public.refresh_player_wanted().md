@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/011_player_wanted.sql"
 type: "code"
-community: "Community 78"
+community: "Community 81"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_81
 ---
 
 # public.refresh_player_wanted()
@@ -16,4 +16,4 @@ tags:
 - [[public.device_logs]] - `reads_from` [EXTRACTED]
 - [[public.player_wanted]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_81

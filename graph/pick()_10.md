@@ -1,21 +1,19 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 70"
-location: "L127"
+community: "Community 95"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_95
 ---
 
 # pick()
 
 ## Connections
-- [[ReactButton()]] - `contains` [EXTRACTED]
-- [[cacheSet()]] - `calls` [EXTRACTED]
-- [[popIcon()]] - `calls` [EXTRACTED]
-- [[reactionEmoji()]] - `calls` [EXTRACTED]
-- [[sendReaction()]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[toHsl()_1]] - `calls` [EXTRACTED]
+- [[updateCoverTint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_95

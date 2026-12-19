@@ -11,6 +11,6 @@ tags:
 # ref_expo_sqlite
 
 ## Connections
-- [[open()_6]] - `imports_from` [EXTRACTED]
+- [[open()_11]] - `imports_from` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_4

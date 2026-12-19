@@ -1,73 +1,86 @@
 ---
 type: community
-members: 60
+members: 73
 ---
 
 # Community 10
 
-**Members:** 60 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPress()]] - code - src/screens/SectionScreen.tsx
-- [[dot-onPress()_1]] - code - src/screens/SectionScreen.tsx
-- [[dot-onPress()_2]] - code - src/screens/SectionScreen.tsx
-- [[dot-retry()_1]] - code - src/screens/SectionScreen.tsx
-- [[Btn]] - code - src/screens/SectionScreen.tsx
-- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
-- [[FanCard()]] - code - src/screens/ArtistScreen.tsx
-- [[GridTile()]] - code - src/screens/SectionScreen.tsx
-- [[Hero()]] - code - src/screens/SectionScreen.tsx
-- [[HeroCard()]] - code - src/components/search/SearchDiscover.tsx
-- [[Item_1]] - code - src/screens/SectionScreen.tsx
-- [[Like]] - code - src/screens/SectionScreen.tsx
-- [[LikeRow()]] - code - src/screens/SectionScreen.tsx
-- [[Model]] - code - src/screens/SectionScreen.tsx
-- [[MoreTile()]] - code - src/screens/SectionScreen.tsx
-- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
-- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
-- [[Pick]] - code - src/screens/MuseumScreen.tsx
-- [[PillButton()]] - code - src/screens/SectionScreen.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
-- [[RangeChips()]] - code - src/screens/SectionScreen.tsx
-- [[RegionButton()]] - code - src/screens/SectionScreen.tsx
-- [[RegionPicker()]] - code - src/screens/HomeScreen.tsx
-- [[RoundGlass()]] - code - src/screens/SectionScreen.tsx
-- [[SPRING]] - code - src/components/kit/CardDeck.tsx
-- [[SectionScreen()]] - code - src/screens/SectionScreen.tsx
-- [[SectionScreen.tsx]] - code - src/screens/SectionScreen.tsx
-- [[SmartImage()]] - code - src/components/Cover.tsx
-- [[Tap()]] - code - src/components/Tap.tsx
-- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
-- [[capKey()]] - code - src/screens/MuseumScreen.tsx
-- [[cell()]] - code - src/screens/MuseumScreen.tsx
-- [[coverEdge()]] - code - src/components/kit/pill.ts
-- [[dayKey()]] - code - src/screens/MuseumScreen.tsx
-- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
-- [[fold()_2]] - code - src/screens/HomeScreen.tsx
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[glassBtn()]] - code - src/screens/MuseumScreen.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[isMat()]] - code - src/theme/skin.ts
-- [[matChip()]] - code - src/theme/skin.ts
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[onImagePill()]] - code - src/components/kit/pill.ts
-- [[onImageText()]] - code - src/components/kit/pill.ts
-- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
-- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
-- [[regionLabel()]] - code - src/data/country.ts
-- [[settle()]] - code - src/components/kit/CardDeck.tsx
-- [[styles_4]] - code - src/components/kit/CardDeck.tsx
-- [[styles_5]] - code - src/screens/MuseumScreen.tsx
-- [[styles_6]] - code - src/screens/SectionScreen.tsx
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()]] - code - src/data/rooms.ts
+- [[dot-prev()]] - code - src/data/rooms.ts
+- [[dot-togglePlay()]] - code - src/data/rooms.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[Bridge]] - code - src/data/rooms.ts
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[Entry]] - code - src/data/rooms.ts
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Status]] - code - src/data/rooms.ts
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[close()_1]] - code - src/components/ReactButton.tsx
+- [[create()]] - code - src/components/CreateRoomPopup.tsx
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notify()]] - code - src/data/rooms.ts
+- [[onReaction()]] - code - src/data/rooms.ts
+- [[open()_2]] - code - src/components/RoomsPanel.tsx
+- [[open()_3]] - code - src/data/rooms.ts
+- [[pick()]] - code - src/components/ReactButton.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[release()]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()]] - code - src/data/rooms.ts
+- [[send()]] - code - src/components/RoomPopups.tsx
+- [[send()_1]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()]] - code - src/components/ReactButton.tsx
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,84 +90,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_Community 7]]
-- 42 edges to [[_COMMUNITY_Community 13]]
-- 42 edges to [[_COMMUNITY_Community 19]]
-- 37 edges to [[_COMMUNITY_Community 40]]
-- 34 edges to [[_COMMUNITY_Community 15]]
-- 21 edges to [[_COMMUNITY_Community 81]]
-- 20 edges to [[_COMMUNITY_Community 9]]
-- 16 edges to [[_COMMUNITY_Community 21]]
-- 13 edges to [[_COMMUNITY_Community 57]]
-- 12 edges to [[_COMMUNITY_Community 94]]
-- 12 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 100]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 51]]
-- 9 edges to [[_COMMUNITY_Community 77]]
-- 8 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 60 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 - 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[Tap()]] - degree 245, connects to 53 communities
-- [[SectionScreen.tsx]] - degree 101, connects to 29 communities
-- [[SmartImage()]] - degree 91, connects to 29 communities
-- [[MuseumScreen.tsx]] - degree 58, connects to 27 communities
-- [[CardDeck.tsx]] - degree 29, connects to 13 communities
+- [[rooms.ts]] - degree 68, connects to 14 communities
+- [[ReactButton.tsx]] - degree 27, connects to 10 communities
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[goLive()]] - degree 7, connects to 5 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 4 communities

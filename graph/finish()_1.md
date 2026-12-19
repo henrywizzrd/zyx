@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 108"
-location: "L130"
+community: "Community 15"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_15
 ---
 
 # finish()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[Stack()]] - `contains` [EXTRACTED]
+- [[setShown()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 115
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[Btn()]] - code - src/debug/GlassLab.tsx
-- [[Busy()]] - code - src/debug/GlassLab.tsx
-- [[Card()_1]] - code - src/debug/GlassLab.tsx
-- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
-- [[GlassLab()]] - code - src/debug/GlassLab.tsx
-- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
-- [[MATERIALS]] - code - src/debug/GlassLab.tsx
-- [[RimTest()]] - code - src/debug/GlassLab.tsx
-- [[liquidGlassModule]] - code - src/components/Glass.tsx
-- [[styles_10]] - code - src/debug/GlassLab.tsx
+- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
+- [[band()]] - code - src/components/CoverCropper.tsx
+- [[begin()_1]] - code - src/components/CoverCropper.tsx
+- [[clamp()]] - code - src/components/CoverCropper.tsx
+- [[done()]] - code - src/components/CoverCropper.tsx
+- [[draw()]] - code - src/components/CoverCropper.tsx
+- [[end()]] - code - src/components/CoverCropper.tsx
+- [[settle()]] - code - src/components/CoverCropper.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +25,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[GlassLab.tsx]] - degree 19, connects to 7 communities
-- [[GlassLab()]] - degree 9, connects to 3 communities
-- [[Btn()]] - degree 4, connects to 2 communities
-- [[Card()_1]] - degree 4, connects to 2 communities
-- [[RimTest()]] - degree 5, connects to 1 community
+- [[CoverCropper()]] - degree 16, connects to 6 communities
+- [[clamp()]] - degree 2, connects to 1 community

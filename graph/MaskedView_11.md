@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 69"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_69
 ---
 
 # MaskedView
@@ -15,4 +15,4 @@ tags:
 - [[UserScreen.tsx]] - `contains` [EXTRACTED]
 - [[cover()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_69

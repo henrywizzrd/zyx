@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 69"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_69
 ---
 
 # useFeed()
@@ -24,4 +24,4 @@ tags:
 - [[onPostPatch()]] - `calls` [EXTRACTED]
 - [[rankPage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_69

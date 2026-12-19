@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/streak.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 33"
-location: "L49"
+community: "Community 46"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_46
 ---
 
 # subs
 
 ## Connections
-- [[streak.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_46

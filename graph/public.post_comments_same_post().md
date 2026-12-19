@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/018_comment_threads.sql"
 type: "code"
-community: "Community 139"
+community: "Community 127"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_127
 ---
 
 # public.post_comments_same_post()
@@ -16,4 +16,4 @@ tags:
 - [[post_comments_same_post]] - `executes` [EXTRACTED]
 - [[public.post_comments]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_127

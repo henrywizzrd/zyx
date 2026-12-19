@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 48
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[Comment]] - code - src/data/community.ts
-- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
-- [[NeedAccount]] - code - src/data/community.ts
-- [[Patch]] - code - src/data/community.ts
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[ThreadComment]] - code - src/data/community.ts
-- [[addReply()]] - code - src/data/community.ts
-- [[cache_2]] - code - src/components/feed/InlineComments.tsx
-- [[community.ts]] - code - src/data/community.ts
-- [[coverCache]] - code - src/data/community.ts
-- [[deleteComment()]] - code - src/data/community.ts
-- [[fetchCommentTree()]] - code - src/data/community.ts
-- [[fetchComments()]] - code - src/data/community.ts
-- [[fetchFollowing24h()]] - code - src/data/community.ts
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[findByCode()]] - code - src/data/community.ts
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[getProfileCard()]] - code - src/data/community.ts
-- [[listeners_5]] - code - src/data/community.ts
-- [[load()_1]] - code - src/components/feed/InlineComments.tsx
-- [[load()_2]] - code - src/screens/UserScreen.tsx
-- [[nameOf()_1]] - code - src/data/community.ts
-- [[requireAccount()]] - code - src/data/community.ts
-- [[sb()_4]] - code - src/data/community.ts
-- [[searchUsers()]] - code - src/data/community.ts
-- [[send()_2]] - code - src/components/feed/InlineComments.tsx
-- [[setCommentLike()]] - code - src/data/community.ts
-- [[styles_58]] - code - src/components/feed/InlineComments.tsx
+- [[Cell()_1]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_5]] - code - src/components/Reorderable.tsx
+- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
+- [[Rect_3]] - code - src/components/gridLayout.ts
+- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
+- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
+- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[Size]] - code - src/components/ScreenSize.tsx
+- [[SizeContext]] - code - src/components/ScreenSize.tsx
+- [[begin()_2]] - code - src/components/Reorderable.tsx
+- [[cell()_2]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[styles_61]] - code - src/components/Reorderable.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,40 +45,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 57]]
-- 14 edges to [[_COMMUNITY_Community 49]]
-- 13 edges to [[_COMMUNITY_Community 40]]
-- 12 edges to [[_COMMUNITY_Community 15]]
-- 12 edges to [[_COMMUNITY_Community 45]]
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 118]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[community.ts]] - degree 64, connects to 20 communities
-- [[InlineComments.tsx]] - degree 33, connects to 16 communities
-- [[sb()_4]] - degree 21, connects to 6 communities
-- [[NeedAccount]] - degree 10, connects to 5 communities
-- [[fetchPosts()]] - degree 12, connects to 4 communities
+- [[ScreenSize.tsx]] - degree 30, connects to 22 communities
+- [[Reorderable.tsx]] - degree 30, connects to 10 communities
+- [[ReorderableScrollView.tsx]] - degree 19, connects to 9 communities
+- [[Reorderable()]] - degree 18, connects to 7 communities

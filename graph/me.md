@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 27"
+community: "Community 28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_28
 ---
 
 # me
@@ -18,4 +18,4 @@ tags:
 - [[public.join_room()_1]] - `writes_to` [EXTRACTED]
 - [[public.leave_room()]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_28

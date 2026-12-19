@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 57"
-location: "L46"
+community: "Community 52"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_52
 ---
 
 # MaskView
 
 ## Connections
-- [[LoopPost]] - `calls` [EXTRACTED]
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard()]] - `calls` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 12"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_12
 ---
 
 # Slider()
@@ -25,6 +25,6 @@ tags:
 - [[commit()]] - `contains` [EXTRACTED]
 - [[dots()]] - `contains` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
-- [[set()]] - `contains` [EXTRACTED]
+- [[set()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_12

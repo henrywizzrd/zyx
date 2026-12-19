@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 55"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_10
 ---
 
 # rooms.ts
@@ -58,15 +58,15 @@ tags:
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[notify()]] - `contains` [EXTRACTED]
 - [[onReaction()]] - `contains` [EXTRACTED]
-- [[open()_10]] - `contains` [EXTRACTED]
+- [[open()_3]] - `contains` [EXTRACTED]
 - [[publishNowPlaying()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_supabase_supabase_js]] - `imports_from` [EXTRACTED]
-- [[release()_1]] - `contains` [EXTRACTED]
+- [[release()]] - `contains` [EXTRACTED]
 - [[reserveRoomCode()]] - `contains` [EXTRACTED]
 - [[roomEnded()]] - `contains` [EXTRACTED]
 - [[roomPlaylistTracks()]] - `contains` [EXTRACTED]
-- [[sb()_5]] - `contains` [EXTRACTED]
+- [[sb()]] - `contains` [EXTRACTED]
 - [[sendMessage()]] - `contains` [EXTRACTED]
 - [[sendReaction()]] - `contains` [EXTRACTED]
 - [[setActive()]] - `contains` [EXTRACTED]
@@ -81,4 +81,4 @@ tags:
 - [[useActiveRoom()]] - `contains` [EXTRACTED]
 - [[useRoom()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_10

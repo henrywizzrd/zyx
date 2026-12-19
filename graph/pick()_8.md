@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 50"
-location: "L128"
+community: "Community 78"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_78
 ---
 
 # pick()
 
 ## Connections
-- [[HomeSwitcher()]] - `contains` [EXTRACTED]
+- [[AuthScreen()]] - `contains` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[errText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_78

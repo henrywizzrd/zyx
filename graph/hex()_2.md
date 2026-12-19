@@ -1,18 +1,18 @@
 ---
-source_file: "src/theme/smokeTones.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 20"
-location: "L20"
+community: "Community 95"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_95
 ---
 
 # hex()
 
 ## Connections
-- [[smokePalette()]] - `calls` [EXTRACTED]
-- [[smokeTones.ts]] - `contains` [EXTRACTED]
+- [[build()_2]] - `calls` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_95

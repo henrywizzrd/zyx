@@ -1,18 +1,18 @@
 ---
-source_file: "src/debug/vinylFlags.ts"
+source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 11"
-location: "L28"
+community: "Community 39"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_39
 ---
 
 # safeGet()
 
 ## Connections
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[vinylFlags.ts]] - `contains` [EXTRACTED]
+- [[perfFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_39

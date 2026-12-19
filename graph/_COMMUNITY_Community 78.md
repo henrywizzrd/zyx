@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 78
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[authenticated]] - code
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[create()_2]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_8]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[verify()]] - code - src/screens/AuthScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,10 +36,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 16 edges to [[_COMMUNITY_Community 36]]
+- 12 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[authenticated]] - degree 3, connects to 2 communities
-- [[public.note_player_wanted()]] - degree 6, connects to 1 community
+- [[AuthScreen()]] - degree 33, connects to 5 communities
+- [[cleanUsername()]] - degree 6, connects to 2 communities
+- [[field()_1]] - degree 3, connects to 2 communities
+- [[quickSignIn()]] - degree 6, connects to 1 community
+- [[create()_2]] - degree 4, connects to 1 community

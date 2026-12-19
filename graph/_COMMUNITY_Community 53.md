@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 53
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.post_rows()_2]] - code - supabase/006_reposts_shared.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[dot-onPress()_5]] - code - src/components/kit/HeroPager.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[coverWell()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[styles_67]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_68]] - code - src/components/kit/HeroPager.tsx
+- [[styles_69]] - code - src/components/kit/MediaCard.tsx
+- [[styles_70]] - code - src/components/kit/PickCard.tsx
+- [[styles_71]] - code - src/components/kit/RecentCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,17 +44,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 86]]
-- 6 edges to [[_COMMUNITY_Community 128]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 5 edges to [[_COMMUNITY_Community 138]]
-- 5 edges to [[_COMMUNITY_Community 139]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 29 edges to [[_COMMUNITY_Community 5]]
+- 16 edges to [[_COMMUNITY_Community 24]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 29]]
+- 13 edges to [[_COMMUNITY_Community 65]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 6 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 1 community
+- [[ArtistCard.tsx]] - degree 24, connects to 12 communities
+- [[HeroPager.tsx]] - degree 21, connects to 10 communities
+- [[MediaCard.tsx]] - degree 19, connects to 9 communities
+- [[PickCard.tsx]] - degree 19, connects to 9 communities
+- [[RecentCard.tsx]] - degree 19, connects to 9 communities

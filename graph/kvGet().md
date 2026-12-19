@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 11"
+community: "Community 58"
 location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_58
 ---
 
 # kvGet()
@@ -64,7 +64,7 @@ tags:
 - [[goLive()]] - `calls` [EXTRACTED]
 - [[isStudent()]] - `calls` [EXTRACTED]
 - [[keepList()]] - `calls` [EXTRACTED]
-- [[load()_3]] - `calls` [EXTRACTED]
+- [[load()_4]] - `calls` [EXTRACTED]
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
 - [[noteJank()]] - `calls` [EXTRACTED]
@@ -83,8 +83,8 @@ tags:
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[removeHistory()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
-- [[safeGet()_1]] - `calls` [EXTRACTED]
 - [[safeGet()]] - `calls` [EXTRACTED]
+- [[safeGet()_1]] - `calls` [EXTRACTED]
 - [[setBgPick()]] - `calls` [EXTRACTED]
 - [[sharedSync.ts]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports` [EXTRACTED]
@@ -103,4 +103,4 @@ tags:
 - [[webInfo()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_58

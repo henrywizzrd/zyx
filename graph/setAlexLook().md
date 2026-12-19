@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 96"
+community: "Community 97"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_97
 ---
 
 # setAlexLook()
@@ -18,4 +18,4 @@ tags:
 - [[pick()_11]] - `calls` [EXTRACTED]
 - [[rename()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_97

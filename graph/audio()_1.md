@@ -1,36 +1,19 @@
 ---
-source_file: "src/music/lazy.ts"
+source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 5"
+community: "Community 128"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_128
 ---
 
 # audio()
 
 ## Connections
-- [[AppUpdater.tsx]] - `imports` [EXTRACTED]
-- [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
-- [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
-- [[PlayerProvider()]] - `calls` [EXTRACTED]
-- [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
-- [[Volume]] - `calls` [EXTRACTED]
-- [[VolumeBar]] - `calls` [EXTRACTED]
+- [[apply()]] - `calls` [EXTRACTED]
 - [[audioPlayer.ts]] - `imports_from` [EXTRACTED]
-- [[context()]] - `calls` [EXTRACTED]
-- [[engineSetSpeed()]] - `calls` [EXTRACTED]
-- [[fxEngine.ts]] - `imports` [EXTRACTED]
-- [[glideTo()]] - `calls` [EXTRACTED]
-- [[lazy.ts]] - `contains` [EXTRACTED]
-- [[musicBusy()]] - `calls` [EXTRACTED]
-- [[rampDuck()]] - `calls` [EXTRACTED]
-- [[setFade()]] - `calls` [EXTRACTED]
-- [[setMix()]] - `calls` [EXTRACTED]
-- [[sleepTimer.ts]] - `imports` [EXTRACTED]
-- [[stopMusic()]] - `calls` [EXTRACTED]
-- [[sync()]] - `calls` [EXTRACTED]
+- [[crossfade.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_128

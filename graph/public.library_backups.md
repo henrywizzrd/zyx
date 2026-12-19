@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/008_library_backup.sql"
 type: "code"
-community: "Community 86"
+community: "Community 85"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_85
 ---
 
 # public.library_backups
@@ -15,4 +15,4 @@ tags:
 - [[008_library_backup.sql]] - `contains` [EXTRACTED]
 - [[auth.users]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_85

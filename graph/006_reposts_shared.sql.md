@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/006_reposts_shared.sql"
 type: "code"
-community: "Community 138"
+community: "Community 126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_126
 ---
 
 # 006_reposts_shared.sql
@@ -18,4 +18,4 @@ tags:
 - [[reposts_time]] - `contains` [EXTRACTED]
 - [[shared_playlists_user]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_126

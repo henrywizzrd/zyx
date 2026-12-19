@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 5"
+community: "Community 11"
 location: "L1129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_11
 ---
 
 # fxTick()
@@ -20,6 +20,6 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `calls` [EXTRACTED]
 - [[loadTrack()]] - `calls` [EXTRACTED]
-- [[sync()]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_11

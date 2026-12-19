@@ -1,75 +1,88 @@
 ---
 type: community
-members: 62
+members: 75
 ---
 
 # Community 7
 
-**Members:** 62 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
-- [[ArtistPage_1]] - code - src/nav/Nav.tsx
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
-- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
-- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
-- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
-- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
-- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
-- [[MaskedView_11]] - code - src/screens/UserScreen.tsx
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[Range]] - code - src/screens/StatsScreen.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
-- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[UserScreen()]] - code - src/screens/UserScreen.tsx
-- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
-- [[barLabel()]] - code - src/screens/StatsScreen.tsx
-- [[circle()_1]] - code - src/screens/AlexScreen.tsx
-- [[cover()_3]] - code - src/screens/UserScreen.tsx
-- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
-- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
-- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
-- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[listenTogether()]] - code - src/screens/UserScreen.tsx
-- [[open()_11]] - code - src/screens/NotificationsScreen.tsx
-- [[openPlaylist()]] - code - src/screens/ImportScreen.tsx
-- [[pill()]] - code - src/screens/NotificationsScreen.tsx
-- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[row()_6]] - code - src/screens/NotificationsScreen.tsx
-- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
-- [[squareRadius()]] - code - src/components/Glass.tsx
-- [[styles_73]] - code - src/screens/FeedScreen.tsx
-- [[styles_74]] - code - src/screens/GenreScreen.tsx
-- [[styles_75]] - code - src/screens/NotificationsScreen.tsx
-- [[styles_76]] - code - src/screens/StatsScreen.tsx
-- [[styles_77]] - code - src/screens/UserScreen.tsx
-- [[tabBtn()_1]] - code - src/screens/UserScreen.tsx
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
-- [[useContentInsets()]] - code - src/components/FloatingDock.tsx
-- [[useEntered()]] - code - src/nav/SwipeBack.tsx
-- [[useListening()]] - code - src/data/presence.ts
-- [[useNav()]] - code - src/nav/Nav.tsx
+- [[dot-card()]] - code - src/components/collection/globeTexture.ts
+- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
+- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
+- [[dot-face()]] - code - src/components/collection/Globe.tsx
+- [[dot-image()]] - code - src/components/collection/globeTexture.ts
+- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
+- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
+- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
+- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
+- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
+- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
+- [[dot-pop()]] - code - src/components/collection/Globe.tsx
+- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
+- [[dot-raise()]] - code - src/components/collection/Globe.tsx
+- [[dot-settle()]] - code - src/components/collection/Globe.tsx
+- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
+- [[CAPACITY]] - code - src/data/collection.ts
+- [[CollectionItem]] - code - src/data/collection.ts
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[Globe]] - code - src/components/collection/Globe.tsx
+- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
+- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
+- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
+- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
+- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
+- [[PLACES]] - code - src/data/collection.ts
+- [[PLACE_GAP]] - code - src/data/collection.ts
+- [[Place]] - code - src/data/collection.ts
+- [[Props_3]] - code - src/components/collection/Globe.tsx
+- [[RECTS]] - code - src/components/collection/Globe.tsx
+- [[SURF_H]] - code - src/data/collection.ts
+- [[SURF_W]] - code - src/data/collection.ts
+- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
+- [[Thumb()_1]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_5]] - code - src/screens/MyCollectionScreen.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[f()_4]] - code - src/components/collection/globeTexture.ts
+- [[fx()]] - code - src/components/collection/Globe.tsx
+- [[getCollection()]] - code - src/data/collection.ts
+- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
+- [[h()]] - code - src/components/haptics.ts
+- [[haptic()]] - code - src/components/Tap.tsx
+- [[hapticPress()]] - code - src/components/haptics.ts
+- [[hapticSnap()]] - code - src/components/haptics.ts
+- [[hsl()]] - code - src/components/collection/globeTexture.ts
+- [[hueOf()]] - code - src/components/collection/globeTexture.ts
+- [[itemKey()]] - code - src/data/collection.ts
+- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
+- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_3]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_4]] - code - src/screens/MyCollectionScreen.tsx
+- [[read()]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()_2]] - code - src/data/collection.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[songOf()]] - code - src/data/collection.ts
+- [[styles_81]] - code - src/screens/MyCollectionScreen.tsx
+- [[subs_21]] - code - src/data/collection.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[trackOf()]] - code - src/data/collection.ts
+- [[useCollection()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,79 +92,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 53 edges to [[_COMMUNITY_Community 15]]
-- 42 edges to [[_COMMUNITY_Community 10]]
-- 42 edges to [[_COMMUNITY_Community 19]]
-- 35 edges to [[_COMMUNITY_Community 40]]
-- 27 edges to [[_COMMUNITY_Community 9]]
-- 23 edges to [[_COMMUNITY_Community 30]]
-- 20 edges to [[_COMMUNITY_Community 57]]
-- 19 edges to [[_COMMUNITY_Community 34]]
-- 16 edges to [[_COMMUNITY_Community 13]]
-- 15 edges to [[_COMMUNITY_Community 37]]
-- 13 edges to [[_COMMUNITY_Community 18]]
-- 13 edges to [[_COMMUNITY_Community 100]]
-- 11 edges to [[_COMMUNITY_Community 48]]
-- 11 edges to [[_COMMUNITY_Community 51]]
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 10 edges to [[_COMMUNITY_Community 96]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 9 edges to [[_COMMUNITY_Community 68]]
-- 8 edges to [[_COMMUNITY_Community 81]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 73]]
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 114]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 91]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 126]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 39]]
+- 17 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 5]]
+- 13 edges to [[_COMMUNITY_Community 13]]
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 67]]
 - 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 61, connects to 30 communities
-- [[useNav()]] - degree 90, connects to 28 communities
-- [[Nav.tsx]] - degree 56, connects to 27 communities
-- [[UserScreen.tsx]] - degree 60, connects to 25 communities
-- [[useContentInsets()]] - degree 63, connects to 24 communities
+- [[MyCollectionScreen.tsx]] - degree 70, connects to 19 communities
+- [[collection.ts]] - degree 36, connects to 8 communities
+- [[showToast()]] - degree 13, connects to 8 communities
+- [[MyCollectionScreen()]] - degree 25, connects to 7 communities
+- [[Globe.tsx]] - degree 21, connects to 6 communities

@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 127
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
-- [[MaskedView]] - code - src/screens/ArtistScreen.tsx
-- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
-- [[openCard()]] - code - src/screens/ArtistScreen.tsx
-- [[openMore()]] - code - src/screens/ArtistScreen.tsx
-- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[toggleFollow()]] - code - src/screens/ArtistScreen.tsx
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,24 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 43]]
 
 ## Top bridge nodes
-- [[ArtistScreen()]] - degree 33, connects to 13 communities
-- [[shelvesEl()]] - degree 8, connects to 3 communities
-- [[openCard()]] - degree 3, connects to 1 community
-- [[openMore()]] - degree 2, connects to 1 community
-- [[toggleFollow()]] - degree 2, connects to 1 community
+- [[public.comment_likes]] - degree 4, connects to 1 community
+- [[post_comments_same_post]] - degree 3, connects to 1 community
+- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
+- [[post_comments_parent]] - degree 2, connects to 1 community

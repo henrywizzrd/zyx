@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 121"
+community: "Community 79"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_79
 ---
 
 # loadFonts()
@@ -22,4 +22,4 @@ tags:
 - [[ref_assets_fonts_zyxmat_medium_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxmat_regular_ttf]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_79

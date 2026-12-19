@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 27"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_27
 ---
 
 # onBubblePress()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[ZyxDock()]] - `contains` [EXTRACTED]
 - [[goSearch()]] - `calls` [EXTRACTED]
-- [[openPlayer()_1]] - `calls` [EXTRACTED]
+- [[openPlayer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_27
