@@ -19,6 +19,9 @@
 
 ## Log
 
+### 2026-12-19 (evening)
+- The `[build]` commit had skipped the Lab update; an empty `[update]` commit published it. Owner confirmed the Apple glass dock works on his iPhone.
+
 ### 2026-12-19 (later)
 - `ceb72c5` [update] [build]: iOS dock and mini player in the Liquid type use Apple's glass as the native app does (`glassEffect` Clear / Frosted → expo-glass-effect `GlassView` `clear` / `regular`, no tint, no clip, corner radius through the library). The 06–16/12 tries looked solid because of a tint and an `overflow: hidden` clip. `liquidEpoch.ts` is on again, for the dock only ('all' bumps). Lab build run 50466235565 succeeded (artifacts Zyx-ios, Zyx-android).
 
