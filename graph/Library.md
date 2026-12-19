@@ -1,0 +1,86 @@
+---
+source_file: "Packages/ZYXCore/Sources/ZYXCore/Library.swift"
+type: "code"
+community: "Community 9"
+location: "L55"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_9
+---
+
+# Library
+
+## Connections
+- [[dot-add()_1]] - `method` [EXTRACTED]
+- [[dot-addPlays()]] - `method` [EXTRACTED]
+- [[dot-addToCollection()]] - `method` [EXTRACTED]
+- [[dot-cached()]] - `references` [EXTRACTED]
+- [[dot-collection]] - `method` [EXTRACTED]
+- [[dot-collectionIsFull]] - `method` [EXTRACTED]
+- [[dot-createPlaylist()]] - `method` [EXTRACTED]
+- [[dot-deletePlaylist()]] - `method` [EXTRACTED]
+- [[dot-downloads_1]] - `method` [EXTRACTED]
+- [[dot-edit()]] - `method` [EXTRACTED]
+- [[dot-firstArtist()]] - `method` [EXTRACTED]
+- [[dot-history_1]] - `method` [EXTRACTED]
+- [[dot-init()_33]] - `method` [EXTRACTED]
+- [[dot-liked_1]] - `method` [EXTRACTED]
+- [[dot-listening()]] - `references` [EXTRACTED]
+- [[dot-listening()_1]] - `method` [EXTRACTED]
+- [[dot-merge()]] - `method` [EXTRACTED]
+- [[dot-movePlaylist()]] - `method` [EXTRACTED]
+- [[dot-moveSong()]] - `method` [EXTRACTED]
+- [[dot-notePlayed()]] - `method` [EXTRACTED]
+- [[dot-playlist()]] - `method` [EXTRACTED]
+- [[dot-playlistChips()]] - `references` [EXTRACTED]
+- [[dot-plays]] - `method` [EXTRACTED]
+- [[dot-remember()_2]] - `method` [EXTRACTED]
+- [[dot-remove()]] - `method` [EXTRACTED]
+- [[dot-removeFromCollection()]] - `method` [EXTRACTED]
+- [[dot-renamePlaylist()]] - `method` [EXTRACTED]
+- [[dot-secondsThisMonth()_1]] - `method` [EXTRACTED]
+- [[dot-setArtist()]] - `method` [EXTRACTED]
+- [[dot-setDownloaded()]] - `method` [EXTRACTED]
+- [[dot-setDuration()]] - `method` [EXTRACTED]
+- [[dot-setTitle()]] - `method` [EXTRACTED]
+- [[dot-song()_1]] - `method` [EXTRACTED]
+- [[dot-swapInCollection()]] - `method` [EXTRACTED]
+- [[dot-toggleLike()_2]] - `method` [EXTRACTED]
+- [[dot-topArtists()_2]] - `method` [EXTRACTED]
+- [[dot-trimHistory()]] - `method` [EXTRACTED]
+- [[dot-trimHistoryAfterMerge()]] - `method` [EXTRACTED]
+- [[dot-update()]] - `references` [EXTRACTED]
+- [[dot-write()_2]] - `references` [EXTRACTED]
+- [[ArtistListening]] - `contains` [EXTRACTED]
+- [[BackupImport.swift]] - `contains` [EXTRACTED]
+- [[Bool_49]] - `references` [EXTRACTED]
+- [[Codable]] - `implements` [EXTRACTED]
+- [[CollectionLayout.swift]] - `contains` [EXTRACTED]
+- [[Equatable]] - `implements` [EXTRACTED]
+- [[Library.swift]] - `contains` [EXTRACTED]
+- [[LibraryStore]] - `references` [EXTRACTED]
+- [[Play]] - `references` [EXTRACTED]
+- [[Playlist]] - `references` [EXTRACTED]
+- [[Sendable]] - `implements` [EXTRACTED]
+- [[Song_2]] - `references` [EXTRACTED]
+- [[String]] - `references` [EXTRACTED]
+- [[artistNumbersComeFromThePlayLog()]] - `calls` [INFERRED]
+- [[collectionSlots()]] - `calls` [INFERRED]
+- [[downloadsListAndRemoval()]] - `calls` [INFERRED]
+- [[historyCountsPlaysAndOrdersByLastPlay()]] - `calls` [INFERRED]
+- [[historyIsTrimmedButKeptSongsSurvive()]] - `calls` [INFERRED]
+- [[importedPlaylistKeepsRepeats()]] - `calls` [INFERRED]
+- [[likeTogglesAndListsNewestFirst()]] - `calls` [INFERRED]
+- [[mergeAddsOnceAndKeepsLocalFacts()]] - `calls` [INFERRED]
+- [[movingSongsInAPlaylist()]] - `calls` [INFERRED]
+- [[playLogAndStats()]] - `calls` [INFERRED]
+- [[playlistsCreateAddRemoveRenameDelete()]] - `calls` [INFERRED]
+- [[playlistsMoveToAPlaceInTheList()]] - `calls` [INFERRED]
+- [[playsAreLoggedInOrderWithoutRepeats()]] - `calls` [INFERRED]
+- [[rememberFillsOnlyMissingFacts()]] - `calls` [INFERRED]
+- [[survivesAJSONRoundTrip()]] - `calls` [INFERRED]
+- [[swapMovesCards()]] - `calls` [INFERRED]
+- [[titlesAndDurationsIgnoreBadValues()]] - `calls` [INFERRED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,0 +1,17 @@
+---
+source_file: ""
+type: "code"
+community: "Community 80"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_80
+---
+
+# CGRect
+
+## Connections
+- [[dot-path()_2]] - `references` [EXTRACTED]
+- [[LibraryView]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_80
