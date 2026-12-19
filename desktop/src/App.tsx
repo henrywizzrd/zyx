@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { getCurrentWindow } from "@tauri-apps/api/window";
+import { invoke } from "@tauri-apps/api/core";
 import { inTauri, region, rpc, useAccount, type NewTab, type Profile } from "./api";
-import { useLoad, type Ctx, type Page } from "./data";
+import { readPhoneLibrary, useLoad, type Ctx, type Page, type PhoneLibrary } from "./data";
 import { Icon } from "./icons";
 import { clock, useMusic } from "./music";
 import { Feed } from "./pages/feed";
@@ -17,7 +18,7 @@ import { Art, Face, RedDot, Round, Track, Tray } from "./ui";
 const win = () => (inTauri ? getCurrentWindow() : null);
 const SKIP = "zyx.signin.skipped";
 
-const NAV: [Page, string, string][] = [["home", "home", "Home"], ["feed", "feed", "Feed"], ["new", "new", "New"], ["search", "search", "Search"]];
+const NAV: [Page, string, string][] = [["home", "home", "Home"], ["library", "lib", "Library"], ["feed", "feed", "Feed"], ["new", "new", "New"], ["search", "search", "Search"]];
 
 function RailButton({ icon, label, on, onClick, disabled }: { icon: string; label: string; on?: boolean; onClick?: () => void; disabled?: boolean }) {
   return (
@@ -48,6 +49,11 @@ export default function App() {
   const chart = useLoad<NewTab>(`chart-${where}-${chartTry}`, () => rpc<NewTab>("new_tab", { p_source: "youtube", p_region: where }), `zyx.chart.${where}`);
   const me = useLoad<Profile[]>(`me-${account?.user_id ?? ""}`, () => (account ? rpc<Profile[]>("profile_card", { p_user: account.user_id }) : Promise.resolve([])));
   const profile = me.data?.[0];
+  const [phoneTry, setPhoneTry] = useState(0);
+  const phone = useLoad<PhoneLibrary>(`phone-${account?.user_id ?? ""}-${phoneTry}`, async () => {
+    if (!account || !inTauri) return readPhoneLibrary(null);
+    return readPhoneLibrary(await invoke("phone_library"));
+  }, account ? `zyx.phone.${account.user_id}` : undefined);
 
   const toast = useCallback((msg: string) => {
     setToastText(msg);
@@ -84,7 +90,8 @@ export default function App() {
   }, [go]);
 
   const c: Ctx = {
-    music, account, profile, where, chart, go, toast, signOut,
+    music, account, profile, where, chart, go, toast, signOut, phone,
+    retryPhone: () => setPhoneTry((n) => n + 1),
     retryChart: () => setChartTry((n) => n + 1),
     openPlayer: (tab) => setPlayer(tab),
     askSignIn: () => setSigning(true),
@@ -132,7 +139,7 @@ export default function App() {
         </div>
         <div style={{ marginTop: "auto", display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
           <RailButton icon="gear" label="Settings" on={!player && page === "settings"} onClick={() => go("settings")} />
-          <button type="button" aria-label="Library" title="Library" onClick={() => go("library")} className={!player && page === "library" ? "down" : ""}
+          <button type="button" aria-label="Account" title="Account" onClick={() => go("settings")} className=""
             style={{ width: 52, height: 52, borderRadius: 26, display: "flex", alignItems: "center", justifyContent: "center" }}>
             <Face name={name} url={profile?.avatar_url} size={44} grey={!profile?.avatar_url} />
           </button>

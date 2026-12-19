@@ -55,7 +55,7 @@ impl Store {
         let session = std::fs::read(&file).ok().and_then(|b| serde_json::from_slice::<Session>(&b).ok());
         let http = reqwest::Client::builder()
             .user_agent("ZYX-PC")
-            .timeout(std::time::Duration::from_secs(45))
+            .timeout(std::time::Duration::from_secs(20))
             .build()
             .expect("http client");
         Store { http, session: Mutex::new(session), file }
@@ -145,6 +145,32 @@ impl Store {
         Ok(v)
     }
 
+    pub async fn phone_library(&self) -> Result<Value, String> {
+        let Some(s) = self.current() else { return Err("Sign in to see your library from the phone".into()) };
+        if !s.user_id.chars().all(|c| c.is_ascii_hexdigit() || c == '-') {
+            return Err("Sign in again".into());
+        }
+        let token = self.fresh_token().await.unwrap_or(s.access_token.clone());
+        let res = self
+            .http
+            .get(format!("{BASE}/rest/v1/library_backups?select=data,updated_at&user_id=eq.{}", s.user_id))
+            .header("apikey", KEY)
+            .bearer_auth(token)
+            .send()
+            .await
+            .map_err(|e| format!("network error: {e}"))?;
+        let status = res.status().as_u16();
+        let text = res.text().await.map_err(|e| format!("network error: {e}"))?;
+        if status >= 500 {
+            return Err("The ZYX server isn't answering right now".into());
+        }
+        if status >= 400 {
+            return Err(format!("Couldn't read your library ({status})"));
+        }
+        let rows: Value = serde_json::from_str(&text).map_err(|_| "Couldn't read the server's answer".to_string())?;
+        Ok(rows.get(0).cloned().unwrap_or(Value::Null))
+    }
+
     pub async fn sign_in(&self, identifier: &str, password: &str) -> Result<Account, String> {
         let id = identifier.trim();
         if id.is_empty() || password.is_empty() {
@@ -157,6 +183,7 @@ impl Store {
             match (status, v.as_str()) {
                 (200, Some(found)) if !found.is_empty() => email = found.to_string(),
                 (200, _) => return Err("Wrong username or password".into()),
+                (s, _) if s >= 500 => return Err("The ZYX server isn't answering right now. Try again in a few minutes".into()),
                 _ => return Err(format!("Couldn't sign in ({status})")),
             }
         }
@@ -165,6 +192,9 @@ impl Store {
             .await?;
         if status == 400 {
             return Err("Wrong username or password".into());
+        }
+        if status >= 500 {
+            return Err("The ZYX server isn't answering right now. Try again in a few minutes".into());
         }
         if status >= 400 {
             let msg = v.get("msg").or_else(|| v.get("error_description")).and_then(|m| m.as_str()).unwrap_or("server error");

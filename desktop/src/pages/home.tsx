@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { countryName, timeAgo } from "../api";
-import { chartItem, type Ctx } from "../data";
+import { chartItem, isYouTubeId, phoneItem, type Ctx, type PhoneTrack } from "../data";
 import { Icon } from "../icons";
 import { localItem, recentItems, type Item, type Track } from "../music";
 import { Art, Face, Head, Note, Pill, RedDot, Switch, Tray, useSize } from "../ui";
@@ -32,7 +32,20 @@ export function Home({ c }: { c: Ctx }) {
   const tracks = c.music.library.tracks;
   const albums = useMemo(() => groupBy(tracks, (t) => t.album), [tracks]);
   const artists = useMemo(() => groupBy(tracks, (t) => t.artist), [tracks]);
-  const recent = useMemo(() => recentItems().slice(0, 6), [c.music.current?.key]);
+  const ph = c.phone.data;
+  const recent = useMemo(() => {
+    const mine = recentItems().slice(0, 6);
+    if (mine.length || !ph) return mine;
+    return ph.history.filter((t) => isYouTubeId(t.id)).slice(0, 6).map((t) => ({ ...phoneItem(t), at: 0 }));
+  }, [c.music.current?.key, ph]);
+  const phoneTiles: { name: string; list: PhoneTrack[]; art?: string | null; heart?: boolean }[] = ph
+    ? [...(ph.liked.length ? [{ name: "Liked Songs", list: ph.liked, heart: true }] : []), ...ph.playlists.map((p) => ({ name: p.title, list: p.tracks, art: p.cover ?? p.tracks[0]?.thumb }))]
+    : [];
+  const playPhone = (list: PhoneTrack[]) => {
+    const items = list.filter((t) => isYouTubeId(t.id)).map(phoneItem);
+    if (items.length) c.music.start(items, 0);
+    else c.toast("These songs are files on your phone, so they can't play here");
+  };
   const playGroup = (g: Group) => c.music.start(g.tracks.map(localItem), 0);
   const [heroRef, hs] = useSize<HTMLElement>();
   const coverSize = Math.round(Math.max(120, Math.min(260, hs.h - 130, hs.w * 0.3)));
@@ -110,6 +123,19 @@ export function Home({ c }: { c: Ctx }) {
                 </button>
               ))}
             </div>
+          ) : phoneTiles.length ? (
+            <div style={{ flex: 1, minHeight: 0, padding: "0 20px 20px", display: "grid", gridTemplateColumns: "1fr 1fr", gridAutoRows: "minmax(0,1fr)", gap: 10 }}>
+              {phoneTiles.slice(0, 6).map((g, k) => (
+                <button key={g.name + k} className="down press" onClick={() => playPhone(g.list)}
+                  style={{ borderRadius: 18, display: "flex", alignItems: "center", gap: 12, padding: 6, textAlign: "left", minHeight: 0, overflow: "hidden" }}>
+                  {g.heart ? <div style={{ width: 52, height: 52, borderRadius: 12, background: "#5B3FD0", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", flex: "none" }}><Icon name="heart" size={22} /></div> : <Art src={g.art} seed={k + 2} size={52} r={12} />}
+                  <div style={{ minWidth: 0 }}>
+                    <div className="el" style={{ fontSize: 15, fontWeight: 700 }}>{g.name}</div>
+                    <div className="dim" style={{ fontSize: 12 }}>{g.list.length} songs</div>
+                  </div>
+                </button>
+              ))}
+            </div>
           ) : (
             <div style={{ padding: "0 24px" }}>
               <Note>Pick the folder you keep your songs in. ZYX reads them on this PC; nothing is uploaded.</Note>
@@ -144,7 +170,7 @@ export function Home({ c }: { c: Ctx }) {
                 <div className="el" style={{ fontSize: 15, fontWeight: 700 }}>{r.title}</div>
                 <div className="el dim" style={{ fontSize: 12 }}>{r.artist || "Unknown artist"}</div>
               </div>
-              <span className="faint" style={{ fontSize: 12 }}>{timeAgo(new Date(r.at).toISOString())}</span>
+              <span className="faint" style={{ fontSize: 12 }}>{r.at ? timeAgo(new Date(r.at).toISOString()) : "phone"}</span>
             </button>
           )) : <Note>Songs you play show up here.</Note>}
           {!recent.length && <div className="dim" style={{ display: "flex", gap: 8, alignItems: "center", fontSize: 13, padding: "0 8px" }}><Icon name="play" size={12} />Press play on any song to start.</div>}

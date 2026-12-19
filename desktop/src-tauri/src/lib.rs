@@ -30,6 +30,11 @@ async fn rpc(store: State<'_, Store>, name: String, body: Value) -> Result<Value
 }
 
 #[tauri::command]
+async fn phone_library(store: State<'_, Store>) -> Result<Value, String> {
+    store.phone_library().await
+}
+
+#[tauri::command]
 fn music_library(audio: State<'_, Audio>) -> Library {
     audio.library()
 }
@@ -106,7 +111,8 @@ pub fn run() {
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![
-            account, sign_in, sign_out, rpc, music_library, music_scan, music_cover, music_play, music_toggle, music_seek,
+            account, sign_in, sign_out, rpc,
+            phone_library, music_library, music_scan, music_cover, music_play, music_toggle, music_seek,
             music_volume, music_status, yt_fetch, yt_body, yt_play, yt_play_kept, yt_log
         ])
         .run(tauri::generate_context!())
