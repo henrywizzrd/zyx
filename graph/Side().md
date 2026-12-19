@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/library.tsx"
 type: "code"
-community: "Community 1"
-location: "L127"
+community: "Community 0"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # Side()
@@ -17,4 +17,4 @@ tags:
 - [[Note()]] - `calls` [EXTRACTED]
 - [[library.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

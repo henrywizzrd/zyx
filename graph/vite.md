@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Community 5"
+community: "Community 3"
 location: "L24"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_3
 ---
 
 # vite
@@ -16,4 +16,4 @@ tags:
 - [[vite.config.ts]] - `imports_from` [EXTRACTED]
 - [[vite@8.4.4]] - `declares` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_3

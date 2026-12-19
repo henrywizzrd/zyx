@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/home.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # home.tsx
@@ -22,6 +22,7 @@ tags:
 - [[Icon()]] - `imports` [EXTRACTED]
 - [[Item]] - `imports` [EXTRACTED]
 - [[Note()]] - `imports` [EXTRACTED]
+- [[PhoneTrack]] - `imports` [EXTRACTED]
 - [[Pill()]] - `imports` [EXTRACTED]
 - [[RedDot()]] - `imports` [EXTRACTED]
 - [[Switch()]] - `imports` [EXTRACTED]
@@ -34,10 +35,12 @@ tags:
 - [[data.ts]] - `imports_from` [EXTRACTED]
 - [[groupBy()]] - `contains` [EXTRACTED]
 - [[icons.tsx]] - `imports_from` [EXTRACTED]
+- [[isYouTubeId()]] - `imports` [EXTRACTED]
 - [[library.tsx]] - `imports_from` [EXTRACTED]
 - [[localItem()]] - `imports` [EXTRACTED]
 - [[music.ts]] - `imports_from` [EXTRACTED]
 - [[new.tsx]] - `imports_from` [EXTRACTED]
+- [[phoneItem()]] - `imports` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[recentItems()]] - `imports` [EXTRACTED]
 - [[search.tsx]] - `imports_from` [EXTRACTED]
@@ -45,4 +48,4 @@ tags:
 - [[ui.tsx]] - `imports_from` [EXTRACTED]
 - [[useSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

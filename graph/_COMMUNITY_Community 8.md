@@ -1,27 +1,32 @@
 ---
 type: community
-members: 14
+members: 19
 ---
 
 # Community 8
 
-**Members:** 14 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[compilerOptions]] - code - tsconfig.json
-- [[include]] - code - tsconfig.json
-- [[isolatedModules]] - code - tsconfig.json
-- [[jsx]] - code - tsconfig.json
-- [[lib]] - code - tsconfig.json
-- [[module]] - code - tsconfig.json
-- [[moduleResolution]] - code - tsconfig.json
-- [[noUnusedLocals]] - code - tsconfig.json
-- [[noUnusedParameters]] - code - tsconfig.json
-- [[skipLibCheck]] - code - tsconfig.json
-- [[strict]] - code - tsconfig.json
-- [[target]] - code - tsconfig.json
-- [[tsconfig.json]] - code - tsconfig.json
-- [[types]] - code - tsconfig.json
+- [[dot-library()]] - code - src-tauri/src/audio.rs
+- [[dot-scan()]] - code - src-tauri/src/audio.rs
+- [[dot-status()]] - code - src-tauri/src/audio.rs
+- [[EXTENSIONS]] - code - src-tauri/src/audio.rs
+- [[Library_1]] - code - src-tauri/src/audio.rs
+- [[Mutex_2]] - code
+- [[Status_1]] - code - src-tauri/src/audio.rs
+- [[Track_1]] - code - src-tauri/src/audio.rs
+- [[arc]] - concept
+- [[audio.rs]] - code - src-tauri/src/audio.rs
+- [[devicesinkbuilder]] - concept
+- [[duration]] - concept
+- [[file]] - concept
+- [[mpsc]] - concept
+- [[ordering]] - concept
+- [[path]] - concept
+- [[prelude]] - concept
+- [[read_track()]] - code - src-tauri/src/audio.rs
+- [[walk()]] - code - src-tauri/src/audio.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,3 +34,15 @@ members: 14
 TABLE source_file, type FROM #community/Community_8
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+
+## Top bridge nodes
+- [[audio.rs]] - degree 23, connects to 2 communities
+- [[Library_1]] - degree 5, connects to 1 community
+- [[dot-scan()]] - degree 4, connects to 1 community
+- [[dot-library()]] - degree 2, connects to 1 community
+- [[dot-status()]] - degree 2, connects to 1 community

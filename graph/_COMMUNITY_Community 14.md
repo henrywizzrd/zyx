@@ -1,15 +1,20 @@
 ---
 type: community
-members: 2
+members: 7
 ---
 
 # Community 14
 
-**Members:** 2 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[main()_1]] - code - src-tauri/src/main.rs
-- [[main.rs]] - code - src-tauri/src/main.rs
+- [[Fill]] - code - src/glass.tsx
+- [[GlassMode]] - code - src/glass.tsx
+- [[Panel()]] - code - src/glass.tsx
+- [[displacementMap()]] - code - src/glass.tsx
+- [[glass.tsx]] - code - src/glass.tsx
+- [[mapCache]] - code - src/glass.tsx
+- [[v()]] - code - src/glass.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +22,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_14
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[glass.tsx]] - degree 6, connects to 1 community

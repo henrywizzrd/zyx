@@ -33,6 +33,15 @@
 
 - Apple's chart gives title, artist, album and artwork, no YouTube id. To play: search YouTube Music for "title artist", take the best song match, remember the pair so the next play skips the search. Show which video was picked. A wrong match must be easy to report.
 
+## Server
+
+- Database near the Free limit (433 / 500 MB) and the organization over its quota until 2027-01-13: upgrade or trim (owner decides; ask before touching Storage, never `lab-updates`).
+- Cause of the 2026-12-19 outage unknown.
+
+## Sync
+
+- PC reads the phone backup only. Writing likes and playlists made on PC back to the account needs a merge rule with the phone; not designed.
+
 ## Later
 
 - Google sign-in.

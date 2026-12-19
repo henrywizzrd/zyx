@@ -1,12 +1,12 @@
 ---
 source_file: "src/smoke.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # Smoke()
@@ -16,4 +16,4 @@ tags:
 - [[player.tsx]] - `imports` [EXTRACTED]
 - [[smoke.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

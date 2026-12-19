@@ -1,12 +1,12 @@
 ---
 source_file: "src/glass.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 14"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_14
 ---
 
 # mapCache
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_14

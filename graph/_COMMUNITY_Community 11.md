@@ -1,18 +1,27 @@
 ---
 type: community
-members: 5
+members: 14
 ---
 
 # Community 11
 
-**Members:** 5 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Build]] - document - README.md
-- [[Milestone 0 glass test]] - document - README.md
-- [[README]] - document - README.md
-- [[Run locally (needs Rust and the Visual Studio C++ build tools)]] - document - README.md
-- [[ZYX PC]] - document - README.md
+- [[compilerOptions]] - code - tsconfig.json
+- [[include]] - code - tsconfig.json
+- [[isolatedModules]] - code - tsconfig.json
+- [[jsx]] - code - tsconfig.json
+- [[lib]] - code - tsconfig.json
+- [[module]] - code - tsconfig.json
+- [[moduleResolution]] - code - tsconfig.json
+- [[noUnusedLocals]] - code - tsconfig.json
+- [[noUnusedParameters]] - code - tsconfig.json
+- [[skipLibCheck]] - code - tsconfig.json
+- [[strict]] - code - tsconfig.json
+- [[target]] - code - tsconfig.json
+- [[tsconfig.json]] - code - tsconfig.json
+- [[types]] - code - tsconfig.json
 
 ## Live Query (requires Dataview plugin)
 

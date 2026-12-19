@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Community 5"
+community: "Community 3"
 location: "L19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_3
 ---
 
 # @tauri-apps/cli
@@ -15,4 +15,4 @@ tags:
 - [[@tauri-appscli@2.13.1]] - `declares` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_5
+#graphify/concept #graphify/EXTRACTED #community/Community_3

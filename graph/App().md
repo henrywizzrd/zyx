@@ -1,12 +1,12 @@
 ---
 source_file: "src/App.tsx"
 type: "code"
-community: "Community 1"
-location: "L31"
+community: "Community 0"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # App()
@@ -32,10 +32,11 @@ tags:
 - [[Tray()]] - `calls` [EXTRACTED]
 - [[clock()]] - `calls` [EXTRACTED]
 - [[main.tsx]] - `imports` [EXTRACTED]
+- [[readPhoneLibrary()]] - `calls` [EXTRACTED]
 - [[region()]] - `calls` [EXTRACTED]
 - [[rpc()]] - `calls` [EXTRACTED]
 - [[useAccount()]] - `calls` [EXTRACTED]
 - [[useLoad()]] - `calls` [EXTRACTED]
 - [[useMusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

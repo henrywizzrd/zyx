@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 6
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[$schema_1]] - code - src-tauri/tauri.conf.json
-- [[active]] - code - src-tauri/tauri.conf.json
-- [[app]] - code - src-tauri/tauri.conf.json
-- [[beforeBuildCommand]] - code - src-tauri/tauri.conf.json
-- [[beforeDevCommand]] - code - src-tauri/tauri.conf.json
-- [[build_2]] - code - src-tauri/tauri.conf.json
-- [[bundle]] - code - src-tauri/tauri.conf.json
-- [[csp]] - code - src-tauri/tauri.conf.json
-- [[devUrl]] - code - src-tauri/tauri.conf.json
-- [[frontendDist]] - code - src-tauri/tauri.conf.json
-- [[icon]] - code - src-tauri/tauri.conf.json
-- [[identifier_1]] - code - src-tauri/tauri.conf.json
-- [[installMode]] - code - src-tauri/tauri.conf.json
-- [[nsis]] - code - src-tauri/tauri.conf.json
-- [[productName]] - code - src-tauri/tauri.conf.json
-- [[security]] - code - src-tauri/tauri.conf.json
-- [[targets]] - code - src-tauri/tauri.conf.json
-- [[tauri.conf.json]] - code - src-tauri/tauri.conf.json
-- [[version_1]] - code - src-tauri/tauri.conf.json
-- [[windows_1]] - code - src-tauri/tauri.conf.json
-- [[windows_2]] - code - src-tauri/tauri.conf.json
+- [[Library_2]] - code
+- [[Response]] - code
+- [[State]] - code
+- [[Status_2]] - code
+- [[Value_1]] - code
+- [[account()]] - code - src-tauri/src/lib.rs
+- [[lib.rs]] - code - src-tauri/src/lib.rs
+- [[manager]] - concept
+- [[music_cover()]] - code - src-tauri/src/lib.rs
+- [[music_library()]] - code - src-tauri/src/lib.rs
+- [[music_play()]] - code - src-tauri/src/lib.rs
+- [[music_scan()]] - code - src-tauri/src/lib.rs
+- [[music_seek()]] - code - src-tauri/src/lib.rs
+- [[music_status()]] - code - src-tauri/src/lib.rs
+- [[music_toggle()]] - code - src-tauri/src/lib.rs
+- [[music_volume()]] - code - src-tauri/src/lib.rs
+- [[phone_library()]] - code - src-tauri/src/lib.rs
+- [[rpc()_1]] - code - src-tauri/src/lib.rs
+- [[run()]] - code - src-tauri/src/lib.rs
+- [[sign_in()]] - code - src-tauri/src/lib.rs
+- [[sign_out()]] - code - src-tauri/src/lib.rs
+- [[yt_body()]] - code - src-tauri/src/lib.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,3 +37,16 @@ members: 21
 TABLE source_file, type FROM #community/Community_6
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+
+## Top bridge nodes
+- [[lib.rs]] - degree 30, connects to 4 communities
+- [[State]] - degree 19, connects to 2 communities
+- [[account()]] - degree 4, connects to 1 community
+- [[music_cover()]] - degree 4, connects to 1 community
+- [[music_library()]] - degree 4, connects to 1 community

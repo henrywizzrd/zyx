@@ -1,12 +1,12 @@
 ---
 source_file: "docs/task-youtube-playback.md"
 type: "document"
-community: "Community 4"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # Task: YouTube playback in ZYX PC
@@ -19,4 +19,4 @@ tags:
 - [[What already works on phones (reuse it, don't reinvent it)]] - `contains` [EXTRACTED]
 - [[task-youtube-playback]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_4
+#graphify/document #graphify/EXTRACTED #community/Community_1

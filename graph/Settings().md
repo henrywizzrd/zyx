@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/settings.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 9"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_9
 ---
 
 # Settings()
@@ -25,4 +25,4 @@ tags:
 - [[settings.tsx]] - `contains` [EXTRACTED]
 - [[useLog()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_9

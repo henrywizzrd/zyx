@@ -1,12 +1,12 @@
 ---
 source_file: "package.json"
 type: "concept"
-community: "Community 4"
+community: "Community 1"
 location: "L16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # youtubei.js
@@ -17,4 +17,4 @@ tags:
 - [[youtube.ts]] - `imports_from` [EXTRACTED]
 - [[youtubei.js@18.3.0]] - `declares` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_4
+#graphify/concept #graphify/EXTRACTED #community/Community_1

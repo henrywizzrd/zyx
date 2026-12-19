@@ -46,6 +46,11 @@ So: codegraph for impact and callers, graphify for the picture. Neither document
 
 ## Log
 
+### 2026-12-19 — server outage; Library on the rail; phone library
+
+- Supabase was down from about 10:00 to 14:26 (Vietnam time): almost every request timed out, Postgres refused connections. The owner restarted the project and it came back. Cause not found. Database is 433 MB of the Free plan's 500 MB (largest: `library_backups` 166 MB, `device_logs` 120 MB, `shared_playlists` 46 MB). The organization is over the Free quota (cached egress 192 %, log ingestion 165 %, storage 98 %); grace period ends 2027-01-13, after which requests get 402.
+- Build `89ad610` (run 50460373037, success): Library on the rail (the avatar now opens Settings); the phone library read from `library_backups` (Liked Songs, playlists, recent plays) shown in Library and on Home; songs whose id is not a YouTube id are files on the phone and show as "On your phone only". Read only: nothing is written back yet. Sign-in waits 20 s at most and says when the server is down.
+
 ### 2026-12-19 — Dot built into the app, test build
 
 - Asked to build and get a test copy. The UI was rewritten to the Dot mocks (commit `91f970d` on `pc`, build run 50457094476, success).

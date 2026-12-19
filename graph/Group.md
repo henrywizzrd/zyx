@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/home.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # Group
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[home.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

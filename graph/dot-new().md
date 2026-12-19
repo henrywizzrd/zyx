@@ -1,17 +1,17 @@
 ---
-source_file: "src-tauri/src/account.rs"
+source_file: "src-tauri/src/audio.rs"
 type: "code"
-community: "Community 0"
-location: "L53"
+community: "Community 10"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_10
 ---
 
 # .new()
 
 ## Connections
-- [[Store]] - `method` [EXTRACTED]
+- [[Audio]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_10

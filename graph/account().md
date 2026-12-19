@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/lib.rs"
 type: "code"
-community: "Community 0"
+community: "Community 6"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_6
 ---
 
 # account()
@@ -17,4 +17,4 @@ tags:
 - [[lib.rs]] - `contains` [EXTRACTED]
 - [[sign_in()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_6

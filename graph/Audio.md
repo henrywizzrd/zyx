@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/audio.rs"
 type: "code"
-community: "Community 0"
+community: "Community 10"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_10
 ---
 
 # Audio
@@ -16,7 +16,7 @@ tags:
 - [[dot-cover()]] - `method` [EXTRACTED]
 - [[dot-is_current()]] - `method` [EXTRACTED]
 - [[dot-library()]] - `method` [EXTRACTED]
-- [[dot-new()_1]] - `method` [EXTRACTED]
+- [[dot-new()]] - `method` [EXTRACTED]
 - [[dot-play()_1]] - `references` [EXTRACTED]
 - [[dot-play()]] - `method` [EXTRACTED]
 - [[dot-play_decoder()]] - `method` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[yt_play()]] - `references` [EXTRACTED]
 - [[yt_play_kept()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_10

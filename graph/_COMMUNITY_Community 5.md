@@ -8,29 +8,29 @@ members: 23
 **Members:** 23 nodes
 
 ## Members
-- [[@tauri-appscli]] - concept - package.json
-- [[@tauri-appscli@2.13.1]] - code - package.json
-- [[@typesreact]] - concept - package.json
-- [[@typesreact-dom]] - concept - package.json
-- [[@typesreact-dom@19.3.0]] - code - package.json
-- [[@typesreact@19.3.4]] - code - package.json
-- [[@vitejsplugin-react]] - concept - package.json
-- [[@vitejsplugin-react@6.3.1]] - code - package.json
-- [[build_1]] - code - package.json
-- [[dev]] - code - package.json
-- [[devDependencies]] - code - package.json
-- [[name]] - code - package.json
-- [[package.json]] - code - package.json
-- [[private]] - code - package.json
-- [[scripts]] - code - package.json
-- [[tauri]] - code - package.json
-- [[type]] - code - package.json
-- [[typescript]] - concept - package.json
-- [[typescript@7.1.2]] - code - package.json
-- [[version]] - code - package.json
-- [[vite]] - concept - package.json
-- [[vite.config.ts]] - code - vite.config.ts
-- [[vite@8.4.4]] - code - package.json
+- [[dot-fail()]] - code - src-tauri/src/youtube.rs
+- [[dot-have()]] - code - src-tauri/src/youtube.rs
+- [[dot-play()_1]] - code - src-tauri/src/youtube.rs
+- [[dot-push()]] - code - src-tauri/src/youtube.rs
+- [[dot-read()]] - code - src-tauri/src/youtube.rs
+- [[dot-seek()_1]] - code - src-tauri/src/youtube.rs
+- [[CHUNK]] - code - src-tauri/src/youtube.rs
+- [[Client_2]] - code
+- [[Condvar]] - code
+- [[MAX_BYTES]] - code - src-tauri/src/youtube.rs
+- [[Mutex_1]] - code
+- [[Read]] - code
+- [[Seek]] - code
+- [[SeekFrom]] - code
+- [[Shared]] - code - src-tauri/src/youtube.rs
+- [[StreamReader]] - code - src-tauri/src/youtube.rs
+- [[Way]] - code - src-tauri/src/youtube.rs
+- [[async_runtime_as_rt]] - concept
+- [[hashmap]] - concept
+- [[hide_picture()]] - code - src-tauri/src/youtube.rs
+- [[note_to()]] - code - src-tauri/src/youtube.rs
+- [[piece()]] - code - src-tauri/src/youtube.rs
+- [[youtube.rs]] - code - src-tauri/src/youtube.rs
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,8 +40,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[package.json]] - degree 18, connects to 2 communities
+- [[youtube.rs]] - degree 27, connects to 5 communities
+- [[dot-play()_1]] - degree 11, connects to 3 communities
+- [[Shared]] - degree 9, connects to 1 community
+- [[note_to()]] - degree 6, connects to 1 community
+- [[Mutex_1]] - degree 5, connects to 1 community

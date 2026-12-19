@@ -1,14 +1,18 @@
 ---
 type: community
-members: 1
+members: 5
 ---
 
 # Community 15
 
-**Members:** 1 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[zyx-pc]] - code - src-tauri/Cargo.toml
+- [[Build]] - document - README.md
+- [[Milestone 0 glass test]] - document - README.md
+- [[README]] - document - README.md
+- [[Run locally (needs Rust and the Visual Studio C++ build tools)]] - document - README.md
+- [[ZYX PC]] - document - README.md
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/App.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # App.tsx
@@ -26,6 +26,7 @@ tags:
 - [[New()]] - `imports` [EXTRACTED]
 - [[NewTab]] - `imports` [EXTRACTED]
 - [[Page]] - `imports` [EXTRACTED]
+- [[PhoneLibrary]] - `imports` [EXTRACTED]
 - [[Player()]] - `imports` [EXTRACTED]
 - [[Profile]] - `imports` [EXTRACTED]
 - [[RailButton()]] - `contains` [EXTRACTED]
@@ -49,6 +50,7 @@ tags:
 - [[new.tsx]] - `imports_from` [EXTRACTED]
 - [[player.tsx]] - `imports_from` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
+- [[readPhoneLibrary()]] - `imports` [EXTRACTED]
 - [[region()]] - `imports` [EXTRACTED]
 - [[rpc()]] - `imports` [EXTRACTED]
 - [[search.tsx]] - `imports_from` [EXTRACTED]
@@ -60,4 +62,4 @@ tags:
 - [[useMusic()]] - `imports` [EXTRACTED]
 - [[win()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

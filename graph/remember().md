@@ -1,12 +1,12 @@
 ---
 source_file: "src/music.ts"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # remember()
@@ -16,4 +16,4 @@ tags:
 - [[readJSON()]] - `calls` [EXTRACTED]
 - [[useMusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

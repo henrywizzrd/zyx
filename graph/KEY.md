@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/account.rs"
 type: "code"
-community: "Community 3"
+community: "Community 4"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_4
 ---
 
 # KEY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[account.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_4

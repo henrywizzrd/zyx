@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 7
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-askSignIn()]] - code - src/data.ts
-- [[dot-go()]] - code - src/data.ts
-- [[dot-openPlayer()]] - code - src/data.ts
-- [[dot-retryChart()]] - code - src/data.ts
-- [[dot-signOut()]] - code - src/data.ts
-- [[dot-toast()]] - code - src/data.ts
-- [[Ctx]] - code - src/data.ts
-- [[NAV_1]] - code - src/pages/settings.tsx
-- [[Row()]] - code - src/pages/settings.tsx
-- [[Section]] - code - src/pages/settings.tsx
-- [[Settings()]] - code - src/pages/settings.tsx
-- [[Theme()]] - code - src/pages/settings.tsx
-- [[Track()]] - code - src/ui.tsx
-- [[at()_1]] - code - src/ui.tsx
-- [[box()]] - code - src/pages/settings.tsx
-- [[logText()]] - code - src/log.ts
-- [[settings.tsx]] - code - src/pages/settings.tsx
-- [[useLog()]] - code - src/log.ts
+- [[$schema_1]] - code - src-tauri/tauri.conf.json
+- [[active]] - code - src-tauri/tauri.conf.json
+- [[app]] - code - src-tauri/tauri.conf.json
+- [[beforeBuildCommand]] - code - src-tauri/tauri.conf.json
+- [[beforeDevCommand]] - code - src-tauri/tauri.conf.json
+- [[build_2]] - code - src-tauri/tauri.conf.json
+- [[bundle]] - code - src-tauri/tauri.conf.json
+- [[csp]] - code - src-tauri/tauri.conf.json
+- [[devUrl]] - code - src-tauri/tauri.conf.json
+- [[frontendDist]] - code - src-tauri/tauri.conf.json
+- [[icon]] - code - src-tauri/tauri.conf.json
+- [[identifier_1]] - code - src-tauri/tauri.conf.json
+- [[installMode]] - code - src-tauri/tauri.conf.json
+- [[nsis]] - code - src-tauri/tauri.conf.json
+- [[productName]] - code - src-tauri/tauri.conf.json
+- [[security]] - code - src-tauri/tauri.conf.json
+- [[targets]] - code - src-tauri/tauri.conf.json
+- [[tauri.conf.json]] - code - src-tauri/tauri.conf.json
+- [[version_1]] - code - src-tauri/tauri.conf.json
+- [[windows_1]] - code - src-tauri/tauri.conf.json
+- [[windows_2]] - code - src-tauri/tauri.conf.json
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,14 +36,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_7
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-
-## Top bridge nodes
-- [[settings.tsx]] - degree 20, connects to 2 communities
-- [[Ctx]] - degree 15, connects to 2 communities
-- [[Settings()]] - degree 12, connects to 1 community
-- [[Track()]] - degree 7, connects to 1 community
-- [[logText()]] - degree 3, connects to 1 community

@@ -1,60 +1,51 @@
 ---
 type: community
-members: 47
+members: 38
 ---
 
 # Community 2
 
-**Members:** 47 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[@tauri-appsapi]] - concept - package.json
-- [[@tauri-appsapi@2.13.0]] - code - package.json
-- [[@tauri-appsplugin-dialog]] - concept - package.json
-- [[@tauri-appsplugin-dialog@2.9.0]] - code - package.json
-- [[ACCENT]] - code - src/smoke.tsx
 - [[Account]] - code - src/api.ts
-- [[BASE]] - code - src/smoke.tsx
 - [[ChartSong]] - code - src/api.ts
-- [[Item]] - code - src/music.ts
-- [[Library]] - code - src/music.ts
+- [[Count()]] - code - src/pages/feed.tsx
+- [[Dump]] - code - src/data.ts
+- [[Feed()]] - code - src/pages/feed.tsx
 - [[Listening]] - code - src/data.ts
 - [[Loaded]] - code - src/data.ts
-- [[Music_1]] - code - src/music.ts
 - [[NewTab]] - code - src/api.ts
 - [[Online]] - code - src/data.ts
 - [[Page]] - code - src/data.ts
+- [[PhoneLibrary]] - code - src/data.ts
+- [[PhoneList]] - code - src/data.ts
 - [[Post]] - code - src/api.ts
+- [[PostCard()]] - code - src/pages/feed.tsx
 - [[Profile]] - code - src/api.ts
-- [[RGB]] - code - src/smoke.tsx
-- [[Repeat]] - code - src/music.ts
-- [[Status]] - code - src/music.ts
-- [[Track]] - code - src/music.ts
+- [[ShareCard()]] - code - src/pages/feed.tsx
+- [[TINTS]] - code - src/ui.tsx
+- [[Wave()]] - code - src/ui.tsx
 - [[ZONES]] - code - src/api.ts
 - [[api.ts]] - code - src/api.ts
-- [[coverURL()]] - code - src/music.ts
-- [[covers]] - code - src/music.ts
+- [[cleanError()]] - code - src/data.ts
 - [[data.ts]] - code - src/data.ts
-- [[dependencies]] - code - package.json
-- [[idle]] - code - src/music.ts
+- [[feed.tsx]] - code - src/pages/feed.tsx
+- [[hashOf()]] - code - src/ui.tsx
 - [[inTauri]] - code - src/api.ts
 - [[lines]] - code - src/log.ts
 - [[log.ts]] - code - src/log.ts
-- [[main.tsx]] - code - src/main.tsx
-- [[music.ts]] - code - src/music.ts
-- [[playCounts()]] - code - src/music.ts
+- [[pick()]] - code - src/data.ts
+- [[playMatch()]] - code - src/pages/feed.tsx
 - [[react]] - concept - package.json
-- [[react-dom]] - concept - package.json
-- [[react-dom@19.3.1]] - code - package.json
-- [[react@19.3.1]] - code - package.json
-- [[readJSON()]] - code - src/music.ts
-- [[refstylesheetsrcdot.css]] - concept
-- [[refstylesheetsrcstyles.css]] - concept
-- [[remember()]] - code - src/music.ts
-- [[smoke.tsx]] - code - src/smoke.tsx
+- [[readPhoneLibrary()]] - code - src/data.ts
+- [[rpc()]] - code - src/api.ts
+- [[submit()]] - code - src/pages/signin.tsx
 - [[subs]] - code - src/log.ts
 - [[t0]] - code - src/log.ts
-- [[useCover()]] - code - src/music.ts
+- [[timeAgo()]] - code - src/api.ts
+- [[useLoad()]] - code - src/data.ts
+- [[useWidth()]] - code - src/ui.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,15 +55,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 59 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 78 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[react]] - degree 17, connects to 4 communities
-- [[data.ts]] - degree 28, connects to 3 communities
+- [[react]] - degree 17, connects to 6 communities
+- [[feed.tsx]] - degree 38, connects to 4 communities
+- [[data.ts]] - degree 36, connects to 3 communities
+- [[api.ts]] - degree 22, connects to 3 communities
 - [[log.ts]] - degree 16, connects to 3 communities
-- [[@tauri-appsapi]] - degree 7, connects to 3 communities
-- [[music.ts]] - degree 33, connects to 2 communities

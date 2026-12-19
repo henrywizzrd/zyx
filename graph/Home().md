@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/home.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # Home()
@@ -28,9 +28,12 @@ tags:
 - [[countryName()]] - `calls` [EXTRACTED]
 - [[groupBy()]] - `calls` [EXTRACTED]
 - [[home.tsx]] - `contains` [EXTRACTED]
+- [[isYouTubeId()]] - `calls` [EXTRACTED]
+- [[phoneItem()]] - `calls` [EXTRACTED]
 - [[playGroup()]] - `contains` [EXTRACTED]
+- [[playPhone()]] - `contains` [EXTRACTED]
 - [[recentItems()]] - `calls` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 - [[useSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

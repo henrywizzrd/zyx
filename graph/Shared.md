@@ -1,12 +1,12 @@
 ---
 source_file: "src-tauri/src/youtube.rs"
 type: "code"
-community: "Community 0"
+community: "Community 5"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_5
 ---
 
 # Shared
@@ -17,9 +17,9 @@ tags:
 - [[dot-push()]] - `method` [EXTRACTED]
 - [[dot-start()]] - `references` [EXTRACTED]
 - [[Condvar]] - `references` [EXTRACTED]
-- [[Mutex]] - `references` [EXTRACTED]
+- [[Mutex_1]] - `references` [EXTRACTED]
 - [[StreamReader]] - `references` [EXTRACTED]
 - [[YouTube]] - `references` [EXTRACTED]
 - [[youtube.rs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_5

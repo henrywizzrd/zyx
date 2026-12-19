@@ -1,12 +1,12 @@
 ---
 source_file: "src/pages/search.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # saveRecent()
@@ -16,4 +16,4 @@ tags:
 - [[keep()]] - `calls` [EXTRACTED]
 - [[search.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0
