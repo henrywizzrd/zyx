@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 92
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[db_2]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs_7]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_3]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MaskedView_12]] - code - src/components/Glass.tsx
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[ref_react_native_gesture_handler]] - concept
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[styles_91]] - code - src/components/MiniPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +32,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 16, connects to 3 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 16 communities
+- [[ref_react_native_gesture_handler]] - degree 21, connects to 15 communities
+- [[MiniPlayer()]] - degree 12, connects to 6 communities
+- [[prewarmPlayer()]] - degree 9, connects to 5 communities
+- [[ArtSlab()]] - degree 9, connects to 4 communities

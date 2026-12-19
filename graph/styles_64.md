@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/GlassLab.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 53"
-location: "L130"
+community: "Community 52"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_52
 ---
 
 # styles
 
 ## Connections
-- [[GlassLab.tsx]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_52

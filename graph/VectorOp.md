@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 17"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_17
 ---
 
 # VectorOp
@@ -17,4 +17,4 @@ tags:
 - [[PlayerIcons.tsx]] - `imports` [EXTRACTED]
 - [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_17

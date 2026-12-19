@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
 community: "Community 58"
-location: "L470"
+location: "L513"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_58

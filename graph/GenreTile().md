@@ -15,11 +15,11 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[iconFor()]] - `calls` [EXTRACTED]
-- [[rgbOf()]] - `calls` [EXTRACTED]
+- [[rgbOf()_1]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 

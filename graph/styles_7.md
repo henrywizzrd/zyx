@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 12"
-location: "L739"
+community: "Community 113"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_113
 ---
 
 # styles
 
 ## Connections
-- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[GlassLab.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_113

@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 116
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[subs_2]] - code - src/data/alexEyes.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,23 +28,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 12 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[alexEyes.ts]] - degree 16, connects to 9 communities
-- [[scrollContext.tsx]] - degree 13, connects to 7 communities
-- [[alexScroll]] - degree 4, connects to 2 communities
-- [[AlexReaction]] - degree 2, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 4 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 1 community

@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 121
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Rgb]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[add()_1]] - code - src/components/PostComposer.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[sb()]] - code - src/data/sharedSync.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,17 +27,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[smokeTones.ts]] - degree 16, connects to 7 communities
-- [[smokePalette()]] - degree 5, connects to 2 communities
-- [[SMOKE_TONES]] - degree 3, connects to 2 communities
-- [[SMOKE_COLORS]] - degree 2, connects to 1 community
+- [[getPlaylistTracks()]] - degree 18, connects to 10 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
+- [[myTracks()]] - degree 6, connects to 4 communities
+- [[coverUrl()]] - degree 7, connects to 2 communities

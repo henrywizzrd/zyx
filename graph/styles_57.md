@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 47"
-location: "L236"
+community: "Community 45"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_45
 ---
 
 # styles
 
 ## Connections
-- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
+- [[LoopPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_45

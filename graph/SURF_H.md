@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 4"
+community: "Community 1"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # SURF_H
@@ -16,4 +16,4 @@ tags:
 - [[collection.ts]] - `contains` [EXTRACTED]
 - [[globeTexture.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 8"
+community: "Community 6"
 location: "L997"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_6
 ---
 
 # sync()
 
 ## Connections
 - [[applyMode()]] - `calls` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 - [[crossfadeSource()]] - `calls` [EXTRACTED]
 - [[engineOn()]] - `calls` [EXTRACTED]
 - [[expected()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[setMix()]] - `calls` [EXTRACTED]
 - [[transition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_6

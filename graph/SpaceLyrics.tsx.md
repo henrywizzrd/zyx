@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 79"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_79
 ---
 
 # SpaceLyrics.tsx
@@ -25,7 +25,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word]] - `contains` [EXTRACTED]
-- [[build()_2]] - `contains` [EXTRACTED]
+- [[build()_3]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getLiveRate()]] - `imports` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
@@ -36,11 +36,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[rnd()_3]] - `contains` [EXTRACTED]
+- [[rnd()_2]] - `contains` [EXTRACTED]
 - [[rx()]] - `contains` [EXTRACTED]
 - [[ry()]] - `contains` [EXTRACTED]
 - [[rz()]] - `contains` [EXTRACTED]
 - [[target()]] - `contains` [EXTRACTED]
 - [[tr()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_79

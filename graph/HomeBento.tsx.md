@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 78"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_73
 ---
 
 # HomeBento.tsx
@@ -23,12 +23,12 @@ tags:
 - [[HomeTabId]] - `contains` [EXTRACTED]
 - [[HomeTabTiles()]] - `contains` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `imports` [EXTRACTED]
+- [[PopButton()]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomIcon()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS_2]] - `contains` [EXTRACTED]
 - [[TabIcon()_1]] - `contains` [EXTRACTED]
 - [[TabTile()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -45,9 +45,9 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_84]] - `contains` [EXTRACTED]
+- [[styles_81]] - `contains` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_73

@@ -8,28 +8,28 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[ref_react_native_reanimated]] - concept
-- [[show()]] - code - src/components/glass/Lens.tsx
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[dot-run()_2]] - code - src/components/CenterMenu.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[BlurView()]] - code - src/components/kit/Blur.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[Props_7]] - code - src/components/kit/Blur.tsx
+- [[choose()]] - code - src/components/CountryPicker.tsx
+- [[close()_4]] - code - src/components/AccountDrawer.tsx
+- [[countryPicked()]] - code - src/data/country.ts
+- [[finish()_2]] - code - src/components/AccountDrawer.tsx
+- [[fold()_2]] - code - src/components/CountryPicker.tsx
+- [[go()_1]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_2]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_2]] - code - src/components/AccountDrawer.tsx
+- [[ref_react_native]] - concept
+- [[styles_74]] - code - src/components/CenterMenu.tsx
+- [[styles_75]] - code - src/components/CountryPicker.tsx
+- [[useCountry()]] - code - src/data/country.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,70 +39,106 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 116]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 10]]
+- 21 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 15]]
+- 13 edges to [[_COMMUNITY_Community 19]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 70]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 16]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 154]]
 - 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[ref_react_native_reanimated]] - degree 104, connects to 58 communities
-- [[Lens.tsx]] - degree 20, connects to 5 communities
-- [[GlassLayer.tsx]] - degree 14, connects to 3 communities
-- [[Lens()]] - degree 6, connects to 1 community
-- [[pressScale.ts]] - degree 5, connects to 1 community
+- [[ref_react_native]] - degree 181, connects to 93 communities
+- [[Blur.tsx]] - degree 20, connects to 14 communities
+- [[BlurView()]] - degree 29, connects to 12 communities
+- [[CountryPicker.tsx]] - degree 24, connects to 11 communities
+- [[CenterMenu.tsx]] - degree 21, connects to 11 communities

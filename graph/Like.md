@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 50"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_50
 ---
 
 # Like
 
 ## Connections
-- [[dot-onPress()_2]] - `method` [EXTRACTED]
+- [[dot-onPress()_4]] - `method` [EXTRACTED]
 - [[SectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_50

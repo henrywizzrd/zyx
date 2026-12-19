@@ -1,18 +1,17 @@
 ---
-source_file: "src/theme/motion.ts"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 26"
-location: "L33"
+community: "Community 3"
+location: "L1178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_3
 ---
 
 # popIn()
 
 ## Connections
-- [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
-- [[motion.ts]] - `contains` [EXTRACTED]
+- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_3

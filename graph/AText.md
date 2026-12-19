@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 45"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_45
 ---
 
 # AText
@@ -24,4 +24,4 @@ tags:
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_45

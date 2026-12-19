@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 30"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_30
 ---
 
 # ImportScreen()
@@ -16,8 +16,8 @@ tags:
 - [[Group()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `contains` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_5]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Row()_4]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[importYouTube()]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_30

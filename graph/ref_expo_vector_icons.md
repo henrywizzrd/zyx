@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 3"
+community: "Community 30"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_30
 ---
 
 # ref_expo_vector_icons
@@ -88,4 +88,4 @@ tags:
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_3
+#graphify/concept #graphify/EXTRACTED #community/Community_30

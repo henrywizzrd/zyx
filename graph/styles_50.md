@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
 community: "Community 38"
-location: "L206"
+location: "L496"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

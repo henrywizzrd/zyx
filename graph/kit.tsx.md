@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 63"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_19
 ---
 
 # kit.tsx
@@ -30,7 +30,7 @@ tags:
 - [[NeedleStep.tsx]] - `imports_from` [EXTRACTED]
 - [[OB]] - `contains` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
-- [[PopButton()]] - `contains` [EXTRACTED]
+- [[PopButton()_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Vinyl()]] - `contains` [EXTRACTED]
@@ -40,6 +40,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_73]] - `contains` [EXTRACTED]
+- [[styles_22]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_19

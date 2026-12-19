@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_30
 ---
 
 # ImportScreen.tsx
@@ -20,13 +20,13 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SpotifyList]] - `imports` [EXTRACTED]
 - [[SpotifyTrack]] - `imports` [EXTRACTED]
-- [[Step_2]] - `contains` [EXTRACTED]
+- [[Step]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_30

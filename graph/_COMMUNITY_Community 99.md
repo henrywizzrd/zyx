@@ -1,25 +1,27 @@
 ---
 type: community
-members: 12
+members: 14
 ---
 
 # Community 99
 
-**Members:** 12 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[inflight_2]] - code - src/music/genreCache.ts
-- [[key()_2]] - code - src/music/genreCache.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[mem_1]] - code - src/music/genreCache.ts
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[styles_93]] - code - src/screens/GenreScreen.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[finish()_5]] - code - src/components/useDraggable.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[pick()_11]] - code - src/components/useDraggable.ts
+- [[reset()_1]] - code - src/components/useDraggable.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDraggable()]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,35 +31,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 24]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[GenreScreen.tsx]] - degree 45, connects to 21 communities
-- [[genreCache.ts]] - degree 19, connects to 6 communities
-- [[Shelf]] - degree 5, connects to 3 communities
-- [[loadGenre()]] - degree 8, connects to 2 communities
-- [[cachedGenre()]] - degree 6, connects to 2 communities
+- [[useDraggable()]] - degree 21, connects to 5 communities
+- [[finish()_5]] - degree 7, connects to 2 communities
+- [[anchorKey()]] - degree 4, connects to 1 community
+- [[pick()_11]] - degree 4, connects to 1 community
+- [[targetPosition()]] - degree 3, connects to 1 community

@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 84
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[Pulse()_2]] - code - src/components/Skeleton.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[card()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[cover()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[fmt()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_11]] - code - src/screens/LiveTabScreen.tsx
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_87]] - code - src/screens/LiveTabScreen.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
+- [[MaskedView_8]] - code - src/components/kit/EdgeFade.tsx
+- [[MaskedView_9]] - code - src/screens/UserScreen.tsx
+- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[SharedPlaylist]] - code - src/data/community.ts
+- [[UserScreen()]] - code - src/screens/UserScreen.tsx
+- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
+- [[alpha()_1]] - code - src/components/kit/LibrarySwitch.tsx
+- [[cover()_3]] - code - src/screens/UserScreen.tsx
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[isMat()]] - code - src/theme/skin.ts
+- [[listenTogether()]] - code - src/screens/UserScreen.tsx
+- [[ref_expo_linear_gradient]] - concept
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[styles_85]] - code - src/components/kit/LibrarySwitch.tsx
+- [[styles_86]] - code - src/screens/UserScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,35 +34,60 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 18 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 53]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 46]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[LiveTabScreen.tsx]] - degree 50, connects to 22 communities
-- [[LiveTabScreen()]] - degree 21, connects to 9 communities
-- [[Skeleton.tsx]] - degree 11, connects to 6 communities
-- [[Room]] - degree 6, connects to 5 communities
-- [[card()_3]] - degree 7, connects to 3 communities
+- [[ref_expo_linear_gradient]] - degree 39, connects to 30 communities
+- [[UserScreen.tsx]] - degree 60, connects to 27 communities
+- [[LibrarySwitch.tsx]] - degree 34, connects to 19 communities
+- [[UserScreen()]] - degree 28, connects to 13 communities
+- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities

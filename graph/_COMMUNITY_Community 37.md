@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 37
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[BY_CODE]] - code - src/data/country.ts
-- [[BlurView()]] - code - src/components/kit/Blur.tsx
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[choose()_1]] - code - src/components/CountryPicker.tsx
-- [[close()]] - code - src/components/AccountDrawer.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryPicked()]] - code - src/data/country.ts
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[finish()_5]] - code - src/components/AccountDrawer.tsx
-- [[fold()_1]] - code - src/components/CountryPicker.tsx
-- [[go()]] - code - src/components/AccountDrawer.tsx
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[onDeactivate()_3]] - code - src/components/AccountDrawer.tsx
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[onUpdate()_3]] - code - src/components/AccountDrawer.tsx
-- [[picked]] - code - src/data/country.ts
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[styles_48]] - code - src/components/AccountDrawer.tsx
-- [[styles_49]] - code - src/components/CountryPicker.tsx
-- [[subs_9]] - code - src/components/AccountDrawer.tsx
-- [[subs_10]] - code - src/data/country.ts
-- [[subs_11]] - code - src/nav/homeEvents.ts
-- [[tabSubs]] - code - src/nav/homeEvents.ts
-- [[tile()_1]] - code - src/components/AccountDrawer.tsx
-- [[useCountry()]] - code - src/data/country.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_1]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state]] - code - src/debug/bench.ts
+- [[styles_49]] - code - src/debug/FpsMeter.tsx
+- [[subs_13]] - code - src/debug/bench.ts
+- [[subs_14]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,46 +50,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 3]]
-- 15 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 53, connects to 20 communities
-- [[BlurView()]] - degree 29, connects to 12 communities
-- [[CountryPicker.tsx]] - degree 24, connects to 10 communities
-- [[CenterMenu()]] - degree 14, connects to 9 communities
-- [[country.ts]] - degree 25, connects to 8 communities
+- [[perfFlags.ts]] - degree 30, connects to 12 communities
+- [[bench.ts]] - degree 26, connects to 7 communities
+- [[usePerfFlags()]] - degree 13, connects to 7 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 5 communities
+- [[runBench()]] - degree 8, connects to 2 communities

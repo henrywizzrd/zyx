@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 94
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[build()_3]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()_5]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()_2]] - code - src/theme/coverTint.ts
-- [[hsl()_1]] - code - src/theme/coverTint.ts
-- [[pick()_9]] - code - src/theme/coverTint.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_24]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_1]] - code - src/theme/coverTint.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
+- [[DOT]] - code - src/screens/AdminScreen.tsx
+- [[Device]] - code - src/screens/AdminScreen.tsx
+- [[Dot()_1]] - code - src/screens/AdminScreen.tsx
+- [[Health]] - code - src/screens/AdminScreen.tsx
+- [[Status_2]] - code - src/screens/AdminScreen.tsx
+- [[ago()]] - code - src/screens/AdminScreen.tsx
+- [[ask()]] - code - src/screens/AdminScreen.tsx
+- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
+- [[sb()_12]] - code - src/screens/AdminScreen.tsx
+- [[statusOf()]] - code - src/screens/AdminScreen.tsx
+- [[styles_92]] - code - src/screens/AdminScreen.tsx
+- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,25 +32,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 16 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 24, connects to 7 communities
-- [[Palette]] - degree 8, connects to 5 communities
-- [[thumbCandidates()]] - degree 8, connects to 5 communities
-- [[updateCoverTint()]] - degree 6, connects to 2 communities
-- [[CoverTint]] - degree 2, connects to 1 community
+- [[AdminScreen.tsx]] - degree 41, connects to 16 communities
+- [[AdminScreen()]] - degree 16, connects to 5 communities
+- [[AdminDeviceScreen()]] - degree 15, connects to 3 communities
+- [[sb()_12]] - degree 7, connects to 2 communities

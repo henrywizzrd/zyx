@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 8"
 location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_8
 ---
 
 # DarkGlass()
@@ -16,4 +16,4 @@ tags:
 - [[BlurView()]] - `calls` [EXTRACTED]
 - [[Stack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 52"
+community: "Community 29"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_29
 ---
 
 # setPopMode()
@@ -16,4 +16,4 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_29

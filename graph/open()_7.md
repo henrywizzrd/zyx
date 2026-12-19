@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/openContext.ts"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 24"
-location: "L27"
+community: "Community 3"
+location: "L749"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_3
 ---
 
 # open()
 
 ## Connections
-- [[startMix()]] - `calls` [EXTRACTED]
-- [[useOpenContext()]] - `contains` [EXTRACTED]
+- [[PlaylistPicks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_3

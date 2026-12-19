@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 43
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_1]] - code - src/debug/perfFlags.ts
-- [[set()_4]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state]] - code - src/debug/bench.ts
-- [[styles_54]] - code - src/debug/FpsMeter.tsx
-- [[subs_16]] - code - src/debug/bench.ts
-- [[subs_17]] - code - src/debug/perfFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[Batch]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_1]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()]] - code - src/data/downloads.ts
+- [[fs()_1]] - code - src/data/rangeDownload.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[known()]] - code - src/data/downloads.ts
+- [[listeners_3]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,25 +48,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 20 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 10 communities
-- [[usePerfFlags()]] - degree 13, connects to 7 communities
-- [[bench.ts]] - degree 26, connects to 6 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 4 communities
-- [[runBench()]] - degree 8, connects to 2 communities
+- [[downloads.ts]] - degree 45, connects to 12 communities
+- [[download()]] - degree 11, connects to 4 communities
+- [[setOnlyDownloaded()]] - degree 6, connects to 3 communities
+- [[hasDownloads()]] - degree 4, connects to 3 communities
+- [[removeDownload()]] - degree 8, connects to 2 communities

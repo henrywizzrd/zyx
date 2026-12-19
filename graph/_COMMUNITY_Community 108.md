@@ -1,22 +1,25 @@
 ---
 type: community
-members: 9
+members: 12
 ---
 
 # Community 108
 
-**Members:** 9 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[EYES_1]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[rgbOf()]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,13 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[cacheLog()]] - degree 5, connects to 2 communities
-- [[FileCache]] - degree 9, connects to 1 community
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
+- [[AlexFlat.tsx]] - degree 22, connects to 5 communities
+- [[Alex2D]] - degree 8, connects to 2 communities
+- [[AlexPixel]] - degree 4, connects to 2 communities

@@ -1,18 +1,22 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 44"
-location: "L492"
+community: "Community 62"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_62
 ---
 
 # report()
 
 ## Connections
-- [[matchAll()]] - `contains` [EXTRACTED]
-- [[worker()]] - `calls` [EXTRACTED]
+- [[JankMonitor()]] - `indirect_call` [INFERRED]
+- [[JankMonitor.tsx]] - `contains` [EXTRACTED]
+- [[getLogContext()]] - `calls` [EXTRACTED]
+- [[justResumed()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[recent()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_62

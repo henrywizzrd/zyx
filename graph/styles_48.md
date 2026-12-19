@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 37"
-location: "L298"
+community: "Community 36"
+location: "L538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_36
 ---
 
 # styles
 
 ## Connections
-- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 90
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
-- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
-- [[Pane]] - code - src/screens/RoomScreen.tsx
-- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
-- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
-- [[Skin_1]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
-- [[hostControl()]] - code - src/data/rooms.ts
-- [[nearest()_1]] - code - src/screens/RoomScreen.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[styles_91]] - code - src/screens/RoomScreen.tsx
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()_1]] - code - supabase/001_init.sql
+- [[public.library_backups]] - code - supabase/008_library_backup.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,45 +33,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[RoomScreen.tsx]] - degree 88, connects to 35 communities
-- [[ListenerPlaylist()]] - degree 7, connects to 4 communities
-- [[CoverRing()]] - degree 7, connects to 2 communities
-- [[ListenerQueue()]] - degree 5, connects to 2 communities
-- [[QueueThumb()]] - degree 4, connects to 2 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[auth.users]] - degree 6, connects to 1 community
+- [[public.handle_new_user()_1]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

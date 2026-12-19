@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 58"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_58
 ---
 
 # vinylArt
@@ -15,4 +15,4 @@ tags:
 - [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 50"
 location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_50
 ---
 
 # RegionPicker()
@@ -15,14 +15,14 @@ tags:
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[RegionButton()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[fold()]] - `calls` [EXTRACTED]
+- [[fold()_1]] - `calls` [EXTRACTED]
 - [[popEdge()]] - `calls` [EXTRACTED]
 - [[regionLabel()]] - `calls` [EXTRACTED]
 - [[solidShadow()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -8,21 +8,21 @@ members: 15
 **Members:** 15 nodes
 
 ## Members
-- [[GENRE_QUERY]] - code - src/music/recommend.ts
-- [[Song]] - code - src/music/ytmusic.ts
-- [[SuggestReason]] - code - src/music/recommend.ts
-- [[Suggestion]] - code - src/music/recommend.ts
-- [[VERSION_GENRES]] - code - src/music/recommend.ts
-- [[artistKey()]] - code - src/music/recommend.ts
-- [[genreCache]] - code - src/music/recommend.ts
-- [[genreQuery()]] - code - src/music/recommend.ts
-- [[genreSongs()]] - code - src/music/recommend.ts
-- [[noteListen()]] - code - src/music/recommend.ts
-- [[radioCache]] - code - src/music/recommend.ts
-- [[recommend.ts]] - code - src/music/recommend.ts
-- [[sessionArtistSkips]] - code - src/music/recommend.ts
-- [[sessionPlayed]] - code - src/music/recommend.ts
-- [[suggestNext()]] - code - src/music/recommend.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[pick()_10]] - code - src/screens/EditProfileScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()_3]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,19 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[recommend.ts]] - degree 26, connects to 8 communities
-- [[suggestNext()]] - degree 8, connects to 4 communities
-- [[Song]] - degree 5, connects to 3 communities
-- [[genreSongs()]] - degree 4, connects to 1 community
-- [[noteListen()]] - degree 4, connects to 1 community
+- [[images.ts]] - degree 12, connects to 6 communities
+- [[deleteAppFile()_1]] - degree 8, connects to 5 communities
+- [[setBgPick()]] - degree 7, connects to 4 communities
+- [[releasePortrait()]] - degree 9, connects to 2 communities
+- [[pickSquareImage()]] - degree 8, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_26
 ---
 
 # QrSheet.tsx
@@ -22,7 +22,7 @@ tags:
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheetHost()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -45,11 +45,11 @@ tags:
 - [[ref_react_native_qrcode_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[scanQr()]] - `contains` [EXTRACTED]
-- [[set()_2]] - `contains` [EXTRACTED]
+- [[set()_3]] - `contains` [EXTRACTED]
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[setQrScanner()]] - `contains` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
-- [[styles_22]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 - [[subs_7]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOpen()_1]] - `contains` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_26

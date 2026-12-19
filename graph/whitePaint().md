@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 85"
 location: "L309"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_85
 ---
 
 # whitePaint()
@@ -18,4 +18,4 @@ tags:
 - [[SakuraPetals()]] - `calls` [EXTRACTED]
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_85

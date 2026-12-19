@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 84"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_84
 ---
 
 # SegmentSwitch()
@@ -22,7 +22,7 @@ tags:
 - [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_84

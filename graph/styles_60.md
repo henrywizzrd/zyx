@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/FollowRow.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 50"
-location: "L162"
+community: "Community 5"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[FollowRow.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_5

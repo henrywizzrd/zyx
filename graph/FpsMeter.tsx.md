@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/FpsMeter.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_37
 ---
 
 # FpsMeter.tsx
@@ -25,8 +25,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_54]] - `contains` [EXTRACTED]
+- [[styles_49]] - `contains` [EXTRACTED]
 - [[useBench()]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 79"
-location: "L360"
+community: "Community 84"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_84
 ---
 
 # styles
 
 ## Connections
-- [[Flow.tsx]] - `contains` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_84

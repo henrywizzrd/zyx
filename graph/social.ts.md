@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 36"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_60
 ---
 
 # social.ts
@@ -37,14 +37,14 @@ tags:
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[deletePost()]] - `contains` [EXTRACTED]
 - [[isServerId()]] - `contains` [EXTRACTED]
-- [[key()]] - `contains` [EXTRACTED]
+- [[key()_1]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[readPosts()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[sampleReposts()]] - `contains` [EXTRACTED]
-- [[sb()_2]] - `contains` [EXTRACTED]
+- [[sb()_7]] - `contains` [EXTRACTED]
 - [[syncPosts()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `contains` [EXTRACTED]
 - [[toggleLikePost()]] - `contains` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useMyPosts()]] - `contains` [EXTRACTED]
 - [[writePosts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_60

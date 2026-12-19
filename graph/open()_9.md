@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 57"
-location: "L129"
+community: "Community 33"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_33
 ---
 
 # open()
 
 ## Connections
-- [[NotificationsScreen()]] - `contains` [EXTRACTED]
-- [[join()]] - `calls` [EXTRACTED]
+- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_33

@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 57
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[alpha()_1]] - code - src/components/kit/LibrarySwitch.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
-- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
-- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
-- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
-- [[join()]] - code - src/screens/NotificationsScreen.tsx
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[open()_9]] - code - src/screens/NotificationsScreen.tsx
-- [[pill()]] - code - src/screens/NotificationsScreen.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
-- [[row()_4]] - code - src/screens/NotificationsScreen.tsx
-- [[sb()_8]] - code - src/data/notifications.ts
-- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
-- [[set()_5]] - code - src/data/notifications.ts
-- [[styles_68]] - code - src/screens/NotificationsScreen.tsx
-- [[subs_19]] - code - src/data/notifications.ts
+- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[listeners_5]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[oauthRedirect()]] - code - src/data/auth.ts
+- [[ref_expo_application]] - concept
+- [[setState()]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[styles_68]] - code - src/components/AppGateLock.tsx
+- [[subscribe()_1]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
+- [[variant.ts]] - code - src/data/variant.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,47 +41,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 - 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 61, connects to 30 communities
-- [[NotificationsScreen()]] - degree 29, connects to 12 communities
-- [[SegmentSwitch()]] - degree 17, connects to 11 communities
-- [[notifications.ts]] - degree 20, connects to 6 communities
-- [[row()_4]] - degree 8, connects to 3 communities
+- [[supabase.ts]] - degree 21, connects to 16 communities
+- [[AppGateLock.tsx]] - degree 22, connects to 12 communities
+- [[appGate.ts]] - degree 23, connects to 7 communities
+- [[variant.ts]] - degree 7, connects to 6 communities
+- [[check()]] - degree 7, connects to 2 communities

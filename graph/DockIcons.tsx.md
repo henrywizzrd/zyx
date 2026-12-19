@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DockIcons.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_22
 ---
 
 # DockIcons.tsx
@@ -17,7 +17,7 @@ tags:
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[DockGlyph()]] - `contains` [EXTRACTED]
 - [[FALLBACK]] - `contains` [EXTRACTED]
-- [[ICONS]] - `contains` [EXTRACTED]
+- [[ICONS_1]] - `contains` [EXTRACTED]
 - [[Id]] - `contains` [EXTRACTED]
 - [[LiveGlyph()]] - `contains` [EXTRACTED]
 - [[RoomIcon()]] - `imports` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 45"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_45
 ---
 
 # CreateRoomScreen()
@@ -17,7 +17,7 @@ tags:
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[canCopy()]] - `calls` [EXTRACTED]
@@ -25,13 +25,13 @@ tags:
 - [[goLive()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[label()_3]] - `contains` [EXTRACTED]
-- [[myPlaylists()_1]] - `indirect_call` [INFERRED]
+- [[myPlaylists()]] - `indirect_call` [INFERRED]
 - [[pickFile()]] - `contains` [EXTRACTED]
 - [[pickPhoto()]] - `contains` [EXTRACTED]
 - [[rebaseAppFile()]] - `calls` [EXTRACTED]
 - [[reserveRoomCode()]] - `calls` [EXTRACTED]
 - [[setBgPick()]] - `contains` [EXTRACTED]
-- [[toggle()_1]] - `contains` [EXTRACTED]
+- [[toggle()_4]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useActiveRoom()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_45

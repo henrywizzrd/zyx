@@ -1,39 +1,37 @@
 ---
 type: community
-members: 26
+members: 24
 ---
 
 # Community 59
 
-**Members:** 26 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_1]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_1]] - code - src/components/AvatarFrame.tsx
-- [[run()_1]] - code - src/components/fxClock.ts
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[SPRING_6]] - code - src/components/kit/CardDeck.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_3]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[getListeningStreak()]] - code - src/data/db.ts
+- [[getMuseumDay()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[settle()_1]] - code - src/components/kit/CardDeck.tsx
+- [[styles_70]] - code - src/components/kit/CardDeck.tsx
+- [[styles_71]] - code - src/screens/MuseumScreen.tsx
+- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
+- [[useDisplayFont()]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +41,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 51]]
-- 10 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 19 edges to [[_COMMUNITY_Community 2]]
+- 17 edges to [[_COMMUNITY_Community 15]]
+- 13 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 50]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 153]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 39, connects to 9 communities
-- [[useFxClock()]] - degree 9, connects to 2 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[FX_SPRITES]] - degree 3, connects to 2 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 28 communities
+- [[useAnimatedBack()]] - degree 35, connects to 17 communities
+- [[CardDeck.tsx]] - degree 29, connects to 14 communities
+- [[MuseumScreen()]] - degree 31, connects to 10 communities
+- [[useDisplayFont()]] - degree 15, connects to 8 communities

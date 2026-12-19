@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 124
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[f()_3]] - code - src/theme/effects/leaves.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[leaves.ts]] - degree 11, connects to 2 communities
+- [[LEAF_COLORS]] - degree 3, connects to 2 communities
+- [[LEAF_SVGS]] - degree 3, connects to 2 communities

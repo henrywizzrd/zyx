@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/alexBrain.ts"
+source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 81"
-location: "L48"
+community: "Community 8"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_8
 ---
 
 # subs
 
 ## Connections
-- [[alexBrain.ts]] - `contains` [EXTRACTED]
+- [[sleepTimer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_8

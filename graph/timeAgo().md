@@ -20,8 +20,8 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[PostCard()]] - `calls` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
-- [[row()_1]] - `calls` [EXTRACTED]
-- [[row()_4]] - `calls` [EXTRACTED]
+- [[row()_5]] - `calls` [EXTRACTED]
+- [[row()]] - `calls` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

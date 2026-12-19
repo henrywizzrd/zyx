@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 5"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_5
 ---
 
 # Hard()
@@ -17,7 +17,7 @@ tags:
 - [[AuthScreen()]] - `calls` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports` [EXTRACTED]
 - [[BackButton()]] - `calls` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[Flow.tsx]] - `imports` [EXTRACTED]
 - [[FlowTop()]] - `calls` [EXTRACTED]
 - [[LookStep()]] - `calls` [EXTRACTED]
@@ -25,9 +25,9 @@ tags:
 - [[NeedleStep()]] - `calls` [EXTRACTED]
 - [[NeedleStep.tsx]] - `imports` [EXTRACTED]
 - [[Opt()_1]] - `calls` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[Preview()_1]] - `calls` [EXTRACTED]
 - [[WelcomeStep()]] - `calls` [EXTRACTED]
 - [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_5

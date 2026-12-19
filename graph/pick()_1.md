@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 10"
-location: "L244"
+community: "Community 105"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_105
 ---
 
 # pick()
 
 ## Connections
-- [[isOver()]] - `calls` [EXTRACTED]
-- [[targetAnchor()]] - `calls` [EXTRACTED]
-- [[targetPosition()]] - `calls` [EXTRACTED]
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[AlexScreen()]] - `contains` [EXTRACTED]
+- [[setAlexLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_105

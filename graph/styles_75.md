@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 66"
-location: "L176"
+community: "Community 65"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_65
 ---
 
 # styles
 
 ## Connections
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_65

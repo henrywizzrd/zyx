@@ -1,35 +1,34 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 67
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[DockPreview()]] - code - src/components/SettingsLook.tsx
-- [[FrostFill()]] - code - src/components/kit/FrostFill.tsx
-- [[IconPreview()]] - code - src/components/SettingsLook.tsx
-- [[KindSwitch()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[LookTiles()]] - code - src/components/SettingsLook.tsx
-- [[Mini()]] - code - src/components/SettingsLook.tsx
-- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
-- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[SupportCard()]] - code - src/components/SettingsLook.tsx
-- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[card()_2]] - code - src/screens/StatsScreen.tsx
-- [[isLab()]] - code - src/data/variant.ts
-- [[item()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[styles_76]] - code - src/components/SettingsLook.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
-- [[variant.ts]] - code - src/data/variant.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[types.ts]] - code - src/theme/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,48 +38,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 12]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 61]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 14 edges to [[_COMMUNITY_Community 24]]
+- 14 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[FrostFill()]] - degree 79, connects to 29 communities
-- [[SettingsLook.tsx]] - degree 43, connects to 14 communities
-- [[LookTiles()]] - degree 15, connects to 5 communities
-- [[ProfileHero()]] - degree 9, connects to 5 communities
-- [[SupportCard()]] - degree 9, connects to 5 communities
+- [[types.ts]] - degree 54, connects to 15 communities
+- [[Theme]] - degree 15, connects to 4 communities
+- [[ThemePresetId]] - degree 9, connects to 4 communities
+- [[GlassMaterial]] - degree 7, connects to 3 communities
+- [[LensMaterial]] - degree 6, connects to 3 communities

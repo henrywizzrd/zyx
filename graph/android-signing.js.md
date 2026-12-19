@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/android-signing.js"
 type: "code"
-community: "Community 106"
+community: "Community 127"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_127
 ---
 
 # android-signing.js
@@ -23,4 +23,4 @@ tags:
 - [[rel]] - `contains` [EXTRACTED]
 - [[use]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_127

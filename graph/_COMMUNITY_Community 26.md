@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 26
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[DUR]] - code - src/theme/motion.ts
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[finish()_4]] - code - src/nav/SwipeBack.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()_2]] - code - src/nav/SwipeBack.tsx
-- [[onUpdate()_2]] - code - src/nav/SwipeBack.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[popIn()]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[recent()]] - code - src/components/JankMonitor.tsx
-- [[release()_1]] - code - src/components/AppleDock.tsx
-- [[report()]] - code - src/components/JankMonitor.tsx
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[timing]] - code - src/theme/motion.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[APressable]] - code - src/components/Tap.tsx
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[Props_6]] - code - src/components/Tap.tsx
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[SQUISH_3]] - code - src/components/Tap.tsx
+- [[Scanner()]] - code - src/components/QrScanner.tsx
+- [[Tap.tsx]] - code - src/components/Tap.tsx
+- [[TapHaptic]] - code - src/components/Tap.tsx
+- [[TapKind]] - code - src/components/Tap.tsx
+- [[add()_2]] - code - src/components/QrScanner.tsx
+- [[add()_3]] - code - src/components/QrSheet.tsx
+- [[again()]] - code - src/components/QrScanner.tsx
+- [[back()]] - code - src/components/QrSheet.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[copy()]] - code - src/components/QrSheet.tsx
+- [[follow()_1]] - code - src/components/RoomsPanel.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_clipboard]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[ref_react_native_qrcode_svg]] - concept
+- [[scanQr()]] - code - src/components/QrSheet.tsx
+- [[set()_2]] - code - src/components/QrScanner.tsx
+- [[set()_3]] - code - src/components/QrSheet.tsx
+- [[setFollow()]] - code - src/data/community.ts
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[styles_36]] - code - src/components/QrScanner.tsx
+- [[styles_37]] - code - src/components/QrSheet.tsx
+- [[subs_6]] - code - src/components/QrScanner.tsx
+- [[subs_7]] - code - src/components/QrSheet.tsx
+- [[toggle()_2]] - code - src/components/RoomPopups.tsx
+- [[toggleFollow()]] - code - src/screens/UserScreen.tsx
+- [[useOpen()]] - code - src/components/QrScanner.tsx
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,49 +54,68 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 23]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 13]]
+- 19 edges to [[_COMMUNITY_Community 2]]
+- 15 edges to [[_COMMUNITY_Community 46]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 9 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 39]]
 - 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 52]]
 - 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 37]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 120]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[SwipeBack.tsx]] - degree 42, connects to 22 communities
-- [[JankMonitor.tsx]] - degree 39, connects to 14 communities
-- [[motion.ts]] - degree 25, connects to 14 communities
-- [[endMotion()]] - degree 14, connects to 3 communities
-- [[justResumed()]] - degree 9, connects to 3 communities
+- [[Tap.tsx]] - degree 100, connects to 51 communities
+- [[QrSheet.tsx]] - degree 45, connects to 21 communities
+- [[QrScanner.tsx]] - degree 33, connects to 14 communities
+- [[QrCard()]] - degree 16, connects to 8 communities
+- [[setFollow()]] - degree 16, connects to 6 communities

@@ -1,20 +1,23 @@
 ---
 type: community
-members: 7
+members: 10
 ---
 
 # Community 119
 
-**Members:** 7 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[f()]] - code - src/theme/effects/scenes.ts
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()]] - code - src/music/ytCache.ts
+- [[dot-set()]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
+- [[ref_youtubei_js]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[scenes.ts]] - degree 8, connects to 2 communities
-- [[auroraSkySvg()]] - degree 5, connects to 2 communities
-- [[meteorSkySvg()]] - degree 5, connects to 2 communities
-- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
-- [[PETAL_PATH]] - degree 2, connects to 1 community
+- [[cacheLog()]] - degree 5, connects to 2 communities
+- [[ref_youtubei_js]] - degree 3, connects to 2 communities
+- [[FileCache]] - degree 9, connects to 1 community
+- [[dot-file()]] - degree 7, connects to 1 community

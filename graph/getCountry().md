@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 25"
+community: "Community 5"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_5
 ---
 
 # getCountry()
@@ -22,4 +22,4 @@ tags:
 - [[pushAbout()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_5

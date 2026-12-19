@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/AppGateLock.tsx"
 type: "code"
 community: "Community 57"
-location: "L287"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
+- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

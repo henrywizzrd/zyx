@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 123"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_123
 ---
 
 # ZyxDock()
@@ -17,20 +17,20 @@ tags:
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[goSearch()]] - `contains` [EXTRACTED]
 - [[onBubbleHold()]] - `contains` [EXTRACTED]
 - [[onBubblePress()]] - `contains` [EXTRACTED]
-- [[openFromMini()_2]] - `contains` [EXTRACTED]
+- [[openFromMini()]] - `contains` [EXTRACTED]
 - [[openPlayer()]] - `contains` [EXTRACTED]
 - [[prewarmPlayer()]] - `calls` [EXTRACTED]
-- [[squish()_2]] - `contains` [EXTRACTED]
+- [[squish()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[zxBottom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_123

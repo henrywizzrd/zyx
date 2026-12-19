@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 100"
+community: "Community 140"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_140
 ---
 
 # wordIconId()
@@ -18,4 +18,4 @@ tags:
 - [[pickColor()]] - `calls` [EXTRACTED]
 - [[pickShape()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_140

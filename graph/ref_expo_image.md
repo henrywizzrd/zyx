@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 80"
+community: "Community 61"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_61
 ---
 
 # ref_expo_image
@@ -18,4 +18,4 @@ tags:
 - [[ImageBg()]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_80
+#graphify/concept #graphify/EXTRACTED #community/Community_61

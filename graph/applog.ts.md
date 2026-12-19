@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 23"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_48
 ---
 
 # applog.ts
@@ -83,7 +83,7 @@ tags:
 - [[justResumed()]] - `contains` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports_from` [EXTRACTED]
 - [[listLogDays()]] - `contains` [EXTRACTED]
-- [[load()]] - `contains` [EXTRACTED]
+- [[load()_4]] - `contains` [EXTRACTED]
 - [[loadDays()]] - `contains` [EXTRACTED]
 - [[log()]] - `contains` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
@@ -112,10 +112,10 @@ tags:
 - [[setLogContext()]] - `contains` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_4]] - `contains` [EXTRACTED]
+- [[subs_15]] - `contains` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useLog()]] - `contains` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_48

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 30"
+community: "Community 20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_20
 ---
 
 # ref_expo_haptics
@@ -29,4 +29,4 @@ tags:
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
 - [[h()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_30
+#graphify/concept #graphify/EXTRACTED #community/Community_20

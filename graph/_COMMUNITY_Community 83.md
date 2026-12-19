@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 83
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_86]] - code - src/screens/onboarding/GenresStep.tsx
-- [[toggle()_5]] - code - src/screens/onboarding/GenresStep.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_2]] - code - src/components/AppleDock.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
+- [[pick()_9]] - code - src/components/AppleDock.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[squish()_2]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +35,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[GenresStep.tsx]] - degree 24, connects to 7 communities
-- [[GenresStep()]] - degree 15, connects to 4 communities
-- [[toggle()_5]] - degree 3, connects to 1 community
-- [[Pill()_1]] - degree 3, connects to 1 community
+- [[dockCollapse.ts]] - degree 18, connects to 10 communities
+- [[AppleDock()]] - degree 27, connects to 9 communities
+- [[setDockCollapsed()]] - degree 9, connects to 5 communities
+- [[beginMotionAny()]] - degree 7, connects to 2 communities
+- [[BaseCell()]] - degree 2, connects to 1 community

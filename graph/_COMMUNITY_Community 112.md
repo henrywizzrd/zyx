@@ -1,21 +1,25 @@
 ---
 type: community
-members: 8
+members: 12
 ---
 
 # Community 112
 
-**Members:** 8 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_4]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_2]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[Rgb]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[cache_1]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/theme/coverGradient.ts
+- [[f()_2]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[toHsl()_1]] - code - src/theme/coverGradient.ts
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[coverGradient.ts]] - degree 15, connects to 5 communities
+- [[coverGradient()]] - degree 7, connects to 2 communities
+- [[CoverGradient]] - degree 3, connects to 2 communities
+- [[useCoverGradient()]] - degree 4, connects to 1 community

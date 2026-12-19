@@ -1,24 +1,27 @@
 ---
 type: community
-members: 11
+members: 14
 ---
 
 # Community 101
 
-**Members:** 11 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[fmtTime()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,11 +31,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 48]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 14, connects to 3 communities
-- [[useLiquidEpoch()]] - degree 4, connects to 1 community
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[blackbox.ts]] - degree 16, connects to 4 communities
+- [[logToText()]] - degree 8, connects to 3 communities
+- [[LogLine]] - degree 4, connects to 3 communities
+- [[fmtTime()]] - degree 7, connects to 2 communities
+- [[renderItem()]] - degree 5, connects to 2 communities

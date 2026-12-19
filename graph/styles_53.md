@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
 community: "Community 42"
-location: "L392"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_42

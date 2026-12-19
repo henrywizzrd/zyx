@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 97"
+community: "Community 111"
 location: "L688"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_111
 ---
 
 # listCard()
@@ -15,7 +15,7 @@ tags:
 - [[artistsOf()]] - `calls` [EXTRACTED]
 - [[collect()]] - `calls` [EXTRACTED]
 - [[lastThumb()]] - `calls` [EXTRACTED]
-- [[searchPlaylists()_1]] - `calls` [EXTRACTED]
+- [[searchPlaylists()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_111

@@ -1,23 +1,18 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 10"
-location: "L151"
+community: "Community 5"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_5
 ---
 
 # finish()
 
 ## Connections
-- [[afterMerge()]] - `calls` [EXTRACTED]
-- [[anchorKey()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[mergeSlot()]] - `calls` [EXTRACTED]
-- [[reset()]] - `calls` [EXTRACTED]
-- [[snapBack()]] - `calls` [EXTRACTED]
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[AboutFlow()]] - `contains` [EXTRACTED]
+- [[saveAbout()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_5

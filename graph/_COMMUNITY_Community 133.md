@@ -1,14 +1,21 @@
 ---
 type: community
-members: 1
+members: 8
 ---
 
 # Community 133
 
-**Members:** 1 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_4]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_2]] - code - scripts/ci/android-release-tuning.js
+- [[ref_path]] - concept
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +23,12 @@ members: 1
 TABLE source_file, type FROM #community/Community_133
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+
+## Top bridge nodes
+- [[ref_path]] - degree 3, connects to 2 communities
+- [[android-release-tuning.js]] - degree 8, connects to 1 community

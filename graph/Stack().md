@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 8"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_8
 ---
 
 # Stack()
@@ -18,10 +18,10 @@ tags:
 - [[DetentSlider()]] - `calls` [EXTRACTED]
 - [[OutputChip()]] - `calls` [EXTRACTED]
 - [[Piece()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[close()_5]] - `contains` [EXTRACTED]
-- [[finish()_1]] - `contains` [EXTRACTED]
+- [[close()_6]] - `contains` [EXTRACTED]
+- [[finish()_3]] - `contains` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[pickSleep()]] - `contains` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_8

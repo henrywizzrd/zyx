@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 2"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_2
 ---
 
 # Seg()
 
 ## Connections
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[ViewToggle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_2

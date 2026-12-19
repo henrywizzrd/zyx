@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/fxClock.ts"
 type: "code"
-community: "Community 59"
+community: "Community 71"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_71
 ---
 
 # useFxClock()
@@ -20,6 +20,6 @@ tags:
 - [[LayeredCardView()]] - `calls` [EXTRACTED]
 - [[LayeredFrameView()]] - `calls` [EXTRACTED]
 - [[fxClock.ts]] - `contains` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
+- [[run()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_71

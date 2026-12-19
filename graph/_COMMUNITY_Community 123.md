@@ -1,18 +1,23 @@
 ---
 type: community
-members: 5
+members: 10
 ---
 
 # Community 123
 
-**Members:** 5 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[settle()_1]] - code - src/components/kit/CardDeck.tsx
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()]] - code - src/components/ZyxDock.tsx
+- [[squish()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,14 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[Deck()]] - degree 9, connects to 5 communities
-- [[DeckCard()]] - degree 6, connects to 4 communities
-- [[mod()]] - degree 3, connects to 1 community
+- [[ZyxDock()]] - degree 20, connects to 7 communities
+- [[DockTab()]] - degree 4, connects to 2 communities
+- [[onBubbleHold()]] - degree 2, connects to 1 community

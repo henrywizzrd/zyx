@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/PickCard.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 15"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_15
 ---
 
 # PICK_W
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PickCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_15

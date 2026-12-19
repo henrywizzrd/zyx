@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 126
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-onClose()_1]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[ref_expo_video]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +26,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[Props_2]] - degree 4, connects to 1 community
+- [[AppBackground.tsx]] - degree 16, connects to 8 communities
+- [[PageBackdrop()]] - degree 8, connects to 2 communities
+- [[isSkin()]] - degree 8, connects to 2 communities
+- [[PopPattern()]] - degree 5, connects to 2 communities
+- [[AppBackground()]] - degree 8, connects to 1 community

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/FeedScreen.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
 community: "Community 50"
-location: "L75"
+location: "L739"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[FeedScreen.tsx]] - `contains` [EXTRACTED]
+- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_50

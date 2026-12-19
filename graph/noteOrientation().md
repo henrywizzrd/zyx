@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/rotateEnter.ts"
 type: "code"
-community: "Community 52"
+community: "Community 27"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_27
 ---
 
 # noteOrientation()
@@ -16,4 +16,4 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[rotateEnter.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_27

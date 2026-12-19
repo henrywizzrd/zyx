@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/screens/GenreScreen.tsx"
 type: "code"
 community: "Community 7"
-location: "L234"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
+- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

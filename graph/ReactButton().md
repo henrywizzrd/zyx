@@ -12,7 +12,7 @@ tags:
 # ReactButton()
 
 ## Connections
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[ReactButton.tsx]] - `contains` [EXTRACTED]
 - [[ReactMenu()]] - `calls` [EXTRACTED]
 - [[ReactionIcon()]] - `calls` [EXTRACTED]

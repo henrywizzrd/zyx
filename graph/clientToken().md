@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[fetchByPathfinder()]] - `calls` [EXTRACTED]
-- [[hex()_1]] - `contains` [EXTRACTED]
+- [[hex()_2]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]

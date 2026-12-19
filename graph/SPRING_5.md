@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/DetentSlider.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 86"
-location: "L16"
+community: "Community 58"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_58
 ---
 
 # SPRING
 
 ## Connections
-- [[DetentSlider.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 49
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[Step_1]] - code - src/screens/AuthScreen.tsx
-- [[USERNAME_RE]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[isNetwork()]] - code - src/data/auth.ts
-- [[ref_expo_web_browser]] - concept
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[sb()_5]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[styles_58]] - code - src/screens/AuthScreen.tsx
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[dot-subscribe()]] - code - src/player/PlayerProvider.tsx
+- [[DragContext]] - code - src/player/PlayerProvider.tsx
+- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
+- [[DragState]] - code - src/player/PlayerProvider.tsx
+- [[IDLE]] - code - src/player/PlayerProvider.tsx
+- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
+- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
+- [[Repeat]] - code - src/player/PlayerProvider.tsx
+- [[SavedSession]] - code - src/player/PlayerProvider.tsx
+- [[Store]] - code - src/player/PlayerProvider.tsx
+- [[StoreContext]] - code - src/player/PlayerProvider.tsx
+- [[bgStats]] - code - src/data/applog.ts
+- [[bigThumb()]] - code - src/components/Cover.tsx
+- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
+- [[enqueue()]] - code - src/player/PlayerProvider.tsx
+- [[localUri()]] - code - src/data/downloads.ts
+- [[makeStore()]] - code - src/player/PlayerProvider.tsx
+- [[makeT()]] - code - src/i18n/index.ts
+- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
+- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
+- [[setFxResolver()]] - code - src/player/fxEngine.ts
+- [[single()]] - code - src/player/PlayerProvider.tsx
+- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
+- [[urlCache]] - code - src/player/PlayerProvider.tsx
+- [[urlPending]] - code - src/player/PlayerProvider.tsx
+- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,45 +45,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 77]]
-- 15 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 89]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 79]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
 - 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[auth.ts]] - degree 68, connects to 27 communities
-- [[AuthScreen.tsx]] - degree 45, connects to 12 communities
-- [[sb()_5]] - degree 15, connects to 2 communities
-- [[signIn()]] - degree 8, connects to 2 communities
-- [[changeUsername()]] - degree 7, connects to 2 communities
+- [[PlayerProvider.tsx]] - degree 114, connects to 47 communities
+- [[PlayerProvider()]] - degree 32, connects to 12 communities
+- [[bigThumb()]] - degree 5, connects to 2 communities
+- [[resolveUrl()]] - degree 5, connects to 2 communities
+- [[makeT()]] - degree 4, connects to 2 communities

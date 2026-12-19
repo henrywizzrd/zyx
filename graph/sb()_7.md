@@ -1,23 +1,21 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/data/social.ts"
 type: "code"
-community: "Community 56"
-location: "L17"
+community: "Community 60"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_60
 ---
 
 # sb()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
-- [[ask()]] - `calls` [EXTRACTED]
+- [[deletePost()]] - `calls` [EXTRACTED]
+- [[social.ts]] - `contains` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[useIsAdmin()]] - `calls` [EXTRACTED]
-- [[view()]] - `calls` [EXTRACTED]
+- [[syncPosts()]] - `calls` [EXTRACTED]
+- [[uploadPost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_60

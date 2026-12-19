@@ -1,55 +1,59 @@
 ---
 type: community
-members: 42
+members: 46
 ---
 
 # Community 18
 
-**Members:** 42 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[dot-run()]] - code - src/components/useSongMenu.ts
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[Entry]] - code - src/data/rooms.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_3]] - code - src/data/mock.ts
+- [[PlayContext]] - code - src/data/db.ts
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[RecentItem]] - code - src/data/db.ts
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
+- [[SearchFocus.tsx]] - code - src/components/search/SearchFocus.tsx
+- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TABS]] - code - src/components/search/SearchDiscover.tsx
+- [[TTL]] - code - src/data/homeData.ts
+- [[Tab]] - code - src/components/search/SearchDiscover.tsx
+- [[Track]] - code - src/data/mock.ts
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[parseTrendingId()]] - code - src/data/trending.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[styles_18]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_19]] - code - src/components/search/SearchFocus.tsx
+- [[styles_20]] - code - src/components/search/SearchRail.tsx
+- [[tracks]] - code - src/data/mock.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,43 +63,60 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 33]]
-- 12 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 119]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 52]]
+- 28 edges to [[_COMMUNITY_Community 3]]
+- 24 edges to [[_COMMUNITY_Community 7]]
+- 20 edges to [[_COMMUNITY_Community 9]]
+- 18 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 50]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 5 edges to [[_COMMUNITY_Community 129]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 63, connects to 23 communities
-- [[Ambient.tsx]] - degree 76, connects to 13 communities
-- [[SmokeSky()]] - degree 9, connects to 3 communities
-- [[OceanCanvas()]] - degree 9, connects to 2 communities
-- [[Canvas]] - degree 7, connects to 2 communities
+- [[lazy.ts]] - degree 35, connects to 24 communities
+- [[mock.ts]] - degree 42, connects to 22 communities
+- [[Track]] - degree 40, connects to 21 communities
+- [[SearchDiscover.tsx]] - degree 50, connects to 16 communities
+- [[SearchFocus.tsx]] - degree 26, connects to 15 communities

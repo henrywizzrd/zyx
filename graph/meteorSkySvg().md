@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/scenes.ts"
 type: "code"
-community: "Community 119"
+community: "Community 144"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_144
 ---
 
 # meteorSkySvg()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[Ambient.tsx]] - `imports` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
-- [[f()]] - `calls` [EXTRACTED]
+- [[f()_5]] - `calls` [EXTRACTED]
 - [[scenes.ts]] - `contains` [EXTRACTED]
 - [[seeded()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_144

@@ -1,22 +1,18 @@
 ---
-source_file: "src/data/blackbox.ts"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 88"
-location: "L50"
+community: "Community 63"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_63
 ---
 
 # send()
 
 ## Connections
-- [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
-- [[blackbox.ts]] - `contains` [EXTRACTED]
-- [[logToText()]] - `calls` [EXTRACTED]
-- [[reportPreviousRun()]] - `calls` [EXTRACTED]
-- [[scrubLog()]] - `calls` [EXTRACTED]
-- [[skipReport()]] - `calls` [EXTRACTED]
+- [[RoomScreen()]] - `contains` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_63

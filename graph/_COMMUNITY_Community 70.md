@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 70
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[PRESETS_1]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Point]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext_1]] - code - src/theme/ThemeTransition.tsx
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[flake()_2]] - code - src/components/ThemeArt.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Noti]] - code - src/data/notifications.ts
+- [[NotiKind]] - code - src/data/notifications.ts
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[fetchNotifications()]] - code - src/data/notifications.ts
+- [[notifications.ts]] - code - src/data/notifications.ts
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[refreshUnread()]] - code - src/data/notifications.ts
+- [[sb()_8]] - code - src/data/notifications.ts
+- [[set()_5]] - code - src/data/notifications.ts
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_79]] - code - src/components/AccountDrawer.tsx
+- [[styles_80]] - code - src/components/TopCluster.tsx
+- [[subs_18]] - code - src/components/AccountDrawer.tsx
+- [[subs_19]] - code - src/data/notifications.ts
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useUnreadCount()]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,27 +37,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 58]]
-- 9 edges to [[_COMMUNITY_Community 55]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 45]]
+- 13 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 102]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 11]]
 - 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
-- [[presets.ts]] - degree 17, connects to 7 communities
-- [[ThemePresetId]] - degree 9, connects to 4 communities
-- [[ThemeArt.tsx]] - degree 7, connects to 3 communities
-- [[AmbientPresetId]] - degree 6, connects to 3 communities
+- [[AccountDrawer.tsx]] - degree 53, connects to 25 communities
+- [[TopCluster.tsx]] - degree 20, connects to 10 communities
+- [[notifications.ts]] - degree 20, connects to 8 communities
+- [[TopCluster()]] - degree 7, connects to 3 communities
+- [[useUnreadCount()]] - degree 7, connects to 2 communities

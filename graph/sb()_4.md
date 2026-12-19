@@ -1,37 +1,31 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 47"
-location: "L7"
+community: "Community 44"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_44
 ---
 
 # sb()
 
 ## Connections
-- [[addComment()]] - `calls` [EXTRACTED]
-- [[addReply()]] - `calls` [EXTRACTED]
-- [[community.ts]] - `contains` [EXTRACTED]
-- [[deleteComment()]] - `calls` [EXTRACTED]
-- [[fetchCommentTree()]] - `calls` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
-- [[fetchSharedPlaylists()]] - `calls` [EXTRACTED]
-- [[findByCode()]] - `calls` [EXTRACTED]
-- [[findSharedPlaylist()]] - `calls` [EXTRACTED]
-- [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[getMyFollowers()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
-- [[searchUsers()]] - `calls` [EXTRACTED]
-- [[setCommentLike()]] - `calls` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
-- [[setLike()]] - `calls` [EXTRACTED]
-- [[setRepost()]] - `calls` [EXTRACTED]
-- [[sharedPlaylistCover()]] - `calls` [EXTRACTED]
+- [[auth.ts]] - `contains` [EXTRACTED]
+- [[callReset()]] - `calls` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[finishOAuth()]] - `calls` [EXTRACTED]
+- [[resendCode()]] - `calls` [EXTRACTED]
+- [[signIn()]] - `calls` [EXTRACTED]
+- [[signInEmail()]] - `calls` [EXTRACTED]
+- [[signInWithGoogle()]] - `calls` [EXTRACTED]
+- [[signOut()]] - `calls` [EXTRACTED]
+- [[signUp()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[syncSession()]] - `calls` [EXTRACTED]
+- [[usernameExists()]] - `calls` [EXTRACTED]
+- [[verifyCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_44

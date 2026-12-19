@@ -1,17 +1,22 @@
 ---
 type: community
-members: 4
+members: 9
 ---
 
 # Community 125
 
-**Members:** 4 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[public.device_logs]] - code
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +24,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_125
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
-
-## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community

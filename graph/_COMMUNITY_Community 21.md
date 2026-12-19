@@ -1,53 +1,55 @@
 ---
 type: community
-members: 40
+members: 42
 ---
 
 # Community 21
 
-**Members:** 40 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[Airplay]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[Label()_1]] - code - src/components/SoundSheet.tsx
-- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS]] - code - src/components/AudioModeSheet.tsx
-- [[Piece()]] - code - src/components/AudioModeSheet.tsx
-- [[Route]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Stack()]] - code - src/components/AudioModeSheet.tsx
-- [[Tile()]] - code - src/components/SoundSheet.tsx
-- [[airplay()]] - code - src/components/AudioModeSheet.tsx
-- [[finish()_1]] - code - src/components/AudioModeSheet.tsx
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[phone()]] - code - src/components/AudioModeSheet.tsx
-- [[ref_react_airplay]] - concept
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[segment()]] - code - src/components/SoundSheet.tsx
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
-- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
-- [[styles_16]] - code - src/components/AudioModeSheet.tsx
-- [[subs_3]] - code - src/components/AudioModeSheet.tsx
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[Edge]] - code - src/theme/types.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[ICONS]] - code - src/components/FloatingDock.tsx
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Origin]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_1]] - code - src/components/layout.ts
+- [[Rect_2]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[open()_6]] - code - src/components/FloatingDock.tsx
+- [[place()]] - code - src/components/layout.ts
+- [[ref_react_native_safe_area_context]] - concept
+- [[styles_30]] - code - src/components/FloatingDock.tsx
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[withAlpha()_1]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,31 +59,64 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 75]]
-- 14 edges to [[_COMMUNITY_Community 8]]
-- 12 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 9 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 4]]
+- 17 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 67]]
+- 10 edges to [[_COMMUNITY_Community 92]]
+- 10 edges to [[_COMMUNITY_Community 99]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 139]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 57, connects to 18 communities
-- [[SoundSheet.tsx]] - degree 37, connects to 11 communities
-- [[Stack()]] - degree 22, connects to 6 communities
-- [[SoundSheetBody()]] - degree 15, connects to 4 communities
-- [[OutputChip()]] - degree 7, connects to 3 communities
+- [[FloatingDock.tsx]] - degree 84, connects to 37 communities
+- [[ref_react_native_safe_area_context]] - degree 30, connects to 23 communities
+- [[layout.ts]] - degree 47, connects to 14 communities
+- [[useDraggable.ts]] - degree 36, connects to 14 communities
+- [[FloatingDock()]] - degree 16, connects to 6 communities

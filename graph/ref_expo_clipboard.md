@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 29"
+community: "Community 26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_26
 ---
 
 # ref_expo_clipboard
@@ -14,4 +14,4 @@ tags:
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[copyText()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_29
+#graphify/concept #graphify/EXTRACTED #community/Community_26

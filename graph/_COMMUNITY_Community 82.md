@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 82
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[pick()_8]] - code - src/theme/ThemeProvider.tsx
-- [[ref_expo_video]] - concept
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[MaskedView_7]] - code - src/components/AlexBubble.tsx
+- [[Skin_1]] - code - src/components/AlexBubble.tsx
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[set()_6]] - code - src/theme/a11y.ts
+- [[start()_2]] - code - src/theme/a11y.ts
+- [[state_2]] - code - src/theme/a11y.ts
+- [[styles_84]] - code - src/components/AlexBubble.tsx
+- [[subs_23]] - code - src/theme/a11y.ts
+- [[subscribe()_2]] - code - src/theme/a11y.ts
+- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,24 +35,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 7]]
+- 12 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 42]]
 - 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 106]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 16, connects to 7 communities
-- [[derive()]] - degree 8, connects to 4 communities
-- [[sanitize()]] - degree 10, connects to 3 communities
-- [[PageBackdrop()]] - degree 8, connects to 2 communities
-- [[isSkin()]] - degree 8, connects to 2 communities
+- [[AlexBubble.tsx]] - degree 61, connects to 27 communities
+- [[useGlass()]] - degree 9, connects to 4 communities
+- [[a11y.ts]] - degree 11, connects to 3 communities
+- [[useGlassA11y()]] - degree 9, connects to 3 communities
+- [[BubbleSkin()]] - degree 8, connects to 3 communities

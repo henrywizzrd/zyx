@@ -1,20 +1,20 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 20"
-location: "L940"
+community: "Community 113"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_113
 ---
 
 # Btn()
 
 ## Connections
-- [[LandPanel()]] - `calls` [EXTRACTED]
-- [[VinylPlayer]] - `calls` [EXTRACTED]
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
-- [[useBounce()]] - `calls` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
+- [[GlassLab()]] - `calls` [EXTRACTED]
+- [[GlassLab.tsx]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_113

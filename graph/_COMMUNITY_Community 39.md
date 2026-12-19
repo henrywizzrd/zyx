@@ -1,47 +1,45 @@
 ---
 type: community
-members: 34
+members: 32
 ---
 
 # Community 39
 
-**Members:** 34 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS]] - code - src/screens/LogScreen.tsx
-- [[Filter_1]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[clear()]] - code - src/screens/LogScreen.tsx
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()_4]] - code - src/screens/LogScreen.tsx
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_51]] - code - src/screens/LogScreen.tsx
-- [[subs_14]] - code - src/debug/vinylFlags.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Band]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_2]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Chip()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[Dots()_1]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[PopButton()_1]] - code - src/screens/onboarding/kit.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[back()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[seg()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_51]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_52]] - code - src/screens/onboarding/InsideStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,36 +49,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 23]]
-- 13 edges to [[_COMMUNITY_Community 54]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 43]]
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 8 edges to [[_COMMUNITY_Community 88]]
-- 8 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 32 edges to [[_COMMUNITY_Community 19]]
+- 21 edges to [[_COMMUNITY_Community 2]]
+- 15 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 25 communities
-- [[LogScreen()]] - degree 37, connects to 14 communities
-- [[LogCalendar()]] - degree 12, connects to 8 communities
-- [[LogDayList()]] - degree 10, connects to 7 communities
-- [[vinylFlags.ts]] - degree 19, connects to 6 communities
+- [[hapticTick()]] - degree 25, connects to 10 communities
+- [[AboutStep.tsx]] - degree 28, connects to 8 communities
+- [[Headline()]] - degree 18, connects to 6 communities
+- [[PopButton()_1]] - degree 14, connects to 6 communities
+- [[InsideStep.tsx]] - degree 33, connects to 5 communities

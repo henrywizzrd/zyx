@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 88
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[fmtTime()]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[pad()]] - code - src/data/applog.ts
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_4]] - code - src/data/blackbox.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[styles_88]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +33,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[blackbox.ts]] - degree 16, connects to 3 communities
-- [[logToText()]] - degree 8, connects to 3 communities
-- [[renderItem()]] - degree 5, connects to 3 communities
-- [[LogLine]] - degree 4, connects to 3 communities
-- [[fmtTime()]] - degree 7, connects to 2 communities
+- [[TicketPost.tsx]] - degree 32, connects to 11 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[Burst()]] - degree 3, connects to 1 community
+- [[useTicketLook()]] - degree 3, connects to 1 community

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
 community: "Community 9"
-location: "L339"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

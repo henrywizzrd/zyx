@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 8"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_8
 ---
 
 # SheetColors
@@ -15,4 +15,4 @@ tags:
 - [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_8

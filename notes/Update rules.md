@@ -19,13 +19,13 @@ What must be brought up to date, and when. The next person to pick up ZYX stable
 ## Tools on the working machine
 
 ```bash
-pip install graphifyy                      # code graph export; CLI is `graphify`
+pip install "graphifyy[sql]"               # code graph export incl. SQL migrations; CLI is `graphify`
 npm i -g @colbymchenry/codegraph           # callers and impact
 codegraph telemetry off
 cd <main checkout> && codegraph init .   # rebuild after pulling
 ```
 
-`.codegraph/` and `graphify-out/` are never committed on `main` (keep them out with `.git/info/exclude`). Only the export in `graph/` on `stable-notes` is kept. Neither tool is perfect: graphify's `affected` missed callers in a test on the PC code, so trust codegraph for callers and impact, and search by hand when unsure. Known gap here (checked 2026-12-19): calls made through the React context value are not traced: `codegraph callers playTrack` finds 0 callers while `grep -rn "playTrack(" src` finds 38. For anything on the player or theme contexts, grep the method name. SQL migrations are not in the graph (graphify needs its optional SQL parser, not installed).
+`.codegraph/` and `graphify-out/` are never committed on `main` (keep them out with `.git/info/exclude`). Only the export in `graph/` on `stable-notes` is kept. Neither tool is perfect: graphify's `affected` missed callers in a test on the PC code, so trust codegraph for callers and impact, and search by hand when unsure. Known gap here (checked 2026-12-19): calls made through the React context value are not traced: `codegraph callers playTrack` finds 0 callers while `grep -rn "playTrack(" src` finds 38. For anything on the player or theme contexts, grep the method name. SQL migrations are in the graph (tables such as `public.library_backups` have their own notes); two grant-only migrations (`009`, `024`) yield no symbols.
 
 ## Commits on this branch
 

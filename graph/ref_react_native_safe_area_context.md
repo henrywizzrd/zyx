@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 86"
+community: "Community 21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_21
 ---
 
 # ref_react_native_safe_area_context
@@ -42,4 +42,4 @@ tags:
 - [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_86
+#graphify/concept #graphify/EXTRACTED #community/Community_21

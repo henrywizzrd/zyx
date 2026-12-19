@@ -1,41 +1,30 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 78"
-location: "L60"
+community: "Community 39"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_39
 ---
 
 # PopButton()
 
 ## Connections
-- [[ChatPanel()]] - `calls` [EXTRACTED]
-- [[CreateRoomPopup()]] - `calls` [EXTRACTED]
-- [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
-- [[GlassFill()]] - `calls` [EXTRACTED]
-- [[HomeBento]] - `calls` [EXTRACTED]
-- [[HomeBento.tsx]] - `imports` [EXTRACTED]
-- [[LibraryScreen()]] - `calls` [EXTRACTED]
-- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[MenuCell()]] - `calls` [EXTRACTED]
-- [[PeoplePopup()]] - `calls` [EXTRACTED]
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
-- [[PopupHeader()]] - `calls` [EXTRACTED]
-- [[ReactButton()]] - `calls` [EXTRACTED]
-- [[ReactButton.tsx]] - `imports` [EXTRACTED]
-- [[RoomPopups.tsx]] - `imports` [EXTRACTED]
-- [[RoomsPanel()]] - `calls` [EXTRACTED]
-- [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[TabTile()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[AboutStep()]] - `calls` [EXTRACTED]
+- [[AboutStep.tsx]] - `imports` [EXTRACTED]
+- [[AuthScreen()]] - `calls` [EXTRACTED]
+- [[AuthScreen.tsx]] - `imports` [EXTRACTED]
+- [[GenresStep()]] - `calls` [EXTRACTED]
+- [[GenresStep.tsx]] - `imports` [EXTRACTED]
+- [[Hard()]] - `calls` [EXTRACTED]
+- [[InsideStep()]] - `calls` [EXTRACTED]
+- [[InsideStep.tsx]] - `imports` [EXTRACTED]
+- [[LookStep()]] - `calls` [EXTRACTED]
+- [[LookStep.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[alpha()]] - `calls` [EXTRACTED]
-- [[filterBtn()]] - `calls` [EXTRACTED]
-- [[glassShadow()]] - `calls` [EXTRACTED]
-- [[squareRadius()]] - `calls` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
+- [[kit.tsx]] - `contains` [EXTRACTED]
+- [[mainButton()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_39

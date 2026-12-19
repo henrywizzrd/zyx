@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 2"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_2
 ---
 
 # AttachPicker()
@@ -20,7 +20,7 @@ tags:
 - [[has()]] - `contains` [EXTRACTED]
 - [[myTracks()]] - `calls` [EXTRACTED]
 - [[row()_2]] - `contains` [EXTRACTED]
-- [[section()_1]] - `contains` [EXTRACTED]
+- [[section()]] - `contains` [EXTRACTED]
 - [[tabBtn()]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 - [[trackToAttach()]] - `indirect_call` [INFERRED]
@@ -29,4 +29,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_2

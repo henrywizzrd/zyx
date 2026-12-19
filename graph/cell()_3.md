@@ -1,18 +1,23 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 72"
-location: "L385"
+community: "Community 59"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_59
 ---
 
 # cell()
 
 ## Connections
-- [[Cell()_2]] - `calls` [EXTRACTED]
-- [[Reorderable()]] - `contains` [EXTRACTED]
+- [[MuseumScreen()]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[fmtMin()]] - `calls` [EXTRACTED]
+- [[pickFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_59

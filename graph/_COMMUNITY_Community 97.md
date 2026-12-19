@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 97
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getCollection()_1]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchPlaylists()_1]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[dot-get()_2]] - code - src/music/ytCache.ts
+- [[dot-remove()_2]] - code - src/music/ytCache.ts
+- [[dot-set()_2]] - code - src/music/ytCache.ts
+- [[ICache]] - code - src/music/ytCache.ts
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[getSession()]] - code - src/music/ytmusic.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[ytCache.ts]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,16 +31,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 60]]
-- 7 edges to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[searchPlaylists()_1]] - degree 7, connects to 6 communities
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[getCollection()_1]] - degree 7, connects to 2 communities
-- [[searchMusic()]] - degree 6, connects to 2 communities
-- [[artistsOf()]] - degree 5, connects to 2 communities
+- [[ref_react_native_async_storage_async_storage]] - degree 8, connects to 6 communities
+- [[getAudioOnce()]] - degree 6, connects to 1 community
+- [[ICache]] - degree 5, connects to 1 community
+- [[getSession()]] - degree 5, connects to 1 community
+- [[ytCache.ts]] - degree 5, connects to 1 community

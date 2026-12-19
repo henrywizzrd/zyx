@@ -1,0 +1,22 @@
+---
+source_file: "supabase/015_music_rooms.sql"
+type: "code"
+community: "Community 12"
+location: "L206"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_12
+---
+
+# public.leave_room()
+
+## Connections
+- [[015_music_rooms.sql]] - `contains` [EXTRACTED]
+- [[host]] - `writes_to` [EXTRACTED]
+- [[me]] - `writes_to` [EXTRACTED]
+- [[public.room_members]] - `writes_to` [EXTRACTED]
+- [[public.room_messages]] - `writes_to` [EXTRACTED]
+- [[public.rooms]] - `reads_from` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_12

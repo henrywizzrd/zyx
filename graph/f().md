@@ -1,19 +1,17 @@
 ---
-source_file: "src/theme/effects/scenes.ts"
+source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 119"
-location: "L13"
+community: "Community 1"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_1
 ---
 
 # f()
 
 ## Connections
-- [[auroraSkySvg()]] - `calls` [EXTRACTED]
-- [[meteorSkySvg()]] - `calls` [EXTRACTED]
-- [[scenes.ts]] - `contains` [EXTRACTED]
+- [[hsl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_1

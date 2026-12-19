@@ -1,19 +1,23 @@
 ---
 type: community
-members: 6
+members: 10
 ---
 
 # Community 122
 
-**Members:** 6 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[Shade]] - code - src/theme/accents.ts
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[isLightBg()]] - code - src/theme/accents.ts
+- [[Slider()]] - code - src/components/Slider.tsx
+- [[Volume]] - code - src/screens/HaloPlayer.tsx
+- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
+- [[at()]] - code - src/components/Slider.tsx
+- [[audio()]] - code - src/music/lazy.ts
+- [[change()]] - code - src/components/Slider.tsx
+- [[commit()]] - code - src/components/Slider.tsx
+- [[dots()]] - code - src/components/Slider.tsx
+- [[hold()]] - code - src/components/Slider.tsx
+- [[set()]] - code - src/components/Slider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,22 +27,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[isLightBg()]] - degree 16, connects to 10 communities
-- [[accents.ts]] - degree 15, connects to 9 communities
-- [[ACCENTS]] - degree 5, connects to 3 communities
-- [[AccentId]] - degree 5, connects to 2 communities
-- [[ACCENT_IDS]] - degree 2, connects to 1 community
+- [[audio()]] - degree 20, connects to 8 communities
+- [[Slider()]] - degree 14, connects to 5 communities
+- [[VolumeBar]] - degree 5, connects to 1 community
+- [[Volume]] - degree 4, connects to 1 community
+- [[set()]] - degree 2, connects to 1 community

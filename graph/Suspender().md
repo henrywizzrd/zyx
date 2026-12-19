@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Freeze.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 58"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_58
 ---
 
 # Suspender()
@@ -15,4 +15,4 @@ tags:
 - [[Freeze()]] - `calls` [EXTRACTED]
 - [[Freeze.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_58

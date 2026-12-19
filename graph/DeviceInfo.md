@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/logShare.ts"
 type: "code"
-community: "Community 54"
+community: "Community 86"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_86
 ---
 
 # DeviceInfo
@@ -16,4 +16,4 @@ tags:
 - [[deviceReport.ts]] - `imports` [EXTRACTED]
 - [[logShare.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_86
