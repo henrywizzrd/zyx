@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 50"
-location: "L392"
+community: "Community 61"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_61
 ---
 
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,55 +1,54 @@
 ---
 type: community
-members: 42
+members: 41
 ---
 
 # Community 28
 
-**Members:** 42 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M_1]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_1]] - code - src/components/AppleDock.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[choose()]] - code - src/components/AppleDock.tsx
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[loop()]] - code - src/data/applog.ts
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[pick()_6]] - code - src/components/AppleDock.tsx
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[release()_1]] - code - src/components/AppleDock.tsx
-- [[report()]] - code - src/components/JankMonitor.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[squish()_2]] - code - src/components/AppleDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[EditHome()]] - code - src/screens/HomeScreen.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[HomeBento]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[TABS]] - code - src/components/HomeBento.tsx
+- [[TabIcon()]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[move()_1]] - code - src/screens/HomeScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[pick()_4]] - code - src/components/HomeSwitcher.tsx
+- [[render()]] - code - src/screens/HomeScreen.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[styles_43]] - code - src/components/HomeBento.tsx
+- [[styles_44]] - code - src/components/HomeSwitcher.tsx
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[toggle()_5]] - code - src/screens/HomeScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,38 +58,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 107]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 24 edges to [[_COMMUNITY_Community 3]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 52]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[JankMonitor.tsx]] - degree 39, connects to 17 communities
-- [[AppleDock()]] - degree 27, connects to 9 communities
-- [[dockCollapse.ts]] - degree 18, connects to 9 communities
-- [[endMotion()]] - degree 14, connects to 4 communities
-- [[setDockCollapsed()]] - degree 9, connects to 4 communities
+- [[HomeScreen()]] - degree 40, connects to 15 communities
+- [[HomeBento.tsx]] - degree 37, connects to 13 communities
+- [[HomeSwitcher.tsx]] - degree 34, connects to 12 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
+- [[HomeBento]] - degree 9, connects to 5 communities

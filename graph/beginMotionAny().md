@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 38"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_38
 ---
 
 # beginMotionAny()
@@ -20,4 +20,4 @@ tags:
 - [[setDockCollapsed()]] - `calls` [EXTRACTED]
 - [[startLensUI()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_38

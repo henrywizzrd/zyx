@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 20"
+community: "Community 56"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_56
 ---
 
 # removeRemote()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[removeProfileImage()]] - `calls` [EXTRACTED]
-- [[sb()_2]] - `calls` [EXTRACTED]
+- [[sb()_7]] - `calls` [EXTRACTED]
 - [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 14"
-location: "L472"
+community: "Community 52"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_52
 ---
 
 # useTheme()
@@ -28,7 +28,7 @@ tags:
 - [[AlexScreen()]] - `calls` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[Ambient.tsx]] - `imports` [EXTRACTED]
-- [[AmbientEffect()_1]] - `calls` [EXTRACTED]
+- [[AmbientEffect()]] - `calls` [EXTRACTED]
 - [[AppBackground()]] - `calls` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports` [EXTRACTED]
 - [[AppGateLock()]] - `calls` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CloseIcon()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
@@ -72,8 +72,8 @@ tags:
 - [[CountryPicker()]] - `calls` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[CoverBackdrop()]] - `calls` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverCropper()]] - `calls` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
@@ -88,11 +88,13 @@ tags:
 - [[DockSettingsScreen()]] - `calls` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[Downloaded()]] - `calls` [EXTRACTED]
+- [[DrawerPush()]] - `calls` [EXTRACTED]
 - [[DropPreview()]] - `calls` [EXTRACTED]
 - [[DropPreview.tsx]] - `imports` [EXTRACTED]
 - [[EditHome()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
+- [[FadeLayer()]] - `calls` [EXTRACTED]
 - [[Failed()]] - `calls` [EXTRACTED]
 - [[FanCard()]] - `calls` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
@@ -148,6 +150,7 @@ tags:
 - [[LogOverview.tsx]] - `imports` [EXTRACTED]
 - [[LogScreen()]] - `calls` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
+- [[LookCard]] - `calls` [EXTRACTED]
 - [[LookTiles()]] - `calls` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
@@ -190,7 +193,7 @@ tags:
 - [[PlaylistRow()]] - `calls` [EXTRACTED]
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
@@ -233,7 +236,7 @@ tags:
 - [[RoomTicket.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -269,10 +272,12 @@ tags:
 - [[SupportScreen()]] - `calls` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[SvgScene()]] - `calls` [EXTRACTED]
+- [[SwipeBack()]] - `calls` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ThemePreview()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
@@ -282,7 +287,7 @@ tags:
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
-- [[Toggle()]] - `calls` [EXTRACTED]
+- [[Toggle()_3]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -308,4 +313,4 @@ tags:
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_52

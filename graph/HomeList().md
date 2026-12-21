@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L1247"
+community: "Community 3"
+location: "L1249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_3
 ---
 
 # HomeList()
@@ -22,4 +22,4 @@ tags:
 - [[useFeed()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_3

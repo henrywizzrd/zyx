@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 9"
-location: "L385"
+community: "Community 33"
+location: "L584"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_33
 ---
 
 # Airplay
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_33

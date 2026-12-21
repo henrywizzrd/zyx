@@ -8,26 +8,26 @@ members: 20
 **Members:** 20 nodes
 
 ## Members
-- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
-- [[Icon()]] - code - src/components/HomeSwitcher.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[ORDER]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[TABS_2]] - code - src/components/HomeBento.tsx
-- [[TabIcon()]] - code - src/components/HomeBento.tsx
-- [[TabTile()]] - code - src/components/HomeBento.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[line()]] - code - src/components/ZyxIcons.tsx
-- [[styles_82]] - code - src/components/HomeBento.tsx
-- [[styles_83]] - code - src/components/HomeSwitcher.tsx
+- [[Cell()_1]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_7]] - code - src/components/Reorderable.tsx
+- [[Rect_3]] - code - src/components/gridLayout.ts
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[begin()_2]] - code - src/components/Reorderable.tsx
+- [[cell()_2]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[styles_81]] - code - src/components/Reorderable.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,33 +37,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[HomeBento.tsx]] - degree 37, connects to 15 communities
-- [[HomeSwitcher.tsx]] - degree 34, connects to 13 communities
-- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
-- [[TabTile()]] - degree 8, connects to 5 communities
-- [[RoomIcon()]] - degree 10, connects to 2 communities
+- [[Reorderable.tsx]] - degree 30, connects to 10 communities
+- [[Reorderable()]] - degree 18, connects to 7 communities
+- [[useReorderContext()]] - degree 4, connects to 1 community

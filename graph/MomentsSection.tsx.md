@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 76"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_21
 ---
 
 # MomentsSection.tsx
@@ -25,14 +25,14 @@ tags:
 - [[MomentsSection()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[OFFICE]] - `contains` [EXTRACTED]
-- [[Pulse()_3]] - `imports` [EXTRACTED]
+- [[Pulse()_1]] - `imports` [EXTRACTED]
 - [[STUDENT]] - `contains` [EXTRACTED]
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
 - [[Slot]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_2]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -48,13 +48,13 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[searchPlaylists()]] - `imports` [EXTRACTED]
+- [[searchPlaylists()_1]] - `imports` [EXTRACTED]
 - [[slotNow()]] - `contains` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_84]] - `contains` [EXTRACTED]
+- [[styles_29]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,42 +1,44 @@
 ---
 type: community
-members: 29
+members: 31
 ---
 
 # Community 51
 
-**Members:** 29 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[DIM]] - code - src/components/LyricsView.tsx
-- [[InkCtx]] - code - src/components/LyricsView.tsx
-- [[KText]] - code - src/components/T.tsx
-- [[LineState]] - code - src/components/LyricsView.tsx
-- [[LyricLine_1]] - code - src/components/LyricsView.tsx
-- [[LyricsView()]] - code - src/components/LyricsView.tsx
-- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
-- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
-- [[MarkCtx]] - code - src/components/LyricsView.tsx
-- [[MaskedView_7]] - code - src/components/LyricsView.tsx
-- [[MusicNotes()]] - code - src/components/LyricsView.tsx
-- [[PopMarker()]] - code - src/components/LyricsView.tsx
-- [[Row_1]] - code - src/components/LyricsView.tsx
-- [[ScaleCtx]] - code - src/components/LyricsView.tsx
-- [[buildRows()]] - code - src/components/LyricsView.tsx
-- [[cancelBack()]] - code - src/components/LyricsView.tsx
-- [[currentIndex()]] - code - src/components/LyricsView.tsx
-- [[inkA()]] - code - src/components/LyricsView.tsx
-- [[markRender()]] - code - src/components/JankMonitor.tsx
-- [[scheduleBack()]] - code - src/components/LyricsView.tsx
-- [[scrollToLine()]] - code - src/components/LyricsView.tsx
-- [[singFor()]] - code - src/components/LyricsView.tsx
-- [[startBrowse()]] - code - src/components/LyricsView.tsx
-- [[stateFor()]] - code - src/components/LyricsView.tsx
-- [[stopBrowse()]] - code - src/components/LyricsView.tsx
-- [[styles_70]] - code - src/components/LyricsView.tsx
-- [[useInk()]] - code - src/components/LyricsView.tsx
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[Label()]] - code - src/components/SoundSheet.tsx
+- [[STOPS_1]] - code - src/components/SoundSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Tile()_1]] - code - src/components/SoundSheet.tsx
+- [[follow()_1]] - code - src/components/DetentSlider.tsx
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[nearest()_1]] - code - src/components/DetentSlider.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[preview()_1]] - code - src/components/DetentSlider.tsx
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
+- [[toP()]] - code - src/components/DetentSlider.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[useFxMode()]] - code - src/player/fxEngine.ts
+- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,35 +48,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 16 edges to [[_COMMUNITY_Community 33]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 71]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[LyricsView.tsx]] - degree 47, connects to 18 communities
-- [[useRenderProbe()]] - degree 17, connects to 10 communities
-- [[LyricsViewInner()]] - degree 23, connects to 5 communities
-- [[usePlayerTransition()]] - degree 10, connects to 4 communities
-- [[LyricsView()]] - degree 9, connects to 3 communities
+- [[SoundSheet.tsx]] - degree 38, connects to 14 communities
+- [[toastBridge.ts]] - degree 13, connects to 9 communities
+- [[showToast()]] - degree 14, connects to 7 communities
+- [[useFxMode()]] - degree 11, connects to 5 communities
+- [[useFxSpeed()]] - degree 11, connects to 5 communities

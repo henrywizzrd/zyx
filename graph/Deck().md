@@ -19,7 +19,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[goTo()]] - `contains` [EXTRACTED]
 - [[mod()]] - `calls` [EXTRACTED]
-- [[settle()_1]] - `contains` [EXTRACTED]
+- [[settle()_2]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

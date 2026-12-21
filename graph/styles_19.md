@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 18"
-location: "L1127"
+community: "Community 15"
+location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_15
 ---
 
 # styles
 
 ## Connections
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_15

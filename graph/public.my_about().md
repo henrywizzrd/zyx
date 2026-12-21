@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/022_user_about.sql"
 type: "code"
-community: "Community 90"
+community: "Community 97"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_97
 ---
 
 # public.my_about()
@@ -15,4 +15,4 @@ tags:
 - [[022_user_about.sql]] - `contains` [EXTRACTED]
 - [[public.user_about]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_97

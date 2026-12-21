@@ -1,54 +1,52 @@
 ---
 type: community
-members: 41
+members: 39
 ---
 
 # Community 30
 
-**Members:** 41 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[Swing]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_9]] - code - src/data/frames.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[Edge]] - code - src/theme/types.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Rect]] - code - src/components/layout.ts
+- [[Rect_1]] - code - src/components/useDraggable.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[pick()_5]] - code - src/components/useDraggable.ts
+- [[place()]] - code - src/components/layout.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,21 +56,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 72]]
-- 9 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 13 edges to [[_COMMUNITY_Community 89]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 9 edges to [[_COMMUNITY_Community 103]]
+- 7 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 11 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[Swing]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
+- [[useDraggable.ts]] - degree 36, connects to 14 communities
+- [[layout.ts]] - degree 47, connects to 13 communities
+- [[DropPreview.tsx]] - degree 14, connects to 6 communities
+- [[MiniAnchor]] - degree 8, connects to 4 communities
+- [[Position]] - degree 7, connects to 3 communities

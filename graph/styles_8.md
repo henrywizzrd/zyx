@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 11"
-location: "L470"
+community: "Community 10"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
+- [[LookStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

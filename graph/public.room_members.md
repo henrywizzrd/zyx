@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/015_music_rooms.sql"
 type: "code"
-community: "Community 26"
+community: "Community 24"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # public.room_members
@@ -30,4 +30,4 @@ tags:
 - [[public.send_room_message()_1]] - `reads_from` [EXTRACTED]
 - [[room_members_seen]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_24

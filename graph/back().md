@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 17"
-location: "L125"
+community: "Community 10"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_10
 ---
 
 # back()
 
 ## Connections
-- [[QrCard()]] - `contains` [EXTRACTED]
+- [[AboutStep()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_10

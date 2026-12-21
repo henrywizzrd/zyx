@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/DetentSlider.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 65"
-location: "L16"
+community: "Community 69"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_69
 ---
 
 # SPRING
 
 ## Connections
-- [[DetentSlider.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_69

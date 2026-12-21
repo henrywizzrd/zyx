@@ -1,23 +1,17 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 66"
-location: "L151"
+community: "Community 31"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_31
 ---
 
 # finish()
 
 ## Connections
-- [[afterMerge()]] - `calls` [EXTRACTED]
-- [[anchorKey()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[mergeSlot()]] - `calls` [EXTRACTED]
-- [[reset()_1]] - `calls` [EXTRACTED]
-- [[snapBack()]] - `calls` [EXTRACTED]
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[leaveWorklet()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_31

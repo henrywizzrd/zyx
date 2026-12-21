@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 104"
-location: "L34"
+community: "Community 14"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_14
 ---
 
 # fmt()
 
 ## Connections
-- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
-- [[card()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[ProgressBar]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DockIcons.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 90"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_90
 ---
 
 # DockGlyph()
@@ -27,4 +27,4 @@ tags:
 - [[VectorIcon()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_90

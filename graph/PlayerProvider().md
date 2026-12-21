@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 6"
-location: "L157"
+community: "Community 29"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_29
 ---
 
 # PlayerProvider()
 
 ## Connections
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
-- [[audio()]] - `calls` [EXTRACTED]
+- [[audio()_1]] - `calls` [EXTRACTED]
 - [[bigThumb()]] - `calls` [EXTRACTED]
 - [[blackbox.ts]] - `imports_from` [EXTRACTED]
 - [[cachedUrl()]] - `calls` [EXTRACTED]
@@ -26,11 +26,13 @@ tags:
 - [[getLikedIds()]] - `calls` [EXTRACTED]
 - [[getLiveRate()]] - `calls` [EXTRACTED]
 - [[isOnline()]] - `calls` [EXTRACTED]
+- [[leaveSong()]] - `contains` [EXTRACTED]
 - [[localUri()]] - `calls` [EXTRACTED]
 - [[makeStore()]] - `calls` [EXTRACTED]
 - [[makeT()]] - `calls` [EXTRACTED]
 - [[noteListen()]] - `calls` [EXTRACTED]
 - [[nowPlayingMeta()]] - `calls` [EXTRACTED]
+- [[popKnown()]] - `contains` [EXTRACTED]
 - [[recordPlay()]] - `calls` [EXTRACTED]
 - [[resolveUrl()]] - `calls` [EXTRACTED]
 - [[setFxResolver()]] - `calls` [EXTRACTED]
@@ -46,4 +48,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_29

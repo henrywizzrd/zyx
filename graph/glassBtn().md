@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 9"
 location: "L142"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_9
 ---
 
 # glassBtn()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[MuseumScreen()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_9

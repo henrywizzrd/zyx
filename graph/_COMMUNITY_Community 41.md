@@ -1,48 +1,47 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 41
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
-- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
-- [[FrostFill()]] - code - src/components/kit/FrostFill.tsx
-- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
-- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
-- [[GlassFill()]] - code - src/components/Glass.tsx
-- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
-- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
-- [[OfflineBanner()]] - code - src/components/OfflineBanner.tsx
-- [[Range]] - code - src/screens/StatsScreen.tsx
-- [[RoundGlass()_1]] - code - src/screens/SectionScreen.tsx
-- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
-- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
-- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
-- [[actionsEl()]] - code - src/screens/ArtistScreen.tsx
-- [[barLabel()]] - code - src/screens/StatsScreen.tsx
-- [[card()_4]] - code - src/screens/StatsScreen.tsx
-- [[circle()]] - code - src/screens/AlexScreen.tsx
-- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
-- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
-- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
-- [[glassShadow()]] - code - src/components/Glass.tsx
-- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
-- [[open()_7]] - code - src/screens/NotificationsScreen.tsx
-- [[pill()]] - code - src/screens/NotificationsScreen.tsx
-- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
-- [[rimShadow()]] - code - src/components/glass/materials.ts
-- [[row()_4]] - code - src/screens/NotificationsScreen.tsx
-- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
-- [[styles_59]] - code - src/screens/StatsScreen.tsx
-- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
-- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[Comment]] - code - src/data/community.ts
+- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
+- [[FollowerPeek]] - code - src/data/community.ts
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[Patch]] - code - src/data/community.ts
+- [[Post]] - code - src/data/social.ts
+- [[ThreadComment]] - code - src/data/community.ts
+- [[addComment()]] - code - src/data/community.ts
+- [[addReply()]] - code - src/data/community.ts
+- [[cache_1]] - code - src/components/feed/InlineComments.tsx
+- [[community.ts]] - code - src/data/community.ts
+- [[coverCache]] - code - src/data/community.ts
+- [[deleteComment()]] - code - src/data/community.ts
+- [[fetchCommentTree()]] - code - src/data/community.ts
+- [[fetchComments()]] - code - src/data/community.ts
+- [[fetchFollowing24h()]] - code - src/data/community.ts
+- [[fetchPosts()]] - code - src/data/community.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[findByCode()]] - code - src/data/community.ts
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[getProfileCard()]] - code - src/data/community.ts
+- [[listeners_4]] - code - src/data/community.ts
+- [[load()]] - code - src/screens/UserScreen.tsx
+- [[nameOf()_1]] - code - src/data/community.ts
+- [[requireAccount()]] - code - src/data/community.ts
+- [[sb()_4]] - code - src/data/community.ts
+- [[searchUsers()]] - code - src/data/community.ts
+- [[setCommentLike()]] - code - src/data/community.ts
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
+- [[styles_54]] - code - src/components/CommentsPopup.tsx
+- [[styles_55]] - code - src/components/feed/InlineComments.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,70 +51,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 40 edges to [[_COMMUNITY_Community 17]]
-- 39 edges to [[_COMMUNITY_Community 14]]
-- 27 edges to [[_COMMUNITY_Community 2]]
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 22 edges to [[_COMMUNITY_Community 11]]
-- 15 edges to [[_COMMUNITY_Community 45]]
-- 13 edges to [[_COMMUNITY_Community 27]]
-- 12 edges to [[_COMMUNITY_Community 31]]
-- 12 edges to [[_COMMUNITY_Community 32]]
-- 11 edges to [[_COMMUNITY_Community 19]]
-- 11 edges to [[_COMMUNITY_Community 29]]
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 9 edges to [[_COMMUNITY_Community 91]]
-- 8 edges to [[_COMMUNITY_Community 100]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 52]]
-- 7 edges to [[_COMMUNITY_Community 96]]
-- 6 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 6]]
+- 17 edges to [[_COMMUNITY_Community 63]]
+- 16 edges to [[_COMMUNITY_Community 66]]
+- 15 edges to [[_COMMUNITY_Community 54]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 91]]
+- 10 edges to [[_COMMUNITY_Community 61]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 3]]
 - 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[GlassFill()]] - degree 75, connects to 36 communities
-- [[FrostFill()]] - degree 79, connects to 28 communities
-- [[glassShadow()]] - degree 49, connects to 27 communities
-- [[useAnimatedBack()]] - degree 35, connects to 19 communities
-- [[StatsScreen.tsx]] - degree 40, connects to 16 communities
+- [[CommentsPopup.tsx]] - degree 41, connects to 18 communities
+- [[community.ts]] - degree 64, connects to 17 communities
+- [[InlineComments.tsx]] - degree 33, connects to 12 communities
+- [[Post]] - degree 11, connects to 6 communities
+- [[NeedAccount]] - degree 10, connects to 6 communities

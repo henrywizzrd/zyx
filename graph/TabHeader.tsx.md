@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_21
 ---
 
 # TabHeader.tsx
@@ -21,14 +21,15 @@ tags:
 - [[HEADER_SIDE]] - `contains` [EXTRACTED]
 - [[HeaderCircle()]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[IS_LAB]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_2]] - `contains` [EXTRACTED]
+- [[MaskedView_6]] - `contains` [EXTRACTED]
 - [[ScrollEdge()]] - `contains` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_2]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -37,6 +38,7 @@ tags:
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
+- [[ref_assets_zxal_mark_png]] - `imports_from` [EXTRACTED]
 - [[ref_expo_blur]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -46,8 +48,9 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_29]] - `contains` [EXTRACTED]
+- [[styles_30]] - `contains` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
+- [[variant.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_21

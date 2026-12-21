@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/002_google_username.sql"
 type: "code"
-community: "Community 129"
+community: "Community 128"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_128
 ---
 
 # public.handle_new_user()
@@ -15,4 +15,4 @@ tags:
 - [[002_google_username.sql]] - `contains` [EXTRACTED]
 - [[public.profiles]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_128

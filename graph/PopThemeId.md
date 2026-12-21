@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 85"
+community: "Community 10"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_10
 ---
 
 # PopThemeId
@@ -16,4 +16,4 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_10

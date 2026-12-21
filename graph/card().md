@@ -1,23 +1,18 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 104"
-location: "L118"
+community: "Community 10"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_10
 ---
 
 # card()
 
 ## Connections
-- [[Avatar()_1]] - `calls` [EXTRACTED]
-- [[LiveTabScreen()]] - `contains` [EXTRACTED]
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Preview()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[cover()]] - `calls` [EXTRACTED]
-- [[fmt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_10

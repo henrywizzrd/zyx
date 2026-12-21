@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 12"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_12
 ---
 
 # TextInput()
@@ -19,6 +19,8 @@ tags:
 - [[AttachPicker()]] - `calls` [EXTRACTED]
 - [[AuthScreen()]] - `calls` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports` [EXTRACTED]
+- [[CollectionScreen()]] - `calls` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
 - [[CountryPicker()]] - `calls` [EXTRACTED]
@@ -57,4 +59,4 @@ tags:
 - [[face()_1]] - `calls` [EXTRACTED]
 - [[field()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_12

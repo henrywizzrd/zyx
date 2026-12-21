@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
 community: "Community 12"
-location: "L77"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # close()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[pick()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

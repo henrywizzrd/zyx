@@ -1,17 +1,19 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 63"
+community: "Community 25"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_25
 ---
 
 # useLyrics()
 
 ## Connections
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
@@ -23,4 +25,4 @@ tags:
 - [[fetchLyrics()]] - `calls` [EXTRACTED]
 - [[lyrics.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_25

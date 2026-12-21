@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_5
 ---
 
 # ThemeProvider.tsx
@@ -92,6 +92,7 @@ tags:
 - [[POSITIONS]] - `contains` [EXTRACTED]
 - [[PRESETS]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLookScope()]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
@@ -131,6 +132,7 @@ tags:
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[TABS_1]] - `contains` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
@@ -209,4 +211,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_5

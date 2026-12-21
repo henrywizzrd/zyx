@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 15"
+community: "Community 83"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_83
 ---
 
 # cleanUsername()
@@ -19,4 +19,4 @@ tags:
 - [[auth.ts]] - `contains` [EXTRACTED]
 - [[quickSignIn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_83

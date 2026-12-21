@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 0"
+community: "Community 79"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_79
 ---
 
 # musicSupported
@@ -15,6 +15,7 @@ tags:
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[AppUpdater.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
@@ -32,4 +33,4 @@ tags:
 - [[lazy.ts]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_79

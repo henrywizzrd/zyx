@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()]] - code - src/components/ZyxDock.tsx
-- [[squish()]] - code - src/components/ZyxDock.tsx
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/beta-variant.js
+- [[fs_2]] - code - scripts/ci/lab-variant.js
+- [[fs_3]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/lab-variant.js
+- [[j_2]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,17 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 137]]
 
 ## Top bridge nodes
-- [[ZyxDock()]] - degree 20, connects to 8 communities
-- [[DockTab()]] - degree 4, connects to 2 communities
-- [[onBubbleHold()]] - degree 2, connects to 1 community
+- [[ref_fs]] - degree 8, connects to 5 communities

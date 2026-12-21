@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 17"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_17
 ---
 
 # ProfileTab
@@ -15,4 +15,4 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_17

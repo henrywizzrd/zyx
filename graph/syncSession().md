@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 15"
+community: "Community 37"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_37
 ---
 
 # syncSession()
@@ -18,6 +18,6 @@ tags:
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[sb()_1]] - `calls` [EXTRACTED]
+- [[sb()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_37

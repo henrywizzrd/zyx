@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 52"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_52
 ---
 
 # AppleDockLand()
@@ -21,11 +21,11 @@ tags:
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[landDockStrip()]] - `calls` [EXTRACTED]
-- [[openFromMini()_1]] - `contains` [EXTRACTED]
+- [[openFromMini()_2]] - `contains` [EXTRACTED]
 - [[prewarmPlayer()]] - `indirect_call` [INFERRED]
 - [[squish()_1]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_52

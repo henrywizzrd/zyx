@@ -11,10 +11,10 @@ members: 9
 - [[android-signing.js]] - code - scripts/ci/android-signing.js
 - [[app]] - code - scripts/ci/android-signing.js
 - [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_3]] - code - scripts/ci/android-signing.js
+- [[fs_4]] - code - scripts/ci/android-signing.js
 - [[g]] - code - scripts/ci/android-signing.js
 - [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_1]] - code - scripts/ci/android-signing.js
+- [[path_2]] - code - scripts/ci/android-signing.js
 - [[rel]] - code - scripts/ci/android-signing.js
 - [[use]] - code - scripts/ci/android-signing.js
 
@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 126]]
 
 ## Top bridge nodes
 - [[android-signing.js]] - degree 10, connects to 2 communities

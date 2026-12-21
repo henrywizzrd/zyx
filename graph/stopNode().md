@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 130"
-location: "L786"
+community: "Community 50"
+location: "L1113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_50
 ---
 
 # stopNode()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[bufferSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_50

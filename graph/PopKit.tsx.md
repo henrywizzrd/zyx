@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_1
 ---
 
 # PopKit.tsx
@@ -19,7 +19,7 @@ tags:
 - [[BlurView()]] - `imports` [EXTRACTED]
 - [[CloseIcon()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[CoverBox()_1]] - `contains` [EXTRACTED]
+- [[CoverBox()]] - `contains` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Digit()]] - `contains` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `contains` [EXTRACTED]
+- [[PopButton()]] - `contains` [EXTRACTED]
 - [[PopCard()]] - `contains` [EXTRACTED]
 - [[PopInput()]] - `contains` [EXTRACTED]
 - [[PopupHeader()]] - `contains` [EXTRACTED]
@@ -42,13 +42,13 @@ tags:
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_2]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapHaptic]] - `imports` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[alpha()_1]] - `contains` [EXTRACTED]
+- [[alpha()]] - `contains` [EXTRACTED]
 - [[canCopy()]] - `contains` [EXTRACTED]
 - [[colorFor()]] - `contains` [EXTRACTED]
 - [[copyText()]] - `contains` [EXTRACTED]
@@ -64,7 +64,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_68]] - `contains` [EXTRACTED]
+- [[styles_1]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_1

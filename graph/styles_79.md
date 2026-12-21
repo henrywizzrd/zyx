@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppGateLock.tsx"
+source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 69"
-location: "L68"
+community: "Community 72"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_72
 ---
 
 # styles
 
 ## Connections
-- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
+- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_72

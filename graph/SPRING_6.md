@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlayerTransition.tsx"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 73"
-location: "L79"
+community: "Community 99"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_99
 ---
 
 # SPRING
 
 ## Connections
-- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
+- [[Slider.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_99

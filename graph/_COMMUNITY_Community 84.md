@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 84
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
-- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
-- [[CoverBox()_1]] - code - src/components/PopKit.tsx
-- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
-- [[PopCard()]] - code - src/components/PopKit.tsx
-- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
-- [[alpha()_1]] - code - src/components/PopKit.tsx
-- [[fmtDur()]] - code - src/components/RoomPopups.tsx
-- [[hhmm()]] - code - src/components/RoomPopups.tsx
-- [[inner()]] - code - src/components/PopKit.tsx
-- [[row()_6]] - code - src/components/RoomPopups.tsx
-- [[sameGroup()]] - code - src/components/RoomPopups.tsx
-- [[send()_4]] - code - src/components/RoomPopups.tsx
-- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[pick()_11]] - code - src/screens/EditProfileScreen.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[run()_3]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[setPlaylistCover()]] - code - src/data/db.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,35 +35,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 50]]
-- 10 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 1]]
 - 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[RoomPopups.tsx]] - degree 49, connects to 21 communities
-- [[PopCard()]] - degree 19, connects to 10 communities
-- [[ChatPanel()]] - degree 14, connects to 6 communities
-- [[PlaylistRow()]] - degree 9, connects to 3 communities
-- [[row()_6]] - degree 8, connects to 3 communities
+- [[images.ts]] - degree 12, connects to 5 communities
+- [[deleteAppFile()_1]] - degree 8, connects to 4 communities
+- [[setBgPick()]] - degree 7, connects to 3 communities
+- [[releasePortrait()]] - degree 9, connects to 2 communities
+- [[pickSquareImage()]] - degree 8, connects to 2 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 130"
+community: "Community 50"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_50
 ---
 
 # ref_react_native_audio_api
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[lib()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_130
+#graphify/concept #graphify/EXTRACTED #community/Community_50

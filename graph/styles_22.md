@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FollowerStack.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 2"
-location: "L69"
+community: "Community 16"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_16
 ---
 
 # styles
 
 ## Connections
-- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_16

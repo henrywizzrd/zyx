@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/020_notifications.sql"
 type: "code"
-community: "Community 101"
+community: "Community 105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_105
 ---
 
 # 020_notifications.sql
@@ -23,4 +23,4 @@ tags:
 - [[public.notify_repost()]] - `contains` [EXTRACTED]
 - [[public.read_notifications()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_105

@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 101
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[MIME]] - code - scripts/ci/lab-publish.js
+- [[asset()]] - code - scripts/ci/lab-publish.js
+- [[b64url()]] - code - scripts/ci/lab-publish.js
+- [[crypto]] - code - scripts/ci/lab-publish.js
+- [[db_1]] - code - scripts/ci/lab-publish.js
+- [[expoClient]] - code - scripts/ci/lab-publish.js
+- [[fs]] - code - scripts/ci/lab-publish.js
+- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
+- [[meta]] - code - scripts/ci/lab-publish.js
+- [[path_1]] - code - scripts/ci/lab-publish.js
+- [[publicUrl()]] - code - scripts/ci/lab-publish.js
+- [[put()]] - code - scripts/ci/lab-publish.js
+- [[ref_crypto]] - concept
+- [[{ createClient }]] - code - scripts/ci/lab-publish.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[lab-publish.js]] - degree 16, connects to 3 communities

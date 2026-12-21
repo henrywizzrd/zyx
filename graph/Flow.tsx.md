@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_27
 ---
 
 # Flow.tsx
@@ -20,7 +20,7 @@ tags:
 - [[AlexPixel]] - `imports` [EXTRACTED]
 - [[AuthGate.tsx]] - `imports_from` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[COUNTRIES_1]] - `imports` [EXTRACTED]
+- [[COUNTRIES]] - `imports` [EXTRACTED]
 - [[Cta()]] - `contains` [EXTRACTED]
 - [[DotChoice()]] - `imports` [EXTRACTED]
 - [[DotTitle()]] - `imports` [EXTRACTED]
@@ -56,10 +56,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[saveAbout()]] - `imports` [EXTRACTED]
-- [[styles_50]] - `contains` [EXTRACTED]
+- [[styles_42]] - `contains` [EXTRACTED]
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useWelcomeScale()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_27

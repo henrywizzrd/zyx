@@ -1,24 +1,24 @@
 ---
-source_file: "src/components/RoomPopups.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 84"
-location: "L71"
+community: "Community 7"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_7
 ---
 
 # row()
 
 ## Connections
-- [[Avatar()_1]] - `calls` [EXTRACTED]
-- [[ChatPanel()]] - `contains` [EXTRACTED]
-- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[alpha()_1]] - `calls` [EXTRACTED]
-- [[hhmm()]] - `calls` [EXTRACTED]
-- [[sameGroup()]] - `calls` [EXTRACTED]
-- [[sig()_1]] - `calls` [EXTRACTED]
+- [[followBack()]] - `calls` [EXTRACTED]
+- [[join()_1]] - `calls` [EXTRACTED]
+- [[pill()_1]] - `calls` [EXTRACTED]
+- [[sentence()]] - `calls` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_7

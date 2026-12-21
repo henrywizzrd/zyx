@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 24"
+community: "Community 6"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_6
 ---
 
 # toRoom()
@@ -16,7 +16,7 @@ tags:
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
 - [[learnClock()]] - `calls` [EXTRACTED]
 - [[listPublicRooms()]] - `indirect_call` [INFERRED]
-- [[open()_5]] - `calls` [EXTRACTED]
+- [[open()_9]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_6

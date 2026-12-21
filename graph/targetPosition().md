@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 66"
+community: "Community 30"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_30
 ---
 
 # targetPosition()
 
 ## Connections
 - [[layout.ts]] - `contains` [EXTRACTED]
-- [[pick()_9]] - `calls` [EXTRACTED]
+- [[pick()_5]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_30

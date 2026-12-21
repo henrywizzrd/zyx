@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 10"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_10
 ---
 
 # LINES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[InsideStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[CardDeck.tsx]] - `contains` [EXTRACTED]
 - [[Deck()]] - `calls` [EXTRACTED]
-- [[settle()_1]] - `calls` [EXTRACTED]
+- [[settle()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_52

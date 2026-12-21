@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 34"
-location: "L229"
+community: "Community 38"
+location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_38
 ---
 
 # styles
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[AppleDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_38

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 8"
+community: "Community 41"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_41
 ---
 
 # getMyFollowers()
@@ -19,6 +19,6 @@ tags:
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[nameOf()_1]] - `calls` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_41

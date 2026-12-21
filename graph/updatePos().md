@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 16"
-location: "L550"
+community: "Community 14"
+location: "L738"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_14
 ---
 
 # updatePos()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_14

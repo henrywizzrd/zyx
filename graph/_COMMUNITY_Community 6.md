@@ -1,73 +1,86 @@
 ---
 type: community
-members: 60
+members: 73
 ---
 
 # Community 6
 
-**Members:** 60 nodes
+**Members:** 73 nodes
 
 ## Members
-- [[dot-subscribe()]] - code - src/player/PlayerProvider.tsx
-- [[DragContext]] - code - src/player/PlayerProvider.tsx
-- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
-- [[DragState]] - code - src/player/PlayerProvider.tsx
-- [[GENRE_QUERY]] - code - src/music/recommend.ts
-- [[IDLE]] - code - src/player/PlayerProvider.tsx
-- [[Item]] - code - src/components/search/SearchDiscover.tsx
-- [[ListenStats]] - code - src/data/db.ts
-- [[PlayContext]] - code - src/data/db.ts
-- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
-- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
-- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
-- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
-- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
-- [[RecentItem]] - code - src/data/db.ts
-- [[Repeat]] - code - src/player/PlayerProvider.tsx
-- [[SavedSession]] - code - src/player/PlayerProvider.tsx
-- [[Song]] - code - src/music/ytmusic.ts
-- [[Store]] - code - src/player/PlayerProvider.tsx
-- [[StoreContext]] - code - src/player/PlayerProvider.tsx
-- [[SuggestReason]] - code - src/music/recommend.ts
-- [[Suggestion]] - code - src/music/recommend.ts
-- [[Taste]] - code - src/data/db.ts
-- [[Track]] - code - src/data/mock.ts
-- [[VERSION_GENRES]] - code - src/music/recommend.ts
-- [[alexReact()]] - code - src/data/alexEyes.ts
-- [[artistKey()]] - code - src/music/recommend.ts
-- [[bigThumb()]] - code - src/components/Cover.tsx
-- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
-- [[checkNetwork()]] - code - src/data/net.ts
-- [[enqueue()]] - code - src/player/PlayerProvider.tsx
-- [[genreCache]] - code - src/music/recommend.ts
-- [[genreQuery()]] - code - src/music/recommend.ts
-- [[genreSongs()]] - code - src/music/recommend.ts
-- [[getOffline()]] - code - src/data/net.ts
-- [[getTaste()]] - code - src/data/db.ts
-- [[isOnline()]] - code - src/data/net.ts
-- [[listeners_4]] - code - src/data/net.ts
-- [[localUri()]] - code - src/data/downloads.ts
-- [[makeStore()]] - code - src/player/PlayerProvider.tsx
-- [[makeT()]] - code - src/i18n/index.ts
-- [[net.ts]] - code - src/data/net.ts
-- [[noteListen()]] - code - src/music/recommend.ts
-- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
-- [[radioCache]] - code - src/music/recommend.ts
-- [[recommend.ts]] - code - src/music/recommend.ts
-- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
-- [[schedule()]] - code - src/data/net.ts
-- [[sessionArtistSkips]] - code - src/music/recommend.ts
-- [[sessionPlayed]] - code - src/music/recommend.ts
-- [[set()_6]] - code - src/data/net.ts
-- [[setFxResolver()]] - code - src/player/fxEngine.ts
-- [[setLastPlaySecs()]] - code - src/data/db.ts
-- [[single()]] - code - src/player/PlayerProvider.tsx
-- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
-- [[suggestNext()]] - code - src/music/recommend.ts
-- [[urlCache]] - code - src/player/PlayerProvider.tsx
-- [[urlPending]] - code - src/player/PlayerProvider.tsx
-- [[useOffline()]] - code - src/data/net.ts
-- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[Bridge]] - code - src/data/rooms.ts
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Status_1]] - code - src/data/rooms.ts
+- [[Sync()_1]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[close()_4]] - code - src/components/ReactButton.tsx
+- [[create()]] - code - src/components/CreateRoomPopup.tsx
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notify()_1]] - code - src/data/rooms.ts
+- [[onReaction()]] - code - src/data/rooms.ts
+- [[open()_8]] - code - src/components/RoomsPanel.tsx
+- [[open()_9]] - code - src/data/rooms.ts
+- [[pick()_8]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[release()_1]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_8]] - code - src/data/rooms.ts
+- [[send()_1]] - code - src/components/RoomPopups.tsx
+- [[send()_2]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()_1]] - code - src/components/ReactButton.tsx
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,70 +90,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 0]]
-- 22 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 111]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 54 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 10 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[PlayerProvider.tsx]] - degree 114, connects to 46 communities
-- [[Track]] - degree 42, connects to 21 communities
-- [[PlayerProvider()]] - degree 33, connects to 11 communities
-- [[net.ts]] - degree 19, connects to 8 communities
-- [[recommend.ts]] - degree 26, connects to 7 communities
+- [[rooms.ts]] - degree 68, connects to 14 communities
+- [[ReactButton.tsx]] - degree 27, connects to 9 communities
+- [[RoomSync.tsx]] - degree 18, connects to 8 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
+- [[goLive()_1]] - degree 7, connects to 5 communities

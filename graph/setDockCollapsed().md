@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/dockCollapse.ts"
 type: "code"
-community: "Community 28"
+community: "Community 38"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_38
 ---
 
 # setDockCollapsed()
@@ -22,4 +22,4 @@ tags:
 - [[endMotion()]] - `indirect_call` [INFERRED]
 - [[useDockCollapse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_38

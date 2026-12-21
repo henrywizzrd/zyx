@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 55"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_26
 ---
 
 # homeEvents.ts
@@ -25,7 +25,7 @@ tags:
 - [[onTabShown()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `contains` [EXTRACTED]
 - [[shownSubs]] - `contains` [EXTRACTED]
-- [[subs_17]] - `contains` [EXTRACTED]
+- [[subs_10]] - `contains` [EXTRACTED]
 - [[tabSubs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_26

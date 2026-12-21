@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_19]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[Entry]] - code - src/data/rooms.ts
+- [[GENRE_QUERY]] - code - src/music/recommend.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[ListenStats]] - code - src/data/db.ts
+- [[PlayContext]] - code - src/data/db.ts
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Song]] - code - src/music/ytmusic.ts
+- [[SuggestReason]] - code - src/music/recommend.ts
+- [[Suggestion]] - code - src/music/recommend.ts
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[VERSION_GENRES]] - code - src/music/recommend.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[genreCache]] - code - src/music/recommend.ts
+- [[genreQuery()]] - code - src/music/recommend.ts
+- [[genreSongs()]] - code - src/music/recommend.ts
+- [[radioCache]] - code - src/music/recommend.ts
+- [[recommend.ts]] - code - src/music/recommend.ts
+- [[sessionArtistSkips]] - code - src/music/recommend.ts
+- [[sessionPlayed]] - code - src/music/recommend.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,24 +38,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 11 edges to [[_COMMUNITY_Community 79]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 - 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 9 communities
-- [[engine.ts]] - degree 14, connects to 5 communities
-- [[useGlassEngine()]] - degree 7, connects to 2 communities
-- [[report()_2]] - degree 4, connects to 2 communities
-- [[getGlassEngine()]] - degree 4, connects to 1 community
+- [[Track]] - degree 43, connects to 25 communities
+- [[recommend.ts]] - degree 26, connects to 8 communities
+- [[PlayContext]] - degree 6, connects to 4 communities
+- [[Song]] - degree 6, connects to 4 communities
+- [[RecentItem]] - degree 7, connects to 3 communities

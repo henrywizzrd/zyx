@@ -1,22 +1,24 @@
 ---
 source_file: "src/components/kit/pill.ts"
 type: "code"
-community: "Community 27"
+community: "Community 22"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_22
 ---
 
 # dotSunk()
 
 ## Connections
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[coverEdgeSunk()]] - `calls` [EXTRACTED]
 - [[coverTray()]] - `calls` [EXTRACTED]
 - [[coverWell()]] - `calls` [EXTRACTED]
 - [[pill.ts]] - `contains` [EXTRACTED]
-- [[tile()_1]] - `calls` [EXTRACTED]
+- [[renderItems()]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 114"
+community: "Community 7"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_7
 ---
 
 # RimTest()
@@ -18,4 +18,4 @@ tags:
 - [[GlassLab.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_7

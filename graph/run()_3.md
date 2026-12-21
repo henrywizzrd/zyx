@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/Alex.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 82"
-location: "L236"
+community: "Community 84"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_84
 ---
 
 # run()
 
 ## Connections
-- [[AlexLive()]] - `contains` [EXTRACTED]
+- [[editImage()]] - `contains` [EXTRACTED]
+- [[holdPortrait()]] - `calls` [EXTRACTED]
+- [[pickProfileImage()]] - `calls` [EXTRACTED]
+- [[releasePortrait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_84

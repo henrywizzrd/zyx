@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SkinFill.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 16"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_16
 ---
 
 # SkinFill()
@@ -18,4 +18,4 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[SkinFill.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_16

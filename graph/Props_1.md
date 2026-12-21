@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 143"
+community: "Community 140"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_140
 ---
 
 # Props
@@ -17,4 +17,4 @@ tags:
 - [[dot-onSend()]] - `method` [EXTRACTED]
 - [[LogOverview.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_140

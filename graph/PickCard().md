@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/PickCard.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 3"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_3
 ---
 
 # PickCard()
@@ -18,11 +18,11 @@ tags:
 - [[PlaylistPicks()]] - `calls` [EXTRACTED]
 - [[Recommended()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[coverEdgeSunk()]] - `calls` [EXTRACTED]
 - [[coverTray()]] - `calls` [EXTRACTED]
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 92"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_92
 ---
 
 # useScreenSize()
@@ -18,6 +18,8 @@ tags:
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[AuroraRibbons()]] - `calls` [EXTRACTED]
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CoffeeBeans()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
@@ -74,6 +76,6 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
 - [[layout.ts]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `calls` [EXTRACTED]
+- [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_92

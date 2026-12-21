@@ -1,20 +1,20 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 10"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_10
 ---
 
 # StatsDemo()
 
 ## Connections
 - [[BandView()]] - `calls` [EXTRACTED]
-- [[Bar()_2]] - `calls` [EXTRACTED]
+- [[Bar()]] - `calls` [EXTRACTED]
 - [[InsideStep.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 126"
+community: "Community 123"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_123
 ---
 
 # i18n/index.ts
@@ -25,6 +25,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -35,11 +36,13 @@ tags:
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -105,4 +108,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_123

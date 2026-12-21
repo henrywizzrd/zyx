@@ -1,21 +1,21 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 24"
+community: "Community 6"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_6
 ---
 
 # loadMembers()
 
 ## Connections
 - [[notify()_1]] - `calls` [EXTRACTED]
-- [[open()_5]] - `calls` [EXTRACTED]
+- [[open()_9]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_3]] - `calls` [EXTRACTED]
+- [[sb()_8]] - `calls` [EXTRACTED]
 - [[toMember()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_6

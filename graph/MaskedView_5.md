@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/components/kit/EdgeFade.tsx"
 type: "code"
-community: "Community 29"
-location: "L38"
+community: "Community 21"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_21
 ---
 
 # MaskedView
 
 ## Connections
-- [[SearchScreen()]] - `calls` [EXTRACTED]
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
+- [[EdgeFade()]] - `calls` [EXTRACTED]
+- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_21

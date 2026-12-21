@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 100
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[pick()]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[styles_4]] - code - src/screens/AlexScreen.tsx
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[add()]] - code - src/screens/MyCollectionScreen.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[getCollection()]] - code - src/data/collection.ts
+- [[read()]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()]] - code - src/data/collection.ts
+- [[subs_1]] - code - src/data/collection.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,31 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 14 edges to [[_COMMUNITY_Community 73]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[AlexScreen.tsx]] - degree 49, connects to 18 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[setAlexLook()]] - degree 5, connects to 2 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
+- [[collection.ts]] - degree 36, connects to 11 communities
+- [[add()]] - degree 7, connects to 3 communities
+- [[read()]] - degree 9, connects to 2 communities
+- [[collectionHas()]] - degree 6, connects to 2 communities
+- [[write()]] - degree 6, connects to 2 communities

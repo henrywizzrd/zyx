@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 10"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_10
 ---
 
 # BandView()
@@ -18,7 +18,7 @@ tags:
 - [[PeopleDemo()]] - `calls` [EXTRACTED]
 - [[QueueDemo()]] - `calls` [EXTRACTED]
 - [[StatsDemo()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_10

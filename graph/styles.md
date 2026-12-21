@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/components/WrapPill.tsx"
 type: "code"
 community: "Community 0"
-location: "L339"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
+- [[WrapPill.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/set-channel.js"
+source_file: "scripts/ci/lab-variant.js"
 type: "code"
-community: "Community 116"
-location: "L2"
+community: "Community 117"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_117
 ---
 
 # fs
 
 ## Connections
-- [[set-channel.js]] - `contains` [EXTRACTED]
+- [[lab-variant.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_117

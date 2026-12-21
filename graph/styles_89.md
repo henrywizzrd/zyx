@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 83"
-location: "L319"
+community: "Community 86"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_86
 ---
 
 # styles
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_86

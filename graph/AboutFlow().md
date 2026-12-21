@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 27"
 location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_27
 ---
 
 # AboutFlow()
@@ -29,10 +29,10 @@ tags:
 - [[finish()_3]] - `contains` [EXTRACTED]
 - [[fold()_1]] - `calls` [EXTRACTED]
 - [[getCountry()]] - `calls` [EXTRACTED]
-- [[move()_1]] - `contains` [EXTRACTED]
+- [[move()]] - `contains` [EXTRACTED]
 - [[useDot()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_27

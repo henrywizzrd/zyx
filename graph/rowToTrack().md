@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 4"
+community: "Community 13"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_13
 ---
 
 # rowToTrack()
@@ -18,10 +18,11 @@ tags:
 - [[getLikedTracks()]] - `indirect_call` [INFERRED]
 - [[getListenStats()]] - `calls` [EXTRACTED]
 - [[getMuseumDay()]] - `calls` [EXTRACTED]
+- [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[getRecent()]] - `calls` [EXTRACTED]
 - [[getTaste()]] - `indirect_call` [INFERRED]
 - [[getTopArtists()]] - `calls` [EXTRACTED]
 - [[getWrapData()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_13

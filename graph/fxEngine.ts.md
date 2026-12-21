@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 48"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_18
 ---
 
 # fxEngine.ts
@@ -14,13 +14,28 @@ tags:
 ## Connections
 - [[Api]] - `contains` [EXTRACTED]
 - [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Buf]] - `contains` [EXTRACTED]
 - [[Ctx_3]] - `contains` [EXTRACTED]
+- [[EQ_FREQS]] - `contains` [EXTRACTED]
+- [[EQ_MAX]] - `contains` [EXTRACTED]
+- [[EQ_PRESETS]] - `contains` [EXTRACTED]
+- [[EQ_Q]] - `contains` [EXTRACTED]
+- [[EQ_READY]] - `contains` [EXTRACTED]
+- [[EqKind]] - `contains` [EXTRACTED]
+- [[EqNode]] - `contains` [EXTRACTED]
+- [[EqPreset]] - `contains` [EXTRACTED]
+- [[EqState]] - `contains` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FX_MODES]] - `contains` [EXTRACTED]
 - [[FX_SPEEDS]] - `contains` [EXTRACTED]
 - [[FxMode]] - `contains` [EXTRACTED]
 - [[FxSource]] - `contains` [EXTRACTED]
 - [[FxSpeed]] - `contains` [EXTRACTED]
+- [[HALL_KEYS]] - `contains` [EXTRACTED]
+- [[HallKey]] - `contains` [EXTRACTED]
+- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
+- [[HallState]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[LOG_1]] - `contains` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
@@ -33,11 +48,13 @@ tags:
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[Src]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
+- [[buildEq()]] - `contains` [EXTRACTED]
 - [[bury()]] - `contains` [EXTRACTED]
 - [[cacheDir()]] - `contains` [EXTRACTED]
 - [[chainKey()]] - `contains` [EXTRACTED]
@@ -47,22 +64,31 @@ tags:
 - [[engineOn()]] - `contains` [EXTRACTED]
 - [[engineSetMode()]] - `contains` [EXTRACTED]
 - [[engineSetSpeed()]] - `contains` [EXTRACTED]
+- [[eq]] - `contains` [EXTRACTED]
+- [[eqChanged()]] - `contains` [EXTRACTED]
+- [[eqGains()]] - `contains` [EXTRACTED]
+- [[eqNodes]] - `contains` [EXTRACTED]
+- [[eqWanted()]] - `contains` [EXTRACTED]
 - [[expected()]] - `contains` [EXTRACTED]
 - [[fileFor()]] - `contains` [EXTRACTED]
 - [[fileOrder]] - `contains` [EXTRACTED]
 - [[filePending]] - `contains` [EXTRACTED]
 - [[flog()]] - `contains` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
-- [[fs()_2]] - `contains` [EXTRACTED]
+- [[fs()]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `contains` [EXTRACTED]
 - [[fxTick()]] - `contains` [EXTRACTED]
+- [[getEq()]] - `contains` [EXTRACTED]
 - [[getFxMode()]] - `contains` [EXTRACTED]
 - [[getFxSpeed()]] - `contains` [EXTRACTED]
+- [[getHall()]] - `contains` [EXTRACTED]
 - [[getLiveRate()]] - `contains` [EXTRACTED]
 - [[glideTo()]] - `contains` [EXTRACTED]
 - [[graveyard]] - `contains` [EXTRACTED]
+- [[hall]] - `contains` [EXTRACTED]
+- [[hallListeners]] - `contains` [EXTRACTED]
 - [[impulse()]] - `contains` [EXTRACTED]
 - [[impulses]] - `contains` [EXTRACTED]
 - [[last]] - `contains` [EXTRACTED]
@@ -83,9 +109,14 @@ tags:
 - [[reverbOn()]] - `contains` [EXTRACTED]
 - [[safeName()]] - `contains` [EXTRACTED]
 - [[scheduleCommit()]] - `contains` [EXTRACTED]
+- [[setEqBand()]] - `contains` [EXTRACTED]
+- [[setEqKind()]] - `contains` [EXTRACTED]
+- [[setEqOn()]] - `contains` [EXTRACTED]
+- [[setEqPreset()]] - `contains` [EXTRACTED]
 - [[setFxMode()]] - `contains` [EXTRACTED]
 - [[setFxResolver()]] - `contains` [EXTRACTED]
 - [[setFxSpeed()]] - `contains` [EXTRACTED]
+- [[setHallLevel()]] - `contains` [EXTRACTED]
 - [[setMix()]] - `contains` [EXTRACTED]
 - [[showToast()]] - `imports` [EXTRACTED]
 - [[stopGlide()]] - `contains` [EXTRACTED]
@@ -94,7 +125,9 @@ tags:
 - [[sync()]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
+- [[useEq()]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `contains` [EXTRACTED]
 - [[useFxSpeed()]] - `contains` [EXTRACTED]
+- [[useHall()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_18

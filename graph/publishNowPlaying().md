@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 24"
+community: "Community 6"
 location: "L473"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_6
 ---
 
 # publishNowPlaying()
@@ -16,7 +16,7 @@ tags:
 - [[Sync()_1]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_3]] - `calls` [EXTRACTED]
+- [[sb()_8]] - `calls` [EXTRACTED]
 - [[slimTrack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_6

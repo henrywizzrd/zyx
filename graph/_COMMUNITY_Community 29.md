@@ -1,55 +1,52 @@
 ---
 type: community
-members: 42
+members: 39
 ---
 
 # Community 29
 
-**Members:** 42 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[Fn]] - code - src/screens/searchFocus.ts
-- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[KINDS]] - code - src/screens/SearchScreen.tsx
-- [[MaskedView_5]] - code - src/screens/SearchScreen.tsx
-- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[addHistory()]] - code - src/screens/SearchScreen.tsx
-- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
-- [[cached()]] - code - src/screens/SearchScreen.tsx
-- [[clear()_1]] - code - src/screens/SearchScreen.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
-- [[getResults()]] - code - src/screens/SearchScreen.tsx
-- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
-- [[iconFor()]] - code - src/screens/SearchScreen.tsx
-- [[matRow()]] - code - src/screens/SearchScreen.tsx
-- [[norm()]] - code - src/screens/SearchScreen.tsx
-- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
-- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
-- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
-- [[openCard()_2]] - code - src/screens/SearchScreen.tsx
-- [[openLib()]] - code - src/screens/SearchScreen.tsx
-- [[play()_1]] - code - src/screens/SearchScreen.tsx
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[renderTop()]] - code - src/screens/SearchScreen.tsx
-- [[rgbOf()_1]] - code - src/screens/SearchScreen.tsx
-- [[runSearch()]] - code - src/screens/SearchScreen.tsx
-- [[runUsers()]] - code - src/screens/SearchScreen.tsx
-- [[searchCache]] - code - src/screens/SearchScreen.tsx
-- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
-- [[styles_44]] - code - src/screens/SearchScreen.tsx
-- [[suggestCache]] - code - src/screens/SearchScreen.tsx
-- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[dot-subscribe()]] - code - src/player/PlayerProvider.tsx
+- [[DragContext]] - code - src/player/PlayerProvider.tsx
+- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
+- [[DragState]] - code - src/player/PlayerProvider.tsx
+- [[IDLE]] - code - src/player/PlayerProvider.tsx
+- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
+- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
+- [[Repeat]] - code - src/player/PlayerProvider.tsx
+- [[SavedSession]] - code - src/player/PlayerProvider.tsx
+- [[Store]] - code - src/player/PlayerProvider.tsx
+- [[StoreContext]] - code - src/player/PlayerProvider.tsx
+- [[artistKey()]] - code - src/music/recommend.ts
+- [[bgStats]] - code - src/data/applog.ts
+- [[bigThumb()]] - code - src/components/Cover.tsx
+- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
+- [[checkNetwork()]] - code - src/data/net.ts
+- [[enqueue()]] - code - src/player/PlayerProvider.tsx
+- [[getOffline()]] - code - src/data/net.ts
+- [[isOnline()]] - code - src/data/net.ts
+- [[leaveSong()]] - code - src/player/PlayerProvider.tsx
+- [[listeners_3]] - code - src/data/net.ts
+- [[localUri()]] - code - src/data/downloads.ts
+- [[makeStore()]] - code - src/player/PlayerProvider.tsx
+- [[makeT()]] - code - src/i18n/index.ts
+- [[net.ts]] - code - src/data/net.ts
+- [[noteListen()]] - code - src/music/recommend.ts
+- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
+- [[popKnown()]] - code - src/player/PlayerProvider.tsx
+- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
+- [[schedule()]] - code - src/data/net.ts
+- [[set()_4]] - code - src/data/net.ts
+- [[setFxResolver()]] - code - src/player/fxEngine.ts
+- [[single()]] - code - src/player/PlayerProvider.tsx
+- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
+- [[urlCache]] - code - src/player/PlayerProvider.tsx
+- [[urlPending]] - code - src/player/PlayerProvider.tsx
+- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,50 +56,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 17]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 50]]
+- 9 edges to [[_COMMUNITY_Community 79]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[SearchScreen.tsx]] - degree 121, connects to 36 communities
-- [[SearchScreen()]] - degree 55, connects to 16 communities
-- [[Cookie.tsx]] - degree 7, connects to 4 communities
-- [[renderTop()]] - degree 7, connects to 3 communities
-- [[searchFocus.ts]] - degree 10, connects to 2 communities
+- [[PlayerProvider.tsx]] - degree 115, connects to 48 communities
+- [[PlayerProvider()]] - degree 35, connects to 12 communities
+- [[net.ts]] - degree 19, connects to 10 communities
+- [[bigThumb()]] - degree 5, connects to 2 communities
+- [[resolveUrl()]] - degree 5, connects to 2 communities

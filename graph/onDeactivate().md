@@ -1,19 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 107"
-location: "L113"
+community: "Community 12"
+location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_12
 ---
 
 # onDeactivate()
 
 ## Connections
-- [[SwipeBack()]] - `contains` [EXTRACTED]
-- [[leaveWorklet()]] - `calls` [EXTRACTED]
-- [[swipeLog()]] - `indirect_call` [INFERRED]
+- [[ActionSheetProvider()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_12

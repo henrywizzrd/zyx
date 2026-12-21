@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 59"
+community: "Community 99"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_99
 ---
 
 # h()
@@ -18,4 +18,4 @@ tags:
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_99

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 36"
-location: "L47"
+community: "Community 21"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_21
 ---
 
 # MaskedView
 
 ## Connections
-- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[ScrollEdge()]] - `calls` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_21

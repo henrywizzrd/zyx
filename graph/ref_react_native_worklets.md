@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 65"
+community: "Community 99"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_99
 ---
 
 # ref_react_native_worklets
@@ -20,9 +20,11 @@ tags:
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[DetentSlider.tsx]] - `imports_from` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FpsMeter.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Globe.tsx]] - `imports_from` [EXTRACTED]
+- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
@@ -41,4 +43,4 @@ tags:
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_65
+#graphify/concept #graphify/EXTRACTED #community/Community_99

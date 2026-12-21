@@ -1,31 +1,32 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 81
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[ENGLISH_HOME]] - code - src/data/alexBrain.ts
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[inflight_1]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[start()_2]] - code - src/data/alexBrain.ts
-- [[subs_21]] - code - src/data/alexBrain.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look_1]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[pulse()_3]] - code - src/components/TicketPost.tsx
+- [[styles_86]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,48 +36,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 98]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 63]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[kvGet()]] - degree 90, connects to 34 communities
-- [[alexBrain.ts]] - degree 39, connects to 14 communities
-- [[pickFor()_1]] - degree 10, connects to 6 communities
-- [[useAlexNow()]] - degree 5, connects to 3 communities
-- [[moodAt()]] - degree 4, connects to 1 community
+- [[TicketPost.tsx]] - degree 32, connects to 11 communities
+- [[SquareBox()]] - degree 8, connects to 3 communities
+- [[ActionBox()]] - degree 7, connects to 3 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[useTicketLook()]] - degree 3, connects to 1 community

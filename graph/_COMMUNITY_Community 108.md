@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 108
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,21 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 14 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
-- [[ThemeTransition()]] - degree 8, connects to 4 communities
-- [[loadSkiaImage()]] - degree 4, connects to 2 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getCollection()_1]] - degree 8, connects to 2 communities
+- [[searchMusic()]] - degree 6, connects to 2 communities
+- [[artistsOf()]] - degree 5, connects to 2 communities
+- [[getArtist()]] - degree 5, connects to 2 communities

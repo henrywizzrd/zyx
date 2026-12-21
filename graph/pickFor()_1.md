@@ -1,26 +1,20 @@
 ---
-source_file: "src/data/alexBrain.ts"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 81"
-location: "L106"
+community: "Community 9"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_9
 ---
 
 # pickFor()
 
 ## Connections
-- [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[baseFor()]] - `calls` [EXTRACTED]
-- [[dayKey()]] - `calls` [EXTRACTED]
-- [[getCountry()]] - `calls` [EXTRACTED]
+- [[MuseumScreen()]] - `contains` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[searchPlaylists()]] - `calls` [EXTRACTED]
-- [[taste()]] - `calls` [EXTRACTED]
-- [[useAlexSay()]] - `calls` [EXTRACTED]
+- [[pickKey()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_9

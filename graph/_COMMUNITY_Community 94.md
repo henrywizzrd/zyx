@@ -1,27 +1,29 @@
 ---
 type: community
-members: 14
+members: 16
 ---
 
 # Community 94
 
-**Members:** 14 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[db_2]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs_7]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_3]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[authenticated]] - code
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,9 +33,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 16, connects to 3 communities
+- [[authenticated]] - degree 3, connects to 2 communities
+- [[public.note_player_wanted()]] - degree 6, connects to 1 community

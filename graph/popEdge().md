@@ -1,32 +1,18 @@
 ---
-source_file: "src/theme/pop.ts"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 11"
-location: "L111"
+community: "Community 12"
+location: "L562"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_12
 ---
 
 # popEdge()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `imports` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
-- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[PostComposer.tsx]] - `imports` [EXTRACTED]
-- [[ProfileFeed()]] - `calls` [EXTRACTED]
-- [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
-- [[RegionPicker()]] - `calls` [EXTRACTED]
-- [[SearchScreen()]] - `calls` [EXTRACTED]
-- [[SearchScreen.tsx]] - `imports` [EXTRACTED]
-- [[StatsScreen()]] - `calls` [EXTRACTED]
-- [[StatsScreen.tsx]] - `imports` [EXTRACTED]
-- [[pop.ts]] - `contains` [EXTRACTED]
-- [[tabBtn()]] - `calls` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
+- [[BentoTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_12

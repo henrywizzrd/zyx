@@ -1,18 +1,19 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # popMode
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
+- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports` [EXTRACTED]
@@ -23,6 +24,7 @@ tags:
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports` [EXTRACTED]
 - [[Glass.tsx]] - `imports` [EXTRACTED]
@@ -61,4 +63,4 @@ tags:
 - [[pill.ts]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

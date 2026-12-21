@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_20
 ---
 
 # SearchScreen.tsx
@@ -32,10 +32,10 @@ tags:
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KINDS]] - `contains` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
-- [[MaskedView_5]] - `contains` [EXTRACTED]
+- [[MaskedView_4]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Pulse()_1]] - `contains` [EXTRACTED]
+- [[Pulse()]] - `contains` [EXTRACTED]
 - [[SearchDiscover()]] - `imports` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchFocus()]] - `imports` [EXTRACTED]
@@ -54,7 +54,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_2]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[fmtLong()]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
-- [[genres]] - `imports` [EXTRACTED]
+- [[genres_1]] - `imports` [EXTRACTED]
 - [[getResults()]] - `contains` [EXTRACTED]
 - [[getSuggest()]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[norm()]] - `contains` [EXTRACTED]
 - [[onSearchFocusRequest()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()]] - `imports` [EXTRACTED]
+- [[popEdge()_1]] - `imports` [EXTRACTED]
 - [[ref_expo_blur]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -100,7 +100,7 @@ tags:
 - [[ref_react_native_masked_view_masked_view]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[removeHistory()]] - `contains` [EXTRACTED]
-- [[rgbOf()_1]] - `contains` [EXTRACTED]
+- [[rgbOf()]] - `contains` [EXTRACTED]
 - [[rotateEnter.ts]] - `imports_from` [EXTRACTED]
 - [[searchCache]] - `contains` [EXTRACTED]
 - [[searchFocus.ts]] - `imports_from` [EXTRACTED]
@@ -108,7 +108,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_44]] - `contains` [EXTRACTED]
+- [[styles_28]] - `contains` [EXTRACTED]
 - [[suggestCache]] - `contains` [EXTRACTED]
 - [[takePeopleRequest()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -117,7 +117,7 @@ tags:
 - [[useDiscover()]] - `imports` [EXTRACTED]
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useGenres()]] - `contains` [EXTRACTED]
 - [[useGlass()]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
@@ -134,4 +134,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_20

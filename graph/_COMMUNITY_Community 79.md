@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[Flags_1]] - code - src/debug/vinylFlags.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[flags_3]] - code - src/debug/vinylFlags.ts
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()_1]] - code - src/debug/vinylFlags.ts
-- [[sb()_9]] - code - src/data/sharedSync.ts
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[subs_20]] - code - src/debug/vinylFlags.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
+- [[TABS_2]] - code - src/components/search/SearchDiscover.tsx
+- [[Tab_4]] - code - src/components/search/SearchDiscover.tsx
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[open()_11]] - code - src/screens/openContext.ts
+- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[play()_4]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_83]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_84]] - code - src/components/search/SearchRail.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,51 +36,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 28 edges to [[_COMMUNITY_Community 3]]
+- 20 edges to [[_COMMUNITY_Community 20]]
+- 17 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 9 edges to [[_COMMUNITY_Community 77]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 - 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 95, connects to 34 communities
-- [[vinylFlags.ts]] - degree 19, connects to 8 communities
-- [[sharedSync.ts]] - degree 16, connects to 7 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 5 communities
-- [[setVinylFlag()]] - degree 5, connects to 3 communities
+- [[lazy.ts]] - degree 37, connects to 28 communities
+- [[ytmusic()]] - degree 51, connects to 18 communities
+- [[SearchDiscover.tsx]] - degree 50, connects to 18 communities
+- [[toTrack()]] - degree 38, connects to 15 communities
+- [[musicSupported]] - degree 20, connects to 15 communities

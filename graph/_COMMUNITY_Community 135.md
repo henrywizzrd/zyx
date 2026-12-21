@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
-- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
-- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
-- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
-- [[dot-toast()]] - code - src/components/ActionSheet.tsx
-- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[Ctx_1]] - degree 6, connects to 1 community
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[006_reposts_shared.sql]] - degree 6, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

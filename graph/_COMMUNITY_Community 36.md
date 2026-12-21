@@ -1,50 +1,49 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # Community 36
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath]] - code - src/screens/HaloPlayer.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[MOVE_1]] - code - src/screens/HaloPlayer.tsx
-- [[MaskedView_6]] - code - src/screens/HaloPlayer.tsx
-- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
-- [[ProgressBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[at()]] - code - src/components/Slider.tsx
-- [[change()]] - code - src/components/Slider.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[dots()_1]] - code - src/components/Slider.tsx
-- [[fmt()_2]] - code - src/screens/HaloPlayer.tsx
-- [[fmt()_3]] - code - src/screens/NowPlayingScreen.tsx
-- [[hold()]] - code - src/components/Slider.tsx
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[set()_5]] - code - src/components/Slider.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[styles_56]] - code - src/screens/HaloPlayer.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
+- [[BORDERS]] - code - src/data/streak.ts
+- [[BorderId]] - code - src/data/streak.ts
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Streak]] - code - src/data/streak.ts
+- [[addDays()]] - code - src/data/streak.ts
+- [[bump()]] - code - src/data/streak.ts
+- [[close()_3]] - code - src/components/AlexMessage.tsx
+- [[compute()]] - code - src/data/streak.ts
+- [[dayKey()]] - code - src/data/streak.ts
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()]] - code - src/components/AlexMessage.tsx
+- [[end()_1]] - code - src/components/AlexMessage.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getStreak()]] - code - src/data/streak.ts
+- [[later()]] - code - src/data/streak.ts
+- [[markUnlockSeen()]] - code - src/data/streak.ts
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[play()_1]] - code - src/components/AlexMessage.tsx
+- [[playDays()]] - code - src/data/streak.ts
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[spendFreeze()]] - code - src/data/streak.ts
+- [[streak.ts]] - code - src/data/streak.ts
+- [[styles_50]] - code - src/components/AlexMessage.tsx
+- [[subs_14]] - code - src/components/AlexMessage.tsx
+- [[subs_15]] - code - src/data/streak.ts
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,44 +53,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 85]]
 - 8 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 51]]
+- 7 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 13]]
 - 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[HaloPlayer.tsx]] - degree 81, connects to 29 communities
-- [[HaloNowPlaying()]] - degree 31, connects to 12 communities
-- [[useSongMenu()]] - degree 17, connects to 9 communities
-- [[ProgressBar]] - degree 10, connects to 4 communities
-- [[Slider()]] - degree 14, connects to 3 communities
+- [[AlexMessage.tsx]] - degree 58, connects to 24 communities
+- [[streak.ts]] - degree 33, connects to 13 communities
+- [[AlexPopup()]] - degree 15, connects to 6 communities
+- [[AlexButton()]] - degree 10, connects to 6 communities
+- [[spendFreeze()]] - degree 9, connects to 3 communities

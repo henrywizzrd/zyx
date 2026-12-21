@@ -1,29 +1,31 @@
 ---
 type: community
-members: 16
+members: 18
 ---
 
 # Community 86
 
-**Members:** 16 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[authenticated]] - code
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[DockPreview()]] - code - src/components/SettingsLook.tsx
+- [[IS_LAB]] - code - src/data/variant.ts
+- [[IconPreview()]] - code - src/components/SettingsLook.tsx
+- [[LookTiles()]] - code - src/components/SettingsLook.tsx
+- [[Mini()_1]] - code - src/components/SettingsLook.tsx
+- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
+- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
+- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
+- [[SupportCard()]] - code - src/components/SettingsLook.tsx
+- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
+- [[ThemeT]] - code - src/components/SettingsLook.tsx
+- [[appIconsAvailable()]] - code - src/data/appIcons.ts
+- [[lookSkin()]] - code - src/components/SettingsLook.tsx
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[styles_89]] - code - src/components/SettingsLook.tsx
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[variant.ts]] - code - src/data/variant.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,10 +35,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 26]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[authenticated]] - degree 3, connects to 2 communities
-- [[public.note_player_wanted()]] - degree 6, connects to 1 community
+- [[SettingsLook.tsx]] - degree 43, connects to 13 communities
+- [[variant.ts]] - degree 9, connects to 7 communities
+- [[IS_LAB]] - degree 9, connects to 7 communities
+- [[LookTiles()]] - degree 15, connects to 5 communities
+- [[ProfileHero()]] - degree 9, connects to 5 communities

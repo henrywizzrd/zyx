@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/glass/liquidEpoch.ts"
+source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 99"
-location: "L56"
+community: "Community 87"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_87
 ---
 
 # subscribe()
 
 ## Connections
-- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
-- [[useLiquidEpoch()]] - `indirect_call` [INFERRED]
+- [[appGate.ts]] - `contains` [EXTRACTED]
+- [[useAppGate()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_87

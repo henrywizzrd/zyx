@@ -1,40 +1,42 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # Community 55
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[Avatar()_1]] - code - src/components/PopKit.tsx
-- [[HostChip()]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[colorFor()]] - code - src/components/PopKit.tsx
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[follow()]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[open()_9]] - code - src/components/RoomsPanel.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[section()_1]] - code - src/components/RoomsPanel.tsx
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[styles_73]] - code - src/components/RoomsPanel.tsx
-- [[subs_17]] - code - src/nav/homeEvents.ts
-- [[tabSubs]] - code - src/nav/homeEvents.ts
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
+- [[Filter_2]] - code - src/screens/LogScreen.tsx
+- [[Flags_1]] - code - src/debug/vinylFlags.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[clear()_1]] - code - src/screens/LogScreen.tsx
+- [[flags_3]] - code - src/debug/vinylFlags.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[label()_1]] - code - src/screens/LogScreen.tsx
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[styles_64]] - code - src/screens/LogScreen.tsx
+- [[subs_21]] - code - src/debug/vinylFlags.ts
+- [[useLog()]] - code - src/data/applog.ts
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,39 +46,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 50]]
-- 13 edges to [[_COMMUNITY_Community 17]]
-- 11 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 104]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 84]]
+- 18 edges to [[_COMMUNITY_Community 45]]
+- 17 edges to [[_COMMUNITY_Community 47]]
+- 13 edges to [[_COMMUNITY_Community 9]]
+- 10 edges to [[_COMMUNITY_Community 52]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[RoomsPanel.tsx]] - degree 66, connects to 26 communities
-- [[RoomsPanel()]] - degree 29, connects to 10 communities
-- [[Avatar()_1]] - degree 15, connects to 5 communities
-- [[HostChip()]] - degree 12, connects to 5 communities
-- [[requestTab()]] - degree 9, connects to 4 communities
+- [[LogScreen.tsx]] - degree 72, connects to 21 communities
+- [[LogScreen()]] - degree 37, connects to 9 communities
+- [[vinylFlags.ts]] - degree 19, connects to 8 communities
+- [[DayMeta]] - degree 5, connects to 3 communities
+- [[renderItem()]] - degree 5, connects to 3 communities

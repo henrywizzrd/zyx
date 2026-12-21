@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 70"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_40
 ---
 
 # ref_react_native_svg
@@ -13,9 +13,12 @@ tags:
 ## Connections
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexFlat.tsx]] - `imports_from` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[CardFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
+- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[PopPattern()]] - `imports_from` [EXTRACTED]
@@ -30,4 +33,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_70
+#graphify/concept #graphify/EXTRACTED #community/Community_40

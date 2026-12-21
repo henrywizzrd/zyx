@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/GenresStep.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 59"
-location: "L263"
+community: "Community 69"
+location: "L410"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_69
 ---
 
 # styles
 
 ## Connections
-- [[GenresStep.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_69

@@ -1,19 +1,20 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 65"
-location: "L196"
+community: "Community 7"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_7
 ---
 
 # row()
 
 ## Connections
-- [[Cover()_2]] - `calls` [EXTRACTED]
-- [[QueueSheet()]] - `contains` [EXTRACTED]
+- [[AttachPicker()]] - `contains` [EXTRACTED]
+- [[AttachThumb()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_7

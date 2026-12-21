@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 94"
+community: "Community 101"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_101
 ---
 
 # lab-publish.js
@@ -16,17 +16,17 @@ tags:
 - [[asset()]] - `contains` [EXTRACTED]
 - [[b64url()]] - `contains` [EXTRACTED]
 - [[crypto]] - `contains` [EXTRACTED]
-- [[db_2]] - `contains` [EXTRACTED]
+- [[db_1]] - `contains` [EXTRACTED]
 - [[expoClient]] - `contains` [EXTRACTED]
-- [[fs_7]] - `contains` [EXTRACTED]
+- [[fs]] - `contains` [EXTRACTED]
 - [[meta]] - `contains` [EXTRACTED]
-- [[path_3]] - `contains` [EXTRACTED]
+- [[path_1]] - `contains` [EXTRACTED]
 - [[publicUrl()]] - `contains` [EXTRACTED]
 - [[put()]] - `contains` [EXTRACTED]
 - [[ref_crypto]] - `imports_from` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_path]] - `imports_from` [EXTRACTED]
 - [[ref_supabase_supabase_js]] - `imports_from` [EXTRACTED]
-- [[{ createClient }_1]] - `contains` [EXTRACTED]
+- [[{ createClient }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_101

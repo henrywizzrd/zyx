@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 138
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[public.comment_likes]] - degree 4, connects to 1 community
-- [[post_comments_same_post]] - degree 3, connects to 1 community
-- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
-- [[post_comments_parent]] - degree 2, connects to 1 community
+- [[Props_2]] - degree 4, connects to 1 community

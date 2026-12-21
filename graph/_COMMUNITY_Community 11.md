@@ -1,67 +1,75 @@
 ---
 type: community
-members: 54
+members: 62
 ---
 
 # Community 11
 
-**Members:** 54 nodes
+**Members:** 62 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
-- [[Chevron()]] - code - src/components/SettingsUI.tsx
-- [[Chip()]] - code - src/screens/AdminScreen.tsx
-- [[DOT]] - code - src/screens/AdminScreen.tsx
-- [[Device]] - code - src/screens/AdminScreen.tsx
-- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
-- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
-- [[Dot()]] - code - src/screens/AdminScreen.tsx
-- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
-- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Group()]] - code - src/components/SettingsUI.tsx
-- [[Health]] - code - src/screens/AdminScreen.tsx
-- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
-- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
-- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
-- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
-- [[KindSwitch()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ACCENTS]] - code - src/theme/accents.ts
+- [[ACCENT_IDS]] - code - src/theme/accents.ts
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[LENS]] - code - src/components/glass/materials.ts
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LyricLook]] - code - src/theme/types.ts
 - [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_ACCENTS]] - code - src/theme/pop.ts
-- [[PageHeader()]] - code - src/components/SettingsUI.tsx
-- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Row()]] - code - src/components/SettingsUI.tsx
-- [[Seg()_1]] - code - src/components/SettingsUI.tsx
-- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
-- [[Status]] - code - src/screens/AdminScreen.tsx
-- [[Step]] - code - src/screens/ImportScreen.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[PRESETS]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Rgb]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[Shade]] - code - src/theme/accents.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
+- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
 - [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Toggle()]] - code - src/components/SettingsUI.tsx
 - [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ago()]] - code - src/screens/AdminScreen.tsx
-- [[ask()]] - code - src/screens/AdminScreen.tsx
-- [[item()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
-- [[openPlaylist()]] - code - src/screens/ImportScreen.tsx
-- [[pick()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[popEdge()]] - code - src/theme/pop.ts
-- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[accents.ts]] - code - src/theme/accents.ts
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[deleteAppFile()]] - code - src/data/files.ts
+- [[face()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[files.ts]] - code - src/data/files.ts
+- [[flake()]] - code - src/components/ThemeArt.tsx
+- [[hex()_1]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[presets.ts]] - code - src/theme/presets.ts
 - [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[sb()]] - code - src/screens/AdminScreen.tsx
-- [[statusOf()]] - code - src/screens/AdminScreen.tsx
-- [[styles_6]] - code - src/components/SettingsUI.tsx
-- [[styles_7]] - code - src/screens/AdminScreen.tsx
-- [[styles_8]] - code - src/screens/ThemeStudioScreen.tsx
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[useContentInsets()]] - code - src/components/FloatingDock.tsx
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[styles_11]] - code - src/screens/ThemeStudioScreen.tsx
+- [[to255()]] - code - src/theme/smokeTones.ts
+- [[types.ts]] - code - src/theme/types.ts
 - [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,72 +79,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 14]]
-- 45 edges to [[_COMMUNITY_Community 17]]
-- 33 edges to [[_COMMUNITY_Community 2]]
-- 24 edges to [[_COMMUNITY_Community 31]]
-- 22 edges to [[_COMMUNITY_Community 41]]
-- 13 edges to [[_COMMUNITY_Community 85]]
-- 11 edges to [[_COMMUNITY_Community 62]]
-- 11 edges to [[_COMMUNITY_Community 38]]
-- 10 edges to [[_COMMUNITY_Community 105]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 115]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 128]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 44 edges to [[_COMMUNITY_Community 5]]
+- 15 edges to [[_COMMUNITY_Community 16]]
+- 14 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 123]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[useContentInsets()]] - degree 63, connects to 28 communities
-- [[ThemeStudioScreen.tsx]] - degree 92, connects to 27 communities
-- [[POP_ACCENTS]] - degree 22, connects to 15 communities
-- [[ImportScreen.tsx]] - degree 45, connects to 13 communities
-- [[SettingsUI.tsx]] - degree 38, connects to 12 communities
+- [[ThemeStudioScreen.tsx]] - degree 92, connects to 21 communities
+- [[types.ts]] - degree 54, connects to 14 communities
+- [[accents.ts]] - degree 15, connects to 6 communities
+- [[presets.ts]] - degree 17, connects to 4 communities
+- [[files.ts]] - degree 8, connects to 4 communities

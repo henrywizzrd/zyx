@@ -1,21 +1,22 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 68"
-location: "L131"
+community: "Community 58"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_58
 ---
 
 # playClock
 
 ## Connections
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomSync.tsx]] - `imports` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_58

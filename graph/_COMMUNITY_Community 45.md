@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 45
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-run()_3]] - code - src/components/CenterMenu.tsx
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[Count()]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
-- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[Label()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[checkNameTag()]] - code - src/data/profile.ts
-- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[noteStreak()]] - code - src/data/alexEyes.ts
-- [[ownedFrames()]] - code - src/data/frames.ts
-- [[save()_2]] - code - src/screens/EditProfileScreen.tsx
-- [[styles_60]] - code - src/components/CenterMenu.tsx
-- [[styles_61]] - code - src/components/StreakAvatar.tsx
-- [[styles_62]] - code - src/screens/BordersScreen.tsx
-- [[styles_63]] - code - src/screens/EditProfileScreen.tsx
-- [[useFrame()]] - code - src/data/frames.ts
-- [[useStreak()]] - code - src/data/streak.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[sb()_5]] - code - src/data/deviceReport.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,56 +49,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 2]]
-- 24 edges to [[_COMMUNITY_Community 14]]
-- 22 edges to [[_COMMUNITY_Community 17]]
-- 19 edges to [[_COMMUNITY_Community 20]]
-- 15 edges to [[_COMMUNITY_Community 40]]
-- 15 edges to [[_COMMUNITY_Community 41]]
-- 12 edges to [[_COMMUNITY_Community 32]]
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 126]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 113]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 22 edges to [[_COMMUNITY_Community 47]]
+- 18 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[EditProfileScreen.tsx]] - degree 65, connects to 23 communities
-- [[BordersScreen.tsx]] - degree 45, connects to 17 communities
-- [[StreakAvatar.tsx]] - degree 41, connects to 15 communities
-- [[EditProfileScreen()]] - degree 31, connects to 12 communities
-- [[ProfileHeroCard()]] - degree 21, connects to 10 communities
+- [[deviceReport.ts]] - degree 22, connects to 8 communities
+- [[logShare.ts]] - degree 22, connects to 7 communities
+- [[reportDevice()]] - degree 14, connects to 5 communities
+- [[blackbox.ts]] - degree 17, connects to 4 communities
+- [[ref_expo_updates]] - degree 8, connects to 4 communities

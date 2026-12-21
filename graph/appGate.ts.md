@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 69"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_87
 ---
 
 # appGate.ts
@@ -24,16 +24,16 @@ tags:
 - [[getState()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[listeners_5]] - `contains` [EXTRACTED]
+- [[listeners_6]] - `contains` [EXTRACTED]
 - [[loadSavedGate()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[setState()_1]] - `contains` [EXTRACTED]
 - [[startAppGate()]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `contains` [EXTRACTED]
+- [[subscribe()_2]] - `contains` [EXTRACTED]
 - [[supabase]] - `imports` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 - [[useAppGate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_87

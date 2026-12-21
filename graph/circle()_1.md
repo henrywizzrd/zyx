@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabIcon.tsx"
 type: "code"
-community: "Community 80"
+community: "Community 90"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_90
 ---
 
 # circle()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TabIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_90

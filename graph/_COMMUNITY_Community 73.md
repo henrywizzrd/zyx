@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_3]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_6]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[styles_81]] - code - src/components/PlayerTransition.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[BlurView()]] - code - src/components/kit/Blur.tsx
+- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
+- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
+- [[Thumb()_1]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_4]] - code - src/components/PostComposer.tsx
+- [[add()_5]] - code - src/components/RoomCoverPicker.tsx
+- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[play()_2]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_3]] - code - src/screens/MyCollectionScreen.tsx
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[songOf()]] - code - src/data/collection.ts
+- [[styles_80]] - code - src/screens/MyCollectionScreen.tsx
+- [[trackOf()]] - code - src/data/collection.ts
+- [[useCollection()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,35 +38,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 14 edges to [[_COMMUNITY_Community 100]]
+- 11 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 99]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 106]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 6 edges to [[_COMMUNITY_Community 79]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 118]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 36]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 - 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 54, connects to 25 communities
-- [[PlayerTransition()]] - degree 17, connects to 9 communities
-- [[Freeze.tsx]] - degree 5, connects to 1 community
-- [[GlassInside()]] - degree 3, connects to 1 community
-- [[NoLens()]] - degree 3, connects to 1 community
+- [[MyCollectionScreen.tsx]] - degree 70, connects to 29 communities
+- [[BlurView()]] - degree 29, connects to 16 communities
+- [[MyCollectionScreen()]] - degree 25, connects to 10 communities
+- [[getLikedTracks()]] - degree 19, connects to 8 communities
+- [[getPlaylistTracks()]] - degree 18, connects to 8 communities

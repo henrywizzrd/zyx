@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/025_player_wanted_light.sql"
 type: "code"
-community: "Community 86"
+community: "Community 94"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_94
 ---
 
 # device_logs_player_wanted
@@ -16,4 +16,4 @@ tags:
 - [[public.device_logs]] - `triggers` [EXTRACTED]
 - [[public.note_player_wanted()]] - `executes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_94

@@ -1,24 +1,26 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_17
 ---
 
 # LibraryScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[AvatarFrame()]] - `imports` [EXTRACTED]
+- [[AvatarFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[BoldIcon()]] - `imports` [EXTRACTED]
 - [[CLUSTER_H]] - `imports` [EXTRACTED]
 - [[CenterMenu()]] - `imports` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[CoverBox()]] - `contains` [EXTRACTED]
+- [[CoverBox()_1]] - `contains` [EXTRACTED]
 - [[CoverCropper()]] - `imports` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup()]] - `imports` [EXTRACTED]
@@ -33,12 +35,13 @@ tags:
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
+- [[GlassNow()]] - `imports` [EXTRACTED]
 - [[GlassScroll()]] - `imports` [EXTRACTED]
 - [[HEADER_GAP]] - `imports` [EXTRACTED]
 - [[HEADER_H]] - `imports` [EXTRACTED]
 - [[HeaderCircle()]] - `imports` [EXTRACTED]
 - [[ImageSlot]] - `imports` [EXTRACTED]
-- [[Item_2]] - `contains` [EXTRACTED]
+- [[Item_4]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LAND_LEFT()]] - `contains` [EXTRACTED]
 - [[LAYOUT_ICON]] - `contains` [EXTRACTED]
@@ -55,7 +58,7 @@ tags:
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PickedImage]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[PopButton()_1]] - `imports` [EXTRACTED]
+- [[PopButton()]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopInput()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -81,7 +84,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_2]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -99,6 +102,7 @@ tags:
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[dismissPublicSwitchNotice()]] - `imports` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
+- [[dotSunk()]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[ensureCoverTone()]] - `imports` [EXTRACTED]
 - [[folderColor()]] - `contains` [EXTRACTED]
@@ -121,8 +125,9 @@ tags:
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[openMyQr()]] - `imports` [EXTRACTED]
 - [[pickProfileImage()]] - `imports` [EXTRACTED]
+- [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()]] - `imports` [EXTRACTED]
+- [[popEdge()_1]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[popRow()]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
@@ -144,9 +149,11 @@ tags:
 - [[setOnlyDownloaded()]] - `imports` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
 - [[sheet()]] - `imports` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_30]] - `contains` [EXTRACTED]
+- [[styles_24]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -155,8 +162,8 @@ tags:
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
 - [[useDownloads()]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `imports` [EXTRACTED]
+- [[useFrame()_1]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOffline()]] - `imports` [EXTRACTED]
@@ -170,6 +177,6 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
-- [[withAlpha()_1]] - `contains` [EXTRACTED]
+- [[withAlpha()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_17

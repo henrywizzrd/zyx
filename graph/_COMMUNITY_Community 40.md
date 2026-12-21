@@ -1,48 +1,47 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 40
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BorderId]] - code - src/data/streak.ts
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[Streak]] - code - src/data/streak.ts
-- [[addDays()]] - code - src/data/streak.ts
-- [[bump()]] - code - src/data/streak.ts
-- [[close()_2]] - code - src/components/AlexMessage.tsx
-- [[compute()]] - code - src/data/streak.ts
-- [[dayKey()]] - code - src/data/streak.ts
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()]] - code - src/components/AlexMessage.tsx
-- [[end()_1]] - code - src/components/AlexMessage.tsx
-- [[getPlayDays()]] - code - src/data/db.ts
-- [[getStreak()]] - code - src/data/streak.ts
-- [[later()]] - code - src/data/streak.ts
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[play()_2]] - code - src/components/AlexMessage.tsx
-- [[playDays()]] - code - src/data/streak.ts
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[streak.ts]] - code - src/data/streak.ts
-- [[styles_58]] - code - src/components/AlexMessage.tsx
-- [[subs_14]] - code - src/components/AlexMessage.tsx
-- [[subs_15]] - code - src/data/streak.ts
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[useUnread()]] - code - src/components/AlexMessage.tsx
-- [[wearBorder()]] - code - src/data/streak.ts
-- [[weekOf()]] - code - src/data/streak.ts
-- [[z()]] - code - src/data/streak.ts
+- [[dot-onPress()_5]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()]] - code - src/components/kit/notch.ts
+- [[ref_react_native_svg]] - concept
+- [[styles_53]] - code - src/components/kit/ProfileHeroCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,36 +51,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 45]]
-- 10 edges to [[_COMMUNITY_Community 81]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 126]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 13 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 - 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 58, connects to 23 communities
-- [[streak.ts]] - degree 33, connects to 10 communities
-- [[AlexPopup()]] - degree 15, connects to 6 communities
-- [[dayKey()]] - degree 13, connects to 3 communities
-- [[spendFreeze()]] - degree 9, connects to 3 communities
+- [[ProfileHeroCard.tsx]] - degree 48, connects to 18 communities
+- [[ref_react_native_svg]] - degree 21, connects to 17 communities
+- [[ProfileHeroCard()]] - degree 19, connects to 9 communities
+- [[CardFrame.tsx]] - degree 32, connects to 8 communities
+- [[Cookie.tsx]] - degree 7, connects to 3 communities

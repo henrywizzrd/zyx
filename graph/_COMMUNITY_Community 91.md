@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 91
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
-- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
-- [[StretchyBg()]] - code - src/components/Stretchy.tsx
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[inflight_2]] - code - src/music/genreCache.ts
-- [[key()_2]] - code - src/music/genreCache.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[mem_1]] - code - src/music/genreCache.ts
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[styles_91]] - code - src/components/Stretchy.tsx
-- [[styles_92]] - code - src/screens/GenreScreen.tsx
-- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[AttachKind]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[createPost()]] - code - src/data/social.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_2]] - code - src/data/social.ts
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_10]] - code - src/data/social.ts
+- [[social.ts]] - code - src/data/social.ts
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,36 +34,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 27]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 13]]
+- 14 edges to [[_COMMUNITY_Community 61]]
+- 11 edges to [[_COMMUNITY_Community 41]]
+- 9 edges to [[_COMMUNITY_Community 63]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 27]]
 - 5 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[GenreScreen.tsx]] - degree 45, connects to 20 communities
-- [[genreCache.ts]] - degree 19, connects to 7 communities
-- [[Stretchy.tsx]] - degree 10, connects to 5 communities
-- [[StretchyBg()]] - degree 8, connects to 4 communities
-- [[loadGenre()]] - degree 8, connects to 3 communities
+- [[currentAccount()]] - degree 81, connects to 21 communities
+- [[social.ts]] - degree 41, connects to 15 communities
+- [[useMyPosts()]] - degree 5, connects to 2 communities
+- [[onCode()]] - degree 3, connects to 2 communities
+- [[readPosts()]] - degree 9, connects to 1 community

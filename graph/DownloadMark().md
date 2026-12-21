@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 19"
-location: "L770"
+community: "Community 60"
+location: "L778"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_60
 ---
 
 # DownloadMark()
@@ -15,4 +15,4 @@ tags:
 - [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_60

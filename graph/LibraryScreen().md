@@ -1,17 +1,18 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 54"
-location: "L123"
+community: "Community 17"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_17
 ---
 
 # LibraryScreen()
 
 ## Connections
+- [[AvatarFrame()]] - `calls` [EXTRACTED]
 - [[BoldIcon()]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CoverCropper()]] - `calls` [EXTRACTED]
@@ -19,10 +20,12 @@ tags:
 - [[FeedIcon()]] - `calls` [EXTRACTED]
 - [[FollowerStack()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
+- [[GlassNow()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
 - [[LAND_LEFT()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
@@ -32,10 +35,11 @@ tags:
 - [[RepostIcon()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[chip2()]] - `contains` [EXTRACTED]
 - [[cycleLayout()]] - `contains` [EXTRACTED]
 - [[cycleView()]] - `contains` [EXTRACTED]
 - [[dismissPublicSwitchNotice()]] - `calls` [EXTRACTED]
@@ -49,9 +53,10 @@ tags:
 - [[lum()_1]] - `calls` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
-- [[open()_8]] - `contains` [EXTRACTED]
+- [[open()_2]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
+- [[openLib2Menu()]] - `contains` [EXTRACTED]
 - [[openLibMore()]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `calls` [EXTRACTED]
 - [[publicSwitchNotice()]] - `calls` [EXTRACTED]
@@ -76,8 +81,8 @@ tags:
 - [[useDisplayFont()]] - `calls` [EXTRACTED]
 - [[useDockCollapse()]] - `calls` [EXTRACTED]
 - [[useDownloads()]] - `calls` [EXTRACTED]
-- [[useFrame()_1]] - `calls` [EXTRACTED]
 - [[useFrame()]] - `calls` [EXTRACTED]
+- [[useFrame()_1]] - `calls` [EXTRACTED]
 - [[useLibrary()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useOffline()]] - `calls` [EXTRACTED]
@@ -90,6 +95,6 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[viewIcon()]] - `contains` [EXTRACTED]
-- [[withAlpha()_1]] - `calls` [EXTRACTED]
+- [[withAlpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_17

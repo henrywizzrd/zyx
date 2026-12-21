@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_44
 ---
 
 # GlassLayer.tsx
 
 ## Connections
-- [[Ctx_5]] - `contains` [EXTRACTED]
+- [[Ctx_4]] - `contains` [EXTRACTED]
 - [[GlassLayer()]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LAYER_SLOTS]] - `contains` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[useGlassEngine()]] - `imports` [EXTRACTED]
 - [[useGlassLayer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_44

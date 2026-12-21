@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 23"
 location: "L902"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_23
 ---
 
 # VinylLabel
@@ -19,4 +19,4 @@ tags:
 - [[swapDX()]] - `calls` [EXTRACTED]
 - [[swapDY()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_23

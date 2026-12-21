@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appGate.ts"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 69"
-location: "L130"
+community: "Community 16"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_16
 ---
 
 # subscribe()
 
 ## Connections
-- [[appGate.ts]] - `contains` [EXTRACTED]
-- [[useAppGate()]] - `indirect_call` [INFERRED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
+- [[useGlassA11y()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_16

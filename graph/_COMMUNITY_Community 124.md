@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 124
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[subs_4]] - code - src/data/alexEyes.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,24 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[alexEyes.ts]] - degree 16, connects to 8 communities
-- [[scrollContext.tsx]] - degree 13, connects to 8 communities
-- [[alexScroll]] - degree 4, connects to 2 communities
-- [[useAlexReaction()]] - degree 3, connects to 1 community
-- [[AlexReaction]] - degree 2, connects to 1 community
+- [[getGenres()]] - degree 4, connects to 2 communities
+- [[walk()]] - degree 6, connects to 1 community
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community

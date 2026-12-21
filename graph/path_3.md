@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/lab-publish.js"
+source_file: "scripts/ci/android-release-tuning.js"
 type: "code"
-community: "Community 94"
-location: "L7"
+community: "Community 126"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_126
 ---
 
 # path
 
 ## Connections
-- [[lab-publish.js]] - `contains` [EXTRACTED]
+- [[android-release-tuning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_126

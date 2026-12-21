@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 36"
-location: "L70"
+community: "Community 33"
+location: "L149"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_36
+  - graphify/INFERRED
+  - community/Community_33
 ---
 
 # set()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[BandZone()]] - `contains` [EXTRACTED]
+- [[setEqBand()]] - `indirect_call` [INFERRED]
+- [[tick()_1]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/INFERRED #community/Community_33

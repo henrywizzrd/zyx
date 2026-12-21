@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 9"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_9
 ---
 
 # CollectionScreen()
@@ -15,6 +15,7 @@ tags:
 - [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 - [[FadeBottom()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
 - [[ReorderableScrollView()]] - `calls` [EXTRACTED]
@@ -22,8 +23,9 @@ tags:
 - [[SongRow]] - `calls` [EXTRACTED]
 - [[Stagger()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[TextInput()]] - `calls` [EXTRACTED]
 - [[batchOf()]] - `calls` [EXTRACTED]
 - [[changeCover()]] - `contains` [EXTRACTED]
 - [[chipSkin()]] - `contains` [EXTRACTED]
@@ -47,7 +49,7 @@ tags:
 - [[openOwner()]] - `contains` [EXTRACTED]
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
 - [[removeCover()]] - `contains` [EXTRACTED]
-- [[rename()_1]] - `contains` [EXTRACTED]
+- [[rename()]] - `contains` [EXTRACTED]
 - [[reorderLiked()]] - `calls` [EXTRACTED]
 - [[reorderPlaylist()]] - `calls` [EXTRACTED]
 - [[roundGlass()]] - `contains` [EXTRACTED]
@@ -74,4 +76,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_9

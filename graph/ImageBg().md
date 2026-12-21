@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 119"
+community: "Community 5"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_5
 ---
 
 # ImageBg()
@@ -16,4 +16,4 @@ tags:
 - [[AppBackground.tsx]] - `contains` [EXTRACTED]
 - [[ref_expo_image]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_5

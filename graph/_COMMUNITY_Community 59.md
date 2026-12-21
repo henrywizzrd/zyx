@@ -1,38 +1,40 @@
 ---
 type: community
-members: 25
+members: 27
 ---
 
 # Community 59
 
-**Members:** 25 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[H]] - code - src/components/haptics.ts
-- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[h()]] - code - src/components/haptics.ts
-- [[haptic()]] - code - src/components/Tap.tsx
-- [[hapticPress()]] - code - src/components/haptics.ts
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
-- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[seg()_3]] - code - src/screens/onboarding/LookStep.tsx
-- [[styles_74]] - code - src/screens/onboarding/GenresStep.tsx
-- [[toggle()_3]] - code - src/screens/onboarding/GenresStep.tsx
+- [[CUTS]] - code - src/music/soundcloudImport.ts
+- [[FILLER]] - code - src/music/soundcloudImport.ts
+- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
+- [[ScPage]] - code - src/music/soundcloudImport.ts
+- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
+- [[ScTrack]] - code - src/music/soundcloudImport.ts
+- [[ScUser]] - code - src/music/soundcloudImport.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
+- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
+- [[best()]] - code - src/music/soundcloudImport.ts
+- [[cleanLine()]] - code - src/music/soundcloudImport.ts
+- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
+- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
+- [[headOf()]] - code - src/music/soundcloudImport.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[look()]] - code - src/music/soundcloudImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[pageUrl()]] - code - src/music/soundcloudImport.ts
+- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
+- [[partsOf()]] - code - src/music/soundcloudImport.ts
+- [[plain()_1]] - code - src/music/soundcloudImport.ts
+- [[remixerOf()]] - code - src/music/soundcloudImport.ts
+- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
+- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
+- [[toWanted()]] - code - src/music/soundcloudImport.ts
+- [[wordsOf()]] - code - src/music/soundcloudImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,26 +44,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[hapticTick()]] - degree 28, connects to 10 communities
-- [[haptics.ts]] - degree 21, connects to 8 communities
-- [[hapticSnap()]] - degree 19, connects to 8 communities
-- [[GenresStep.tsx]] - degree 24, connects to 5 communities
-- [[GenresStep()]] - degree 15, connects to 3 communities
+- [[soundcloudImport.ts]] - degree 36, connects to 8 communities
+- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
+- [[matchUpload()]] - degree 7, connects to 3 communities
+- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
+- [[look()]] - degree 4, connects to 2 communities

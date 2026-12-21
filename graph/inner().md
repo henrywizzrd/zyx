@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 84"
+community: "Community 1"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_1
 ---
 
 # inner()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `contains` [EXTRACTED]
-- [[alpha()_1]] - `calls` [EXTRACTED]
+- [[alpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_1

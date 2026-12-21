@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[piece()]] - code - src/components/TicketPost.tsx
-- [[ref_react_native_svg]] - concept
-- [[styles_80]] - code - src/components/TicketPost.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[Status_2]] - code - src/music/lyrics.ts
+- [[cache_4]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[inflight_1]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[norm()_2]] - code - src/music/zing.ts
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,32 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[ref_react_native_svg]] - degree 18, connects to 15 communities
-- [[TicketPost.tsx]] - degree 32, connects to 9 communities
-- [[RoomTicket.tsx]] - degree 9, connects to 4 communities
-- [[TicketShell()]] - degree 8, connects to 2 communities
-- [[RoomTicket()]] - degree 4, connects to 1 community
+- [[lyrics.ts]] - degree 23, connects to 10 communities
+- [[zing.ts]] - degree 13, connects to 2 communities
+- [[fetchLyrics()]] - degree 9, connects to 2 communities
+- [[Lyrics]] - degree 3, connects to 2 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community

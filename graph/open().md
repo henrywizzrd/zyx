@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/WrapPill.tsx"
 type: "code"
 community: "Community 0"
-location: "L752"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,8 @@ tags:
 # open()
 
 ## Connections
-- [[PlaylistPicks()]] - `contains` [EXTRACTED]
+- [[WrapPill()]] - `contains` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[openWrap()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

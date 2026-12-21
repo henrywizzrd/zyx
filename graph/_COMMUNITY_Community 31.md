@@ -1,53 +1,51 @@
 ---
 type: community
-members: 40
+members: 38
 ---
 
 # Community 31
 
-**Members:** 40 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[DockPreview()]] - code - src/components/SettingsLook.tsx
-- [[EnterFrom]] - code - src/components/rotateEnter.ts
-- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[IconPreview()]] - code - src/components/SettingsLook.tsx
-- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
-- [[LookTiles()]] - code - src/components/SettingsLook.tsx
-- [[Mini()_1]] - code - src/components/SettingsLook.tsx
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
-- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
-- [[SplitPane()]] - code - src/components/SplitPane.tsx
-- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
-- [[SupportCard()]] - code - src/components/SettingsLook.tsx
-- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[ref_expo_constants]] - concept
-- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_45]] - code - src/components/SettingsLook.tsx
-- [[styles_46]] - code - src/screens/SettingsScreen.tsx
-- [[usd()]] - code - src/screens/SettingsScreen.tsx
-- [[useCrossfade()]] - code - src/player/crossfade.ts
-- [[useDisplayFont()]] - code - src/theme/fonts.ts
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useHistoryPaused()]] - code - src/data/historyPause.ts
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
-- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
-- [[useSession()]] - code - src/data/auth.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
-- [[variant.ts]] - code - src/data/variant.ts
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_4]] - code - src/nav/SwipeBack.tsx
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[justResumed()]] - code - src/data/applog.ts
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[log()]] - code - src/data/applog.ts
+- [[loop()_1]] - code - src/data/applog.ts
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[notify()]] - code - src/data/applog.ts
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_1]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_1]] - code - src/nav/SwipeBack.tsx
+- [[open()_6]] - code - src/components/AlexBubble.tsx
+- [[open()_7]] - code - src/components/MomentsSection.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[release()]] - code - src/components/AppleDock.tsx
+- [[report()_1]] - code - src/components/JankMonitor.tsx
+- [[setLogContext()]] - code - src/data/applog.ts
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,61 +55,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 14]]
-- 24 edges to [[_COMMUNITY_Community 11]]
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 16 edges to [[_COMMUNITY_Community 17]]
-- 13 edges to [[_COMMUNITY_Community 20]]
-- 12 edges to [[_COMMUNITY_Community 41]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 58]]
-- 8 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 106]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 115]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 96]]
+- 18 edges to [[_COMMUNITY_Community 47]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 95]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[SettingsScreen.tsx]] - degree 99, connects to 31 communities
-- [[SettingsScreen()]] - degree 44, connects to 13 communities
-- [[SettingsLook.tsx]] - degree 43, connects to 12 communities
-- [[solidShadow()]] - degree 13, connects to 10 communities
-- [[useSession()]] - degree 13, connects to 9 communities
+- [[log()]] - degree 143, connects to 47 communities
+- [[JankMonitor.tsx]] - degree 39, connects to 15 communities
+- [[useRenderProbe()]] - degree 17, connects to 9 communities
+- [[SwipeBack()]] - degree 8, connects to 4 communities
+- [[endMotion()]] - degree 14, connects to 3 communities

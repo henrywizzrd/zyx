@@ -1,19 +1,18 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 136"
-location: "L25"
+community: "Community 104"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_104
 ---
 
 # subscribe()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
-- [[useGlassA11y()]] - `indirect_call` [INFERRED]
+- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
+- [[useLiquidEpoch()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_104

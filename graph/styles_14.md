@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PostCard.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
 community: "Community 12"
-location: "L269"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PostCard.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

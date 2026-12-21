@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/toastBridge.ts"
 type: "code"
-community: "Community 5"
+community: "Community 51"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_51
 ---
 
 # showToast()
@@ -22,8 +22,9 @@ tags:
 - [[fxEngine.ts]] - `imports` [EXTRACTED]
 - [[loadTrack()]] - `calls` [EXTRACTED]
 - [[pick()_3]] - `calls` [EXTRACTED]
+- [[setEqOn()]] - `calls` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
 - [[setFxSpeed()]] - `calls` [EXTRACTED]
 - [[toastBridge.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_51

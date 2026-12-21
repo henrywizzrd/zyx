@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 18"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_23
 ---
 
 # discImage.ts
@@ -19,8 +19,8 @@ tags:
 - [[discImageCached()]] - `contains` [EXTRACTED]
 - [[discPad]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[mem]] - `contains` [EXTRACTED]
-- [[pending_2]] - `contains` [EXTRACTED]
+- [[mem_1]] - `contains` [EXTRACTED]
+- [[pending_1]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_23

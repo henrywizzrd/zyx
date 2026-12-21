@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[LibraryEntry]] - code - src/data/library.ts
+- [[LibraryKind]] - code - src/data/library.ts
+- [[dbVersion()]] - code - src/data/db.ts
+- [[getLibrary()]] - code - src/data/library.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getSaved()]] - code - src/data/db.ts
+- [[library.ts]] - code - src/data/library.ts
+- [[librarySnapshot()]] - code - src/data/library.ts
+- [[subscribeDb()]] - code - src/data/db.ts
+- [[useLibrary()]] - code - src/data/library.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +27,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[ocean.ts]] - degree 12, connects to 3 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
-- [[drawFish()]] - degree 3, connects to 1 community
-- [[FISH_BODY]] - degree 2, connects to 1 community
-- [[FISH_COLORS]] - degree 2, connects to 1 community
+- [[library.ts]] - degree 16, connects to 7 communities
+- [[useLibrary()]] - degree 11, connects to 4 communities
+- [[subscribeDb()]] - degree 6, connects to 4 communities
+- [[LibraryEntry]] - degree 5, connects to 4 communities
+- [[getLikedIds()]] - degree 8, connects to 3 communities

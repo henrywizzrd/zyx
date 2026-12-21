@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 2"
+community: "Community 66"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_66
 ---
 
 # skinMode
@@ -29,6 +29,7 @@ tags:
 - [[Glass.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
@@ -50,4 +51,4 @@ tags:
 - [[popupFill.ts]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_66

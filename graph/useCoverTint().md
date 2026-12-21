@@ -1,22 +1,24 @@
 ---
 source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 16"
+community: "Community 67"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_67
 ---
 
 # useCoverTint()
 
 ## Connections
 - [[Ambient.tsx]] - `imports` [EXTRACTED]
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[GlassBackdropProvider()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
-- [[NowPlayingScreen()]] - `calls` [EXTRACTED]
+- [[LookCard]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[SmokeSky()]] - `calls` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
@@ -25,4 +27,4 @@ tags:
 - [[coverTint.ts]] - `contains` [EXTRACTED]
 - [[usePal()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_67

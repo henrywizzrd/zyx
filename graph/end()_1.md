@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 36"
 location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_36
 ---
 
 # end()
 
 ## Connections
-- [[close()_2]] - `calls` [EXTRACTED]
+- [[close()_3]] - `calls` [EXTRACTED]
 - [[dismiss()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_36

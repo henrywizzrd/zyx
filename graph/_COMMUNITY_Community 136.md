@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[set()]] - code - src/theme/a11y.ts
-- [[start()]] - code - src/theme/a11y.ts
-- [[state_1]] - code - src/theme/a11y.ts
-- [[subs_6]] - code - src/theme/a11y.ts
-- [[subscribe()]] - code - src/theme/a11y.ts
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[a11y.ts]] - degree 11, connects to 3 communities
-- [[subscribe()]] - degree 3, connects to 1 community
+- [[public.comment_likes]] - degree 4, connects to 1 community
+- [[post_comments_same_post]] - degree 3, connects to 1 community
+- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
+- [[post_comments_parent]] - degree 2, connects to 1 community

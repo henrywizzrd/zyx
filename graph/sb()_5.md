@@ -1,20 +1,19 @@
 ---
-source_file: "src/data/about.ts"
+source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 33"
-location: "L17"
+community: "Community 45"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_45
 ---
 
 # sb()
 
 ## Connections
-- [[about.ts]] - `contains` [EXTRACTED]
-- [[pullAbout()]] - `calls` [EXTRACTED]
-- [[pushAbout()]] - `calls` [EXTRACTED]
+- [[deviceReport.ts]] - `contains` [EXTRACTED]
+- [[reportDevice()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_45

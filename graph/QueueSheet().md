@@ -1,38 +1,46 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 65"
-location: "L47"
+community: "Community 69"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_69
 ---
 
 # QueueSheet()
 
 ## Connections
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[BlurView()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[DarkGlass()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
-- [[MaskedView_8]] - `calls` [EXTRACTED]
+- [[MaskedView_11]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
 - [[ReorderableScrollView()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_2]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
+- [[dayOf()_1]] - `contains` [EXTRACTED]
 - [[enableScrollLater()]] - `contains` [EXTRACTED]
+- [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[onBegin()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_3]] - `contains` [EXTRACTED]
-- [[onUpdate()_3]] - `contains` [EXTRACTED]
+- [[onDeactivate()_2]] - `contains` [EXTRACTED]
+- [[onUpdate()_2]] - `contains` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
-- [[row()_5]] - `contains` [EXTRACTED]
+- [[row()_7]] - `contains` [EXTRACTED]
+- [[seg()_4]] - `contains` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
+- [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_69

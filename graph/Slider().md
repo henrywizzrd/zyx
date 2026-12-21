@@ -1,17 +1,19 @@
 ---
 source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 42"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_42
 ---
 
 # Slider()
 
 ## Connections
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ProgressBar]] - `calls` [EXTRACTED]
@@ -25,6 +27,6 @@ tags:
 - [[commit()]] - `contains` [EXTRACTED]
 - [[dots()_1]] - `contains` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
-- [[set()_5]] - `contains` [EXTRACTED]
+- [[set()_6]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_42

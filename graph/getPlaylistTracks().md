@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 4"
-location: "L570"
+community: "Community 73"
+location: "L585"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_73
 ---
 
 # getPlaylistTracks()
@@ -31,4 +31,4 @@ tags:
 - [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 - [[tracksOfLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_73

@@ -1,19 +1,20 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 103"
-location: "L55"
+community: "Community 12"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_12
 ---
 
 # pick()
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[toHsl()]] - `calls` [EXTRACTED]
-- [[updateCoverTint()]] - `calls` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[close()_1]] - `calls` [EXTRACTED]
+- [[fromFile()]] - `calls` [EXTRACTED]
+- [[fromPhone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_12

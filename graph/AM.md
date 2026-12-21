@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 72"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_72
 ---
 
 # AM
@@ -15,4 +15,4 @@ tags:
 - [[AppleDock.tsx]] - `contains` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_72

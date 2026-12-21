@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 21"
-location: "L89"
+community: "Community 12"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_12
 ---
 
 # ActionSheetProvider()
@@ -22,8 +22,8 @@ tags:
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[onCardLayout()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_2]] - `contains` [EXTRACTED]
-- [[onUpdate()_2]] - `contains` [EXTRACTED]
+- [[onDeactivate()]] - `contains` [EXTRACTED]
+- [[onUpdate()]] - `contains` [EXTRACTED]
 - [[renderBody()]] - `contains` [EXTRACTED]
 - [[setToastImpl()]] - `calls` [EXTRACTED]
 - [[songActions()]] - `contains` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_12

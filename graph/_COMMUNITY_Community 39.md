@@ -1,49 +1,48 @@
 ---
 type: community
-members: 36
+members: 35
 ---
 
 # Community 39
 
-**Members:** 36 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
 - [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
 - [[BEANS]] - code - src/theme/effects/beans.ts
 - [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
 - [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
 - [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
 - [[RunningContext]] - code - src/theme/effects/Ambient.tsx
 - [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
 - [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
 - [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
+- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
 - [[beans.ts]] - code - src/theme/effects/beans.ts
 - [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[drawFish()]] - code - src/theme/effects/ocean.ts
+- [[f()_4]] - code - src/theme/effects/scenes.ts
 - [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
+- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[scenes.ts]] - code - src/theme/effects/scenes.ts
+- [[seeded()]] - code - src/theme/effects/scenes.ts
 - [[sharedClock]] - code - src/theme/effects/Ambient.tsx
 - [[sheetCache]] - code - src/theme/effects/Ambient.tsx
 - [[slowClock]] - code - src/theme/effects/Ambient.tsx
 - [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
 - [[smokeTime]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,43 +52,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 60]]
-- 9 edges to [[_COMMUNITY_Community 118]]
-- 8 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 134]]
-- 4 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 73]]
+- 20 edges to [[_COMMUNITY_Community 92]]
+- 15 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 63, connects to 24 communities
-- [[Ambient.tsx]] - degree 76, connects to 14 communities
-- [[LeafCanvas()]] - degree 12, connects to 1 community
-- [[pickEffect()]] - degree 11, connects to 1 community
-- [[SnowCanvas()]] - degree 11, connects to 1 community
+- [[Ambient.tsx]] - degree 76, connects to 11 communities
+- [[ocean.ts]] - degree 12, connects to 2 communities
+- [[AmbientEffect()]] - degree 3, connects to 2 communities
+- [[scenes.ts]] - degree 8, connects to 1 community
+- [[auroraSkySvg()]] - degree 5, connects to 1 community

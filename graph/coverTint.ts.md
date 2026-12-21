@@ -1,18 +1,19 @@
 ---
 source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 103"
+community: "Community 102"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_102
 ---
 
 # coverTint.ts
 
 ## Connections
 - [[Ambient.tsx]] - `imports_from` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverTint]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -26,7 +27,7 @@ tags:
 - [[hex()]] - `contains` [EXTRACTED]
 - [[hsl()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[pick()_1]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -37,4 +38,4 @@ tags:
 - [[updateCoverTint()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_102

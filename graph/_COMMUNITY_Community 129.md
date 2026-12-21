@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 129
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[anon]] - code
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +24,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[public]] - degree 8, connects to 4 communities
-- [[anon]] - degree 6, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
-- [[public.handle_new_user()]] - degree 2, connects to 1 community
+- [[ref_react_native_async_storage_async_storage]] - degree 9, connects to 6 communities
+- [[getAudioOnce()]] - degree 6, connects to 2 communities
+- [[getAudio()]] - degree 4, connects to 2 communities
+- [[loadPreferredClient()]] - degree 3, connects to 1 community
+- [[rememberClient()]] - degree 3, connects to 1 community

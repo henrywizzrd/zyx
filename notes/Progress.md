@@ -1,23 +1,39 @@
 # Progress
 
-## Where it stands (2026-12-19)
+## Where it stands (2026-12-21)
 
-- Branch `lab` at `84f9961` (2026-12-19); last Lab build from `ceb72c5` (later changes went out as Lab updates), stable `main` at `82a7f4c` (v1.4.0).
-- ZYX Lab is the private test app and the closed-beta app (the separate "ZYX Beta" app was dropped on 2026-12-11/12). Lab is meant to go straight up to stable.
-- Since v1.4.0, Lab gained: the Wrap yearly recap (`WrapScreen.tsx`, `WrapPill.tsx`), SoundCloud playlist import (`music/soundcloudImport.ts`), the account panel and sign-in redesign, glass speed-up work (`glass/engine.ts`, `glass/blurTarget.ts`, the "Test glass" section in Theme Studio), and migration `025_player_wanted_light.sql`.
-- Glass: the real iOS glass was dropped on 2026-12-16; "Liquid" is now drawn with the app's own glass. Android glass still needs a smoother take on the ColorOS 17 look.
-- v1.4.1 fixes live on branch `v1.4.1` (`994f497`, 4 commits on top of v1.4.0, not released) — see `stable-notes`.
+- Branch `lab` at `4f225c40` (2026-12-21); `graph/` is built from it. One commit is local only, not pushed: `3ee099d0` on `lab-fix40` (Beach player: cover centred in the sand opening, only the sung line shown, notes before the first line, foam patch stretching to the lyric's length). The owner has been asked three times whether to push it and has not answered.
+- Last Lab build from `ceb72c5` (later changes went out as Lab updates); stable `main` at `82a7f4c` (v1.4.0); v1.4.1 fixes on branch `v1.4.1` (`994f497`, not released).
+- ZYX Lab is the private test app and the closed-beta app. A push to `lab` reaches the testers.
+- Styles: Glass, Pop, Dot, Material. A fifth, Cartoon (also the Christmas theme), exists as a mock only: [[Cartoon style]].
+- Alex is hidden on Lab; the ZX AL lettering sits in his corner.
 - `src/debug/*` stays untouched until the owner says so.
 
 ## Next, in order
 
-0. Owner tests build `ceb72c5`: Apple glass dock (Liquid type, iOS 26+), Android notification permission, Play next.
-
-1. Owner decides when to release v1.4.1, and whether Lab's glass work goes in.
-2. Android glass: smoother ColorOS 17 look (not a generic frosted look).
-3. Widgets and Wrap for v1.4.1 users (Wrap is OK for the owner).
+1. Cartoon style: get the owner's verdict on the Aurora and Ice chunks backgrounds and on Santa, then mock Home fully and the block kit, then build the skin on Lab. Christmas is 25/12. See [[Cartoon style]].
+2. Push `3ee099d0` only when the owner says so.
+3. Concert hall: the owner is deciding whether to bring back the old plain hall sound as a "Classic" level (see the 2026-12-21 entry).
+4. Waiting for the owner's device feedback: does 8D still crackle on / off, the Concert hall sound, the Material landscape button, the Queue remove button's width, whether "Play next" should turn shuffle off, the player-look picker lag fix, Beach player smoothness.
+5. Owner decides when to release v1.4.1 and what of Lab goes in.
 
 ## Log
+
+### 2026-12-21: Cartoon style mock, donations, Concert hall compared
+- Cartoon style (mock only, nothing in the app): playlist cards with snow caps, card colour from the cover, snow on both docks, dark blocks, five backgrounds (Night snow and Lake ice approved), six kinds of falling flake with five ways of falling, Santa crossing the screen. Tap-to-shake and slowly growing snow were dropped. Full record, how the snow is drawn, and a prompt for the next model: [[Cartoon style]]. Mock: `mock/cartoon/cartoon-bg.html`.
+- Donations: three rows added to `public.donations` with the owner's OK (ids 7 to 9: 20,000 VND and 20,000 VND on 2026-12-15, 10,000 VND on 2026-12-16; channel `vietqr`; converted at Vietcombank's selling rate of the day, 26,180 and 26,260). Total is now $23.70 over 9 rows. The app reads the table directly (`src/data/donations.ts`), so no code change. The name on row 8 ("Bao dung") is read from the transfer note and was not confirmed by the owner.
+- Concert hall, old against new (both in `src/player/fxEngine.ts`), because users ask for the old one back. Old (2026-11-07, taken out of the sheet on 2026-12-05, absent from stable v1.4.0): the song untouched at 70% plus a 2.4 s reverb tail, and it could run together with Speed. New (`0119ec32`, 2026-12-20): splits the middle (voice) from the sides (music), voice up about 4.5 dB, music down about 9 dB and narrower, 2.1 s room fed mostly by the music, heard alone (8D, Speed, Equalizer locked), three levels. Guess, not confirmed with users: they miss a sound that keeps the whole song intact and works with Speed, or simply miss the mode since it vanished. Proposed, not built: a "Classic" level (music and voice untouched, room only).
+- `graph/` rebuilt from `lab@4f225c40`.
+
+### 2026-12-20: a long day on Lab (all published as Lab updates)
+- Glass for all on iOS: fades both ways on tab switch and page open / close, hidden tabs frozen again except Home, Library tiles and the avatar menu get their glass at once.
+- Library: new layout (name as title, cover card, long search field always on show with filter and sort at its end, three round icon buttons for Playlists, Albums, Artists). Edit profile: new layout. Playlist page: Play and Shuffle as pills, a search field, A–Z and Download as round icons.
+- Account panel pushes the whole app aside and hugs its rounded corners.
+- Alex hidden on Lab; ZX AL lettering in his corner (`51c03db4`).
+- Audio mode: one glass sheet; Equalizer, Simple (6-point curve) and Advanced (10 columns) with Flat, Bass, Vocal, Custom (`520de308`); Concert hall reworked (`0119ec32`); 8D on / off no longer restarts the effects source (`a671d0ae`); sleep timer popup.
+- Queue: History tab (last 50 songs), Previous returns to the song really heard, dragging turns shuffle off, square remove button (`79b556fa`, `67912a7e`).
+- Pop, Dot and Material brought up to the new layouts; Pop fixes (square buttons, outlined filter chips, switch shadow).
+- Player: hold to zoom out and pick the look in every style, as in ZYX iOS (`a95dde9d`), looks built one at a time after the hold lands (`37f281ab`). New Beach look, first with live water, then redrawn flat in layers: cover under sand, the song's name finger-drawn in the sand (font Itim as `ZyxHand`), a foam front that changes shape, the sung line in a foam patch (`eb8dd52f` … `4f225c40`).
 
 ### 2026-12-19 (night): why Apple's glass was missing in Library, and the fix
 - Symptom: in Glass for all on iOS, Home and the dock had Apple's glass, Library had none (tiles, Profile / Playlists switch, search field, round buttons).

@@ -1,36 +1,39 @@
 ---
 type: community
-members: 23
+members: 26
 ---
 
 # Community 63
 
-**Members:** 23 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[cache_5]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[crumb()]] - code - src/data/applog.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[inflight]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[norm()_2]] - code - src/music/zing.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[useLyrics()]] - code - src/music/lyrics.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[close()_5]] - code - src/components/CommentsPopup.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[emitPostPatch()]] - code - src/data/community.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()]] - code - src/components/PostCard.tsx
+- [[load()_2]] - code - src/components/CommentsPopup.tsx
+- [[load()_3]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[remove()]] - code - src/components/CommentsPopup.tsx
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[send()_3]] - code - src/components/CommentsPopup.tsx
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_72]] - code - src/components/PostCard.tsx
+- [[subs_22]] - code - src/data/readPosts.ts
+- [[timeAgo()]] - code - src/data/social.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[withAlpha()_1]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +43,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Community 66]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 61]]
+- 9 edges to [[_COMMUNITY_Community 91]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 22, connects to 9 communities
-- [[crumb()]] - degree 10, connects to 5 communities
-- [[useLyrics()]] - degree 10, connects to 3 communities
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 2 communities
+- [[PostCard.tsx]] - degree 60, connects to 22 communities
+- [[CommentsPopup()]] - degree 18, connects to 10 communities
+- [[PostCard()]] - degree 27, connects to 8 communities
+- [[timeAgo()]] - degree 13, connects to 6 communities
+- [[AttachmentCard()]] - degree 10, connects to 5 communities

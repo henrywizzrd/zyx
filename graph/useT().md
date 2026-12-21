@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 14"
+community: "Community 3"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_3
 ---
 
 # useT()
@@ -42,6 +42,8 @@ tags:
 - [[AuthScreen()]] - `calls` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports` [EXTRACTED]
 - [[Badges()]] - `calls` [EXTRACTED]
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[Cell()]] - `calls` [EXTRACTED]
@@ -72,6 +74,8 @@ tags:
 - [[EditHome()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
+- [[EqualizerPanel()]] - `calls` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `imports` [EXTRACTED]
 - [[Failed()]] - `calls` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
@@ -84,6 +88,8 @@ tags:
 - [[GenreScreen()]] - `calls` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[GlassTile()]] - `calls` [EXTRACTED]
+- [[HallPanel()]] - `calls` [EXTRACTED]
+- [[HallPanel.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[HeroCard()]] - `calls` [EXTRACTED]
@@ -131,6 +137,7 @@ tags:
 - [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
+- [[NowPlayingScreen()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[OfflineBanner()]] - `calls` [EXTRACTED]
 - [[OfflineBanner.tsx]] - `imports` [EXTRACTED]
@@ -224,4 +231,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_3

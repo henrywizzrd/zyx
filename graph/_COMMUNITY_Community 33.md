@@ -1,53 +1,50 @@
 ---
 type: community
-members: 40
+members: 37
 ---
 
 # Community 33
 
-**Members:** 40 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[Stage]] - code - src/screens/AuthGate.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[finish()_3]] - code - src/screens/onboarding/Flow.tsx
-- [[fold()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[go()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[move()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()_5]] - code - src/data/about.ts
-- [[styles_50]] - code - src/screens/onboarding/Flow.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
+- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
+- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_1]] - code - src/components/AudioModeSheet.tsx
+- [[Piece()]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS]] - code - src/components/AudioModeSheet.tsx
+- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[close()_2]] - code - src/components/AudioModeSheet.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[finish()_5]] - code - src/components/AudioModeSheet.tsx
+- [[hz()]] - code - src/components/EqualizerPanel.tsx
+- [[n()_1]] - code - src/components/EqualizerPanel.tsx
+- [[ref_react_airplay]] - concept
+- [[set()_5]] - code - src/components/EqualizerPanel.tsx
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
+- [[styles_48]] - code - src/components/AudioModeSheet.tsx
+- [[styles_49]] - code - src/components/EqualizerPanel.tsx
+- [[subs_11]] - code - src/components/AudioModeSheet.tsx
+- [[tick()_1]] - code - src/components/EqualizerPanel.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,30 +54,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 15]]
-- 16 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 10 edges to [[_COMMUNITY_Community 98]]
-- 8 edges to [[_COMMUNITY_Community 81]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 16 edges to [[_COMMUNITY_Community 51]]
+- 13 edges to [[_COMMUNITY_Community 7]]
+- 12 edges to [[_COMMUNITY_Community 18]]
+- 11 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 10 communities
-- [[AuthGate.tsx]] - degree 29, connects to 10 communities
-- [[about.ts]] - degree 23, connects to 8 communities
-- [[AuthGate()]] - degree 15, connects to 6 communities
-- [[dotText()]] - degree 14, connects to 3 communities
+- [[AudioModeSheet.tsx]] - degree 69, connects to 22 communities
+- [[Stack()]] - degree 29, connects to 10 communities
+- [[EqualizerPanel.tsx]] - degree 29, connects to 10 communities
+- [[EqualizerPanel()]] - degree 13, connects to 2 communities
+- [[eqGains()]] - degree 6, connects to 2 communities

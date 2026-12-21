@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_40
 ---
 
 # ProfileHeroCard.tsx
@@ -19,7 +19,6 @@ tags:
 - [[CardFrameOverlay()]] - `imports` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
 - [[CookieAvatar()]] - `imports` [EXTRACTED]
-- [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FrameId]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
@@ -28,12 +27,12 @@ tags:
 - [[Icon_1]] - `contains` [EXTRACTED]
 - [[LAYERED_CARDS]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskView_2]] - `contains` [EXTRACTED]
+- [[MaskView_1]] - `contains` [EXTRACTED]
 - [[ProfileHeroCard()]] - `contains` [EXTRACTED]
 - [[ProfileRound]] - `contains` [EXTRACTED]
 - [[ProfileStat]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_2]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -43,7 +42,7 @@ tags:
 - [[hasCardFrame()]] - `imports` [EXTRACTED]
 - [[isPremiumFrame()]] - `imports` [EXTRACTED]
 - [[notch.ts]] - `imports_from` [EXTRACTED]
-- [[notchPath()_1]] - `imports` [EXTRACTED]
+- [[notchPath()]] - `imports` [EXTRACTED]
 - [[onImagePill()]] - `imports` [EXTRACTED]
 - [[onImageText()]] - `imports` [EXTRACTED]
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
@@ -58,8 +57,8 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_72]] - `contains` [EXTRACTED]
+- [[styles_53]] - `contains` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_40

@@ -1,17 +1,18 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 119"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_119
+  - community/Community_5
 ---
 
 # AppBackground.tsx
 
 ## Connections
+- [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
 - [[Ambient.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground()]] - `contains` [EXTRACTED]
 - [[CoverBackdrop()]] - `contains` [EXTRACTED]
@@ -29,4 +30,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_119
+#graphify/code #graphify/EXTRACTED #community/Community_5

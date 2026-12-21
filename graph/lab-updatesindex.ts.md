@@ -1,14 +1,14 @@
 ---
 source_file: "supabase/functions/lab-updates/index.ts"
 type: "code"
-community: "Community 154"
+community: "Community 151"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_154
+  - community/Community_151
 ---
 
 # lab-updates/index.ts
 
-#graphify/code #graphify/EXTRACTED #community/Community_154
+#graphify/code #graphify/EXTRACTED #community/Community_151
