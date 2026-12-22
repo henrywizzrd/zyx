@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-23, 01:15)
 
-- `lab` is at `d808c1ec`, everything is pushed, but the Lab update is NOT published: Supabase stopped answering at 2026-12-23 00:53 (before the push) and the publish step of run 51129655002 timed out. Installed apps still have `3c8af813`. Once the database answers again, re-run that run's failed job. `graph/` is built from it.
+- `lab` is at `d808c1ec`, everything is pushed and published as a Lab update for iOS and Android (2026-12-23 01:54, second try: Supabase was down from 00:53 until the owner restarted it at 01:39). `graph/` is built from it.
 - Styles on Lab: Default (glass), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
@@ -11,7 +11,7 @@
 
 ## Next, in order
 
-1. Restart Supabase (owner, dashboard), re-run the publish job, then wait for the owner's verdict from his phone on what went out in `d808c1ec`: sideways Frame player, theme shelf, speed change, lyrics button.
+1. Wait for the owner's verdict from his phone on what went out in `d808c1ec`: sideways Frame player, theme shelf, speed change, lyrics button.
 2. v1.4.1 announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
 3. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
 4. To check on a real phone: see [[Open items]].
