@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 55"
+community: "Community 92"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_92
 ---
 
 # LayerSlot
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GlassLayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 115"
+community: "Community 127"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_127
 ---
 
 # clamp()
@@ -15,4 +15,4 @@ tags:
 - [[CoverCropper.tsx]] - `contains` [EXTRACTED]
 - [[done()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_127

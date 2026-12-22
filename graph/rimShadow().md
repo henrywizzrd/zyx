@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/materials.ts"
 type: "code"
-community: "Community 131"
+community: "Community 45"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_45
 ---
 
 # rimShadow()
@@ -18,4 +18,4 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[materials.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_45

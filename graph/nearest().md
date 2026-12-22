@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DetentSlider.tsx"
 type: "code"
-community: "Community 130"
+community: "Community 11"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_11
 ---
 
 # nearest()
@@ -15,4 +15,4 @@ tags:
 - [[DetentSlider()]] - `contains` [EXTRACTED]
 - [[follow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_11

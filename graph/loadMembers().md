@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[notify()]] - `calls` [EXTRACTED]
-- [[open()_8]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_2]] - `calls` [EXTRACTED]
+- [[sb()_3]] - `calls` [EXTRACTED]
 - [[toMember()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

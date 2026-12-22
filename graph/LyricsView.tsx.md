@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_72
 ---
 
 # LyricsView.tsx
@@ -18,13 +18,15 @@ tags:
 - [[InkCtx]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[KText]] - `imports` [EXTRACTED]
+- [[LIGHT_OPEN]] - `imports` [EXTRACTED]
 - [[LineState]] - `contains` [EXTRACTED]
 - [[LyricLine_1]] - `contains` [EXTRACTED]
 - [[Lyrics]] - `imports` [EXTRACTED]
+- [[LyricsProps]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `contains` [EXTRACTED]
 - [[LyricsViewInner()]] - `contains` [EXTRACTED]
 - [[MarkCtx]] - `contains` [EXTRACTED]
-- [[MaskedView_9]] - `contains` [EXTRACTED]
+- [[MaskedView_11]] - `contains` [EXTRACTED]
 - [[MusicNotes()]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -44,6 +46,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[inkA()]] - `contains` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
+- [[lightOpen.ts]] - `imports_from` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[markRender()]] - `imports` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
@@ -55,10 +58,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[singFor()]] - `contains` [EXTRACTED]
 - [[stateFor()]] - `contains` [EXTRACTED]
-- [[styles_68]] - `contains` [EXTRACTED]
+- [[styles_92]] - `contains` [EXTRACTED]
+- [[useHeavyReady()]] - `imports` [EXTRACTED]
 - [[useInk()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_72

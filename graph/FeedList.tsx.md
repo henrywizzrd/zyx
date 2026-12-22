@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_7
 ---
 
 # FeedList.tsx
@@ -26,4 +26,4 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[useFeed()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_7

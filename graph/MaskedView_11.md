@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 73"
-location: "L29"
+community: "Community 72"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_72
 ---
 
 # MaskedView
 
 ## Connections
-- [[UserScreen.tsx]] - `contains` [EXTRACTED]
-- [[cover()_3]] - `calls` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[LyricsViewInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_72

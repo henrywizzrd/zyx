@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 0"
-location: "L37"
+community: "Community 100"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_100
 ---
 
 # subs
 
 ## Connections
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_100

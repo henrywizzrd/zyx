@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_42
 ---
 
 # ActionSheet.tsx
@@ -56,7 +56,7 @@ tags:
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_4]] - `contains` [EXTRACTED]
+- [[SPRING_2]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SheetAction]] - `contains` [EXTRACTED]
 - [[SheetColors]] - `contains` [EXTRACTED]
@@ -111,7 +111,7 @@ tags:
 - [[setToastImpl()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_52]] - `contains` [EXTRACTED]
+- [[styles_59]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
@@ -125,4 +125,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_42

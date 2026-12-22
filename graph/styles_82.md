@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MuseumScreen.tsx"
+source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 71"
-location: "L343"
+community: "Community 62"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_62
 ---
 
 # styles
 
 ## Connections
-- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_62

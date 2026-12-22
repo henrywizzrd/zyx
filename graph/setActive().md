@@ -17,7 +17,7 @@ tags:
 - [[endLive()]] - `calls` [EXTRACTED]
 - [[joinRoomByCode()]] - `calls` [EXTRACTED]
 - [[leaveRoom()]] - `calls` [EXTRACTED]
-- [[open()_8]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[roomEnded()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 

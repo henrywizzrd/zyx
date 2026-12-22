@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 124"
+community: "Community 12"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_12
 ---
 
 # barLabel()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[StatsScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_12

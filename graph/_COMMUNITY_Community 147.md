@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,9 +21,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[matchAll()]] - degree 6, connects to 3 communities
+- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
+- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[installedNativeVersion()]] - degree 3, connects to 1 community

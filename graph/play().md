@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
 community: "Community 1"
-location: "L237"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,9 +12,7 @@ tags:
 # play()
 
 ## Connections
-- [[AlexBubble()]] - `contains` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[toTrack()]] - `indirect_call` [INFERRED]
-- [[ytmusic()]] - `calls` [EXTRACTED]
+- [[openCard()]] - `calls` [EXTRACTED]
+- [[renderTop()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 13"
-location: "L65"
+community: "Community 20"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_20
 ---
 
 # Sheet()
@@ -15,7 +15,7 @@ tags:
 - [[BlurView()]] - `calls` [EXTRACTED]
 - [[DarkGlass()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
-- [[MaskedView_3]] - `calls` [EXTRACTED]
+- [[MaskedView_4]] - `calls` [EXTRACTED]
 - [[QueueSheet.tsx]] - `indirect_call` [INFERRED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
 - [[ReorderableScrollView()]] - `calls` [EXTRACTED]
@@ -25,15 +25,16 @@ tags:
 - [[enableScrollLater()]] - `contains` [EXTRACTED]
 - [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[onBegin()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_1]] - `contains` [EXTRACTED]
-- [[onUpdate()_1]] - `contains` [EXTRACTED]
+- [[onDeactivate()_2]] - `contains` [EXTRACTED]
+- [[onUpdate()_2]] - `contains` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
 - [[row()_2]] - `contains` [EXTRACTED]
-- [[seg()_2]] - `contains` [EXTRACTED]
+- [[seg()_1]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
+- [[useHeavyReady()]] - `calls` [EXTRACTED]
 - [[usePlayerPickLater()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/player-cache.mjs"
+source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 104"
-location: "L47"
+community: "Community 107"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_107
 ---
 
 # cache
 
 ## Connections
-- [[player-cache.mjs]] - `contains` [EXTRACTED]
+- [[coverGradient.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_107

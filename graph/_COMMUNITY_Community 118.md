@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 118
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[close()_2]] - code - src/components/RoomCoverPicker.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()_3]] - code - src/components/RoomCoverPicker.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 112]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[pickRoomFile()]] - degree 5, connects to 2 communities
+- [[pickRoomPhoto()]] - degree 5, connects to 2 communities
+- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
+- [[pickFile()]] - degree 3, connects to 2 communities
+- [[pickPhoto()]] - degree 3, connects to 2 communities

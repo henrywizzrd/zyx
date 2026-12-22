@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 63"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_63
 ---
 
 # Tap.tsx
@@ -77,7 +77,7 @@ tags:
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
-- [[Props_7]] - `contains` [EXTRACTED]
+- [[Props_6]] - `contains` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -129,4 +129,4 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_63

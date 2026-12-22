@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 18"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_18
 ---
 
 # Preview()
@@ -17,6 +17,6 @@ tags:
 - [[LookStep.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[card()_4]] - `contains` [EXTRACTED]
-- [[lum()_3]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_18

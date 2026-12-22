@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/vinylFlags.ts"
+source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 67"
-location: "L26"
+community: "Community 70"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_70
 ---
 
 # subs
 
 ## Connections
-- [[vinylFlags.ts]] - `contains` [EXTRACTED]
+- [[coverTint.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_70

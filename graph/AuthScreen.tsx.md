@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_19
 ---
 
 # AuthScreen.tsx
@@ -49,11 +49,11 @@ tags:
 - [[signInEmail()]] - `imports` [EXTRACTED]
 - [[signInWithGoogle()]] - `imports` [EXTRACTED]
 - [[signUp()]] - `imports` [EXTRACTED]
-- [[styles_23]] - `contains` [EXTRACTED]
+- [[styles_24]] - `contains` [EXTRACTED]
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useWelcomeScale()]] - `imports` [EXTRACTED]
 - [[usernameExists()]] - `imports` [EXTRACTED]
 - [[verifyCode()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_19

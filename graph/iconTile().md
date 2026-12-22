@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 133"
+community: "Community 130"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_130
 ---
 
 # iconTile()
@@ -15,7 +15,7 @@ tags:
 - [[AppIconScreen()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[nameOf()_1]] - `calls` [EXTRACTED]
-- [[pick()_1]] - `calls` [EXTRACTED]
+- [[nameOf()]] - `calls` [EXTRACTED]
+- [[pick()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_130

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 1"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_1
 ---
 
 # NotificationsScreen()
@@ -28,10 +28,10 @@ tags:
 - [[inFilter()]] - `calls` [EXTRACTED]
 - [[join()_1]] - `contains` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
-- [[open()_11]] - `contains` [EXTRACTED]
+- [[open()_2]] - `contains` [EXTRACTED]
 - [[pill()]] - `contains` [EXTRACTED]
 - [[readAll()]] - `contains` [EXTRACTED]
-- [[row()_5]] - `contains` [EXTRACTED]
+- [[row()]] - `contains` [EXTRACTED]
 - [[sentence()]] - `contains` [EXTRACTED]
 - [[shareMine()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/PickCard.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 30"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_30
 ---
 
 # PickCard()
@@ -25,4 +25,4 @@ tags:
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_30

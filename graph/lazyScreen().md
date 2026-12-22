@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/lazyScreen.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 4"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_4
 ---
 
 # lazyScreen()
@@ -15,4 +15,4 @@ tags:
 - [[Lazy()]] - `contains` [EXTRACTED]
 - [[lazyScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -17,7 +17,7 @@ tags:
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_2]] - `calls` [EXTRACTED]
+- [[sb()_3]] - `calls` [EXTRACTED]
 - [[toRoom()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

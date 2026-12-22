@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonBlock.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 26"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_26
 ---
 
 # ToonBlock()
@@ -20,4 +20,4 @@ tags:
 - [[ToonTile()]] - `calls` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_26

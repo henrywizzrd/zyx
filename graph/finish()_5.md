@@ -1,18 +1,23 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 59"
-location: "L421"
+community: "Community 5"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_5
 ---
 
 # finish()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
-- [[crumb()]] - `calls` [EXTRACTED]
+- [[afterMerge()]] - `calls` [EXTRACTED]
+- [[anchorKey()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[mergeSlot()]] - `calls` [EXTRACTED]
+- [[reset()_1]] - `calls` [EXTRACTED]
+- [[snapBack()]] - `calls` [EXTRACTED]
+- [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_5

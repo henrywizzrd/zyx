@@ -18,6 +18,6 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_2]] - `calls` [EXTRACTED]
+- [[sb()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

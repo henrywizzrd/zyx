@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 6"
-location: "L48"
+community: "Community 38"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_38
 ---
 
 # fmt()
 
 ## Connections
-- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
-- [[Times]] - `calls` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[TimeText]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_38

@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 40"
-location: "L262"
+community: "Community 21"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_21
 ---
 
 # create()
 
 ## Connections
-- [[MyPlaylists()]] - `contains` [EXTRACTED]
-- [[createPlaylist()]] - `calls` [EXTRACTED]
-- [[getPlaylists()]] - `calls` [EXTRACTED]
+- [[CreateRoomPopup()]] - `contains` [EXTRACTED]
+- [[createRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_21

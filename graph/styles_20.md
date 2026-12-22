@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CenterMenu.tsx"
+source_file: "src/debug/FpsMeter.tsx"
 type: "code"
-community: "Community 13"
-location: "L73"
+community: "Community 141"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_141
 ---
 
 # styles
 
 ## Connections
-- [[CenterMenu.tsx]] - `contains` [EXTRACTED]
+- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_141

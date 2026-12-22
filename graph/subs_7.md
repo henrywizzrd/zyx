@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/readPosts.ts"
+source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 21"
-location: "L9"
+community: "Community 24"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_24
 ---
 
 # subs
 
 ## Connections
-- [[readPosts.ts]] - `contains` [EXTRACTED]
+- [[perfFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_24

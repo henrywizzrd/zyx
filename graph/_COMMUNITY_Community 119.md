@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 119
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[close()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[fs]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/lab-variant.js
+- [[fs_2]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/lab-variant.js
+- [[j_2]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[setBgPick()]] - degree 7, connects to 5 communities
-- [[pickRoomFile()]] - degree 5, connects to 2 communities
-- [[pickRoomPhoto()]] - degree 5, connects to 2 communities
-- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
-- [[pick()]] - degree 4, connects to 1 community
+- [[ref_fs]] - degree 8, connects to 5 communities

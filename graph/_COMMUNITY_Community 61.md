@@ -8,34 +8,34 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[Cell()_1]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_5]] - code - src/components/Reorderable.tsx
-- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
-- [[Rect_3]] - code - src/components/gridLayout.ts
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[begin()_1]] - code - src/components/Reorderable.tsx
-- [[cell()_2]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_73]] - code - src/components/Reorderable.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Band]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[EASE_IN_OUT]] - code - src/theme/motion.ts
+- [[EASE_OUT]] - code - src/theme/motion.ts
+- [[HAND_FONT]] - code - src/theme/fonts.ts
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fontEpoch]] - code - src/theme/fonts.ts
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[ref_expo_font]] - concept
+- [[styles_80]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_81]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,24 +45,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 14 edges to [[_COMMUNITY_Community 18]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 63]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[Reorderable.tsx]] - degree 30, connects to 12 communities
-- [[ReorderableScrollView.tsx]] - degree 19, connects to 11 communities
-- [[Reorderable()]] - degree 18, connects to 7 communities
-- [[ReorderableScrollView()]] - degree 13, connects to 6 communities
-- [[registerBenchScroll()]] - degree 5, connects to 2 communities
+- [[fonts.ts]] - degree 31, connects to 16 communities
+- [[EASE_OUT]] - degree 17, connects to 14 communities
+- [[NeedleStep.tsx]] - degree 21, connects to 7 communities
+- [[InsideStep.tsx]] - degree 33, connects to 6 communities
+- [[EASE_IN_OUT]] - degree 6, connects to 4 communities

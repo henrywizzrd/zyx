@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 57"
+community: "Community 11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_11
 ---
 
 # ref_react_airplay
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[airplay()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_57
+#graphify/concept #graphify/EXTRACTED #community/Community_11

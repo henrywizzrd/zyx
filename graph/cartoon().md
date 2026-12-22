@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 84"
+community: "Community 26"
 location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_26
 ---
 
 # cartoon()
@@ -16,4 +16,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[skinPalette()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_26

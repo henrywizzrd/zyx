@@ -1,19 +1,20 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 17"
-location: "L126"
+community: "Community 15"
+location: "L417"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_15
 ---
 
 # norm()
 
 ## Connections
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
-- [[getResults()]] - `calls` [EXTRACTED]
-- [[getSuggest()]] - `calls` [EXTRACTED]
+- [[core()]] - `calls` [EXTRACTED]
+- [[score()]] - `calls` [EXTRACTED]
+- [[spotifyImport.ts]] - `contains` [EXTRACTED]
+- [[versionOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_15

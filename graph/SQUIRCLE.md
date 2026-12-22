@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 124"
+community: "Community 4"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_4
 ---
 
 # SQUIRCLE
@@ -15,4 +15,4 @@ tags:
 - [[Glass.tsx]] - `contains` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_4

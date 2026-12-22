@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/ocean.ts"
 type: "code"
-community: "Community 53"
+community: "Community 17"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_17
 ---
 
 # drawFish()
@@ -16,4 +16,4 @@ tags:
 - [[OceanCanvas()]] - `calls` [EXTRACTED]
 - [[ocean.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_17

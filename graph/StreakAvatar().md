@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 80"
+community: "Community 36"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_36
 ---
 
 # StreakAvatar()
@@ -28,4 +28,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_36

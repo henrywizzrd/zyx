@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/RecentCard.tsx"
+source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 34"
-location: "L47"
+community: "Community 35"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_35
 ---
 
 # styles
 
 ## Connections
-- [[RecentCard.tsx]] - `contains` [EXTRACTED]
+- [[HallPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_35

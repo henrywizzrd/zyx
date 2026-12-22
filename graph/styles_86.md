@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/StreakAvatar.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 80"
-location: "L85"
+community: "Community 68"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_68
 ---
 
 # styles
 
 ## Connections
-- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_68

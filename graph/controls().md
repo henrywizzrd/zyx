@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L914"
+community: "Community 9"
+location: "L917"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_9
 ---
 
 # controls()
@@ -15,4 +15,4 @@ tags:
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 - [[controlRow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_9

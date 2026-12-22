@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
+- [[009_shared_playlists_grant.sql]] - code - supabase/009_shared_playlists_grant.sql
 
 ## Live Query (requires Dataview plugin)
 

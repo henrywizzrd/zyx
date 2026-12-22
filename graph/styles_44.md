@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/kit/PickCard.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
 community: "Community 34"
-location: "L33"
+location: "L1127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PickCard.tsx]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 58"
-location: "L392"
+community: "Community 53"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_53
 ---
 
 # styles
 
 ## Connections
-- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_53

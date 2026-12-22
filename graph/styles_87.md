@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/BordersScreen.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 80"
-location: "L124"
+community: "Community 7"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_7
 ---
 
 # styles
 
 ## Connections
-- [[BordersScreen.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_7

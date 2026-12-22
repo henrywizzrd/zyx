@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/backdropContext.ts"
 type: "code"
-community: "Community 85"
+community: "Community 66"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_66
 ---
 
 # backdropContext.ts
@@ -21,4 +21,4 @@ tags:
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[useGlassBackdrop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_66

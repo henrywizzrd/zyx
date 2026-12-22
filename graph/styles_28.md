@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 2"
-location: "L186"
+community: "Community 21"
+location: "L392"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_21
 ---
 
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_21

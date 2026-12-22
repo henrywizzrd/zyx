@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 2"
-location: "L1222"
+community: "Community 20"
+location: "L426"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_20
 ---
 
 # styles
 
 ## Connections
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_20

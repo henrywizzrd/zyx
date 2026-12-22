@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 89
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[MARK()]] - code - src/data/backup.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[cacheGet()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[libraryMark()]] - code - src/data/db.ts
-- [[markNow()]] - code - src/data/backup.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[quietFor()]] - code - src/data/backup.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_11]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[audio()_1]] - code - src/music/lazy.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[run()_3]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,30 +35,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 83]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 23 edges to [[_COMMUNITY_Community 86]]
+- 16 edges to [[_COMMUNITY_Community 29]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[cacheGet()]] - degree 31, connects to 13 communities
-- [[cacheSet()]] - degree 26, connects to 11 communities
-- [[backup.ts]] - degree 28, connects to 7 communities
-- [[upload()]] - degree 12, connects to 2 communities
-- [[persistPending()]] - degree 7, connects to 2 communities
+- [[audio()_1]] - degree 26, connects to 11 communities
+- [[flog()]] - degree 16, connects to 5 communities
+- [[eqChanged()]] - degree 12, connects to 4 communities
+- [[engineOn()]] - degree 12, connects to 3 communities
+- [[applyEq()]] - degree 6, connects to 3 communities

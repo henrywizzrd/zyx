@@ -1,25 +1,25 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L641"
+community: "Community 9"
+location: "L642"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_9
 ---
 
 # ClassicNowPlaying()
 
 ## Connections
 - [[CloseZone()]] - `calls` [EXTRACTED]
-- [[Cover()]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
 - [[CtlBtn()]] - `calls` [EXTRACTED]
 - [[LikePop()]] - `calls` [EXTRACTED]
 - [[LookCard]] - `calls` [EXTRACTED]
 - [[LyricsIcon()]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
-- [[MaskedView_1]] - `calls` [EXTRACTED]
+- [[MaskedView_12]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[ProgressBar]] - `calls` [EXTRACTED]
 - [[QueueIcon()]] - `calls` [EXTRACTED]
@@ -56,4 +56,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_9

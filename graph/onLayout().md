@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomTicket.tsx"
 type: "code"
-community: "Community 146"
+community: "Community 35"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_35
 ---
 
 # onLayout()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RoomTicket()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,17 +1,23 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 40"
-location: "L54"
+community: "Community 64"
+location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_64
 ---
 
 # add()
 
 ## Connections
-- [[songItems()]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
+- [[addToCollection()]] - `calls` [EXTRACTED]
+- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
+- [[itemKey()]] - `calls` [EXTRACTED]
+- [[removeFromCollection()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_64

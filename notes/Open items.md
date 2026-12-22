@@ -15,3 +15,4 @@
 - An Android client that is in no branch of this repo writes a `native` part into `library_backups` (10 accounts). Ask the owner whose it is.
 - Rotation and song change still redraw a lot; next targets for lag. A log from a real Android phone is wanted.
 - Haze on a real phone: blur strength on iOS, cost of the live dock blur on Android 12+. No photo or video background in it yet.
+- Android: compare a log from the owner's S21 FE before and after the two-step opening. Next if it helps: the same for tab switches.

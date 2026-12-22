@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 21"
 location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_21
 ---
 
 # PlaylistRow()
 
 ## Connections
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[QueuePopup()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_21

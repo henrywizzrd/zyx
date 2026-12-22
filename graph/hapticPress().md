@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 5"
+community: "Community 64"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_64
 ---
 
 # hapticPress()
@@ -21,4 +21,4 @@ tags:
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onHold()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_64

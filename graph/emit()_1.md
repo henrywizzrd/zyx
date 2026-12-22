@@ -1,19 +1,23 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 49"
-location: "L40"
+community: "Community 41"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_41
 ---
 
 # emit()
 
 ## Connections
-- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
-- [[close()_3]] - `calls` [EXTRACTED]
-- [[showAlexMessage()]] - `calls` [EXTRACTED]
+- [[backfillCovers()]] - `calls` [EXTRACTED]
+- [[cancelBatch()]] - `calls` [EXTRACTED]
+- [[download()]] - `calls` [EXTRACTED]
+- [[downloadAll()]] - `calls` [EXTRACTED]
+- [[downloads.ts]] - `contains` [EXTRACTED]
+- [[removeDownload()]] - `calls` [EXTRACTED]
+- [[worker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_41

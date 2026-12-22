@@ -1,21 +1,24 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 21"
-location: "L49"
+community: "Community 44"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_44
 ---
 
 # load()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
-- [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[remove()]] - `calls` [EXTRACTED]
-- [[send()]] - `calls` [EXTRACTED]
+- [[applog.ts]] - `contains` [EXTRACTED]
+- [[cacheGet()]] - `calls` [EXTRACTED]
+- [[chunkKey()]] - `calls` [EXTRACTED]
+- [[getLog()]] - `calls` [EXTRACTED]
+- [[installAppLog()]] - `calls` [EXTRACTED]
+- [[loadDays()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[useLog()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_44

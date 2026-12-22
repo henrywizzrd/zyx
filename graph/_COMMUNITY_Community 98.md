@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 98
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
-- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/EqualizerPanel.tsx
-- [[n()_1]] - code - src/components/EqualizerPanel.tsx
-- [[set()_8]] - code - src/components/EqualizerPanel.tsx
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[styles_100]] - code - src/components/EqualizerPanel.tsx
-- [[tick()_2]] - code - src/components/EqualizerPanel.tsx
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_12]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_26]] - code - src/data/presence.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,23 +32,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 - 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[EqualizerPanel.tsx]] - degree 29, connects to 12 communities
-- [[EqualizerPanel()]] - degree 13, connects to 3 communities
-- [[eqGains()]] - degree 6, connects to 2 communities
-- [[setEqBand()]] - degree 6, connects to 2 communities
-- [[setEqKind()]] - degree 4, connects to 2 communities
+- [[presence.ts]] - degree 24, connects to 10 communities
+- [[useShowListening()]] - degree 8, connects to 3 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 3 communities
+- [[setShowListening()]] - degree 4, connects to 2 communities

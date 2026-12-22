@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 31"
-location: "L95"
+community: "Community 9"
+location: "L408"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_9
 ---
 
 # go()
 
 ## Connections
-- [[WelcomeStep()]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_9

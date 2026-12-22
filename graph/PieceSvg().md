@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 105"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_105
 ---
 
 # PieceSvg()
@@ -16,4 +16,4 @@ tags:
 - [[TicketShell()]] - `calls` [EXTRACTED]
 - [[piece()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_105

@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
 - [[Props_1]] - degree 4, connects to 1 community

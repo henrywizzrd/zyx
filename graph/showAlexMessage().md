@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 - [[AlexMessageHost()]] - `calls` [EXTRACTED]
-- [[emit()_1]] - `calls` [EXTRACTED]
+- [[emit()_2]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[markUnlockSeen()]] - `calls` [EXTRACTED]
 - [[reopenAlexMessage()]] - `calls` [EXTRACTED]

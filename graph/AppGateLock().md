@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppGateLock.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 75"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_75
 ---
 
 # AppGateLock()
@@ -23,4 +23,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonTile.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 26"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_26
 ---
 
 # ToonTile()
@@ -19,7 +19,7 @@ tags:
 - [[ToonBlock()]] - `calls` [EXTRACTED]
 - [[ToonTile.tsx]] - `contains` [EXTRACTED]
 - [[renderItems()]] - `calls` [EXTRACTED]
-- [[tile()_1]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 - [[useToonFace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_26

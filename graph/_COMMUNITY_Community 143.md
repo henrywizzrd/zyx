@@ -1,17 +1,18 @@
 ---
 type: community
-members: 4
+members: 5
 ---
 
 # Community 143
 
-**Members:** 4 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[keep()]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[ThemeTransition()]] - degree 8, connects to 5 communities
-- [[loadSkiaImage()]] - degree 4, connects to 3 communities
+- [[buildChain()]] - degree 5, connects to 2 communities
+- [[impulse()]] - degree 3, connects to 1 community
+- [[makeImpulse()]] - degree 2, connects to 1 community

@@ -1,23 +1,17 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 5"
-location: "L121"
+community: "Community 68"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_68
 ---
 
 # add()
 
 ## Connections
-- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
-- [[addToCollection()]] - `calls` [EXTRACTED]
-- [[getCollection()_1]] - `calls` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
-- [[itemKey()]] - `calls` [EXTRACTED]
-- [[removeFromCollection()]] - `calls` [EXTRACTED]
+- [[myTracks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_68

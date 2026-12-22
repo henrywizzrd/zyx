@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/shaders.ts"
 type: "code"
-community: "Community 52"
+community: "Community 51"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_51
 ---
 
 # rippleRevealShader()
@@ -16,4 +16,4 @@ tags:
 - [[make()]] - `calls` [EXTRACTED]
 - [[shaders.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_51

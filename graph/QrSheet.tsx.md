@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_60
 ---
 
 # QrSheet.tsx
@@ -49,8 +49,8 @@ tags:
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[setQrScanner()]] - `contains` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
-- [[styles_96]] - `contains` [EXTRACTED]
-- [[subs_26]] - `contains` [EXTRACTED]
+- [[styles_79]] - `contains` [EXTRACTED]
+- [[subs_21]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOpen()_1]] - `contains` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_60

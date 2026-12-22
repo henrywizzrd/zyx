@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 98"
+community: "Community 87"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_87
 ---
 
 # EqualizerPanel()
@@ -20,10 +20,10 @@ tags:
 - [[eqGains()]] - `calls` [EXTRACTED]
 - [[hz()]] - `calls` [EXTRACTED]
 - [[n()_1]] - `contains` [EXTRACTED]
-- [[seg()_1]] - `contains` [EXTRACTED]
+- [[seg()]] - `contains` [EXTRACTED]
 - [[setEqKind()]] - `calls` [EXTRACTED]
 - [[setEqPreset()]] - `calls` [EXTRACTED]
 - [[useEq()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_87

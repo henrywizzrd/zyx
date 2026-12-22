@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 113"
+community: "Community 107"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_107
 ---
 
 # coverGradient.ts
@@ -18,7 +18,7 @@ tags:
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[accentOf()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[cache_1]] - `contains` [EXTRACTED]
+- [[cache]] - `contains` [EXTRACTED]
 - [[coverGradient()]] - `contains` [EXTRACTED]
 - [[css()]] - `contains` [EXTRACTED]
 - [[fromHsl()]] - `contains` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[toHsl()]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_107

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactIcons.tsx"
 type: "code"
-community: "Community 76"
+community: "Community 46"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_46
 ---
 
 # DEFAULT_REACTION
@@ -15,4 +15,4 @@ tags:
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
 - [[ReactIcons.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_46

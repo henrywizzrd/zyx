@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 92"
+community: "Community 82"
 location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_82
 ---
 
 # FallingSnow()
@@ -17,4 +17,4 @@ tags:
 - [[ToonBackground()]] - `calls` [EXTRACTED]
 - [[ToonSnow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_82

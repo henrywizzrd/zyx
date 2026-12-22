@@ -1,46 +1,47 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Community 49
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
+- [[Alex()]] - code - src/components/Alex.tsx
 - [[AlexButton()]] - code - src/components/AlexMessage.tsx
 - [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
 - [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[BORDERS]] - code - src/data/streak.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
 - [[BorderId]] - code - src/data/streak.ts
 - [[Kind]] - code - src/components/AlexMessage.tsx
 - [[Msg]] - code - src/components/AlexMessage.tsx
 - [[Streak]] - code - src/data/streak.ts
 - [[addDays()]] - code - src/data/streak.ts
 - [[bump()]] - code - src/data/streak.ts
-- [[close()_3]] - code - src/components/AlexMessage.tsx
+- [[close()_5]] - code - src/components/AlexMessage.tsx
 - [[compute()]] - code - src/data/streak.ts
+- [[dayKey()_1]] - code - src/data/streak.ts
 - [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()_1]] - code - src/components/AlexMessage.tsx
+- [[emit()_2]] - code - src/components/AlexMessage.tsx
 - [[end()_1]] - code - src/components/AlexMessage.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
 - [[getStreak()]] - code - src/data/streak.ts
 - [[later()]] - code - src/data/streak.ts
 - [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[play()_3]] - code - src/components/AlexMessage.tsx
+- [[play()_1]] - code - src/components/AlexMessage.tsx
 - [[playDays()]] - code - src/data/streak.ts
 - [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
 - [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
 - [[spendFreeze()]] - code - src/data/streak.ts
 - [[streak.ts]] - code - src/data/streak.ts
-- [[styles_59]] - code - src/components/AlexMessage.tsx
-- [[subs_11]] - code - src/components/AlexMessage.tsx
-- [[subs_12]] - code - src/data/streak.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[styles_63]] - code - src/components/AlexMessage.tsx
+- [[subs_15]] - code - src/components/AlexMessage.tsx
+- [[subs_16]] - code - src/data/streak.ts
 - [[useMsgState()]] - code - src/components/AlexMessage.tsx
 - [[useUnread()]] - code - src/components/AlexMessage.tsx
 - [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,40 +51,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 12]]
-- 11 edges to [[_COMMUNITY_Community 80]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 14 edges to [[_COMMUNITY_Community 36]]
+- 14 edges to [[_COMMUNITY_Community 15]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 58, connects to 27 communities
-- [[streak.ts]] - degree 33, connects to 11 communities
-- [[AlexPopup()]] - degree 15, connects to 6 communities
+- [[AlexMessage.tsx]] - degree 58, connects to 24 communities
+- [[streak.ts]] - degree 33, connects to 8 communities
+- [[Alex()]] - degree 12, connects to 6 communities
 - [[AlexButton()]] - degree 10, connects to 5 communities
-- [[spendFreeze()]] - degree 9, connects to 4 communities
+- [[getStreak()]] - degree 8, connects to 4 communities

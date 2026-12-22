@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 5"
+community: "Community 97"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_97
 ---
 
 # globeTexture.ts
@@ -24,7 +24,7 @@ tags:
 - [[SURF_W]] - `imports` [EXTRACTED]
 - [[TEX_SCALE]] - `contains` [EXTRACTED]
 - [[collection.ts]] - `imports_from` [EXTRACTED]
-- [[hsl()]] - `contains` [EXTRACTED]
+- [[hsl()_1]] - `contains` [EXTRACTED]
 - [[hueOf()]] - `contains` [EXTRACTED]
 - [[itemKey()]] - `imports` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[text()_1]] - `contains` [EXTRACTED]
 - [[thumbCandidates()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_97

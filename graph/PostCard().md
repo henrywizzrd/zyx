@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 58"
 location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_58
 ---
 
 # PostCard()
@@ -23,7 +23,7 @@ tags:
 - [[TicketShell()]] - `calls` [EXTRACTED]
 - [[comment()]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[like()]] - `contains` [EXTRACTED]
+- [[like()_1]] - `contains` [EXTRACTED]
 - [[menu()]] - `contains` [EXTRACTED]
 - [[openPost()]] - `contains` [EXTRACTED]
 - [[openUser()]] - `contains` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[withAlpha()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_58

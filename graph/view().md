@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 47"
 location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_47
 ---
 
 # view()
 
 ## Connections
 - [[AdminDeviceScreen()]] - `contains` [EXTRACTED]
-- [[sb()_12]] - `calls` [EXTRACTED]
+- [[sb()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_47

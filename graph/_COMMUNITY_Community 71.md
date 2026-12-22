@@ -1,37 +1,39 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # Community 71
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
-- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
-- [[Pick]] - code - src/screens/MuseumScreen.tsx
-- [[capKey()]] - code - src/screens/MuseumScreen.tsx
-- [[cell()_3]] - code - src/screens/MuseumScreen.tsx
-- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
-- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumDay()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[glassBtn()]] - code - src/screens/MuseumScreen.tsx
-- [[holdPortrait()]] - code - src/data/images.ts
-- [[images.ts]] - code - src/data/images.ts
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[pick()_8]] - code - src/screens/EditProfileScreen.tsx
-- [[pickFor()_1]] - code - src/screens/MuseumScreen.tsx
-- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
-- [[pickSquareImage()]] - code - src/data/images.ts
-- [[pickSquareImageInner()]] - code - src/data/images.ts
-- [[ref_expo_screen_orientation]] - concept
-- [[releasePortrait()]] - code - src/data/images.ts
-- [[run()_3]] - code - src/screens/LibraryScreen.tsx
-- [[saveToApp()]] - code - src/data/images.ts
-- [[styles_82]] - code - src/screens/MuseumScreen.tsx
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[MaskedView_10]] - code - src/components/Glass.tsx
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect_2]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_6]] - code - src/components/PlayerTransition.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[styles_91]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,50 +43,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 125]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 16]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[MuseumScreen.tsx]] - degree 58, connects to 34 communities
-- [[MuseumScreen()]] - degree 31, connects to 13 communities
-- [[images.ts]] - degree 12, connects to 5 communities
-- [[openMyQr()]] - degree 9, connects to 5 communities
-- [[saveToApp()]] - degree 5, connects to 3 communities
+- [[PlayerTransition.tsx]] - degree 65, connects to 22 communities
+- [[PlayerTransition()]] - degree 18, connects to 7 communities
+- [[ArtSlab()]] - degree 9, connects to 4 communities
+- [[Freeze.tsx]] - degree 5, connects to 1 community
+- [[fireByPull()]] - degree 4, connects to 1 community

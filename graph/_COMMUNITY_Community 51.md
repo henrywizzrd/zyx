@@ -1,45 +1,47 @@
 ---
 type: community
-members: 32
+members: 34
 ---
 
 # Community 51
 
-**Members:** 32 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[Label()]] - code - src/components/SoundSheet.tsx
-- [[PRESETS_1]] - code - src/components/sleepTimerSheet.ts
-- [[STOPS]] - code - src/components/SoundSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Tile()_2]] - code - src/components/SoundSheet.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[close()_4]] - code - src/components/AudioModeSheet.tsx
-- [[emit()_2]] - code - src/player/sleepTimer.ts
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_3]] - code - src/player/sleepTimer.ts
-- [[stopLabel()]] - code - src/components/SoundSheet.tsx
-- [[subs_16]] - code - src/player/sleepTimer.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[cache_3]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[f()_2]] - code - src/theme/effects/leaves.ts
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,32 +51,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 57]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 9 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[SoundSheet.tsx]] - degree 40, connects to 18 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 7 communities
-- [[sleepTimer.ts]] - degree 21, connects to 6 communities
-- [[SoundSheetBody()]] - degree 15, connects to 5 communities
-- [[useSleepTimerSheet()]] - degree 13, connects to 3 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[drawFlake()]] - degree 5, connects to 2 communities
+- [[EffectOverlay()]] - degree 11, connects to 1 community
+- [[leaves.ts]] - degree 11, connects to 1 community
+- [[shaders.ts]] - degree 10, connects to 1 community

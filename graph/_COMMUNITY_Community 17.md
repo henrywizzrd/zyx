@@ -8,57 +8,57 @@ members: 51
 **Members:** 51 nodes
 
 ## Members
-- [[dot-alpha()]] - code - src/components/Glass.tsx
-- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
-- [[DiscoverSide()]] - code - src/components/search/SearchDiscover.tsx
-- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
-- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
-- [[KINDS]] - code - src/screens/SearchScreen.tsx
-- [[MaskedView_4]] - code - src/screens/SearchScreen.tsx
-- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
-- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
-- [[RangeChips()]] - code - src/screens/SectionScreen.tsx
-- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
-- [[SearchFocus()]] - code - src/components/search/SearchFocus.tsx
-- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
-- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
-- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
-- [[addHistory()]] - code - src/screens/SearchScreen.tsx
-- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
-- [[cached()]] - code - src/screens/SearchScreen.tsx
-- [[clear()]] - code - src/screens/SearchScreen.tsx
-- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
-- [[getResults()]] - code - src/screens/SearchScreen.tsx
-- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
-- [[go()_2]] - code - src/components/search/SearchDiscover.tsx
-- [[iconFor()]] - code - src/screens/SearchScreen.tsx
-- [[isMat()]] - code - src/theme/skin.ts
-- [[long()]] - code - src/components/search/SearchDiscover.tsx
-- [[matChip()]] - code - src/theme/skin.ts
-- [[matRow()]] - code - src/screens/SearchScreen.tsx
-- [[norm()_1]] - code - src/screens/SearchScreen.tsx
-- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
-- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
-- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
-- [[openCard()]] - code - src/screens/SearchScreen.tsx
-- [[openLib()]] - code - src/screens/SearchScreen.tsx
-- [[play()_2]] - code - src/screens/SearchScreen.tsx
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[renderTop()]] - code - src/screens/SearchScreen.tsx
-- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
-- [[runSearch()]] - code - src/screens/SearchScreen.tsx
-- [[runUsers()]] - code - src/screens/SearchScreen.tsx
-- [[searchCache]] - code - src/screens/SearchScreen.tsx
-- [[styles_24]] - code - src/components/search/SearchRail.tsx
-- [[styles_25]] - code - src/screens/SearchScreen.tsx
-- [[suggestCache]] - code - src/screens/SearchScreen.tsx
-- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
-- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
-- [[useDisplayFont()]] - code - src/theme/fonts.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[useGlass()]] - code - src/components/Glass.tsx
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
+- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
+- [[BEANS]] - code - src/theme/effects/beans.ts
+- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
+- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[Layer()]] - code - src/theme/effects/Ambient.tsx
+- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
+- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
+- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
+- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
+- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
+- [[Sheet]] - code - src/theme/effects/Ambient.tsx
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
+- [[beans.ts]] - code - src/theme/effects/beans.ts
+- [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[drawFish()]] - code - src/theme/effects/ocean.ts
+- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
+- [[rnd()]] - code - src/theme/effects/Ambient.tsx
+- [[scaled()]] - code - src/theme/effects/Ambient.tsx
+- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
+- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
+- [[slowClock]] - code - src/theme/effects/Ambient.tsx
+- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
+- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
+- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
+- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,58 +68,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 1]]
-- 26 edges to [[_COMMUNITY_Community 13]]
-- 24 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 59]]
+- 17 edges to [[_COMMUNITY_Community 66]]
+- 14 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 20]]
 - 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 1]]
 - 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 - 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[SearchScreen.tsx]] - degree 121, connects to 44 communities
-- [[SearchScreen()]] - degree 55, connects to 19 communities
-- [[SearchRail.tsx]] - degree 13, connects to 8 communities
-- [[useDisplayFont()]] - degree 15, connects to 7 communities
-- [[isMat()]] - degree 9, connects to 6 communities
+- [[useScreenSize()]] - degree 72, connects to 35 communities
+- [[Ambient.tsx]] - degree 76, connects to 12 communities
+- [[SmokeSky()]] - degree 9, connects to 3 communities
+- [[LeafCanvas()]] - degree 12, connects to 1 community
+- [[ocean.ts]] - degree 12, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 86"
+community: "Community 16"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_16
 ---
 
 # alexReact()
@@ -19,10 +19,10 @@ tags:
 - [[db.ts]] - `imports` [EXTRACTED]
 - [[net.ts]] - `imports` [EXTRACTED]
 - [[noteStreak()]] - `calls` [EXTRACTED]
-- [[set()_2]] - `calls` [EXTRACTED]
+- [[set()]] - `calls` [EXTRACTED]
 - [[setFollow()]] - `calls` [EXTRACTED]
 - [[setLike()]] - `calls` [EXTRACTED]
 - [[setLiked()]] - `calls` [EXTRACTED]
 - [[setRepost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_16

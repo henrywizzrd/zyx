@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs_6]] - code - scripts/ci/build-number.js
+- [[j_3]] - code - scripts/ci/build-number.js
+- [[n]] - code - scripts/ci/build-number.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[Props_2]] - degree 4, connects to 1 community
+- [[build-number.js]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 12"
+community: "Community 35"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_35
 ---
 
 # ref_react_native
@@ -196,6 +196,7 @@ tags:
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 - [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
+- [[lightOpen.ts]] - `imports_from` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
@@ -206,4 +207,4 @@ tags:
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_12
+#graphify/concept #graphify/EXTRACTED #community/Community_35

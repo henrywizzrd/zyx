@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 13"
-location: "L42"
+community: "Community 1"
+location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_1
 ---
 
 # seg()
 
 ## Connections
-- [[EqualizerPanel()]] - `contains` [EXTRACTED]
+- [[Sheet()_1]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_1

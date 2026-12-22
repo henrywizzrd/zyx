@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 123
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[norm()]] - code - src/music/zing.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()]] - code - src/music/ytCache.ts
+- [[dot-set()]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[zing.ts]] - degree 13, connects to 3 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
-- [[LyricLine]] - degree 2, connects to 1 community
+- [[cacheLog()]] - degree 5, connects to 2 communities
+- [[FileCache]] - degree 9, connects to 1 community
+- [[dot-file()]] - degree 7, connects to 1 community
+- [[dot-fetchRemote()]] - degree 6, connects to 1 community

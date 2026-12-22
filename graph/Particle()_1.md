@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/TicketPost.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 21"
-location: "L129"
+community: "Community 9"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_9
 ---
 
 # Particle()
 
 ## Connections
-- [[Burst()]] - `calls` [EXTRACTED]
-- [[TicketPost.tsx]] - `contains` [EXTRACTED]
+- [[LikePop()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_9

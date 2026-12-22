@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 26"
+community: "Community 15"
 location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_15
 ---
 
 # kvGet()
@@ -64,7 +64,7 @@ tags:
 - [[isStudent()]] - `calls` [EXTRACTED]
 - [[keepList()]] - `calls` [EXTRACTED]
 - [[known()_1]] - `calls` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[load()_2]] - `calls` [EXTRACTED]
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
 - [[noteJank()]] - `calls` [EXTRACTED]
@@ -105,4 +105,4 @@ tags:
 - [[webInfo()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_15

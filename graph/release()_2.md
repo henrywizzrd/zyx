@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 63"
 location: "L162"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_79
+  - community/Community_63
 ---
 
 # release()
@@ -16,4 +16,4 @@ tags:
 - [[endMotion()]] - `indirect_call` [INFERRED]
 - [[hapticSnap()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_79
+#graphify/code #graphify/INFERRED #community/Community_63

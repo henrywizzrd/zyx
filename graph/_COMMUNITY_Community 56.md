@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[Avatar()_1]] - code - src/components/PopKit.tsx
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[HostChip()]] - code - src/components/RoomsPanel.tsx
-- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[card()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[fmt()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[follow()_1]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[open()_10]] - code - src/screens/LiveTabScreen.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[section()_1]] - code - src/components/RoomsPanel.tsx
-- [[styles_63]] - code - src/components/RoomsPanel.tsx
-- [[styles_64]] - code - src/screens/LiveTabScreen.tsx
+- [[Chevron()]] - code - src/components/SettingsUI.tsx
+- [[IS_LAB]] - code - src/data/variant.ts
+- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
+- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
+- [[apply()]] - code - src/data/historyPause.ts
+- [[apply()_1]] - code - src/player/crossfade.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[historyPause.ts]] - code - src/data/historyPause.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[listeners_4]] - code - src/data/historyPause.ts
+- [[listeners_5]] - code - src/player/crossfade.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setHistoryPaused()]] - code - src/data/historyPause.ts
+- [[styles_71]] - code - src/screens/SettingsScreen.tsx
+- [[subs_18]] - code - src/data/crashReports.ts
+- [[usd()]] - code - src/screens/SettingsScreen.tsx
+- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[useHistoryPaused()]] - code - src/data/historyPause.ts
+- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
+- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
+- [[useSession()]] - code - src/data/auth.ts
+- [[variant.ts]] - code - src/data/variant.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,50 +48,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 58]]
-- 17 edges to [[_COMMUNITY_Community 13]]
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 78]]
-- 8 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 35]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 47]]
+- 10 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 48]]
+- 8 edges to [[_COMMUNITY_Community 4]]
 - 7 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 127]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 94]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 79]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[RoomsPanel.tsx]] - degree 66, connects to 31 communities
-- [[LiveTabScreen.tsx]] - degree 57, connects to 29 communities
-- [[RoomsPanel()]] - degree 29, connects to 9 communities
-- [[LiveTabScreen()]] - degree 22, connects to 9 communities
-- [[HostChip()]] - degree 12, connects to 6 communities
+- [[SettingsScreen.tsx]] - degree 101, connects to 35 communities
+- [[SettingsScreen()]] - degree 44, connects to 16 communities
+- [[useSession()]] - degree 13, connects to 9 communities
+- [[useRotateEnter()]] - degree 9, connects to 6 communities
+- [[IS_LAB]] - degree 9, connects to 6 communities

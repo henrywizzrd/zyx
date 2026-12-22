@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
 community: "Community 35"
-location: "L182"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

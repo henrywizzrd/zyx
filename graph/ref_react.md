@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 36"
+community: "Community 4"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_4
 ---
 
 # ref_react
@@ -209,6 +209,7 @@ tags:
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 - [[lazyScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
+- [[lightOpen.ts]] - `imports_from` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports_from` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
@@ -231,4 +232,4 @@ tags:
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_4

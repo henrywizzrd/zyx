@@ -1,49 +1,51 @@
 ---
 type: community
-members: 36
+members: 38
 ---
 
 # Community 37
 
-**Members:** 36 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Band]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[EASE_IN_OUT]] - code - src/theme/motion.ts
-- [[EASE_OUT]] - code - src/theme/motion.ts
-- [[HAND_FONT]] - code - src/theme/fonts.ts
-- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[T.tsx]] - code - src/components/T.tsx
-- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[face()_2]] - code - src/components/T.tsx
-- [[fontEpoch]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[ref_expo_font]] - concept
-- [[styles_48]] - code - src/screens/onboarding/InsideStep.tsx
-- [[styles_49]] - code - src/screens/onboarding/kit.tsx
-- [[styles_50]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[waiting]] - code - src/theme/fonts.ts
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_4]] - code - src/nav/SwipeBack.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
+- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
+- [[pick()_7]] - code - src/components/AppleDock.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[squish()_2]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,84 +55,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 9]]
-- 16 edges to [[_COMMUNITY_Community 13]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 49]]
+- 13 edges to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Community 63]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 36]]
 - 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[T.tsx]] - degree 117, connects to 70 communities
-- [[fonts.ts]] - degree 31, connects to 14 communities
-- [[EASE_OUT]] - degree 17, connects to 14 communities
-- [[kit.tsx]] - degree 39, connects to 8 communities
-- [[NeedleStep.tsx]] - degree 21, connects to 6 communities
+- [[SwipeBack.tsx]] - degree 44, connects to 26 communities
+- [[JankMonitor.tsx]] - degree 39, connects to 16 communities
+- [[AppleDock()]] - degree 31, connects to 9 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[endMotion()]] - degree 14, connects to 5 communities

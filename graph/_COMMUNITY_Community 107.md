@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 107
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[Rgb]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[cache]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/theme/coverGradient.ts
+- [[f()]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[toHsl()]] - code - src/theme/coverGradient.ts
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[coverGradient.ts]] - degree 17, connects to 6 communities
+- [[useCoverGradient()]] - degree 6, connects to 3 communities
+- [[CoverGradient]] - degree 4, connects to 3 communities
+- [[coverGradient()]] - degree 5, connects to 2 communities

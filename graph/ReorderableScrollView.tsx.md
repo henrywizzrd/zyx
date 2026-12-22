@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReorderableScrollView.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_20
 ---
 
 # ReorderableScrollView.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Props_6]] - `contains` [EXTRACTED]
+- [[Props_4]] - `contains` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderContext]] - `contains` [EXTRACTED]
 - [[ReorderContextValue]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[useReorderContext()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_20

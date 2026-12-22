@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 60"
+community: "Community 36"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_36
 ---
 
 # startNotificationWatch()
@@ -19,4 +19,4 @@ tags:
 - [[notifications.ts]] - `contains` [EXTRACTED]
 - [[refreshUnread()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -12,7 +12,7 @@ tags:
 # toMessage()
 
 ## Connections
-- [[open()_8]] - `indirect_call` [INFERRED]
+- [[open()_7]] - `indirect_call` [INFERRED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[sendMessage()]] - `calls` [EXTRACTED]
 

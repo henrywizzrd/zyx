@@ -1,49 +1,50 @@
 ---
 type: community
-members: 36
+members: 37
 ---
 
 # Community 40
 
-**Members:** 36 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
-- [[add()_1]] - code - src/components/PostComposer.tsx
-- [[add()_2]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[create()_2]] - code - src/screens/HomeScreen.tsx
-- [[createPlaylist()]] - code - src/data/db.ts
-- [[dbVersion()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getLikedTracks()]] - code - src/data/db.ts
-- [[getPlaylistTracks()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[myTracks()]] - code - src/components/PostComposer.tsx
-- [[newId()]] - code - src/data/db.ts
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[sb()_6]] - code - src/data/sharedSync.ts
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[styles_53]] - code - src/components/RoomCoverPicker.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[useLibrary()]] - code - src/data/library.ts
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[POP_DARK]] - code - src/theme/pop.ts
+- [[POP_LINES]] - code - src/theme/pop.ts
+- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
+- [[POP_PATTERNS]] - code - src/theme/pop.ts
+- [[POP_SHADOWS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[POP_THEMES]] - code - src/theme/pop.ts
+- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
+- [[PRESETS_2]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PopLine]] - code - src/theme/pop.ts
+- [[PopPattern]] - code - src/theme/pop.ts
+- [[PopShadow]] - code - src/theme/pop.ts
+- [[PopShadowColor]] - code - src/theme/pop.ts
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
+- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dark()]] - code - src/theme/pop.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[flake()_2]] - code - src/components/ThemeArt.tsx
+- [[light()]] - code - src/theme/pop.ts
+- [[pop.ts]] - code - src/theme/pop.ts
+- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[presets.ts]] - code - src/theme/presets.ts
+- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[styles_58]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,46 +54,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 19]]
-- 11 edges to [[_COMMUNITY_Community 43]]
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 119]]
+- 24 edges to [[_COMMUNITY_Community 45]]
+- 19 edges to [[_COMMUNITY_Community 31]]
+- 16 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 26]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 133]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 125]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 85]]
 - 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[RoomCoverPicker.tsx]] - degree 37, connects to 18 communities
-- [[getLikedTracks()]] - degree 19, connects to 8 communities
-- [[getPlaylists()]] - degree 23, connects to 7 communities
-- [[getPlaylistTracks()]] - degree 18, connects to 7 communities
-- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[pop.ts]] - degree 85, connects to 35 communities
+- [[ThemeStudioScreen.tsx]] - degree 110, connects to 29 communities
+- [[presets.ts]] - degree 17, connects to 7 communities
+- [[ThemePresetId]] - degree 9, connects to 4 communities
+- [[Palette]] - degree 8, connects to 4 communities

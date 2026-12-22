@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AppleDockLand.tsx"
+source_file: "src/components/ZyxDock.tsx"
 type: "code"
 community: "Community 10"
-location: "L28"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # Tab
 
 ## Connections
-- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
+- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

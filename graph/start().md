@@ -1,19 +1,27 @@
 ---
-source_file: "src/data/alexBrain.ts"
+source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 12"
-location: "L56"
+community: "Community 16"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_16
 ---
 
 # start()
 
 ## Connections
-- [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[tick()_1]] - `calls` [EXTRACTED]
-- [[useAlexNow()]] - `calls` [EXTRACTED]
+- [[ImportScreen()]] - `contains` [EXTRACTED]
+- [[addToPlaylist()]] - `calls` [EXTRACTED]
+- [[createPlaylist()]] - `calls` [EXTRACTED]
+- [[fetchSoundCloudList()]] - `calls` [EXTRACTED]
+- [[fetchSpotifyList()]] - `calls` [EXTRACTED]
+- [[importYouTube()]] - `calls` [EXTRACTED]
+- [[isSoundCloudLink()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[matchAll()]] - `calls` [EXTRACTED]
+- [[parseYouTubeList()]] - `calls` [EXTRACTED]
+- [[setPlaylistDescription()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_16

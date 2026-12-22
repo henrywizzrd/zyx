@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 20"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_20
 ---
 
 # Cover()
@@ -21,4 +21,4 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[row()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_20

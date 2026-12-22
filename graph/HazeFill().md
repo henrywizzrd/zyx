@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/HazeFill.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 26"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_26
 ---
 
 # HazeFill()
@@ -17,4 +17,4 @@ tags:
 - [[SkinFill.tsx]] - `imports` [EXTRACTED]
 - [[useGlassA11y()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_26

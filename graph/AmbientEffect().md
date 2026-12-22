@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/AmbientLayer.tsx"
+source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 53"
-location: "L7"
+community: "Community 17"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_17
 ---
 
 # AmbientEffect()
 
 ## Connections
-- [[AmbientLayer.tsx]] - `contains` [EXTRACTED]
+- [[Ambient.tsx]] - `contains` [EXTRACTED]
+- [[pickEffect()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_17

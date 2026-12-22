@@ -17,7 +17,7 @@ tags:
 - [[RoomSync.tsx]] - `imports` [EXTRACTED]
 - [[Sync()]] - `calls` [EXTRACTED]
 - [[entry()]] - `calls` [EXTRACTED]
-- [[release()_1]] - `calls` [EXTRACTED]
+- [[release()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_23

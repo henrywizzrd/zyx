@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 115"
-location: "L67"
+community: "Community 20"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_20
 ---
 
 # settle()
 
 ## Connections
-- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[Deck()]] - `contains` [EXTRACTED]
+- [[goTo()]] - `calls` [EXTRACTED]
+- [[mod()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_20

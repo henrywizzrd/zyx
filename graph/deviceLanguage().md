@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 27"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_27
 ---
 
 # deviceLanguage()
@@ -15,4 +15,4 @@ tags:
 - [[Flow.tsx]] - `contains` [EXTRACTED]
 - [[LanguageStep()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_27

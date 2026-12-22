@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 55"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_55
 ---
 
 # PlaylistRowItem
 
 ## Connections
-- [[dot-onPress()_4]] - `method` [EXTRACTED]
+- [[dot-onPress()_1]] - `method` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_55

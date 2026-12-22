@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 88"
+community: "Community 74"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_74
 ---
 
 # SkipGlyph()
@@ -27,4 +27,4 @@ tags:
 - [[controlRow()]] - `calls` [EXTRACTED]
 - [[tri()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_74

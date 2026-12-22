@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 50"
+community: "Community 24"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_24
 ---
 
 # resetPerfFlags()
@@ -15,6 +15,6 @@ tags:
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[perfFlags.ts]] - `contains` [EXTRACTED]
-- [[save()_2]] - `calls` [EXTRACTED]
+- [[save()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_24

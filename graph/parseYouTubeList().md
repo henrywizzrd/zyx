@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 50"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_50
 ---
 
 # parseYouTubeList()
 
 ## Connections
 - [[ImportScreen.tsx]] - `contains` [EXTRACTED]
-- [[start()_1]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_50

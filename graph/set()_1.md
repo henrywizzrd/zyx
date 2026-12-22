@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 116"
+community: "Community 128"
 location: "L85"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_116
+  - community/Community_128
 ---
 
 # set()
@@ -16,4 +16,4 @@ tags:
 - [[setHallLevel()]] - `indirect_call` [INFERRED]
 - [[tick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_116
+#graphify/code #graphify/INFERRED #community/Community_128

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[addDays()]] - `calls` [EXTRACTED]
-- [[dayKey()]] - `calls` [EXTRACTED]
+- [[dayKey()_1]] - `calls` [EXTRACTED]
 - [[getStreak()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]

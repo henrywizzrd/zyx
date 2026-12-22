@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/onboarding/Onboarding.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
 community: "Community 9"
-location: "L49"
+location: "L422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # finish()
 
 ## Connections
-- [[Onboarding()]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
+- [[crumb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

@@ -12,7 +12,7 @@ tags:
 # isReaction()
 
 ## Connections
-- [[open()_8]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[sendReaction()]] - `calls` [EXTRACTED]
 

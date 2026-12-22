@@ -2,6 +2,7 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-23 — The Frame player is the default for new installs. Android opens the player in two steps and has no turning background in the classic player.
 - 2026-12-23 — The haze look is the app's Default and what a new install opens with; the old glass Default is renamed "In development".
 - 2026-12-23 — Library backup: history and theme at most every 30 minutes; playlists, Liked, saved and Collection as before.
 - 2026-12-23 — Styles are picked from a shelf of previews (layout A); the sideways Frame player keeps the button column on the right (layout 1).

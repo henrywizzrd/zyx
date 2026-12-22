@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 69
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
 - [[ArtistPage]] - code - src/music/ytmusic.ts
@@ -24,13 +24,14 @@ members: 26
 - [[SuggestKind]] - code - src/music/ytmusic.ts
 - [[Suggestions]] - code - src/music/ytmusic.ts
 - [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[add()_4]] - code - src/music/ytmusic.ts
-- [[clean()]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[add()_5]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
 - [[hasSession()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
 - [[searchYouTube()]] - code - src/music/ytmusic.ts
 - [[str()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 - [[videoSong()]] - code - src/music/ytmusic.ts
 - [[youtubeId()]] - code - src/music/ytmusic.ts
 - [[ytmusic.ts]] - code - src/music/ytmusic.ts
@@ -43,26 +44,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 112]]
-- 13 edges to [[_COMMUNITY_Community 118]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 128]]
-- 6 edges to [[_COMMUNITY_Community 136]]
-- 5 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 101]]
+- 14 edges to [[_COMMUNITY_Community 117]]
+- 8 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 124]]
 - 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 82, connects to 15 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
-- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[ytmusic.ts]] - degree 82, connects to 17 communities
+- [[searchMusic()]] - degree 6, connects to 1 community
+- [[collect()]] - degree 5, connects to 1 community
+- [[topCard()]] - degree 3, connects to 1 community
 - [[SuggestItem]] - degree 2, connects to 1 community
-- [[SearchResults]] - degree 2, connects to 1 community

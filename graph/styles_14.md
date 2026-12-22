@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/screens/GenreScreen.tsx"
 type: "code"
 community: "Community 12"
-location: "L82"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
+- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

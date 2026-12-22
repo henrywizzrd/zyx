@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[compute()]] - `calls` [EXTRACTED]
-- [[dayKey()]] - `calls` [EXTRACTED]
+- [[dayKey()_1]] - `calls` [EXTRACTED]
 - [[streak.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_49

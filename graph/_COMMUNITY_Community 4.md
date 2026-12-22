@@ -1,89 +1,84 @@
 ---
 type: community
-members: 76
+members: 71
 ---
 
 # Community 4
 
-**Members:** 76 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[frameLayers.ts]] - code - src/data/frameLayers.ts
-- [[ref_assets_frames_white_rose_card_leaf0_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf10_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf11_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf12_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf13_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf14_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf15_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf16_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf17_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf18_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf19_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf1_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf20_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf21_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf22_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf23_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf24_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf25_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf26_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf27_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf28_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf29_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf2_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf30_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf31_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf32_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf33_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf3_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf4_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf5_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf6_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf7_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf8_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf9_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose0_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose10_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose11_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose1_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose2_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose3_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose4_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose5_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose6_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose7_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose8_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose9_webp]] - concept
-- [[ref_assets_frames_white_rose_card_vine_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf0_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf10_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf11_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf12_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf13_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf1_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf2_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf3_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf4_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf5_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf6_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf7_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf8_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf9_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_blush_0_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_blush_1_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_blush_2_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_white_0_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_white_1_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_white_2_webp]] - concept
-- [[ref_assets_frames_white_rose_rose0_webp]] - concept
-- [[ref_assets_frames_white_rose_rose1_webp]] - concept
-- [[ref_assets_frames_white_rose_rose2_webp]] - concept
-- [[ref_assets_frames_white_rose_rose3_webp]] - concept
-- [[ref_assets_frames_white_rose_rose4_webp]] - concept
-- [[ref_assets_frames_white_rose_rose5_webp]] - concept
-- [[ref_assets_frames_white_rose_rose6_webp]] - concept
-- [[ref_assets_frames_white_rose_vine_webp]] - concept
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[dot-run()]] - code - src/components/CenterMenu.tsx
+- [[AG]] - code - src/components/Glass.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[AppleGlass()]] - code - src/components/Glass.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[EDGE_1]] - code - src/components/Glass.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[GlassNowCtx]] - code - src/components/Glass.tsx
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[Icon]] - code - src/components/AccountDrawer.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[Lazy()]] - code - src/nav/lazyScreen.tsx
+- [[MaskedView_6]] - code - src/components/AlexBubble.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[PageBornCtx]] - code - src/components/Glass.tsx
+- [[PopPressFill()]] - code - src/components/Glass.tsx
+- [[Props_5]] - code - src/components/kit/Blur.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
+- [[Skin]] - code - src/components/AlexBubble.tsx
+- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
+- [[Stagger.tsx]] - code - src/components/Stagger.tsx
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[TOON_BADGE]] - code - src/components/AccountDrawer.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
+- [[popShadowOffset()]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[ref_expo_blur]] - concept
+- [[ref_expo_glass_effect]] - concept
+- [[ref_react]] - concept
+- [[ref_react_native_reanimated]] - concept
+- [[set()_5]] - code - src/theme/a11y.ts
+- [[start()_2]] - code - src/theme/a11y.ts
+- [[state_3]] - code - src/theme/a11y.ts
+- [[styles_54]] - code - src/components/AccountDrawer.tsx
+- [[styles_55]] - code - src/components/AlexBubble.tsx
+- [[styles_56]] - code - src/components/CenterMenu.tsx
+- [[styles_57]] - code - src/components/Stretchy.tsx
+- [[subs_12]] - code - src/components/AccountDrawer.tsx
+- [[subs_13]] - code - src/theme/a11y.ts
+- [[subscribe()_2]] - code - src/theme/a11y.ts
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
+- [[useGlassArmed()]] - code - src/components/Glass.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,9 +88,109 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 33]]
+- 33 edges to [[_COMMUNITY_Community 35]]
+- 27 edges to [[_COMMUNITY_Community 1]]
+- 26 edges to [[_COMMUNITY_Community 0]]
+- 25 edges to [[_COMMUNITY_Community 26]]
+- 22 edges to [[_COMMUNITY_Community 7]]
+- 21 edges to [[_COMMUNITY_Community 36]]
+- 19 edges to [[_COMMUNITY_Community 30]]
+- 18 edges to [[_COMMUNITY_Community 13]]
+- 17 edges to [[_COMMUNITY_Community 20]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 15 edges to [[_COMMUNITY_Community 10]]
+- 15 edges to [[_COMMUNITY_Community 63]]
+- 15 edges to [[_COMMUNITY_Community 21]]
+- 12 edges to [[_COMMUNITY_Community 31]]
+- 12 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 42]]
+- 11 edges to [[_COMMUNITY_Community 45]]
+- 11 edges to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 9 edges to [[_COMMUNITY_Community 62]]
+- 9 edges to [[_COMMUNITY_Community 71]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 53]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 78]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 104]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 113]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 141]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[frameLayers.ts]] - degree 83, connects to 3 communities
+- [[ref_react]] - degree 220, connects to 94 communities
+- [[ref_react_native_reanimated]] - degree 114, connects to 65 communities
+- [[Glass.tsx]] - degree 118, connects to 42 communities
+- [[AccountDrawer.tsx]] - degree 74, connects to 29 communities
+- [[AlexBubble.tsx]] - degree 61, connects to 26 communities

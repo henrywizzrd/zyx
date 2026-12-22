@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SoundSheet.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_11
 ---
 
 # SoundSheet.tsx
@@ -21,9 +21,9 @@ tags:
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FxSpeed]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
-- [[Label()]] - `contains` [EXTRACTED]
+- [[Label()_1]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[STOPS]] - `contains` [EXTRACTED]
+- [[STOPS_1]] - `contains` [EXTRACTED]
 - [[SheetColors]] - `imports` [EXTRACTED]
 - [[SleepTile()]] - `contains` [EXTRACTED]
 - [[SoundSheetBody()]] - `contains` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useSoundSheet()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_11

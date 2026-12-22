@@ -1,42 +1,41 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 60
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[DUR]] - code - src/theme/motion.ts
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[Icon_1]] - code - src/components/AccountDrawer.tsx
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
-- [[Shimmer()]] - code - src/components/AccountDrawer.tsx
-- [[TOON_BADGE]] - code - src/components/AccountDrawer.tsx
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[popIn()_1]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_71]] - code - src/components/AccountDrawer.tsx
-- [[styles_72]] - code - src/components/TopCluster.tsx
-- [[subs_19]] - code - src/components/AccountDrawer.tsx
-- [[timing]] - code - src/theme/motion.ts
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[ProfileCard]] - code - src/data/community.ts
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[UserRow]] - code - src/data/community.ts
+- [[add()]] - code - src/components/QrScanner.tsx
+- [[add()_1]] - code - src/components/QrSheet.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[follow()_1]] - code - src/components/RoomsPanel.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_clipboard]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[ref_react_native_qrcode_svg]] - concept
+- [[scanQr()]] - code - src/components/QrSheet.tsx
+- [[set()_6]] - code - src/components/QrScanner.tsx
+- [[set()_7]] - code - src/components/QrSheet.tsx
+- [[setFollow()]] - code - src/data/community.ts
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[styles_78]] - code - src/components/QrScanner.tsx
+- [[styles_79]] - code - src/components/QrSheet.tsx
+- [[subs_20]] - code - src/components/QrScanner.tsx
+- [[subs_21]] - code - src/components/QrSheet.tsx
+- [[toggle()_5]] - code - src/components/RoomPopups.tsx
+- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
+- [[useOpen()]] - code - src/components/QrScanner.tsx
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,49 +45,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 80]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 74, connects to 32 communities
-- [[motion.ts]] - degree 25, connects to 14 communities
-- [[TopCluster.tsx]] - degree 20, connects to 9 communities
-- [[TopCluster()]] - degree 7, connects to 3 communities
-- [[useUnreadCount()]] - degree 7, connects to 3 communities
+- [[QrSheet.tsx]] - degree 45, connects to 23 communities
+- [[QrScanner.tsx]] - degree 33, connects to 16 communities
+- [[setFollow()]] - degree 16, connects to 7 communities
+- [[ProfileCard]] - degree 5, connects to 2 communities
+- [[QrSheetHost()]] - degree 4, connects to 2 communities

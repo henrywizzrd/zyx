@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 120"
-location: "L62"
+community: "Community 20"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_120
+  - community/Community_20
 ---
 
 # SheetProps
 
 ## Connections
-- [[dot-onClose()]] - `method` [EXTRACTED]
+- [[dot-onClose()_2]] - `method` [EXTRACTED]
 - [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_120
+#graphify/code #graphify/EXTRACTED #community/Community_20

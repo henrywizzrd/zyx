@@ -1,20 +1,20 @@
 ---
-source_file: "src/data/social.ts"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 43"
-location: "L55"
+community: "Community 48"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_48
 ---
 
 # key()
 
 ## Connections
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[readPosts()]] - `calls` [EXTRACTED]
-- [[social.ts]] - `contains` [EXTRACTED]
-- [[writePosts()]] - `calls` [EXTRACTED]
+- [[getProfile()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_48

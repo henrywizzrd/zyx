@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[endLive()]] - `calls` [EXTRACTED]
 - [[notify()]] - `calls` [EXTRACTED]
-- [[open()_8]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[setActive()]] - `calls` [EXTRACTED]
 

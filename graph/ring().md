@@ -1,17 +1,20 @@
 ---
-source_file: "src/components/Glass.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 30"
-location: "L443"
+community: "Community 34"
+location: "L973"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_34
 ---
 
 # ring()
 
 ## Connections
-- [[ArtSlab()]] - `contains` [EXTRACTED]
+- [[DiscOver_1]] - `calls` [EXTRACTED]
+- [[DiscUnder]] - `calls` [EXTRACTED]
+- [[GhostArc]] - `calls` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_34

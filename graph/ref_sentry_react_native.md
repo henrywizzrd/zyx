@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 8"
+community: "Community 65"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_65
 ---
 
 # ref_sentry_react_native
@@ -18,4 +18,4 @@ tags:
 - [[sentry.ts]] - `imports_from` [EXTRACTED]
 - [[setCrashReports()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_65

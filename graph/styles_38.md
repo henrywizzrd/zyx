@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PlayerTransition.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
 community: "Community 30"
-location: "L569"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

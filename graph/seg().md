@@ -1,21 +1,19 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 0"
-location: "L806"
+community: "Community 1"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # seg()
 
 ## Connections
-- [[Cabin()]] - `calls` [EXTRACTED]
-- [[FlyLetter()]] - `calls` [EXTRACTED]
-- [[Puff()]] - `calls` [EXTRACTED]
-- [[Wind()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[EqualizerPanel()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

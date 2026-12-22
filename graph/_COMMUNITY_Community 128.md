@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 128
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[HallPanel()]] - code - src/components/HallPanel.tsx
+- [[Zone()]] - code - src/components/HallPanel.tsx
+- [[n()]] - code - src/components/HallPanel.tsx
+- [[set()_1]] - code - src/components/HallPanel.tsx
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[tick()]] - code - src/components/HallPanel.tsx
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[yOf()]] - code - src/components/HallPanel.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 118]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[walk()]] - degree 6, connects to 1 community
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[HallPanel()]] - degree 9, connects to 4 communities
+- [[setHallLevel()]] - degree 5, connects to 3 communities
+- [[useHall()]] - degree 3, connects to 2 communities
+- [[Zone()]] - degree 4, connects to 1 community
+- [[tick()]] - degree 2, connects to 1 community

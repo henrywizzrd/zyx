@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 03:10)
+## Where it stands (2026-12-23, 03:55)
 
-- `lab` is at `464bb0a0`, everything is pushed (2026-12-23, 03:10). `graph/` is built from it.
+- `lab` is at `86e20a9c`, everything is pushed (2026-12-23, 03:55). `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
@@ -17,6 +17,12 @@
 4. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: Android lag, first step
+- Measured from logs of the last 14 hours (29 Android phones, 14 iPhones, all on stable): opening the player runs at 39% of the screen's rate on Android and 85% on iPhone; JS is busy 192 ms against 44 ms. Swiping it closed 50% / 98%, switching tabs 54% / 90%. Several 120 Hz phones run steadily at 60 although the app asks for the highest rate (`plugins/withHighRefreshRate.js`); why is not known.
+- `86e20a9c`: `src/components/lightOpen.ts` (`LIGHT_OPEN`, Android only). While the player grows only cover, names and buttons are drawn; a new song's lyrics and the queue rows wait for the end of the opening and are built in a transition. A closed queue keeps 10 rows. The classic player's two blurred covers no longer turn. In a browser at 4x CPU slowdown, 50 songs and 60 lyric lines: longest stall 432 to 258 ms (Frame), 381 to 199 ms (Classic). Not measured on a phone.
+- The APK has no x86_64 code, so an emulator on an Intel or AMD PC has to translate it: do not judge smoothness there.
+- `d8ec5d0d`: the Frame player is the default for new installs; saved choices are kept. `e13f7f60`: rows of a reorderable list start in their own place (`startX`, `startY` in `Reorderable.tsx`); they used to be drawn on top of the first row for a frame or two.
 
 ### 2026-12-23: new Default theme
 - Style id `haze` (`464bb0a0`), shown as Default: flat cards, live blur only on what floats (`src/components/kit/HazeFill.tsx`, reached through `SkinFill`). Palette in `src/theme/skin.ts`; light, dark, system and button colour are shared with the glass style. `solidChrome()` = flat styles whose chrome is a solid block (not Haze).

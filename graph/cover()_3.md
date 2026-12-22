@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 7"
 location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_7
 ---
 
 # cover()
 
 ## Connections
-- [[MaskedView_11]] - `calls` [EXTRACTED]
+- [[MaskedView_9]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 25"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_25
 ---
 
 # useNow()
@@ -16,4 +16,4 @@ tags:
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 - [[getLiveRate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,14 +1,15 @@
 ---
 type: community
-members: 1
+members: 2
 ---
 
 # Community 155
 
-**Members:** 1 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[009_shared_playlists_grant.sql]] - code - supabase/009_shared_playlists_grant.sql
+- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
+- [[public.app_gate]] - code - supabase/010_app_gate.sql
 
 ## Live Query (requires Dataview plugin)
 
