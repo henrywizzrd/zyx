@@ -201,6 +201,7 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `deviceReport.ts` | Device health for the admin dashboard (27/11). With "Send diagnostics" on (the default), the app sends a small |
 | `donations.ts` | Funding progress + public donation statement (04/12). Read-only: the app never writes to these tables |
 | `downloads.ts` | (comment in Vietnamese; read the file) |
+| `keptCollections.ts` | Albums and playlists from YouTube kept on the phone with their list of songs (23/12), so they open offline and Library knows which ones have downloaded songs |
 | `files.ts` | (comment in Vietnamese; read the file) |
 | `frameLayers.ts` | GENERATED from the Blender layer renders (blender/frames/flora_layers.py): do not edit by hand. |
 | `frames.ts` | Avatar frames (08/12): decorative frames around the avatar, like Discord's avatar decorations — ONE transparent |
