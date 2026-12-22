@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlaylistRows.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L37"
+community: "Community 2"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_2

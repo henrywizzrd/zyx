@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 23"
-location: "L1222"
+community: "Community 31"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_31
 ---
 
 # styles
 
 ## Connections
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_31

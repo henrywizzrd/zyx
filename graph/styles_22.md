@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/PickCard.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 11"
-location: "L33"
+community: "Community 2"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[PickCard.tsx]] - `contains` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_2

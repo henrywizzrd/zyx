@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 31"
+community: "Community 115"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_115
 ---
 
 # requestTab()
@@ -22,4 +22,4 @@ tags:
 - [[findFriends()]] - `calls` [EXTRACTED]
 - [[homeEvents.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_115

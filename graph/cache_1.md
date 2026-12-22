@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/effects/shaders.ts"
+source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 20"
-location: "L138"
+community: "Community 23"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_23
 ---
 
 # cache
 
 ## Connections
-- [[shaders.ts]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_23

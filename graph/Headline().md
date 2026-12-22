@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 61"
+community: "Community 25"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_25
 ---
 
 # Headline()
@@ -25,4 +25,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_15
 ---
 
 # FollowRow.tsx
@@ -27,7 +27,7 @@ tags:
 - [[Post]] - `imports` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -55,10 +55,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_61]] - `contains` [EXTRACTED]
+- [[styles_14]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_15

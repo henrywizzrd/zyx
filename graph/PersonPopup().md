@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 15"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_15
 ---
 
 # PersonPopup()
@@ -16,7 +16,7 @@ tags:
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `contains` [EXTRACTED]
 - [[LoopPost]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[applyPatch()]] - `calls` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_15

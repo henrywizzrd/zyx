@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/about.ts"
 type: "code"
-community: "Community 17"
+community: "Community 31"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_31
 ---
 
 # pullAbout()
@@ -18,7 +18,7 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[getAbout()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[sb()]] - `calls` [EXTRACTED]
+- [[sb()_2]] - `calls` [EXTRACTED]
 - [[setCountry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/DockIcons.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 14"
-location: "L17"
+community: "Community 28"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_28
 ---
 
 # ICONS
 
 ## Connections
-- [[DockIcons.tsx]] - `contains` [EXTRACTED]
+- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[TabIcon.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_28

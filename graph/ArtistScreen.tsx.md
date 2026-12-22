@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_39
 ---
 
 # ArtistScreen.tsx
@@ -27,7 +27,7 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[GlassScroll()]] - `imports` [EXTRACTED]
-- [[MaskedView_11]] - `contains` [EXTRACTED]
+- [[MaskedView_5]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard()]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
@@ -43,7 +43,7 @@ tags:
 - [[StretchyBg()]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -76,7 +76,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_9]] - `contains` [EXTRACTED]
+- [[styles_50]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -95,4 +95,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_39

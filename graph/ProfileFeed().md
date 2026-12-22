@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ProfileFeed.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 34"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_34
 ---
 
 # ProfileFeed()
@@ -18,7 +18,7 @@ tags:
 - [[PlaylistRows()]] - `calls` [EXTRACTED]
 - [[PostComposer()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[applyPatch()]] - `calls` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
@@ -26,10 +26,10 @@ tags:
 - [[fetchPosts()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
-- [[popEdge()]] - `calls` [EXTRACTED]
+- [[popEdge()_1]] - `calls` [EXTRACTED]
 - [[popInner()]] - `calls` [EXTRACTED]
 - [[solidShadow()]] - `calls` [EXTRACTED]
-- [[tabBtn()_2]] - `contains` [EXTRACTED]
+- [[tabBtn()_1]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useMyPosts()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_34

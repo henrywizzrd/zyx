@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 46"
+community: "Community 12"
 location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_12
 ---
 
 # getTopArtists()
@@ -29,4 +29,4 @@ tags:
 - [[useForYouModel()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_12

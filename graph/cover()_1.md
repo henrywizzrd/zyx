@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 47"
-location: "L141"
+community: "Community 2"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_2
 ---
 
 # cover()
 
 ## Connections
-- [[MaskedView_8]] - `calls` [EXTRACTED]
-- [[UserScreen()]] - `contains` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
+- [[card()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_2

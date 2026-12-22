@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[public.comment_likes]] - degree 4, connects to 1 community
-- [[post_comments_same_post]] - degree 3, connects to 1 community
-- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
-- [[post_comments_parent]] - degree 2, connects to 1 community
+- [[Ctx_1]] - degree 6, connects to 1 community

@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 87
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[DockPreview()]] - code - src/components/SettingsLook.tsx
-- [[IconPreview()]] - code - src/components/SettingsLook.tsx
-- [[LookTiles()]] - code - src/components/SettingsLook.tsx
-- [[Mini()_1]] - code - src/components/SettingsLook.tsx
-- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[styles_94]] - code - src/components/SettingsLook.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[toonDark()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,27 +35,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[SettingsLook.tsx]] - degree 45, connects to 14 communities
-- [[LookTiles()]] - degree 15, connects to 3 communities
-- [[parseWordIcon()]] - degree 5, connects to 3 communities
-- [[useNavStack()]] - degree 5, connects to 3 communities
-- [[appIconsAvailable()]] - degree 4, connects to 2 communities
+- [[AppBackground.tsx]] - degree 26, connects to 8 communities
+- [[ref_expo_image]] - degree 7, connects to 5 communities
+- [[PageBackdrop()]] - degree 12, connects to 4 communities
+- [[DrawerPush()]] - degree 4, connects to 3 communities
+- [[ToonBackground()]] - degree 9, connects to 2 communities

@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 135
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[EditHome()]] - code - src/screens/HomeScreen.tsx
-- [[move()]] - code - src/screens/HomeScreen.tsx
-- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
-- [[toggle()]] - code - src/screens/HomeScreen.tsx
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,11 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[EditHome()]] - degree 10, connects to 4 communities
-- [[openHomeFilter()]] - degree 2, connects to 1 community
+- [[public.comment_likes]] - degree 4, connects to 1 community
+- [[post_comments_same_post]] - degree 3, connects to 1 community
+- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
+- [[post_comments_parent]] - degree 2, connects to 1 community

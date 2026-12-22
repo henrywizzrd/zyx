@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 103"
+community: "Community 107"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_107
 ---
 
 # rename()
@@ -15,4 +15,4 @@ tags:
 - [[AlexScreen()]] - `contains` [EXTRACTED]
 - [[setAlexLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_107

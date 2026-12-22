@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 8"
-location: "L140"
+community: "Community 78"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_78
 ---
 
 # styles
 
 ## Connections
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_78

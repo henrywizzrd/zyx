@@ -1,20 +1,17 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/fxClock.ts"
 type: "code"
-community: "Community 6"
-location: "L154"
+community: "Community 69"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_69
 ---
 
 # run()
 
 ## Connections
-- [[editImage()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[useFxClock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_69

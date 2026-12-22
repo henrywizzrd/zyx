@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/ProfileFeed.tsx"
+source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 35"
-location: "L80"
+community: "Community 9"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_9
 ---
 
 # tabBtn()
 
 ## Connections
-- [[ProfileFeed()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[UserScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_9

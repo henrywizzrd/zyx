@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 52"
-location: "L539"
+community: "Community 54"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_54
 ---
 
 # styles
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_54

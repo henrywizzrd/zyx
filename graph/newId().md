@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 101"
+community: "Community 21"
 location: "L456"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_21
 ---
 
 # newId()
@@ -15,4 +15,4 @@ tags:
 - [[createPlaylist()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_21

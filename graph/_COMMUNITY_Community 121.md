@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 121
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[anon]] - code
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[f()_1]] - code - src/theme/effects/leaves.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +26,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[public]] - degree 8, connects to 4 communities
-- [[anon]] - degree 6, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
-- [[public.handle_new_user()]] - degree 2, connects to 1 community
+- [[leaves.ts]] - degree 11, connects to 2 communities
+- [[LEAF_COLORS]] - degree 3, connects to 2 communities
+- [[LEAF_SVGS]] - degree 3, connects to 2 communities

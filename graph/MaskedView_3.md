@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 22"
-location: "L26"
+community: "Community 24"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_24
 ---
 
 # MaskedView
 
 ## Connections
-- [[QueueSheet()]] - `calls` [EXTRACTED]
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_24

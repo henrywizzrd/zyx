@@ -8,32 +8,32 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[sb()_7]] - code - src/data/deviceReport.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[subs_18]] - code - src/data/crashReports.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[Cell()]] - code - src/components/AppleDock.tsx
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[choose()_2]] - code - src/components/AppleDock.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
+- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
+- [[pick()_8]] - code - src/components/AppleDock.tsx
+- [[squish()]] - code - src/components/AppleDock.tsx
+- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[squish()_2]] - code - src/components/ZyxDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,21 +43,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 32]]
-- 13 edges to [[_COMMUNITY_Community 58]]
-- 12 edges to [[_COMMUNITY_Community 74]]
-- 9 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 19 edges to [[_COMMUNITY_Community 28]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[logShare.ts]] - degree 22, connects to 6 communities
-- [[deviceReport.ts]] - degree 22, connects to 5 communities
-- [[crashReports.ts]] - degree 11, connects to 4 communities
-- [[ref_expo_updates]] - degree 8, connects to 4 communities
-- [[reportDevice()]] - degree 14, connects to 3 communities
+- [[AppleDock()]] - degree 30, connects to 11 communities
+- [[ZyxDock()]] - degree 22, connects to 9 communities
+- [[AppleDockLand()]] - degree 15, connects to 8 communities
+- [[DockGlyph()]] - degree 14, connects to 5 communities
+- [[Cell()]] - degree 8, connects to 3 communities

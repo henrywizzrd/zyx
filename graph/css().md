@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 41"
-location: "L64"
+community: "Community 36"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_36
 ---
 
 # css()
@@ -17,4 +17,4 @@ tags:
 - [[sceneOf()]] - `calls` [EXTRACTED]
 - [[toRgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/useDraggable.ts"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 7"
-location: "L244"
+community: "Community 63"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_63
 ---
 
 # pick()
 
 ## Connections
-- [[isOver()]] - `calls` [EXTRACTED]
-- [[targetAnchor()]] - `calls` [EXTRACTED]
-- [[targetPosition()]] - `calls` [EXTRACTED]
-- [[useDraggable()]] - `contains` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_63

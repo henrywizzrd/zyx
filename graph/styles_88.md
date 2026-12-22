@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 8"
-location: "L93"
+community: "Community 77"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_77
 ---
 
 # styles
 
 ## Connections
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_77

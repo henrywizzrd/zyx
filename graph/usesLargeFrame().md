@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 73"
+community: "Community 69"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_69
 ---
 
 # usesLargeFrame()
@@ -17,4 +17,4 @@ tags:
 - [[frameImage()]] - `calls` [EXTRACTED]
 - [[frames.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_69

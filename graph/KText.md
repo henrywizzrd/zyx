@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 65"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_65
 ---
 
 # KText
@@ -16,4 +16,4 @@ tags:
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_65

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L247"
+community: "Community 74"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_74
 ---
 
 # styles
 
 ## Connections
-- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_74

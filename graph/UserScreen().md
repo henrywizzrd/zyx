@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 15"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_15
 ---
 
 # UserScreen()
@@ -16,22 +16,22 @@ tags:
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[ProfileHeroCard()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `contains` [EXTRACTED]
 - [[applyPatch()]] - `calls` [EXTRACTED]
-- [[cover()_1]] - `contains` [EXTRACTED]
+- [[cover()]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[fetchPosts()]] - `calls` [EXTRACTED]
 - [[fetchSharedPlaylists()]] - `calls` [EXTRACTED]
 - [[getMutuals()]] - `calls` [EXTRACTED]
 - [[isMat()]] - `calls` [EXTRACTED]
 - [[listenTogether()]] - `contains` [EXTRACTED]
-- [[load()_2]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
 - [[shareProfile()]] - `contains` [EXTRACTED]
-- [[tabBtn()]] - `contains` [EXTRACTED]
-- [[toggleFollow()]] - `contains` [EXTRACTED]
+- [[tabBtn()_2]] - `contains` [EXTRACTED]
+- [[toggleFollow()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_15

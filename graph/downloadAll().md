@@ -18,6 +18,6 @@ tags:
 - [[known()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[onDownloadAll()]] - `calls` [EXTRACTED]
-- [[worker()_1]] - `contains` [EXTRACTED]
+- [[worker()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_42

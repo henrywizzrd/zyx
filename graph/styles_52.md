@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileFeed.tsx"
+source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 35"
-location: "L179"
+community: "Community 40"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_40
 ---
 
 # styles
 
 ## Connections
-- [[ProfileFeed.tsx]] - `contains` [EXTRACTED]
+- [[StatsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_40

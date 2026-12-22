@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 2"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_2
 ---
 
 # copyCode()
@@ -15,4 +15,4 @@ tags:
 - [[CreateRoomScreen()]] - `contains` [EXTRACTED]
 - [[copyText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_2

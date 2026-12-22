@@ -1,19 +1,20 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 3"
-location: "L36"
+community: "Community 57"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_57
 ---
 
 # load()
 
 ## Connections
-- [[InlineComments()]] - `contains` [EXTRACTED]
-- [[fetchCommentTree()]] - `calls` [EXTRACTED]
-- [[send()_3]] - `calls` [EXTRACTED]
+- [[isPostRead()]] - `calls` [EXTRACTED]
+- [[kvGet()]] - `calls` [EXTRACTED]
+- [[markPostRead()]] - `calls` [EXTRACTED]
+- [[readPosts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_57

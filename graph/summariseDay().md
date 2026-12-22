@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 63"
+community: "Community 52"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_52
 ---
 
 # summariseDay()
@@ -16,4 +16,4 @@ tags:
 - [[getDayLines()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_52

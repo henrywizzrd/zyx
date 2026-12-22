@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/engine.ts"
 type: "code"
-community: "Community 75"
+community: "Community 86"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_86
 ---
 
 # engine.ts
@@ -24,7 +24,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setGlassEngine()]] - `contains` [EXTRACTED]
 - [[sub()]] - `contains` [EXTRACTED]
-- [[subs_22]] - `contains` [EXTRACTED]
+- [[subs_23]] - `contains` [EXTRACTED]
 - [[useGlassEngine()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_86

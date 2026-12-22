@@ -1,64 +1,58 @@
 ---
 type: community
-members: 51
+members: 45
 ---
 
 # Community 24
 
-**Members:** 51 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[Api]] - code - src/player/fxEngine.ts
-- [[Buf]] - code - src/player/fxEngine.ts
-- [[Ctx_3]] - code - src/player/fxEngine.ts
-- [[EQ_Q]] - code - src/player/fxEngine.ts
-- [[EQ_READY]] - code - src/player/fxEngine.ts
-- [[EqNode]] - code - src/player/fxEngine.ts
-- [[EqPreset]] - code - src/player/fxEngine.ts
-- [[EqState]] - code - src/player/fxEngine.ts
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallState]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node]] - code - src/player/fxEngine.ts
-- [[QUICK]] - code - src/player/fxEngine.ts
-- [[SPEED_RATE]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[buildEq()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[eq]] - code - src/player/fxEngine.ts
-- [[eqNodes]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[getEq()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[getHall()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[hall]] - code - src/player/fxEngine.ts
-- [[hallListeners]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[stuck]] - code - src/player/fxEngine.ts
+- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
+- [[Filter]] - code - src/screens/LibraryScreen.tsx
+- [[FollowerPeek]] - code - src/data/community.ts
+- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
+- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
+- [[Item_3]] - code - src/screens/LibraryScreen.tsx
+- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
+- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
+- [[MaskedView_3]] - code - src/screens/LibraryScreen.tsx
+- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
+- [[PLANE_D]] - code - src/components/feed/LoopPost.tsx
+- [[Sort]] - code - src/screens/LibraryScreen.tsx
+- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
+- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
+- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
+- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
+- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
+- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
+- [[editImage()]] - code - src/screens/LibraryScreen.tsx
+- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[lum()]] - code - src/screens/LibraryScreen.tsx
+- [[matches()]] - code - src/screens/LibraryScreen.tsx
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[open()_4]] - code - src/screens/LibraryScreen.tsx
+- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
+- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
+- [[openMyQr()]] - code - src/components/QrSheet.tsx
+- [[publicSwitchNotice()]] - code - src/data/db.ts
+- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
+- [[sheet()]] - code - src/components/useSongMenu.ts
+- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
+- [[showSection()]] - code - src/screens/LibraryScreen.tsx
+- [[styles_27]] - code - src/components/FollowerStack.tsx
+- [[styles_28]] - code - src/screens/LibraryScreen.tsx
+- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
+- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
+- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
+- [[useNav()]] - code - src/nav/Nav.tsx
+- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
+- [[withAlpha()]] - code - src/screens/LibraryScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,33 +62,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 51]]
-- 11 edges to [[_COMMUNITY_Community 83]]
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 29 edges to [[_COMMUNITY_Community 9]]
+- 27 edges to [[_COMMUNITY_Community 2]]
+- 23 edges to [[_COMMUNITY_Community 18]]
+- 20 edges to [[_COMMUNITY_Community 6]]
+- 19 edges to [[_COMMUNITY_Community 3]]
+- 16 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 10 edges to [[_COMMUNITY_Community 7]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 45]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 47]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 101]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 71]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 123, connects to 21 communities
-- [[fxPrefetch()]] - degree 6, connects to 3 communities
-- [[fileFor()]] - degree 8, connects to 2 communities
-- [[buildChain()]] - degree 5, connects to 1 community
-- [[fs()]] - degree 4, connects to 1 community
+- [[LibraryScreen.tsx]] - degree 170, connects to 45 communities
+- [[useNav()]] - degree 90, connects to 31 communities
+- [[LibraryScreen()]] - degree 85, connects to 30 communities
+- [[FollowerStack.tsx]] - degree 19, connects to 10 communities
+- [[openMyQr()]] - degree 9, connects to 5 communities

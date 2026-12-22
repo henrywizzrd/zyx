@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 74"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_74
 ---
 
 # DeckItem
@@ -16,4 +16,4 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_74

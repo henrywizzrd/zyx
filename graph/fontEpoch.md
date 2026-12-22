@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 25"
+community: "Community 88"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_88
 ---
 
 # fontEpoch
@@ -16,4 +16,4 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_88

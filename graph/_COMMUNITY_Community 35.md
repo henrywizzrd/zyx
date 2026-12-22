@@ -1,55 +1,50 @@
 ---
 type: community
-members: 42
+members: 37
 ---
 
 # Community 35
 
-**Members:** 42 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[AttachPicker()]] - code - src/components/PostComposer.tsx
-- [[Attachment]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[Chip()]] - code - src/screens/AdminScreen.tsx
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[POST_MAX]] - code - src/data/social.ts
-- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
-- [[PostComposer()]] - code - src/components/PostComposer.tsx
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[Tab_3]] - code - src/components/ProfileFeed.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[createPost()]] - code - src/data/social.ts
-- [[currentAccount()]] - code - src/data/auth.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[empty()]] - code - src/components/ProfileFeed.tsx
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[has()]] - code - src/components/PostComposer.tsx
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()]] - code - src/data/social.ts
-- [[popEdge()]] - code - src/theme/pop.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[row()_4]] - code - src/components/PostComposer.tsx
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_3]] - code - src/data/social.ts
-- [[section()_1]] - code - src/components/PostComposer.tsx
-- [[social.ts]] - code - src/data/social.ts
-- [[styles_51]] - code - src/components/PostComposer.tsx
-- [[styles_52]] - code - src/components/ProfileFeed.tsx
-- [[syncPosts()]] - code - src/data/social.ts
-- [[tabBtn()_1]] - code - src/components/PostComposer.tsx
-- [[tabBtn()_2]] - code - src/components/ProfileFeed.tsx
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[GENRE_QUERY]] - code - src/music/recommend.ts
+- [[HeardItem]] - code - src/data/db.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_4]] - code - src/data/mock.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[PlayContext]] - code - src/data/db.ts
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Song]] - code - src/music/ytmusic.ts
+- [[SuggestReason]] - code - src/music/recommend.ts
+- [[Suggestion]] - code - src/music/recommend.ts
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[VERSION_GENRES]] - code - src/music/recommend.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[artistKey()]] - code - src/music/recommend.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genreCache]] - code - src/music/recommend.ts
+- [[genreQuery()]] - code - src/music/recommend.ts
+- [[genreSongs()]] - code - src/music/recommend.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getTaste()]] - code - src/data/db.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[noteListen()]] - code - src/music/recommend.ts
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[radioCache]] - code - src/music/recommend.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[recommend.ts]] - code - src/music/recommend.ts
+- [[sessionArtistSkips]] - code - src/music/recommend.ts
+- [[sessionPlayed]] - code - src/music/recommend.ts
+- [[suggestNext()]] - code - src/music/recommend.ts
+- [[tracks]] - code - src/data/mock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,44 +54,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 3]]
-- 28 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 47]]
-- 14 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 11]]
-- 11 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 7 edges to [[_COMMUNITY_Community 100]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 74]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 13 edges to [[_COMMUNITY_Community 21]]
+- 13 edges to [[_COMMUNITY_Community 33]]
+- 13 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 53, connects to 18 communities
-- [[ProfileFeed.tsx]] - degree 45, connects to 18 communities
-- [[currentAccount()]] - degree 81, connects to 17 communities
-- [[social.ts]] - degree 41, connects to 11 communities
-- [[ProfileFeed()]] - degree 24, connects to 8 communities
+- [[lazy.ts]] - degree 38, connects to 27 communities
+- [[mock.ts]] - degree 43, connects to 21 communities
+- [[Track]] - degree 43, connects to 19 communities
+- [[musicSupported]] - degree 21, connects to 17 communities
+- [[openContext.ts]] - degree 19, connects to 12 communities

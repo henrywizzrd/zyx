@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_14
 ---
 
 # MiniPlayer.tsx
@@ -35,7 +35,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
-- [[styles_80]] - `contains` [EXTRACTED]
+- [[styles_13]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable()]] - `imports` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_14

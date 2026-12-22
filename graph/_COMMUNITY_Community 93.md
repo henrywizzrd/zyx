@@ -8,22 +8,22 @@ members: 16
 **Members:** 16 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_97]] - code - src/screens/onboarding/GenresStep.tsx
+- [[toggle()_5]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 5, connects to 2 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[GenresStep.tsx]] - degree 24, connects to 7 communities
+- [[GenresStep()]] - degree 15, connects to 3 communities
+- [[toggle()_5]] - degree 3, connects to 1 community
+- [[Pill()_1]] - degree 3, connects to 1 community

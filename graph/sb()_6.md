@@ -1,23 +1,20 @@
 ---
-source_file: "src/data/profile.ts"
+source_file: "src/data/sharedSync.ts"
 type: "code"
-community: "Community 6"
-location: "L52"
+community: "Community 57"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_57
 ---
 
 # sb()
 
 ## Connections
-- [[checkNameTag()]] - `calls` [EXTRACTED]
-- [[profile.ts]] - `contains` [EXTRACTED]
-- [[pushProfile()]] - `calls` [EXTRACTED]
-- [[removeRemote()]] - `calls` [EXTRACTED]
+- [[coverUrl()]] - `calls` [EXTRACTED]
+- [[sharedSync.ts]] - `contains` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncProfile()]] - `calls` [EXTRACTED]
-- [[uploadImage()]] - `calls` [EXTRACTED]
+- [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_57

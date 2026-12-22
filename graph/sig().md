@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 80"
-location: "L344"
+community: "Community 2"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_2
 ---
 
 # sig()
 
 ## Connections
-- [[Recent()_1]] - `contains` [EXTRACTED]
+- [[ChatPanel()]] - `contains` [EXTRACTED]
+- [[row()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_2

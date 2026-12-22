@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 100
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[dbVersion()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[EYES]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[rgbOf()]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,28 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[getPlaylists()]] - degree 23, connects to 11 communities
-- [[library.ts]] - degree 16, connects to 6 communities
-- [[useLibrary()]] - degree 11, connects to 5 communities
-- [[getLikedIds()]] - degree 8, connects to 4 communities
-- [[subscribeDb()]] - degree 6, connects to 4 communities
+- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
+- [[AlexMood]] - degree 6, connects to 5 communities
+- [[fxClock.ts]] - degree 7, connects to 4 communities
+- [[tabFade.ts]] - degree 7, connects to 4 communities
+- [[TabFadeCtx]] - degree 5, connects to 2 communities

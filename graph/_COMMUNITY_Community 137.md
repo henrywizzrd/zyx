@@ -8,10 +8,10 @@ members: 4
 **Members:** 4 nodes
 
 ## Members
-- [[007_trending.sql]] - code - supabase/007_trending.sql
-- [[public.trending_top()]] - code - supabase/007_trending.sql
-- [[public.trending_weekly]] - code - supabase/007_trending.sql
-- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
+- [[dot-onClose()_1]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +19,9 @@ members: 4
 TABLE source_file, type FROM #community/Community_137
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 74]]
+
+## Top bridge nodes
+- [[Props_2]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 41"
-location: "L70"
+community: "Community 36"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_36
 ---
 
 # tame()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 - [[at()_1]] - `calls` [EXTRACTED]
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[lum()_2]] - `calls` [EXTRACTED]
 - [[sceneOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_36

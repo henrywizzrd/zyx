@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/screens/openContext.ts"
 type: "code"
-community: "Community 7"
-location: "L120"
+community: "Community 68"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_68
 ---
 
 # open()
 
 ## Connections
-- [[PlayerItem()]] - `contains` [EXTRACTED]
+- [[startMix()]] - `calls` [EXTRACTED]
+- [[useOpenContext()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_68

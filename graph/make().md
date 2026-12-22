@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/shaders.ts"
 type: "code"
-community: "Community 20"
+community: "Community 70"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_70
 ---
 
 # make()
@@ -20,4 +20,4 @@ tags:
 - [[snowRevealShader()]] - `calls` [EXTRACTED]
 - [[sunRevealShader()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_70

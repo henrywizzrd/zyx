@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FadeBottom.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 47"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_47
 ---
 
 # FadeBottom()
@@ -16,6 +16,6 @@ tags:
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[FadeBottom.tsx]] - `contains` [EXTRACTED]
-- [[MaskedView]] - `calls` [EXTRACTED]
+- [[MaskedView_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_47

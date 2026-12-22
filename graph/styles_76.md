@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/Stretchy.tsx"
 type: "code"
-community: "Community 61"
-location: "L133"
+community: "Community 68"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_68
 ---
 
 # styles
 
 ## Connections
-- [[LookStep.tsx]] - `contains` [EXTRACTED]
+- [[Stretchy.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_68

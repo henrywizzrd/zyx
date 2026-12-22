@@ -1,19 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 33"
-location: "L123"
+community: "Community 9"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_9
 ---
 
 # onDeactivate()
 
 ## Connections
-- [[SwipeBack()]] - `contains` [EXTRACTED]
-- [[leaveWorklet()]] - `calls` [EXTRACTED]
-- [[swipeLog()]] - `indirect_call` [INFERRED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_9

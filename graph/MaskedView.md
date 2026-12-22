@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/FadeBottom.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L6"
+community: "Community 11"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_11
 ---
 
 # MaskedView
 
 ## Connections
-- [[FadeBottom()]] - `calls` [EXTRACTED]
-- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
+- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_11

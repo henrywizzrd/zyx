@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 32"
+community: "Community 60"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_60
 ---
 
 # fmtTime()
@@ -20,4 +20,4 @@ tags:
 - [[pad()]] - `calls` [EXTRACTED]
 - [[renderItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_60

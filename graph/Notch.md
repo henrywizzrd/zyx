@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/notch.ts"
 type: "code"
-community: "Community 45"
+community: "Community 56"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_56
 ---
 
 # Notch
@@ -15,4 +15,4 @@ tags:
 - [[CardFrame.tsx]] - `imports` [EXTRACTED]
 - [[notch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_18
 ---
 
 # EditProfileScreen.tsx
@@ -33,7 +33,7 @@ tags:
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[changeUsername()]] - `imports` [EXTRACTED]
 - [[checkNameTag()]] - `imports` [EXTRACTED]
-- [[cleanTag()_1]] - `contains` [EXTRACTED]
+- [[cleanTag()]] - `contains` [EXTRACTED]
 - [[cleanUsername()]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `imports_from` [EXTRACTED]
@@ -64,7 +64,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_72]] - `contains` [EXTRACTED]
+- [[styles_20]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -77,4 +77,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wearBorder()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 8"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_8
 ---
 
 # useScreenSize()
@@ -72,6 +72,8 @@ tags:
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
+- [[ThemeShelf()]] - `calls` [EXTRACTED]
+- [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
@@ -83,4 +85,4 @@ tags:
 - [[layout.ts]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 11"
-location: "L456"
+community: "Community 24"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_24
 ---
 
 # styles
 
 ## Connections
-- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_24

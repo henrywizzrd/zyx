@@ -1,23 +1,24 @@
 ---
 type: community
-members: 10
+members: 11
 ---
 
 # Community 111
 
-**Members:** 10 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[H]] - code - src/components/haptics.ts
-- [[add()]] - code - src/screens/MyCollectionScreen.tsx
-- [[h()]] - code - src/components/haptics.ts
-- [[haptic()]] - code - src/components/Tap.tsx
-- [[hapticPress()]] - code - src/components/haptics.ts
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
-- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
-- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[styles_8]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,31 +28,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 10 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[hapticTick()]] - degree 33, connects to 13 communities
-- [[haptics.ts]] - degree 23, connects to 13 communities
-- [[hapticSnap()]] - degree 21, connects to 10 communities
-- [[hapticPress()]] - degree 8, connects to 3 communities
-- [[add()]] - degree 7, connects to 2 communities
+- [[AppIconScreen.tsx]] - degree 38, connects to 14 communities
+- [[APP_ICONS]] - degree 3, connects to 2 communities
+- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
+- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community

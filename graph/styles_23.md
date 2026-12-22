@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/RecentCard.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L47"
+community: "Community 2"
+location: "L385"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[RecentCard.tsx]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_2

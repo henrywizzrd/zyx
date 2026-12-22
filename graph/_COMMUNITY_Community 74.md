@@ -1,34 +1,36 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 74
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[sb()_9]] - code - src/data/sharedSync.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[subs_21]] - code - src/data/readPosts.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[SPRING_4]] - code - src/components/kit/CardDeck.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_1]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[getListeningStreak()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[settle()_1]] - code - src/components/kit/CardDeck.tsx
+- [[styles_84]] - code - src/components/kit/CardDeck.tsx
+- [[styles_85]] - code - src/screens/MuseumScreen.tsx
+- [[useDisplayFont()]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,53 +40,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 29]]
-- 13 edges to [[_COMMUNITY_Community 40]]
-- 13 edges to [[_COMMUNITY_Community 43]]
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 44]]
-- 12 edges to [[_COMMUNITY_Community 63]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 11]]
+- 13 edges to [[_COMMUNITY_Community 9]]
+- 13 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 97, connects to 35 communities
-- [[kvGet()]] - degree 92, connects to 33 communities
-- [[sharedSync.ts]] - degree 16, connects to 7 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
-- [[readPosts.ts]] - degree 10, connects to 3 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 24 communities
+- [[CardDeck.tsx]] - degree 29, connects to 15 communities
+- [[MuseumScreen()]] - degree 31, connects to 14 communities
+- [[useDisplayFont()]] - degree 15, connects to 7 communities
+- [[Deck()]] - degree 9, connects to 3 communities

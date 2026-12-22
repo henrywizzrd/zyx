@@ -1,24 +1,26 @@
 ---
 type: community
-members: 11
+members: 13
 ---
 
 # Community 108
 
-**Members:** 11 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[pick()_3]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[setAppIcon()]] - code - src/data/appIcons.ts
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Band]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_4]] - code - src/screens/onboarding/InsideStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,18 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[AppIconScreen()]] - degree 17, connects to 5 communities
-- [[currentAppIcon()]] - degree 6, connects to 3 communities
-- [[setAppIcon()]] - degree 6, connects to 3 communities
-- [[wordIconId()]] - degree 5, connects to 2 communities
-- [[applyOnLeave()]] - degree 3, connects to 2 communities
+- [[InsideStep.tsx]] - degree 33, connects to 6 communities
+- [[BandView()]] - degree 8, connects to 2 communities
+- [[StatsDemo()]] - degree 4, connects to 1 community
+- [[LyricsDemo()]] - degree 3, connects to 1 community
+- [[PeopleDemo()]] - degree 3, connects to 1 community

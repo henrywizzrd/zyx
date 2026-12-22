@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TopCluster.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 60"
-location: "L44"
+community: "Community 65"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_65
 ---
 
 # styles
 
 ## Connections
-- [[TopCluster.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_65

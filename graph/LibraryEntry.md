@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/library.ts"
 type: "code"
-community: "Community 100"
+community: "Community 1"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_1
 ---
 
 # LibraryEntry
@@ -18,4 +18,4 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[library.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_1

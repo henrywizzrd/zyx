@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 36"
-location: "L54"
+community: "Community 45"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_45
 ---
 
 # add()
 
 ## Connections
-- [[songItems()]] - `contains` [EXTRACTED]
+- [[QrCard()]] - `contains` [EXTRACTED]
+- [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_45

@@ -1,36 +1,38 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 70
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[dot-alpha()]] - code - src/components/Glass.tsx
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[MaskedView_12]] - code - src/components/AlexBubble.tsx
-- [[Skin_1]] - code - src/components/AlexBubble.tsx
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[isLens()]] - code - src/components/glass/materials.ts
-- [[set()_7]] - code - src/theme/a11y.ts
-- [[start()_2]] - code - src/theme/a11y.ts
-- [[state_3]] - code - src/theme/a11y.ts
-- [[styles_82]] - code - src/components/AlexBubble.tsx
-- [[subs_20]] - code - src/theme/a11y.ts
-- [[subscribe()]] - code - src/theme/a11y.ts
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useGlass()]] - code - src/components/Glass.tsx
-- [[useGlassA11y()]] - code - src/theme/a11y.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_5]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,38 +42,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 121]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[AlexBubble.tsx]] - degree 61, connects to 26 communities
-- [[AlexBubble()]] - degree 21, connects to 10 communities
-- [[isLens()]] - degree 9, connects to 5 communities
-- [[a11y.ts]] - degree 11, connects to 4 communities
-- [[useGlass()]] - degree 9, connects to 4 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities

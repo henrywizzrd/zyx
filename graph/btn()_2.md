@@ -1,20 +1,18 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 16"
-location: "L442"
+community: "Community 30"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_30
 ---
 
 # btn()
 
 ## Connections
-- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
-- [[PillowButton()]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[at()]] - `calls` [EXTRACTED]
+- [[BeachNowPlaying()]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_6
 ---
 
 # InlineComments.tsx
@@ -19,14 +19,14 @@ tags:
 - [[NeedAccount]] - `imports` [EXTRACTED]
 - [[Post]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThreadComment]] - `imports` [EXTRACTED]
 - [[addReply()]] - `imports` [EXTRACTED]
-- [[cache_2]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[emitPostPatch()]] - `imports` [EXTRACTED]
 - [[fetchCommentTree()]] - `imports` [EXTRACTED]
@@ -40,10 +40,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_45]] - `contains` [EXTRACTED]
+- [[styles_71]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_6

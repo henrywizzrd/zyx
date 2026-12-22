@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/trending.ts"
 type: "code"
-community: "Community 85"
+community: "Community 82"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_82
 ---
 
 # loadTrendingWeek()
@@ -18,4 +18,4 @@ tags:
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 - [[trending.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_82

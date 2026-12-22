@@ -1,30 +1,32 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 86
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[current()]] - code - scripts/ci/lab-publish.js
-- [[db_2]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs_7]] - code - scripts/ci/lab-publish.js
-- [[keysOf()]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_3]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[unchanged()]] - code - scripts/ci/lab-publish.js
-- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_4]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_23]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +36,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 123]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 19, connects to 3 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 8 communities
+- [[engine.ts]] - degree 14, connects to 4 communities
+- [[useGlassEngine()]] - degree 7, connects to 2 communities
+- [[GlassLayer()]] - degree 5, connects to 1 community
+- [[getGlassEngine()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_23
 ---
 
 # ToonSnow.tsx
@@ -17,7 +17,7 @@ tags:
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FallingFlake]] - `contains` [EXTRACTED]
 - [[FallingSnow()]] - `contains` [EXTRACTED]
-- [[Flake()_3]] - `contains` [EXTRACTED]
+- [[Flake()_2]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[LAYERS]] - `contains` [EXTRACTED]
@@ -34,10 +34,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[rng()_1]] - `contains` [EXTRACTED]
+- [[rng()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[snowCapPath()]] - `contains` [EXTRACTED]
-- [[styles_87]] - `contains` [EXTRACTED]
+- [[styles_26]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_23

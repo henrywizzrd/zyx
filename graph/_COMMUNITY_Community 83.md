@@ -1,31 +1,32 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 83
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
-- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/EqualizerPanel.tsx
-- [[n()_1]] - code - src/components/EqualizerPanel.tsx
-- [[set()_8]] - code - src/components/EqualizerPanel.tsx
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[styles_93]] - code - src/components/EqualizerPanel.tsx
-- [[tick()_2]] - code - src/components/EqualizerPanel.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
+- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
+- [[Hit]] - code - supabase/functions/trending-sync/index.ts
+- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
+- [[admin]] - code - supabase/functions/reset-password/index.ts
+- [[cors]] - code - supabase/functions/reset-password/index.ts
+- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
+- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
+- [[json()]] - code - supabase/functions/reset-password/index.ts
+- [[mask()]] - code - supabase/functions/reset-password/index.ts
+- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
+- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
+- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
+- [[ref_npm_supabase]] - concept
+- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
+- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
+- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
+- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
+- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
+- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,20 +34,3 @@ members: 18
 TABLE source_file, type FROM #community/Community_83
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-
-## Top bridge nodes
-- [[EqualizerPanel.tsx]] - degree 29, connects to 6 communities
-- [[EqualizerPanel()]] - degree 13, connects to 3 communities
-- [[useEq()]] - degree 5, connects to 3 communities
-- [[eqGains()]] - degree 6, connects to 2 communities
-- [[setEqBand()]] - degree 6, connects to 2 communities

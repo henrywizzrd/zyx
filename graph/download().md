@@ -22,7 +22,7 @@ tags:
 - [[saveCover()]] - `calls` [EXTRACTED]
 - [[setDownload()]] - `calls` [EXTRACTED]
 - [[songActions()]] - `calls` [EXTRACTED]
-- [[worker()_1]] - `calls` [EXTRACTED]
+- [[worker()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_42

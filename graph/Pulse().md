@@ -1,22 +1,18 @@
 ---
-source_file: "src/components/Skeleton.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 29"
-location: "L10"
+community: "Community 17"
+location: "L897"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_17
 ---
 
 # Pulse()
 
 ## Connections
-- [[LiveTabScreen()]] - `calls` [EXTRACTED]
-- [[LiveTabScreen.tsx]] - `imports` [EXTRACTED]
-- [[MomentsSection()]] - `calls` [EXTRACTED]
-- [[MomentsSection.tsx]] - `imports` [EXTRACTED]
-- [[RowBones()]] - `calls` [EXTRACTED]
-- [[Skeleton.tsx]] - `contains` [EXTRACTED]
+- [[SearchScreen()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_17

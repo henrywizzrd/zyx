@@ -1,60 +1,56 @@
 ---
 type: community
-members: 47
+members: 43
 ---
 
 # Community 29
 
-**Members:** 47 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[BY_CODE]] - code - src/data/country.ts
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[Card]] - code - src/music/ytmusic.ts
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[Pulse()]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[country.ts]] - code - src/data/country.ts
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[inflight]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[saved()]] - code - src/components/MomentsSection.tsx
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[start()_1]] - code - src/data/alexBrain.ts
-- [[styles_43]] - code - src/components/MomentsSection.tsx
-- [[subs_6]] - code - src/data/alexBrain.ts
-- [[subs_7]] - code - src/data/country.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()_1]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
-- [[useCountry()]] - code - src/data/country.ts
+- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
+- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
+- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
+- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
+- [[host]] - code
+- [[m_1]] - code
+- [[me]] - code
+- [[pl]] - code
+- [[pos]] - code
+- [[prev]] - code
+- [[public.create_room()]] - code - supabase/015_music_rooms.sql
+- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.end_room()]] - code - supabase/015_music_rooms.sql
+- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
+- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
+- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
+- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
+- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
+- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
+- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
+- [[public.room_json()]] - code - supabase/015_music_rooms.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.room_members]] - code - supabase/015_music_rooms.sql
+- [[public.room_messages]] - code - supabase/015_music_rooms.sql
+- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
+- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
+- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
+- [[public.rooms]] - code - supabase/015_music_rooms.sql
+- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
+- [[r]] - code
+- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
+- [[room_members_seen]] - code - supabase/015_music_rooms.sql
+- [[room_messages_room]] - code - supabase/015_music_rooms.sql
+- [[room_messages_user]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
+- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
+- [[row_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,41 +60,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 74]]
-- 13 edges to [[_COMMUNITY_Community 17]]
-- 12 edges to [[_COMMUNITY_Community 44]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 25]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 48, connects to 17 communities
-- [[alexBrain.ts]] - degree 38, connects to 12 communities
-- [[country.ts]] - degree 28, connects to 9 communities
-- [[MomentsSection()]] - degree 21, connects to 8 communities
-- [[Skeleton.tsx]] - degree 11, connects to 6 communities
+- [[public.rooms]] - degree 25, connects to 3 communities
+- [[public.rooms_cleanup()]] - degree 9, connects to 2 communities
+- [[public.room_members]] - degree 17, connects to 1 community
+- [[public.room_messages]] - degree 12, connects to 1 community
+- [[public.send_room_message()]] - degree 7, connects to 1 community

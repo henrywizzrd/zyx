@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Tap.tsx"
+source_file: "src/components/ReorderableScrollView.tsx"
 type: "code"
-community: "Community 71"
-location: "L73"
+community: "Community 8"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_8
 ---
 
 # Props
 
 ## Connections
-- [[Tap.tsx]] - `contains` [EXTRACTED]
+- [[ReorderableScrollView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_8

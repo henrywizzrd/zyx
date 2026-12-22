@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 86"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_86
 ---
 
 # GlassLayer()
@@ -15,7 +15,7 @@ tags:
 - [[GlassLayer.tsx]] - `contains` [EXTRACTED]
 - [[engineName()]] - `calls` [EXTRACTED]
 - [[getLensEffect]] - `calls` [EXTRACTED]
-- [[report()_2]] - `indirect_call` [INFERRED]
+- [[report()]] - `indirect_call` [INFERRED]
 - [[useGlassEngine()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_86

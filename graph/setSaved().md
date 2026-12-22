@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 46"
+community: "Community 12"
 location: "L649"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_12
 ---
 
 # setSaved()
@@ -20,9 +20,9 @@ tags:
 - [[changed()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
-- [[toggleFollow()_1]] - `calls` [EXTRACTED]
+- [[toggleFollow()]] - `calls` [EXTRACTED]
 - [[toggleSaved()]] - `calls` [EXTRACTED]
 - [[useArtistsModel()]] - `calls` [EXTRACTED]
 - [[usePicksModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_12

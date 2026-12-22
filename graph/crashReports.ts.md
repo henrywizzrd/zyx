@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/crashReports.ts"
 type: "code"
-community: "Community 63"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_52
 ---
 
 # crashReports.ts
@@ -21,7 +21,7 @@ tags:
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setCrashReports()]] - `contains` [EXTRACTED]
-- [[subs_18]] - `contains` [EXTRACTED]
+- [[subs_14]] - `contains` [EXTRACTED]
 - [[useCrashReports()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_52

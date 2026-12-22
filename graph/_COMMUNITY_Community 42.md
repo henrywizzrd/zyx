@@ -1,15 +1,14 @@
 ---
 type: community
-members: 36
+members: 35
 ---
 
 # Community 42
 
-**Members:** 36 nodes
+**Members:** 35 nodes
 
 ## Members
 - [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
 - [[backfillCovers()]] - code - src/data/downloads.ts
 - [[batches]] - code - src/data/downloads.ts
 - [[busy]] - code - src/data/downloads.ts
@@ -43,7 +42,7 @@ members: 36
 - [[setDownload()]] - code - src/data/db.ts
 - [[uriOf]] - code - src/data/downloads.ts
 - [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[worker()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,26 +52,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 11]]
+- 17 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 27]]
 - 5 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
 - [[downloads.ts]] - degree 54, connects to 12 communities
-- [[isDownloaded()]] - degree 6, connects to 4 communities
-- [[download()]] - degree 12, connects to 3 communities
+- [[download()]] - degree 12, connects to 4 communities
 - [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[setDownload()]] - degree 7, connects to 3 communities
+- [[isDownloaded()]] - degree 6, connects to 3 communities
+- [[fs()_1]] - degree 8, connects to 2 communities

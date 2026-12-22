@@ -1,32 +1,33 @@
 ---
 type: community
-members: 19
+members: 20
 ---
 
 # Community 79
 
-**Members:** 19 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[run()_3]] - code - src/components/Alex.tsx
-- [[subs_23]] - code - src/data/alexEyes.ts
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[dot-label()]] - code - src/screens/LogOverview.tsx
+- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
+- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
+- [[Badges()]] - code - src/screens/LogOverview.tsx
+- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
+- [[LogDayList()]] - code - src/screens/LogOverview.tsx
+- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[dayLabel()]] - code - src/screens/LogScreen.tsx
+- [[dayOf()]] - code - src/data/applog.ts
+- [[label()_2]] - code - src/screens/LogScreen.tsx
+- [[markCrash()]] - code - src/data/applog.ts
+- [[p2()]] - code - src/data/applog.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[shift()]] - code - src/screens/LogOverview.tsx
+- [[styles_90]] - code - src/screens/LogOverview.tsx
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,27 +37,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 98]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 17 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 52]]
+- 10 edges to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 11 communities
-- [[alexEyes.ts]] - degree 16, connects to 7 communities
-- [[useAlexLook()]] - degree 8, connects to 4 communities
-- [[alexGlow()]] - degree 6, connects to 3 communities
-- [[effectiveLook()]] - degree 6, connects to 3 communities
+- [[LogScreen()]] - degree 37, connects to 14 communities
+- [[LogOverview.tsx]] - degree 25, connects to 14 communities
+- [[LogCalendar()]] - degree 12, connects to 5 communities
+- [[dayOf()]] - degree 13, connects to 4 communities
+- [[LogDayList()]] - degree 10, connects to 4 communities

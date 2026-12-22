@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/006_reposts_shared.sql"
 type: "code"
-community: "Community 55"
+community: "Community 58"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_58
 ---
 
 # public.post_rows()
@@ -20,4 +20,4 @@ tags:
 - [[public.profiles]] - `reads_from` [EXTRACTED]
 - [[public.reposts]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_58

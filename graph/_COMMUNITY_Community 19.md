@@ -8,60 +8,60 @@ members: 54
 **Members:** 54 nodes
 
 ## Members
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[PRESETS_1]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[PopThemeId]] - code - src/theme/pop.ts
-- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Shade]] - code - src/theme/accents.ts
-- [[TOON_ACCENTS]] - code - src/theme/skin.ts
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonAccent]] - code - src/theme/skin.ts
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[flake()]] - code - src/components/ThemeArt.tsx
-- [[light()]] - code - src/theme/pop.ts
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[popSystemTheme()]] - code - src/theme/pop.ts
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[styles_39]] - code - src/screens/ThemeStudioScreen.tsx
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[tile()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES_1]] - code - src/data/alex.ts
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_2]] - code - src/data/alex.ts
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[subs_6]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,53 +71,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 25]]
-- 21 edges to [[_COMMUNITY_Community 38]]
-- 19 edges to [[_COMMUNITY_Community 56]]
-- 19 edges to [[_COMMUNITY_Community 8]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 120]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 8 edges to [[_COMMUNITY_Community 107]]
+- 6 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 85, connects to 32 communities
-- [[ThemeStudioScreen.tsx]] - degree 109, connects to 24 communities
-- [[accents.ts]] - degree 15, connects to 8 communities
-- [[presets.ts]] - degree 17, connects to 7 communities
-- [[Palette]] - degree 8, connects to 4 communities
+- [[alex.ts]] - degree 76, connects to 9 communities

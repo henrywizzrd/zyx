@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 70"
 location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_70
 ---
 
 # makeLeaves()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[EffectOverlay()]] - `calls` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_70

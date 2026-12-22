@@ -2,6 +2,7 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-23 — Styles are picked from a shelf of previews (layout A); the sideways Frame player keeps the button column on the right (layout 1).
 - 2026-12-23 — iOS and Android stay in one code base; what must differ is split into files per platform, after v1.5.0.
 - 2026-12-22 — No Rust in the app for now; Home is built in steps instead.
 - 2026-12-22 — The colour themes are hidden, not removed: Default offers light, dark, photo and video.

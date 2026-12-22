@@ -1,48 +1,47 @@
 ---
 type: community
-members: 35
+members: 34
 ---
 
 # Community 43
 
-**Members:** 35 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[Step_2]] - code - src/screens/AuthScreen.tsx
-- [[USERNAME_RE]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[isNetwork()]] - code - src/data/auth.ts
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[ref_expo_web_browser]] - concept
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[sb()_5]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[styles_57]] - code - src/screens/AuthScreen.tsx
-- [[syncSession()]] - code - src/data/auth.ts
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
+- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[Pane]] - code - src/screens/RoomScreen.tsx
+- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
+- [[Skin_1]] - code - src/screens/RoomScreen.tsx
+- [[Status_1]] - code - src/music/lyrics.ts
+- [[cache_3]] - code - src/music/lyrics.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[control()]] - code - src/screens/RoomScreen.tsx
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[hostControl()]] - code - src/data/rooms.ts
+- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
+- [[inflight]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[nearest()_1]] - code - src/screens/RoomScreen.tsx
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[ref_react_native_svg]] - concept
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[send()_1]] - code - src/screens/RoomScreen.tsx
+- [[song()]] - code - src/screens/RoomScreen.tsx
+- [[styles_57]] - code - src/screens/RoomScreen.tsx
+- [[useLyrics()]] - code - src/music/lyrics.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,38 +51,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 17]]
-- 13 edges to [[_COMMUNITY_Community 74]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 47]]
+- 23 edges to [[_COMMUNITY_Community 2]]
+- 22 edges to [[_COMMUNITY_Community 4]]
+- 17 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 114]]
 - 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[auth.ts]] - degree 69, connects to 23 communities
-- [[AuthScreen.tsx]] - degree 43, connects to 9 communities
-- [[syncSession()]] - degree 7, connects to 3 communities
-- [[cleanUsername()]] - degree 6, connects to 3 communities
-- [[signIn()]] - degree 8, connects to 2 communities
+- [[RoomScreen.tsx]] - degree 88, connects to 28 communities
+- [[ref_react_native_svg]] - degree 24, connects to 21 communities
+- [[RoomScreen()]] - degree 36, connects to 13 communities
+- [[lyrics.ts]] - degree 25, connects to 12 communities
+- [[useLyrics()]] - degree 16, connects to 6 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 20"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_20
 ---
 
 # fitLine()
@@ -16,4 +16,4 @@ tags:
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 - [[lacks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_20

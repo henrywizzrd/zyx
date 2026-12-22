@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 124
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[checkNetwork()]] - code - src/data/net.ts
-- [[getOffline()]] - code - src/data/net.ts
-- [[isOnline()]] - code - src/data/net.ts
-- [[listeners]] - code - src/data/net.ts
-- [[net.ts]] - code - src/data/net.ts
-- [[schedule()]] - code - src/data/net.ts
-- [[set()_1]] - code - src/data/net.ts
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[anon]] - code
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()]] - code - supabase/002_google_username.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,20 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[net.ts]] - degree 19, connects to 11 communities
-- [[set()_1]] - degree 4, connects to 2 communities
-- [[isOnline()]] - degree 5, connects to 1 community
-- [[checkNetwork()]] - degree 4, connects to 1 community
+- [[public]] - degree 8, connects to 4 communities
+- [[anon]] - degree 6, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community
+- [[public.handle_new_user()]] - degree 2, connects to 1 community

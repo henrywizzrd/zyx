@@ -1,23 +1,32 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 38"
-location: "L17"
+community: "Community 4"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_4
 ---
 
 # sb()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
-- [[ask()]] - `calls` [EXTRACTED]
+- [[createRoom()]] - `calls` [EXTRACTED]
+- [[endLive()]] - `calls` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
+- [[leaveRoom()]] - `calls` [EXTRACTED]
+- [[listPublicRooms()]] - `calls` [EXTRACTED]
+- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[open()_8]] - `calls` [EXTRACTED]
+- [[publishNowPlaying()]] - `calls` [EXTRACTED]
+- [[release()_2]] - `calls` [EXTRACTED]
+- [[reserveRoomCode()]] - `calls` [EXTRACTED]
+- [[roomPlaylistTracks()]] - `calls` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
+- [[setRoomCover()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[useIsAdmin()]] - `calls` [EXTRACTED]
-- [[view()]] - `calls` [EXTRACTED]
+- [[uploadTracks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_4

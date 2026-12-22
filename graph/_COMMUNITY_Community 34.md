@@ -1,56 +1,51 @@
 ---
 type: community
-members: 43
+members: 38
 ---
 
 # Community 34
 
-**Members:** 43 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[host]] - code
-- [[m_1]] - code
-- [[me]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[AttachKind]] - code - src/data/social.ts
+- [[AttachPicker()]] - code - src/components/PostComposer.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[Counts]] - code - src/components/ProfileFeed.tsx
+- [[POST_MAX]] - code - src/data/social.ts
+- [[PostComposer()]] - code - src/components/PostComposer.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
+- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
+- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
+- [[Tab_4]] - code - src/components/ProfileFeed.tsx
+- [[add()_2]] - code - src/components/PostComposer.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[createPost()]] - code - src/data/social.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[empty()]] - code - src/components/ProfileFeed.tsx
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[has()]] - code - src/components/PostComposer.tsx
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_1]] - code - src/data/social.ts
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[post()]] - code - src/components/PostComposer.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_3]] - code - src/data/social.ts
+- [[section()_1]] - code - src/components/PostComposer.tsx
+- [[social.ts]] - code - src/data/social.ts
+- [[styles_43]] - code - src/components/PostComposer.tsx
+- [[styles_44]] - code - src/components/ProfileFeed.tsx
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,15 +55,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 121]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 25 edges to [[_COMMUNITY_Community 9]]
+- 24 edges to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 15]]
+- 12 edges to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[public.rooms]] - degree 25, connects to 3 communities
-- [[public.rooms_cleanup()]] - degree 9, connects to 2 communities
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
-- [[public.send_room_message()]] - degree 7, connects to 1 community
+- [[PostComposer.tsx]] - degree 53, connects to 21 communities
+- [[ProfileFeed.tsx]] - degree 45, connects to 18 communities
+- [[social.ts]] - degree 41, connects to 13 communities
+- [[ProfileFeed()]] - degree 24, connects to 9 communities
+- [[AttachPicker()]] - degree 16, connects to 5 communities

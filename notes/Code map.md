@@ -94,6 +94,7 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `TabIcon.tsx` | (comment in Vietnamese; read the file) |
 | `Tap.tsx` | Tap — the one press feel for the whole app (05/12). Same spring as the dock squish (stiffness 600, damping 28): |
 | `ThemeArt.tsx` | Small drawings on the Appearance theme tiles (Tyson approved the mockup 07/12): each theme shows what it is about — |
+| `ThemeShelf.tsx` | The shelf of style previews at the top of Settings, Appearance. |
 | `TicketPost.tsx` | A post drawn as a ticket: a body and a stub (the small panel on the right), cut by a dashed tear line with a |
 | `TopCluster.tsx` | The filter + avatar capsule that floats at the top right of Library and Home (07/12). It stays where it is while the |
 | `UpdateNotice.tsx` | One-off popup for Android users still on the 1.1.0 APK: that build crashes when skipping songs with |

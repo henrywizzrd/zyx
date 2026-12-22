@@ -8,7 +8,6 @@
 - Library redesign from the approved mock: not built yet. Where the old Profile tab's posts go is undecided (Posts chip dropped for now).
 - Concert hall: add a "Classic" level with the old plain hall sound, or not.
 - Donation row 8 ("Bao dung"): is that the sender's name.
-- Theme picker layout: A, B or C (`mock/theme-picker-options.png`).
 - Santa and the reindeer: on hold, not in the app.
-- To check on a phone: the first speed change after `b6a03951`; Frame player (a pull that starts on a button must not press it, the sung line centred, smoothness on Android); the Fireplace door on a real Android phone.
+- To check on a phone: the first speed change after `b6a03951`; Frame player (a pull that starts on a button must not press it, the sung line centred, smoothness on Android, turning the phone with the lyrics open); the theme shelf (swipe, snapping on Android, the pause when a style is put on); the Fireplace door on a real Android phone.
 - Whether to log what the app was doing at each JS stall (about 60% of the stalled time has no known cause).

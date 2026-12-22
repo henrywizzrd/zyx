@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
 community: "Community 2"
-location: "L66"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # open()
 
 ## Connections
-- [[WrapPill()]] - `contains` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

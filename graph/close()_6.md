@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
 community: "Community 9"
-location: "L330"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,7 @@ tags:
 # close()
 
 ## Connections
-- [[FloatPopup()]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[pick()_10]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

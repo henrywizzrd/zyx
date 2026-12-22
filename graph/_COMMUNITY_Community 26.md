@@ -1,60 +1,57 @@
 ---
 type: community
-members: 47
+members: 44
 ---
 
 # Community 26
 
-**Members:** 47 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[AG]] - code - src/components/Glass.tsx
-- [[AppleGlass()]] - code - src/components/Glass.tsx
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[EDGE_1]] - code - src/components/Glass.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[Glass.tsx]] - code - src/components/Glass.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[GlassInsideCtx]] - code - src/components/Glass.tsx
-- [[GlassNowCtx]] - code - src/components/Glass.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[LG]] - code - src/components/Glass.tsx
-- [[LGModule]] - code - src/components/Glass.tsx
-- [[MaskedView_6]] - code - src/components/Glass.tsx
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[NoLensCtx]] - code - src/components/Glass.tsx
-- [[PageBornCtx]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Props_5]] - code - src/components/kit/Blur.tsx
-- [[Rect]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_4]] - code - src/components/PlayerTransition.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
-- [[glassShadow()]] - code - src/components/Glass.tsx
-- [[playerProgress]] - code - src/components/PlayerTransition.tsx
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[ref_expo_blur]] - concept
-- [[ref_expo_glass_effect]] - concept
-- [[ring()]] - code - src/components/Glass.tsx
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[styles_42]] - code - src/components/PlayerTransition.tsx
-- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
+- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_1]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
+- [[Piece()]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS]] - code - src/components/AudioModeSheet.tsx
+- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_1]] - code - src/components/AudioModeSheet.tsx
+- [[emit()]] - code - src/player/sleepTimer.ts
+- [[finish()_3]] - code - src/components/AudioModeSheet.tsx
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[phone()]] - code - src/components/AudioModeSheet.tsx
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[ref_react_airplay]] - concept
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_2]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
+- [[styles_32]] - code - src/components/AudioModeSheet.tsx
+- [[subs_7]] - code - src/components/AudioModeSheet.tsx
+- [[subs_8]] - code - src/player/sleepTimer.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,64 +61,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 1]]
-- 20 edges to [[_COMMUNITY_Community 11]]
-- 18 edges to [[_COMMUNITY_Community 14]]
-- 17 edges to [[_COMMUNITY_Community 8]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 49]]
+- 24 edges to [[_COMMUNITY_Community 85]]
+- 15 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 72]]
 - 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[Glass.tsx]] - degree 118, connects to 40 communities
-- [[glassShadow()]] - degree 49, connects to 24 communities
-- [[PlayerTransition.tsx]] - degree 60, connects to 21 communities
-- [[Blur.tsx]] - degree 23, connects to 10 communities
-- [[PlayerTransition()]] - degree 18, connects to 7 communities
+- [[AudioModeSheet.tsx]] - degree 69, connects to 22 communities
+- [[Stack()]] - degree 29, connects to 7 communities
+- [[sleepTimer.ts]] - degree 21, connects to 6 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
+- [[useSleepTimerSheet()]] - degree 13, connects to 4 communities

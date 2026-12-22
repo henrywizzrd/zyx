@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 83"
-location: "L186"
+community: "Community 8"
+location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_8

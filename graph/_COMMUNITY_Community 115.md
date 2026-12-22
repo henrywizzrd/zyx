@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 115
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
-- [[capKey()]] - code - src/screens/MuseumScreen.tsx
-- [[cell()]] - code - src/screens/MuseumScreen.tsx
-- [[dayKey()]] - code - src/screens/MuseumScreen.tsx
-- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
-- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[RequestableTab]] - code - src/nav/homeEvents.ts
+- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[emitTabShown()]] - code - src/nav/homeEvents.ts
+- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
+- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
+- [[onTabRequest()]] - code - src/nav/homeEvents.ts
+- [[requestTab()]] - code - src/nav/homeEvents.ts
+- [[shownSubs]] - code - src/nav/homeEvents.ts
+- [[subs_4]] - code - src/nav/homeEvents.ts
+- [[tabSubs]] - code - src/nav/homeEvents.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,24 +27,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[MuseumScreen()]] - degree 31, connects to 14 communities
-- [[cell()]] - degree 7, connects to 2 communities
-- [[getListeningStreak()]] - degree 4, connects to 2 communities
-- [[getMuseumMonth()]] - degree 4, connects to 2 communities
-- [[pickFor()]] - degree 4, connects to 1 community
+- [[requestTab()]] - degree 9, connects to 6 communities
+- [[homeEvents.ts]] - degree 15, connects to 5 communities
+- [[findFriends()]] - degree 3, connects to 2 communities

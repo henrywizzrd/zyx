@@ -1,18 +1,19 @@
 ---
 type: community
-members: 5
+members: 6
 ---
 
 # Community 132
 
-**Members:** 5 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[apply()]] - code - src/player/crossfade.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners]] - code - src/player/crossfade.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[useCrossfade()]] - code - src/player/crossfade.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,7 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community
+- [[crossfade.ts]] - degree 10, connects to 4 communities
+- [[useCrossfade()]] - degree 3, connects to 2 communities
+- [[audio()]] - degree 3, connects to 1 community
+- [[setCrossfade()]] - degree 3, connects to 1 community

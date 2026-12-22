@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 37"
+community: "Community 38"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_38
 ---
 
 # ref_assets_frames_midnight_butterfly_432_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_37
+#graphify/concept #graphify/EXTRACTED #community/Community_38

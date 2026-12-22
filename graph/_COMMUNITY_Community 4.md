@@ -1,92 +1,93 @@
 ---
 type: community
-members: 79
+members: 80
 ---
 
 # Community 4
 
-**Members:** 79 nodes
+**Members:** 80 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[draw()]] - code - src/components/glass/backdrop.tsx
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[f()_3]] - code - src/theme/effects/scenes.ts
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[ref_shopify_react_native_skia]] - concept
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_2]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[Bridge]] - code - src/data/rooms.ts
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[Entry]] - code - src/data/rooms.ts
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[Pulse()_1]] - code - src/components/Skeleton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[Status]] - code - src/data/rooms.ts
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[close()_2]] - code - src/components/ReactButton.tsx
+- [[create()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notify()]] - code - src/data/rooms.ts
+- [[onReaction()]] - code - src/data/rooms.ts
+- [[open()_8]] - code - src/data/rooms.ts
+- [[open()_9]] - code - src/screens/LiveTabScreen.tsx
+- [[pick()_7]] - code - src/components/ReactButton.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[release()_2]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_4]] - code - src/data/rooms.ts
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()]] - code - src/components/ReactButton.tsx
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -96,47 +97,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 20]]
-- 19 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 120]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 44 edges to [[_COMMUNITY_Community 2]]
+- 22 edges to [[_COMMUNITY_Community 43]]
+- 11 edges to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 70, connects to 28 communities
-- [[ref_shopify_react_native_skia]] - degree 27, connects to 16 communities
-- [[Ambient.tsx]] - degree 76, connects to 7 communities
-- [[backdrop.tsx]] - degree 25, connects to 6 communities
-- [[useCoverTint()]] - degree 14, connects to 5 communities
+- [[rooms.ts]] - degree 68, connects to 14 communities
+- [[ReactButton.tsx]] - degree 27, connects to 10 communities
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[Skeleton.tsx]] - degree 11, connects to 7 communities
+- [[playClock]] - degree 7, connects to 6 communities

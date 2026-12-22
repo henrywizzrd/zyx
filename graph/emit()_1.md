@@ -18,6 +18,6 @@ tags:
 - [[downloadAll()]] - `calls` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
 - [[removeDownload()]] - `calls` [EXTRACTED]
-- [[worker()_1]] - `calls` [EXTRACTED]
+- [[worker()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_42

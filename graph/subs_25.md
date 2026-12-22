@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/presence.ts"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 97"
-location: "L16"
+community: "Community 94"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_94
 ---
 
 # subs
 
 ## Connections
-- [[presence.ts]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_94

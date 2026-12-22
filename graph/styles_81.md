@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/OfflineBanner.tsx"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
 community: "Community 7"
-location: "L37"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
+- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

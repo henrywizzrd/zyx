@@ -1,21 +1,17 @@
 ---
-source_file: "src/theme/effects/leaves.ts"
+source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 20"
-location: "L5"
+community: "Community 1"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_1
 ---
 
 # f()
 
 ## Connections
-- [[almond()]] - `calls` [EXTRACTED]
-- [[leaves.ts]] - `contains` [EXTRACTED]
-- [[midrib()]] - `calls` [EXTRACTED]
-- [[serrated()]] - `calls` [EXTRACTED]
-- [[sideVeins()]] - `calls` [EXTRACTED]
+- [[hsl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_1

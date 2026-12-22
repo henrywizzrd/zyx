@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 128
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
+- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,19 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[LiveTabScreen()]] - degree 22, connects to 10 communities
-- [[join()]] - degree 4, connects to 1 community
-- [[goLive()]] - degree 2, connects to 1 community
+- [[VinylProps]] - degree 7, connects to 1 community

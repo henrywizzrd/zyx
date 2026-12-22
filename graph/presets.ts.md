@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/presets.ts"
 type: "code"
-community: "Community 19"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_13
 ---
 
 # presets.ts
@@ -15,7 +15,7 @@ tags:
 - [[AMBIENT_PRESETS]] - `contains` [EXTRACTED]
 - [[AmbientPresetId]] - `contains` [EXTRACTED]
 - [[LookStep.tsx]] - `imports_from` [EXTRACTED]
-- [[PRESETS_1]] - `contains` [EXTRACTED]
+- [[PRESETS]] - `contains` [EXTRACTED]
 - [[PRESET_ORDER]] - `contains` [EXTRACTED]
 - [[Palette]] - `contains` [EXTRACTED]
 - [[ThemeArt.tsx]] - `imports_from` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_13

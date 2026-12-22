@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 133
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[set()_1]] - code - src/theme/a11y.ts
+- [[start()]] - code - src/theme/a11y.ts
+- [[state_1]] - code - src/theme/a11y.ts
+- [[subs_5]] - code - src/theme/a11y.ts
+- [[subscribe()_1]] - code - src/theme/a11y.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[a11y.ts]] - degree 11, connects to 4 communities
+- [[subscribe()_1]] - degree 3, connects to 1 community

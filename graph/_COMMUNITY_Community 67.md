@@ -1,37 +1,39 @@
 ---
 type: community
-members: 24
+members: 26
 ---
 
 # Community 67
 
-**Members:** 24 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[MaskedView_11]] - code - src/screens/ArtistScreen.tsx
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[inflight_1]] - code - src/music/genreCache.ts
-- [[key()_2]] - code - src/music/genreCache.ts
-- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[mem_2]] - code - src/music/genreCache.ts
-- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
-- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
-- [[play()_4]] - code - src/components/AlexBubble.tsx
-- [[playGenre()]] - code - src/screens/GenreScreen.tsx
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[toTrack()]] - code - src/music/lazy.ts
-- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_1]] - code - src/debug/perfFlags.ts
+- [[set()_7]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_3]] - code - src/debug/bench.ts
+- [[subs_21]] - code - src/debug/bench.ts
+- [[subs_22]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,40 +43,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 1]]
-- 16 edges to [[_COMMUNITY_Community 46]]
-- 13 edges to [[_COMMUNITY_Community 39]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 53]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 23]]
 - 7 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 79]]
 - 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[ytmusic()]] - degree 51, connects to 19 communities
-- [[toTrack()]] - degree 38, connects to 16 communities
-- [[ArtistScreen()]] - degree 35, connects to 14 communities
-- [[genreCache.ts]] - degree 19, connects to 8 communities
-- [[Shelf]] - degree 5, connects to 4 communities
+- [[perfFlags.ts]] - degree 30, connects to 11 communities
+- [[bench.ts]] - degree 26, connects to 7 communities
+- [[runBench()]] - degree 8, connects to 3 communities
+- [[setPerfFlag()]] - degree 5, connects to 3 communities
+- [[resetPerfFlags()]] - degree 4, connects to 2 communities

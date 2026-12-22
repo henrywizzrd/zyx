@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 100"
+community: "Community 2"
 location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_2
 ---
 
 # getPlaylists()
@@ -16,7 +16,7 @@ tags:
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports` [EXTRACTED]
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[getLibrary()]] - `calls` [EXTRACTED]
 - [[getPlaylist()]] - `calls` [EXTRACTED]
 - [[library.ts]] - `imports` [EXTRACTED]
-- [[myPlaylists()_1]] - `calls` [EXTRACTED]
+- [[myPlaylists()]] - `calls` [EXTRACTED]
 - [[myTracks()]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `calls` [EXTRACTED]
 - [[playlistItems()]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[songItems()]] - `calls` [EXTRACTED]
 - [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_2

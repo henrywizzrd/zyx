@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 36"
+community: "Community 21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_21
 ---
 
 # ref_expo_sqlite
 
 ## Connections
-- [[open()_8]] - `imports_from` [EXTRACTED]
+- [[open()_3]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_21

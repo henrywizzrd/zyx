@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 37"
 location: "L963"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_37
 ---
 
 # useDiscStyle()
@@ -20,4 +20,4 @@ tags:
 - [[swapDX()]] - `calls` [EXTRACTED]
 - [[swapDY()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_37

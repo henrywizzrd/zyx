@@ -1,80 +1,85 @@
 ---
 type: community
-members: 67
+members: 72
 ---
 
 # Community 9
 
-**Members:** 67 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[AText]] - code - src/components/T.tsx
-- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
-- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
-- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
-- [[CloseIcon()]] - code - src/components/PopKit.tsx
-- [[CoverBox()_1]] - code - src/components/PopKit.tsx
-- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
-- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
-- [[Digit()]] - code - src/components/PopKit.tsx
-- [[FloatPopup()]] - code - src/components/PopKit.tsx
-- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[ActionRow()]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[BentoTile()]] - code - src/components/ActionSheet.tsx
+- [[Card_1]] - code - src/components/ThemeShelf.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[ChipsRow()]] - code - src/components/ActionSheet.tsx
+- [[CoverBox()_1]] - code - src/screens/LibraryScreen.tsx
+- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
 - [[HomeBento]] - code - src/components/HomeBento.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
 - [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[InputBody()]] - code - src/components/ActionSheet.tsx
+- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
 - [[PopButton()_1]] - code - src/components/PopKit.tsx
-- [[PopCard()]] - code - src/components/PopKit.tsx
-- [[PopInput()]] - code - src/components/PopKit.tsx
-- [[PopKit.tsx]] - code - src/components/PopKit.tsx
-- [[PopupHeader()]] - code - src/components/PopKit.tsx
-- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
-- [[RollingNumber()]] - code - src/components/PopKit.tsx
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
-- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
+- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
+- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
+- [[Scanner()]] - code - src/components/QrScanner.tsx
 - [[Seg()_5]] - code - src/screens/LogOverview.tsx
-- [[TABLES]] - code - src/i18n/index.ts
-- [[TABS_2]] - code - src/components/HomeBento.tsx
 - [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[Tap()_1]] - code - src/components/Tap.tsx
+- [[Text()]] - code - src/components/T.tsx
+- [[ThemeShelf()]] - code - src/components/ThemeShelf.tsx
+- [[Thumb()_1]] - code - src/components/ActionSheet.tsx
 - [[ViewToggle()]] - code - src/screens/LogOverview.tsx
-- [[alpha()_1]] - code - src/components/PopKit.tsx
-- [[canCopy()]] - code - src/components/PopKit.tsx
-- [[close()_6]] - code - src/components/PopKit.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyText()]] - code - src/components/PopKit.tsx
-- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
+- [[again()]] - code - src/components/QrScanner.tsx
+- [[btn()_4]] - code - src/components/QrScanner.tsx
+- [[card()_4]] - code - src/components/AccountDrawer.tsx
+- [[cleanTag()_1]] - code - src/components/ProfileEditSheet.tsx
+- [[close()_5]] - code - src/components/AccountDrawer.tsx
+- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
 - [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[fmtDur()]] - code - src/components/RoomPopups.tsx
-- [[hhmm()]] - code - src/components/RoomPopups.tsx
-- [[i18nindex.ts]] - code - src/i18n/index.ts
-- [[inner()]] - code - src/components/PopKit.tsx
-- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_haptics]] - concept
-- [[reserveRoomCode()]] - code - src/data/rooms.ts
-- [[row()_7]] - code - src/components/RoomPopups.tsx
-- [[sameGroup()]] - code - src/components/RoomPopups.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[sig()_1]] - code - src/components/RoomPopups.tsx
-- [[squareRadius()]] - code - src/components/Glass.tsx
-- [[styles_95]] - code - src/components/HomeBento.tsx
-- [[styles_96]] - code - src/components/PopKit.tsx
-- [[styles_97]] - code - src/screens/CreateRoomScreen.tsx
-- [[styles_98]] - code - src/screens/LogOverview.tsx
-- [[toggle()_3]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_4]] - code - src/screens/CreateRoomScreen.tsx
-- [[useTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[finish()_6]] - code - src/components/AccountDrawer.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[go()_3]] - code - src/components/AccountDrawer.tsx
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mini()_1]] - code - src/components/AccountDrawer.tsx
+- [[nameOf()_2]] - code - src/components/ThemeShelf.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()_2]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_3]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()_2]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_3]] - code - src/components/ActionSheet.tsx
+- [[option()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()_10]] - code - src/components/RoomCoverPicker.tsx
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
+- [[row()_6]] - code - src/components/AccountDrawer.tsx
+- [[row()_7]] - code - src/components/PostComposer.tsx
+- [[save()_2]] - code - src/components/ProfileEditSheet.tsx
+- [[seg()_3]] - code - src/components/EqualizerPanel.tsx
+- [[seg()_4]] - code - src/components/QueueSheet.tsx
+- [[segment()]] - code - src/components/SoundSheet.tsx
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_96]] - code - src/components/ProfileEditSheet.tsx
+- [[submit()]] - code - src/components/ActionSheet.tsx
+- [[tabBtn()]] - code - src/components/PostComposer.tsx
+- [[tabBtn()_1]] - code - src/components/ProfileFeed.tsx
+- [[tabBtn()_2]] - code - src/screens/UserScreen.tsx
+- [[tap()_2]] - code - src/screens/LibraryScreen.tsx
+- [[tile()_4]] - code - src/components/AccountDrawer.tsx
+- [[titleBar()]] - code - src/components/ActionSheet.tsx
+- [[useT()]] - code - src/i18n/index.ts
+- [[wide()]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -84,84 +89,82 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 117 edges to [[_COMMUNITY_Community 0]]
-- 54 edges to [[_COMMUNITY_Community 11]]
-- 45 edges to [[_COMMUNITY_Community 31]]
-- 34 edges to [[_COMMUNITY_Community 1]]
-- 31 edges to [[_COMMUNITY_Community 3]]
-- 27 edges to [[_COMMUNITY_Community 38]]
-- 26 edges to [[_COMMUNITY_Community 10]]
-- 24 edges to [[_COMMUNITY_Community 47]]
-- 20 edges to [[_COMMUNITY_Community 23]]
-- 16 edges to [[_COMMUNITY_Community 28]]
-- 16 edges to [[_COMMUNITY_Community 26]]
-- 15 edges to [[_COMMUNITY_Community 8]]
-- 15 edges to [[_COMMUNITY_Community 25]]
-- 14 edges to [[_COMMUNITY_Community 6]]
-- 14 edges to [[_COMMUNITY_Community 7]]
-- 12 edges to [[_COMMUNITY_Community 12]]
-- 12 edges to [[_COMMUNITY_Community 32]]
-- 11 edges to [[_COMMUNITY_Community 35]]
-- 10 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 53]]
-- 8 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 7 edges to [[_COMMUNITY_Community 76]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 80]]
+- 80 edges to [[_COMMUNITY_Community 3]]
+- 67 edges to [[_COMMUNITY_Community 2]]
+- 51 edges to [[_COMMUNITY_Community 7]]
+- 39 edges to [[_COMMUNITY_Community 15]]
+- 38 edges to [[_COMMUNITY_Community 12]]
+- 34 edges to [[_COMMUNITY_Community 6]]
+- 32 edges to [[_COMMUNITY_Community 39]]
+- 30 edges to [[_COMMUNITY_Community 40]]
+- 29 edges to [[_COMMUNITY_Community 24]]
+- 28 edges to [[_COMMUNITY_Community 17]]
+- 26 edges to [[_COMMUNITY_Community 1]]
+- 25 edges to [[_COMMUNITY_Community 34]]
+- 21 edges to [[_COMMUNITY_Community 25]]
+- 20 edges to [[_COMMUNITY_Community 8]]
+- 17 edges to [[_COMMUNITY_Community 77]]
+- 17 edges to [[_COMMUNITY_Community 54]]
+- 17 edges to [[_COMMUNITY_Community 79]]
+- 17 edges to [[_COMMUNITY_Community 43]]
+- 17 edges to [[_COMMUNITY_Community 46]]
+- 16 edges to [[_COMMUNITY_Community 32]]
+- 15 edges to [[_COMMUNITY_Community 84]]
+- 15 edges to [[_COMMUNITY_Community 26]]
+- 14 edges to [[_COMMUNITY_Community 45]]
+- 13 edges to [[_COMMUNITY_Community 74]]
+- 12 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 41]]
+- 11 edges to [[_COMMUNITY_Community 63]]
+- 11 edges to [[_COMMUNITY_Community 31]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 11 edges to [[_COMMUNITY_Community 73]]
+- 10 edges to [[_COMMUNITY_Community 85]]
+- 10 edges to [[_COMMUNITY_Community 47]]
+- 10 edges to [[_COMMUNITY_Community 66]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 94]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 48]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 108]]
+- 7 edges to [[_COMMUNITY_Community 118]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 78]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 117]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 91]]
 - 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 - 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[useTheme()]] - degree 303, connects to 58 communities
-- [[i18nindex.ts]] - degree 97, connects to 47 communities
-- [[CreateRoomScreen.tsx]] - degree 67, connects to 23 communities
-- [[CreateRoomPopup.tsx]] - degree 46, connects to 18 communities
-- [[PopKit.tsx]] - degree 54, connects to 15 communities
+- [[Text()]] - degree 350, connects to 63 communities
+- [[Tap()_1]] - degree 266, connects to 56 communities
+- [[useT()]] - degree 224, connects to 56 communities
+- [[AccountDrawer()]] - degree 31, connects to 12 communities
+- [[ProfileEditSheet.tsx]] - degree 23, connects to 12 communities

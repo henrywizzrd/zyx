@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 00:30)
+## Where it stands (2026-12-23, 01:15)
 
-- `lab` on GitHub is at `3c8af813`, published as a Lab update for iOS and Android. Two commits are local only and wait for the owner's word to push: `71f661db` (Frame player: the left pill button opens the lyrics) and `b6a03951` (speed change). `graph/` is built from `b6a03951`, so it is two commits ahead of GitHub.
+- `lab` is at `d808c1ec`, everything pushed and published as a Lab update; nothing waits locally. `graph/` is built from it.
 - Styles on Lab: Default (glass), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
@@ -11,11 +11,10 @@
 
 ## Next, in order
 
-1. Push `71f661db` and `b6a03951` when the owner says so.
-2. Theme picker: five styles no longer fit the one-row switch (`KindSwitch` in `src/screens/ThemeStudioScreen.tsx`). Three layouts were sent (`mock/theme-picker-options.png`: A swipe through large previews, B grid of previews then a page per theme, C one row that opens a list). Wait for his choice, then build.
-3. v1.4.1 announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
-4. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
-5. To check on a real phone: see [[Open items]].
+1. Wait for the owner's verdict from his phone on what went out in `d808c1ec`: sideways Frame player, theme shelf, speed change, lyrics button.
+2. v1.4.1 announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
+3. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
+4. To check on a real phone: see [[Open items]].
 
 ## Log
 
@@ -27,6 +26,8 @@
 - Home is built in steps (`useBuildSteps`, `66e054e0`): three sections at once, the rest one by one 60 ms apart. In a browser at 4x CPU slowdown the longest stall went from about 520 to 450 ms; the gain on a phone is not measured.
 - Rust was looked at and not taken: in 20 recent device logs (508 stalls) drawing made up about 40% of the stalled time, song links about 1%, and about 60% had no known cause. Offered, not decided: log what the app was doing at each stall.
 - Frame player (`src/screens/FramePlayer.tsx`, `1643ad9c`, `183d4f64`, `3c8af813`, `71f661db`): square cover with the time running round it, background from the cover's colours (`src/theme/coverGradient.ts`), volume left, lyrics in the middle, five buttons right, a pill with lyrics, sound and queue. Tapping the lyrics shrinks the cover into the corner. A pull down closes the player from anywhere except the lyrics, the time line and the volume.
+- Frame player sideways (`69902200`): layout 1 of `mock/player-landscape.png`, chosen by the owner. Same parts in the same order, all in `FramePlayer.tsx` under `land`; the look is now offered sideways too (`looks` in `NowPlayingScreen.tsx`).
+- Theme picker (`d808c1ec`): layout A, `src/components/ThemeShelf.tsx`, replaces the one-row `KindSwitch`. Pictures are screenshots in `assets/themes` (light and dark); a new style needs an entry in `SHELF` and two pictures. Swiping only looks, the button puts the style on. The large pictures shrink so the small ones stay above the mini player.
 - Speed change from the plain player (`src/player/fxEngine.ts`, `b6a03951`). Reported by the owner with a log. Cause: the main player took the new speed at once, at the old pitch, and the effects took over about two seconds later, so one tap gave three steps (tempo jumps, volume dips, pitch jumps); a second pick in between opened the source again. Now the song keeps its speed until the effects are running, the sound moves over, and tempo and pitch glide together. If the effects need more than 2.5 s the main player takes the speed alone. Checked by running the real engine against a pretend player and library (first tap, quick taps, slow download, refused link, back to normal), not on a phone.
 
 ### 2026-12-21: Cartoon style mock, donations, Concert hall compared
