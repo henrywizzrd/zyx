@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 109"
-location: "L122"
+community: "Community 0"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[HallPanel.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 1"
+community: "Community 7"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_7
 ---
 
 # PLACE_GAP
@@ -16,4 +16,4 @@ tags:
 - [[collection.ts]] - `contains` [EXTRACTED]
 - [[globeTexture.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,56 +1,53 @@
 ---
 type: community
-members: 43
+members: 40
 ---
 
 # Community 29
 
-**Members:** 43 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[host]] - code
-- [[m_1]] - code
-- [[me]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[Stage_1]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[choose()]] - code - src/components/CountryPicker.tsx
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[finish()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[go()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_6]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_54]] - code - src/screens/onboarding/Flow.tsx
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,15 +57,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 124]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 21 edges to [[_COMMUNITY_Community 42]]
+- 15 edges to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 98]]
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 79]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[public.rooms]] - degree 25, connects to 3 communities
-- [[public.rooms_cleanup()]] - degree 9, connects to 2 communities
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
-- [[public.send_room_message()]] - degree 7, connects to 1 community
+- [[Flow.tsx]] - degree 49, connects to 9 communities
+- [[AuthGate.tsx]] - degree 29, connects to 8 communities
+- [[about.ts]] - degree 23, connects to 6 communities
+- [[AuthGate()]] - degree 15, connects to 5 communities
+- [[AboutFlow()]] - degree 22, connects to 4 communities

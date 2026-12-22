@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 86"
+community: "Community 36"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_36
 ---
 
 # LayerCtx
@@ -17,4 +17,4 @@ tags:
 - [[dot-take()]] - `method` [EXTRACTED]
 - [[GlassLayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_36

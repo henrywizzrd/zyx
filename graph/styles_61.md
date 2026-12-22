@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 30"
 location: "L871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_30
 ---
 
 # styles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_30

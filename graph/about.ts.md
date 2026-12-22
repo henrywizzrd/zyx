@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/about.ts"
 type: "code"
-community: "Community 31"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_29
 ---
 
 # about.ts
@@ -31,9 +31,9 @@ tags:
 - [[pushAbout()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[saveAbout()]] - `contains` [EXTRACTED]
-- [[sb()_2]] - `contains` [EXTRACTED]
+- [[sb()_6]] - `contains` [EXTRACTED]
 - [[setCountry()]] - `imports` [EXTRACTED]
 - [[useAboutDone()]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_29

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 24"
-location: "L72"
+community: "Community 1"
+location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_1
 ---
 
 # withAlpha()
 
 ## Connections
-- [[LibraryScreen()]] - `calls` [EXTRACTED]
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[PostCard()]] - `calls` [EXTRACTED]
+- [[PostCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_1

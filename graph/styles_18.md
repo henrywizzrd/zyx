@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 17"
-location: "L339"
+community: "Community 0"
+location: "L444"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ProfileHeroCard.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 56"
-location: "L29"
+community: "Community 35"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_35
 ---
 
 # Icon
 
 ## Connections
-- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_35

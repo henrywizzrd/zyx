@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MuseumScreen.tsx"
+source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 74"
-location: "L343"
+community: "Community 67"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_67
 ---
 
 # styles
 
 ## Connections
-- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
+- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_67

@@ -1,43 +1,39 @@
 ---
 type: community
-members: 30
+members: 26
 ---
 
 # Community 58
 
-**Members:** 30 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.post_rows()_2]] - code - supabase/006_reposts_shared.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[Cell()_1]] - code - src/components/AppleDock.tsx
+- [[LENS_1]] - code - src/components/AppleDock.tsx
+- [[SNAP_1]] - code - src/components/AppleDock.tsx
+- [[SNAP_2]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_2]] - code - src/components/AppleDock.tsx
+- [[SQUISH_3]] - code - src/components/AppleDockLand.tsx
+- [[Tab_3]] - code - src/components/AppleDock.tsx
+- [[Tab_4]] - code - src/components/AppleDockLand.tsx
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
+- [[playerProgress]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[styles_82]] - code - src/components/AppleDock.tsx
+- [[styles_83]] - code - src/components/AppleDockLand.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,17 +43,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 98]]
-- 6 edges to [[_COMMUNITY_Community 105]]
-- 6 edges to [[_COMMUNITY_Community 124]]
-- 5 edges to [[_COMMUNITY_Community 134]]
-- 5 edges to [[_COMMUNITY_Community 135]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 36 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 76]]
+- 8 edges to [[_COMMUNITY_Community 106]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 113]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 6 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 1 community
+- [[AppleDock.tsx]] - degree 67, connects to 21 communities
+- [[AppleDockLand.tsx]] - degree 45, connects to 15 communities
+- [[AppleDockLand()]] - degree 15, connects to 8 communities
+- [[playerProgress]] - degree 8, connects to 6 communities
+- [[prewarmPlayer()]] - degree 9, connects to 5 communities

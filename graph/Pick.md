@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 0"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_0
 ---
 
 # Pick
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_0

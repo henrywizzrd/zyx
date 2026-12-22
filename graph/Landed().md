@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 5"
 location: "L1530"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_5
 ---
 
 # Landed()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[Bars()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
 - [[Gap()]] - `calls` [EXTRACTED]
@@ -26,11 +26,11 @@ tags:
 - [[WrapScreen.tsx]] - `indirect_call` [INFERRED]
 - [[classOf()]] - `calls` [EXTRACTED]
 - [[handle()]] - `calls` [EXTRACTED]
-- [[num()]] - `calls` [EXTRACTED]
+- [[num()_1]] - `calls` [EXTRACTED]
 - [[peakOf()]] - `calls` [EXTRACTED]
 - [[stat()]] - `contains` [EXTRACTED]
 - [[useLand()]] - `calls` [EXTRACTED]
 - [[usePal()]] - `calls` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_5

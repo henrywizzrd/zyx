@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 6"
-location: "L236"
+community: "Community 4"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
+- [[GlassLab.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_4

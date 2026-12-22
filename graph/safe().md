@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 21"
-location: "L160"
+community: "Community 10"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_10
 ---
 
 # safe()
@@ -44,6 +44,7 @@ tags:
 - [[importLibrary()]] - `calls` [EXTRACTED]
 - [[isLibraryEmpty()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
+- [[libraryMark()]] - `calls` [EXTRACTED]
 - [[playlistHas()]] - `calls` [EXTRACTED]
 - [[recordPlay()]] - `calls` [EXTRACTED]
 - [[removeFromPlaylist()]] - `calls` [EXTRACTED]
@@ -59,4 +60,4 @@ tags:
 - [[setSaved()]] - `calls` [EXTRACTED]
 - [[wrapReady()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_10

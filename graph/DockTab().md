@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 63"
+community: "Community 118"
 location: "L227"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_118
 ---
 
 # DockTab()
@@ -17,4 +17,4 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_118

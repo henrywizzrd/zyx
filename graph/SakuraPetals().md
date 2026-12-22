@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 87"
 location: "L615"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_87
 ---
 
 # SakuraPetals()
@@ -17,10 +17,10 @@ tags:
 - [[bakeSheet()]] - `calls` [EXTRACTED]
 - [[pickEffect()]] - `calls` [EXTRACTED]
 - [[rgb01()]] - `indirect_call` [INFERRED]
-- [[rnd()_2]] - `calls` [EXTRACTED]
+- [[rnd()_3]] - `calls` [EXTRACTED]
 - [[scaled()]] - `calls` [EXTRACTED]
 - [[useAmbientClock()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[whitePaint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_87

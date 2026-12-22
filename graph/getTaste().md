@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 35"
-location: "L376"
+community: "Community 19"
+location: "L379"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_19
 ---
 
 # getTaste()
@@ -18,4 +18,4 @@ tags:
 - [[safe()]] - `calls` [EXTRACTED]
 - [[suggestNext()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_19

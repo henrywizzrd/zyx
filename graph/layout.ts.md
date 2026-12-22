@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 14"
+community: "Community 78"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_78
 ---
 
 # layout.ts
@@ -33,14 +33,14 @@ tags:
 - [[MiniRect]] - `contains` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Position]] - `imports` [EXTRACTED]
-- [[Rect]] - `contains` [EXTRACTED]
+- [[Rect_3]] - `contains` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[STACK_GAP]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
-- [[clamp()]] - `contains` [EXTRACTED]
+- [[clamp()_1]] - `contains` [EXTRACTED]
 - [[computeLayout()]] - `contains` [EXTRACTED]
 - [[dockCell()]] - `contains` [EXTRACTED]
 - [[dockRect()]] - `contains` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[isVertical()]] - `contains` [EXTRACTED]
 - [[landDockStrip()]] - `contains` [EXTRACTED]
 - [[miniSize()]] - `contains` [EXTRACTED]
-- [[place()]] - `contains` [EXTRACTED]
+- [[place()_1]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[resolveMini()]] - `contains` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[targetPosition()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
-- [[useFrame()]] - `contains` [EXTRACTED]
+- [[useFrame()_1]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_78

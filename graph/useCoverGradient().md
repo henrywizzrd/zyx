@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 36"
+community: "Community 109"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_109
 ---
 
 # useCoverGradient()
@@ -19,4 +19,4 @@ tags:
 - [[coverGradient()]] - `calls` [EXTRACTED]
 - [[coverGradient.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_109

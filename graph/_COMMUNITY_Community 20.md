@@ -1,67 +1,59 @@
 ---
 type: community
-members: 54
+members: 46
 ---
 
 # Community 20
 
-**Members:** 54 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[BACK]] - code - src/screens/FireplacePlayer.tsx
-- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
-- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
-- [[COVER]] - code - src/screens/FireplacePlayer.tsx
-- [[CUT]] - code - src/screens/FireplacePlayer.tsx
-- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
-- [[Door()]] - code - src/screens/FireplacePlayer.tsx
-- [[FACE()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[FB]] - code - src/screens/FireplacePlayer.tsx
-- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
-- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
-- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
-- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
-- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
-- [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[candle()]] - code - src/screens/FireplacePlayer.tsx
-- [[capL()]] - code - src/screens/FireplacePlayer.tsx
-- [[carved()]] - code - src/screens/FireplacePlayer.tsx
-- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()]] - code - src/screens/FireplacePlayer.tsx
-- [[drop()]] - code - src/screens/FireplacePlayer.tsx
-- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
-- [[flames()]] - code - src/screens/FireplacePlayer.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[readTime()]] - code - src/components/LyricsView.tsx
-- [[ref_assets_cartoon_door_jpg]] - concept
-- [[ref_assets_cartoon_fp_btns_on_png]] - concept
-- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
-- [[ref_assets_cartoon_fp_btns_play_png]] - concept
-- [[ref_assets_cartoon_fp_logs_png]] - concept
-- [[ref_assets_cartoon_fp_room_jpg]] - concept
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
-- [[release()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_25]] - code - src/screens/FireplacePlayer.tsx
-- [[tear()]] - code - src/screens/FireplacePlayer.tsx
-- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
+- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
+- [[KINDS]] - code - src/screens/SearchScreen.tsx
+- [[MaskedView_4]] - code - src/screens/SearchScreen.tsx
+- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
+- [[Stagger()]] - code - src/components/Stagger.tsx
+- [[Stagger.tsx]] - code - src/components/Stagger.tsx
+- [[addHistory()]] - code - src/screens/SearchScreen.tsx
+- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
+- [[cached()]] - code - src/screens/SearchScreen.tsx
+- [[clear()]] - code - src/screens/SearchScreen.tsx
+- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
+- [[getRecent()]] - code - src/data/db.ts
+- [[getResults()]] - code - src/screens/SearchScreen.tsx
+- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
+- [[go()_1]] - code - src/components/search/SearchDiscover.tsx
+- [[iconFor()]] - code - src/screens/SearchScreen.tsx
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[matRow()]] - code - src/screens/SearchScreen.tsx
+- [[norm()_1]] - code - src/screens/SearchScreen.tsx
+- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
+- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
+- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
+- [[openCard()]] - code - src/screens/SearchScreen.tsx
+- [[openLib()]] - code - src/screens/SearchScreen.tsx
+- [[play()]] - code - src/screens/SearchScreen.tsx
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
+- [[runSearch()]] - code - src/screens/SearchScreen.tsx
+- [[runUsers()]] - code - src/screens/SearchScreen.tsx
+- [[searchCache]] - code - src/screens/SearchScreen.tsx
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[styles_48]] - code - src/screens/SearchScreen.tsx
+- [[suggestCache]] - code - src/screens/SearchScreen.tsx
+- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,34 +63,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 34 edges to [[_COMMUNITY_Community 0]]
+- 30 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 57]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[FireplacePlayer.tsx]] - degree 72, connects to 21 communities
-- [[FireplaceNowPlaying()]] - degree 34, connects to 10 communities
-- [[getLiveRate()]] - degree 12, connects to 5 communities
-- [[loadFonts()]] - degree 12, connects to 2 communities
-- [[btn()_1]] - degree 4, connects to 1 community
+- [[SearchScreen.tsx]] - degree 121, connects to 29 communities
+- [[SearchScreen()]] - degree 55, connects to 16 communities
+- [[useSongMenu()]] - degree 17, connects to 9 communities
+- [[useDiscover()]] - degree 14, connects to 4 communities
+- [[getRecent()]] - degree 8, connects to 4 communities

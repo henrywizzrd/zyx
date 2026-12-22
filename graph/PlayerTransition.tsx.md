@@ -1,18 +1,19 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_53
 ---
 
 # PlayerTransition.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[ActiveContext]] - `contains` [EXTRACTED]
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtSlab()]] - `imports` [EXTRACTED]
@@ -40,13 +41,13 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition()]] - `contains` [EXTRACTED]
-- [[Rect_2]] - `contains` [EXTRACTED]
-- [[SPRING_3]] - `contains` [EXTRACTED]
+- [[Rect]] - `contains` [EXTRACTED]
+- [[SPRING_4]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeTransition()]] - `imports_from` [EXTRACTED]
-- [[TransitionContext_1]] - `contains` [EXTRACTED]
+- [[TransitionContext]] - `contains` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[beginMotion()]] - `imports` [EXTRACTED]
@@ -66,11 +67,12 @@ tags:
 - [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_64]] - `contains` [EXTRACTED]
+- [[styles_81]] - `contains` [EXTRACTED]
+- [[usePlayerActive()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vinylArt]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_53

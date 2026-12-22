@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 6"
-location: "L46"
+community: "Community 85"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_85
 ---
 
 # MaskView
 
 ## Connections
-- [[LoopPost]] - `calls` [EXTRACTED]
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[CardFrame.tsx]] - `contains` [EXTRACTED]
+- [[Inside()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_85

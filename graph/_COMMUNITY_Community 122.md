@@ -1,21 +1,22 @@
 ---
 type: community
-members: 8
+members: 9
 ---
 
 # Community 122
 
-**Members:** 8 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_4]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_2]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 6 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[getGenres()]] - degree 4, connects to 2 communities
+- [[walk()]] - degree 6, connects to 1 community
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community

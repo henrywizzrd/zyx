@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Stagger.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 20"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_20
 ---
 
 # Stagger()
@@ -18,4 +18,4 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[Stagger.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_20

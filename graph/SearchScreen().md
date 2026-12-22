@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 20"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_20
 ---
 
 # SearchScreen()
@@ -17,8 +17,8 @@ tags:
 - [[DiscoverSide()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GenreTile()]] - `calls` [EXTRACTED]
-- [[MaskedView_2]] - `calls` [EXTRACTED]
-- [[Pulse()]] - `calls` [EXTRACTED]
+- [[MaskedView_4]] - `calls` [EXTRACTED]
+- [[Pulse()_1]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchFocus()]] - `calls` [EXTRACTED]
 - [[SearchRail()]] - `calls` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[onSuggestItem()]] - `contains` [EXTRACTED]
 - [[openCard()]] - `contains` [EXTRACTED]
 - [[openLib()]] - `contains` [EXTRACTED]
-- [[popEdge()_1]] - `calls` [EXTRACTED]
+- [[popEdge()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `contains` [EXTRACTED]
 - [[runSearch()]] - `contains` [EXTRACTED]
 - [[runUsers()]] - `contains` [EXTRACTED]
@@ -55,7 +55,7 @@ tags:
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useDisplayFont()]] - `calls` [EXTRACTED]
 - [[useDockCollapse()]] - `calls` [EXTRACTED]
-- [[useFrame()]] - `calls` [EXTRACTED]
+- [[useFrame()_1]] - `calls` [EXTRACTED]
 - [[useGenres()]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useLibrary()]] - `calls` [EXTRACTED]
@@ -68,4 +68,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_20

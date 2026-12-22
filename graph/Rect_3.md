@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/gridLayout.ts"
+source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 8"
-location: "L15"
+community: "Community 78"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_78
 ---
 
 # Rect
 
 ## Connections
-- [[gridLayout.ts]] - `contains` [EXTRACTED]
+- [[layout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_78

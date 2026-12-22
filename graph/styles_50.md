@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 39"
-location: "L444"
+community: "Community 24"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_24
 ---
 
 # styles
 
 ## Connections
-- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_24

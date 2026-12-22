@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 50"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_50
 ---
 
 # QueueSheet.tsx
@@ -16,7 +16,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
 - [[BlurView()]] - `imports` [EXTRACTED]
-- [[Cover()_3]] - `imports` [EXTRACTED]
+- [[Cover()_2]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DarkGlass()]] - `imports` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -25,16 +25,18 @@ tags:
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HeardItem]] - `imports` [EXTRACTED]
-- [[MaskedView_12]] - `contains` [EXTRACTED]
+- [[MaskedView_8]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueItem]] - `imports` [EXTRACTED]
-- [[QueueSheet()]] - `contains` [EXTRACTED]
+- [[QueueSheet]] - `contains` [EXTRACTED]
 - [[Reorderable()]] - `imports` [EXTRACTED]
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderableScrollView()]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_6]] - `contains` [EXTRACTED]
+- [[SPRING_3]] - `contains` [EXTRACTED]
+- [[Sheet()_1]] - `indirect_call` [INFERRED]
+- [[SheetProps]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -58,13 +60,13 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_92]] - `contains` [EXTRACTED]
+- [[styles_79]] - `contains` [EXTRACTED]
 - [[subscribeOpen()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
-- [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[usePlayerPickLater()]] - `imports` [EXTRACTED]
 - [[useQueueOpen()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
 community: "Community 8"
-location: "L227"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
+- [[AboutStep.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

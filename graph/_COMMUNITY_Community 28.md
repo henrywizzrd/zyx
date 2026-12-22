@@ -1,57 +1,53 @@
 ---
 type: community
-members: 44
+members: 40
 ---
 
 # Community 28
 
-**Members:** 44 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DockIcon()]] - code - src/components/FloatingDock.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
-- [[ICONS]] - code - src/components/FloatingDock.tsx
-- [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[LENS]] - code - src/components/AppleDock.tsx
-- [[Origin_1]] - code - src/components/FloatingDock.tsx
-- [[SNAP]] - code - src/components/AppleDock.tsx
-- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
-- [[SNAP_2]] - code - src/components/ZyxDock.tsx
-- [[SQUISH_1]] - code - src/components/AppleDock.tsx
-- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
-- [[Tab_1]] - code - src/components/AppleDock.tsx
-- [[Tab_2]] - code - src/components/AppleDockLand.tsx
-- [[Tab_3]] - code - src/components/ZyxDock.tsx
-- [[TabIcon()]] - code - src/components/TabIcon.tsx
-- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
-- [[TabId]] - code - src/theme/types.ts
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[VinylIcon()]] - code - src/components/TabIcon.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[amEndPadding()]] - code - src/components/AppleDock.tsx
-- [[circle()]] - code - src/components/TabIcon.tsx
-- [[contentInsets()]] - code - src/components/FloatingDock.tsx
-- [[hasLiquidGlass]] - code - src/components/Glass.tsx
-- [[lastRef]] - code - src/components/AppleDock.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
-- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
-- [[styles_33]] - code - src/components/AppleDock.tsx
-- [[styles_34]] - code - src/components/AppleDockLand.tsx
-- [[styles_35]] - code - src/components/FloatingDock.tsx
-- [[styles_36]] - code - src/components/ZyxDock.tsx
-- [[withAlpha()_1]] - code - src/components/FloatingDock.tsx
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
-- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
+- [[CoverTone]] - code - src/data/profile.ts
+- [[CropRect_1]] - code - src/data/profile.ts
+- [[PENDING()]] - code - src/data/profile.ts
+- [[PickResult]] - code - src/data/profile.ts
+- [[Profile]] - code - src/data/profile.ts
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[SYNC_ERR()]] - code - src/data/profile.ts
+- [[TEXT_REGION]] - code - src/data/profile.ts
+- [[checkNameTag()]] - code - src/data/profile.ts
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deleteAppFile()]] - code - src/data/files.ts
+- [[deleteFile()]] - code - src/data/profile.ts
+- [[ensureCoverTone()]] - code - src/data/profile.ts
+- [[files.ts]] - code - src/data/files.ts
+- [[getProfile()]] - code - src/data/profile.ts
+- [[key()_1]] - code - src/data/profile.ts
+- [[kvGet()]] - code - src/data/db.ts
+- [[measureCoverTone()]] - code - src/data/profile.ts
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[profile.ts]] - code - src/data/profile.ts
+- [[pushProfile()]] - code - src/data/profile.ts
+- [[rebaseAppFile()]] - code - src/data/files.ts
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_file_system]] - concept
+- [[ref_expo_image_manipulator]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[removeProfileImage()]] - code - src/data/profile.ts
+- [[removeRemote()]] - code - src/data/profile.ts
+- [[save()]] - code - src/screens/EditProfileScreen.tsx
+- [[saveCroppedCover()]] - code - src/data/profile.ts
+- [[saveImage()]] - code - src/data/profile.ts
+- [[sb()_5]] - code - src/data/profile.ts
+- [[syncProfile()]] - code - src/data/profile.ts
+- [[toRow()]] - code - src/data/profile.ts
+- [[updateProfile()]] - code - src/data/profile.ts
+- [[uploadImage()]] - code - src/data/profile.ts
+- [[useProfileSyncError()]] - code - src/data/profile.ts
+- [[writeLocal()]] - code - src/data/profile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,55 +57,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 14]]
-- 19 edges to [[_COMMUNITY_Community 63]]
-- 11 edges to [[_COMMUNITY_Community 10]]
-- 11 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 84]]
-- 9 edges to [[_COMMUNITY_Community 51]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 39]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 72]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 23 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 11]]
+- 17 edges to [[_COMMUNITY_Community 2]]
+- 13 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 10 edges to [[_COMMUNITY_Community 42]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 86]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 60]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 74]]
 - 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[FloatingDock.tsx]] - degree 86, connects to 35 communities
-- [[AppleDock.tsx]] - degree 67, connects to 24 communities
-- [[ZyxDock.tsx]] - degree 57, connects to 24 communities
-- [[AppleDockLand.tsx]] - degree 45, connects to 20 communities
-- [[TabIcon.tsx]] - degree 13, connects to 6 communities
+- [[kvGet()]] - degree 92, connects to 37 communities
+- [[currentAccount()]] - degree 81, connects to 16 communities
+- [[profile.ts]] - degree 62, connects to 15 communities
+- [[ref_expo_file_system]] - degree 18, connects to 9 communities
+- [[updateProfile()]] - degree 15, connects to 3 communities

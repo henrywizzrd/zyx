@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 77"
-location: "L238"
+community: "Community 74"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_74
 ---
 
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_74

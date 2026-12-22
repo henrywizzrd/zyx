@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 104
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[clean()]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
+- [[Style]] - code - src/components/ThemeShelf.tsx
+- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
+- [[ref_assets_themes_cartoon_dark_webp]] - concept
+- [[ref_assets_themes_cartoon_light_webp]] - concept
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_glass_dark_webp]] - concept
+- [[ref_assets_themes_glass_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_pop_dark_webp]] - concept
+- [[ref_assets_themes_pop_light_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +30,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[ThemeShelf.tsx]] - degree 35, connects to 9 communities

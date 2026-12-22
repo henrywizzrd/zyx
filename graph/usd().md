@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 7"
-location: "L30"
+community: "Community 2"
+location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_2
 ---
 
 # usd()
 
 ## Connections
-- [[SupportScreen()]] - `calls` [EXTRACTED]
-- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_2

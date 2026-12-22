@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L22"
+community: "Community 2"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_2
 ---
 
 # Step
 
 ## Connections
-- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
+- [[ImportScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_2

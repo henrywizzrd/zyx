@@ -1,22 +1,23 @@
 ---
 type: community
-members: 9
+members: 10
 ---
 
 # Community 117
 
-**Members:** 9 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[pick()_2]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[fs]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/lab-variant.js
+- [[fs_2]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/lab-variant.js
+- [[j_2]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[AppIconScreen()]] - degree 17, connects to 5 communities
-- [[parseWordIcon()]] - degree 5, connects to 3 communities
-- [[pick()_2]] - degree 6, connects to 2 communities
-- [[wordIconId()]] - degree 5, connects to 2 communities
-- [[appIconPending()]] - degree 3, connects to 2 communities
+- [[ref_fs]] - degree 8, connects to 5 communities

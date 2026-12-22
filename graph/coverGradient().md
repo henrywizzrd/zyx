@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 36"
+community: "Community 109"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_109
 ---
 
 # coverGradient()
@@ -18,4 +18,4 @@ tags:
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_109

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 78"
-location: "L186"
+community: "Community 75"
+location: "L319"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_75
 ---
 
 # styles
 
 ## Connections
-- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_75

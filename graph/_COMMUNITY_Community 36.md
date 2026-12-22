@@ -8,43 +8,43 @@ members: 37
 **Members:** 37 nodes
 
 ## Members
-- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[EASY]] - code - src/screens/FramePlayer.tsx
-- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
-- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
-- [[Hsl]] - code - src/screens/FramePlayer.tsx
-- [[MOVE]] - code - src/screens/FramePlayer.tsx
-- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
-- [[Rgb_1]] - code - src/theme/coverGradient.ts
-- [[Scene]] - code - src/screens/FramePlayer.tsx
-- [[Times]] - code - src/screens/FramePlayer.tsx
-- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[at()_1]] - code - src/screens/FramePlayer.tsx
-- [[cache_2]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/screens/FramePlayer.tsx
-- [[css()_1]] - code - src/theme/coverGradient.ts
-- [[f()_4]] - code - src/screens/FramePlayer.tsx
-- [[f()_5]] - code - src/theme/coverGradient.ts
-- [[fmt()_2]] - code - src/screens/FramePlayer.tsx
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[lum()_2]] - code - src/screens/FramePlayer.tsx
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[small()]] - code - src/screens/FramePlayer.tsx
-- [[step()]] - code - src/screens/FramePlayer.tsx
-- [[styles_45]] - code - src/screens/FramePlayer.tsx
-- [[tame()]] - code - src/screens/FramePlayer.tsx
-- [[tile()_2]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()]] - code - src/screens/FramePlayer.tsx
-- [[toHsl()_1]] - code - src/theme/coverGradient.ts
-- [[toRgb()]] - code - src/screens/FramePlayer.tsx
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS]] - code - src/components/glass/materials.ts
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
+- [[migrateMaterial()]] - code - src/components/glass/materials.ts
+- [[report()_1]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_13]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,36 +54,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 48]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 9 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[FramePlayer.tsx]] - degree 69, connects to 22 communities
-- [[FrameNowPlaying()]] - degree 30, connects to 10 communities
-- [[coverGradient.ts]] - degree 17, connects to 4 communities
-- [[Times]] - degree 6, connects to 2 communities
-- [[VolumeBar()]] - degree 5, connects to 2 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
+- [[materials.ts]] - degree 18, connects to 4 communities
+- [[engine.ts]] - degree 14, connects to 4 communities
+- [[Lens.tsx]] - degree 20, connects to 3 communities
+- [[report()_1]] - degree 4, connects to 2 communities

@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 54
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
-- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
-- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Count()]] - code - src/components/Count.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
-- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[noteStreak()]] - code - src/data/alexEyes.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[ownedFrames()]] - code - src/data/frames.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_65]] - code - src/components/StreakAvatar.tsx
-- [[styles_66]] - code - src/components/TopCluster.tsx
-- [[styles_67]] - code - src/screens/BordersScreen.tsx
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useFrame()_1]] - code - src/data/frames.ts
-- [[useUnreadCount()]] - code - src/data/notifications.ts
-- [[wearBorder()]] - code - src/data/streak.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[CartoonBg]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HaloBg]] - code - src/theme/types.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[en]] - code - src/i18n/strings.ts
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[types.ts]] - code - src/theme/types.ts
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,42 +45,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 13 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 55]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 6 edges to [[_COMMUNITY_Community 94]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 23 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 113]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[BordersScreen.tsx]] - degree 45, connects to 20 communities
-- [[StreakAvatar.tsx]] - degree 41, connects to 19 communities
-- [[TopCluster.tsx]] - degree 20, connects to 10 communities
-- [[BordersScreen()]] - degree 19, connects to 8 communities
-- [[useFrame()_1]] - degree 11, connects to 5 communities
+- [[types.ts]] - degree 56, connects to 19 communities
+- [[Theme]] - degree 16, connects to 5 communities
+- [[ThemePresetId]] - degree 9, connects to 4 communities
+- [[GlassMaterial]] - degree 7, connects to 4 communities
+- [[TrendingRange]] - degree 5, connects to 4 communities

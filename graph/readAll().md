@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 74"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_74
 ---
 
 # readAll()
@@ -15,4 +15,4 @@ tags:
 - [[NotificationsScreen()]] - `contains` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_74

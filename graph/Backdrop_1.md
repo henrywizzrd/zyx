@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 12"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_12
 ---
 
 # Backdrop
@@ -15,4 +15,4 @@ tags:
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_12

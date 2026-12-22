@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 75"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_75
 ---
 
 # AlexBubble()
@@ -22,8 +22,8 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Zzz()]] - `calls` [EXTRACTED]
 - [[cookiePath()]] - `calls` [EXTRACTED]
-- [[open()_5]] - `contains` [EXTRACTED]
-- [[play()_3]] - `contains` [EXTRACTED]
+- [[open()_11]] - `contains` [EXTRACTED]
+- [[play()_2]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAlexSay()]] - `calls` [EXTRACTED]
 - [[useBubbleSkin()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_75

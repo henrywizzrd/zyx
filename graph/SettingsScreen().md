@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 2"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_2
 ---
 
 # SettingsScreen()
@@ -21,14 +21,14 @@ tags:
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
-- [[Seg()_2]] - `calls` [EXTRACTED]
+- [[Row()_2]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 - [[SplitPane()]] - `calls` [EXTRACTED]
 - [[SupportCard()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Toggle()_4]] - `calls` [EXTRACTED]
+- [[Toggle()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
 - [[confirmReset()]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `calls` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[solidShadow()]] - `calls` [EXTRACTED]
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[updateProfile()]] - `calls` [EXTRACTED]
-- [[usd()_1]] - `contains` [EXTRACTED]
+- [[usd()]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useCrashReports()]] - `calls` [EXTRACTED]
 - [[useCrossfade()]] - `calls` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVersionText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_2

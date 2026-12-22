@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 47"
-location: "L495"
+community: "Community 99"
+location: "L498"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_99
 ---
 
 # setPlaylistCover()
@@ -19,4 +19,4 @@ tags:
 - [[removeCover()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_99

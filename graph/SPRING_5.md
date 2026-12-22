@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/DetentSlider.tsx"
 type: "code"
 community: "Community 8"
-location: "L18"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # SPRING
 
 ## Connections
-- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
+- [[DetentSlider.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

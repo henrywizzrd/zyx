@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_24
 ---
 
 # QrScanner.tsx
@@ -39,11 +39,11 @@ tags:
 - [[set()_3]] - `contains` [EXTRACTED]
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[setQrScanner()]] - `imports` [EXTRACTED]
-- [[styles_58]] - `contains` [EXTRACTED]
-- [[subs_11]] - `contains` [EXTRACTED]
+- [[styles_50]] - `contains` [EXTRACTED]
+- [[subs_7]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOpen()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_24

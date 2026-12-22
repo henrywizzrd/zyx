@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 4"
+community: "Community 15"
 location: "L189"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_15
 ---
 
 # roomEnded()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[endLive()]] - `calls` [EXTRACTED]
 - [[notify()]] - `calls` [EXTRACTED]
-- [[open()_8]] - `calls` [EXTRACTED]
+- [[open()_3]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[setActive()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_15

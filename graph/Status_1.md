@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 43"
-location: "L7"
+community: "Community 2"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_2
 ---
 
 # Status
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_2

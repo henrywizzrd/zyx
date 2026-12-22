@@ -1,18 +1,18 @@
 ---
 source_file: "supabase/functions/trending-sync/index.ts"
 type: "code"
-community: "Community 83"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_73
 ---
 
 # trending-sync/index.ts
 
 ## Connections
-- [[COUNTRIES_1]] - `contains` [EXTRACTED]
+- [[COUNTRIES]] - `contains` [EXTRACTED]
 - [[Hit]] - `contains` [EXTRACTED]
 - [[Row_2]] - `contains` [EXTRACTED]
 - [[findAll()]] - `contains` [EXTRACTED]
@@ -21,8 +21,8 @@ tags:
 - [[readCountry()]] - `contains` [EXTRACTED]
 - [[ref_npm_supabase]] - `imports_from` [EXTRACTED]
 - [[runsText()]] - `contains` [EXTRACTED]
-- [[searchPlaylists()_1]] - `contains` [EXTRACTED]
+- [[searchPlaylists()]] - `contains` [EXTRACTED]
 - [[weekStart()]] - `contains` [EXTRACTED]
 - [[ytm()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_73

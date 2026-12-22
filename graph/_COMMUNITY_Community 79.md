@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 79
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayOf()]] - code - src/data/applog.ts
-- [[label()_2]] - code - src/screens/LogScreen.tsx
-- [[markCrash()]] - code - src/data/applog.ts
-- [[p2()]] - code - src/data/applog.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_90]] - code - src/screens/LogOverview.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[create()_2]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_9]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[verify()]] - code - src/screens/AuthScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,34 +36,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 9]]
-- 11 edges to [[_COMMUNITY_Community 52]]
-- 10 edges to [[_COMMUNITY_Community 49]]
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 16 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[LogScreen()]] - degree 37, connects to 14 communities
-- [[LogOverview.tsx]] - degree 25, connects to 14 communities
-- [[LogCalendar()]] - degree 12, connects to 5 communities
-- [[dayOf()]] - degree 13, connects to 4 communities
-- [[LogDayList()]] - degree 10, connects to 4 communities
+- [[AuthScreen()]] - degree 33, connects to 4 communities
+- [[cleanUsername()]] - degree 6, connects to 2 communities
+- [[field()_1]] - degree 3, connects to 2 communities
+- [[quickSignIn()]] - degree 6, connects to 1 community
+- [[create()_2]] - degree 4, connects to 1 community

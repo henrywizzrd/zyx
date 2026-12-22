@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 112"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_112
 ---
 
 # tick()
@@ -15,4 +15,4 @@ tags:
 - [[HallPanel.tsx]] - `contains` [EXTRACTED]
 - [[set()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_112

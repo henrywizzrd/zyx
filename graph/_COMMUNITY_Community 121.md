@@ -8,15 +8,15 @@ members: 9
 **Members:** 9 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[f()_1]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[rng()]] - code - src/components/kit/ToonSnow.tsx
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_41]] - code - src/components/kit/ToonSnow.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +26,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 59]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[ToonSnow.tsx]] - degree 27, connects to 10 communities
+- [[FallingSnow()]] - degree 4, connects to 1 community
+- [[SnowCap]] - degree 3, connects to 1 community

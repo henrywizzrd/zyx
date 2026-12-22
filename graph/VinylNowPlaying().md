@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 14"
 location: "L529"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_14
 ---
 
 # VinylNowPlaying()
@@ -19,7 +19,7 @@ tags:
 - [[LyricsView()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[QueueIcon()]] - `calls` [EXTRACTED]
-- [[QueueSheet()]] - `calls` [EXTRACTED]
+- [[QueueSheet]] - `calls` [EXTRACTED]
 - [[RepeatIcon()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[VinylPlayer]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVinylFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_14

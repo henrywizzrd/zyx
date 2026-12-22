@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 107"
-location: "L194"
+community: "Community 0"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[AlexScreen.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 34"
-location: "L305"
+community: "Community 16"
+location: "L718"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_16
 ---
 
 # styles
 
 ## Connections
-- [[PostComposer.tsx]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_16

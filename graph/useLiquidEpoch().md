@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 103"
+community: "Community 107"
 location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_107
 ---
 
 # useLiquidEpoch()
@@ -15,4 +15,4 @@ tags:
 - [[liquidEpoch.ts]] - `contains` [EXTRACTED]
 - [[subscribe()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_107

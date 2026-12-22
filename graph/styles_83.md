@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 73"
-location: "L247"
+community: "Community 58"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_58
 ---
 
 # styles
 
 ## Connections
-- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_58

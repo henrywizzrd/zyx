@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 36"
-location: "L188"
+community: "Community 12"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_12
 ---
 
 # FrameNowPlaying()
@@ -19,7 +19,7 @@ tags:
 - [[LyricsView()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
-- [[QueueSheet()]] - `calls` [EXTRACTED]
+- [[QueueSheet]] - `calls` [EXTRACTED]
 - [[Ring]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
@@ -28,6 +28,7 @@ tags:
 - [[Times]] - `calls` [EXTRACTED]
 - [[VolumeBar()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[lineWidth()]] - `calls` [EXTRACTED]
 - [[ringFraction()]] - `calls` [EXTRACTED]
 - [[sceneOf()]] - `calls` [EXTRACTED]
 - [[setScrubSec()]] - `calls` [EXTRACTED]
@@ -37,10 +38,10 @@ tags:
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
+- [[usePlayerActive()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
-- [[usePlayerTransition()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_12

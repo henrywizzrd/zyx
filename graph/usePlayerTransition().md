@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 40"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_40
 ---
 
 # usePlayerTransition()
@@ -17,10 +17,6 @@ tags:
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
-- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
-- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
-- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
-- [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
@@ -30,4 +26,4 @@ tags:
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_40

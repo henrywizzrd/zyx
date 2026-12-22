@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 31"
+community: "Community 29"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_29
 ---
 
 # setCountry()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[about.ts]] - `imports` [EXTRACTED]
-- [[choose()_1]] - `calls` [EXTRACTED]
+- [[choose()]] - `calls` [EXTRACTED]
 - [[country.ts]] - `contains` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[pullAbout()]] - `calls` [EXTRACTED]
 - [[saveAbout()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_29

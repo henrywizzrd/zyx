@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/CreateRoomPopup.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 4"
-location: "L67"
+community: "Community 79"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_79
 ---
 
 # create()
 
 ## Connections
-- [[CreateRoomPopup()]] - `contains` [EXTRACTED]
-- [[createRoom()]] - `calls` [EXTRACTED]
+- [[AuthScreen()]] - `contains` [EXTRACTED]
+- [[goVerify()]] - `calls` [EXTRACTED]
+- [[reset()_1]] - `calls` [EXTRACTED]
+- [[signUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_79

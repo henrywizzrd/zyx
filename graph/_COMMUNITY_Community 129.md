@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[f()_2]] - code - src/theme/effects/scenes.ts
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +24,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 76]]
+- 6 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[scenes.ts]] - degree 8, connects to 2 communities
-- [[auroraSkySvg()]] - degree 5, connects to 2 communities
-- [[meteorSkySvg()]] - degree 5, connects to 2 communities
-- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
-- [[PETAL_PATH]] - degree 2, connects to 1 community
+- [[ref_react_native_async_storage_async_storage]] - degree 9, connects to 7 communities
+- [[getAudioOnce()]] - degree 6, connects to 2 communities
+- [[getAudio()]] - degree 4, connects to 2 communities
+- [[loadPreferredClient()]] - degree 3, connects to 1 community
+- [[rememberClient()]] - degree 3, connects to 1 community

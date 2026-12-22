@@ -1,39 +1,35 @@
 ---
 type: community
-members: 26
+members: 22
 ---
 
 # Community 65
 
-**Members:** 26 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[DIM]] - code - src/components/LyricsView.tsx
-- [[InkCtx]] - code - src/components/LyricsView.tsx
-- [[KText]] - code - src/components/T.tsx
-- [[LineState]] - code - src/components/LyricsView.tsx
-- [[LyricLine_1]] - code - src/components/LyricsView.tsx
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
-- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
-- [[MarkCtx]] - code - src/components/LyricsView.tsx
-- [[MaskedView_10]] - code - src/components/LyricsView.tsx
-- [[MusicNotes()]] - code - src/components/LyricsView.tsx
-- [[PopMarker()]] - code - src/components/LyricsView.tsx
-- [[Row_1]] - code - src/components/LyricsView.tsx
-- [[ScaleCtx]] - code - src/components/LyricsView.tsx
-- [[buildRows()]] - code - src/components/LyricsView.tsx
-- [[cancelBack()]] - code - src/components/LyricsView.tsx
-- [[currentIndex()]] - code - src/components/LyricsView.tsx
-- [[inkA()]] - code - src/components/LyricsView.tsx
-- [[scheduleBack()]] - code - src/components/LyricsView.tsx
-- [[scrollToLine()]] - code - src/components/LyricsView.tsx
-- [[singFor()]] - code - src/components/LyricsView.tsx
-- [[startBrowse()]] - code - src/components/LyricsView.tsx
-- [[stateFor()]] - code - src/components/LyricsView.tsx
-- [[stopBrowse()]] - code - src/components/LyricsView.tsx
-- [[styles_74]] - code - src/components/LyricsView.tsx
-- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[frameScale()]] - code - src/data/frames.ts
+- [[place()]] - code - src/components/AvatarFrame.tsx
+- [[run()_2]] - code - src/components/fxClock.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,29 +39,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 9 edges to [[_COMMUNITY_Community 26]]
+- 9 edges to [[_COMMUNITY_Community 85]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[LyricsView.tsx]] - degree 48, connects to 19 communities
-- [[LyricsViewInner()]] - degree 23, connects to 6 communities
-- [[Lyrics]] - degree 3, connects to 2 communities
-- [[KText]] - degree 3, connects to 1 community
+- [[AvatarFrame.tsx]] - degree 41, connects to 9 communities
+- [[useFxClock()]] - degree 9, connects to 2 communities
+- [[frameScale()]] - degree 5, connects to 2 communities
+- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
+- [[SwayLayer()]] - degree 4, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 14"
-location: "L220"
+community: "Community 0"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_0

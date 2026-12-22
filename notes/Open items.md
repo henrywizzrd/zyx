@@ -12,3 +12,5 @@
 - To check on a phone: the first speed change after `b6a03951`; Frame player (a pull that starts on a button must not press it, the sung line centred, smoothness on Android, turning the phone with the lyrics open); the theme shelf (swipe, snapping on Android, the pause when a style is put on); the Fireplace door on a real Android phone.
 - Whether to log what the app was doing at each JS stall (about 60% of the stalled time has no known cause).
 - Supabase stopped taking connections on 2026-12-23 at 00:53 (every request failed; even a size query took 15 s just before). A restart from the dashboard at 01:39 brought it back. Cause not known; the second time after 2026-12-19.
+- An Android client that is in no branch of this repo writes a `native` part into `library_backups` (10 accounts). Ask the owner whose it is.
+- Rotation and song change still redraw a lot; next targets for lag. A log from a real Android phone is wanted.

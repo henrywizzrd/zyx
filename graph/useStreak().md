@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 40"
+community: "Community 0"
 location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_0
 ---
 
 # useStreak()
@@ -30,4 +30,4 @@ tags:
 - [[streak.ts]] - `contains` [EXTRACTED]
 - [[subscribeDb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_0

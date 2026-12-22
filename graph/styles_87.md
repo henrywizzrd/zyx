@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/FpsMeter.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 75"
-location: "L97"
+community: "Community 72"
+location: "L488"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_72
 ---
 
 # styles
 
 ## Connections
-- [[FpsMeter.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_72

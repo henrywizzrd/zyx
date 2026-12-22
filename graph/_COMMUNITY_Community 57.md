@@ -1,43 +1,39 @@
 ---
 type: community
-members: 30
+members: 26
 ---
 
 # Community 57
 
-**Members:** 30 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[hex()_1]] - code - src/music/spotifyImport.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[load()_1]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[picked]] - code - src/data/country.ts
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[sb()_6]] - code - src/data/sharedSync.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[subs_17]] - code - src/data/readPosts.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[MaskedView_10]] - code - src/screens/ArtistScreen.tsx
+- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
+- [[flushLog()]] - code - src/data/applog.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[open()_9]] - code - src/screens/openContext.ts
+- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
+- [[play()_2]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,50 +43,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 31]]
-- 16 edges to [[_COMMUNITY_Community 18]]
-- 12 edges to [[_COMMUNITY_Community 50]]
-- 12 edges to [[_COMMUNITY_Community 52]]
-- 11 edges to [[_COMMUNITY_Community 55]]
-- 11 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 71]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 1]]
+- 35 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 15 edges to [[_COMMUNITY_Community 20]]
+- 15 edges to [[_COMMUNITY_Community 44]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 37]]
 - 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 97, connects to 36 communities
-- [[kvGet()]] - degree 92, connects to 32 communities
-- [[sharedSync.ts]] - degree 16, connects to 8 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
-- [[readPosts.ts]] - degree 10, connects to 3 communities
+- [[lazy.ts]] - degree 38, connects to 28 communities
+- [[ytmusic()]] - degree 51, connects to 21 communities
+- [[toTrack()]] - degree 38, connects to 16 communities
+- [[musicSupported]] - degree 21, connects to 16 communities
+- [[openContext.ts]] - degree 19, connects to 10 communities

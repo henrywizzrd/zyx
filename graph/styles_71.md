@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 6"
-location: "L182"
+community: "Community 4"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[LogOverview.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_4

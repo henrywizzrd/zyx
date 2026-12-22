@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 7"
 location: "L271"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_7
 ---
 
 # LibrarySheet()
@@ -17,7 +17,7 @@ tags:
 - [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Thumb()]] - `calls` [EXTRACTED]
+- [[Thumb()_1]] - `calls` [EXTRACTED]
 - [[canOpen()]] - `contains` [EXTRACTED]
 - [[collectionHas()]] - `calls` [EXTRACTED]
 - [[getLikedTracks()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[useLibrary()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_7

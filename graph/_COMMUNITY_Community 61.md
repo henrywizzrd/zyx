@@ -1,40 +1,38 @@
 ---
 type: community
-members: 27
+members: 25
 ---
 
 # Community 61
 
-**Members:** 27 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[look()]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[Item_4]] - code - src/data/mock.ts
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_10]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs_21]] - code - src/data/presence.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +42,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 8 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 7 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
-- [[look()]] - degree 4, connects to 2 communities
+- [[mock.ts]] - degree 43, connects to 22 communities
+- [[presence.ts]] - degree 24, connects to 6 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[fetchSharedPlaylist()]] - degree 5, connects to 2 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/kit.tsx"
+source_file: "src/screens/onboarding/NeedleStep.tsx"
 type: "code"
-community: "Community 88"
-location: "L180"
+community: "Community 8"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[kit.tsx]] - `contains` [EXTRACTED]
+- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_8

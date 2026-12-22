@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 65"
+community: "Community 40"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_40
 ---
 
 # PopMarker()
@@ -15,4 +15,4 @@ tags:
 - [[LyricsView.tsx]] - `contains` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_40

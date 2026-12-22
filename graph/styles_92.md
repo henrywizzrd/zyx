@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
 community: "Community 8"
-location: "L410"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[InsideStep.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 133
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[set()_1]] - code - src/theme/a11y.ts
-- [[start()]] - code - src/theme/a11y.ts
-- [[state_1]] - code - src/theme/a11y.ts
-- [[subs_5]] - code - src/theme/a11y.ts
-- [[subscribe()_1]] - code - src/theme/a11y.ts
+- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
+- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,11 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[a11y.ts]] - degree 11, connects to 4 communities
-- [[subscribe()_1]] - degree 3, connects to 1 community
+- [[VinylProps]] - degree 7, connects to 1 community

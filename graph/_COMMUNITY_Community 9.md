@@ -1,85 +1,77 @@
 ---
 type: community
-members: 72
+members: 64
 ---
 
 # Community 9
 
-**Members:** 72 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[ActionRow()]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[BentoTile()]] - code - src/components/ActionSheet.tsx
-- [[Card_1]] - code - src/components/ThemeShelf.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[ChipsRow()]] - code - src/components/ActionSheet.tsx
-- [[CoverBox()_1]] - code - src/screens/LibraryScreen.tsx
-- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[HomeBento]] - code - src/components/HomeBento.tsx
-- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
-- [[PopButton()_1]] - code - src/components/PopKit.tsx
-- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
-- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[Scanner()]] - code - src/components/QrScanner.tsx
-- [[Seg()_5]] - code - src/screens/LogOverview.tsx
-- [[TabTile()]] - code - src/components/HomeBento.tsx
-- [[Tap()_1]] - code - src/components/Tap.tsx
-- [[Text()]] - code - src/components/T.tsx
-- [[ThemeShelf()]] - code - src/components/ThemeShelf.tsx
-- [[Thumb()_1]] - code - src/components/ActionSheet.tsx
-- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
-- [[again()]] - code - src/components/QrScanner.tsx
-- [[btn()_4]] - code - src/components/QrScanner.tsx
-- [[card()_4]] - code - src/components/AccountDrawer.tsx
-- [[cleanTag()_1]] - code - src/components/ProfileEditSheet.tsx
-- [[close()_5]] - code - src/components/AccountDrawer.tsx
-- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
-- [[fade()]] - code - src/components/AccountDrawer.tsx
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[finish()_6]] - code - src/components/AccountDrawer.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[go()_3]] - code - src/components/AccountDrawer.tsx
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mini()_1]] - code - src/components/AccountDrawer.tsx
-- [[nameOf()_2]] - code - src/components/ThemeShelf.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/AccountDrawer.tsx
-- [[onDeactivate()_3]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_2]] - code - src/components/AccountDrawer.tsx
-- [[onUpdate()_3]] - code - src/components/ActionSheet.tsx
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_10]] - code - src/components/RoomCoverPicker.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[renderBody()]] - code - src/components/ActionSheet.tsx
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[row()_6]] - code - src/components/AccountDrawer.tsx
-- [[row()_7]] - code - src/components/PostComposer.tsx
-- [[save()_2]] - code - src/components/ProfileEditSheet.tsx
-- [[seg()_3]] - code - src/components/EqualizerPanel.tsx
-- [[seg()_4]] - code - src/components/QueueSheet.tsx
-- [[segment()]] - code - src/components/SoundSheet.tsx
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[styles_96]] - code - src/components/ProfileEditSheet.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
-- [[tabBtn()]] - code - src/components/PostComposer.tsx
-- [[tabBtn()_1]] - code - src/components/ProfileFeed.tsx
-- [[tabBtn()_2]] - code - src/screens/UserScreen.tsx
-- [[tap()_2]] - code - src/screens/LibraryScreen.tsx
-- [[tile()_4]] - code - src/components/AccountDrawer.tsx
-- [[titleBar()]] - code - src/components/ActionSheet.tsx
-- [[useT()]] - code - src/i18n/index.ts
-- [[wide()]] - code - src/components/QrSheet.tsx
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[native]] - code - src/data/appIcons.ts
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[ref_expo]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -89,82 +81,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 80 edges to [[_COMMUNITY_Community 3]]
-- 67 edges to [[_COMMUNITY_Community 2]]
-- 51 edges to [[_COMMUNITY_Community 7]]
-- 39 edges to [[_COMMUNITY_Community 15]]
-- 38 edges to [[_COMMUNITY_Community 12]]
-- 34 edges to [[_COMMUNITY_Community 6]]
-- 32 edges to [[_COMMUNITY_Community 39]]
-- 30 edges to [[_COMMUNITY_Community 40]]
-- 29 edges to [[_COMMUNITY_Community 24]]
-- 28 edges to [[_COMMUNITY_Community 17]]
-- 26 edges to [[_COMMUNITY_Community 1]]
-- 25 edges to [[_COMMUNITY_Community 34]]
-- 21 edges to [[_COMMUNITY_Community 25]]
-- 20 edges to [[_COMMUNITY_Community 8]]
-- 17 edges to [[_COMMUNITY_Community 77]]
-- 17 edges to [[_COMMUNITY_Community 54]]
-- 17 edges to [[_COMMUNITY_Community 79]]
-- 17 edges to [[_COMMUNITY_Community 43]]
-- 17 edges to [[_COMMUNITY_Community 46]]
-- 16 edges to [[_COMMUNITY_Community 32]]
-- 15 edges to [[_COMMUNITY_Community 84]]
-- 15 edges to [[_COMMUNITY_Community 26]]
-- 14 edges to [[_COMMUNITY_Community 45]]
-- 13 edges to [[_COMMUNITY_Community 74]]
-- 12 edges to [[_COMMUNITY_Community 11]]
-- 12 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 63]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 11 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 73]]
-- 10 edges to [[_COMMUNITY_Community 85]]
-- 10 edges to [[_COMMUNITY_Community 47]]
-- 10 edges to [[_COMMUNITY_Community 66]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 94]]
-- 10 edges to [[_COMMUNITY_Community 28]]
-- 9 edges to [[_COMMUNITY_Community 23]]
-- 9 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 48]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 108]]
-- 7 edges to [[_COMMUNITY_Community 118]]
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 117]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 114]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[Text()]] - degree 350, connects to 63 communities
-- [[Tap()_1]] - degree 266, connects to 56 communities
-- [[useT()]] - degree 224, connects to 56 communities
-- [[AccountDrawer()]] - degree 31, connects to 12 communities
-- [[ProfileEditSheet.tsx]] - degree 23, connects to 12 communities
+- [[appIcons.ts]] - degree 83, connects to 8 communities
+- [[AppIcon]] - degree 2, connects to 1 community
+- [[WordColor]] - degree 2, connects to 1 community
+- [[WordShape]] - degree 2, connects to 1 community
+- [[PARTNER_ICONS]] - degree 2, connects to 1 community

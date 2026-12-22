@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/LibrarySwitch.tsx"
+source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 15"
-location: "L167"
+community: "Community 0"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_0

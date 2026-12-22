@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/AboutStep.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 25"
-location: "L105"
+community: "Community 1"
+location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_1
 ---
 
 # styles
 
 ## Connections
-- [[AboutStep.tsx]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_1

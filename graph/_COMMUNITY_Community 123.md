@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[follow()]] - code - src/components/DetentSlider.tsx
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[nearest()]] - code - src/components/DetentSlider.tsx
-- [[preview()]] - code - src/components/DetentSlider.tsx
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[toP()]] - code - src/components/DetentSlider.tsx
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_4]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_2]] - code - scripts/ci/android-release-tuning.js
+- [[ref_path]] - concept
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 
 ## Top bridge nodes
-- [[DetentSlider()]] - degree 13, connects to 3 communities
-- [[follow()]] - degree 3, connects to 1 community
+- [[ref_path]] - degree 3, connects to 2 communities
+- [[android-release-tuning.js]] - degree 8, connects to 1 community

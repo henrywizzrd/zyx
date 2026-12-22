@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 127
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-close()]] - code - src/player/fxEngine.ts
-- [[dot-ended()]] - code - src/player/fxEngine.ts
-- [[dot-pause()]] - code - src/player/fxEngine.ts
-- [[dot-play()]] - code - src/player/fxEngine.ts
-- [[dot-pos()]] - code - src/player/fxEngine.ts
-- [[dot-setRate()]] - code - src/player/fxEngine.ts
-- [[FxSource]] - code - src/player/fxEngine.ts
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[load()_3]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[subs_3]] - code - src/data/readPosts.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[FxSource]] - degree 7, connects to 1 community
+- [[readPosts.ts]] - degree 10, connects to 5 communities
+- [[markPostRead()]] - degree 6, connects to 2 communities
+- [[isPostRead()]] - degree 6, connects to 1 community
+- [[comment()]] - degree 4, connects to 1 community
+- [[load()_3]] - degree 4, connects to 1 community

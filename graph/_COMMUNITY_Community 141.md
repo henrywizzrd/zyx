@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 141
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[NativeIcons]] - code - src/data/appIcons.ts
+- [[dot-label()]] - code - src/screens/LogOverview.tsx
+- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
+- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
+- [[Props_1]] - code - src/screens/LogOverview.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[NativeIcons]] - degree 3, connects to 1 community
+- [[Props_1]] - degree 4, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/MediaCard.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 41"
-location: "L61"
+community: "Community 29"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_29
 ---
 
 # styles
 
 ## Connections
-- [[MediaCard.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_29

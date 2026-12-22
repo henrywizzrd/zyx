@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexFlat.tsx"
+source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 100"
-location: "L21"
+community: "Community 14"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_14
 ---
 
 # bar()
 
 ## Connections
-- [[AlexFlat.tsx]] - `contains` [EXTRACTED]
+- [[PauseGlyph()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_14

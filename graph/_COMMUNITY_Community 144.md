@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 144
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
-- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
+- [[pick()_1]] - code - src/screens/AlexScreen.tsx
+- [[rename()_1]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,7 +20,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[public.set_room_cover()]] - degree 2, connects to 1 community
+- [[setAlexLook()]] - degree 5, connects to 3 communities
+- [[pick()_1]] - degree 2, connects to 1 community
+- [[rename()_1]] - degree 2, connects to 1 community

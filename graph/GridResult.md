@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/gridLayout.ts"
 type: "code"
-community: "Community 8"
+community: "Community 72"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_72
 ---
 
 # GridResult
@@ -16,4 +16,4 @@ tags:
 - [[Shared]] - `references` [EXTRACTED]
 - [[gridLayout.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/openContext.ts"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 68"
-location: "L27"
+community: "Community 75"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_75
 ---
 
 # open()
 
 ## Connections
-- [[startMix()]] - `calls` [EXTRACTED]
-- [[useOpenContext()]] - `contains` [EXTRACTED]
+- [[AlexBubble()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_75

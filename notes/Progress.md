@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 01:15)
+## Where it stands (2026-12-23, 02:55)
 
-- `lab` is at `d808c1ec`, everything is pushed and published as a Lab update for iOS and Android (2026-12-23 01:54, second try: Supabase was down from 00:53 until the owner restarted it at 01:39). `graph/` is built from it.
+- `lab` is at `e3921b0b`, everything is pushed (2026-12-23, 02:50). `graph/` is built from it.
 - Styles on Lab: Default (glass), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
@@ -11,12 +11,19 @@
 
 ## Next, in order
 
-1. Wait for the owner's verdict from his phone on what went out in `d808c1ec`: sideways Frame player, theme shelf, speed change, lyrics button.
+1. Wait for the owner's verdict from his phone on what went out in `d808c1ec` and `e3921b0b`: whether the app lags less, the thin volume bar, sideways Frame player, theme shelf, speed change, lyrics button.
 2. v1.4.1 announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
 3. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
 4. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: less lag, lighter backup
+- Database trigger `limit_library_backup` (`supabase/026_library_backup_limit.sql`, applied): a save that differs only in history, tracks or theme is skipped within 30 minutes of the last one. First 19 minutes: 48 writes for about 197 requests. `library_backups` had been 82% of the write log since 2026-12-19; not proven to be what brought the server down.
+- App side (`2d11d545`, `src/data/backup.ts`, `libraryMark` in `db.ts`): playlists, Liked, saved and Collection are sent as before; history and theme at most every 30 minutes, across launches. The log line now says how long the preparation took (`prep N ms`).
+- Redraws (`e3921b0b`): `src/components/playerStage.ts` holds "player is up" and "background rests" outside `Root`; pages (`PageBody`) and docks (`Docks`) are memo; the closed Queue sheet catches up 1.5 s later (`usePlayerPickLater`); Frame and Halo use `usePlayerActive`. Relative counts in a browser: opening the player 2381 to 1650 views, opening Settings 754 to 592. The gain on a phone is not measured.
+- Correction: the "Home redraws 80 times" reading was wrong. A `Prof` line times the whole app commit, not that one component.
+- Frame player (`c85836d9`): thin volume bar right of the five buttons, its top level with shuffle; long titles on two lines.
 
 ### 2026-12-22 to 2026-12-23: Cartoon on Lab, Fireplace and Frame players, lighter Home, speed fix
 - Cartoon is in the app (`2d1f06e9` and four rounds of fixes up to `81740ca0`): blocks and snow in `src/components/kit/Toon*.tsx`, card colour from the cover in `src/theme/toonCover.ts`, Nunito as `ZyxToon`. See [[Cartoon style]].

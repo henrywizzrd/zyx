@@ -1,46 +1,44 @@
 ---
 type: community
-members: 33
+members: 31
 ---
 
 # Community 48
 
-**Members:** 33 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath]] - code - src/screens/HaloPlayer.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
-- [[MaskedView_9]] - code - src/screens/HaloPlayer.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[at()_2]] - code - src/components/Slider.tsx
-- [[change()]] - code - src/components/Slider.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[dots()_1]] - code - src/components/Slider.tsx
-- [[fmt()_4]] - code - src/screens/HaloPlayer.tsx
-- [[hold()]] - code - src/components/Slider.tsx
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[set()_5]] - code - src/components/Slider.tsx
-- [[styles_62]] - code - src/screens/HaloPlayer.tsx
-- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
+- [[Label()_3]] - code - src/components/SoundSheet.tsx
+- [[PRESETS_1]] - code - src/components/sleepTimerSheet.ts
+- [[STOPS]] - code - src/components/SoundSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Tile()_4]] - code - src/components/SoundSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_1]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/SoundSheet.tsx
+- [[subs_17]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,45 +48,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 36]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 9 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 85]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 25]]
+- 20 edges to [[_COMMUNITY_Community 51]]
+- 14 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 19]]
 - 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[HaloPlayer.tsx]] - degree 82, connects to 31 communities
-- [[HaloNowPlaying()]] - degree 31, connects to 13 communities
-- [[Slider()]] - degree 16, connects to 6 communities
-- [[useProgress()]] - degree 10, connects to 5 communities
-- [[usePal()_1]] - degree 6, connects to 4 communities
+- [[SoundSheet.tsx]] - degree 40, connects to 12 communities
+- [[sleepTimer.ts]] - degree 21, connects to 6 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
+- [[SoundSheetBody()]] - degree 15, connects to 4 communities
+- [[useSleepTimerSheet()]] - degree 13, connects to 3 communities

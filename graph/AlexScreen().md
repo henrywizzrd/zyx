@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 0"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_0
 ---
 
 # AlexScreen()
@@ -20,10 +20,10 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[alexGlow()]] - `calls` [EXTRACTED]
-- [[circle()_1]] - `contains` [EXTRACTED]
+- [[circle()]] - `contains` [EXTRACTED]
 - [[effectiveLook()]] - `calls` [EXTRACTED]
 - [[pick()_1]] - `contains` [EXTRACTED]
-- [[rename()]] - `contains` [EXTRACTED]
+- [[rename()_1]] - `contains` [EXTRACTED]
 - [[showToast()]] - `calls` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAlexLook()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,22 +1,22 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 1"
+community: "Community 7"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_7
 ---
 
 # addToCollection()
 
 ## Connections
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_5]] - `calls` [EXTRACTED]
 - [[collection.ts]] - `contains` [EXTRACTED]
 - [[collectionHas()]] - `calls` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 - [[write()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_7

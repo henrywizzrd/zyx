@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 100"
+community: "Community 41"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_41
 ---
 
 # AlexFlat.tsx
@@ -16,7 +16,7 @@ tags:
 - [[Alex2D]] - `contains` [EXTRACTED]
 - [[AlexMood]] - `imports` [EXTRACTED]
 - [[AlexPixel]] - `contains` [EXTRACTED]
-- [[EYES]] - `contains` [EXTRACTED]
+- [[EYES_1]] - `contains` [EXTRACTED]
 - [[Face]] - `contains` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
 - [[TabFadeCtx]] - `imports` [EXTRACTED]
@@ -24,16 +24,16 @@ tags:
 - [[alexEyes.ts]] - `imports_from` [EXTRACTED]
 - [[alexScroll]] - `imports` [EXTRACTED]
 - [[arch()]] - `contains` [EXTRACTED]
-- [[bar()]] - `contains` [EXTRACTED]
+- [[bar()_1]] - `contains` [EXTRACTED]
 - [[faceOf()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[rgbOf()]] - `contains` [EXTRACTED]
+- [[rgbOf()_1]] - `contains` [EXTRACTED]
 - [[shade()]] - `contains` [EXTRACTED]
 - [[tabFade.ts]] - `imports_from` [EXTRACTED]
 - [[tall()]] - `contains` [EXTRACTED]
 - [[useFlatGaze()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_41

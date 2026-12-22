@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 85
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Label()_3]] - code - src/components/SoundSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Tile()_3]] - code - src/components/SoundSheet.tsx
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[setEqOn()]] - code - src/player/fxEngine.ts
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_3]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_2]] - code - src/components/CardFrame.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[ref_react_native_masked_view_masked_view]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,35 +34,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 26]]
-- 10 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 64]]
+- 9 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[SoundSheet.tsx]] - degree 40, connects to 16 communities
-- [[showToast()]] - degree 14, connects to 9 communities
-- [[useFxMode()]] - degree 13, connects to 6 communities
-- [[useFxSpeed()]] - degree 13, connects to 6 communities
-- [[useSoundSheet()]] - degree 12, connects to 5 communities
+- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities
+- [[CardFrame.tsx]] - degree 32, connects to 7 communities
+- [[CardFrameOverlay()]] - degree 10, connects to 2 communities
+- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[FX_SPRITES]] - degree 3, connects to 2 communities

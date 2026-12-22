@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 64"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_64
 ---
 
 # ProfileHeroCard()
@@ -26,10 +26,10 @@ tags:
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[hasCardFrame()]] - `calls` [EXTRACTED]
 - [[isPremiumFrame()]] - `calls` [EXTRACTED]
-- [[notchPath()]] - `calls` [EXTRACTED]
+- [[notchPath()_1]] - `calls` [EXTRACTED]
 - [[onImagePill()]] - `calls` [EXTRACTED]
 - [[onImageText()]] - `calls` [EXTRACTED]
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 23"
+community: "Community 82"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_82
 ---
 
 # useToonFace()
@@ -17,7 +17,7 @@ tags:
 - [[ToonTile()]] - `calls` [EXTRACTED]
 - [[ToonTile.tsx]] - `imports` [EXTRACTED]
 - [[known()_1]] - `contains` [EXTRACTED]
-- [[read()_1]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
 - [[toonCover.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_82

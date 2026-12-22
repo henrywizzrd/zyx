@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 100
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[rgbOf()]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[Thumb()]] - code - src/components/ActionSheet.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()]] - code - src/components/ActionSheet.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,23 +31,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[fxClock.ts]] - degree 7, connects to 4 communities
-- [[tabFade.ts]] - degree 7, connects to 4 communities
-- [[TabFadeCtx]] - degree 5, connects to 2 communities
+- [[ActionSheetProvider()]] - degree 23, connects to 8 communities
+- [[toastBridge.ts]] - degree 13, connects to 8 communities
+- [[renderBody()]] - degree 11, connects to 4 communities
+- [[songActions()]] - degree 6, connects to 2 communities
+- [[playlistHas()]] - degree 4, connects to 2 communities

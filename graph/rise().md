@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Count.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 0"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_0
 ---
 
 # rise()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Count.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_0

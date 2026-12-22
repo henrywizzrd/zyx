@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 95"
+community: "Community 41"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_41
 ---
 
 # AlexPixel
@@ -19,4 +19,4 @@ tags:
 - [[WelcomeStep()]] - `calls` [EXTRACTED]
 - [[faceOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_41

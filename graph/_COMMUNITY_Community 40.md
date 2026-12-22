@@ -1,49 +1,48 @@
 ---
 type: community
-members: 36
+members: 35
 ---
 
 # Community 40
 
-**Members:** 36 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[dot-alpha()]] - code - src/components/Glass.tsx
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[FrostFill()]] - code - src/components/kit/FrostFill.tsx
-- [[GlassFill()]] - code - src/components/Glass.tsx
-- [[MaskedView_6]] - code - src/components/AlexBubble.tsx
-- [[Range]] - code - src/screens/StatsScreen.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[Skin]] - code - src/components/AlexBubble.tsx
-- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
-- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[barLabel()]] - code - src/screens/StatsScreen.tsx
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[card()_3]] - code - src/screens/StatsScreen.tsx
-- [[chip2()]] - code - src/screens/LibraryScreen.tsx
-- [[circle()_1]] - code - src/screens/AlexScreen.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
-- [[glassBtn()]] - code - src/screens/MuseumScreen.tsx
-- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
-- [[isLens()]] - code - src/components/glass/materials.ts
-- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
-- [[rimShadow()]] - code - src/components/glass/materials.ts
-- [[styles_51]] - code - src/components/AlexBubble.tsx
-- [[styles_52]] - code - src/screens/StatsScreen.tsx
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useEntered()]] - code - src/nav/SwipeBack.tsx
-- [[useGlass()]] - code - src/components/Glass.tsx
-- [[useGlassA11y()]] - code - src/theme/a11y.ts
-- [[useStreak()]] - code - src/data/streak.ts
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_6]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[choose()_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[crumb()]] - code - src/data/applog.ts
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[finish()_3]] - code - src/screens/NowPlayingScreen.tsx
+- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[settle()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_73]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,63 +52,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 9]]
-- 25 edges to [[_COMMUNITY_Community 15]]
-- 24 edges to [[_COMMUNITY_Community 3]]
-- 18 edges to [[_COMMUNITY_Community 7]]
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 15 edges to [[_COMMUNITY_Community 39]]
-- 12 edges to [[_COMMUNITY_Community 72]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 9 edges to [[_COMMUNITY_Community 54]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 7 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 107]]
-- 6 edges to [[_COMMUNITY_Community 84]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 118]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 13 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[GlassFill()]] - degree 82, connects to 32 communities
-- [[AlexBubble.tsx]] - degree 61, connects to 27 communities
-- [[FrostFill()]] - degree 78, connects to 26 communities
-- [[StatsScreen.tsx]] - degree 40, connects to 20 communities
-- [[AlexBubble()]] - degree 21, connects to 11 communities
+- [[LyricsView.tsx]] - degree 48, connects to 16 communities
+- [[NowPlayingScreen()]] - degree 14, connects to 5 communities
+- [[usePlayerTransition()]] - degree 13, connects to 5 communities
+- [[crumb()]] - degree 12, connects to 5 communities
+- [[LyricsView()]] - degree 11, connects to 4 communities

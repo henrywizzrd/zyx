@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 18"
+community: "Community 28"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_28
 ---
 
 # ref_expo_image_picker
@@ -16,4 +16,4 @@ tags:
 - [[pickRoomPhoto()]] - `imports_from` [EXTRACTED]
 - [[pickSquareImageInner()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Community_28

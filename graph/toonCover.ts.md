@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 64"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_82
 ---
 
 # toonCover.ts
@@ -26,9 +26,9 @@ tags:
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[line]] - `contains` [EXTRACTED]
 - [[lum()_3]] - `contains` [EXTRACTED]
-- [[mem_1]] - `contains` [EXTRACTED]
+- [[mem_2]] - `contains` [EXTRACTED]
 - [[pickHue()]] - `imports` [EXTRACTED]
-- [[read()_1]] - `contains` [EXTRACTED]
+- [[read()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[toonFace()]] - `contains` [EXTRACTED]
 - [[useToonFace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_82

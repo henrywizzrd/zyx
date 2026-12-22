@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 51"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_51
 ---
 
 # Stack()
@@ -25,15 +25,15 @@ tags:
 - [[SheetIn()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
-- [[finish()_3]] - `contains` [EXTRACTED]
+- [[close()_5]] - `contains` [EXTRACTED]
+- [[finish()_5]] - `contains` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[pickSleep()]] - `contains` [EXTRACTED]
 - [[setEqOn()]] - `calls` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
 - [[setFxSpeed()]] - `calls` [EXTRACTED]
 - [[sleepLeftMinutes()]] - `calls` [EXTRACTED]
-- [[stopLabel()]] - `contains` [EXTRACTED]
+- [[stopLabel()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useEq()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_51

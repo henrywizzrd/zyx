@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 110
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Card]] - code - src/music/ytmusic.ts
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[saved()]] - code - src/components/MomentsSection.tsx
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[styles_7]] - code - src/components/MomentsSection.tsx
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
+- [[authenticated]] - code
+- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
+- [[public.library_backups]] - code - supabase/008_library_backup.sql
+- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,34 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 48, connects to 20 communities
-- [[Card]] - degree 8, connects to 7 communities
-- [[saved()]] - degree 4, connects to 3 communities
-- [[slotNow()]] - degree 3, connects to 1 community
-- [[MomentId]] - degree 2, connects to 1 community
+- [[public]] - degree 9, connects to 4 communities
+- [[authenticated]] - degree 4, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 2 communities
+- [[public.limit_library_backup()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community

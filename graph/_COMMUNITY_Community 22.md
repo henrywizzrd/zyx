@@ -1,62 +1,59 @@
 ---
 type: community
-members: 49
+members: 46
 ---
 
 # Community 22
 
-**Members:** 49 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[Api]] - code - src/player/fxEngine.ts
-- [[Buf]] - code - src/player/fxEngine.ts
-- [[Ctx_3]] - code - src/player/fxEngine.ts
-- [[EQ_Q]] - code - src/player/fxEngine.ts
-- [[EQ_READY]] - code - src/player/fxEngine.ts
-- [[EqNode]] - code - src/player/fxEngine.ts
-- [[EqPreset]] - code - src/player/fxEngine.ts
-- [[EqState]] - code - src/player/fxEngine.ts
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[HallState]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node]] - code - src/player/fxEngine.ts
-- [[QUICK]] - code - src/player/fxEngine.ts
-- [[SPEED_RATE]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[bgStats]] - code - src/data/applog.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[buildEq()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[eq]] - code - src/player/fxEngine.ts
-- [[eqNodes]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[getEq()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[getHall()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[hall]] - code - src/player/fxEngine.ts
-- [[hallListeners]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[stuck]] - code - src/player/fxEngine.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[LogTag]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[activeAt]] - code - src/data/applog.ts
+- [[applog.ts]] - code - src/data/applog.ts
+- [[blackBox()]] - code - src/data/applog.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[cacheDel()]] - code - src/data/db.ts
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[chunkKey()]] - code - src/data/applog.ts
+- [[clear()_1]] - code - src/screens/LogScreen.tsx
+- [[clearLog()]] - code - src/data/applog.ts
+- [[crumbs]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[dayOf()]] - code - src/data/applog.ts
+- [[fmtTime()_1]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[installAppLog()]] - code - src/data/applog.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[load()_4]] - code - src/data/applog.ts
+- [[loadDays()]] - code - src/data/applog.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[loop()_1]] - code - src/data/applog.ts
+- [[markCrash()]] - code - src/data/applog.ts
+- [[notify()_1]] - code - src/data/applog.ts
+- [[p2()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[pending_1]] - code - src/data/applog.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[previousSession]] - code - src/data/applog.ts
+- [[pruneDays()]] - code - src/data/applog.ts
+- [[rafAt]] - code - src/data/applog.ts
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[safeJson()]] - code - src/data/applog.ts
+- [[send()_4]] - code - src/data/blackbox.ts
+- [[setLogContext()]] - code - src/data/applog.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
+- [[startRaf()]] - code - src/data/applog.ts
+- [[subs_6]] - code - src/data/applog.ts
+- [[useLog()]] - code - src/data/applog.ts
+- [[wrap()]] - code - src/data/applog.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,33 +63,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 53]]
-- 12 edges to [[_COMMUNITY_Community 78]]
-- 10 edges to [[_COMMUNITY_Community 85]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 24 edges to [[_COMMUNITY_Community 46]]
+- 17 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 25]]
+- 11 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 123, connects to 21 communities
-- [[fileFor()]] - degree 8, connects to 3 communities
-- [[bgStats]] - degree 3, connects to 2 communities
-- [[buildChain()]] - degree 5, connects to 1 community
-- [[fs()]] - degree 4, connects to 1 community
+- [[applog.ts]] - degree 109, connects to 48 communities
+- [[blackbox.ts]] - degree 17, connects to 4 communities
+- [[installAppLog()]] - degree 12, connects to 4 communities
+- [[loadDays()]] - degree 11, connects to 3 communities
+- [[checkFrameLoop()]] - degree 8, connects to 3 communities

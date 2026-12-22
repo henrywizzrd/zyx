@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 89
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[Ctx_5]] - code - src/components/glass/scrollContext.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[LensLook]] - code - src/components/glass/materials.ts
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[show()]] - code - src/components/glass/Lens.tsx
-- [[subs_24]] - code - src/data/alexEyes.ts
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[AlexPhase]] - code - src/data/alexBrain.ts
+- [[BASE_EN]] - code - src/data/alexBrain.ts
+- [[BASE_VI]] - code - src/data/alexBrain.ts
+- [[alexBrain.ts]] - code - src/data/alexBrain.ts
+- [[baseFor()]] - code - src/data/alexBrain.ts
+- [[getPlayCountSince()]] - code - src/data/db.ts
+- [[inflight_2]] - code - src/data/alexBrain.ts
+- [[isStudent()]] - code - src/data/alexBrain.ts
+- [[moodAt()]] - code - src/data/alexBrain.ts
+- [[now]] - code - src/data/alexBrain.ts
+- [[phaseAt()]] - code - src/data/alexBrain.ts
+- [[pickFor()_1]] - code - src/data/alexBrain.ts
+- [[searchPlaylists()_1]] - code - src/music/ytmusic.ts
+- [[subs_25]] - code - src/data/alexBrain.ts
+- [[taste()]] - code - src/data/alexBrain.ts
+- [[tick()_2]] - code - src/data/alexBrain.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,30 +34,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 10]]
 - 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[alexEyes.ts]] - degree 16, connects to 8 communities
-- [[scrollContext.tsx]] - degree 13, connects to 8 communities
-- [[Lens.tsx]] - degree 20, connects to 7 communities
-- [[useGlassLayer()]] - degree 4, connects to 2 communities
-- [[alexScroll]] - degree 4, connects to 2 communities
+- [[alexBrain.ts]] - degree 38, connects to 13 communities
+- [[pickFor()_1]] - degree 10, connects to 6 communities
+- [[searchPlaylists()_1]] - degree 7, connects to 4 communities
+- [[AlexMood]] - degree 6, connects to 4 communities
+- [[taste()]] - degree 4, connects to 2 communities

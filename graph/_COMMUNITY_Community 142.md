@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 142
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[007_trending.sql]] - code - supabase/007_trending.sql
+- [[public.trending_top()]] - code - supabase/007_trending.sql
+- [[public.trending_weekly]] - code - supabase/007_trending.sql
+- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +19,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_142
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 62]]
-
-## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community

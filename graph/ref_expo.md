@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 16"
+community: "Community 9"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_9
 ---
 
 # ref_expo
@@ -14,4 +14,4 @@ tags:
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_9

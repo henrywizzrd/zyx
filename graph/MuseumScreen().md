@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 37"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_37
 ---
 
 # MuseumScreen()
@@ -18,7 +18,7 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[capKey()]] - `calls` [EXTRACTED]
-- [[cell()_1]] - `contains` [EXTRACTED]
+- [[cell()]] - `contains` [EXTRACTED]
 - [[coverEdge()]] - `calls` [EXTRACTED]
 - [[dayKey()_1]] - `calls` [EXTRACTED]
 - [[fmtMin()]] - `contains` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_37

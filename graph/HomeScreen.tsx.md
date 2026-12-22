@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_49
 ---
 
 # HomeScreen.tsx
@@ -75,7 +75,7 @@ tags:
 - [[Prof()]] - `imports` [EXTRACTED]
 - [[REGIONS]] - `contains` [EXTRACTED]
 - [[REGION_FLAG]] - `contains` [EXTRACTED]
-- [[Recent()_1]] - `contains` [EXTRACTED]
+- [[Recent()]] - `contains` [EXTRACTED]
 - [[RecentCard()]] - `imports` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
 - [[RecentItem]] - `imports` [EXTRACTED]
@@ -131,7 +131,7 @@ tags:
 - [[explore()]] - `imports` [EXTRACTED]
 - [[feedKey()]] - `imports` [EXTRACTED]
 - [[findArtist()]] - `imports` [EXTRACTED]
-- [[fold()]] - `contains` [EXTRACTED]
+- [[fold()_2]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getLikedIds()]] - `imports` [EXTRACTED]
@@ -158,8 +158,8 @@ tags:
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()_1]] - `imports` [EXTRACTED]
-- [[popIn()]] - `contains` [EXTRACTED]
+- [[popEdge()]] - `imports` [EXTRACTED]
+- [[popIn()_1]] - `contains` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -177,7 +177,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_38]] - `contains` [EXTRACTED]
+- [[styles_77]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -204,4 +204,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_49

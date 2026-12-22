@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 138"
 location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_138
 ---
 
 # CoverRing()
@@ -20,4 +20,4 @@ tags:
 - [[nearest()_1]] - `contains` [EXTRACTED]
 - [[ringOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_138

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 106"
+community: "Community 104"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_104
 ---
 
 # ref_assets_themes_glass_light_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_106
+#graphify/concept #graphify/EXTRACTED #community/Community_104

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 21"
-location: "L489"
+community: "Community 10"
+location: "L492"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_10
 ---
 
 # renamePlaylist()
@@ -15,7 +15,7 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[changed()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
-- [[rename()_1]] - `calls` [EXTRACTED]
+- [[rename()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_10

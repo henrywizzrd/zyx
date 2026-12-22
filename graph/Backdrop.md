@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/backdropContext.ts"
 type: "code"
-community: "Community 76"
+community: "Community 52"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_52
 ---
 
 # Backdrop
@@ -16,4 +16,4 @@ tags:
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
 - [[backdropContext.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_52

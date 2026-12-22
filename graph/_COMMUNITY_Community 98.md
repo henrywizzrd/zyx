@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 98
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()_1]] - code - supabase/001_init.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES_1]] - code - src/data/country.ts
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[picked]] - code - src/data/country.ts
+- [[queryFor()]] - code - src/data/country.ts
+- [[regionLabel()]] - code - src/data/country.ts
+- [[subs_26]] - code - src/data/country.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,12 +32,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 13 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[auth.users]] - degree 6, connects to 1 community
-- [[public.handle_new_user()_1]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[country.ts]] - degree 28, connects to 11 communities
+- [[deviceRegion.ts]] - degree 9, connects to 5 communities
+- [[regionLabel()]] - degree 7, connects to 4 communities
+- [[getCountry()]] - degree 9, connects to 3 communities
+- [[deviceCountry()]] - degree 8, connects to 3 communities

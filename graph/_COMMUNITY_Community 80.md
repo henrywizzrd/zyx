@@ -1,33 +1,31 @@
 ---
 type: community
-members: 20
+members: 18
 ---
 
 # Community 80
 
-**Members:** 20 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[cacheGet()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_12]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[toonDark()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,27 +35,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 60]]
-- 11 edges to [[_COMMUNITY_Community 21]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[cacheGet()]] - degree 30, connects to 11 communities
-- [[cacheSet()]] - degree 26, connects to 10 communities
-- [[backup.ts]] - degree 24, connects to 6 communities
-- [[upload()]] - degree 10, connects to 2 communities
-- [[persistPending()]] - degree 7, connects to 2 communities
+- [[AppBackground.tsx]] - degree 26, connects to 8 communities
+- [[PageBackdrop()]] - degree 12, connects to 5 communities
+- [[ref_expo_image]] - degree 7, connects to 5 communities
+- [[toonDark()]] - degree 5, connects to 3 communities
+- [[FadeLayer()]] - degree 4, connects to 3 communities

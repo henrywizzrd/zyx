@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_5
 ---
 
 # WrapScreen.tsx
 
 ## Connections
-- [[Avatar()]] - `contains` [EXTRACTED]
+- [[Avatar()_1]] - `contains` [EXTRACTED]
 - [[Bars()]] - `contains` [EXTRACTED]
 - [[Boarding()]] - `contains` [EXTRACTED]
 - [[Cabin()]] - `contains` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[D()]] - `contains` [EXTRACTED]
 - [[Destinations()]] - `contains` [EXTRACTED]
 - [[DotLine()]] - `contains` [EXTRACTED]
-- [[EASE]] - `contains` [EXTRACTED]
+- [[EASE_1]] - `contains` [EXTRACTED]
 - [[FOIL]] - `contains` [EXTRACTED]
 - [[Field()]] - `contains` [EXTRACTED]
 - [[FlyLetter()]] - `contains` [EXTRACTED]
@@ -38,13 +38,13 @@ tags:
 - [[MONTHS]] - `contains` [EXTRACTED]
 - [[MONTH_NAMES]] - `contains` [EXTRACTED]
 - [[MostFlown()]] - `contains` [EXTRACTED]
-- [[Origin]] - `contains` [EXTRACTED]
+- [[Origin_1]] - `contains` [EXTRACTED]
 - [[P_DOTS]] - `contains` [EXTRACTED]
 - [[P_GLASS]] - `contains` [EXTRACTED]
 - [[P_LOGO]] - `contains` [EXTRACTED]
 - [[P_TAIL_END]] - `contains` [EXTRACTED]
 - [[P_WINS]] - `contains` [EXTRACTED]
-- [[Pal]] - `contains` [EXTRACTED]
+- [[Pal_1]] - `contains` [EXTRACTED]
 - [[PalCtx]] - `contains` [EXTRACTED]
 - [[Pic()]] - `contains` [EXTRACTED]
 - [[PlaneArt]] - `contains` [EXTRACTED]
@@ -84,7 +84,7 @@ tags:
 - [[io3()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[makePal()]] - `contains` [EXTRACTED]
-- [[num()]] - `contains` [EXTRACTED]
+- [[num()_1]] - `contains` [EXTRACTED]
 - [[openWrap()]] - `contains` [EXTRACTED]
 - [[out3()]] - `contains` [EXTRACTED]
 - [[partOfDay()]] - `contains` [EXTRACTED]
@@ -100,13 +100,13 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[seg()]] - `contains` [EXTRACTED]
+- [[seg()_4]] - `contains` [EXTRACTED]
 - [[setState()]] - `contains` [EXTRACTED]
 - [[shortDate()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[state]] - `contains` [EXTRACTED]
-- [[subs]] - `contains` [EXTRACTED]
+- [[state_2]] - `contains` [EXTRACTED]
+- [[subs_18]] - `contains` [EXTRACTED]
 - [[useLand()]] - `contains` [EXTRACTED]
 - [[usePal()]] - `contains` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
@@ -115,4 +115,4 @@ tags:
 - [[useWrapState()]] - `contains` [EXTRACTED]
 - [[wrapYear()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_5

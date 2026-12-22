@@ -1,17 +1,18 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 133"
-location: "L9"
+community: "Community 12"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_12
 ---
 
 # set()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[Slider()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_12

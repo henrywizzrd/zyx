@@ -1,17 +1,19 @@
 ---
 type: community
-members: 4
+members: 6
 ---
 
 # Community 136
 
-**Members:** 4 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[Ctx_1]] - degree 6, connects to 1 community

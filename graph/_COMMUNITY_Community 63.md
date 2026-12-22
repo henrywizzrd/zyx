@@ -1,39 +1,35 @@
 ---
 type: community
-members: 26
+members: 22
 ---
 
 # Community 63
 
-**Members:** 26 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
-- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[Cell()]] - code - src/components/AppleDock.tsx
-- [[DockGlyph()]] - code - src/components/DockIcons.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[amBottom()]] - code - src/components/AppleDock.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[choose()_2]] - code - src/components/AppleDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/AppleDock.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
-- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
-- [[pick()_8]] - code - src/components/AppleDock.tsx
-- [[squish()]] - code - src/components/AppleDock.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
-- [[squish()_2]] - code - src/components/ZyxDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[Status_2]] - code - src/music/lyrics.ts
+- [[cache_4]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[inflight_1]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[norm()_2]] - code - src/music/zing.ts
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[useLyrics()]] - code - src/music/lyrics.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,24 +39,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 28]]
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[AppleDock()]] - degree 30, connects to 11 communities
-- [[ZyxDock()]] - degree 22, connects to 9 communities
-- [[AppleDockLand()]] - degree 15, connects to 8 communities
-- [[DockGlyph()]] - degree 14, connects to 5 communities
-- [[Cell()]] - degree 8, connects to 3 communities
+- [[lyrics.ts]] - degree 25, connects to 11 communities
+- [[useLyrics()]] - degree 16, connects to 7 communities
+- [[zing.ts]] - degree 13, connects to 2 communities
+- [[Lyrics]] - degree 3, connects to 2 communities
+- [[fetchLyrics()]] - degree 9, connects to 1 community

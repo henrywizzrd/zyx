@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 31"
-location: "L225"
+community: "Community 51"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_51
 ---
 
 # finish()
 
 ## Connections
-- [[AboutFlow()]] - `contains` [EXTRACTED]
-- [[saveAbout()]] - `calls` [EXTRACTED]
+- [[Stack()]] - `contains` [EXTRACTED]
+- [[setShown()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_51

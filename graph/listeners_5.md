@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/historyPause.ts"
+source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 7"
-location: "L9"
+community: "Community 32"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_32
 ---
 
 # listeners
 
 ## Connections
-- [[historyPause.ts]] - `contains` [EXTRACTED]
+- [[crossfade.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_32

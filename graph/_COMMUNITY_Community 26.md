@@ -1,57 +1,55 @@
 ---
 type: community
-members: 44
+members: 42
 ---
 
 # Community 26
 
-**Members:** 44 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[Airplay]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[GlassNow()]] - code - src/components/Glass.tsx
-- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
-- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS_1]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
-- [[Piece()]] - code - src/components/AudioModeSheet.tsx
-- [[Route]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS]] - code - src/components/AudioModeSheet.tsx
-- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[Stack()]] - code - src/components/AudioModeSheet.tsx
-- [[airplay()]] - code - src/components/AudioModeSheet.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[close()_1]] - code - src/components/AudioModeSheet.tsx
-- [[emit()]] - code - src/player/sleepTimer.ts
-- [[finish()_3]] - code - src/components/AudioModeSheet.tsx
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[phone()]] - code - src/components/AudioModeSheet.tsx
-- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
-- [[ref_react_airplay]] - concept
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_2]] - code - src/player/sleepTimer.ts
-- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
-- [[styles_32]] - code - src/components/AudioModeSheet.tsx
-- [[subs_7]] - code - src/components/AudioModeSheet.tsx
-- [[subs_8]] - code - src/player/sleepTimer.ts
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[CardFrame]] - code - src/data/frames.ts
+- [[FRAMES_ON]] - code - src/data/frames.ts
+- [[FRAME_IDS]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FREE_FRAMES]] - code - src/data/frames.ts
+- [[FrameFx]] - code - src/data/frames.ts
+- [[IMG]] - code - src/data/frames.ts
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
+- [[Swing]] - code - src/data/frames.ts
+- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
+- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
+- [[current_1]] - code - src/data/frames.ts
+- [[frames.ts]] - code - src/data/frames.ts
+- [[ref_assets_frames_christmas_216_webp]] - concept
+- [[ref_assets_frames_christmas_486_webp]] - concept
+- [[ref_assets_frames_christmas_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
+- [[ref_assets_frames_christmas_card_mid_webp]] - concept
+- [[ref_assets_frames_christmas_card_sock_webp]] - concept
+- [[ref_assets_frames_christmas_card_top_webp]] - concept
+- [[ref_assets_frames_fx_butterfly_webp]] - concept
+- [[ref_assets_frames_fx_glow_png]] - concept
+- [[ref_assets_frames_fx_petal_png]] - concept
+- [[ref_assets_frames_fx_sleigh_webp]] - concept
+- [[ref_assets_frames_fx_star_png]] - concept
+- [[ref_assets_frames_golden_laurel_192_webp]] - concept
+- [[ref_assets_frames_golden_laurel_432_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
+- [[ref_assets_frames_white_rose_216_webp]] - concept
+- [[ref_assets_frames_white_rose_486_webp]] - concept
+- [[subs_9]] - code - src/data/frames.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,38 +59,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 85]]
-- 15 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 78]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 15]]
+- 9 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 69, connects to 22 communities
-- [[Stack()]] - degree 29, connects to 7 communities
-- [[sleepTimer.ts]] - degree 21, connects to 6 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
-- [[useSleepTimerSheet()]] - degree 13, connects to 4 communities
+- [[frames.ts]] - degree 69, connects to 11 communities
+- [[wearFrame()]] - degree 4, connects to 2 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[Swing]] - degree 2, connects to 1 community
+- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community

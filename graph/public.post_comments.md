@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/004_community.sql"
 type: "code"
-community: "Community 58"
+community: "Community 39"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_39
 ---
 
 # public.post_comments
@@ -22,10 +22,10 @@ tags:
 - [[public.comment_rows()]] - `reads_from` [EXTRACTED]
 - [[public.comment_rows()_1]] - `reads_from` [EXTRACTED]
 - [[public.post_comments_same_post()]] - `reads_from` [EXTRACTED]
-- [[public.post_rows()]] - `reads_from` [EXTRACTED]
 - [[public.post_rows()_1]] - `reads_from` [EXTRACTED]
 - [[public.post_rows()_2]] - `reads_from` [EXTRACTED]
+- [[public.post_rows()]] - `reads_from` [EXTRACTED]
 - [[public.posts]] - `references` [EXTRACTED]
 - [[public.profiles]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_39

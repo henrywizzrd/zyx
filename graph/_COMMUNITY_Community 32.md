@@ -1,53 +1,51 @@
 ---
 type: community
-members: 40
+members: 38
 ---
 
 # Community 32
 
-**Members:** 40 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[Step_1]] - code - src/screens/AuthScreen.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[create()_1]] - code - src/screens/AuthScreen.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[field()_1]] - code - src/screens/AuthScreen.tsx
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[go()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[move()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[pick()_6]] - code - src/screens/AuthScreen.tsx
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()_1]] - code - src/screens/AuthScreen.tsx
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[styles_42]] - code - src/screens/AuthScreen.tsx
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[CROSSFADE_SEC]] - code - src/music/audioPlayer.ts
+- [[apply()_1]] - code - src/player/crossfade.ts
+- [[applyVolume()]] - code - src/music/audioPlayer.ts
+- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[audioBusy()]] - code - src/music/audioPlayer.ts
+- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
+- [[endCrossfade()]] - code - src/music/audioPlayer.ts
+- [[getPlayer()]] - code - src/music/audioPlayer.ts
+- [[getSleepFade()]] - code - src/music/audioPlayer.ts
+- [[getUserVolume()]] - code - src/music/audioPlayer.ts
+- [[hasNext()]] - code - src/music/audioPlayer.ts
+- [[keys]] - code - src/music/audioPlayer.ts
+- [[listeners_5]] - code - src/player/crossfade.ts
+- [[onTrackChange()]] - code - src/music/audioPlayer.ts
+- [[onUserVolume()]] - code - src/music/audioPlayer.ts
+- [[ref_expo_audio]] - concept
+- [[releaseForReload()]] - code - src/music/audioPlayer.ts
+- [[releaseTail()]] - code - src/music/audioPlayer.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setCrossfadeEnabled()]] - code - src/music/audioPlayer.ts
+- [[setDuck()]] - code - src/music/audioPlayer.ts
+- [[setFxMix()]] - code - src/music/audioPlayer.ts
+- [[setLoopOne()]] - code - src/music/audioPlayer.ts
+- [[setNext()]] - code - src/music/audioPlayer.ts
+- [[setRate()]] - code - src/music/audioPlayer.ts
+- [[setSleepFade()]] - code - src/music/audioPlayer.ts
+- [[setUserVolume()]] - code - src/music/audioPlayer.ts
+- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
+- [[startTrack()]] - code - src/music/audioPlayer.ts
+- [[stepFade()]] - code - src/music/audioPlayer.ts
+- [[trimNext()]] - code - src/music/audioPlayer.ts
+- [[uris]] - code - src/music/audioPlayer.ts
+- [[v()]] - code - src/music/audioPlayer.ts
+- [[volListeners]] - code - src/music/audioPlayer.ts
+- [[volumeDebug()]] - code - src/music/audioPlayer.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,26 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 29 edges to [[_COMMUNITY_Community 31]]
-- 28 edges to [[_COMMUNITY_Community 71]]
-- 16 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[AuthScreen.tsx]] - degree 43, connects to 11 communities
-- [[AboutFlow()]] - degree 22, connects to 5 communities
-- [[AuthScreen()]] - degree 33, connects to 4 communities
-- [[useDot()]] - degree 17, connects to 3 communities
-- [[LanguageStep()]] - degree 15, connects to 3 communities
+- [[crossfade.ts]] - degree 10, connects to 4 communities
+- [[audioPlayer.ts]] - degree 34, connects to 2 communities
+- [[setCrossfade()]] - degree 3, connects to 1 community

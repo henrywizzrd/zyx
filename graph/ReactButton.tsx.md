@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_70
 ---
 
 # ReactButton.tsx
@@ -17,7 +17,7 @@ tags:
 - [[EASE_OUT]] - `imports` [EXTRACTED]
 - [[MenuCell()]] - `contains` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `imports` [EXTRACTED]
+- [[PopButton()]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[REACTIONS]] - `imports` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[sendReaction()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_70

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 109"
+community: "Community 112"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_112
 ---
 
 # HallPanel.tsx
@@ -29,9 +29,9 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[setHallLevel()]] - `imports` [EXTRACTED]
-- [[styles_5]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 - [[tick()]] - `contains` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_112

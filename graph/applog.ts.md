@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 60"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_22
 ---
 
 # applog.ts
@@ -98,7 +98,7 @@ tags:
 - [[notify()_1]] - `contains` [EXTRACTED]
 - [[p2()]] - `contains` [EXTRACTED]
 - [[pad()]] - `contains` [EXTRACTED]
-- [[pending_2]] - `contains` [EXTRACTED]
+- [[pending_1]] - `contains` [EXTRACTED]
 - [[perfFlags.ts]] - `imports_from` [EXTRACTED]
 - [[persistPending()]] - `contains` [EXTRACTED]
 - [[previousSession]] - `contains` [EXTRACTED]
@@ -116,10 +116,10 @@ tags:
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[starryShader()]] - `imports_from` [EXTRACTED]
-- [[subs_18]] - `contains` [EXTRACTED]
+- [[subs_6]] - `contains` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useLog()]] - `contains` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_22

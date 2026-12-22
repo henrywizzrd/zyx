@@ -1,19 +1,20 @@
 ---
 type: community
-members: 6
+members: 7
 ---
 
 # Community 135
 
-**Members:** 6 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 58]]
+- 8 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[public.comment_likes]] - degree 4, connects to 1 community
-- [[post_comments_same_post]] - degree 3, connects to 1 community
-- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
-- [[post_comments_parent]] - degree 2, connects to 1 community
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[public.post_rows()]] - degree 7, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

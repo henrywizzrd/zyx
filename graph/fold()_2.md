@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 31"
-location: "L202"
+community: "Community 49"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_49
 ---
 
 # fold()
 
 ## Connections
-- [[AboutFlow()]] - `calls` [EXTRACTED]
-- [[Flow.tsx]] - `contains` [EXTRACTED]
+- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[RegionPicker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_49

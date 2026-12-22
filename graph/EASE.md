@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
 community: "Community 0"
-location: "L54"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # EASE
 
 ## Connections
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

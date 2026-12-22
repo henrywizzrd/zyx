@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 138"
+community: "Community 114"
 location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_114
 ---
 
 # setAppIcon()
@@ -17,6 +17,6 @@ tags:
 - [[applyOnLeave()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[nativeIcon()]] - `calls` [EXTRACTED]
-- [[pick()_2]] - `calls` [EXTRACTED]
+- [[pick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_114

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 85"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_85
 ---
 
 # CardFrame.tsx
@@ -27,7 +27,7 @@ tags:
 - [[LAYERED_CARDS]] - `imports` [EXTRACTED]
 - [[LayeredCard]] - `imports` [EXTRACTED]
 - [[LayeredCardView()]] - `contains` [EXTRACTED]
-- [[MaskView]] - `contains` [EXTRACTED]
+- [[MaskView_2]] - `contains` [EXTRACTED]
 - [[Notch]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
 - [[SwayLayer()]] - `imports` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 - [[fxClock.ts]] - `imports_from` [EXTRACTED]
 - [[notch.ts]] - `imports_from` [EXTRACTED]
-- [[notchPath()]] - `imports` [EXTRACTED]
+- [[notchPath()_1]] - `imports` [EXTRACTED]
 - [[ref_expo_image]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[useFxClock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_85

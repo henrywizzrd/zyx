@@ -1,45 +1,43 @@
 ---
 type: community
-members: 32
+members: 30
 ---
 
 # Community 50
 
-**Members:** 32 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_1]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[report()_2]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_2]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
-- [[worker()_1]] - code - src/music/spotifyImport.ts
+- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
+- [[Cover()_2]] - code - src/components/Cover.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[MaskedView_8]] - code - src/components/QueueSheet.tsx
+- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
+- [[QueueItem]] - code - src/player/PlayerProvider.tsx
+- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
+- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
+- [[SPRING_3]] - code - src/components/QueueSheet.tsx
+- [[Sheet()_1]] - code - src/components/QueueSheet.tsx
+- [[SheetProps]] - code - src/components/QueueSheet.tsx
+- [[dayOf()_1]] - code - src/components/QueueSheet.tsx
+- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
+- [[fresh()]] - code - src/player/PlayerProvider.tsx
+- [[getPlayHistory()]] - code - src/data/db.ts
+- [[onBegin()]] - code - src/components/QueueSheet.tsx
+- [[onDeactivate()_3]] - code - src/components/QueueSheet.tsx
+- [[onUpdate()_3]] - code - src/components/QueueSheet.tsx
+- [[openListeners]] - code - src/components/QueueSheet.tsx
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[row()_7]] - code - src/components/QueueSheet.tsx
+- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[styles_79]] - code - src/components/QueueSheet.tsx
+- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
+- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
+- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,19 +47,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 9 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 4 communities
-- [[matchAll()]] - degree 6, connects to 2 communities
-- [[matchTrack()]] - degree 5, connects to 2 communities
-- [[fetchEmbed()]] - degree 4, connects to 1 community
+- [[QueueSheet.tsx]] - degree 56, connects to 20 communities
+- [[ReorderableScrollView.tsx]] - degree 19, connects to 9 communities
+- [[Sheet()_1]] - degree 23, connects to 8 communities
+- [[ReorderableScrollView()]] - degree 13, connects to 5 communities
+- [[Cover()_2]] - degree 8, connects to 5 communities

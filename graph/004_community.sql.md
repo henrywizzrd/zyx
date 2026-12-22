@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/004_community.sql"
 type: "code"
-community: "Community 58"
+community: "Community 39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_39
 ---
 
 # 004_community.sql
@@ -18,8 +18,8 @@ tags:
 - [[public.follows]] - `contains` [EXTRACTED]
 - [[public.post_comments]] - `contains` [EXTRACTED]
 - [[public.post_likes]] - `contains` [EXTRACTED]
-- [[public.post_rows()]] - `contains` [EXTRACTED]
+- [[public.post_rows()_1]] - `contains` [EXTRACTED]
 - [[public.profile_card()]] - `contains` [EXTRACTED]
 - [[public.search_users()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_39

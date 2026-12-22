@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 67"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_45
 ---
 
 # bench.ts
@@ -19,7 +19,7 @@ tags:
 - [[PERF_FLAGS]] - `imports` [EXTRACTED]
 - [[PerfFlag]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[Target_1]] - `contains` [EXTRACTED]
+- [[Target]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[clearBench()]] - `contains` [EXTRACTED]
 - [[getPerfFlags()]] - `imports` [EXTRACTED]
@@ -30,13 +30,13 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[registerBenchScroll()]] - `contains` [EXTRACTED]
 - [[runBench()]] - `contains` [EXTRACTED]
-- [[set()_7]] - `contains` [EXTRACTED]
+- [[set()_5]] - `contains` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `imports` [EXTRACTED]
 - [[sleep()]] - `contains` [EXTRACTED]
-- [[state_3]] - `contains` [EXTRACTED]
-- [[subs_21]] - `contains` [EXTRACTED]
+- [[state]] - `contains` [EXTRACTED]
+- [[subs_15]] - `contains` [EXTRACTED]
 - [[sweep()]] - `contains` [EXTRACTED]
 - [[targets]] - `contains` [EXTRACTED]
 - [[useBench()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_45

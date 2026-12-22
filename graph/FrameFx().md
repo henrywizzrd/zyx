@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 65"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_65
 ---
 
 # FrameFx()
@@ -16,10 +16,10 @@ tags:
 - [[AvatarFrameDrawn()]] - `calls` [EXTRACTED]
 - [[Butterfly()]] - `calls` [EXTRACTED]
 - [[Petal()]] - `calls` [EXTRACTED]
-- [[Pulse()_3]] - `calls` [EXTRACTED]
+- [[Pulse()_2]] - `calls` [EXTRACTED]
 - [[Sleigh()]] - `calls` [EXTRACTED]
 - [[Twinkle()]] - `calls` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
+- [[place()]] - `calls` [EXTRACTED]
 - [[useFxClock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_65

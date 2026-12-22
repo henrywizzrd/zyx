@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SoundSheet.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 85"
-location: "L45"
+community: "Community 51"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_51
 ---
 
 # stopLabel()
 
 ## Connections
-- [[SoundSheetBody()]] - `contains` [EXTRACTED]
+- [[Stack()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_51

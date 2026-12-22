@@ -1,20 +1,19 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 25"
-location: "L65"
+community: "Community 4"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_4
 ---
 
 # seg()
 
 ## Connections
-- [[LookStep()]] - `contains` [EXTRACTED]
+- [[EqualizerPanel()]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_4
