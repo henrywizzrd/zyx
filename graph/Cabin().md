@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CloudLane()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
-- [[Field()_1]] - `calls` [EXTRACTED]
+- [[Field()]] - `calls` [EXTRACTED]
 - [[Gap()]] - `calls` [EXTRACTED]
 - [[In()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[num()_1]] - `calls` [EXTRACTED]
 - [[out3()]] - `calls` [EXTRACTED]
 - [[rankColors()]] - `calls` [EXTRACTED]
-- [[seg()_1]] - `calls` [EXTRACTED]
+- [[seg()_5]] - `calls` [EXTRACTED]
 - [[shortDate()]] - `calls` [EXTRACTED]
 - [[useLand()]] - `calls` [EXTRACTED]
 - [[usePal()_1]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_49
 ---
 
 # CollectionScreen.tsx
@@ -66,10 +66,11 @@ tags:
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[batchOf()]] - `imports` [EXTRACTED]
 - [[cancelBatch()]] - `imports` [EXTRACTED]
+- [[checkNetwork()]] - `imports` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()]] - `imports` [EXTRACTED]
+- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
 - [[deletePlaylist()]] - `imports` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
 - [[downloadAll()]] - `imports` [EXTRACTED]
@@ -78,6 +79,8 @@ tags:
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[fetchSharedPlaylist()]] - `imports` [EXTRACTED]
 - [[fmtTotal()]] - `contains` [EXTRACTED]
+- [[getDownloadedTracks()]] - `imports` [EXTRACTED]
+- [[getKept()]] - `imports` [EXTRACTED]
 - [[getLikedTracks()]] - `imports` [EXTRACTED]
 - [[getPlaylist()]] - `imports` [EXTRACTED]
 - [[getPlaylistTracks()]] - `imports` [EXTRACTED]
@@ -86,6 +89,8 @@ tags:
 - [[images.ts]] - `imports_from` [EXTRACTED]
 - [[isDownloaded()]] - `imports` [EXTRACTED]
 - [[isSaved()]] - `imports` [EXTRACTED]
+- [[keep()]] - `imports` [EXTRACTED]
+- [[keptCollections.ts]] - `imports_from` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
@@ -123,12 +128,13 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_67]] - `contains` [EXTRACTED]
+- [[styles_77]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
+- [[useBackOnline()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
@@ -149,4 +155,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_49

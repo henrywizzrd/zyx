@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L1256"
+community: "Community 10"
+location: "L1262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # TUCKED
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

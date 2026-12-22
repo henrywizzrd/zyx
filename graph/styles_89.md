@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/NeedleStep.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 65"
-location: "L194"
+community: "Community 7"
+location: "L539"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_7
 ---
 
 # styles
 
 ## Connections
-- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_7

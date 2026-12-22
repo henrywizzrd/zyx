@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FeedScreen.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 1"
-location: "L75"
+community: "Community 11"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_11
 ---
 
 # styles
 
 ## Connections
-- [[FeedScreen.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_11

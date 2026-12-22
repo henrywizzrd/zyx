@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 10"
 location: "L698"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # usePicksModel()
@@ -17,7 +17,7 @@ tags:
 - [[homeFeed()]] - `indirect_call` [INFERRED]
 - [[isSaved()]] - `calls` [EXTRACTED]
 - [[lists()]] - `contains` [EXTRACTED]
-- [[open()_2]] - `contains` [EXTRACTED]
+- [[open()_1]] - `contains` [EXTRACTED]
 - [[setSaved()]] - `calls` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useSection()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_44
 ---
 
 # Flow.tsx
@@ -56,10 +56,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[saveAbout()]] - `imports` [EXTRACTED]
-- [[styles_51]] - `contains` [EXTRACTED]
+- [[styles_69]] - `contains` [EXTRACTED]
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useWelcomeScale()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_44

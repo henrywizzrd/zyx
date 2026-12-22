@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_32
 ---
 
 # ThemeStudioScreen.tsx
@@ -50,12 +50,12 @@ tags:
 - [[Palette]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
-- [[Row()]] - `imports` [EXTRACTED]
+- [[Row()_5]] - `imports` [EXTRACTED]
 - [[SHOWN_PRESETS]] - `contains` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()]] - `imports` [EXTRACTED]
+- [[Seg()_4]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
@@ -77,14 +77,14 @@ tags:
 - [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `contains` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()]] - `imports` [EXTRACTED]
+- [[Toggle()_2]] - `imports` [EXTRACTED]
 - [[ToneChip()]] - `contains` [EXTRACTED]
 - [[ToonAccent]] - `imports` [EXTRACTED]
 - [[ToonMini()]] - `contains` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `imports` [EXTRACTED]
-- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
+- [[deleteAppFile()]] - `imports` [EXTRACTED]
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[hasLiquidGlass]] - `imports` [EXTRACTED]
@@ -108,7 +108,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinShadow()]] - `contains` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
-- [[styles_54]] - `contains` [EXTRACTED]
+- [[styles_57]] - `contains` [EXTRACTED]
 - [[systemPreset()]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `imports` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
@@ -123,4 +123,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_32

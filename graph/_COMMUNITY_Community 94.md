@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 94
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[run()_3]] - code - src/components/Alex.tsx
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[dot-get()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
+- [[DirCache]] - code - scripts/ci/player-cache.mjs
+- [[cache_6]] - code - scripts/ci/player-cache.mjs
+- [[dir]] - code - scripts/ci/player-cache.mjs
+- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
+- [[ref_node_fs]] - concept
+- [[ref_node_module]] - concept
+- [[ref_node_path]] - concept
+- [[ref_youtubei_js]] - concept
+- [[require]] - code - scripts/ci/player-cache.mjs
+- [[t0]] - code - scripts/ci/player-cache.mjs
+- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
+- [[written]] - code - scripts/ci/player-cache.mjs
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,27 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 15 communities
-- [[useAlexLook()]] - degree 8, connects to 4 communities
-- [[AlexChoice()]] - degree 7, connects to 2 communities
-- [[alexGlow()]] - degree 6, connects to 2 communities
-- [[effectiveLook()]] - degree 6, connects to 2 communities
+- [[ref_youtubei_js]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 58"
-location: "L74"
+community: "Community 24"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_24
 ---
 
 # loadTrending()
@@ -25,4 +25,4 @@ tags:
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileEditSheet.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 22"
-location: "L140"
+community: "Community 26"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_26
 ---
 
 # styles
 
 ## Connections
-- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
+- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_26

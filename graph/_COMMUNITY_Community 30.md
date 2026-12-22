@@ -8,50 +8,50 @@ members: 44
 **Members:** 44 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
-- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[Point]] - code - src/theme/ThemeTransition.tsx
-- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Shade]] - code - src/theme/accents.ts
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[deleteAppFile()_1]] - code - src/data/files.ts
-- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[files.ts]] - code - src/data/files.ts
-- [[flake()_1]] - code - src/components/ThemeArt.tsx
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[ref_expo_modules_core]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[styles_54]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[Cell()_2]] - code - src/components/AppleDock.tsx
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[LABELS]] - code - src/components/FloatingDock.tsx
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[LENS]] - code - src/components/AppleDock.tsx
+- [[SNAP]] - code - src/components/AppleDock.tsx
+- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
+- [[SNAP_2]] - code - src/components/ZyxDock.tsx
+- [[SQUISH_1]] - code - src/components/AppleDock.tsx
+- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
+- [[Tab_2]] - code - src/components/AppleDock.tsx
+- [[Tab_3]] - code - src/components/AppleDockLand.tsx
+- [[Tab_4]] - code - src/components/ZyxDock.tsx
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[contentInsets()]] - code - src/components/FloatingDock.tsx
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[playerProgress]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[styles_50]] - code - src/components/AppleDock.tsx
+- [[styles_51]] - code - src/components/AppleDockLand.tsx
+- [[styles_52]] - code - src/components/ZyxDock.tsx
+- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,46 +61,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 51]]
-- 15 edges to [[_COMMUNITY_Community 32]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 126]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 15]]
+- 20 edges to [[_COMMUNITY_Community 5]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 26]]
+- 13 edges to [[_COMMUNITY_Community 45]]
+- 10 edges to [[_COMMUNITY_Community 80]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 81]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 116]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 2]]
 - 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[ThemeStudioScreen.tsx]] - degree 110, connects to 27 communities
-- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
-- [[accents.ts]] - degree 16, connects to 8 communities
-- [[presets.ts]] - degree 17, connects to 7 communities
-- [[Palette]] - degree 8, connects to 5 communities
+- [[AppleDock.tsx]] - degree 68, connects to 23 communities
+- [[ZyxDock.tsx]] - degree 58, connects to 19 communities
+- [[AppleDockLand.tsx]] - degree 45, connects to 16 communities
+- [[AppleDockLand()]] - degree 15, connects to 6 communities
+- [[DockGlyph()]] - degree 14, connects to 6 communities

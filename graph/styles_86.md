@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlayerTransition.tsx"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 57"
-location: "L578"
+community: "Community 64"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_64
 ---
 
 # styles
 
 ## Connections
-- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 62
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_1]] - code - src/components/AvatarFrame.tsx
-- [[run()_2]] - code - src/components/fxClock.ts
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[CUTS]] - code - src/music/soundcloudImport.ts
+- [[FILLER]] - code - src/music/soundcloudImport.ts
+- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
+- [[ScPage]] - code - src/music/soundcloudImport.ts
+- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
+- [[ScTrack]] - code - src/music/soundcloudImport.ts
+- [[ScUser]] - code - src/music/soundcloudImport.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
+- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
+- [[best()]] - code - src/music/soundcloudImport.ts
+- [[cleanLine()]] - code - src/music/soundcloudImport.ts
+- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
+- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
+- [[headOf()]] - code - src/music/soundcloudImport.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[look()]] - code - src/music/soundcloudImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[pageUrl()]] - code - src/music/soundcloudImport.ts
+- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
+- [[partsOf()]] - code - src/music/soundcloudImport.ts
+- [[plain()_1]] - code - src/music/soundcloudImport.ts
+- [[remixerOf()]] - code - src/music/soundcloudImport.ts
+- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
+- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
+- [[toWanted()]] - code - src/music/soundcloudImport.ts
+- [[wordsOf()]] - code - src/music/soundcloudImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,21 +44,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 45]]
-- 9 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 11 communities
-- [[useFxClock()]] - degree 9, connects to 2 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
+- [[soundcloudImport.ts]] - degree 36, connects to 6 communities
+- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
+- [[matchUpload()]] - degree 7, connects to 3 communities
+- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
+- [[look()]] - degree 4, connects to 2 communities

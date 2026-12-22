@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 38"
-location: "L154"
+community: "Community 18"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_18
 ---
 
 # actionsEl()
@@ -19,4 +19,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_18

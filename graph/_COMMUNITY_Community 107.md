@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIcon]] - code - src/data/appIcons.ts
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[WORD_COLORS]] - code - src/data/appIcons.ts
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[WORD_SHAPES]] - code - src/data/appIcons.ts
-- [[WordColor]] - code - src/data/appIcons.ts
-- [[WordShape]] - code - src/data/appIcons.ts
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[styles_24]] - code - src/screens/AppIconScreen.tsx
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[Color]] - code - src/theme/effects/ocean.ts
+- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
+- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
+- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
+- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
+- [[Paint]] - code - src/theme/effects/ocean.ts
+- [[Path]] - code - src/theme/effects/ocean.ts
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ocean.ts]] - code - src/theme/effects/ocean.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,24 +29,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[AppIconScreen.tsx]] - degree 38, connects to 14 communities
-- [[appIconPending()]] - degree 3, connects to 2 communities
-- [[APP_ICONS]] - degree 3, connects to 2 communities
-- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
-- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
+- [[Canvas]] - degree 7, connects to 3 communities
+- [[StarrySky()]] - degree 5, connects to 3 communities
+- [[SvgScene()]] - degree 5, connects to 3 communities
+- [[ThemeScene()]] - degree 5, connects to 3 communities
+- [[ocean.ts]] - degree 12, connects to 2 communities

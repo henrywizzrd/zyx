@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 95
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_26]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()_3]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
+- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
+- [[LENS_1]] - code - src/components/glass/materials.ts
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[LensLook]] - code - src/components/glass/materials.ts
+- [[LensRim]] - code - src/components/glass/materials.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[lensPeak()]] - code - src/components/glass/materials.ts
+- [[materials.ts]] - code - src/components/glass/materials.ts
+- [[show()]] - code - src/components/glass/Lens.tsx
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,13 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
-- [[useLiquidEpochIf()]] - degree 3, connects to 2 communities
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[Lens.tsx]] - degree 20, connects to 7 communities
+- [[materials.ts]] - degree 18, connects to 6 communities
+- [[LENS_1]] - degree 4, connects to 3 communities
+- [[useGlassLayer()]] - degree 4, connects to 2 communities
+- [[Lens()]] - degree 6, connects to 1 community

@@ -1,45 +1,50 @@
 ---
 type: community
-members: 32
+members: 37
 ---
 
 # Community 45
 
-**Members:** 32 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-onPress()_4]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[Flake()_2]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView_1]] - code - src/components/CardFrame.tsx
-- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()_1]] - code - src/components/kit/notch.ts
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[ref_react_native_svg]] - concept
-- [[styles_68]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[ICONS_1]] - code - src/components/DockIcons.tsx
+- [[Icon()]] - code - src/components/HomeSwitcher.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[ORDER]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[pick()_3]] - code - src/components/HomeSwitcher.tsx
+- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[skinMode]] - code - src/theme/skin.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_70]] - code - src/components/HomeSwitcher.tsx
+- [[styles_71]] - code - src/components/kit/ToonSnow.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,50 +54,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 62]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 23 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 66]]
+- 13 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 30]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 116]]
 - 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[ProfileHeroCard.tsx]] - degree 48, connects to 18 communities
-- [[ref_react_native_svg]] - degree 24, connects to 18 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities
-- [[CardFrame.tsx]] - degree 32, connects to 7 communities
-- [[Cookie.tsx]] - degree 7, connects to 3 communities
+- [[skinMode]] - degree 49, connects to 31 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 14 communities
+- [[ToonSnow.tsx]] - degree 27, connects to 13 communities
+- [[ToonTile.tsx]] - degree 26, connects to 13 communities
+- [[DockIcons.tsx]] - degree 26, connects to 12 communities

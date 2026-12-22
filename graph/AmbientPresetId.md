@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/presets.ts"
 type: "code"
-community: "Community 51"
+community: "Community 37"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_37
 ---
 
 # AmbientPresetId
@@ -19,4 +19,4 @@ tags:
 - [[presets.ts]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/StreakAvatar.tsx"
+source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 5"
-location: "L85"
+community: "Community 47"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_47
 ---
 
 # styles
 
 ## Connections
-- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
+- [[HallPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_47

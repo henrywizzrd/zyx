@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AmbientLayer.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_40
 ---
 
 # AmbientLayer.tsx
@@ -17,4 +17,4 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_40

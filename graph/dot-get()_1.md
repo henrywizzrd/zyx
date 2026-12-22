@@ -1,8 +1,8 @@
 ---
-source_file: "scripts/ci/player-cache.mjs"
+source_file: "src/music/ytCache.ts"
 type: "code"
 community: "Community 90"
-location: "L35"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .get()
 
 ## Connections
-- [[DirCache]] - `method` [EXTRACTED]
+- [[ICache]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_90

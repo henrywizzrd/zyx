@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 27"
+community: "Community 130"
 location: "L699"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_130
 ---
 
 # makeImpulse()
@@ -15,4 +15,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[impulse()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_130

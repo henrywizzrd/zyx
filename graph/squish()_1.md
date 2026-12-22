@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 20"
-location: "L87"
+community: "Community 30"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_30
 ---
 
 # squish()
 
 ## Connections
-- [[dot-in()]] - `method` [EXTRACTED]
-- [[dot-out()]] - `method` [EXTRACTED]
-- [[ZyxDock()]] - `contains` [EXTRACTED]
+- [[dot-onPressIn()]] - `method` [EXTRACTED]
+- [[dot-onPressOut()]] - `method` [EXTRACTED]
+- [[AppleDockLand()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_30

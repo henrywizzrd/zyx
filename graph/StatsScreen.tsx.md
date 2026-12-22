@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/StatsScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_18
 ---
 
 # StatsScreen.tsx
@@ -44,7 +44,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_9]] - `contains` [EXTRACTED]
+- [[styles_34]] - `contains` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useEntered()]] - `imports` [EXTRACTED]
@@ -53,4 +53,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_18

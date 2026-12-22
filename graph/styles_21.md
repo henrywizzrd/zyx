@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/components/search/SearchRail.tsx"
 type: "code"
-community: "Community 10"
-location: "L220"
+community: "Community 13"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_13
 ---
 
 # styles
 
 ## Connections
-- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
+- [[SearchRail.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_13

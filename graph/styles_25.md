@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 11"
-location: "L1208"
+community: "Community 14"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_14

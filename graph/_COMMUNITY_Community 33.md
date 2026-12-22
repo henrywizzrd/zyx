@@ -1,53 +1,55 @@
 ---
 type: community
-members: 40
+members: 42
 ---
 
 # Community 33
 
-**Members:** 40 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
-- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[Letter()]] - code - src/screens/BeachPlayer.tsx
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[Row()_4]] - code - src/screens/BeachPlayer.tsx
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
-- [[Word()]] - code - src/screens/BeachPlayer.tsx
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[band()]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[btn()_2]] - code - src/screens/BeachPlayer.tsx
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[line()]] - code - src/screens/BeachPlayer.tsx
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()]] - code - src/screens/beachFlat.ts
-- [[rgb()]] - code - src/screens/BeachPlayer.tsx
-- [[rng()]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[starPath()]] - code - src/screens/beachFlat.ts
-- [[styles_56]] - code - src/screens/BeachPlayer.tsx
-- [[swellPhase()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[tone()]] - code - src/screens/BeachPlayer.tsx
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[dot-onPress()_4]] - code - src/components/kit/HeroPager.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[FanCard()]] - code - src/screens/ArtistScreen.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MaskedView_6]] - code - src/components/FadeBottom.tsx
+- [[MaskedView_7]] - code - src/screens/ArtistScreen.tsx
+- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
+- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
+- [[coverEdge()]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[coverWell()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[onImagePill()]] - code - src/components/kit/pill.ts
+- [[onImageText()]] - code - src/components/kit/pill.ts
+- [[pageCache]] - code - src/screens/ArtistScreen.tsx
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[ref_expo_linear_gradient]] - concept
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[styles_58]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_59]] - code - src/components/kit/HeroPager.tsx
+- [[styles_60]] - code - src/components/kit/MediaCard.tsx
+- [[styles_61]] - code - src/components/kit/PickCard.tsx
+- [[styles_62]] - code - src/components/kit/RecentCard.tsx
+- [[styles_63]] - code - src/screens/ArtistScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,40 +59,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 16]]
-- 9 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 31]]
+- 46 edges to [[_COMMUNITY_Community 1]]
+- 26 edges to [[_COMMUNITY_Community 10]]
+- 20 edges to [[_COMMUNITY_Community 5]]
+- 19 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 9 edges to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 15]]
 - 4 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 25]]
 - 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[BeachPlayer.tsx]] - degree 59, connects to 27 communities
-- [[BeachNowPlaying()]] - degree 33, connects to 10 communities
-- [[usePlayerTransition()]] - degree 13, connects to 5 communities
-- [[beachFlat.ts]] - degree 19, connects to 1 community
-- [[Letter()]] - degree 4, connects to 1 community
+- [[ref_expo_linear_gradient]] - degree 41, connects to 31 communities
+- [[ArtistScreen.tsx]] - degree 85, connects to 28 communities
+- [[ArtistCard.tsx]] - degree 24, connects to 11 communities
+- [[pill.ts]] - degree 24, connects to 9 communities
+- [[HeroPager.tsx]] - degree 21, connects to 9 communities

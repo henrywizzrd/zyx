@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_15
 ---
 
 # LibraryScreen.tsx
@@ -20,14 +20,16 @@ tags:
 - [[CenterMenu()]] - `imports` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
-- [[CoverBox()_1]] - `contains` [EXTRACTED]
+- [[CoverBox()]] - `contains` [EXTRACTED]
 - [[CoverCropper()]] - `imports` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup()]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
+- [[DOWNLOADS_BG]] - `contains` [EXTRACTED]
+- [[Entry_1]] - `contains` [EXTRACTED]
 - [[FOLDER_COLORS]] - `contains` [EXTRACTED]
 - [[FeedIcon()]] - `imports` [EXTRACTED]
-- [[Filter_2]] - `contains` [EXTRACTED]
+- [[Filter]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack()]] - `imports` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
@@ -41,7 +43,7 @@ tags:
 - [[HEADER_H]] - `imports` [EXTRACTED]
 - [[HeaderCircle()]] - `imports` [EXTRACTED]
 - [[ImageSlot]] - `imports` [EXTRACTED]
-- [[Item_4]] - `contains` [EXTRACTED]
+- [[Item_2]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LAND_LEFT()]] - `contains` [EXTRACTED]
 - [[LAYOUT_ICON]] - `contains` [EXTRACTED]
@@ -51,7 +53,7 @@ tags:
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_12]] - `contains` [EXTRACTED]
+- [[MaskedView_4]] - `contains` [EXTRACTED]
 - [[NEW_ITEM]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PLANE_D]] - `imports` [EXTRACTED]
@@ -107,6 +109,7 @@ tags:
 - [[dismissPublicSwitchNotice()]] - `imports` [EXTRACTED]
 - [[dockCollapse.ts]] - `imports_from` [EXTRACTED]
 - [[dotSunk()]] - `imports` [EXTRACTED]
+- [[downloadedCount()]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[ensureCoverTone()]] - `imports` [EXTRACTED]
 - [[folderColor()]] - `contains` [EXTRACTED]
@@ -124,9 +127,11 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[images.ts]] - `imports_from` [EXTRACTED]
 - [[isDownloaded()]] - `imports` [EXTRACTED]
+- [[keptCollections.ts]] - `imports_from` [EXTRACTED]
+- [[keptHasDownloads()]] - `imports` [EXTRACTED]
 - [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
-- [[lum()_3]] - `contains` [EXTRACTED]
+- [[lum()]] - `contains` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `imports` [EXTRACTED]
 - [[openMyQr()]] - `imports` [EXTRACTED]
@@ -159,7 +164,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_100]] - `contains` [EXTRACTED]
+- [[styles_27]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -168,8 +173,8 @@ tags:
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
 - [[useDownloads()]] - `imports` [EXTRACTED]
-- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOffline()]] - `imports` [EXTRACTED]
@@ -183,6 +188,6 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
-- [[withAlpha()_2]] - `contains` [EXTRACTED]
+- [[withAlpha()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -25,7 +25,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
 - [[playerStage.ts]] - degree 8, connects to 1 community

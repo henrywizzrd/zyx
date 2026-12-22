@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 124"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_27
 ---
 
 # readPosts.ts
@@ -20,7 +20,7 @@ tags:
 - [[load()_3]] - `contains` [EXTRACTED]
 - [[markPostRead()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
-- [[subs_4]] - `contains` [EXTRACTED]
+- [[subs_3]] - `contains` [EXTRACTED]
 - [[usePostRead()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 22"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_22
 ---
 
 # PeopleDemo()
@@ -16,4 +16,4 @@ tags:
 - [[InsideStep.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_22

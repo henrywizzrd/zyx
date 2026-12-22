@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 2"
+community: "Community 1"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_1
 ---
 
 # useT()
@@ -47,7 +47,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_2]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
@@ -138,7 +138,7 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
@@ -237,4 +237,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_1

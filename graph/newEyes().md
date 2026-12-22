@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 94"
+community: "Community 48"
 location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_48
 ---
 
 # newEyes()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AlexLive()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_48

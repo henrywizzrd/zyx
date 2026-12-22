@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 38"
-location: "L444"
+community: "Community 33"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_33
 ---
 
 # styles
 
 ## Connections
-- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[HeroPager.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_33

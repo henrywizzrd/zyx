@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[Rgb]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[cache_1]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/theme/coverGradient.ts
+- [[f()]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[toHsl()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,12 +28,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[loadFonts()]] - degree 12, connects to 2 communities
-- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community
+- [[coverGradient.ts]] - degree 17, connects to 5 communities
+- [[coverGradient()]] - degree 5, connects to 3 communities

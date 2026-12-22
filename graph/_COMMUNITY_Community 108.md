@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 108
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[blackBox()]] - code - src/data/applog.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_2]] - code - src/data/blackbox.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
+- [[APP_ICONS]] - code - src/data/appIcons.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[styles_15]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,17 +28,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 106]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[blackbox.ts]] - degree 17, connects to 5 communities
-- [[logToText()]] - degree 8, connects to 3 communities
-- [[blackBox()]] - degree 4, connects to 2 communities
-- [[blackBoxSnapshot()]] - degree 5, connects to 1 community
-- [[getLog()]] - degree 4, connects to 1 community
+- [[AppIconScreen.tsx]] - degree 38, connects to 15 communities
+- [[APP_ICONS]] - degree 3, connects to 2 communities
+- [[SEASONAL_ICONS]] - degree 3, connects to 2 communities
+- [[WORD_PREVIEWS]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community

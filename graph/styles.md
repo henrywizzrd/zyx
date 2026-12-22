@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/HomeBento.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
 community: "Community 0"
-location: "L144"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

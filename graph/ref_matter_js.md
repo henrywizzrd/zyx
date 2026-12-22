@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 87"
+community: "Community 88"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_88
 ---
 
 # ref_matter_js
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[GenresStep.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_87
+#graphify/concept #graphify/EXTRACTED #community/Community_88

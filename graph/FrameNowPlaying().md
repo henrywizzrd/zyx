@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 17"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_17
 ---
 
 # FrameNowPlaying()
@@ -33,7 +33,7 @@ tags:
 - [[sceneOf()]] - `calls` [EXTRACTED]
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[small()]] - `contains` [EXTRACTED]
-- [[tile()]] - `contains` [EXTRACTED]
+- [[tile()_2]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/net.ts"
 type: "code"
-community: "Community 9"
-location: "L59"
+community: "Community 13"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_13
 ---
 
 # useOffline()
@@ -23,6 +23,9 @@ tags:
 - [[OfflineBanner.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider()]] - `calls` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
+- [[SearchScreen()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[net.ts]] - `contains` [EXTRACTED]
+- [[useBackOnline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_13

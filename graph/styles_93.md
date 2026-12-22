@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/components/TicketPost.tsx"
 type: "code"
 community: "Community 78"
-location: "L186"
+location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
+- [[TicketPost.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_78

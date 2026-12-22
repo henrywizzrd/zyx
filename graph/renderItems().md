@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 9"
-location: "L419"
+community: "Community 15"
+location: "L433"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_15
 ---
 
 # renderItems()
 
 ## Connections
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[popRow()]] - `calls` [EXTRACTED]
 - [[shortSubOf()]] - `calls` [EXTRACTED]
 - [[subtitleOf()]] - `calls` [EXTRACTED]
-- [[tap()_2]] - `contains` [EXTRACTED]
+- [[tap()_1]] - `contains` [EXTRACTED]
 - [[titleOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_15

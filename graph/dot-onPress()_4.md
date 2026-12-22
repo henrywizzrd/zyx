@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ProfileHeroCard.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 45"
-location: "L35"
+community: "Community 33"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_33
 ---
 
 # .onPress()
 
 ## Connections
-- [[ProfileRound]] - `method` [EXTRACTED]
+- [[HeroPage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_33

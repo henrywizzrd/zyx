@@ -1,20 +1,17 @@
 ---
-source_file: "src/data/net.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 18"
-location: "L13"
+community: "Community 46"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_46
 ---
 
 # set()
 
 ## Connections
-- [[alexReact()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[net.ts]] - `contains` [EXTRACTED]
-- [[schedule()]] - `calls` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_46

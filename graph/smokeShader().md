@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/smoke.ts"
 type: "code"
-community: "Community 64"
+community: "Community 60"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_60
 ---
 
 # smokeShader()
@@ -18,7 +18,7 @@ tags:
 - [[VinylBackdrop]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
-- [[draw()]] - `calls` [EXTRACTED]
+- [[draw()_1]] - `calls` [EXTRACTED]
 - [[smoke.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_60

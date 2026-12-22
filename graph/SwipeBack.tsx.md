@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_34
 ---
 
 # SwipeBack.tsx
@@ -37,6 +37,7 @@ tags:
 - [[SPRING_SETTLE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SheetShade()]] - `contains` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack()]] - `contains` [EXTRACTED]
@@ -55,11 +56,11 @@ tags:
 - [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_44]] - `contains` [EXTRACTED]
+- [[styles_64]] - `contains` [EXTRACTED]
 - [[swipeLog()]] - `contains` [EXTRACTED]
 - [[useAnimatedBack()]] - `contains` [EXTRACTED]
 - [[useEntered()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_34

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/Globe.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # Globe.tsx
@@ -34,4 +34,4 @@ tags:
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

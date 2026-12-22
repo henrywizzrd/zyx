@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 1"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_1
 ---
 
 # ViewToggle()
@@ -15,8 +15,8 @@ tags:
 - [[LogOverview.tsx]] - `contains` [EXTRACTED]
 - [[LogScreen()]] - `calls` [EXTRACTED]
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
-- [[Seg()_4]] - `contains` [EXTRACTED]
+- [[Seg()_2]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_1

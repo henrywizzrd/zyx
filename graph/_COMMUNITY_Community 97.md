@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[clean()]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
+- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
+- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
+- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
+- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
+- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
+- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_26]] - code - src/components/glass/liquidEpoch.ts
+- [[subscribe()_3]] - code - src/components/glass/liquidEpoch.ts
+- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
+- [[timers]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
+- [[zero()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,14 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[liquidEpoch.ts]] - degree 17, connects to 3 communities
+- [[useLiquidEpochIf()]] - degree 3, connects to 2 communities
+- [[bumpLiquid()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 1"
 location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # useTheme()
@@ -56,7 +56,7 @@ tags:
 - [[BubbleSkin()]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_2]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
@@ -73,8 +73,8 @@ tags:
 - [[CountryPicker()]] - `calls` [EXTRACTED]
 - [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[CoverBackdrop()]] - `calls` [EXTRACTED]
-- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverCropper()]] - `calls` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
@@ -132,7 +132,7 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher()]] - `calls` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
-- [[IconTile()]] - `calls` [EXTRACTED]
+- [[IconTile()_1]] - `calls` [EXTRACTED]
 - [[ImportScreen()]] - `calls` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[InlineComments()]] - `calls` [EXTRACTED]
@@ -157,7 +157,7 @@ tags:
 - [[MediaCard()]] - `calls` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
-- [[Mini()_1]] - `calls` [EXTRACTED]
+- [[Mini()]] - `calls` [EXTRACTED]
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
 - [[MomentsSection()]] - `calls` [EXTRACTED]
@@ -167,7 +167,7 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
@@ -235,7 +235,7 @@ tags:
 - [[RoomTicket.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -249,7 +249,7 @@ tags:
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Seg()_4]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
@@ -291,7 +291,7 @@ tags:
 - [[ThemeTransition()]] - `calls` [EXTRACTED]
 - [[ThemeTransition.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
-- [[Toggle()]] - `calls` [EXTRACTED]
+- [[Toggle()_2]] - `calls` [EXTRACTED]
 - [[ToonBackground()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
@@ -318,4 +318,4 @@ tags:
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

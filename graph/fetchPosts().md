@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # fetchPosts()
@@ -22,7 +22,7 @@ tags:
 - [[fetchFollowing24h()]] - `calls` [EXTRACTED]
 - [[load()_2]] - `calls` [EXTRACTED]
 - [[nameOf()]] - `calls` [EXTRACTED]
-- [[sb()_1]] - `calls` [EXTRACTED]
+- [[sb()]] - `calls` [EXTRACTED]
 - [[useFeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

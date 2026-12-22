@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/historyPause.ts"
 type: "code"
-community: "Community 6"
+community: "Community 23"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_23
 ---
 
 # setHistoryPaused()
@@ -16,4 +16,4 @@ tags:
 - [[apply()_1]] - `calls` [EXTRACTED]
 - [[historyPause.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_23

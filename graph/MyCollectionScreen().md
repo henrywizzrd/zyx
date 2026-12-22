@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 6"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # MyCollectionScreen()
@@ -22,13 +22,13 @@ tags:
 - [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Thumb()]] - `calls` [EXTRACTED]
-- [[add()_1]] - `contains` [EXTRACTED]
+- [[Thumb()_1]] - `calls` [EXTRACTED]
+- [[add()_4]] - `contains` [EXTRACTED]
 - [[hapticPress()]] - `calls` [EXTRACTED]
 - [[landDockStrip()]] - `calls` [EXTRACTED]
 - [[onHold()]] - `contains` [EXTRACTED]
 - [[onTap()]] - `contains` [EXTRACTED]
-- [[play()_1]] - `contains` [EXTRACTED]
+- [[play()_4]] - `contains` [EXTRACTED]
 - [[removeFromCollection()]] - `calls` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
@@ -39,4 +39,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

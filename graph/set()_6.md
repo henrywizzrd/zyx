@@ -1,17 +1,20 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 74"
-location: "L9"
+community: "Community 69"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_69
 ---
 
 # set()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[alexReact()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_69

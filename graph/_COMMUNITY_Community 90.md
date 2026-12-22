@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 90
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-get()_1]] - code - scripts/ci/player-cache.mjs
-- [[dot-remove()_1]] - code - scripts/ci/player-cache.mjs
-- [[dot-set()_1]] - code - scripts/ci/player-cache.mjs
-- [[DirCache]] - code - scripts/ci/player-cache.mjs
-- [[cache_6]] - code - scripts/ci/player-cache.mjs
-- [[dir]] - code - scripts/ci/player-cache.mjs
-- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
-- [[ref_node_fs]] - concept
-- [[ref_node_module]] - concept
-- [[ref_node_path]] - concept
-- [[ref_youtubei_js]] - concept
-- [[require]] - code - scripts/ci/player-cache.mjs
-- [[t0]] - code - scripts/ci/player-cache.mjs
-- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
-- [[written]] - code - scripts/ci/player-cache.mjs
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()]] - code - src/music/ytCache.ts
+- [[dot-get()_1]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()]] - code - src/music/ytCache.ts
+- [[dot-remove()_1]] - code - src/music/ytCache.ts
+- [[dot-set()]] - code - src/music/ytCache.ts
+- [[dot-set()_1]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[ICache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
+- [[getSession()]] - code - src/music/ytmusic.ts
+- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
+- [[ytCache.ts]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[ref_youtubei_js]] - degree 3, connects to 2 communities
+- [[getSession()]] - degree 6, connects to 3 communities
+- [[dot-file()]] - degree 7, connects to 1 community
+- [[dot-fetchRemote()]] - degree 6, connects to 1 community
+- [[cacheLog()]] - degree 5, connects to 1 community
+- [[warmSessionIfReady()]] - degree 3, connects to 1 community

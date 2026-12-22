@@ -1,18 +1,22 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 16"
-location: "L373"
+community: "Community 1"
+location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_1
 ---
 
 # tile()
 
 ## Connections
-- [[FrameNowPlaying()]] - `contains` [EXTRACTED]
+- [[CartoonPane()]] - `contains` [EXTRACTED]
+- [[SnowLayer()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[skinShadow()]] - `calls` [EXTRACTED]
+- [[toonEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_1

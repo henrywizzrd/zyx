@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[MARK()]] - code - src/data/backup.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[cacheGet()]] - code - src/data/db.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[libraryMark()]] - code - src/data/db.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[markNow()]] - code - src/data/backup.ts
-- [[quietFor()]] - code - src/data/backup.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_10]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[run()_2]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[sync()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,27 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 22 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 73]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[cacheGet()]] - degree 31, connects to 10 communities
-- [[backup.ts]] - degree 28, connects to 6 communities
-- [[upload()]] - degree 12, connects to 3 communities
-- [[startBackup()]] - degree 7, connects to 2 communities
-- [[markBackupDirty()]] - degree 6, connects to 2 communities
+- [[flog()]] - degree 16, connects to 5 communities
+- [[loadTrack()]] - degree 15, connects to 5 communities
+- [[applyMode()]] - degree 17, connects to 4 communities
+- [[engineOn()]] - degree 12, connects to 4 communities
+- [[engineSetMode()]] - degree 12, connects to 4 communities

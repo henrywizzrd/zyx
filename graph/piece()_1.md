@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 88"
+community: "Community 78"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_78
 ---
 
 # piece()
@@ -16,4 +16,4 @@ tags:
 - [[TicketPost.tsx]] - `contains` [EXTRACTED]
 - [[zigPoints()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_78

@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 124
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[load()_3]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[subs_4]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[db_1]] - code - scripts/ci/lab-prune.js
+- [[fs_5]] - code - scripts/ci/lab-prune.js
+- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
+- [[listAll()]] - code - scripts/ci/lab-prune.js
+- [[manifest()]] - code - scripts/ci/lab-prune.js
+- [[ref_supabase_supabase_js]] - concept
+- [[{ createClient }]] - code - scripts/ci/lab-prune.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[readPosts.ts]] - degree 10, connects to 5 communities
-- [[markPostRead()]] - degree 6, connects to 2 communities
-- [[isPostRead()]] - degree 6, connects to 1 community
-- [[comment()]] - degree 4, connects to 1 community
-- [[load()_3]] - degree 4, connects to 1 community
+- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
+- [[lab-prune.js]] - degree 7, connects to 1 community
+- [[manifest()]] - degree 2, connects to 1 community

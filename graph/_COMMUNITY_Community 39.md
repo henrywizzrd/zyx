@@ -1,51 +1,52 @@
 ---
 type: community
-members: 38
+members: 39
 ---
 
 # Community 39
 
-**Members:** 38 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_3]] - code - src/screens/VinylPlayer.tsx
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE_2]] - code - src/screens/VinylPlayer.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[build()_1]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_4]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem_1]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()]] - code - src/screens/VinylPlayer.tsx
-- [[styles_61]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[Colors]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[SPRING_4]] - code - src/components/ActionSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[Thumb()]] - code - src/components/ActionSheet.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()_3]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()_3]] - code - src/components/ActionSheet.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[popEdge()_1]] - code - src/components/ActionSheet.tsx
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_66]] - code - src/components/ActionSheet.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,37 +56,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 20 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 50]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 25 communities
-- [[VinylPlayer]] - degree 23, connects to 9 communities
-- [[VinylArc]] - degree 12, connects to 4 communities
-- [[discImage.ts]] - degree 10, connects to 3 communities
-- [[build()_1]] - degree 5, connects to 3 communities
+- [[ActionSheet.tsx]] - degree 112, connects to 38 communities
+- [[toastBridge.ts]] - degree 13, connects to 8 communities
+- [[ActionSheetProvider()]] - degree 23, connects to 6 communities
+- [[renderBody()]] - degree 11, connects to 3 communities
+- [[SheetAction]] - degree 5, connects to 3 communities

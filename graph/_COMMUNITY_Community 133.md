@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 133
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
+- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
+- [[onLayout()]] - code - src/components/RoomTicket.tsx
+- [[outline()]] - code - src/components/RoomTicket.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +21,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[public.post_rows()]] - degree 7, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[RoomTicket.tsx]] - degree 9, connects to 7 communities
+- [[RoomTicket()]] - degree 4, connects to 1 community

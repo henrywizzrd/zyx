@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/StatsScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 0"
-location: "L248"
+community: "Community 1"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # styles
 
 ## Connections
-- [[StatsScreen.tsx]] - `contains` [EXTRACTED]
+- [[PostComposer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

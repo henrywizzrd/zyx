@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 48"
-location: "L186"
+community: "Community 46"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_46
 ---
 
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/readPosts.ts"
+source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 124"
-location: "L9"
+community: "Community 27"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_27
 ---
 
 # subs
 
 ## Connections
-- [[readPosts.ts]] - `contains` [EXTRACTED]
+- [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_27

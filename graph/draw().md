@@ -1,22 +1,18 @@
 ---
-source_file: "src/components/glass/backdrop.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 64"
-location: "L90"
+community: "Community 1"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_1
 ---
 
 # draw()
 
 ## Connections
-- [[GlassBackdropProvider()]] - `contains` [EXTRACTED]
-- [[flatten()]] - `calls` [EXTRACTED]
-- [[smokeShader()]] - `calls` [EXTRACTED]
-- [[smokeUniformColors()]] - `calls` [EXTRACTED]
-- [[starryShader()]] - `calls` [EXTRACTED]
-- [[surface()]] - `calls` [EXTRACTED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[band()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_1

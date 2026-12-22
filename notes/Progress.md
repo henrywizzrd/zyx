@@ -1,22 +1,33 @@
 # Progress
 
-## Where it stands (2026-12-23, 05:10)
+## Where it stands (2026-12-23, 05:20)
 
-- `lab` is at `71cb170d`, everything is pushed (2026-12-23, 05:10). `graph/` is built from it.
+- `lab` is at `95a85199`, everything is pushed (2026-12-23, 05:20). `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
-- Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
+- Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
 - ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.
 - `src/debug/*` stays untouched until the owner says so.
 
 ## Next, in order
 
-1. Wait for the owner's verdict from his phone on what went out in `d808c1ec` and `e3921b0b`: whether the app lags less, the thin volume bar, sideways Frame player, theme shelf, speed change, lyrics button.
-2. v1.4.1 announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
-3. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
-4. To check on a real phone: see [[Open items]].
+1. Owner tests `95a85199` on his phone: airplane mode, open the app, Library > Downloaded, play a song, network back, search.
+2. v1.5.0, when the owner says so: version and `runtimeVersion` in `app.json` (still 1.4.0), release notes, a test build. The two Android crash fixes only exist in a new build, so try leaving and reopening the app on a real Android phone first.
+3. The announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
+4. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
+5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: bugs reported by v1.4.0 users
+
+- Downloaded songs missing with the network off (`95a85199`). Library hid every saved album and YouTube playlist offline because their song lists only came from the network. New: `src/data/keptCollections.ts` keeps the lists, and a Downloaded tile and page (`source: 'downloads'`) show every song on the phone. Albums saved before this need the app opened once online (8 per start).
+- Stuck offline: `src/data/net.ts` planned the next check only when the state changed, so after one failed retry it never asked again. Also in v1.4.0. It now asks two addresses, every 8 s while offline, and pages that failed load again by themselves (`useBackOnline`).
+- Search: a time limit and one retry on a new session (`browse()` in `src/music/ytmusic.ts`), a 20 s limit on every YouTube request, a Try again button, log lines without the words searched. Search never wrote to the log before, so the cause of the user reports is likely, not proven.
+- Songs that cannot play: 80 logs of v1.4.0 show age-limited songs and no network or DNS; a "not a bot" refusal was seen on one v1.3.0 phone. They still cannot play; the message now names the reason and age-limited songs are skipped.
+- Page opening: `StillHosts` and memos in `App.tsx`, 5 rows instead of 7 while a playlist slides in, the lower part of Settings after the slide. Script time before the slide on the web build: playlist 34 to 22 ms, Settings 24 to 17 ms. The owner's iPhone on `71cb170d`: page slides about 114 of 120 fps, tab changes about 112, longest frame 45 ms.
+- Android crashes from Sentry (`c8a72f79`, `plugins/withAndroidMemory.js`, needs a new build): view state too large on leaving the app, and out of memory (`largeHeap`). The generated project was checked, not compiled or run.
+- Tested on the web build with sample data, also started with no network. Playing a downloaded file offline can only be tested on a phone.
 
 ### 2026-12-23: pages and tabs slide side by side
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 5"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_5
 ---
 
 # SmartImage()
@@ -32,10 +32,10 @@ tags:
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[Cover()_3]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
-- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverRing()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -97,17 +97,17 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Thumb()]] - `calls` [EXTRACTED]
+- [[Thumb()_1]] - `calls` [EXTRACTED]
 - [[VideoCard()]] - `calls` [EXTRACTED]
 - [[VinylLabel]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[card()_2]] - `calls` [EXTRACTED]
-- [[cell()_1]] - `calls` [EXTRACTED]
-- [[cover()_2]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
+- [[cover()_1]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 109"
-location: "L780"
+community: "Community 23"
+location: "L786"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_23
 ---
 
 # EditHome()
@@ -19,8 +19,8 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[move()]] - `contains` [EXTRACTED]
 - [[openHomeFilter()]] - `calls` [EXTRACTED]
-- [[toggle()_2]] - `contains` [EXTRACTED]
+- [[toggle()_3]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_23

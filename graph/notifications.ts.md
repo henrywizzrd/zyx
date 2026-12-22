@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 5"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_31
 ---
 
 # notifications.ts
@@ -27,10 +27,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[refreshUnread()]] - `contains` [EXTRACTED]
-- [[sb()_7]] - `contains` [EXTRACTED]
-- [[set()_4]] - `contains` [EXTRACTED]
+- [[sb()_5]] - `contains` [EXTRACTED]
+- [[set()]] - `contains` [EXTRACTED]
 - [[startNotificationWatch()]] - `contains` [EXTRACTED]
-- [[subs_16]] - `contains` [EXTRACTED]
+- [[subs_6]] - `contains` [EXTRACTED]
 - [[useUnreadCount()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_31

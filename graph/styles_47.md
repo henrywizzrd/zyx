@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 22"
-location: "L82"
+community: "Community 24"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_24
 ---
 
 # styles
 
 ## Connections
-- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_24

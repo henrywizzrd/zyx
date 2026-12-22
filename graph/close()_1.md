@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/PopKit.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 2"
-location: "L330"
+community: "Community 14"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_14
 ---
 
 # close()
 
 ## Connections
-- [[FloatPopup()]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[go()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_14

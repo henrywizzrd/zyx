@@ -1,37 +1,38 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 65
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
-- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
-- [[DotPal]] - code - src/screens/onboarding/kit.tsx
-- [[EASE_IN_OUT]] - code - src/theme/motion.ts
-- [[HAND_FONT]] - code - src/theme/fonts.ts
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[OB]] - code - src/screens/onboarding/kit.tsx
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[fontEpoch]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
-- [[ref_expo_font]] - concept
-- [[styles_88]] - code - src/screens/onboarding/kit.tsx
-- [[styles_89]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[waiting]] - code - src/theme/fonts.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_4]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,35 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 67]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 104]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 8 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 31, connects to 13 communities
-- [[kit.tsx]] - degree 39, connects to 12 communities
-- [[NeedleStep.tsx]] - degree 21, connects to 7 communities
-- [[fontsLoaded()]] - degree 7, connects to 4 communities
-- [[OB]] - degree 6, connects to 4 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 8 communities
+- [[drawLeaf()]] - degree 5, connects to 2 communities
+- [[makeLeafPaths()]] - degree 5, connects to 2 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[drawFlake()]] - degree 5, connects to 2 communities

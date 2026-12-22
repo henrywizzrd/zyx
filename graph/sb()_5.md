@@ -1,20 +1,21 @@
 ---
-source_file: "src/data/sharedSync.ts"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 42"
-location: "L8"
+community: "Community 31"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_31
 ---
 
 # sb()
 
 ## Connections
-- [[coverUrl()]] - `calls` [EXTRACTED]
-- [[sharedSync.ts]] - `contains` [EXTRACTED]
+- [[fetchNotifications()]] - `calls` [EXTRACTED]
+- [[markAllRead()]] - `calls` [EXTRACTED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
+- [[refreshUnread()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_31

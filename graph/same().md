@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 33"
+community: "Community 29"
 location: "L37"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_33
+  - community/Community_29
 ---
 
 # same()
 
 ## Connections
-- [[band()]] - `indirect_call` [INFERRED]
+- [[band()_1]] - `indirect_call` [INFERRED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 - [[buildBeach()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_33
+#graphify/code #graphify/INFERRED #community/Community_29

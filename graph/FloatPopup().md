@@ -20,7 +20,7 @@ tags:
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[QueuePopup()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
+- [[close()_2]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

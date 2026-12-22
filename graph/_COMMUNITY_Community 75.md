@@ -8,25 +8,25 @@ members: 19
 **Members:** 19 nodes
 
 ## Members
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[shapeMode]] - code - src/theme/pop.ts
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[listeners_7]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[setState()_1]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[styles_91]] - code - src/components/AppGateLock.tsx
+- [[subscribe()_1]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,41 +36,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 86, connects to 29 communities
-- [[RoomTicket.tsx]] - degree 9, connects to 5 communities
-- [[POP_LINES]] - degree 3, connects to 2 communities
-- [[POP_PATTERNS]] - degree 3, connects to 2 communities
-- [[POP_SHADOW_COLORS]] - degree 3, connects to 2 communities
+- [[supabase.ts]] - degree 21, connects to 16 communities
+- [[AppGateLock.tsx]] - degree 22, connects to 10 communities
+- [[appGate.ts]] - degree 23, connects to 5 communities
+- [[AppGateLock()]] - degree 10, connects to 3 communities
+- [[check()]] - degree 7, connects to 2 communities

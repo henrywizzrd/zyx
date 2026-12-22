@@ -1,17 +1,18 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 59"
-location: "L24"
+community: "Community 68"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_68
 ---
 
 # set()
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[Slider()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_68

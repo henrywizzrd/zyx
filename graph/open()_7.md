@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 4"
-location: "L130"
+community: "Community 26"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_26
 ---
 
 # open()
 
 ## Connections
-- [[NotificationsScreen()]] - `contains` [EXTRACTED]
-- [[join()]] - `calls` [EXTRACTED]
+- [[PlayerItem()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_26

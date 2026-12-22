@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 60"
+community: "Community 62"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_62
 ---
 
 # SpotifyList
@@ -16,4 +16,4 @@ tags:
 - [[soundcloudImport.ts]] - `imports` [EXTRACTED]
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_62

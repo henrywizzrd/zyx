@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 29"
+community: "Community 52"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_52
 ---
 
 # resetStart()
@@ -18,4 +18,4 @@ tags:
 - [[forgot()]] - `calls` [EXTRACTED]
 - [[resendReset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_52

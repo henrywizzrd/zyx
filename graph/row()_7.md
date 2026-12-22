@@ -1,19 +1,24 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 50"
-location: "L243"
+community: "Community 31"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_31
 ---
 
 # row()
 
 ## Connections
-- [[Cover()_1]] - `calls` [EXTRACTED]
-- [[Sheet()]] - `contains` [EXTRACTED]
+- [[NotificationsScreen()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[followBack()]] - `calls` [EXTRACTED]
+- [[join()_1]] - `calls` [EXTRACTED]
+- [[pill()]] - `calls` [EXTRACTED]
+- [[sentence()]] - `calls` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_31

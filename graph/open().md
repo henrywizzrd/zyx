@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
 community: "Community 10"
-location: "L120"
+location: "L750"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # open()
 
 ## Connections
-- [[PlayerItem()]] - `contains` [EXTRACTED]
+- [[PlaylistPicks()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

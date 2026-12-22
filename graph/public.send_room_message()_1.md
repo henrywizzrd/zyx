@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[016_rooms_faster.sql]] - `contains` [EXTRACTED]
-- [[m_1]] - `writes_to` [EXTRACTED]
+- [[m]] - `writes_to` [EXTRACTED]
 - [[public.room_members]] - `reads_from` [EXTRACTED]
 - [[public.room_messages]] - `writes_to` [EXTRACTED]
 - [[public.rooms]] - `reads_from` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 1"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # Text()
@@ -56,10 +56,10 @@ tags:
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[Btn()]] - `calls` [EXTRACTED]
 - [[Busy()]] - `calls` [EXTRACTED]
-- [[Card()_1]] - `calls` [EXTRACTED]
+- [[Card()]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_2]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
@@ -220,7 +220,7 @@ tags:
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[PostComposer()]] - `calls` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports` [EXTRACTED]
-- [[Preview()_1]] - `calls` [EXTRACTED]
+- [[Preview()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports` [EXTRACTED]
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
@@ -254,7 +254,7 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -267,7 +267,7 @@ tags:
 - [[SectionScreen()]] - `calls` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[SectionTitle()]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Seg()_4]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
@@ -296,9 +296,9 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[Thumb()]] - `calls` [EXTRACTED]
+- [[Thumb()_1]] - `calls` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
-- [[Tile()_3]] - `calls` [EXTRACTED]
+- [[Tile()_4]] - `calls` [EXTRACTED]
 - [[TimeText]] - `calls` [EXTRACTED]
 - [[Times]] - `calls` [EXTRACTED]
 - [[ToneChip()]] - `calls` [EXTRACTED]
@@ -318,20 +318,20 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[actionsEl()]] - `calls` [EXTRACTED]
+- [[btn()_3]] - `calls` [EXTRACTED]
 - [[btn()_4]] - `calls` [EXTRACTED]
-- [[btn()_1]] - `calls` [EXTRACTED]
-- [[card()_2]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
 - [[card()_4]] - `calls` [EXTRACTED]
 - [[carvedPlain()]] - `calls` [EXTRACTED]
-- [[cell()_1]] - `calls` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
 - [[empty()]] - `calls` [EXTRACTED]
 - [[face()]] - `calls` [EXTRACTED]
 - [[filterBtn()]] - `calls` [EXTRACTED]
-- [[iconTile()_1]] - `calls` [EXTRACTED]
+- [[iconTile()]] - `calls` [EXTRACTED]
 - [[kit.tsx]] - `imports` [EXTRACTED]
-- [[label()_1]] - `calls` [EXTRACTED]
 - [[label()]] - `calls` [EXTRACTED]
-- [[mini()]] - `calls` [EXTRACTED]
+- [[label()_1]] - `calls` [EXTRACTED]
+- [[mini()_1]] - `calls` [EXTRACTED]
 - [[option()]] - `calls` [EXTRACTED]
 - [[pill()]] - `calls` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
@@ -339,16 +339,16 @@ tags:
 - [[renderItems()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `calls` [EXTRACTED]
 - [[row()_3]] - `calls` [EXTRACTED]
-- [[row()_5]] - `calls` [EXTRACTED]
-- [[row()_7]] - `calls` [EXTRACTED]
-- [[row()_2]] - `calls` [EXTRACTED]
 - [[row()_1]] - `calls` [EXTRACTED]
-- [[row()_6]] - `calls` [EXTRACTED]
+- [[row()_2]] - `calls` [EXTRACTED]
+- [[row()_4]] - `calls` [EXTRACTED]
+- [[row()]] - `calls` [EXTRACTED]
+- [[row()_7]] - `calls` [EXTRACTED]
 - [[section()]] - `calls` [EXTRACTED]
 - [[section()_1]] - `calls` [EXTRACTED]
-- [[seg()_2]] - `calls` [EXTRACTED]
+- [[seg()]] - `calls` [EXTRACTED]
+- [[seg()_1]] - `calls` [EXTRACTED]
 - [[seg()_3]] - `calls` [EXTRACTED]
-- [[seg()_5]] - `calls` [EXTRACTED]
 - [[segment()]] - `calls` [EXTRACTED]
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 - [[song()]] - `calls` [EXTRACTED]
@@ -356,11 +356,11 @@ tags:
 - [[tabBtn()_1]] - `calls` [EXTRACTED]
 - [[tabBtn()_2]] - `calls` [EXTRACTED]
 - [[tile()_1]] - `calls` [EXTRACTED]
-- [[tile()_4]] - `calls` [EXTRACTED]
-- [[tile()_2]] - `calls` [EXTRACTED]
+- [[tile()_3]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 - [[titleBar()]] - `calls` [EXTRACTED]
 - [[viewIcon()]] - `calls` [EXTRACTED]
 - [[wayTile()]] - `calls` [EXTRACTED]
 - [[wide()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_1

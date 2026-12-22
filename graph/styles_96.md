@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/GenresStep.tsx"
+source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 87"
-location: "L263"
+community: "Community 81"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_81
 ---
 
 # styles
 
 ## Connections
-- [[GenresStep.tsx]] - `contains` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_81

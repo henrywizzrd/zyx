@@ -1,28 +1,29 @@
 ---
 type: community
-members: 15
+members: 16
 ---
 
 # Community 89
 
-**Members:** 15 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[ArtistPage_1]] - code - src/nav/Nav.tsx
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[FollowerPeek]] - code - src/data/community.ts
+- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
+- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[Nav.tsx]] - code - src/nav/Nav.tsx
+- [[NavContext]] - code - src/nav/Nav.tsx
+- [[NavProvider()]] - code - src/nav/Nav.tsx
+- [[NavValue]] - code - src/nav/Nav.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[StackContext]] - code - src/nav/Nav.tsx
+- [[UserPage]] - code - src/nav/Nav.tsx
+- [[styles_100]] - code - src/components/FollowerStack.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +33,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[public.note_player_wanted()]] - degree 6, connects to 2 communities
+- [[Nav.tsx]] - degree 56, connects to 28 communities
+- [[FollowerStack.tsx]] - degree 19, connects to 11 communities
+- [[FollowerStack()]] - degree 10, connects to 7 communities
+- [[SectionPage]] - degree 2, connects to 1 community
+- [[FollowerPeek]] - degree 2, connects to 1 community

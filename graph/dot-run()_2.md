@@ -1,17 +1,17 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 24"
-location: "L42"
+community: "Community 39"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_39
 ---
 
 # .run()
 
 ## Connections
-- [[SheetAction]] - `method` [EXTRACTED]
+- [[ExtraAction]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_39

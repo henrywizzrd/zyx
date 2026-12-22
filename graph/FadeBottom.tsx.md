@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FadeBottom.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_33
 ---
 
 # FadeBottom.tsx
@@ -21,4 +21,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_masked_view_masked_view]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_33

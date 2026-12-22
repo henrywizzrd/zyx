@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 18"
+community: "Community 25"
 location: "L581"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_25
 ---
 
 # setFxResolver()
@@ -16,4 +16,4 @@ tags:
 - [[PlayerProvider.tsx]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 22"
+community: "Community 44"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_44
 ---
 
 # countryPicked()
@@ -16,4 +16,4 @@ tags:
 - [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[country.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_44

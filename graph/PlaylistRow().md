@@ -12,7 +12,7 @@ tags:
 # PlaylistRow()
 
 ## Connections
-- [[CoverBox()]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[QueuePopup()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `contains` [EXTRACTED]

@@ -1,42 +1,49 @@
 ---
 type: community
-members: 29
+members: 36
 ---
 
 # Community 48
 
-**Members:** 29 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogLine]] - code - src/data/applog.ts
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
-- [[SendResult]] - code - src/data/logShare.ts
-- [[dayOf()]] - code - src/data/applog.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[sb()_6]] - code - src/data/deviceReport.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_73]] - code - src/screens/LogOverview.tsx
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
+- [[dot-eyes()]] - code - src/data/alex.ts
+- [[Alex.tsx]] - code - src/components/Alex.tsx
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexChoice()]] - code - src/components/Alex.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexLive()]] - code - src/components/Alex.tsx
+- [[AlexLook]] - code - src/data/alex.ts
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
+- [[EYES]] - code - src/components/AlexFlat.tsx
+- [[EYES_FX]] - code - src/components/Alex.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[HOLD]] - code - src/components/Alex.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexGlow()]] - code - src/data/alex.ts
+- [[alexLayers()]] - code - src/data/alex.ts
+- [[alexScroll]] - code - src/data/alexEyes.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()_2]] - code - src/components/AlexFlat.tsx
+- [[effectiveLook()]] - code - src/data/alex.ts
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[newEyes()]] - code - src/components/Alex.tsx
+- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
+- [[run()]] - code - src/components/Alex.tsx
+- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[subs_13]] - code - src/data/alexEyes.ts
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useAlexLook()]] - code - src/data/alex.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,30 +53,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 40]]
-- 17 edges to [[_COMMUNITY_Community 53]]
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 108]]
-- 5 edges to [[_COMMUNITY_Community 105]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[LogOverview.tsx]] - degree 25, connects to 10 communities
-- [[logShare.ts]] - degree 22, connects to 8 communities
-- [[deviceReport.ts]] - degree 22, connects to 7 communities
-- [[reportDevice()]] - degree 14, connects to 5 communities
-- [[ref_expo_updates]] - degree 8, connects to 5 communities
+- [[Alex.tsx]] - degree 34, connects to 13 communities
+- [[scrollContext.tsx]] - degree 13, connects to 8 communities
+- [[GlassScroll()]] - degree 11, connects to 7 communities
+- [[AlexFlat.tsx]] - degree 23, connects to 6 communities
+- [[alexEyes.ts]] - degree 16, connects to 6 communities

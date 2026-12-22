@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 19"
-location: "L65"
+community: "Community 49"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_49
 ---
 
 # CollectionScreen()
@@ -30,6 +30,7 @@ tags:
 - [[ToonFill()]] - `calls` [EXTRACTED]
 - [[batchOf()]] - `calls` [EXTRACTED]
 - [[changeCover()]] - `contains` [EXTRACTED]
+- [[checkNetwork()]] - `calls` [EXTRACTED]
 - [[chipSkin()]] - `contains` [EXTRACTED]
 - [[confirmDelete()]] - `contains` [EXTRACTED]
 - [[downloadProgress()]] - `calls` [EXTRACTED]
@@ -37,9 +38,11 @@ tags:
 - [[editDescription()]] - `contains` [EXTRACTED]
 - [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
 - [[fmtTotal()]] - `calls` [EXTRACTED]
+- [[getKept()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[isDownloaded()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
+- [[keep()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[loadTrendingSummed()]] - `calls` [EXTRACTED]
 - [[menuFor()]] - `contains` [EXTRACTED]
@@ -49,10 +52,10 @@ tags:
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
 - [[readLocal()]] - `contains` [EXTRACTED]
 - [[removeCover()]] - `contains` [EXTRACTED]
-- [[rename()_1]] - `contains` [EXTRACTED]
+- [[rename()]] - `contains` [EXTRACTED]
 - [[reorderLiked()]] - `calls` [EXTRACTED]
 - [[reorderPlaylist()]] - `calls` [EXTRACTED]
-- [[roundGlass()]] - `contains` [EXTRACTED]
+- [[roundGlass()_1]] - `contains` [EXTRACTED]
 - [[setOnlyDownloaded()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
@@ -60,6 +63,7 @@ tags:
 - [[toggleSaved()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
+- [[useBackOnline()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useDockCollapse()]] - `calls` [EXTRACTED]
@@ -77,4 +81,4 @@ tags:
 - [[useToonFace()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_49

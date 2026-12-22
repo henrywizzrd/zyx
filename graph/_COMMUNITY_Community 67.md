@@ -8,28 +8,28 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
-- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
-- [[Chip()_1]] - code - src/screens/onboarding/AboutStep.tsx
-- [[Dots()_1]] - code - src/screens/onboarding/kit.tsx
-- [[Hard()]] - code - src/screens/onboarding/kit.tsx
-- [[Headline()]] - code - src/screens/onboarding/kit.tsx
-- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[JOBS_1]] - code - src/screens/onboarding/AboutStep.tsx
-- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
-- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[PopButton()_1]] - code - src/screens/onboarding/kit.tsx
-- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[finish()_6]] - code - src/screens/onboarding/Onboarding.tsx
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[seg()_5]] - code - src/screens/onboarding/LookStep.tsx
-- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_90]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[place()_1]] - code - src/components/AvatarFrame.tsx
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,25 +39,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 13 edges to [[_COMMUNITY_Community 77]]
-- 12 edges to [[_COMMUNITY_Community 65]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 101]]
-- 6 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 10 edges to [[_COMMUNITY_Community 77]]
+- 9 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[AboutStep.tsx]] - degree 28, connects to 11 communities
-- [[Headline()]] - degree 12, connects to 5 communities
-- [[PopButton()_1]] - degree 11, connects to 5 communities
-- [[Onboarding()]] - degree 10, connects to 5 communities
-- [[BackButton()]] - degree 9, connects to 4 communities
+- [[AvatarFrame.tsx]] - degree 41, connects to 14 communities
+- [[AvatarFrameDrawn()]] - degree 8, connects to 3 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[FX_SPRITES]] - degree 3, connects to 2 communities
+- [[FrameFx()]] - degree 9, connects to 1 community

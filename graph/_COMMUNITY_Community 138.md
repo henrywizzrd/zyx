@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 138
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[014_donations.sql]] - code - supabase/014_donations.sql
-- [[donations_received_on_idx]] - code - supabase/014_donations.sql
-- [[public.donation_milestones]] - code - supabase/014_donations.sql
-- [[public.donations]] - code - supabase/014_donations.sql
+- [[constructor()]] - code - src/music/polyfills.ts
+- [[g_2]] - code - src/music/polyfills.ts
+- [[polyfills.ts]] - code - src/music/polyfills.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Community_138
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 63]]
+
+## Top bridge nodes
+- [[polyfills.ts]] - degree 3, connects to 1 community

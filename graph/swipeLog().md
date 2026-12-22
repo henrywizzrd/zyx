@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 34"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_34
 ---
 
 # swipeLog()
@@ -16,6 +16,6 @@ tags:
 - [[endMotion()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[onActivate()]] - `indirect_call` [INFERRED]
-- [[onDeactivate()]] - `indirect_call` [INFERRED]
+- [[onDeactivate()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_34

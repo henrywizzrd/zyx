@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 30"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_30
 ---
 
 # zxBottom()
@@ -16,4 +16,4 @@ tags:
 - [[ZyxDock.tsx]] - `contains` [EXTRACTED]
 - [[zxEndPadding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_30

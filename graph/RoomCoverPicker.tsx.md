@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_58
 ---
 
 # RoomCoverPicker.tsx
@@ -17,7 +17,7 @@ tags:
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
-- [[Item_3]] - `contains` [EXTRACTED]
+- [[Item_4]] - `contains` [EXTRACTED]
 - [[RoomCoverPicker()]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[Step_2]] - `contains` [EXTRACTED]
@@ -46,8 +46,8 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[songItems()]] - `contains` [EXTRACTED]
-- [[styles_95]] - `contains` [EXTRACTED]
+- [[styles_84]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_58

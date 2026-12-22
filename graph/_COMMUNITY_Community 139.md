@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 139
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[pick()_3]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
+- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
+- [[public.app_gate]] - code - supabase/010_app_gate.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,13 +17,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_139
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-
-## Top bridge nodes
-- [[setAlexLook()]] - degree 5, connects to 3 communities
-- [[pick()_3]] - degree 2, connects to 1 community
-- [[rename()]] - degree 2, connects to 1 community

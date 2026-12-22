@@ -8,49 +8,49 @@ members: 43
 **Members:** 43 nodes
 
 ## Members
-- [[BACK]] - code - src/screens/FireplacePlayer.tsx
-- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
-- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
-- [[COVER]] - code - src/screens/FireplacePlayer.tsx
-- [[CUT]] - code - src/screens/FireplacePlayer.tsx
-- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
-- [[Door()]] - code - src/screens/FireplacePlayer.tsx
-- [[FACE()_2]] - code - src/screens/FireplacePlayer.tsx
-- [[FB]] - code - src/screens/FireplacePlayer.tsx
-- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
-- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
-- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
-- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
-- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
-- [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()_2]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[candle()]] - code - src/screens/FireplacePlayer.tsx
-- [[capL()]] - code - src/screens/FireplacePlayer.tsx
-- [[carved()]] - code - src/screens/FireplacePlayer.tsx
-- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()]] - code - src/screens/FireplacePlayer.tsx
-- [[drop()]] - code - src/screens/FireplacePlayer.tsx
-- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
-- [[flames()]] - code - src/screens/FireplacePlayer.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
-- [[readTime()]] - code - src/components/LyricsView.tsx
-- [[ref_assets_cartoon_door_jpg]] - concept
-- [[ref_assets_cartoon_fp_btns_on_png]] - concept
-- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
-- [[ref_assets_cartoon_fp_btns_play_png]] - concept
-- [[ref_assets_cartoon_fp_logs_png]] - concept
-- [[ref_assets_cartoon_fp_room_jpg]] - concept
-- [[release()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_55]] - code - src/screens/FireplacePlayer.tsx
-- [[tear()]] - code - src/screens/FireplacePlayer.tsx
-- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Count()]] - code - src/components/Count.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
+- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
+- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[Noti]] - code - src/data/notifications.ts
+- [[NotiKind]] - code - src/data/notifications.ts
+- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
+- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[fetchNotifications()]] - code - src/data/notifications.ts
+- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
+- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
+- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
+- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[markAllRead()]] - code - src/data/notifications.ts
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[notifications.ts]] - code - src/data/notifications.ts
+- [[open()_8]] - code - src/screens/NotificationsScreen.tsx
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[pill()]] - code - src/screens/NotificationsScreen.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[refreshUnread()]] - code - src/data/notifications.ts
+- [[rise()]] - code - src/components/Count.tsx
+- [[row()_7]] - code - src/screens/NotificationsScreen.tsx
+- [[sb()_5]] - code - src/data/notifications.ts
+- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
+- [[set()]] - code - src/data/notifications.ts
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_53]] - code - src/components/StreakAvatar.tsx
+- [[styles_54]] - code - src/components/TopCluster.tsx
+- [[styles_55]] - code - src/screens/NotificationsScreen.tsx
+- [[subs_6]] - code - src/data/notifications.ts
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useProfile()]] - code - src/data/profile.ts
+- [[useUnreadCount()]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,36 +60,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 104]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 34 edges to [[_COMMUNITY_Community 18]]
+- 31 edges to [[_COMMUNITY_Community 1]]
+- 21 edges to [[_COMMUNITY_Community 0]]
+- 19 edges to [[_COMMUNITY_Community 14]]
+- 16 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 76]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[FireplacePlayer.tsx]] - degree 72, connects to 23 communities
-- [[FireplaceNowPlaying()]] - degree 34, connects to 10 communities
-- [[getLiveRate()]] - degree 12, connects to 5 communities
-- [[btn()_1]] - degree 4, connects to 1 community
-- [[carvedPlain()]] - degree 3, connects to 1 community
+- [[NotificationsScreen.tsx]] - degree 63, connects to 27 communities
+- [[StreakAvatar.tsx]] - degree 41, connects to 18 communities
+- [[useProfile()]] - degree 41, connects to 12 communities
+- [[AlexBubble()]] - degree 21, connects to 11 communities
+- [[NotificationsScreen()]] - degree 29, connects to 8 communities

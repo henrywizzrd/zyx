@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 1"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_0
 ---
 
 # community.ts
@@ -67,7 +67,7 @@ tags:
 - [[nameOf()]] - `contains` [EXTRACTED]
 - [[onPostPatch()]] - `contains` [EXTRACTED]
 - [[requireAccount()]] - `contains` [EXTRACTED]
-- [[sb()_1]] - `contains` [EXTRACTED]
+- [[sb()]] - `contains` [EXTRACTED]
 - [[searchUsers()]] - `contains` [EXTRACTED]
 - [[setCommentLike()]] - `contains` [EXTRACTED]
 - [[setFollow()]] - `contains` [EXTRACTED]
@@ -77,4 +77,4 @@ tags:
 - [[sharedPlaylistCover()]] - `contains` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_0

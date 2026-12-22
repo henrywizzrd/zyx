@@ -1,45 +1,50 @@
 ---
 type: community
-members: 32
+members: 37
 ---
 
 # Community 44
 
-**Members:** 32 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[applyEq()]] - code - src/player/fxEngine.ts
-- [[applyMode()]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[buildEq()]] - code - src/player/fxEngine.ts
-- [[catchUp()]] - code - src/player/fxEngine.ts
-- [[context()]] - code - src/player/fxEngine.ts
-- [[crossfadeSource()]] - code - src/player/fxEngine.ts
-- [[dropSource()]] - code - src/player/fxEngine.ts
-- [[engineOn()]] - code - src/player/fxEngine.ts
-- [[engineSetMode()]] - code - src/player/fxEngine.ts
-- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
-- [[eqChanged()]] - code - src/player/fxEngine.ts
-- [[expected()]] - code - src/player/fxEngine.ts
-- [[flog()]] - code - src/player/fxEngine.ts
-- [[fxTick()]] - code - src/player/fxEngine.ts
-- [[glide()]] - code - src/player/fxEngine.ts
-- [[glideTo()]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[loadTrack()]] - code - src/player/fxEngine.ts
-- [[rampDuck()]] - code - src/player/fxEngine.ts
-- [[rate()]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[reopen()]] - code - src/player/fxEngine.ts
-- [[run()]] - code - src/player/fxEngine.ts
-- [[setMix()]] - code - src/player/fxEngine.ts
-- [[settleRate()]] - code - src/player/fxEngine.ts
-- [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
-- [[sync()]] - code - src/player/fxEngine.ts
-- [[transition()]] - code - src/player/fxEngine.ts
-- [[waitForSource()]] - code - src/player/fxEngine.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[about.ts]] - code - src/data/about.ts
+- [[choose()_1]] - code - src/components/CountryPicker.tsx
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[countryPicked()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[finish()_4]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_1]] - code - src/components/CountryPicker.tsx
+- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_6]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_68]] - code - src/components/CountryPicker.tsx
+- [[styles_69]] - code - src/screens/onboarding/Flow.tsx
+- [[subs_10]] - code - src/data/country.ts
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useCountry()]] - code - src/data/country.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,19 +54,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 134]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 78]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 27 edges to [[_COMMUNITY_Community 56]]
+- 15 edges to [[_COMMUNITY_Community 14]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 10 edges to [[_COMMUNITY_Community 27]]
+- 10 edges to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[flog()]] - degree 16, connects to 4 communities
-- [[loadTrack()]] - degree 15, connects to 3 communities
-- [[eqChanged()]] - degree 12, connects to 3 communities
-- [[context()]] - degree 9, connects to 3 communities
-- [[fxTick()]] - degree 9, connects to 3 communities
+- [[Flow.tsx]] - degree 49, connects to 11 communities
+- [[country.ts]] - degree 28, connects to 7 communities
+- [[CountryPicker.tsx]] - degree 24, connects to 7 communities
+- [[about.ts]] - degree 23, connects to 7 communities
+- [[deviceRegion.ts]] - degree 9, connects to 4 communities

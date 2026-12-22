@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 26"
-location: "L31"
+community: "Community 80"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_80
 ---
 
 # choose()
 
 ## Connections
-- [[CountryPicker()]] - `contains` [EXTRACTED]
-- [[setCountry()]] - `calls` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_80

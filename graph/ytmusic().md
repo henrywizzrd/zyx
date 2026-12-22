@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 13"
+community: "Community 24"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_24
 ---
 
 # ytmusic()
@@ -34,6 +34,7 @@ tags:
 - [[download()]] - `calls` [EXTRACTED]
 - [[downloads.ts]] - `imports` [EXTRACTED]
 - [[explore()]] - `calls` [EXTRACTED]
+- [[fillKept()]] - `calls` [EXTRACTED]
 - [[findArtist()]] - `calls` [EXTRACTED]
 - [[genreCache.ts]] - `imports` [EXTRACTED]
 - [[genreSongs()]] - `calls` [EXTRACTED]
@@ -43,6 +44,7 @@ tags:
 - [[homeData.ts]] - `imports` [EXTRACTED]
 - [[homeFeed()]] - `calls` [EXTRACTED]
 - [[importYouTube()]] - `calls` [EXTRACTED]
+- [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `contains` [EXTRACTED]
 - [[loadGenre()]] - `calls` [EXTRACTED]
 - [[loadTaste()]] - `calls` [EXTRACTED]
@@ -50,7 +52,7 @@ tags:
 - [[look()]] - `calls` [EXTRACTED]
 - [[matchTrack()]] - `calls` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
-- [[play()_2]] - `calls` [EXTRACTED]
+- [[play()_1]] - `calls` [EXTRACTED]
 - [[playGenre()]] - `calls` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[resolveUrl()]] - `calls` [EXTRACTED]
@@ -64,4 +66,4 @@ tags:
 - [[warmUp()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 12"
+community: "Community 6"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # .dispose()
@@ -15,4 +15,4 @@ tags:
 - [[GlobeTexture]] - `method` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

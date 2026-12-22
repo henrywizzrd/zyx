@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
-- [[set()_5]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_2]] - code - src/debug/bench.ts
-- [[subs_20]] - code - src/debug/bench.ts
-- [[subs_21]] - code - src/debug/perfFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
+- [[CoverTone]] - code - src/data/profile.ts
+- [[CropRect_1]] - code - src/data/profile.ts
+- [[ImageSlot]] - code - src/data/profile.ts
+- [[PENDING()]] - code - src/data/profile.ts
+- [[PickResult]] - code - src/data/profile.ts
+- [[PickedImage]] - code - src/data/profile.ts
+- [[Profile]] - code - src/data/profile.ts
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[SYNC_ERR()]] - code - src/data/profile.ts
+- [[TEXT_REGION]] - code - src/data/profile.ts
+- [[deleteFile()]] - code - src/data/profile.ts
+- [[ensureCoverTone()]] - code - src/data/profile.ts
+- [[getProfile()]] - code - src/data/profile.ts
+- [[key()_1]] - code - src/data/profile.ts
+- [[measureCoverTone()]] - code - src/data/profile.ts
+- [[profile.ts]] - code - src/data/profile.ts
+- [[pushProfile()]] - code - src/data/profile.ts
+- [[ref_expo_file_system]] - concept
+- [[ref_expo_image_manipulator]] - concept
+- [[removeRemote()]] - code - src/data/profile.ts
+- [[saveCroppedCover()]] - code - src/data/profile.ts
+- [[saveImage()]] - code - src/data/profile.ts
+- [[sb()_8]] - code - src/data/profile.ts
+- [[syncProfile()]] - code - src/data/profile.ts
+- [[toRow()]] - code - src/data/profile.ts
+- [[uploadImage()]] - code - src/data/profile.ts
+- [[useProfileSyncError()]] - code - src/data/profile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,27 +44,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 127]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 19 edges to [[_COMMUNITY_Community 18]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 14 communities
-- [[bench.ts]] - degree 26, connects to 9 communities
-- [[runBench()]] - degree 8, connects to 2 communities
-- [[setPerfFlag()]] - degree 5, connects to 2 communities
-- [[resetPerfFlags()]] - degree 4, connects to 2 communities
+- [[profile.ts]] - degree 62, connects to 21 communities
+- [[ref_expo_file_system]] - degree 18, connects to 10 communities
+- [[syncProfile()]] - degree 13, connects to 5 communities
+- [[getProfile()]] - degree 11, connects to 5 communities
+- [[useProfileSyncError()]] - degree 7, connects to 5 communities

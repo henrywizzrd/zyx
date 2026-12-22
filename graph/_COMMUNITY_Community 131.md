@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 131
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[f()_2]] - code - src/theme/effects/scenes.ts
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[fs()]] - code - src/player/fxEngine.ts
+- [[fxPrefetch()]] - code - src/player/fxEngine.ts
+- [[safeName()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +22,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[scenes.ts]] - degree 8, connects to 2 communities
-- [[auroraSkySvg()]] - degree 5, connects to 2 communities
-- [[meteorSkySvg()]] - degree 5, connects to 2 communities
-- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
-- [[PETAL_PATH]] - degree 2, connects to 1 community
+- [[fxPrefetch()]] - degree 6, connects to 4 communities
+- [[fileFor()]] - degree 8, connects to 3 communities
+- [[fs()]] - degree 4, connects to 2 communities
+- [[cacheDir()]] - degree 3, connects to 1 community
+- [[safeName()]] - degree 2, connects to 1 community

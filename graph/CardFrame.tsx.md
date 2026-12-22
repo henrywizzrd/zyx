@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 77"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_77
 ---
 
 # CardFrame.tsx
@@ -20,7 +20,7 @@ tags:
 - [[CardPetal()]] - `contains` [EXTRACTED]
 - [[FLAKES]] - `contains` [EXTRACTED]
 - [[FX_SPRITES]] - `imports` [EXTRACTED]
-- [[Flake()_2]] - `contains` [EXTRACTED]
+- [[Flake()_3]] - `contains` [EXTRACTED]
 - [[FlyingSleigh()]] - `contains` [EXTRACTED]
 - [[FrameId]] - `imports` [EXTRACTED]
 - [[Inside()]] - `contains` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[useFxClock()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_77

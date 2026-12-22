@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 104"
+community: "Community 68"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_68
 ---
 
 # hapticTick()
@@ -38,14 +38,14 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[VolumeBar()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_4]] - `calls` [EXTRACTED]
 - [[follow()_1]] - `indirect_call` [INFERRED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
-- [[seg()_5]] - `calls` [EXTRACTED]
-- [[set()_1]] - `indirect_call` [INFERRED]
+- [[seg()_3]] - `calls` [EXTRACTED]
+- [[set()_5]] - `indirect_call` [INFERRED]
 - [[toggle()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_68

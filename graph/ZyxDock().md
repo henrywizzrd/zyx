@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 116"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_116
 ---
 
 # ZyxDock()
@@ -25,15 +25,15 @@ tags:
 - [[goSearch()]] - `contains` [EXTRACTED]
 - [[onBubbleHold()]] - `contains` [EXTRACTED]
 - [[onBubblePress()]] - `contains` [EXTRACTED]
-- [[openFromMini()_1]] - `contains` [EXTRACTED]
-- [[openPlayer()_1]] - `contains` [EXTRACTED]
+- [[openFromMini()]] - `contains` [EXTRACTED]
+- [[openPlayer()]] - `contains` [EXTRACTED]
 - [[prewarmPlayer()]] - `calls` [EXTRACTED]
 - [[solidChrome()]] - `calls` [EXTRACTED]
-- [[squish()_1]] - `contains` [EXTRACTED]
+- [[squish()]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[zxBottom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_116

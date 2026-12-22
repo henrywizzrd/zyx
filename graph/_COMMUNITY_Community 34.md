@@ -1,52 +1,55 @@
 ---
 type: community
-members: 39
+members: 42
 ---
 
 # Community 34
 
-**Members:** 39 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
-- [[hex()_1]] - code - src/music/spotifyImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[log()]] - code - src/data/applog.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[norm()_1]] - code - src/music/spotifyImport.ts
-- [[open()_6]] - code - src/components/AlexBubble.tsx
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_1]] - code - src/music/spotifyImport.ts
-- [[setLogContext()]] - code - src/data/applog.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[suggestNext()]] - code - src/music/recommend.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[EASE_SHEET]] - code - src/theme/motion.ts
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_3]] - code - src/nav/SwipeBack.tsx
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[justResumed()]] - code - src/data/applog.ts
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_2]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_2]] - code - src/nav/SwipeBack.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[report()]] - code - src/components/JankMonitor.tsx
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[styles_64]] - code - src/nav/SwipeBack.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[timing]] - code - src/theme/motion.ts
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,62 +59,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 25]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 53]]
-- 9 edges to [[_COMMUNITY_Community 21]]
-- 8 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 2]]
+- 15 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 134]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[log()]] - degree 144, connects to 49 communities
-- [[spotifyImport.ts]] - degree 49, connects to 11 communities
-- [[suggestNext()]] - degree 8, connects to 3 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 2 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 2 communities
+- [[SwipeBack.tsx]] - degree 50, connects to 22 communities
+- [[JankMonitor.tsx]] - degree 39, connects to 15 communities
+- [[motion.ts]] - degree 25, connects to 12 communities
+- [[endMotion()]] - degree 15, connects to 5 communities
+- [[Prof()]] - degree 6, connects to 4 communities

@@ -1,64 +1,65 @@
 ---
 type: community
-members: 51
+members: 52
 ---
 
 # Community 24
 
-**Members:** 51 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
-- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
-- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
-- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
-- [[dot-toast()]] - code - src/components/ActionSheet.tsx
-- [[ActionRow()]] - code - src/components/ActionSheet.tsx
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[BentoTile()]] - code - src/components/ActionSheet.tsx
-- [[ChipsRow()]] - code - src/components/ActionSheet.tsx
-- [[Colors]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[Ctx_1]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[DUR]] - code - src/theme/motion.ts
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[SPRING_2]] - code - src/components/ActionSheet.tsx
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[SheetAction]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[Thumb()_1]] - code - src/components/ActionSheet.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[isMat()]] - code - src/theme/skin.ts
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[matChip()]] - code - src/theme/skin.ts
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
-- [[playlistHas()]] - code - src/data/db.ts
-- [[popEdge()_1]] - code - src/components/ActionSheet.tsx
-- [[popIn()_1]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[renderBody()]] - code - src/components/ActionSheet.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[styles_49]] - code - src/components/ActionSheet.tsx
-- [[timing]] - code - src/theme/motion.ts
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[dot-run()_1]] - code - src/components/useSongMenu.ts
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_3]] - code - src/data/mock.ts
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[RecentItem]] - code - src/data/db.ts
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TABS_2]] - code - src/components/search/SearchDiscover.tsx
+- [[TTL]] - code - src/data/homeData.ts
+- [[Tab_1]] - code - src/components/search/SearchDiscover.tsx
+- [[Track]] - code - src/data/mock.ts
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getRecent()]] - code - src/data/db.ts
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[open()_6]] - code - src/screens/openContext.ts
+- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[play()_1]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()_1]] - code - src/data/homeData.ts
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_47]] - code - src/components/search/SearchDiscover.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,56 +69,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 55]]
+- 51 edges to [[_COMMUNITY_Community 10]]
+- 29 edges to [[_COMMUNITY_Community 13]]
+- 21 edges to [[_COMMUNITY_Community 25]]
+- 21 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 19]]
+- 13 edges to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 101]]
+- 9 edges to [[_COMMUNITY_Community 69]]
+- 8 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 62]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 22]]
 - 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 112, connects to 37 communities
-- [[motion.ts]] - degree 25, connects to 11 communities
-- [[ActionSheetProvider()]] - degree 23, connects to 10 communities
-- [[toastBridge.ts]] - degree 13, connects to 8 communities
-- [[isMat()]] - degree 9, connects to 5 communities
+- [[lazy.ts]] - degree 39, connects to 25 communities
+- [[Track]] - degree 45, connects to 21 communities
+- [[mock.ts]] - degree 44, connects to 21 communities
+- [[ytmusic()]] - degree 53, connects to 18 communities
+- [[SearchDiscover.tsx]] - degree 52, connects to 16 communities

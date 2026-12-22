@@ -1,62 +1,59 @@
 ---
 type: community
-members: 49
+members: 46
 ---
 
 # Community 26
 
-**Members:** 49 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[Stage_1]] - code - src/screens/AuthGate.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[choose()_2]] - code - src/components/CountryPicker.tsx
-- [[create()]] - code - src/screens/AuthScreen.tsx
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[field()]] - code - src/screens/AuthScreen.tsx
-- [[finish()_4]] - code - src/screens/onboarding/Flow.tsx
-- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[go()_3]] - code - src/screens/onboarding/Flow.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[move()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[reset()_1]] - code - src/screens/AuthScreen.tsx
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()_3]] - code - src/data/about.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[styles_51]] - code - src/screens/onboarding/Flow.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[Edge]] - code - src/theme/types.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[ICONS]] - code - src/components/FloatingDock.tsx
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Origin]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_1]] - code - src/components/layout.ts
+- [[Rect_2]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[TabIcon()]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[Target]] - code - src/components/useDraggable.ts
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[circle()_1]] - code - src/components/TabIcon.tsx
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[open()_7]] - code - src/components/FloatingDock.tsx
+- [[place()]] - code - src/components/layout.ts
+- [[styles_48]] - code - src/components/FloatingDock.tsx
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[withAlpha()_2]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,31 +63,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 29]]
-- 15 edges to [[_COMMUNITY_Community 25]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 32]]
+- 17 edges to [[_COMMUNITY_Community 81]]
+- 16 edges to [[_COMMUNITY_Community 30]]
+- 13 edges to [[_COMMUNITY_Community 37]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 99]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 45]]
 - 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 22]]
 - 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 36]]
 - 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[Flow.tsx]] - degree 49, connects to 13 communities
-- [[AuthGate.tsx]] - degree 29, connects to 9 communities
-- [[about.ts]] - degree 23, connects to 6 communities
-- [[AboutFlow()]] - degree 22, connects to 5 communities
-- [[AuthGate()]] - degree 15, connects to 5 communities
+- [[FloatingDock.tsx]] - degree 86, connects to 34 communities
+- [[layout.ts]] - degree 47, connects to 13 communities
+- [[useDraggable.ts]] - degree 36, connects to 11 communities
+- [[DropPreview.tsx]] - degree 14, connects to 7 communities
+- [[TabIcon.tsx]] - degree 13, connects to 7 communities

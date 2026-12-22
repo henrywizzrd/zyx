@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 137
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[007_trending.sql]] - code - supabase/007_trending.sql
-- [[public.trending_top()]] - code - supabase/007_trending.sql
-- [[public.trending_weekly]] - code - supabase/007_trending.sql
-- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
+- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
+- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
+- [[NativeIcons]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,3 +18,9 @@ members: 4
 TABLE source_file, type FROM #community/Community_137
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 20]]
+
+## Top bridge nodes
+- [[NativeIcons]] - degree 3, connects to 1 community

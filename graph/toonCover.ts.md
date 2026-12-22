@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 56"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_61
 ---
 
 # toonCover.ts
@@ -21,11 +21,11 @@ tags:
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[hex()_3]] - `contains` [EXTRACTED]
-- [[jobs]] - `contains` [EXTRACTED]
+- [[jobs_1]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[line]] - `contains` [EXTRACTED]
-- [[lum()_1]] - `contains` [EXTRACTED]
+- [[lum()_3]] - `contains` [EXTRACTED]
 - [[mem_2]] - `contains` [EXTRACTED]
 - [[pickHue()]] - `imports` [EXTRACTED]
 - [[read()_1]] - `contains` [EXTRACTED]
@@ -37,4 +37,4 @@ tags:
 - [[toonFace()]] - `contains` [EXTRACTED]
 - [[useToonFace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_61

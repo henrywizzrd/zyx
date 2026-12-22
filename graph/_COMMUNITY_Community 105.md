@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 105
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[ref_sentry_react_native]] - concept
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[subs]] - code - src/data/crashReports.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
+- [[authenticated]] - code
+- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
+- [[public.library_backups]] - code - supabase/008_library_backup.sql
+- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,23 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
-- [[crashReports.ts]] - degree 11, connects to 6 communities
-- [[ref_sentry_react_native]] - degree 6, connects to 3 communities
-- [[crashReportsOn()]] - degree 5, connects to 2 communities
-- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[public]] - degree 9, connects to 4 communities
+- [[authenticated]] - degree 4, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 2 communities
+- [[public.limit_library_backup()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community

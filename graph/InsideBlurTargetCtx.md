@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurTarget.ts"
 type: "code"
-community: "Community 68"
+community: "Community 66"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_66
 ---
 
 # InsideBlurTargetCtx
@@ -17,4 +17,4 @@ tags:
 - [[HazeFill.tsx]] - `imports` [EXTRACTED]
 - [[blurTarget.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_66

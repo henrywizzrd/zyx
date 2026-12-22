@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[015_music_rooms.sql]] - `contains` [EXTRACTED]
 - [[anon]] - `reads_from` [EXTRACTED]
-- [[m_1]] - `writes_to` [EXTRACTED]
+- [[m]] - `writes_to` [EXTRACTED]
 - [[public]] - `reads_from` [EXTRACTED]
 - [[public.room_members]] - `reads_from` [EXTRACTED]
 - [[public.room_messages]] - `writes_to` [EXTRACTED]

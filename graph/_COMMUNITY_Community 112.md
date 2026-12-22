@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 112
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getCollection()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[HAND_FONT]] - code - src/theme/fonts.ts
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fontEpoch]] - code - src/theme/fonts.ts
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[ref_expo_font]] - concept
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,13 +27,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[getCollection()]] - degree 8, connects to 2 communities
-- [[searchPlaylists()]] - degree 7, connects to 2 communities
-- [[artistsOf()]] - degree 5, connects to 2 communities
-- [[getArtist()]] - degree 5, connects to 2 communities
+- [[fonts.ts]] - degree 31, connects to 14 communities
+- [[fontsLoaded()]] - degree 7, connects to 4 communities
+- [[fontEpoch]] - degree 3, connects to 2 communities
+- [[DISPLAY_FONT]] - degree 2, connects to 1 community
+- [[HAND_FONT]] - degree 2, connects to 1 community

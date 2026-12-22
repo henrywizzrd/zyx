@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 12"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # collection.ts
@@ -32,7 +32,7 @@ tags:
 - [[collectionCount()]] - `contains` [EXTRACTED]
 - [[collectionHas()]] - `contains` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[getCollection()_1]] - `contains` [EXTRACTED]
+- [[getCollection()]] - `contains` [EXTRACTED]
 - [[globeTexture.ts]] - `imports_from` [EXTRACTED]
 - [[itemKey()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
@@ -43,10 +43,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[removeFromCollection()]] - `contains` [EXTRACTED]
 - [[songOf()]] - `contains` [EXTRACTED]
-- [[subs_2]] - `contains` [EXTRACTED]
+- [[subs_18]] - `contains` [EXTRACTED]
 - [[swapPlaces()]] - `contains` [EXTRACTED]
 - [[trackOf()]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `contains` [EXTRACTED]
 - [[write()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 129
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-close()]] - code - src/player/fxEngine.ts
-- [[dot-ended()]] - code - src/player/fxEngine.ts
-- [[dot-pause()]] - code - src/player/fxEngine.ts
-- [[dot-play()]] - code - src/player/fxEngine.ts
-- [[dot-pos()]] - code - src/player/fxEngine.ts
-- [[dot-setRate()]] - code - src/player/fxEngine.ts
-- [[FxSource]] - code - src/player/fxEngine.ts
+- [[apply()]] - code - src/player/crossfade.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners_2]] - code - src/player/crossfade.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[useCrossfade()]] - code - src/player/crossfade.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[FxSource]] - degree 7, connects to 1 community
+- [[crossfade.ts]] - degree 10, connects to 5 communities
+- [[useCrossfade()]] - degree 3, connects to 2 communities
+- [[audio()]] - degree 3, connects to 1 community
+- [[setCrossfade()]] - degree 3, connects to 1 community

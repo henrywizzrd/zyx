@@ -26,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 97]]
+- 6 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
 - [[getGenres()]] - degree 4, connects to 2 communities

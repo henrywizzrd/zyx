@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 91"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_48
 ---
 
 # AlexFlat.tsx
@@ -16,7 +16,7 @@ tags:
 - [[Alex2D]] - `contains` [EXTRACTED]
 - [[AlexMood]] - `imports` [EXTRACTED]
 - [[AlexPixel]] - `contains` [EXTRACTED]
-- [[EYES_1]] - `contains` [EXTRACTED]
+- [[EYES]] - `contains` [EXTRACTED]
 - [[Face]] - `contains` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
 - [[TabFadeCtx]] - `imports` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[tall()]] - `contains` [EXTRACTED]
 - [[useFlatGaze()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_48

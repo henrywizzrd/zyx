@@ -2,7 +2,7 @@
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
 community: "Community 13"
-location: "L74"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -16,6 +16,7 @@ tags:
 - [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 - [[cacheGet()]] - `calls` [EXTRACTED]
 - [[cacheSet()]] - `calls` [EXTRACTED]
+- [[useBackOnline()]] - `calls` [EXTRACTED]
 - [[warmGenres()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 

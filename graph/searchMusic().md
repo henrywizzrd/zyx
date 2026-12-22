@@ -1,22 +1,23 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 61"
-location: "L877"
+community: "Community 91"
+location: "L911"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_91
 ---
 
 # searchMusic()
 
 ## Connections
-- [[collect()]] - `calls` [EXTRACTED]
-- [[getBrowseSession()]] - `calls` [EXTRACTED]
+- [[allButOne()]] - `calls` [EXTRACTED]
+- [[browse()]] - `calls` [EXTRACTED]
+- [[count()_1]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 - [[searchFiltered()]] - `calls` [EXTRACTED]
-- [[searchYouTube()]] - `calls` [EXTRACTED]
-- [[topCard()]] - `calls` [EXTRACTED]
+- [[searchOnce()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_91

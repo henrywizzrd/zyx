@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 109
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[EditHome()]] - code - src/screens/HomeScreen.tsx
-- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
-- [[blocks()]] - code - src/screens/HomeScreen.tsx
-- [[enter()]] - code - src/screens/HomeScreen.tsx
-- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
-- [[header()]] - code - src/screens/HomeScreen.tsx
-- [[move()]] - code - src/screens/HomeScreen.tsx
-- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
-- [[render()]] - code - src/screens/HomeScreen.tsx
-- [[setTab()]] - code - src/screens/HomeScreen.tsx
-- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
-- [[toggle()_2]] - code - src/screens/HomeScreen.tsx
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,27 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 12 edges to [[_COMMUNITY_Community 63]]
+- 5 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[HomeScreen()]] - degree 40, connects to 18 communities
-- [[EditHome()]] - degree 10, connects to 4 communities
-- [[header()]] - degree 5, connects to 2 communities
-- [[greetingKey()]] - degree 2, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 4 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 5"
+community: "Community 59"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_59
 ---
 
 # profile.ts
@@ -20,7 +20,7 @@ tags:
 - [[CoverTone]] - `contains` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[CropRect]] - `contains` [EXTRACTED]
+- [[CropRect_1]] - `contains` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[ImageSlot]] - `contains` [EXTRACTED]
@@ -75,4 +75,4 @@ tags:
 - [[useProfileSyncError()]] - `contains` [EXTRACTED]
 - [[writeLocal()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_59

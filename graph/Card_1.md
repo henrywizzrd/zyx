@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeShelf.tsx"
 type: "code"
-community: "Community 76"
+community: "Community 1"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_1
 ---
 
 # Card
@@ -16,4 +16,4 @@ tags:
 - [[ThemeShelf()]] - `calls` [EXTRACTED]
 - [[ThemeShelf.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_1

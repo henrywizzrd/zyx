@@ -1,15 +1,14 @@
 ---
 type: community
-members: 2
+members: 1
 ---
 
 # Community 142
 
-**Members:** 2 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
-- [[public.app_gate]] - code - supabase/010_app_gate.sql
+- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
 
 ## Live Query (requires Dataview plugin)
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/openContext.ts"
 type: "code"
-community: "Community 11"
+community: "Community 10"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_10
 ---
 
 # useOpenContext()
@@ -20,7 +20,7 @@ tags:
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[TopArtists()]] - `calls` [EXTRACTED]
-- [[open()_3]] - `contains` [EXTRACTED]
+- [[open()_6]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `contains` [EXTRACTED]
 - [[startMix()]] - `contains` [EXTRACTED]
 - [[useArtistsModel()]] - `calls` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_10

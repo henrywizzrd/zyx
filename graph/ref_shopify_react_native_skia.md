@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 64"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_60
 ---
 
 # ref_shopify_react_native_skia
@@ -39,4 +39,4 @@ tags:
 - [[starry.ts]] - `imports_from` [EXTRACTED]
 - [[updateCoverTint()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_64
+#graphify/concept #graphify/EXTRACTED #community/Community_60

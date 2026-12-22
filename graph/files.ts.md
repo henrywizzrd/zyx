@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/files.ts"
 type: "code"
-community: "Community 30"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_32
 ---
 
 # files.ts
@@ -16,9 +16,9 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `contains` [EXTRACTED]
-- [[deleteAppFile()_1]] - `contains` [EXTRACTED]
+- [[deleteAppFile()]] - `contains` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
 - [[rebaseAppFile()]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_32

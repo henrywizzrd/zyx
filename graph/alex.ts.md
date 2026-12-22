@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 14"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_8
 ---
 
 # alex.ts
@@ -27,7 +27,7 @@ tags:
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexSolid]] - `contains` [EXTRACTED]
 - [[DEFAULT]] - `contains` [EXTRACTED]
-- [[EYES]] - `contains` [EXTRACTED]
+- [[EYES_1]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ORB]] - `contains` [EXTRACTED]
 - [[SOLID]] - `contains` [EXTRACTED]
@@ -86,7 +86,7 @@ tags:
 - [[ref_assets_alex_phones_shadow_510_webp]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setAlexLook()]] - `contains` [EXTRACTED]
-- [[subs_5]] - `contains` [EXTRACTED]
+- [[subs_24]] - `contains` [EXTRACTED]
 - [[useAlexLook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_8

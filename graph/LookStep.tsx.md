@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_32
 ---
 
 # LookStep.tsx
@@ -27,7 +27,7 @@ tags:
 - [[PRESETS]] - `imports` [EXTRACTED]
 - [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
-- [[Preview()_1]] - `contains` [EXTRACTED]
+- [[Preview()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -45,6 +45,6 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[strings.ts]] - `imports_from` [EXTRACTED]
-- [[styles_92]] - `contains` [EXTRACTED]
+- [[styles_56]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_32

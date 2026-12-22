@@ -1,29 +1,30 @@
 ---
 type: community
-members: 16
+members: 17
 ---
 
 # Community 85
 
-**Members:** 16 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Item_3]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_10]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[styles_95]] - code - src/components/RoomCoverPicker.tsx
+- [[dot-onPress()_5]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[frameScale()]] - code - src/data/frames.ts
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[isPremiumFrame()]] - code - src/data/frames.ts
+- [[styles_98]] - code - src/components/kit/ProfileHeroCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,24 +34,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 77]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 76]]
 - 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[RoomCoverPicker.tsx]] - degree 37, connects to 11 communities
-- [[RoomCoverPicker()]] - degree 19, connects to 6 communities
-- [[ref_expo_image_picker]] - degree 4, connects to 3 communities
-- [[option()]] - degree 4, connects to 2 communities
-- [[pickRoomFile()]] - degree 5, connects to 1 community
+- [[ProfileHeroCard.tsx]] - degree 48, connects to 22 communities
+- [[ProfileHeroCard()]] - degree 19, connects to 7 communities
+- [[Cookie.tsx]] - degree 7, connects to 4 communities
+- [[FrameId]] - degree 5, connects to 4 communities
+- [[frameScale()]] - degree 5, connects to 3 communities

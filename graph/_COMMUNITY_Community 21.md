@@ -1,67 +1,66 @@
 ---
 type: community
-members: 54
+members: 53
 ---
 
 # Community 21
 
-**Members:** 54 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
-- [[SLIDE]] - code - src/nav/SwipeBack.tsx
-- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()]] - code - src/components/AppleDock.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[choose()_1]] - code - src/components/AppleDock.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[finish()_2]] - code - src/nav/SwipeBack.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[markRender()]] - code - src/components/JankMonitor.tsx
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()]] - code - src/nav/SwipeBack.tsx
-- [[onUpdate()]] - code - src/nav/SwipeBack.tsx
-- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[pick()_4]] - code - src/components/AppleDock.tsx
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[release()]] - code - src/components/AppleDock.tsx
-- [[report()_1]] - code - src/components/JankMonitor.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[squish()_2]] - code - src/components/AppleDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[styles_44]] - code - src/nav/SwipeBack.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
-- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[EDGES]] - code - src/theme/ThemeProvider.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[LANGS]] - code - src/theme/ThemeProvider.tsx
+- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
+- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[RANGES]] - code - src/theme/ThemeProvider.tsx
+- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
+- [[TABS_1]] - code - src/theme/ThemeProvider.tsx
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[clampN()]] - code - src/theme/ThemeProvider.tsx
+- [[derive()]] - code - src/theme/ThemeProvider.tsx
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
+- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
+- [[isAccentId()]] - code - src/theme/accents.ts
+- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[merge()]] - code - src/theme/ThemeProvider.tsx
+- [[migrate()]] - code - src/theme/ThemeProvider.tsx
+- [[migrateMaterial()]] - code - src/components/glass/materials.ts
+- [[noteOrientation()]] - code - src/components/rotateEnter.ts
+- [[orient()]] - code - src/theme/ThemeProvider.tsx
+- [[pick()_1]] - code - src/theme/ThemeProvider.tsx
+- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
+- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
+- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
+- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
+- [[setPopMode()]] - code - src/theme/pop.ts
+- [[setSkinMode()]] - code - src/theme/skin.ts
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
+- [[themeBridge]] - code - src/data/backup.ts
+- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
+- [[toonDark()]] - code - src/theme/skin.ts
+- [[toonSeed()]] - code - src/theme/skin.ts
+- [[withCover()]] - code - src/theme/ThemeProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,46 +70,79 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 104]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 39]]
+- 20 edges to [[_COMMUNITY_Community 37]]
+- 20 edges to [[_COMMUNITY_Community 32]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 44]]
+- 10 edges to [[_COMMUNITY_Community 72]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 22]]
 - 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 41]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[SwipeBack.tsx]] - degree 49, connects to 22 communities
-- [[JankMonitor.tsx]] - degree 39, connects to 15 communities
-- [[AppleDock()]] - degree 31, connects to 9 communities
-- [[dockCollapse.ts]] - degree 18, connects to 9 communities
-- [[useRenderProbe()]] - degree 17, connects to 8 communities
+- [[ThemeProvider.tsx]] - degree 204, connects to 66 communities
+- [[AppBackground.tsx]] - degree 26, connects to 11 communities
+- [[ThemeProvider()]] - degree 28, connects to 7 communities
+- [[ref_expo_image]] - degree 7, connects to 5 communities
+- [[PageBackdrop()]] - degree 12, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 88
+members: 78
 ---
 
 # Community 3
 
-**Members:** 88 nodes
+**Members:** 78 nodes
 
 ## Members
 - [[Avatar()_1]] - code - src/screens/WrapScreen.tsx
@@ -19,8 +19,7 @@ members: 88
 - [[Destinations()]] - code - src/screens/WrapScreen.tsx
 - [[DotLine()]] - code - src/screens/WrapScreen.tsx
 - [[EASE]] - code - src/screens/WrapScreen.tsx
-- [[FOIL]] - code - src/screens/WrapScreen.tsx
-- [[Field()_1]] - code - src/screens/WrapScreen.tsx
+- [[Field()]] - code - src/screens/WrapScreen.tsx
 - [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
 - [[Flyover()]] - code - src/screens/WrapScreen.tsx
 - [[Gap()]] - code - src/screens/WrapScreen.tsx
@@ -47,9 +46,7 @@ members: 88
 - [[Route()]] - code - src/screens/WrapScreen.tsx
 - [[ScreenC]] - code - src/screens/WrapScreen.tsx
 - [[Split()]] - code - src/screens/WrapScreen.tsx
-- [[Star()]] - code - src/components/WrapPill.tsx
 - [[Story()]] - code - src/screens/WrapScreen.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
 - [[TapHint()]] - code - src/screens/WrapScreen.tsx
 - [[TurnCtx]] - code - src/screens/WrapScreen.tsx
 - [[Turns]] - code - src/screens/WrapScreen.tsx
@@ -59,8 +56,6 @@ members: 88
 - [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
 - [[WrapData]] - code - src/data/db.ts
 - [[WrapHost()]] - code - src/screens/WrapScreen.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
 - [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
 - [[artistCode()]] - code - src/screens/WrapScreen.tsx
 - [[classOf()]] - code - src/screens/WrapScreen.tsx
@@ -76,26 +71,21 @@ members: 88
 - [[longDay()]] - code - src/screens/WrapScreen.tsx
 - [[makePal()]] - code - src/screens/WrapScreen.tsx
 - [[num()_1]] - code - src/screens/WrapScreen.tsx
-- [[open()_5]] - code - src/components/WrapPill.tsx
-- [[openWrap()]] - code - src/screens/WrapScreen.tsx
 - [[out3()]] - code - src/screens/WrapScreen.tsx
 - [[partOfDay()]] - code - src/screens/WrapScreen.tsx
 - [[peakOf()]] - code - src/screens/WrapScreen.tsx
 - [[rankColors()]] - code - src/screens/WrapScreen.tsx
-- [[seg()_1]] - code - src/screens/WrapScreen.tsx
+- [[seg()_5]] - code - src/screens/WrapScreen.tsx
 - [[setState()]] - code - src/screens/WrapScreen.tsx
 - [[shortDate()]] - code - src/screens/WrapScreen.tsx
 - [[spark()]] - code - src/screens/WrapScreen.tsx
 - [[stat()]] - code - src/screens/WrapScreen.tsx
 - [[state]] - code - src/screens/WrapScreen.tsx
-- [[styles_53]] - code - src/components/WrapPill.tsx
-- [[subs_9]] - code - src/screens/WrapScreen.tsx
-- [[toon]] - code - src/components/WrapPill.tsx
+- [[subs_5]] - code - src/screens/WrapScreen.tsx
 - [[useLand()]] - code - src/screens/WrapScreen.tsx
 - [[usePal()_1]] - code - src/screens/WrapScreen.tsx
 - [[useRoomy()]] - code - src/screens/WrapScreen.tsx
 - [[useWrapState()]] - code - src/screens/WrapScreen.tsx
-- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -105,31 +95,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 104]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 5]]
+- 12 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 19]]
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[WrapScreen.tsx]] - degree 102, connects to 16 communities
-- [[WrapPill.tsx]] - degree 26, connects to 10 communities
-- [[WrapPill()]] - degree 10, connects to 5 communities
-- [[WrapHost()]] - degree 10, connects to 3 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 18 communities
+- [[WrapHost()]] - degree 10, connects to 4 communities
 - [[Cabin()]] - degree 28, connects to 2 communities
+- [[WrapData]] - degree 3, connects to 2 communities
+- [[Boarding()]] - degree 20, connects to 1 community

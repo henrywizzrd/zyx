@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/soundcloudImport.ts"
 type: "code"
-community: "Community 60"
+community: "Community 62"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_62
 ---
 
 # isSoundCloudLink()
@@ -15,6 +15,6 @@ tags:
 - [[ImportScreen.tsx]] - `imports` [EXTRACTED]
 - [[pageUrl()]] - `calls` [EXTRACTED]
 - [[soundcloudImport.ts]] - `contains` [EXTRACTED]
-- [[start()_1]] - `calls` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_62

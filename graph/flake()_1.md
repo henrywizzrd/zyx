@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeArt.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 37"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_37
 ---
 
 # flake()
@@ -15,4 +15,4 @@ tags:
 - [[ThemeArt()]] - `calls` [EXTRACTED]
 - [[ThemeArt.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_37

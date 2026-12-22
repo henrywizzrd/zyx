@@ -1,13 +1,13 @@
 ---
 source_file: "supabase/003_profile_sync.sql"
 type: "code"
-community: "Community 143"
+community: "Community 140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_140
 ---
 
 # 003_profile_sync.sql
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_140

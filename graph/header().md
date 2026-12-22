@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 109"
-location: "L1072"
+community: "Community 13"
+location: "L1078"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_13
 ---
 
 # header()
@@ -18,4 +18,4 @@ tags:
 - [[enter()]] - `calls` [EXTRACTED]
 - [[greetingKey()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_13

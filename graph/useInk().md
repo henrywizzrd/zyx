@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 63"
+community: "Community 55"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_55
 ---
 
 # useInk()
@@ -17,4 +17,4 @@ tags:
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 - [[MusicNotes()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_55

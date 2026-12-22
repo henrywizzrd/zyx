@@ -1,48 +1,51 @@
 ---
 type: community
-members: 35
+members: 38
 ---
 
 # Community 42
 
-**Members:** 35 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[dot-run()_3]] - code - src/components/useSongMenu.ts
-- [[Action]] - code - src/components/useSongMenu.ts
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[MaskedView_6]] - code - src/components/FadeBottom.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[Row]] - code - src/screens/CollectionScreen.tsx
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[Translate]] - code - src/i18n/index.ts
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[popRow()]] - code - src/theme/pop.ts
-- [[sb()_5]] - code - src/data/sharedSync.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[styles_67]] - code - src/screens/CollectionScreen.tsx
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK_1]] - code - src/music/spotifyImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[hex()_1]] - code - src/music/spotifyImport.ts
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[norm()_2]] - code - src/music/spotifyImport.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[report()_1]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()_2]] - code - src/music/spotifyImport.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,49 +55,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 6]]
-- 20 edges to [[_COMMUNITY_Community 19]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 38]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 58]]
-- 6 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 13 edges to [[_COMMUNITY_Community 27]]
+- 11 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 136, connects to 35 communities
-- [[useSongMenu.ts]] - degree 20, connects to 13 communities
-- [[shareLink.ts]] - degree 21, connects to 7 communities
-- [[sharedSync.ts]] - degree 16, connects to 6 communities
-- [[FadeBottom.tsx]] - degree 8, connects to 5 communities
+- [[spotifyImport.ts]] - degree 49, connects to 8 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
+- [[fetchByPathfinder()]] - degree 8, connects to 2 communities
+- [[clientToken()]] - degree 6, connects to 2 communities
+- [[matchAll()]] - degree 6, connects to 2 communities

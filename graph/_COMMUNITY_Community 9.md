@@ -1,88 +1,81 @@
 ---
 type: community
-members: 75
+members: 68
 ---
 
 # Community 9
 
-**Members:** 75 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[CoverBox()_1]] - code - src/screens/LibraryScreen.tsx
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect_1]] - code - src/components/CoverCropper.tsx
-- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
-- [[Failed()]] - code - src/screens/HomeScreen.tsx
-- [[Filter_2]] - code - src/screens/LibraryScreen.tsx
-- [[Item_4]] - code - src/screens/LibraryScreen.tsx
-- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
-- [[MaskedView_12]] - code - src/screens/LibraryScreen.tsx
-- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[SPRING_6]] - code - src/components/CoverCropper.tsx
-- [[Sort]] - code - src/screens/LibraryScreen.tsx
-- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
-- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
-- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[band()_1]] - code - src/components/CoverCropper.tsx
-- [[begin()_2]] - code - src/components/CoverCropper.tsx
-- [[chip2()]] - code - src/screens/LibraryScreen.tsx
-- [[clamp()_1]] - code - src/components/CoverCropper.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[done()]] - code - src/components/CoverCropper.tsx
-- [[draw()_1]] - code - src/components/CoverCropper.tsx
-- [[end()_1]] - code - src/components/CoverCropper.tsx
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[find()]] - code - src/components/QrSheet.tsx
-- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
-- [[lum()_3]] - code - src/screens/LibraryScreen.tsx
-- [[matches()]] - code - src/screens/LibraryScreen.tsx
-- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[open()_12]] - code - src/screens/LibraryScreen.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[ref_expo_clipboard]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[set()_8]] - code - src/components/QrSheet.tsx
-- [[settle()_2]] - code - src/components/CoverCropper.tsx
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[sheet()_1]] - code - src/components/useSongMenu.ts
-- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[styles_98]] - code - src/components/CoverCropper.tsx
-- [[styles_99]] - code - src/components/QrSheet.tsx
-- [[styles_100]] - code - src/screens/LibraryScreen.tsx
-- [[subs_24]] - code - src/components/QrSheet.tsx
-- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[tap()_2]] - code - src/screens/LibraryScreen.tsx
-- [[tile()_4]] - code - src/screens/HomeScreen.tsx
-- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[useOffline()]] - code - src/data/net.ts
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
-- [[userLink()]] - code - src/data/shareLink.ts
-- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
-- [[wide()]] - code - src/components/QrSheet.tsx
-- [[withAlpha()_2]] - code - src/screens/LibraryScreen.tsx
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[Bridge]] - code - src/data/rooms.ts
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[Entry]] - code - src/data/rooms.ts
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Status_2]] - code - src/data/rooms.ts
+- [[Sync()_1]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[close()_6]] - code - src/components/ReactButton.tsx
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[hostControl()]] - code - src/data/rooms.ts
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notify()_1]] - code - src/data/rooms.ts
+- [[onReaction()]] - code - src/data/rooms.ts
+- [[open()_12]] - code - src/data/rooms.ts
+- [[pick()_9]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[release()_2]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_11]] - code - src/data/rooms.ts
+- [[send()_4]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -92,54 +85,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 50 edges to [[_COMMUNITY_Community 0]]
-- 36 edges to [[_COMMUNITY_Community 5]]
-- 30 edges to [[_COMMUNITY_Community 4]]
-- 28 edges to [[_COMMUNITY_Community 2]]
-- 27 edges to [[_COMMUNITY_Community 1]]
-- 18 edges to [[_COMMUNITY_Community 22]]
-- 16 edges to [[_COMMUNITY_Community 6]]
-- 12 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 10 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 92]]
+- 46 edges to [[_COMMUNITY_Community 2]]
+- 16 edges to [[_COMMUNITY_Community 47]]
+- 15 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 0]]
 - 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 124]]
 
 ## Top bridge nodes
-- [[LibraryScreen.tsx]] - degree 172, connects to 37 communities
-- [[LibraryScreen()]] - degree 86, connects to 16 communities
-- [[QrSheet.tsx]] - degree 45, connects to 16 communities
-- [[CoverCropper.tsx]] - degree 23, connects to 12 communities
-- [[QrCard()]] - degree 16, connects to 6 communities
+- [[rooms.ts]] - degree 68, connects to 12 communities
+- [[ReactButton.tsx]] - degree 27, connects to 10 communities
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[setRoomCover()]] - degree 7, connects to 5 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 4 communities

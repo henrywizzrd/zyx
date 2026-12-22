@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 54"
+community: "Community 33"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_33
 ---
 
 # ref_expo_linear_gradient
@@ -53,4 +53,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_54
+#graphify/concept #graphify/EXTRACTED #community/Community_33

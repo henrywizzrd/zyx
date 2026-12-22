@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/018_comment_threads.sql"
 type: "code"
-community: "Community 41"
+community: "Community 51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_51
 ---
 
 # 018_comment_threads.sql
@@ -17,4 +17,4 @@ tags:
 - [[public.comment_likes]] - `contains` [EXTRACTED]
 - [[public.post_comments_same_post()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_51

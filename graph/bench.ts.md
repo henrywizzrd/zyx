@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 59"
+community: "Community 57"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_57
 ---
 
 # bench.ts
@@ -30,13 +30,13 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[registerBenchScroll()]] - `contains` [EXTRACTED]
 - [[runBench()]] - `contains` [EXTRACTED]
-- [[set()_5]] - `contains` [EXTRACTED]
+- [[set()_4]] - `contains` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `imports` [EXTRACTED]
 - [[sleep()]] - `contains` [EXTRACTED]
-- [[state_2]] - `contains` [EXTRACTED]
-- [[subs_20]] - `contains` [EXTRACTED]
+- [[state_1]] - `contains` [EXTRACTED]
+- [[subs_16]] - `contains` [EXTRACTED]
 - [[sweep()]] - `contains` [EXTRACTED]
 - [[targets]] - `contains` [EXTRACTED]
 - [[useBench()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_57

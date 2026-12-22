@@ -1,19 +1,24 @@
 ---
-source_file: "src/components/Reorderable.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 52"
-location: "L102"
+community: "Community 30"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_30
 ---
 
 # Cell()
 
 ## Connections
-- [[Reorderable.tsx]] - `contains` [EXTRACTED]
-- [[cell()_3]] - `calls` [EXTRACTED]
-- [[useReorderContext()]] - `calls` [EXTRACTED]
+- [[AppleDock()]] - `calls` [EXTRACTED]
+- [[AppleDock.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand()]] - `calls` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
+- [[DockGlyph()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_30

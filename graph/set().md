@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 106"
-location: "L85"
+community: "Community 31"
+location: "L30"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_106
+  - graphify/EXTRACTED
+  - community/Community_31
 ---
 
 # set()
 
 ## Connections
-- [[Zone()]] - `contains` [EXTRACTED]
-- [[setHallLevel()]] - `indirect_call` [INFERRED]
-- [[tick()]] - `indirect_call` [INFERRED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_31

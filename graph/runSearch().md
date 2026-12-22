@@ -2,7 +2,7 @@
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
 community: "Community 13"
-location: "L230"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[SearchScreen()]] - `contains` [EXTRACTED]
 - [[addHistory()]] - `calls` [EXTRACTED]
+- [[checkNetwork()]] - `calls` [EXTRACTED]
 - [[getResults()]] - `calls` [EXTRACTED]
 - [[onSuggestItem()]] - `calls` [EXTRACTED]
 - [[runUsers()]] - `calls` [EXTRACTED]

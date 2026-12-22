@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 106"
-location: "L122"
+community: "Community 14"
+location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[HallPanel.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_14

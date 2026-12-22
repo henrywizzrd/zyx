@@ -1,31 +1,32 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 78
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
-- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/EqualizerPanel.tsx
-- [[n()_1]] - code - src/components/EqualizerPanel.tsx
-- [[set()_7]] - code - src/components/EqualizerPanel.tsx
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[styles_93]] - code - src/components/EqualizerPanel.tsx
-- [[tick()_2]] - code - src/components/EqualizerPanel.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[Burst()]] - code - src/components/TicketPost.tsx
+- [[IconName_1]] - code - src/components/TicketPost.tsx
+- [[Look_1]] - code - src/components/TicketPost.tsx
+- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
+- [[Particle()_1]] - code - src/components/TicketPost.tsx
+- [[PieceSvg()]] - code - src/components/TicketPost.tsx
+- [[STUB_W]] - code - src/components/TicketPost.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
+- [[TicketShell()]] - code - src/components/TicketPost.tsx
+- [[onB()]] - code - src/components/TicketPost.tsx
+- [[onS()]] - code - src/components/TicketPost.tsx
+- [[piece()_1]] - code - src/components/TicketPost.tsx
+- [[pulse()_3]] - code - src/components/TicketPost.tsx
+- [[styles_93]] - code - src/components/TicketPost.tsx
+- [[useTicketLook()]] - code - src/components/TicketPost.tsx
+- [[zig()]] - code - src/components/TicketPost.tsx
+- [[zigPoints()]] - code - src/components/TicketPost.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +36,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 4]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 1]]
 - 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[EqualizerPanel.tsx]] - degree 29, connects to 10 communities
-- [[EqualizerPanel()]] - degree 13, connects to 3 communities
-- [[eqGains()]] - degree 6, connects to 2 communities
-- [[setEqBand()]] - degree 6, connects to 2 communities
-- [[useEq()]] - degree 5, connects to 2 communities
+- [[TicketPost.tsx]] - degree 32, connects to 11 communities
+- [[SquareBox()]] - degree 8, connects to 2 communities
+- [[TicketShell()]] - degree 8, connects to 2 communities
+- [[ActionBox()]] - degree 7, connects to 2 communities
+- [[useTicketLook()]] - degree 3, connects to 1 community

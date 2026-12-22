@@ -1,44 +1,49 @@
 ---
 type: community
-members: 31
+members: 36
 ---
 
 # Community 46
 
-**Members:** 31 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[Flake()_3]] - code - src/components/kit/ToonSnow.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[Icon()]] - code - src/components/HomeSwitcher.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[ORDER]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[expand()]] - code - src/components/HomeSwitcher.tsx
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[pick()_7]] - code - src/components/HomeSwitcher.tsx
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
-- [[selW()]] - code - src/components/HomeSwitcher.tsx
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_69]] - code - src/components/HomeSwitcher.tsx
-- [[styles_70]] - code - src/components/kit/ToonSnow.tsx
-- [[tile()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[Scanner()]] - code - src/components/QrScanner.tsx
+- [[add()_1]] - code - src/components/QrScanner.tsx
+- [[add()_2]] - code - src/components/QrSheet.tsx
+- [[again()]] - code - src/components/QrScanner.tsx
+- [[back()_1]] - code - src/components/QrSheet.tsx
+- [[btn()_3]] - code - src/components/QrScanner.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[copy()]] - code - src/components/QrSheet.tsx
+- [[find()]] - code - src/components/QrSheet.tsx
+- [[follow()]] - code - src/components/RoomsPanel.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_clipboard]] - concept
+- [[ref_react_native_qrcode_svg]] - concept
+- [[set()_1]] - code - src/components/QrScanner.tsx
+- [[set()_2]] - code - src/components/QrSheet.tsx
+- [[setFollow()]] - code - src/data/community.ts
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[shareProfile()]] - code - src/screens/UserScreen.tsx
+- [[styles_72]] - code - src/components/QrScanner.tsx
+- [[styles_73]] - code - src/components/QrSheet.tsx
+- [[subs_11]] - code - src/components/QrScanner.tsx
+- [[subs_12]] - code - src/components/QrSheet.tsx
+- [[toggle()_4]] - code - src/components/RoomPopups.tsx
+- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
+- [[useOpen()]] - code - src/components/QrScanner.tsx
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
+- [[userLink()]] - code - src/data/shareLink.ts
+- [[wide()]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,35 +53,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 23 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[HomeSwitcher.tsx]] - degree 37, connects to 12 communities
-- [[ToonSnow.tsx]] - degree 27, connects to 12 communities
-- [[SnowLayer()]] - degree 25, connects to 12 communities
-- [[toonEdge()]] - degree 16, connects to 7 communities
-- [[ZyxIcons.tsx]] - degree 12, connects to 6 communities
+- [[QrSheet.tsx]] - degree 45, connects to 18 communities
+- [[QrScanner.tsx]] - degree 33, connects to 11 communities
+- [[QrCard()]] - degree 16, connects to 5 communities
+- [[setFollow()]] - degree 16, connects to 4 communities
+- [[userLink()]] - degree 9, connects to 4 communities

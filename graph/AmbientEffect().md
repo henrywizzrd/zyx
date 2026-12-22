@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AmbientLayer.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 40"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_40
 ---
 
 # AmbientEffect()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AmbientLayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_40

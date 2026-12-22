@@ -1,90 +1,82 @@
 ---
 type: community
-members: 77
+members: 69
 ---
 
 # Community 7
 
-**Members:** 77 nodes
+**Members:** 69 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Active]] - code - src/data/rooms.ts
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[Bridge]] - code - src/data/rooms.ts
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[Entry]] - code - src/data/rooms.ts
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Status_2]] - code - src/data/rooms.ts
-- [[Sync()_1]] - code - src/components/RoomSync.tsx
-- [[activeSubs]] - code - src/data/rooms.ts
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[close()_5]] - code - src/components/ReactButton.tsx
-- [[create()_2]] - code - src/components/CreateRoomPopup.tsx
-- [[createRoom()]] - code - src/data/rooms.ts
-- [[endLive()]] - code - src/data/rooms.ts
-- [[entries]] - code - src/data/rooms.ts
-- [[entry()]] - code - src/data/rooms.ts
-- [[getActiveRoom()]] - code - src/data/rooms.ts
-- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
-- [[isReaction()]] - code - src/data/rooms.ts
-- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[joinRoomByCode()]] - code - src/data/rooms.ts
-- [[learnClock()]] - code - src/data/rooms.ts
-- [[leaveRoom()]] - code - src/data/rooms.ts
-- [[listPublicRooms()]] - code - src/data/rooms.ts
-- [[loadMembers()]] - code - src/data/rooms.ts
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[notify()_1]] - code - src/data/rooms.ts
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[open()_9]] - code - src/components/RoomsPanel.tsx
-- [[open()_10]] - code - src/data/rooms.ts
-- [[open()_11]] - code - src/screens/LiveTabScreen.tsx
-- [[pick()_9]] - code - src/components/ReactButton.tsx
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[release()_2]] - code - src/data/rooms.ts
-- [[roomEnded()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[rooms.ts]] - code - src/data/rooms.ts
-- [[sb()_9]] - code - src/data/rooms.ts
-- [[send()_3]] - code - src/components/RoomPopups.tsx
-- [[send()_4]] - code - src/screens/RoomScreen.tsx
-- [[sendMessage()]] - code - src/data/rooms.ts
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[setActive()]] - code - src/data/rooms.ts
-- [[setRoomCover()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[strip()]] - code - src/components/ReactIcons.tsx
-- [[tap()_1]] - code - src/components/ReactButton.tsx
-- [[toMember()]] - code - src/data/rooms.ts
-- [[toMessage()]] - code - src/data/rooms.ts
-- [[toRoom()]] - code - src/data/rooms.ts
-- [[tracksOfLocal()]] - code - src/data/rooms.ts
-- [[uploadTracks()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[Label()_3]] - code - src/components/SoundSheet.tsx
+- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_1]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
+- [[Piece()]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS_1]] - code - src/components/SoundSheet.tsx
+- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[Tile()_4]] - code - src/components/SoundSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_5]] - code - src/components/AudioModeSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[finish()_5]] - code - src/components/AudioModeSheet.tsx
+- [[follow()_1]] - code - src/components/DetentSlider.tsx
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[nearest()_1]] - code - src/components/DetentSlider.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[preview()_1]] - code - src/components/DetentSlider.tsx
+- [[ref_react_airplay]] - concept
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_2]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
+- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
+- [[styles_89]] - code - src/components/AudioModeSheet.tsx
+- [[subs_20]] - code - src/components/AudioModeSheet.tsx
+- [[subs_21]] - code - src/player/sleepTimer.ts
+- [[toP()]] - code - src/components/DetentSlider.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useFxMode()]] - code - src/player/fxEngine.ts
+- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,35 +86,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 63 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 25 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 16 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[rooms.ts]] - degree 68, connects to 13 communities
-- [[ReactButton.tsx]] - degree 27, connects to 9 communities
-- [[RoomSync.tsx]] - degree 18, connects to 7 communities
-- [[playClock]] - degree 7, connects to 6 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
+- [[AudioModeSheet.tsx]] - degree 69, connects to 16 communities
+- [[SoundSheet.tsx]] - degree 40, connects to 12 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
+- [[Stack()]] - degree 29, connects to 5 communities
+- [[sleepTimer.ts]] - degree 21, connects to 5 communities

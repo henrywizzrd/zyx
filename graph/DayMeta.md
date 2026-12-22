@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 48"
+community: "Community 16"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_16
 ---
 
 # DayMeta
@@ -18,4 +18,4 @@ tags:
 - [[deviceReport.ts]] - `imports` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_16

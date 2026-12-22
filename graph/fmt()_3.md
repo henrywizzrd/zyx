@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
-- [[card()_2]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

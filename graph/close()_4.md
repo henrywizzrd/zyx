@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 55"
-location: "L85"
+community: "Community 58"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_58
 ---
 
 # close()
 
 ## Connections
-- [[Stack()]] - `contains` [EXTRACTED]
-- [[pickSleep()]] - `calls` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[pick()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_58

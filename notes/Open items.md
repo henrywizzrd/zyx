@@ -1,6 +1,6 @@
 # Open items
 
-- When v1.4.1 is released, and whether Lab's newer work (Wrap, SoundCloud import, glass) goes into it.
+- v1.5.0: the owner's final word on the date (2026-12-24 or 25) and on dropping v1.4.1.
 - Supabase organization over the free quota (egress, logs, storage) with a grace period to 2027-01-13; database 433 of 500 MB. Upgrade or trim is the owner's call.
 - Cause of the 2026-12-19 Supabase outage is unknown.
 - What happens to people who installed the old ZYX Beta app.
@@ -16,4 +16,6 @@
 - Rotation and song change still redraw a lot; next targets for lag. A log from a real Android phone is wanted.
 - Haze on a real phone: blur strength on iOS, cost of the live dock blur on Android 12+. No photo or video background in it yet.
 - Android: compare a log from the owner's S21 FE before and after the two-step opening. Next if it helps: the same for tab switches.
-- Side-by-side slide: read the `open page` and tab-change lines of a log from the owner's iPhone after `71cb170d`; not measured on a phone yet.
+- Page opening: compare the app frame redraw on opening a page (54 to 71 ms on `71cb170d`) with a log after `95a85199`.
+- On a phone after `95a85199`: play a downloaded song in airplane mode from a cold start; Android: leave and reopen the app on the next build.
+- Crash inside `react-native-audio-api` on Android (`AudioFileSourceNode::releaseMediaElementSource`, 14 users): not fixed. Look for a newer version of the library; upgrading needs the owner's approval.
