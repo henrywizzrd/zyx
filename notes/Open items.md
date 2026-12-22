@@ -11,3 +11,4 @@
 - Santa and the reindeer: on hold, not in the app.
 - To check on a phone: the first speed change after `b6a03951`; Frame player (a pull that starts on a button must not press it, the sung line centred, smoothness on Android, turning the phone with the lyrics open); the theme shelf (swipe, snapping on Android, the pause when a style is put on); the Fireplace door on a real Android phone.
 - Whether to log what the app was doing at each JS stall (about 60% of the stalled time has no known cause).
+- Supabase stopped taking connections on 2026-12-23 at 00:53 (every request failed; even a size query took 15 s just before). Cause not known; the second time after 2026-12-19.
