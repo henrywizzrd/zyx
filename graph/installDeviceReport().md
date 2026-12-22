@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 16"
+community: "Community 80"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_80
 ---
 
 # installDeviceReport()
@@ -15,4 +15,4 @@ tags:
 - [[deviceReport.ts]] - `contains` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_80

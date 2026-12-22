@@ -1,24 +1,19 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 36"
-location: "L102"
+community: "Community 55"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_55
 ---
 
 # load()
 
 ## Connections
-- [[applog.ts]] - `contains` [EXTRACTED]
-- [[cacheGet()]] - `calls` [EXTRACTED]
-- [[chunkKey()]] - `calls` [EXTRACTED]
-- [[getLog()]] - `calls` [EXTRACTED]
-- [[installAppLog()]] - `calls` [EXTRACTED]
-- [[loadDays()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[useLog()]] - `calls` [EXTRACTED]
+- [[UserScreen()]] - `contains` [EXTRACTED]
+- [[fetchPosts()]] - `calls` [EXTRACTED]
+- [[getProfileCard()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_55

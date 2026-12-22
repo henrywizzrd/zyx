@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 52"
+community: "Community 16"
 location: "L214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_16
 ---
 
 # signInEmail()
@@ -17,6 +17,6 @@ tags:
 - [[finishOAuth()]] - `calls` [EXTRACTED]
 - [[isNetwork()]] - `calls` [EXTRACTED]
 - [[quickSignIn()]] - `calls` [EXTRACTED]
-- [[sb()_7]] - `calls` [EXTRACTED]
+- [[sb()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_16

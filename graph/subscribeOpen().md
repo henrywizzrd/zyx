@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 23"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_23
 ---
 
 # subscribeOpen()
@@ -15,4 +15,4 @@ tags:
 - [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 - [[useQueueOpen()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 64
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
-- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
-- [[Pick]] - code - src/screens/MuseumScreen.tsx
-- [[capKey()]] - code - src/screens/MuseumScreen.tsx
-- [[cell()_3]] - code - src/screens/MuseumScreen.tsx
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
-- [[deleteAppFile()_1]] - code - src/data/images.ts
-- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[holdPortrait()]] - code - src/data/images.ts
-- [[images.ts]] - code - src/data/images.ts
-- [[pick()_6]] - code - src/screens/EditProfileScreen.tsx
-- [[pickFor()_1]] - code - src/screens/MuseumScreen.tsx
-- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
-- [[pickProfileImage()]] - code - src/data/profile.ts
-- [[pickSquareImage()]] - code - src/data/images.ts
-- [[pickSquareImageInner()]] - code - src/data/images.ts
-- [[ref_expo_screen_orientation]] - concept
-- [[releasePortrait()]] - code - src/data/images.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[run()_1]] - code - src/screens/LibraryScreen.tsx
-- [[saveToApp()]] - code - src/data/images.ts
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[styles_86]] - code - src/screens/MuseumScreen.tsx
+- [[ArtistPage_1]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[GenreGroup]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SearchKind]] - code - src/music/ytmusic.ts
+- [[SearchResults]] - code - src/music/ytmusic.ts
+- [[SuggestItem]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[Suggestions]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()_4]] - code - src/music/ytmusic.ts
+- [[clean()]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[timedFetch]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,40 +44,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 21 edges to [[_COMMUNITY_Community 85]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 125]]
+- 7 edges to [[_COMMUNITY_Community 123]]
+- 7 edges to [[_COMMUNITY_Community 136]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[MuseumScreen.tsx]] - degree 58, connects to 27 communities
-- [[MuseumScreen()]] - degree 31, connects to 11 communities
-- [[images.ts]] - degree 12, connects to 5 communities
-- [[pickProfileImage()]] - degree 9, connects to 4 communities
-- [[deleteAppFile()_1]] - degree 8, connects to 4 communities
+- [[ytmusic.ts]] - degree 88, connects to 17 communities
+- [[getUpNext()]] - degree 4, connects to 2 communities
+- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[SuggestItem]] - degree 2, connects to 1 community
+- [[SearchResults]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 83"
-location: "L330"
+community: "Community 93"
+location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_93
 ---
 
 # styles
 
 ## Connections
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_93

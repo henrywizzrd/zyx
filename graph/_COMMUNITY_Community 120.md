@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 120
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[f()_1]] - code - src/theme/effects/leaves.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 
 ## Top bridge nodes
-- [[leaves.ts]] - degree 11, connects to 2 communities
-- [[LEAF_COLORS]] - degree 3, connects to 2 communities
-- [[LEAF_SVGS]] - degree 3, connects to 2 communities
+- [[blackbox.ts]] - degree 17, connects to 5 communities
+- [[logToText()]] - degree 8, connects to 4 communities
+- [[blackBoxSnapshot()]] - degree 5, connects to 2 communities
+- [[getLog()]] - degree 4, connects to 1 community
+- [[scrubLog()]] - degree 4, connects to 1 community

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/theme/toonCover.ts"
 type: "code"
-community: "Community 22"
-location: "L18"
+community: "Community 63"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_63
 ---
 
 # lum()
 
 ## Connections
-- [[LookStep.tsx]] - `contains` [EXTRACTED]
-- [[Preview()]] - `calls` [EXTRACTED]
+- [[toonCover.ts]] - `contains` [EXTRACTED]
+- [[toonFace()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_63

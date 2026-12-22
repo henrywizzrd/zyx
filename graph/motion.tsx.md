@@ -1,0 +1,37 @@
+---
+source_file: "src/nav/motion.tsx"
+type: "code"
+community: "Community 41"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_41
+---
+
+# motion.tsx
+
+## Connections
+- [[MotionCache()]] - `contains` [EXTRACTED]
+- [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
+- [[Who]] - `contains` [EXTRACTED]
+- [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
+- [[fxClock.ts]] - `imports_from` [EXTRACTED]
+- [[on]] - `contains` [EXTRACTED]
+- [[playerStage.ts]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[runLoop()]] - `contains` [EXTRACTED]
+- [[setSliding()]] - `contains` [EXTRACTED]
+- [[subs_14]] - `contains` [EXTRACTED]
+- [[subscribe()_2]] - `contains` [EXTRACTED]
+- [[useAmbientOff()]] - `imports` [EXTRACTED]
+- [[usePageSliding()]] - `contains` [EXTRACTED]
+- [[useSliding()]] - `contains` [EXTRACTED]
+- [[useStill()]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_41

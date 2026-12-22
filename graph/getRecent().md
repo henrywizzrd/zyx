@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 24"
+community: "Community 1"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_1
 ---
 
 # getRecent()
@@ -17,8 +17,9 @@ tags:
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[loadTaste()]] - `calls` [EXTRACTED]
+- [[reload()]] - `calls` [EXTRACTED]
 - [[rowToTrack()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_1

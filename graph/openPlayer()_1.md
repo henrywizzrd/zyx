@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 6"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_6
 ---
 
 # openPlayer()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MiniPlayer()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_6

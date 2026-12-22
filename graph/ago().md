@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 29"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_29
 ---
 
 # ago()
@@ -16,4 +16,4 @@ tags:
 - [[AdminScreen()]] - `calls` [EXTRACTED]
 - [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_29

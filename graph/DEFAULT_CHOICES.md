@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 7"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_7
 ---
 
 # DEFAULT_CHOICES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LookStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/snowflakes.ts"
 type: "code"
-community: "Community 127"
+community: "Community 140"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_140
 ---
 
 # FLAKE_SVGS
@@ -16,4 +16,4 @@ tags:
 - [[EffectOverlay.tsx]] - `imports` [EXTRACTED]
 - [[snowflakes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_140

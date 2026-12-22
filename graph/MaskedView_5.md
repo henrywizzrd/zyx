@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
 community: "Community 17"
-location: "L47"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # MaskedView
 
 ## Connections
-- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

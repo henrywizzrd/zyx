@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 87"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_87
 ---
 
 # HomeBento.tsx
@@ -45,9 +45,9 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_35]] - `contains` [EXTRACTED]
+- [[styles_94]] - `contains` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_87

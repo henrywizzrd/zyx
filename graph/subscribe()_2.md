@@ -1,19 +1,19 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 76"
-location: "L25"
+community: "Community 41"
+location: "L20"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_76
+  - graphify/INFERRED
+  - community/Community_41
 ---
 
 # subscribe()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
-- [[start()_2]] - `calls` [EXTRACTED]
-- [[useGlassA11y()]] - `indirect_call` [INFERRED]
+- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[usePageSliding()]] - `indirect_call` [INFERRED]
+- [[useSliding()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/INFERRED #community/Community_41

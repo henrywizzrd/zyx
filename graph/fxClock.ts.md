@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/fxClock.ts"
 type: "code"
-community: "Community 48"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_19
 ---
 
 # fxClock.ts
@@ -15,9 +15,12 @@ tags:
 - [[AvatarFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[CardFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[TabFadeCtx]] - `imports` [EXTRACTED]
+- [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[runLoop()]] - `imports` [EXTRACTED]
 - [[tabFade.ts]] - `imports_from` [EXTRACTED]
 - [[useFxClock()]] - `contains` [EXTRACTED]
+- [[useStill()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_19

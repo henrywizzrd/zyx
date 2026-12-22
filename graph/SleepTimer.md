@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 7"
+community: "Community 100"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_100
 ---
 
 # SleepTimer
@@ -15,4 +15,4 @@ tags:
 - [[sleepTimer.ts]] - `contains` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_100

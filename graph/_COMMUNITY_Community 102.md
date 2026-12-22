@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 102
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[public.note_player_wanted()]] - degree 6, connects to 2 communities

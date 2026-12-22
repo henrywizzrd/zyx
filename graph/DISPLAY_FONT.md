@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 112"
+community: "Community 83"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_83
 ---
 
 # DISPLAY_FONT
@@ -15,4 +15,4 @@ tags:
 - [[fonts.ts]] - `contains` [EXTRACTED]
 - [[kit.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_83

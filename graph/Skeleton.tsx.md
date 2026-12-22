@@ -16,12 +16,14 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pulse()_1]] - `contains` [EXTRACTED]
+- [[Pulse()_2]] - `contains` [EXTRACTED]
 - [[RowBones()]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[useStill()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_41

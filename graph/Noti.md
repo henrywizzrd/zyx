@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 31"
+community: "Community 82"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_82
 ---
 
 # Noti
@@ -15,4 +15,4 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_82

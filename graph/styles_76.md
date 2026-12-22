@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Stretchy.tsx"
+source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 49"
-location: "L30"
+community: "Community 6"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[Stretchy.tsx]] - `contains` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_6

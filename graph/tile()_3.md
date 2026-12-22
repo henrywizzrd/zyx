@@ -1,23 +1,22 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 58"
-location: "L273"
+community: "Community 29"
+location: "L595"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_29
 ---
 
 # tile()
 
 ## Connections
-- [[GlassFill()]] - `calls` [EXTRACTED]
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
+- [[CartoonPane()]] - `contains` [EXTRACTED]
+- [[SnowLayer()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[ToonTile()]] - `calls` [EXTRACTED]
-- [[dotSunk()]] - `calls` [EXTRACTED]
-- [[glassShadow()]] - `calls` [EXTRACTED]
+- [[skinShadow()]] - `calls` [EXTRACTED]
+- [[toonEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_29

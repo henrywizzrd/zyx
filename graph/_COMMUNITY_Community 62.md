@@ -8,33 +8,33 @@ members: 27
 **Members:** 27 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[look()]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()_1]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
+- [[StringKey]] - code - src/i18n/strings.ts
+- [[TABLES]] - code - src/i18n/index.ts
+- [[TOON_BADGE]] - code - src/components/AccountDrawer.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[Translate]] - code - src/i18n/index.ts
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[en]] - code - src/i18n/strings.ts
+- [[i18nindex.ts]] - code - src/i18n/index.ts
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[styles_77]] - code - src/components/AccountDrawer.tsx
+- [[styles_78]] - code - src/components/TopCluster.tsx
+- [[subs_21]] - code - src/components/AccountDrawer.tsx
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +44,77 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 16 edges to [[_COMMUNITY_Community 19]]
+- 15 edges to [[_COMMUNITY_Community 56]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 6 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
-- [[look()]] - degree 4, connects to 2 communities
+- [[i18nindex.ts]] - degree 98, connects to 56 communities
+- [[AccountDrawer.tsx]] - degree 74, connects to 24 communities
+- [[StringKey]] - degree 16, connects to 10 communities
+- [[TopCluster.tsx]] - degree 20, connects to 8 communities
+- [[TopCluster()]] - degree 7, connects to 4 communities

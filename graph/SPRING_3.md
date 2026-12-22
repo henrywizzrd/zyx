@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 11"
-location: "L21"
+community: "Community 23"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_23
 ---
 
 # SPRING
 
 ## Connections
-- [[Slider.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 21"
-location: "L296"
+community: "Community 9"
+location: "L310"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_9
 ---
 
 # ThemeProvider()
@@ -25,6 +25,7 @@ tags:
 - [[migrate()]] - `calls` [EXTRACTED]
 - [[noteOrientation()]] - `calls` [EXTRACTED]
 - [[orient()]] - `calls` [EXTRACTED]
+- [[playerFor()]] - `calls` [EXTRACTED]
 - [[popSystemTheme()]] - `calls` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 - [[setAutoLensHandler()]] - `calls` [EXTRACTED]
@@ -41,4 +42,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[withCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_9

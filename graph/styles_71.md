@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ToonSnow.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 45"
-location: "L129"
+community: "Community 56"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_56
 ---
 
 # styles
 
 ## Connections
-- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_56

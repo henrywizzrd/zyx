@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/PickCard.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 33"
-location: "L33"
+community: "Community 45"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_45
 ---
 
 # styles
 
 ## Connections
-- [[PickCard.tsx]] - `contains` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_45

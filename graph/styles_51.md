@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDockLand.tsx"
+source_file: "src/components/Stretchy.tsx"
 type: "code"
-community: "Community 30"
-location: "L192"
+community: "Community 37"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_37
 ---
 
 # styles
 
 ## Connections
-- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
+- [[Stretchy.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_37

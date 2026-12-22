@@ -1,22 +1,18 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L38"
+community: "Community 3"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_3
 ---
 
 # nameOf()
 
 ## Connections
-- [[community.ts]] - `contains` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[getMyFollowers()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
-- [[searchUsers()]] - `calls` [EXTRACTED]
+- [[AppIconScreen()]] - `contains` [EXTRACTED]
+- [[iconTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 93"
+community: "Community 92"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_92
 ---
 
 # ref_assets_themes_material_dark_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_93
+#graphify/concept #graphify/EXTRACTED #community/Community_92

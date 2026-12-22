@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/005_name_tag.sql"
 type: "code"
-community: "Community 51"
+community: "Community 42"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_42
 ---
 
 # public.search_users()
@@ -16,4 +16,4 @@ tags:
 - [[public.follows]] - `reads_from` [EXTRACTED]
 - [[public.profiles]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_42

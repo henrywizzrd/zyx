@@ -1,20 +1,20 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 64"
-location: "L95"
+community: "Community 39"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_39
 ---
 
 # pick()
 
 ## Connections
-- [[EditProfileScreen()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
+- [[close()_3]] - `calls` [EXTRACTED]
+- [[fromFile()]] - `calls` [EXTRACTED]
+- [[fromPhone()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_39

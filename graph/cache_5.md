@@ -1,8 +1,8 @@
 ---
-source_file: "src/theme/skin.ts"
+source_file: "src/music/lyrics.ts"
 type: "code"
 community: "Community 72"
-location: "L109"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # cache
 
 ## Connections
-- [[skin.ts]] - `contains` [EXTRACTED]
+- [[lyrics.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_72

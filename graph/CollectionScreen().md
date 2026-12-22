@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 37"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_37
 ---
 
 # CollectionScreen()
@@ -42,7 +42,7 @@ tags:
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[isDownloaded()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
-- [[keep()]] - `calls` [EXTRACTED]
+- [[keep()_1]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[loadTrendingSummed()]] - `calls` [EXTRACTED]
 - [[menuFor()]] - `contains` [EXTRACTED]
@@ -52,7 +52,7 @@ tags:
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
 - [[readLocal()]] - `contains` [EXTRACTED]
 - [[removeCover()]] - `contains` [EXTRACTED]
-- [[rename()]] - `contains` [EXTRACTED]
+- [[rename()_1]] - `contains` [EXTRACTED]
 - [[reorderLiked()]] - `calls` [EXTRACTED]
 - [[reorderPlaylist()]] - `calls` [EXTRACTED]
 - [[roundGlass()_1]] - `contains` [EXTRACTED]
@@ -81,4 +81,4 @@ tags:
 - [[useToonFace()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_37

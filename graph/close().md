@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 0"
-location: "L77"
+community: "Community 110"
+location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_110
 ---
 
 # close()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[go()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_110

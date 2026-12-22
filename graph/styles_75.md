@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/RoomScreen.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 47"
-location: "L710"
+community: "Community 6"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[RoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_6

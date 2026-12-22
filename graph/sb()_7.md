@@ -1,31 +1,21 @@
 ---
-source_file: "src/data/auth.ts"
+source_file: "src/data/social.ts"
 type: "code"
-community: "Community 52"
-location: "L27"
+community: "Community 66"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_66
 ---
 
 # sb()
 
 ## Connections
-- [[auth.ts]] - `contains` [EXTRACTED]
-- [[callReset()]] - `calls` [EXTRACTED]
-- [[changeUsername()]] - `calls` [EXTRACTED]
-- [[chooseUsername()]] - `calls` [EXTRACTED]
-- [[finishOAuth()]] - `calls` [EXTRACTED]
-- [[resendCode()]] - `calls` [EXTRACTED]
-- [[signIn()]] - `calls` [EXTRACTED]
-- [[signInEmail()]] - `calls` [EXTRACTED]
-- [[signInWithGoogle()]] - `calls` [EXTRACTED]
-- [[signOut()]] - `calls` [EXTRACTED]
-- [[signUp()]] - `calls` [EXTRACTED]
+- [[deletePost()]] - `calls` [EXTRACTED]
+- [[social.ts]] - `contains` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncSession()]] - `calls` [EXTRACTED]
-- [[usernameExists()]] - `calls` [EXTRACTED]
-- [[verifyCode()]] - `calls` [EXTRACTED]
+- [[syncPosts()]] - `calls` [EXTRACTED]
+- [[uploadPost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_66

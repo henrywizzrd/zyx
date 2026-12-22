@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AppUpdater()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]

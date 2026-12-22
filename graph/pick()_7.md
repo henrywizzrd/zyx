@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 8"
-location: "L73"
+community: "Community 58"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_58
 ---
 
 # pick()
 
 ## Connections
-- [[AlexScreen()]] - `contains` [EXTRACTED]
-- [[setAlexLook()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_58

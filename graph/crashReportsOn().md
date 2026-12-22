@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/crashReports.ts"
 type: "code"
-community: "Community 16"
+community: "Community 80"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_80
 ---
 
 # crashReportsOn()
@@ -18,4 +18,4 @@ tags:
 - [[reportDevice()]] - `calls` [EXTRACTED]
 - [[useCrashReports()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_80

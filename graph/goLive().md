@@ -1,18 +1,23 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 2"
-location: "L99"
+community: "Community 27"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_27
 ---
 
 # goLive()
 
 ## Connections
-- [[LiveTabScreen()]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen()]] - `contains` [EXTRACTED]
+- [[createRoom()]] - `calls` [EXTRACTED]
+- [[deleteAppFile()]] - `calls` [EXTRACTED]
+- [[kvGet()]] - `calls` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
+- [[setRoomCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_27

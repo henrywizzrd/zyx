@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 68"
+community: "Community 53"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_53
 ---
 
 # set()
@@ -15,4 +15,4 @@ tags:
 - [[Slider()]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_53

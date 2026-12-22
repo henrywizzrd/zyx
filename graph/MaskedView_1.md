@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 11"
-location: "L27"
+community: "Community 116"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_116
 ---
 
 # MaskedView
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[BubbleSkin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_116

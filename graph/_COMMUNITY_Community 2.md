@@ -1,111 +1,102 @@
 ---
 type: community
-members: 98
+members: 89
 ---
 
 # Community 2
 
-**Members:** 98 nodes
+**Members:** 89 nodes
 
 ## Members
-- [[AText]] - code - src/components/T.tsx
-- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
-- [[Avatar()]] - code - src/components/PopKit.tsx
-- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
-- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
-- [[CloseIcon()]] - code - src/components/PopKit.tsx
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[CoverBox()_1]] - code - src/components/PopKit.tsx
-- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
-- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
-- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
-- [[Digit()]] - code - src/components/PopKit.tsx
-- [[FloatPopup()]] - code - src/components/PopKit.tsx
-- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
-- [[HomeBento]] - code - src/components/HomeBento.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
-- [[HostChip()]] - code - src/components/RoomsPanel.tsx
-- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
-- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
-- [[PopButton()]] - code - src/components/PopKit.tsx
-- [[PopCard()]] - code - src/components/PopKit.tsx
-- [[PopInput()]] - code - src/components/PopKit.tsx
-- [[PopKit.tsx]] - code - src/components/PopKit.tsx
-- [[PopupHeader()]] - code - src/components/PopKit.tsx
-- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
-- [[RollingNumber()]] - code - src/components/PopKit.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
-- [[RoomPrivacy]] - code - src/data/rooms.ts
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[T.tsx]] - code - src/components/T.tsx
-- [[TABS]] - code - src/components/HomeBento.tsx
-- [[TabTile()]] - code - src/components/HomeBento.tsx
-- [[TextInput()]] - code - src/components/T.tsx
-- [[alpha()_1]] - code - src/components/PopKit.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[canCopy()]] - code - src/components/PopKit.tsx
-- [[card()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[close()_2]] - code - src/components/PopKit.tsx
-- [[colorFor()]] - code - src/components/PopKit.tsx
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
-- [[copyText()]] - code - src/components/PopKit.tsx
-- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
-- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[create()]] - code - src/components/CreateRoomPopup.tsx
-- [[face()]] - code - src/components/T.tsx
-- [[fmt()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[fmtDur()]] - code - src/components/RoomPopups.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[getFollowingIds()]] - code - src/data/community.ts
-- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
-- [[hhmm()]] - code - src/components/RoomPopups.tsx
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[inner()]] - code - src/components/PopKit.tsx
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[listPublicRooms()]] - code - src/data/rooms.ts
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[myPlaylists()]] - code - src/components/CreateRoomPopup.tsx
-- [[open()_4]] - code - src/components/RoomsPanel.tsx
-- [[open()_5]] - code - src/screens/LiveTabScreen.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[popMode]] - code - src/theme/pop.ts
-- [[real()]] - code - src/components/RoomPopups.tsx
-- [[ref_expo]] - concept
-- [[ref_expo_vector_icons]] - concept
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[reserveRoomCode()]] - code - src/data/rooms.ts
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[row()_4]] - code - src/components/RoomPopups.tsx
-- [[sameGroup()]] - code - src/components/RoomPopups.tsx
-- [[send()_3]] - code - src/components/RoomPopups.tsx
-- [[sig()_1]] - code - src/components/RoomPopups.tsx
-- [[squareRadius()]] - code - src/components/Glass.tsx
-- [[styles_35]] - code - src/components/HomeBento.tsx
-- [[styles_36]] - code - src/components/PopKit.tsx
-- [[styles_37]] - code - src/components/RoomsPanel.tsx
-- [[styles_38]] - code - src/screens/CreateRoomScreen.tsx
-- [[styles_39]] - code - src/screens/LiveTabScreen.tsx
-- [[toggle()]] - code - src/components/CreateRoomPopup.tsx
-- [[toggle()_1]] - code - src/screens/CreateRoomScreen.tsx
-- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
-- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
+- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[Cell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[FALLBACK_1]] - code - src/components/DockIcons.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[ICONS]] - code - src/components/DockIcons.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LABELS]] - code - src/components/FloatingDock.tsx
+- [[LENS]] - code - src/components/AppleDock.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
+- [[SNAP]] - code - src/components/AppleDock.tsx
+- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
+- [[SNAP_2]] - code - src/components/ZyxDock.tsx
+- [[SQUISH_1]] - code - src/components/AppleDock.tsx
+- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
+- [[Shape()]] - code - src/components/PlayerIcons.tsx
+- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[Tab_1]] - code - src/components/AppleDock.tsx
+- [[Tab_2]] - code - src/components/AppleDockLand.tsx
+- [[Tab_3]] - code - src/components/ZyxDock.tsx
+- [[VectorIcon()]] - code - src/components/VectorIcon.tsx
+- [[VectorIcon.tsx]] - code - src/components/VectorIcon.tsx
+- [[VectorOp]] - code - src/components/VectorIcon.tsx
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[bar()_1]] - code - src/components/PlayerIcons.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[cache_1]] - code - src/components/VectorIcon.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[contentInsets()]] - code - src/components/FloatingDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
+- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()]] - code - src/components/ZyxDock.tsx
+- [[pick()_3]] - code - src/components/AppleDock.tsx
+- [[playerProgress]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[render()]] - code - src/components/VectorIcon.tsx
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[solidChrome()]] - code - src/theme/skin.ts
+- [[squish()]] - code - src/components/AppleDock.tsx
+- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[squish()_2]] - code - src/components/ZyxDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[styles_32]] - code - src/components/AppleDock.tsx
+- [[styles_33]] - code - src/components/AppleDockLand.tsx
+- [[styles_34]] - code - src/components/ZyxDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[tri()]] - code - src/components/PlayerIcons.tsx
+- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -115,82 +106,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 111 edges to [[_COMMUNITY_Community 1]]
-- 58 edges to [[_COMMUNITY_Community 18]]
-- 51 edges to [[_COMMUNITY_Community 0]]
-- 46 edges to [[_COMMUNITY_Community 9]]
-- 31 edges to [[_COMMUNITY_Community 14]]
-- 29 edges to [[_COMMUNITY_Community 47]]
-- 23 edges to [[_COMMUNITY_Community 45]]
-- 20 edges to [[_COMMUNITY_Community 15]]
-- 19 edges to [[_COMMUNITY_Community 33]]
-- 17 edges to [[_COMMUNITY_Community 10]]
-- 17 edges to [[_COMMUNITY_Community 23]]
-- 16 edges to [[_COMMUNITY_Community 31]]
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 14 edges to [[_COMMUNITY_Community 58]]
-- 14 edges to [[_COMMUNITY_Community 13]]
-- 14 edges to [[_COMMUNITY_Community 32]]
-- 14 edges to [[_COMMUNITY_Community 22]]
-- 13 edges to [[_COMMUNITY_Community 46]]
-- 12 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 49]]
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 66]]
-- 8 edges to [[_COMMUNITY_Community 64]]
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 7 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 89]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 36]]
+- 38 edges to [[_COMMUNITY_Community 8]]
+- 29 edges to [[_COMMUNITY_Community 19]]
+- 28 edges to [[_COMMUNITY_Community 0]]
+- 23 edges to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 17]]
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 45]]
+- 8 edges to [[_COMMUNITY_Community 32]]
+- 8 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 62]]
 - 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 112]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 98]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 - 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[T.tsx]] - degree 117, connects to 59 communities
-- [[ref_expo_vector_icons]] - degree 81, connects to 45 communities
-- [[popMode]] - degree 51, connects to 28 communities
-- [[CreateRoomScreen.tsx]] - degree 67, connects to 24 communities
-- [[RoomsPanel.tsx]] - degree 66, connects to 23 communities
+- [[AppleDock.tsx]] - degree 68, connects to 17 communities
+- [[ZyxDock.tsx]] - degree 58, connects to 14 communities
+- [[AppleDockLand.tsx]] - degree 45, connects to 13 communities
+- [[dockCollapse.ts]] - degree 18, connects to 10 communities
+- [[DockIcons.tsx]] - degree 26, connects to 9 communities

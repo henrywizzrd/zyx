@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 22"
+community: "Community 8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_8
 ---
 
 # ref_react_native
@@ -178,6 +178,7 @@ tags:
 - [[autoLens.ts]] - `imports_from` [EXTRACTED]
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
 - [[backup.ts]] - `imports_from` [EXTRACTED]
+- [[blurLevel.ts]] - `imports_from` [EXTRACTED]
 - [[blurTarget.ts]] - `imports_from` [EXTRACTED]
 - [[coverGradient.ts]] - `imports_from` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
@@ -198,6 +199,7 @@ tags:
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lightOpen.ts]] - `imports_from` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
+- [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
@@ -207,4 +209,4 @@ tags:
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_22
+#graphify/concept #graphify/EXTRACTED #community/Community_8

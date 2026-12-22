@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/logShare.ts"
 type: "code"
-community: "Community 16"
+community: "Community 80"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_80
 ---
 
 # deviceInfo()
@@ -22,4 +22,4 @@ tags:
 - [[sendDayToDeveloper()]] - `calls` [EXTRACTED]
 - [[useVersionText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_80

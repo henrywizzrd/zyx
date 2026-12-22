@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 104
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
+- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
+- [[Globe]] - code - src/components/collection/Globe.tsx
+- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
+- [[PLACES]] - code - src/data/collection.ts
+- [[PLACE_GAP]] - code - src/data/collection.ts
+- [[Props_3]] - code - src/components/collection/Globe.tsx
+- [[RECTS]] - code - src/components/collection/Globe.tsx
+- [[SURF_H]] - code - src/data/collection.ts
+- [[SURF_W]] - code - src/data/collection.ts
+- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
+- [[f()]] - code - src/components/collection/globeTexture.ts
+- [[fx()]] - code - src/components/collection/Globe.tsx
+- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
+- [[hsl()]] - code - src/components/collection/globeTexture.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,23 +32,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 105]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
-- [[ThemeTransition()]] - degree 8, connects to 4 communities
-- [[loadSkiaImage()]] - degree 4, connects to 2 communities
-- [[useThemeTransition()]] - degree 3, connects to 2 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[Globe.tsx]] - degree 21, connects to 8 communities
+- [[globeTexture.ts]] - degree 19, connects to 7 communities
+- [[Globe]] - degree 5, connects to 2 communities
+- [[hsl()]] - degree 3, connects to 1 community
+- [[PLACE_GAP]] - degree 3, connects to 1 community

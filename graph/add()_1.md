@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 46"
-location: "L83"
+community: "Community 39"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_39
 ---
 
 # add()
 
 ## Connections
-- [[Scanner()]] - `contains` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
+- [[myTracks()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_39

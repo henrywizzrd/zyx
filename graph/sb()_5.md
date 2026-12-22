@@ -1,21 +1,23 @@
 ---
-source_file: "src/data/notifications.ts"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 31"
-location: "L10"
+community: "Community 51"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_51
 ---
 
 # sb()
 
 ## Connections
-- [[fetchNotifications()]] - `calls` [EXTRACTED]
-- [[markAllRead()]] - `calls` [EXTRACTED]
-- [[notifications.ts]] - `contains` [EXTRACTED]
-- [[refreshUnread()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[pushProfile()]] - `calls` [EXTRACTED]
+- [[removeRemote()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[syncProfile()]] - `calls` [EXTRACTED]
+- [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_51

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 34"
-location: "L126"
+community: "Community 70"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_70
 ---
 
 # endMotionAny()
@@ -15,4 +15,4 @@ tags:
 - [[JankMonitor.tsx]] - `contains` [EXTRACTED]
 - [[endMotion()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_70

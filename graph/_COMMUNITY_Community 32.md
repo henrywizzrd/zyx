@@ -1,55 +1,53 @@
 ---
 type: community
-members: 42
+members: 40
 ---
 
 # Community 32
 
-**Members:** 42 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[PopThemeId]] - code - src/theme/pop.ts
-- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[copyIntoApp()]] - code - src/data/files.ts
-- [[dark()]] - code - src/theme/pop.ts
-- [[deleteAppFile()]] - code - src/data/files.ts
-- [[files.ts]] - code - src/data/files.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[rebaseAppFile()]] - code - src/data/files.ts
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[styles_56]] - code - src/screens/onboarding/LookStep.tsx
-- [[styles_57]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_3]] - code - src/screens/VinylPlayer.tsx
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[FALLBACK_2]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[Geo]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[MOVE]] - code - src/screens/VinylPlayer.tsx
+- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
+- [[build()]] - code - src/theme/effects/discImage.ts
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[discOpen]] - code - src/screens/VinylPlayer.tsx
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
+- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
+- [[k()]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[mem_1]] - code - src/theme/effects/discImage.ts
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[pending_1]] - code - src/theme/effects/discImage.ts
+- [[ring()]] - code - src/screens/VinylPlayer.tsx
+- [[styles_48]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
+- [[useProgress()]] - code - src/player/PlayerProvider.tsx
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,57 +57,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 37]]
-- 21 edges to [[_COMMUNITY_Community 1]]
-- 20 edges to [[_COMMUNITY_Community 21]]
-- 15 edges to [[_COMMUNITY_Community 22]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 23]]
-- 10 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 73]]
 - 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 - 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 86, connects to 32 communities
-- [[ThemeStudioScreen.tsx]] - degree 110, connects to 25 communities
-- [[LookStep.tsx]] - degree 34, connects to 9 communities
-- [[files.ts]] - degree 8, connects to 4 communities
-- [[rebaseAppFile()]] - degree 8, connects to 3 communities
+- [[VinylPlayer.tsx]] - degree 74, connects to 21 communities
+- [[VinylPlayer]] - degree 23, connects to 7 communities
+- [[useProgress()]] - degree 10, connects to 5 communities
+- [[markRender()]] - degree 7, connects to 4 communities
+- [[discImage.ts]] - degree 10, connects to 3 communities

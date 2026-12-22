@@ -1,83 +1,88 @@
 ---
 type: community
-members: 70
+members: 75
 ---
 
 # Community 6
 
-**Members:** 70 nodes
+**Members:** 75 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-face()]] - code - src/components/collection/Globe.tsx
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
-- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pop()]] - code - src/components/collection/Globe.tsx
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-raise()]] - code - src/components/collection/Globe.tsx
-- [[dot-settle()]] - code - src/components/collection/Globe.tsx
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[CollectionList]] - code - src/data/collection.ts
-- [[CollectionSong]] - code - src/data/collection.ts
-- [[Globe]] - code - src/components/collection/Globe.tsx
-- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
-- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
-- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
-- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
-- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
-- [[PLACES]] - code - src/data/collection.ts
-- [[PLACE_GAP]] - code - src/data/collection.ts
-- [[Place]] - code - src/data/collection.ts
-- [[Props_3]] - code - src/components/collection/Globe.tsx
-- [[RECTS]] - code - src/components/collection/Globe.tsx
-- [[SURF_H]] - code - src/data/collection.ts
-- [[SURF_W]] - code - src/data/collection.ts
-- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
-- [[Thumb()_1]] - code - src/screens/MyCollectionScreen.tsx
-- [[add()_4]] - code - src/screens/MyCollectionScreen.tsx
-- [[addToCollection()]] - code - src/data/collection.ts
-- [[buildPlaces()]] - code - src/data/collection.ts
-- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
-- [[collection.ts]] - code - src/data/collection.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[collectionCount()]] - code - src/data/collection.ts
-- [[collectionHas()]] - code - src/data/collection.ts
-- [[f()_4]] - code - src/components/collection/globeTexture.ts
-- [[fx()]] - code - src/components/collection/Globe.tsx
-- [[getCollection()]] - code - src/data/collection.ts
-- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
-- [[hapticPress()]] - code - src/components/haptics.ts
-- [[hsl()]] - code - src/components/collection/globeTexture.ts
-- [[hueOf()]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[landDockStrip()]] - code - src/components/layout.ts
-- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
-- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
-- [[play()_3]] - code - src/screens/MyCollectionScreen.tsx
-- [[play()_4]] - code - src/screens/MyCollectionScreen.tsx
-- [[read()]] - code - src/data/collection.ts
-- [[removeFromCollection()]] - code - src/data/collection.ts
-- [[rnd()_1]] - code - src/data/collection.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[songOf()]] - code - src/data/collection.ts
-- [[styles_85]] - code - src/screens/MyCollectionScreen.tsx
-- [[subs_18]] - code - src/data/collection.ts
-- [[swapPlaces()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
-- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
-- [[trackOf()]] - code - src/data/collection.ts
-- [[useCollection()]] - code - src/data/collection.ts
-- [[write()]] - code - src/data/collection.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[Edge]] - code - src/theme/types.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Origin_1]] - code - src/components/FloatingDock.tsx
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_2]] - code - src/components/layout.ts
+- [[Rect_3]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[TabIcon()]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[Target_1]] - code - src/components/useDraggable.ts
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[circle()]] - code - src/components/TabIcon.tsx
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[finish()_4]] - code - src/components/useDraggable.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
+- [[out()]] - code - src/components/layout.ts
+- [[pick()_8]] - code - src/components/useDraggable.ts
+- [[place()]] - code - src/components/layout.ts
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[reset()_1]] - code - src/components/useDraggable.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[solidShadow()]] - code - src/components/Glass.tsx
+- [[styles_75]] - code - src/components/FloatingDock.tsx
+- [[styles_76]] - code - src/components/MiniPlayer.tsx
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[withAlpha()_2]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,43 +92,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 10 edges to [[_COMMUNITY_Community 24]]
-- 10 edges to [[_COMMUNITY_Community 68]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 23 edges to [[_COMMUNITY_Community 2]]
+- 20 edges to [[_COMMUNITY_Community 8]]
+- 18 edges to [[_COMMUNITY_Community 19]]
+- 17 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[MyCollectionScreen.tsx]] - degree 74, connects to 21 communities
-- [[showToast()]] - degree 14, connects to 9 communities
-- [[collection.ts]] - degree 36, connects to 7 communities
-- [[MyCollectionScreen()]] - degree 26, connects to 7 communities
-- [[landDockStrip()]] - degree 9, connects to 6 communities
+- [[FloatingDock.tsx]] - degree 86, connects to 29 communities
+- [[layout.ts]] - degree 47, connects to 12 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 11 communities
+- [[useDraggable.ts]] - degree 36, connects to 10 communities
+- [[DropPreview.tsx]] - degree 14, connects to 6 communities

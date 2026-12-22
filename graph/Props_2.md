@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 98"
+community: "Community 145"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_145
 ---
 
 # Props
 
 ## Connections
-- [[dot-onClose()_2]] - `method` [EXTRACTED]
+- [[dot-onClose()_1]] - `method` [EXTRACTED]
 - [[dot-onFront()]] - `method` [EXTRACTED]
 - [[dot-onPick()]] - `method` [EXTRACTED]
 - [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_145

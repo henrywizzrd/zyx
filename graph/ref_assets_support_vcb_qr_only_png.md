@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 23"
+community: "Community 68"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_68
 ---
 
 # ref_assets_support_vcb_qr_only_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[SupportScreen()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_23
+#graphify/concept #graphify/EXTRACTED #community/Community_68

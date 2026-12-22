@@ -1,30 +1,32 @@
 ---
 type: community
-members: 17
+members: 19
 ---
 
 # Community 86
 
-**Members:** 17 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[MARK()]] - code - src/data/backup.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[hashOf()_1]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[libraryMark()]] - code - src/data/db.ts
-- [[markNow()]] - code - src/data/backup.ts
-- [[quietFor()]] - code - src/data/backup.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_10]] - code - src/data/backup.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved_1]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[listeners_7]] - code - src/data/appGate.ts
+- [[oauthRedirect()]] - code - src/data/auth.ts
+- [[ref_expo_application]] - concept
+- [[ref_expo_updates]] - concept
+- [[sb()_11]] - code - src/data/deviceReport.ts
+- [[setState()_1]] - code - src/data/appGate.ts
+- [[subscribe()_5]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +36,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[backup.ts]] - degree 28, connects to 6 communities
-- [[upload()]] - degree 12, connects to 3 communities
-- [[startBackup()]] - degree 7, connects to 2 communities
-- [[importLibrary()]] - degree 6, connects to 2 communities
-- [[restore()]] - degree 6, connects to 1 community
+- [[supabase.ts]] - degree 21, connects to 17 communities
+- [[appGate.ts]] - degree 23, connects to 8 communities
+- [[ref_expo_updates]] - degree 8, connects to 6 communities
+- [[check()]] - degree 7, connects to 3 communities
+- [[useAppGate()]] - degree 5, connects to 1 community

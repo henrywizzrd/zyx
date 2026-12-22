@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 90
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[MARK()]] - code - src/data/backup.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[libraryMark()]] - code - src/data/db.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_12]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +36,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 9 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[backup.ts]] - degree 28, connects to 8 communities
+- [[upload()]] - degree 12, connects to 4 communities
+- [[startBackup()]] - degree 7, connects to 3 communities
+- [[markBackupDirty()]] - degree 6, connects to 2 communities
+- [[restore()]] - degree 6, connects to 1 community

@@ -1,75 +1,64 @@
 ---
 type: community
-members: 62
+members: 51
 ---
 
 # Community 16
 
-**Members:** 62 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS]] - code - src/screens/LogScreen.tsx
-- [[Filter_1]] - code - src/screens/LogScreen.tsx
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayOf()_1]] - code - src/data/applog.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[fmtTime()]] - code - src/data/applog.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()_2]] - code - src/screens/LogScreen.tsx
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[p2()]] - code - src/data/applog.ts
-- [[pad()]] - code - src/data/applog.ts
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[sb()_2]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_2]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[AuthError]] - code - src/data/auth.ts
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[Current]] - code - src/data/auth.ts
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Session]] - code - src/data/auth.ts
+- [[Step]] - code - src/screens/AuthScreen.tsx
+- [[USERNAME_RE]] - code - src/data/auth.ts
+- [[auth.ts]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[create()]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_2]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[ref_expo_web_browser]] - concept
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()]] - code - src/screens/AuthScreen.tsx
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_1]] - code - src/data/auth.ts
 - [[setView()]] - code - src/screens/LogScreen.tsx
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[styles_28]] - code - src/screens/LogScreen.tsx
-- [[subs_2]] - code - src/data/crashReports.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signOut()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[styles_25]] - code - src/screens/AuthScreen.tsx
+- [[syncSession()]] - code - src/data/auth.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -79,34 +68,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 36]]
-- 23 edges to [[_COMMUNITY_Community 1]]
-- 21 edges to [[_COMMUNITY_Community 27]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 2]]
+- 38 edges to [[_COMMUNITY_Community 30]]
+- 11 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 66]]
 - 5 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 130]]
 - 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 19 communities
-- [[LogScreen()]] - degree 37, connects to 9 communities
-- [[logShare.ts]] - degree 22, connects to 5 communities
-- [[deviceReport.ts]] - degree 22, connects to 4 communities
-- [[crashReports.ts]] - degree 11, connects to 4 communities
+- [[kvSet()]] - degree 99, connects to 36 communities
+- [[auth.ts]] - degree 69, connects to 31 communities
+- [[AuthScreen.tsx]] - degree 43, connects to 7 communities
+- [[changeUsername()]] - degree 7, connects to 3 communities
+- [[syncSession()]] - degree 7, connects to 3 communities

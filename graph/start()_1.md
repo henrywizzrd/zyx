@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 41"
+community: "Community 33"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_33
 ---
 
 # start()
 
 ## Connections
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[tick()]] - `calls` [EXTRACTED]
+- [[tick()_1]] - `calls` [EXTRACTED]
 - [[useAlexNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_33

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_38
 ---
 
 # SettingsScreen.tsx
@@ -36,10 +36,10 @@ tags:
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_4]] - `imports` [EXTRACTED]
+- [[Seg()_3]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -52,7 +52,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_2]] - `imports` [EXTRACTED]
+- [[Toggle()]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 - [[appIconsAvailable()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_45]] - `contains` [EXTRACTED]
+- [[styles_53]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -116,4 +116,4 @@ tags:
 - [[useVersionText()]] - `contains` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_38

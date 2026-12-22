@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 114
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[norm()]] - code - src/music/zing.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[pick()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +29,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
-- [[LyricLine]] - degree 2, connects to 1 community
+- [[images.ts]] - degree 12, connects to 6 communities
+- [[pickProfileImage()]] - degree 9, connects to 4 communities
+- [[pickSquareImage()]] - degree 8, connects to 3 communities
+- [[releasePortrait()]] - degree 9, connects to 2 communities
+- [[holdPortrait()]] - degree 7, connects to 2 communities

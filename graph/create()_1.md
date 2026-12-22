@@ -1,20 +1,19 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 56"
-location: "L93"
+community: "Community 39"
+location: "L267"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_39
 ---
 
 # create()
 
 ## Connections
-- [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[goVerify()]] - `calls` [EXTRACTED]
-- [[reset()]] - `calls` [EXTRACTED]
-- [[signUp()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
+- [[createPlaylist()]] - `calls` [EXTRACTED]
+- [[getPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_39

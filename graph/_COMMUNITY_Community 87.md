@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 87
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[AG]] - code - src/components/Glass.tsx
-- [[AppleGlass()]] - code - src/components/Glass.tsx
-- [[EDGE_2]] - code - src/components/Glass.tsx
-- [[Glass.tsx]] - code - src/components/Glass.tsx
-- [[GlassInsideCtx]] - code - src/components/Glass.tsx
-- [[GlassNowCtx]] - code - src/components/Glass.tsx
-- [[LG]] - code - src/components/Glass.tsx
-- [[LGModule]] - code - src/components/Glass.tsx
-- [[MaskedView_12]] - code - src/components/Glass.tsx
-- [[NoLensCtx]] - code - src/components/Glass.tsx
-- [[POP_DARK]] - code - src/theme/pop.ts
-- [[PageBornCtx]] - code - src/components/Glass.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[ref_expo_glass_effect]] - concept
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[Icon()]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS]] - code - src/components/HomeBento.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[ref_expo_haptics]] - concept
+- [[styles_94]] - code - src/components/HomeBento.tsx
+- [[styles_95]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,53 +36,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 32]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 69]]
 - 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[Glass.tsx]] - degree 118, connects to 43 communities
-- [[shapeMode]] - degree 3, connects to 2 communities
-- [[AppleGlass()]] - degree 3, connects to 1 community
-- [[MaskedView_12]] - degree 2, connects to 1 community
-- [[SQUIRCLE]] - degree 2, connects to 1 community
+- [[ref_expo_haptics]] - degree 20, connects to 15 communities
+- [[HomeBento.tsx]] - degree 37, connects to 13 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 10 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
+- [[RoomIcon()]] - degree 10, connects to 2 communities

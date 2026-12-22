@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 110"
+community: "Community 34"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_34
 ---
 
 # gradientOf()
@@ -15,7 +15,7 @@ tags:
 - [[accentOf()]] - `calls` [EXTRACTED]
 - [[coverGradient()]] - `calls` [EXTRACTED]
 - [[coverGradient.ts]] - `contains` [EXTRACTED]
-- [[css()]] - `calls` [EXTRACTED]
+- [[css()_1]] - `calls` [EXTRACTED]
 - [[palette()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_34

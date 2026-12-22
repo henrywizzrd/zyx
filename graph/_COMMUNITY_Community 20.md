@@ -1,70 +1,62 @@
 ---
 type: community
-members: 57
+members: 49
 ---
 
 # Community 20
 
-**Members:** 57 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[native]] - code - src/data/appIcons.ts
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[Api]] - code - src/player/fxEngine.ts
+- [[Buf]] - code - src/player/fxEngine.ts
+- [[Ctx_3]] - code - src/player/fxEngine.ts
+- [[EQ_Q]] - code - src/player/fxEngine.ts
+- [[EQ_READY]] - code - src/player/fxEngine.ts
+- [[EqNode]] - code - src/player/fxEngine.ts
+- [[EqPreset]] - code - src/player/fxEngine.ts
+- [[EqState]] - code - src/player/fxEngine.ts
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[HallState]] - code - src/player/fxEngine.ts
+- [[LOG_1]] - code - src/player/fxEngine.ts
+- [[Node]] - code - src/player/fxEngine.ts
+- [[QUICK]] - code - src/player/fxEngine.ts
+- [[SPEED_RATE]] - code - src/player/fxEngine.ts
+- [[Src]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[buildEq()]] - code - src/player/fxEngine.ts
+- [[bury()]] - code - src/player/fxEngine.ts
+- [[cacheDir()]] - code - src/player/fxEngine.ts
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[eq]] - code - src/player/fxEngine.ts
+- [[eqNodes]] - code - src/player/fxEngine.ts
+- [[fileFor()]] - code - src/player/fxEngine.ts
+- [[fileOrder]] - code - src/player/fxEngine.ts
+- [[filePending]] - code - src/player/fxEngine.ts
+- [[fs()]] - code - src/player/fxEngine.ts
+- [[fxEngine.ts]] - code - src/player/fxEngine.ts
+- [[fxPrefetch()]] - code - src/player/fxEngine.ts
+- [[getEq()]] - code - src/player/fxEngine.ts
+- [[getFxMode()]] - code - src/player/fxEngine.ts
+- [[getFxSpeed()]] - code - src/player/fxEngine.ts
+- [[getHall()]] - code - src/player/fxEngine.ts
+- [[graveyard]] - code - src/player/fxEngine.ts
+- [[hall]] - code - src/player/fxEngine.ts
+- [[hallListeners]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[impulses]] - code - src/player/fxEngine.ts
+- [[keep()]] - code - src/player/fxEngine.ts
+- [[last]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
+- [[modeListeners]] - code - src/player/fxEngine.ts
+- [[prog]] - code - src/player/fxEngine.ts
+- [[reopenLog]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[safeName()]] - code - src/player/fxEngine.ts
+- [[stuck]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,15 +66,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 108]]
-- 6 edges to [[_COMMUNITY_Community 106]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 35 edges to [[_COMMUNITY_Community 36]]
+- 11 edges to [[_COMMUNITY_Community 21]]
+- 11 edges to [[_COMMUNITY_Community 93]]
+- 5 edges to [[_COMMUNITY_Community 118]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[appIcons.ts]] - degree 83, connects to 9 communities
+- [[fxEngine.ts]] - degree 123, connects to 21 communities
+- [[fxPrefetch()]] - degree 6, connects to 3 communities
+- [[fileFor()]] - degree 8, connects to 2 communities
+- [[buildChain()]] - degree 5, connects to 1 community
+- [[fs()]] - degree 4, connects to 1 community

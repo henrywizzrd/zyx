@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 9"
+community: "Community 27"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_27
 ---
 
 # toMessage()
 
 ## Connections
-- [[open()_12]] - `indirect_call` [INFERRED]
+- [[open()_8]] - `indirect_call` [INFERRED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_27

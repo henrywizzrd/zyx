@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-prune.js"
 type: "code"
-community: "Community 124"
+community: "Community 133"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_133
 ---
 
 # lab-prune.js
@@ -20,4 +20,4 @@ tags:
 - [[ref_supabase_supabase_js]] - `imports_from` [EXTRACTED]
 - [[{ createClient }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_133

@@ -1,50 +1,46 @@
 ---
 type: community
-members: 37
+members: 33
 ---
 
 # Community 45
 
-**Members:** 37 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
-- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
-- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[ICONS_1]] - code - src/components/DockIcons.tsx
-- [[Icon()]] - code - src/components/HomeSwitcher.tsx
-- [[Id]] - code - src/components/DockIcons.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
-- [[ORDER]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[expand()]] - code - src/components/HomeSwitcher.tsx
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[pick()_3]] - code - src/components/HomeSwitcher.tsx
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
-- [[selW()]] - code - src/components/HomeSwitcher.tsx
-- [[skinMode]] - code - src/theme/skin.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_70]] - code - src/components/HomeSwitcher.tsx
-- [[styles_71]] - code - src/components/kit/ToonSnow.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
+- [[MaskedView_9]] - code - src/components/TabHeader.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TOON_ACCENTS]] - code - src/theme/skin.ts
+- [[TOON_BANDS]] - code - src/theme/skin.ts
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[ToonAccent]] - code - src/theme/skin.ts
+- [[c()]] - code - src/theme/skin.ts
+- [[cache_3]] - code - src/theme/skin.ts
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[haze()]] - code - src/theme/skin.ts
+- [[isToon()]] - code - src/theme/skin.ts
+- [[material()]] - code - src/theme/skin.ts
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[ref_material_material_color_utilities]] - concept
+- [[rgb()_1]] - code - src/theme/skin.ts
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skin.ts]] - code - src/theme/skin.ts
+- [[skinPalette()]] - code - src/theme/skin.ts
+- [[styles_61]] - code - src/components/TabHeader.tsx
+- [[toonSky()]] - code - src/theme/skin.ts
+- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,50 +50,54 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 66]]
-- 13 edges to [[_COMMUNITY_Community 14]]
-- 13 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 21 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 19]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[skinMode]] - degree 49, connects to 31 communities
-- [[HomeSwitcher.tsx]] - degree 37, connects to 14 communities
-- [[ToonSnow.tsx]] - degree 27, connects to 13 communities
-- [[ToonTile.tsx]] - degree 26, connects to 13 communities
-- [[DockIcons.tsx]] - degree 26, connects to 12 communities
+- [[skin.ts]] - degree 89, connects to 39 communities
+- [[TabHeader.tsx]] - degree 45, connects to 15 communities
+- [[ScrollEdge()]] - degree 9, connects to 5 communities
+- [[skinPalette()]] - degree 13, connects to 4 communities
+- [[DotMark.tsx]] - degree 8, connects to 4 communities

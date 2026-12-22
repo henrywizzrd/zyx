@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Blur.tsx"
 type: "code"
-community: "Community 66"
-location: "L16"
+community: "Community 8"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_8
 ---
 
 # Props
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Blur.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_8

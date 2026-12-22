@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/AboutStep.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_7
 ---
 
 # AboutStep.tsx
@@ -20,7 +20,7 @@ tags:
 - [[Dots()_1]] - `imports` [EXTRACTED]
 - [[Hard()]] - `imports` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
-- [[JOBS]] - `contains` [EXTRACTED]
+- [[JOBS_1]] - `contains` [EXTRACTED]
 - [[MOMENT_CHOICES]] - `contains` [EXTRACTED]
 - [[MomentId]] - `imports` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
@@ -39,6 +39,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_40]] - `contains` [EXTRACTED]
+- [[styles_81]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_7

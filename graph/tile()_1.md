@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 110"
 location: "L258"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_110
 ---
 
 # tile()
@@ -17,8 +17,8 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonBadge()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_1]] - `calls` [EXTRACTED]
+- [[card()]] - `calls` [EXTRACTED]
 - [[fade()]] - `calls` [EXTRACTED]
-- [[go()_2]] - `calls` [EXTRACTED]
+- [[go()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_110

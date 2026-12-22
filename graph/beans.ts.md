@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/beans.ts"
 type: "code"
-community: "Community 40"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_61
 ---
 
 # beans.ts
@@ -17,4 +17,4 @@ tags:
 - [[BEAN_COLORS]] - `contains` [EXTRACTED]
 - [[BEAN_SVG]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_61

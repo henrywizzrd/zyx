@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 73"
-location: "L149"
+community: "Community 82"
+location: "L30"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_73
+  - graphify/EXTRACTED
+  - community/Community_82
 ---
 
 # set()
 
 ## Connections
-- [[BandZone()]] - `contains` [EXTRACTED]
-- [[setEqBand()]] - `indirect_call` [INFERRED]
-- [[tick()_2]] - `indirect_call` [INFERRED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_82

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 68"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_68
 ---
 
 # useFunding()
@@ -17,4 +17,4 @@ tags:
 - [[fetchFunding()]] - `calls` [EXTRACTED]
 - [[readFundingCache()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_68

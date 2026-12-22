@@ -2,7 +2,7 @@
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
 community: "Community 13"
-location: "L649"
+location: "L650"
 tags:
   - graphify/code
   - graphify/EXTRACTED

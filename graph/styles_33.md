@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FeedScreen.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 18"
-location: "L75"
+community: "Community 2"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[FeedScreen.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_2

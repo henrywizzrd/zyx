@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 27"
+community: "Community 22"
 location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_22
 ---
 
 # kvGet()
@@ -36,6 +36,7 @@ tags:
 - [[appGate.ts]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports` [EXTRACTED]
 - [[autoLens.ts]] - `imports` [EXTRACTED]
+- [[blurLevel.ts]] - `imports` [EXTRACTED]
 - [[cacheGet()]] - `calls` [EXTRACTED]
 - [[cachedList()]] - `calls` [EXTRACTED]
 - [[changeUsername()]] - `calls` [EXTRACTED]
@@ -60,11 +61,12 @@ tags:
 - [[getOnlyDownloaded()]] - `calls` [EXTRACTED]
 - [[getProfile()]] - `calls` [EXTRACTED]
 - [[getShowListening()]] - `calls` [EXTRACTED]
-- [[goLive()_1]] - `calls` [EXTRACTED]
+- [[goLive()]] - `calls` [EXTRACTED]
 - [[isStudent()]] - `calls` [EXTRACTED]
 - [[keepList()]] - `calls` [EXTRACTED]
 - [[known()_1]] - `calls` [EXTRACTED]
-- [[load()_3]] - `calls` [EXTRACTED]
+- [[load()_5]] - `calls` [EXTRACTED]
+- [[load()]] - `calls` [EXTRACTED]
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
 - [[noteJank()]] - `calls` [EXTRACTED]
@@ -77,14 +79,14 @@ tags:
 - [[presence.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 - [[pushProfile()]] - `calls` [EXTRACTED]
-- [[read()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
 - [[readPosts()]] - `calls` [EXTRACTED]
 - [[readPosts.ts]] - `imports` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[removeHistory()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
-- [[safeGet()_1]] - `calls` [EXTRACTED]
 - [[safeGet()]] - `calls` [EXTRACTED]
+- [[safeGet()_1]] - `calls` [EXTRACTED]
 - [[saved()]] - `calls` [EXTRACTED]
 - [[setBgPick()]] - `calls` [EXTRACTED]
 - [[sharedSync.ts]] - `imports` [EXTRACTED]
@@ -105,4 +107,4 @@ tags:
 - [[webInfo()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_22

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SoundSheet.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 21"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_21
 ---
 
 # stopLabel()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SoundSheetBody()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/kit/CardDeck.tsx"
+source_file: "src/components/search/SearchRail.tsx"
 type: "code"
 community: "Community 98"
-location: "L264"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CardDeck.tsx]] - `contains` [EXTRACTED]
+- [[SearchRail.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_98

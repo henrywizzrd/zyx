@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 78"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_78
 ---
 
 # ReactButton()
@@ -24,4 +24,4 @@ tags:
 - [[popIcon()]] - `contains` [EXTRACTED]
 - [[tap()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_78

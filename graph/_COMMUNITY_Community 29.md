@@ -1,57 +1,56 @@
 ---
 type: community
-members: 44
+members: 43
 ---
 
 # Community 29
 
-**Members:** 44 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
-- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[Letter()]] - code - src/screens/BeachPlayer.tsx
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[QueueSheet]] - code - src/components/QueueSheet.tsx
-- [[Row()_6]] - code - src/screens/BeachPlayer.tsx
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[Star()]] - code - src/screens/BeachPlayer.tsx
-- [[Word()]] - code - src/screens/BeachPlayer.tsx
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[band()_1]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[btn()_1]] - code - src/screens/BeachPlayer.tsx
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[line()]] - code - src/screens/BeachPlayer.tsx
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()]] - code - src/screens/beachFlat.ts
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[rgb()]] - code - src/screens/BeachPlayer.tsx
-- [[rng()]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[starPath()]] - code - src/screens/beachFlat.ts
-- [[styles_49]] - code - src/screens/BeachPlayer.tsx
-- [[swellPhase()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[tone()]] - code - src/screens/BeachPlayer.tsx
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Chevron()]] - code - src/components/SettingsUI.tsx
+- [[DOT]] - code - src/screens/AdminScreen.tsx
+- [[Device]] - code - src/screens/AdminScreen.tsx
+- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
+- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
+- [[Dot()]] - code - src/screens/AdminScreen.tsx
+- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
+- [[Group()]] - code - src/components/SettingsUI.tsx
+- [[Health]] - code - src/screens/AdminScreen.tsx
+- [[HomeEditScreen()]] - code - src/screens/HomeEditScreen.tsx
+- [[HomeEditScreen.tsx]] - code - src/screens/HomeEditScreen.tsx
+- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
+- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
+- [[POP_ACCENTS]] - code - src/theme/pop.ts
+- [[PageHeader()]] - code - src/components/SettingsUI.tsx
+- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Row()_4]] - code - src/components/SettingsUI.tsx
+- [[Seg()_3]] - code - src/components/SettingsUI.tsx
+- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
+- [[Status_1]] - code - src/screens/AdminScreen.tsx
+- [[Step_1]] - code - src/screens/ImportScreen.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Toggle()]] - code - src/components/SettingsUI.tsx
+- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ago()]] - code - src/screens/AdminScreen.tsx
+- [[ask()]] - code - src/screens/AdminScreen.tsx
+- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
+- [[openPlaylist()]] - code - src/screens/ImportScreen.tsx
+- [[pick()_4]] - code - src/screens/ThemeStudioScreen.tsx
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[sb()_3]] - code - src/screens/AdminScreen.tsx
+- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[statusOf()]] - code - src/screens/AdminScreen.tsx
+- [[styles_43]] - code - src/components/SettingsUI.tsx
+- [[styles_44]] - code - src/screens/AdminScreen.tsx
+- [[tile()_3]] - code - src/screens/ThemeStudioScreen.tsx
+- [[useContentInsets()]] - code - src/components/FloatingDock.tsx
+- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,32 +60,64 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 5]]
-- 15 edges to [[_COMMUNITY_Community 12]]
-- 15 edges to [[_COMMUNITY_Community 17]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 74 edges to [[_COMMUNITY_Community 0]]
+- 24 edges to [[_COMMUNITY_Community 38]]
+- 17 edges to [[_COMMUNITY_Community 11]]
+- 17 edges to [[_COMMUNITY_Community 8]]
+- 12 edges to [[_COMMUNITY_Community 19]]
+- 11 edges to [[_COMMUNITY_Community 68]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[BeachPlayer.tsx]] - degree 59, connects to 18 communities
-- [[BeachNowPlaying()]] - degree 33, connects to 7 communities
-- [[useCoverTint()]] - degree 14, connects to 6 communities
-- [[CloseZone()]] - degree 13, connects to 4 communities
-- [[usePlayerTransition()]] - degree 13, connects to 4 communities
+- [[useContentInsets()]] - degree 63, connects to 25 communities
+- [[POP_ACCENTS]] - degree 22, connects to 16 communities
+- [[ImportScreen.tsx]] - degree 45, connects to 15 communities
+- [[SettingsUI.tsx]] - degree 38, connects to 13 communities
+- [[ThemeStudioScreen()]] - degree 31, connects to 11 communities

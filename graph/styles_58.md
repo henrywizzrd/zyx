@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ArtistCard.tsx"
+source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 33"
-location: "L77"
+community: "Community 41"
+location: "L148"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_41
 ---
 
 # styles
 
 ## Connections
-- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
+- [[WrapPill.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_41

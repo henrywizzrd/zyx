@@ -1,8 +1,8 @@
 ---
-source_file: "scripts/ci/player-cache.mjs"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
 community: "Community 94"
-location: "L47"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # cache
 
 ## Connections
-- [[player-cache.mjs]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_94

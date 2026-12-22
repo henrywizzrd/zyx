@@ -1,50 +1,47 @@
 ---
 type: community
-members: 37
+members: 34
 ---
 
 # Community 43
 
-**Members:** 37 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_9]] - code - src/data/frames.ts
+- [[Avatar()_1]] - code - src/components/PopKit.tsx
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[HostChip()]] - code - src/components/RoomsPanel.tsx
+- [[LIVE_CLOSED]] - code - src/screens/LiveTabScreen.tsx
+- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
+- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
+- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
+- [[PopInput()]] - code - src/components/PopKit.tsx
+- [[Room]] - code - src/data/rooms.ts
+- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[card()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[cover()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[fmt()_3]] - code - src/screens/LiveTabScreen.tsx
+- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
+- [[follow()_1]] - code - src/components/RoomsPanel.tsx
+- [[followed()]] - code - src/components/RoomsPanel.tsx
+- [[getFollowingIds()]] - code - src/data/community.ts
+- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[liveFor()]] - code - src/components/RoomsPanel.tsx
+- [[open()_9]] - code - src/components/RoomsPanel.tsx
+- [[open()_10]] - code - src/screens/LiveTabScreen.tsx
+- [[openRoom()]] - code - src/components/RoomsPanel.tsx
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[requestTab()]] - code - src/nav/homeEvents.ts
+- [[roomCover()]] - code - src/components/RoomsPanel.tsx
+- [[section()_1]] - code - src/components/RoomsPanel.tsx
+- [[styles_59]] - code - src/components/RoomsPanel.tsx
+- [[styles_60]] - code - src/screens/LiveTabScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,22 +51,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 67]]
-- 7 edges to [[_COMMUNITY_Community 85]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 4]]
+- 35 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 27]]
+- 15 edges to [[_COMMUNITY_Community 57]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 11 edges to [[_COMMUNITY_Community 74]]
+- 11 edges to [[_COMMUNITY_Community 12]]
+- 10 edges to [[_COMMUNITY_Community 69]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 38]]
 - 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 12 communities
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
-- [[current_1]] - degree 2, connects to 1 community
-- [[FRAMES_ON]] - degree 2, connects to 1 community
+- [[RoomsPanel.tsx]] - degree 66, connects to 24 communities
+- [[LiveTabScreen.tsx]] - degree 57, connects to 22 communities
+- [[RoomsPanel()]] - degree 29, connects to 9 communities
+- [[requestTab()]] - degree 10, connects to 7 communities
+- [[LiveTabScreen()]] - degree 22, connects to 6 communities

@@ -1,26 +1,28 @@
 ---
 type: community
-members: 13
+members: 15
 ---
 
 # Community 105
 
-**Members:** 13 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
-- [[authenticated]] - code
-- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[dot-card()]] - code - src/components/collection/globeTexture.ts
+- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
+- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
+- [[dot-image()]] - code - src/components/collection/globeTexture.ts
+- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
+- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
+- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
+- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
+- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
+- [[CollectionItem]] - code - src/data/collection.ts
+- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
+- [[Place]] - code - src/data/collection.ts
+- [[hueOf()]] - code - src/components/collection/globeTexture.ts
+- [[itemKey()]] - code - src/data/collection.ts
+- [[text()_1]] - code - src/components/collection/globeTexture.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +32,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 7 edges to [[_COMMUNITY_Community 104]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[public]] - degree 9, connects to 4 communities
-- [[authenticated]] - degree 4, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 2 communities
-- [[public.limit_library_backup()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
+- [[itemKey()]] - degree 9, connects to 3 communities
+- [[CollectionItem]] - degree 8, connects to 3 communities
+- [[GlobeTexture]] - degree 13, connects to 2 communities
+- [[Place]] - degree 4, connects to 2 communities
+- [[dot-paintCard()]] - degree 8, connects to 1 community

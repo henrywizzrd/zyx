@@ -1,49 +1,45 @@
 ---
 type: community
-members: 36
+members: 32
 ---
 
 # Community 49
 
-**Members:** 36 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[Row]] - code - src/screens/CollectionScreen.tsx
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
-- [[StretchyBg()]] - code - src/components/Stretchy.tsx
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[changed()]] - code - src/data/db.ts
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
-- [[deletePlaylist()]] - code - src/data/db.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[popRow()]] - code - src/theme/pop.ts
-- [[removeFromPlaylist()]] - code - src/data/db.ts
-- [[rename()]] - code - src/screens/CollectionScreen.tsx
-- [[renamePlaylist()]] - code - src/data/db.ts
-- [[reorderLiked()]] - code - src/data/db.ts
-- [[reorderPlaylist()]] - code - src/data/db.ts
-- [[roundGlass()_1]] - code - src/screens/CollectionScreen.tsx
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[styles_76]] - code - src/components/Stretchy.tsx
-- [[styles_77]] - code - src/screens/CollectionScreen.tsx
-- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[activeAt]] - code - src/data/applog.ts
+- [[applog.ts]] - code - src/data/applog.ts
+- [[blackBox()]] - code - src/data/applog.ts
+- [[cacheDel()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[chunkKey()]] - code - src/data/applog.ts
+- [[clear()_1]] - code - src/screens/LogScreen.tsx
+- [[clearLog()]] - code - src/data/applog.ts
+- [[crumbs]] - code - src/data/applog.ts
+- [[dayLabel()]] - code - src/screens/LogScreen.tsx
+- [[dayOf()_1]] - code - src/data/applog.ts
+- [[flushLog()]] - code - src/data/applog.ts
+- [[fmtTime()]] - code - src/data/applog.ts
+- [[installAppLog()]] - code - src/data/applog.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[load()_2]] - code - src/data/applog.ts
+- [[loadDays()]] - code - src/data/applog.ts
+- [[markCrash()]] - code - src/data/applog.ts
+- [[notify()_1]] - code - src/data/applog.ts
+- [[p2()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[pending_2]] - code - src/data/applog.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[previousSession]] - code - src/data/applog.ts
+- [[pruneDays()]] - code - src/data/applog.ts
+- [[rafAt]] - code - src/data/applog.ts
+- [[safeJson()]] - code - src/data/applog.ts
+- [[setLogContext()]] - code - src/data/applog.ts
+- [[startRaf()]] - code - src/data/applog.ts
+- [[subs_17]] - code - src/data/applog.ts
+- [[useLog()]] - code - src/data/applog.ts
+- [[wrap()]] - code - src/data/applog.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,52 +49,64 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 19]]
-- 18 edges to [[_COMMUNITY_Community 18]]
-- 14 edges to [[_COMMUNITY_Community 50]]
-- 13 edges to [[_COMMUNITY_Community 24]]
-- 13 edges to [[_COMMUNITY_Community 27]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 11]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 101]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 12 edges to [[_COMMUNITY_Community 80]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 27]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 73]]
+- 7 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 - 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 142, connects to 39 communities
-- [[CollectionScreen()]] - degree 68, connects to 24 communities
-- [[changed()]] - degree 17, connects to 6 communities
-- [[Stretchy.tsx]] - degree 10, connects to 6 communities
-- [[DotMark.tsx]] - degree 8, connects to 5 communities
+- [[applog.ts]] - degree 112, connects to 52 communities
+- [[cacheSet()]] - degree 28, connects to 9 communities
+- [[flushLog()]] - degree 12, connects to 4 communities
+- [[installAppLog()]] - degree 12, connects to 4 communities
+- [[dayOf()_1]] - degree 13, connects to 3 communities

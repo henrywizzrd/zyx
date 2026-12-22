@@ -1,51 +1,49 @@
 ---
 type: community
-members: 38
+members: 36
 ---
 
 # Community 42
 
-**Members:** 38 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_1]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[hex()_1]] - code - src/music/spotifyImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[report()_1]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_2]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/004_community.sql
+- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,18 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 27]]
-- 11 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 8 edges to [[_COMMUNITY_Community 141]]
+- 7 edges to [[_COMMUNITY_Community 108]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 113]]
+- 6 edges to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 8 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 2 communities
-- [[clientToken()]] - degree 6, connects to 2 communities
-- [[matchAll()]] - degree 6, connects to 2 communities
+- [[public.profiles]] - degree 37, connects to 5 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 2 communities
+- [[public.free_tag()]] - degree 5, connects to 2 communities

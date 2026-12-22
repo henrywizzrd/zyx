@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/sleepTimerSheet.ts"
 type: "code"
-community: "Community 7"
+community: "Community 100"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_100
 ---
 
 # sleepTimerSheet.ts
@@ -16,7 +16,7 @@ tags:
 - [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ExtraAction]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[PRESETS_2]] - `contains` [EXTRACTED]
+- [[PRESETS]] - `contains` [EXTRACTED]
 - [[SheetAction]] - `imports` [EXTRACTED]
 - [[SleepTimer]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[useSleepTimerSheet()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_100

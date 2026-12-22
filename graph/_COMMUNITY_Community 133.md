@@ -1,17 +1,20 @@
 ---
 type: community
-members: 4
+members: 7
 ---
 
 # Community 133
 
-**Members:** 4 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
+- [[db_1]] - code - scripts/ci/lab-prune.js
+- [[fs_5]] - code - scripts/ci/lab-prune.js
+- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
+- [[listAll()]] - code - scripts/ci/lab-prune.js
+- [[manifest()]] - code - scripts/ci/lab-prune.js
+- [[ref_supabase_supabase_js]] - concept
+- [[{ createClient }]] - code - scripts/ci/lab-prune.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,14 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[RoomTicket.tsx]] - degree 9, connects to 7 communities
-- [[RoomTicket()]] - degree 4, connects to 1 community
+- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
+- [[lab-prune.js]] - degree 7, connects to 1 community
+- [[manifest()]] - degree 2, connects to 1 community

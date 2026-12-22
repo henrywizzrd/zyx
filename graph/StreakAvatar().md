@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 56"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_56
 ---
 
 # StreakAvatar()
 
 ## Connections
-- [[Count()]] - `calls` [EXTRACTED]
+- [[Count()_1]] - `calls` [EXTRACTED]
 - [[DOT_RED()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
@@ -21,11 +21,11 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[noteStreak()]] - `calls` [EXTRACTED]
 - [[startNotificationWatch()]] - `calls` [EXTRACTED]
-- [[useFrame()]] - `calls` [EXTRACTED]
+- [[useFrame()_1]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useStreak()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_56

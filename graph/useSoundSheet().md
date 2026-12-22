@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SoundSheet.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 24"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_24
 ---
 
 # useSoundSheet()
@@ -25,4 +25,4 @@ tags:
 - [[openAudioMode()]] - `calls` [EXTRACTED]
 - [[useFxPicker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_24

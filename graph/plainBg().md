@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L574"
+community: "Community 29"
+location: "L591"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_29
 ---
 
 # plainBg()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[CartoonPane()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_29

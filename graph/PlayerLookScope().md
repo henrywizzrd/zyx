@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 12"
-location: "L493"
+community: "Community 17"
+location: "L506"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_17
 ---
 
 # PlayerLookScope()
@@ -16,4 +16,4 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_17

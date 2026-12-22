@@ -1,40 +1,42 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # Community 60
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_1]] - code - src/components/glass/backdrop.tsx
-- [[f()_5]] - code - src/theme/effects/scenes.ts
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[ref_shopify_react_native_skia]] - concept
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
-- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[report()_1]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_20]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,35 +46,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 40]]
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 107]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[ref_shopify_react_native_skia]] - degree 27, connects to 15 communities
-- [[backdrop.tsx]] - degree 25, connects to 9 communities
-- [[SmokeSky()]] - degree 9, connects to 5 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
-- [[starryShader()]] - degree 7, connects to 3 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
+- [[Lens.tsx]] - degree 20, connects to 5 communities
+- [[engine.ts]] - degree 14, connects to 5 communities
+- [[report()_1]] - degree 4, connects to 2 communities
+- [[useGlassEngine()]] - degree 7, connects to 1 community

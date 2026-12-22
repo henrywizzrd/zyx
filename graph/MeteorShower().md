@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 79"
 location: "L713"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_79
 ---
 
 # MeteorShower()
@@ -15,9 +15,9 @@ tags:
 - [[Ambient.tsx]] - `contains` [EXTRACTED]
 - [[Layer()]] - `calls` [EXTRACTED]
 - [[pickEffect()]] - `calls` [EXTRACTED]
-- [[rnd()]] - `calls` [EXTRACTED]
+- [[rnd()_1]] - `calls` [EXTRACTED]
 - [[scaled()]] - `calls` [EXTRACTED]
 - [[useAmbientClock()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_79

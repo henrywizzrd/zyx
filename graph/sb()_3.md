@@ -1,19 +1,23 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L5"
+community: "Community 29"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_29
 ---
 
 # sb()
 
 ## Connections
-- [[donations.ts]] - `contains` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
+- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen()]] - `calls` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[ask()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[useIsAdmin()]] - `calls` [EXTRACTED]
+- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_29

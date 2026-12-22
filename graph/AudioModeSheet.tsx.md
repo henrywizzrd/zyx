@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_21
 ---
 
 # AudioModeSheet.tsx
@@ -30,7 +30,7 @@ tags:
 - [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[MenuPop()]] - `contains` [EXTRACTED]
 - [[OutputChip()]] - `contains` [EXTRACTED]
-- [[PRESETS_1]] - `contains` [EXTRACTED]
+- [[PRESETS_2]] - `contains` [EXTRACTED]
 - [[Piece()]] - `contains` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Route]] - `contains` [EXTRACTED]
@@ -71,8 +71,8 @@ tags:
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_89]] - `contains` [EXTRACTED]
-- [[subs_20]] - `contains` [EXTRACTED]
+- [[styles_35]] - `contains` [EXTRACTED]
+- [[subs_7]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_21

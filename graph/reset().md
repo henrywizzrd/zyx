@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 16"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_16
 ---
 
 # reset()
 
 ## Connections
 - [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[create()_1]] - `calls` [EXTRACTED]
+- [[create()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_16

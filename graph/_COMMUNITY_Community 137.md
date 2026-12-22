@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # Community 137
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[NativeIcons]] - code - src/data/appIcons.ts
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[NativeIcons]] - degree 3, connects to 1 community
+- [[FxSource]] - degree 7, connects to 1 community

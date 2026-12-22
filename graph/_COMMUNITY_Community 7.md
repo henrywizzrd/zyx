@@ -1,82 +1,87 @@
 ---
 type: community
-members: 69
+members: 74
 ---
 
 # Community 7
 
-**Members:** 69 nodes
+**Members:** 74 nodes
 
 ## Members
-- [[Airplay]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[Label()_3]] - code - src/components/SoundSheet.tsx
-- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS_1]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
-- [[Piece()]] - code - src/components/AudioModeSheet.tsx
-- [[Route]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Stack()]] - code - src/components/AudioModeSheet.tsx
-- [[Tile()_4]] - code - src/components/SoundSheet.tsx
-- [[airplay()]] - code - src/components/AudioModeSheet.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[close()_5]] - code - src/components/AudioModeSheet.tsx
-- [[emit()_2]] - code - src/player/sleepTimer.ts
-- [[finish()_5]] - code - src/components/AudioModeSheet.tsx
-- [[follow()_1]] - code - src/components/DetentSlider.tsx
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[nearest()_1]] - code - src/components/DetentSlider.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
-- [[preview()_1]] - code - src/components/DetentSlider.tsx
-- [[ref_react_airplay]] - concept
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[setEqOn()]] - code - src/player/fxEngine.ts
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_2]] - code - src/player/sleepTimer.ts
-- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
-- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
-- [[styles_89]] - code - src/components/AudioModeSheet.tsx
-- [[subs_20]] - code - src/components/AudioModeSheet.tsx
-- [[subs_21]] - code - src/player/sleepTimer.ts
-- [[toP()]] - code - src/components/DetentSlider.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Band]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_2]] - code - src/screens/onboarding/InsideStep.tsx
+- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
+- [[Chip()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
+- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
+- [[DotPal]] - code - src/screens/onboarding/kit.tsx
+- [[Dots()_1]] - code - src/screens/onboarding/kit.tsx
+- [[EASE_OUT]] - code - src/theme/motion.ts
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[OB]] - code - src/screens/onboarding/kit.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[PopButton()_1]] - code - src/screens/onboarding/kit.tsx
+- [[Preview()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[back()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[card()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[finish()_5]] - code - src/screens/onboarding/Onboarding.tsx
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
+- [[lum()_3]] - code - src/screens/onboarding/LookStep.tsx
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[seg()_5]] - code - src/screens/onboarding/LookStep.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_81]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_82]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_83]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_84]] - code - src/screens/onboarding/kit.tsx
+- [[styles_85]] - code - src/screens/onboarding/LookStep.tsx
+- [[toggle()_5]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -86,39 +91,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 1]]
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 16 edges to [[_COMMUNITY_Community 17]]
-- 12 edges to [[_COMMUNITY_Community 38]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 39]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 6]]
+- 39 edges to [[_COMMUNITY_Community 19]]
+- 33 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 128]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 11]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 - 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 69, connects to 16 communities
-- [[SoundSheet.tsx]] - degree 40, connects to 12 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
-- [[Stack()]] - degree 29, connects to 5 communities
-- [[sleepTimer.ts]] - degree 21, connects to 5 communities
+- [[EASE_OUT]] - degree 17, connects to 14 communities
+- [[hapticTick()]] - degree 35, connects to 10 communities
+- [[kit.tsx]] - degree 39, connects to 9 communities
+- [[Onboarding.tsx]] - degree 31, connects to 9 communities
+- [[LookStep.tsx]] - degree 34, connects to 7 communities

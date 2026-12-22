@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Community 76
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-alpha()]] - code - src/components/Glass.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[MaskedView_10]] - code - src/components/AlexBubble.tsx
-- [[Skin_1]] - code - src/components/AlexBubble.tsx
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[isLens()]] - code - src/components/glass/materials.ts
-- [[set()_8]] - code - src/theme/a11y.ts
-- [[start()_2]] - code - src/theme/a11y.ts
-- [[state_3]] - code - src/theme/a11y.ts
-- [[styles_92]] - code - src/components/AlexBubble.tsx
-- [[subs_23]] - code - src/theme/a11y.ts
-- [[subscribe()_2]] - code - src/theme/a11y.ts
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useGlass()]] - code - src/components/Glass.tsx
-- [[useGlassA11y()]] - code - src/theme/a11y.ts
+- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
+- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
+- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
+- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
+- [[BlurPick]] - code - src/components/glass/blurLevel.ts
+- [[FRESH]] - code - src/components/glass/blurLevel.ts
+- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
+- [[MEASURED]] - code - src/components/glass/blurLevel.ts
+- [[Saved]] - code - src/components/glass/blurLevel.ts
+- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
+- [[born]] - code - src/components/glass/blurLevel.ts
+- [[levelOf()]] - code - src/components/glass/blurLevel.ts
+- [[load()_5]] - code - src/components/glass/blurLevel.ts
+- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
+- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
+- [[save()_3]] - code - src/components/glass/blurLevel.ts
+- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[subs_23]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_3]] - code - src/components/glass/blurLevel.ts
+- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
+- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,38 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[AlexBubble.tsx]] - degree 61, connects to 27 communities
-- [[a11y.ts]] - degree 12, connects to 4 communities
-- [[isLens()]] - degree 9, connects to 4 communities
-- [[useGlass()]] - degree 9, connects to 4 communities
-- [[useGlassA11y()]] - degree 11, connects to 3 communities
+- [[blurLevel.ts]] - degree 30, connects to 7 communities
+- [[noteBlurMotion()]] - degree 7, connects to 3 communities
+- [[useBlurLevel()]] - degree 8, connects to 2 communities
+- [[useBlurPick()]] - degree 5, connects to 2 communities
+- [[load()_5]] - degree 6, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 52"
+community: "Community 16"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_16
 ---
 
 # USERNAME_RE
@@ -16,4 +16,4 @@ tags:
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_16

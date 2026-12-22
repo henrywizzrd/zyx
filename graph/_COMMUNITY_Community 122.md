@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 122
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[applyEq()]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[buildEq()]] - code - src/player/fxEngine.ts
-- [[context()]] - code - src/player/fxEngine.ts
-- [[glide()]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[fs]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/lab-variant.js
+- [[fs_2]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/lab-variant.js
+- [[j_2]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[context()]] - degree 9, connects to 4 communities
-- [[applyEq()]] - degree 6, connects to 3 communities
-- [[lib()]] - degree 6, connects to 3 communities
-- [[bufferSource()]] - degree 4, connects to 2 communities
-- [[buildEq()]] - degree 2, connects to 1 community
+- [[ref_fs]] - degree 8, connects to 5 communities

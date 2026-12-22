@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 45"
-location: "L93"
+community: "Community 41"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_41
 ---
 
 # FallingFlake
@@ -15,5 +15,6 @@ tags:
 - [[FallingSnow()]] - `calls` [EXTRACTED]
 - [[Flake()_2]] - `calls` [EXTRACTED]
 - [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[runLoop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_41

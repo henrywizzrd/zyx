@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 9"
+community: "Community 78"
 location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_78
 ---
 
 # sendReaction()
@@ -19,4 +19,4 @@ tags:
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[tap()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_78

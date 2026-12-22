@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 44"
-location: "L202"
+community: "Community 33"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_33
 ---
 
 # fold()
 
 ## Connections
-- [[AboutFlow()]] - `calls` [EXTRACTED]
-- [[Flow.tsx]] - `contains` [EXTRACTED]
+- [[CountryPicker()]] - `calls` [EXTRACTED]
+- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_33

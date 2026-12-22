@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 91"
+community: "Community 85"
 location: "L702"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_85
 ---
 
 # albumPlaylistId()
 
 ## Connections
-- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[getCollection()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_85

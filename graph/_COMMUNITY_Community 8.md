@@ -1,81 +1,85 @@
 ---
 type: community
-members: 68
+members: 72
 ---
 
 # Community 8
 
-**Members:** 68 nodes
+**Members:** 72 nodes
 
 ## Members
-- [[ACC]] - code - src/data/alex.ts
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_GLOW]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[DEFAULT]] - code - src/data/alex.ts
-- [[EYES_1]] - code - src/data/alex.ts
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[ORB]] - code - src/data/alex.ts
-- [[SOLID]] - code - src/data/alex.ts
-- [[SOLID_GLOW]] - code - src/data/alex.ts
-- [[alex.ts]] - code - src/data/alex.ts
-- [[getAlexLook()]] - code - src/data/alex.ts
-- [[look_2]] - code - src/data/alex.ts
-- [[pick()_7]] - code - src/screens/AlexScreen.tsx
-- [[ref_assets_alex_eyes_asleep_126_png]] - concept
-- [[ref_assets_alex_eyes_asleep_510_png]] - concept
-- [[ref_assets_alex_eyes_blink_126_png]] - concept
-- [[ref_assets_alex_eyes_blink_510_png]] - concept
-- [[ref_assets_alex_eyes_happy_126_png]] - concept
-- [[ref_assets_alex_eyes_happy_510_png]] - concept
-- [[ref_assets_alex_eyes_heart_126_png]] - concept
-- [[ref_assets_alex_eyes_heart_510_png]] - concept
-- [[ref_assets_alex_eyes_note_126_png]] - concept
-- [[ref_assets_alex_eyes_note_510_png]] - concept
-- [[ref_assets_alex_eyes_open_126_png]] - concept
-- [[ref_assets_alex_eyes_open_510_png]] - concept
-- [[ref_assets_alex_eyes_repost_126_png]] - concept
-- [[ref_assets_alex_eyes_repost_510_png]] - concept
-- [[ref_assets_alex_eyes_sad_126_png]] - concept
-- [[ref_assets_alex_eyes_sad_510_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
-- [[ref_assets_alex_hat_noel_126_webp]] - concept
-- [[ref_assets_alex_hat_noel_510_webp]] - concept
-- [[ref_assets_alex_hat_shadow_126_webp]] - concept
-- [[ref_assets_alex_hat_shadow_510_webp]] - concept
-- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_noel_126_webp]] - concept
-- [[ref_assets_alex_orb_noel_510_webp]] - concept
-- [[ref_assets_alex_orb_ocean_126_webp]] - concept
-- [[ref_assets_alex_orb_ocean_510_webp]] - concept
-- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_sunset_126_webp]] - concept
-- [[ref_assets_alex_orb_sunset_510_webp]] - concept
-- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_126_webp]] - concept
-- [[ref_assets_alex_orb_violet_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
-- [[ref_assets_alex_phones_ocean_126_webp]] - concept
-- [[ref_assets_alex_phones_ocean_510_webp]] - concept
-- [[ref_assets_alex_phones_shadow_126_webp]] - concept
-- [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[rename()_1]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[styles_95]] - code - src/screens/AlexScreen.tsx
-- [[subs_24]] - code - src/data/alex.ts
+- [[AG]] - code - src/components/Glass.tsx
+- [[AmbientEffect()_1]] - code - src/components/AmbientLayer.tsx
+- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
+- [[AppleGlass()]] - code - src/components/Glass.tsx
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[Btn()_4]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_4]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[EDGE_1]] - code - src/components/Glass.tsx
+- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
+- [[FILTERS]] - code - src/screens/NotificationsScreen.tsx
+- [[Filter_1]] - code - src/screens/NotificationsScreen.tsx
+- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
+- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassFill()]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[GlassNowCtx]] - code - src/components/Glass.tsx
+- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[LENS_1]] - code - src/components/glass/materials.ts
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
+- [[PageBornCtx]] - code - src/components/Glass.tsx
+- [[PopPressFill()]] - code - src/components/Glass.tsx
+- [[Props_7]] - code - src/components/kit/Blur.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
+- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
+- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
+- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
+- [[glassShadow()]] - code - src/components/Glass.tsx
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[popShadowOffset()]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[ref_expo_blur]] - concept
+- [[ref_expo_glass_effect]] - concept
+- [[ref_react_native]] - concept
+- [[rimShadow()]] - code - src/components/glass/materials.ts
+- [[set()_6]] - code - src/theme/a11y.ts
+- [[skinMode]] - code - src/theme/skin.ts
+- [[start()_2]] - code - src/theme/a11y.ts
+- [[state_3]] - code - src/theme/a11y.ts
+- [[styles_90]] - code - src/components/kit/LibrarySwitch.tsx
+- [[styles_91]] - code - src/debug/GlassLab.tsx
+- [[styles_92]] - code - src/screens/NotificationsScreen.tsx
+- [[subs_24]] - code - src/theme/a11y.ts
+- [[subscribe()_4]] - code - src/theme/a11y.ts
+- [[toonEdge()]] - code - src/theme/skin.ts
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
+- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,30 +89,111 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 48]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 55 edges to [[_COMMUNITY_Community 19]]
+- 51 edges to [[_COMMUNITY_Community 0]]
+- 38 edges to [[_COMMUNITY_Community 12]]
+- 38 edges to [[_COMMUNITY_Community 2]]
+- 21 edges to [[_COMMUNITY_Community 45]]
+- 20 edges to [[_COMMUNITY_Community 6]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 29]]
+- 17 edges to [[_COMMUNITY_Community 37]]
+- 17 edges to [[_COMMUNITY_Community 9]]
+- 16 edges to [[_COMMUNITY_Community 11]]
+- 16 edges to [[_COMMUNITY_Community 26]]
+- 16 edges to [[_COMMUNITY_Community 56]]
+- 15 edges to [[_COMMUNITY_Community 41]]
+- 15 edges to [[_COMMUNITY_Community 77]]
+- 13 edges to [[_COMMUNITY_Community 116]]
+- 13 edges to [[_COMMUNITY_Community 13]]
+- 13 edges to [[_COMMUNITY_Community 43]]
+- 12 edges to [[_COMMUNITY_Community 62]]
+- 11 edges to [[_COMMUNITY_Community 119]]
+- 11 edges to [[_COMMUNITY_Community 87]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 9 edges to [[_COMMUNITY_Community 82]]
+- 9 edges to [[_COMMUNITY_Community 59]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 8 edges to [[_COMMUNITY_Community 76]]
+- 8 edges to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 63]]
+- 6 edges to [[_COMMUNITY_Community 94]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 107]]
+- 6 edges to [[_COMMUNITY_Community 111]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 95]]
 
 ## Top bridge nodes
-- [[AlexScreen.tsx]] - degree 49, connects to 16 communities
-- [[alex.ts]] - degree 76, connects to 7 communities
-- [[AlexMood]] - degree 6, connects to 3 communities
-- [[setAlexLook()]] - degree 5, connects to 1 community
-- [[pick()_7]] - degree 2, connects to 1 community
+- [[ref_react_native]] - degree 197, connects to 93 communities
+- [[Glass.tsx]] - degree 118, connects to 36 communities
+- [[GlassFill()]] - degree 82, connects to 31 communities
+- [[skinMode]] - degree 49, connects to 30 communities
+- [[NotificationsScreen.tsx]] - degree 63, connects to 29 communities

@@ -1,27 +1,30 @@
 ---
 type: community
-members: 14
+members: 17
 ---
 
 # Community 97
 
-**Members:** 14 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_26]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()_3]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[dot-eyes()]] - code - src/data/alex.ts
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[Alex.tsx]] - code - src/components/Alex.tsx
+- [[AlexChoice()]] - code - src/components/Alex.tsx
+- [[AlexLive()]] - code - src/components/Alex.tsx
+- [[AlexLook]] - code - src/data/alex.ts
+- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
+- [[EYES_FX]] - code - src/components/Alex.tsx
+- [[HOLD]] - code - src/components/Alex.tsx
+- [[alexGlow()]] - code - src/data/alex.ts
+- [[alexLayers()]] - code - src/data/alex.ts
+- [[circle()_1]] - code - src/screens/AlexScreen.tsx
+- [[effectiveLook()]] - code - src/data/alex.ts
+- [[newEyes()]] - code - src/components/Alex.tsx
+- [[run()_3]] - code - src/components/Alex.tsx
+- [[useAlexLook()]] - code - src/data/alex.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +34,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 9 edges to [[_COMMUNITY_Community 107]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 117]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 3 communities
-- [[useLiquidEpochIf()]] - degree 3, connects to 2 communities
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[Alex.tsx]] - degree 34, connects to 12 communities
+- [[AlexScreen()]] - degree 21, connects to 9 communities
+- [[Alex()]] - degree 12, connects to 6 communities
+- [[useAlexLook()]] - degree 8, connects to 4 communities
+- [[alexGlow()]] - degree 6, connects to 2 communities

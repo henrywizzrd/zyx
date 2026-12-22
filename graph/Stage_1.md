@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AuthGate.tsx"
+source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 56"
-location: "L20"
+community: "Community 41"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_41
 ---
 
 # Stage
 
 ## Connections
-- [[AuthGate.tsx]] - `contains` [EXTRACTED]
+- [[playerStage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_41

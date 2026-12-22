@@ -1,18 +1,21 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 23"
-location: "L51"
+community: "Community 32"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_32
 ---
 
 # build()
 
 ## Connections
-- [[donations.ts]] - `contains` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
+- [[discImage()]] - `calls` [EXTRACTED]
+- [[discImage.ts]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_32

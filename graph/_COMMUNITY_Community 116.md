@@ -1,23 +1,25 @@
 ---
 type: community
-members: 10
+members: 12
 ---
 
 # Community 116
 
-**Members:** 10 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()]] - code - src/components/ZyxDock.tsx
-- [[solidChrome()]] - code - src/theme/skin.ts
-- [[squish()]] - code - src/components/ZyxDock.tsx
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[MaskedView_1]] - code - src/components/AlexBubble.tsx
+- [[Skin]] - code - src/components/AlexBubble.tsx
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[styles_12]] - code - src/components/AlexBubble.tsx
+- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[useGlass()]] - code - src/components/Glass.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +29,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 47]]
 - 4 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[ZyxDock()]] - degree 23, connects to 8 communities
-- [[solidChrome()]] - degree 11, connects to 6 communities
-- [[DockTab()]] - degree 4, connects to 2 communities
+- [[AlexBubble.tsx]] - degree 61, connects to 23 communities
+- [[AlexBubble()]] - degree 21, connects to 9 communities
+- [[useGlass()]] - degree 9, connects to 3 communities
+- [[BubbleSkin()]] - degree 8, connects to 2 communities
+- [[useBubbleSkin()]] - degree 4, connects to 2 communities

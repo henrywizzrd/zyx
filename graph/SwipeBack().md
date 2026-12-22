@@ -1,26 +1,30 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 34"
-location: "L49"
+community: "Community 70"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_70
 ---
 
 # SwipeBack()
 
 ## Connections
+- [[MotionCache()]] - `calls` [EXTRACTED]
 - [[PageBackdrop()]] - `calls` [EXTRACTED]
 - [[SwipeBack.tsx]] - `contains` [EXTRACTED]
 - [[beginMotion()]] - `calls` [EXTRACTED]
 - [[endMotion()]] - `calls` [EXTRACTED]
 - [[leaveWorklet()]] - `contains` [EXTRACTED]
 - [[onActivate()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_2]] - `contains` [EXTRACTED]
-- [[onUpdate()_2]] - `contains` [EXTRACTED]
+- [[onDeactivate()_3]] - `contains` [EXTRACTED]
+- [[onUpdate()_3]] - `contains` [EXTRACTED]
+- [[setSliding()]] - `calls` [EXTRACTED]
+- [[usePageSliding()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
+- [[wakeTimers()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_70

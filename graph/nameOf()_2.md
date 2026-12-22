@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/components/ThemeShelf.tsx"
 type: "code"
-community: "Community 106"
-location: "L24"
+community: "Community 92"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_92
 ---
 
 # nameOf()
 
 ## Connections
-- [[AppIconScreen()]] - `contains` [EXTRACTED]
-- [[iconTile()]] - `calls` [EXTRACTED]
+- [[ThemeShelf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_92

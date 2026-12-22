@@ -1,16 +1,20 @@
 ---
 type: community
-members: 3
+members: 7
 ---
 
 # Community 138
 
-**Members:** 3 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
+- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community
+- [[VinylProps]] - degree 7, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_9
 ---
 
 # ThemeProvider.tsx
@@ -65,6 +65,7 @@ tags:
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[LANGS]] - `contains` [EXTRACTED]
 - [[LIBRARY_LAYOUTS]] - `contains` [EXTRACTED]
+- [[LOOKS]] - `contains` [EXTRACTED]
 - [[LensMaterial]] - `imports` [EXTRACTED]
 - [[LibraryLayout]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -90,8 +91,9 @@ tags:
 - [[POP_THEMES]] - `imports` [EXTRACTED]
 - [[POP_THEME_ORDER]] - `imports` [EXTRACTED]
 - [[POSITIONS]] - `contains` [EXTRACTED]
-- [[PRESETS]] - `imports` [EXTRACTED]
+- [[PRESETS_1]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLook]] - `imports` [EXTRACTED]
 - [[PlayerLookScope()]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
@@ -175,6 +177,7 @@ tags:
 - [[isAccentId()]] - `imports` [EXTRACTED]
 - [[isLens()]] - `imports` [EXTRACTED]
 - [[isLightBg()]] - `imports` [EXTRACTED]
+- [[isLook()]] - `contains` [EXTRACTED]
 - [[isPlainObject()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -185,6 +188,7 @@ tags:
 - [[migrateMaterial()]] - `imports` [EXTRACTED]
 - [[noteOrientation()]] - `imports` [EXTRACTED]
 - [[orient()]] - `contains` [EXTRACTED]
+- [[playerFor()]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popSystemTheme()]] - `imports` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
@@ -217,4 +221,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 80"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_80
 ---
 
 # openSend()
@@ -19,4 +19,4 @@ tags:
 - [[sendDayToDeveloper()]] - `calls` [EXTRACTED]
 - [[share()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_80

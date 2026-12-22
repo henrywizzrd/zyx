@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 7"
-location: "L85"
+community: "Community 69"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_69
 ---
 
 # close()
 
 ## Connections
-- [[Stack()]] - `contains` [EXTRACTED]
-- [[pickSleep()]] - `calls` [EXTRACTED]
+- [[FloatPopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_69

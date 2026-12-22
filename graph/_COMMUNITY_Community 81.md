@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 81
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[dockRect()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[glassShadow()]] - code - src/components/Glass.tsx
-- [[miniSize()]] - code - src/components/layout.ts
-- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
-- [[out()]] - code - src/components/layout.ts
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_96]] - code - src/components/MiniPlayer.tsx
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[useFrame()_1]] - code - src/components/layout.ts
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
+- [[Filter_2]] - code - src/screens/LogScreen.tsx
+- [[Flags_1]] - code - src/debug/vinylFlags.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[flags_3]] - code - src/debug/vinylFlags.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()_1]] - code - src/debug/vinylFlags.ts
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[styles_93]] - code - src/screens/LogScreen.tsx
+- [[subs_26]] - code - src/debug/vinylFlags.ts
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,43 +38,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 120]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[glassShadow()]] - degree 49, connects to 24 communities
-- [[MiniPlayer.tsx]] - degree 30, connects to 14 communities
-- [[solidShadow()]] - degree 13, connects to 8 communities
-- [[useFrame()_1]] - degree 12, connects to 6 communities
-- [[MiniPlayer()]] - degree 12, connects to 4 communities
+- [[LogScreen.tsx]] - degree 72, connects to 22 communities
+- [[vinylFlags.ts]] - degree 19, connects to 8 communities
+- [[setVinylFlag()]] - degree 5, connects to 3 communities
+- [[LogLine]] - degree 4, connects to 3 communities
+- [[isStableBuild()]] - degree 4, connects to 2 communities

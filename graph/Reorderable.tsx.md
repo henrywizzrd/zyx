@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_23
 ---
 
 # Reorderable.tsx
 
 ## Connections
-- [[Cell()]] - `contains` [EXTRACTED]
+- [[Cell()_1]] - `contains` [EXTRACTED]
 - [[CellProps]] - `contains` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Geometry]] - `imports` [EXTRACTED]
@@ -21,7 +21,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MOVE_SPRING]] - `contains` [EXTRACTED]
 - [[Placeholders]] - `contains` [EXTRACTED]
-- [[Props_4]] - `contains` [EXTRACTED]
+- [[Props_5]] - `contains` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Reorderable()]] - `contains` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
@@ -38,9 +38,9 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[slotIndexAt()]] - `imports` [EXTRACTED]
-- [[styles_18]] - `contains` [EXTRACTED]
+- [[styles_39]] - `contains` [EXTRACTED]
 - [[useReorderContext()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/onboarding/Onboarding.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 27"
-location: "L49"
+community: "Community 21"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_21
 ---
 
 # finish()
 
 ## Connections
-- [[Onboarding()]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[Stack()]] - `contains` [EXTRACTED]
+- [[setShown()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_21

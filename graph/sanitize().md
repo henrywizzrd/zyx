@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 21"
-location: "L158"
+community: "Community 9"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_9
 ---
 
 # sanitize()
@@ -18,9 +18,10 @@ tags:
 - [[derive()]] - `calls` [EXTRACTED]
 - [[isAccentId()]] - `calls` [EXTRACTED]
 - [[isLens()]] - `calls` [EXTRACTED]
+- [[isLook()]] - `calls` [EXTRACTED]
 - [[isSkin()]] - `calls` [EXTRACTED]
 - [[migrateMaterial()]] - `calls` [EXTRACTED]
 - [[rebaseAppFile()]] - `calls` [EXTRACTED]
 - [[sanitizePop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_9

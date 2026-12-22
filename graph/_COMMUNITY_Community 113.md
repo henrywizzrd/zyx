@@ -1,23 +1,26 @@
 ---
 type: community
-members: 10
+members: 13
 ---
 
 # Community 113
 
-**Members:** 10 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[fs]] - code - scripts/ci/beta-variant.js
-- [[fs_1]] - code - scripts/ci/lab-variant.js
-- [[fs_2]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/lab-variant.js
-- [[j_2]] - code - scripts/ci/set-channel.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[ref_fs]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[002_google_username.sql]] - code - supabase/002_google_username.sql
+- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
+- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
+- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
+- [[authenticated]] - code
+- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
+- [[public]] - code
+- [[public.change_username()]] - code - supabase/023_friend_code.sql
+- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
+- [[public.library_backups]] - code - supabase/008_library_backup.sql
+- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
+- [[public.set_username()]] - code - supabase/002_google_username.sql
+- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +30,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 8, connects to 5 communities
+- [[public]] - degree 9, connects to 4 communities
+- [[authenticated]] - degree 4, connects to 3 communities
+- [[public.change_username()]] - degree 4, connects to 2 communities
+- [[public.limit_library_backup()]] - degree 4, connects to 1 community
+- [[public.set_username()]] - degree 3, connects to 1 community

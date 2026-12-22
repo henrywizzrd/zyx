@@ -1,54 +1,50 @@
 ---
 type: community
-members: 41
+members: 37
 ---
 
 # Community 36
 
-**Members:** 41 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
 - [[AppUpdater()]] - code - src/components/AppUpdater.tsx
 - [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[activeAt]] - code - src/data/applog.ts
-- [[applog.ts]] - code - src/data/applog.ts
-- [[blackBox()]] - code - src/data/applog.ts
-- [[cacheDel()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[chunkKey()]] - code - src/data/applog.ts
-- [[clear()_1]] - code - src/screens/LogScreen.tsx
-- [[clearLog()]] - code - src/data/applog.ts
-- [[crumbs]] - code - src/data/applog.ts
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[flushLog()]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[installAppLog()]] - code - src/data/applog.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[load()_4]] - code - src/data/applog.ts
-- [[loadDays()]] - code - src/data/applog.ts
-- [[log()]] - code - src/data/applog.ts
-- [[loop()_1]] - code - src/data/applog.ts
-- [[markCrash()]] - code - src/data/applog.ts
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[audio()]] - code - src/music/lazy.ts
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[context()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
 - [[musicBusy()]] - code - src/components/AppUpdater.tsx
-- [[notify()]] - code - src/data/applog.ts
-- [[open()_9]] - code - src/components/AlexBubble.tsx
-- [[pending_2]] - code - src/data/applog.ts
-- [[persistPending()]] - code - src/data/applog.ts
-- [[previousSession]] - code - src/data/applog.ts
-- [[pruneDays()]] - code - src/data/applog.ts
-- [[rafAt]] - code - src/data/applog.ts
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[safeJson()]] - code - src/data/applog.ts
-- [[setLogContext()]] - code - src/data/applog.ts
-- [[startRaf()]] - code - src/data/applog.ts
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[ref_react_native_audio_api]] - concept
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[run()_1]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
 - [[stopMusic()]] - code - src/components/AppUpdater.tsx
-- [[subs_7]] - code - src/data/applog.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[wrap()]] - code - src/data/applog.ts
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,73 +54,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 16]]
-- 15 edges to [[_COMMUNITY_Community 34]]
-- 15 edges to [[_COMMUNITY_Community 9]]
-- 11 edges to [[_COMMUNITY_Community 42]]
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 10 edges to [[_COMMUNITY_Community 27]]
-- 9 edges to [[_COMMUNITY_Community 86]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 6 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 101]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 117]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 39]]
+- 35 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 27]]
 - 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[log()]] - degree 153, connects to 54 communities
-- [[applog.ts]] - degree 111, connects to 50 communities
-- [[cacheSet()]] - degree 28, connects to 10 communities
-- [[AppUpdater.tsx]] - degree 13, connects to 6 communities
-- [[UpdateNotice.tsx]] - degree 10, connects to 5 communities
+- [[audio()]] - degree 26, connects to 9 communities
+- [[AppUpdater.tsx]] - degree 13, connects to 7 communities
+- [[flog()]] - degree 16, connects to 4 communities
+- [[AppUpdater()]] - degree 7, connects to 4 communities
+- [[loadTrack()]] - degree 15, connects to 3 communities

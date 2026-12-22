@@ -1,17 +1,21 @@
 ---
 type: community
-members: 4
+members: 8
 ---
 
 # Community 132
 
-**Members:** 4 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[load()]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[subs_4]] - code - src/data/readPosts.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 113]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[readPosts.ts]] - degree 10, connects to 5 communities
+- [[markPostRead()]] - degree 6, connects to 2 communities
+- [[comment()]] - degree 4, connects to 2 communities
+- [[isPostRead()]] - degree 6, connects to 1 community
+- [[load()]] - degree 4, connects to 1 community

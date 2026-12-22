@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 71"
+community: "Community 36"
 location: "L1515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_36
 ---
 
 # catchUp()
@@ -16,6 +16,6 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[glideTo()]] - `calls` [EXTRACTED]
 - [[rate()]] - `calls` [EXTRACTED]
-- [[sync()]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_36

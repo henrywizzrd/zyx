@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 05:20)
+## Where it stands (2026-12-23, 06:15)
 
-- `lab` is at `95a85199`, everything is pushed (2026-12-23, 05:20). `graph/` is built from it.
+- `lab` is at `5be59c11`, everything is pushed (2026-12-23, 06:15). Lab build started from `d033692b` (same code). `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
@@ -11,13 +11,22 @@
 
 ## Next, in order
 
-1. Owner tests `95a85199` on his phone: airplane mode, open the app, Library > Downloaded, play a song, network back, search.
+1. Owner tests on his phones. iPhone: Library to Home about ten times with music on, then off, and send the log. S21 FE with the new build: the same, plus opening playlists; look for `auto blur:` and `đổi tab` lines. Still open from before: airplane mode, Library > Downloaded, search after the network is back.
+2. Sound sheet mock (cards against tiles, equalizer page) waits for the owner's choice. Playing effects inside the main player (one player instead of two) is explained to him, not decided; after v1.5.0.
 2. v1.5.0, when the owner says so: version and `runtimeVersion` in `app.json` (still 1.4.0), release notes, a test build. The two Android crash fixes only exist in a new build, so try leaving and reopening the app on a real Android phone first.
 3. The announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
 4. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: slides start at once, lighter Android, player after Cartoon
+
+- `45faccb7`: on iPhone the JavaScript timers can sleep although the thread is free. Log 05:24: Library to Home waited 635 to 905 ms, each time until the player's half-second report. Slides now start from the UI thread (`TabStage`, `SwipeBack.tsx`), `src/components/jsTimers.ts` wakes sleeping timers and logs it. Why it hits that direction more often is not known. The wait cannot be reproduced on the web build.
+- `6c1fbe81`: putting Cartoon on opens the fireplace player; taking it off now gives back the player used before (`playerFor`, `player.before`). It used to stay on the fireplace.
+- `fbc1afa3` (Android): `src/nav/motion.tsx` draws the moving tab or page once as a GPU picture while it slides (`MotionCache`, not in the `glass` style), small loops hold still during a slide and, on every phone, under the open player (`useStill`, `runLoop`). `src/components/glass/blurLevel.ts`: the dock blur of Default steps down when more than 20% of frames are lost over 6 or more movements, keeps a step only if it helped; pick by hand in Appearance (Android 12+). Not measured on a phone.
+- `d033692b` (needs the new build): Baseline Profile (`plugins/withBaselineProfile.js`, the workflow reports whether it is in the APK) and `setFrameRatePowerSavingsBalanced(false)` on Android 15+.
+- Ideas came from reading Mochy, SimpMusic, Metrolist, Namida, Auxio and Gramophone. Most are GPL: ideas only, no code copied.
 
 ### 2026-12-23: bugs reported by v1.4.0 users
 

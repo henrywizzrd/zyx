@@ -1,36 +1,38 @@
 ---
 type: community
-members: 23
+members: 25
 ---
 
 # Community 66
 
-**Members:** 23 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
-- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[Lazy()]] - code - src/nav/lazyScreen.tsx
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[Props_7]] - code - src/components/kit/Blur.tsx
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[TOON_SINK]] - code - src/components/pressScale.ts
-- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[ref_expo_blur]] - concept
-- [[ref_react]] - concept
+- [[AttachKind]] - code - src/data/social.ts
+- [[Attachment]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[POST_MAX]] - code - src/data/social.ts
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[createPost()]] - code - src/data/social.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_2]] - code - src/data/social.ts
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[post()]] - code - src/components/PostComposer.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_7]] - code - src/data/social.ts
+- [[social.ts]] - code - src/data/social.ts
+- [[styles_79]] - code - src/components/PostComposer.tsx
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[uploadPost()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,101 +42,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 14 edges to [[_COMMUNITY_Community 45]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 11]]
-- 11 edges to [[_COMMUNITY_Community 22]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 98]]
+- 21 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 51]]
+- 8 edges to [[_COMMUNITY_Community 55]]
+- 7 edges to [[_COMMUNITY_Community 111]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 106]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 4]]
 - 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[ref_react]] - degree 220, connects to 89 communities
-- [[Blur.tsx]] - degree 23, connects to 13 communities
-- [[BackdropBlur.tsx]] - degree 11, connects to 8 communities
-- [[ref_expo_blur]] - degree 11, connects to 7 communities
-- [[SkinFill.tsx]] - degree 14, connects to 5 communities
+- [[currentAccount()]] - degree 81, connects to 25 communities
+- [[PostComposer.tsx]] - degree 53, connects to 19 communities
+- [[social.ts]] - degree 41, connects to 15 communities
+- [[Attachment]] - degree 5, connects to 3 communities
+- [[readPosts()]] - degree 9, connects to 2 communities

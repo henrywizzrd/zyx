@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 47"
-location: "L122"
+community: "Community 59"
+location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_59
 ---
 
 # styles
 
 ## Connections
-- [[HallPanel.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_59

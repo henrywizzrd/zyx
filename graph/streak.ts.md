@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 53"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_22
 ---
 
 # streak.ts
@@ -40,10 +40,10 @@ tags:
 - [[playDays()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[spendFreeze()]] - `contains` [EXTRACTED]
-- [[subs_15]] - `contains` [EXTRACTED]
+- [[subs_9]] - `contains` [EXTRACTED]
 - [[subscribeDb()]] - `imports` [EXTRACTED]
 - [[useStreak()]] - `contains` [EXTRACTED]
 - [[wearBorder()]] - `contains` [EXTRACTED]
 - [[weekOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_22

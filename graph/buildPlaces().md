@@ -1,18 +1,18 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 6"
+community: "Community 99"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_99
 ---
 
 # buildPlaces()
 
 ## Connections
 - [[collection.ts]] - `contains` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_99

@@ -1,20 +1,20 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 37"
 location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_37
 ---
 
 # changeCover()
 
 ## Connections
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
-- [[deleteAppFile()_1]] - `calls` [EXTRACTED]
+- [[deleteAppFile()]] - `calls` [EXTRACTED]
 - [[pickSquareImage()]] - `calls` [EXTRACTED]
 - [[setPlaylistCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_37

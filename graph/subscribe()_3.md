@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/glass/liquidEpoch.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 97"
-location: "L56"
+community: "Community 76"
+location: "L64"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_97
+  - graphify/INFERRED
+  - community/Community_76
 ---
 
 # subscribe()
 
 ## Connections
-- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
-- [[useLiquidEpoch()]] - `indirect_call` [INFERRED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[useBlurLevel()]] - `indirect_call` [INFERRED]
+- [[useBlurPick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/INFERRED #community/Community_76

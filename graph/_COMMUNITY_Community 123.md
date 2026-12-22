@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 123
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[Stage]] - code - src/components/playerStage.ts
-- [[listeners_1]] - code - src/components/playerStage.ts
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[subscribe()]] - code - src/components/playerStage.ts
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()_1]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,7 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[playerStage.ts]] - degree 8, connects to 1 community
+- [[getGenres()]] - degree 4, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community

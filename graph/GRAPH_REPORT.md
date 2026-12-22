@@ -1,152 +1,165 @@
 # Graph Report - code  (2026-12-23)
 
 ## Corpus Check
-- 323 files · ~443,060 words
+- 326 files · ~445,118 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 4163 nodes · 14791 edges · 144 communities (129 shown, 15 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 103 edges (avg confidence: 0.85)
+- 4204 nodes · 14926 edges · 157 communities (142 shown, 15 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 111 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Community Hubs (Navigation)
-- currentAccount
 - Text
-- T.tsx
-- WrapScreen.tsx
-- SmartImage
-- MyCollectionScreen.tsx
-- AudioModeSheet.tsx
-- alex.ts
-- rooms.ts
 - HomeScreen.tsx
-- ref_react_native_reanimated
-- NowPlayingScreen.tsx
-- SearchScreen.tsx
-- Tap.tsx
-- LibraryScreen.tsx
-- LogScreen.tsx
-- HaloPlayer.tsx
-- useNav
-- db.ts
-- appIcons.ts
-- ThemeProvider.tsx
-- ref_react_native
-- SettingsScreen.tsx
-- ytmusic
-- PlayerProvider.tsx
-- FloatingDock.tsx
-- kvSet
-- 015_music_rooms.sql
-- BeachPlayer.tsx
 - AppleDock.tsx
-- NotificationsScreen.tsx
-- ThemeStudioScreen.tsx
-- ArtistScreen.tsx
-- SwipeBack.tsx
-- VinylPlayer.tsx
-- log
-- types.ts
-- fxEngine.ts
-- ActionSheet.tsx
-- Ambient.tsx
-- MomentsSection.tsx
+- appIcons.ts
+- WrapScreen.tsx
+- FloatingDock.tsx
+- kit.tsx
+- ref_react_native
+- ThemeProvider.tsx
 - spotifyImport.ts
-- frames.ts
-- Flow.tsx
-- skinMode
-- QrSheet.tsx
-- RoomScreen.tsx
-- Alex.tsx
-- CollectionScreen.tsx
-- downloads.ts
-- public.profiles
-- auth.ts
-- AlexMessage.tsx
-- audioPlayer.ts
-- LyricsView.tsx
-- AuthScreen
-- perfFlags.ts
-- RoomCoverPicker.tsx
-- profile.ts
-- ref_shopify_react_native_skia
-- coverTint.ts
-- soundcloudImport.ts
-- ytmusic.ts
-- MuseumScreen.tsx
-- EffectOverlay.tsx
+- ThemeStudioScreen.tsx
+- SmartImage
+- SearchScreen.tsx
+- alex.ts
+- PlayerProvider.tsx
+- kvSet
+- NowPlayingScreen.tsx
+- db.ts
 - ref_react
-- AvatarFrame.tsx
-- hapticTick
-- GenreScreen.tsx
-- GlassLayer.tsx
-- applyMode
+- fxEngine.ts
+- AudioModeSheet.tsx
+- kvGet
+- QueueSheet.tsx
+- BeachPlayer.tsx
+- 015_music_rooms.sql
+- LibraryScreen.tsx
+- log
+- FireplacePlayer.tsx
+- useContentInsets
+- Flow.tsx
+- ActionSheet.tsx
+- VinylPlayer.tsx
+- alexBrain.ts
+- FramePlayer.tsx
+- frames.ts
+- audio
+- CollectionScreen.tsx
+- SettingsScreen.tsx
+- RoomCoverPicker.tsx
+- PostCard.tsx
+- ToonSnow.tsx
+- public.profiles
+- RoomsPanel.tsx
+- downloads.ts
 - skin.ts
-- EqualizerPanel.tsx
-- trending-sync/index.ts
-- appGate.ts
-- AlexBubble.tsx
-- CardFrame.tsx
-- TicketPost.tsx
-- TabHeader.tsx
-- AppleDock
-- glassShadow
-- SpaceLyrics.tsx
-- AdminScreen.tsx
-- lab-publish.js
+- audioPlayer.ts
 - ProfileHeroCard.tsx
-- backup.ts
-- Glass.tsx
-- GenresStep.tsx
-- Nav.tsx
-- FileCache
-- lastThumb
-- public.note_player_wanted
-- ThemeShelf.tsx
-- player-cache.mjs
-- Lens.tsx
-- presence.ts
-- liquidEpoch.ts
+- perfFlags.ts
+- applog.ts
+- QrSheet.tsx
+- profile.ts
+- LyricsView.tsx
+- HaloPlayer.tsx
+- Track
+- community.ts
+- EditProfileScreen.tsx
+- CreateRoomScreen.tsx
+- HomeScreen
+- PlayerTransition.tsx
+- GlassLayer.tsx
+- Ambient.tsx
+- i18n/index.ts
+- coverTint.ts
+- ytmusic.ts
+- AvatarFrame.tsx
+- currentAccount
+- EffectOverlay.tsx
+- SupportScreen.tsx
+- RoomPopups.tsx
+- SwipeBack.tsx
+- MyCollectionScreen.tsx
+- lyrics.ts
+- JankMonitor.tsx
+- RoomScreen.tsx
+- ref_shopify_react_native_skia
+- blurLevel.ts
+- FrostFill
+- ReactButton.tsx
+- useScreenSize
+- deviceReport.ts
+- LogScreen.tsx
+- NotificationsScreen
+- fonts.ts
+- shareLink.ts
+- getBrowseSession
+- appGate.ts
+- HomeBento.tsx
+- trending-sync/index.ts
 - CardDeck.tsx
-- useDraggable
-- SettingsLook.tsx
-- keptCollections.ts
+- backup.ts
+- AppBackground.tsx
+- ThemeShelf.tsx
+- EqualizerPanel.tsx
+- LoopPost.tsx
+- SpaceLyrics.tsx
+- lab-publish.js
+- Alex.tsx
+- SearchDiscover.tsx
+- collection.ts
+- sleepTimer.ts
+- FileCache
+- public.note_player_wanted
+- player-cache.mjs
+- Globe.tsx
+- GlobeTexture
+- presence.ts
+- AlexScreen.tsx
 - 001_init.sql
 - 020_notifications.sql
-- ThemeTransition.tsx
+- AccountDrawer
+- FollowRow.tsx
+- liquidEpoch.ts
 - public
-- AppIconScreen
-- ocean.ts
-- AppIconScreen.tsx
-- getBrowseSession
-- coverGradient.ts
-- loadFonts
-- fonts.ts
+- images.ts
+- ThemeTransition.tsx
+- AlexBubble.tsx
+- AlexFlat.tsx
+- HallPanel.tsx
+- UserScreen.tsx
+- blackbox.ts
+- Nav.tsx
 - ref_fs
-- zing.ts
-- GlassLab.tsx
-- ZyxDock
+- walk
+- homeEvents.ts
 - ref_react_native_async_storage_async_storage
 - android-signing.js
-- walk
 - leaves.ts
+- motion.ts
 - android-release-tuning.js
-- context
-- playerStage.ts
+- UpdateNotice.tsx
+- CoverCropper
+- readPosts.ts
 - lab-prune.js
+- emitPostPatch
+- alexEyes.ts
+- searchMusic
 - FxSource
 - VinylProps
+- scenes.ts
 - snowflakes.ts
 - public.post_rows
-- crossfade.ts
-- buildChain
-- fileFor
+- GlobeHandle
+- Bridge
 - build-number.js
-- RoomTicket.tsx
+- Props
+- ScreenSize.tsx
 - Props
 - 007_trending.sql
 - 014_donations.sql
-- NativeIcons
+- PlayerItem
 - polyfills.ts
 - 010_app_gate.sql
 
@@ -155,24 +168,24 @@
 2. `useTheme()` - 305 edges
 3. `Tap()` - 266 edges
 4. `useT()` - 224 edges
-5. `log()` - 153 edges
-6. `SmartImage()` - 97 edges
-7. `kvSet()` - 97 edges
-8. `kvGet()` - 92 edges
+5. `log()` - 155 edges
+6. `kvSet()` - 99 edges
+7. `SmartImage()` - 97 edges
+8. `kvGet()` - 94 edges
 9. `useNav()` - 91 edges
 10. `LibraryScreen()` - 87 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `manifest()` --indirect_call--> `MARK()`  [INFERRED]
   scripts/ci/lab-prune.js → src/data/backup.ts
+- `set()` --indirect_call--> `hapticTick()`  [INFERRED]
+  src/components/Slider.tsx → src/components/haptics.ts
 - `AccountDrawer()` --indirect_call--> `openMyQr()`  [INFERRED]
   src/components/AccountDrawer.tsx → src/components/QrSheet.tsx
 - `row()` --calls--> `Text()`  [EXTRACTED]
   src/components/AccountDrawer.tsx → src/components/T.tsx
 - `AppleDock()` --indirect_call--> `hapticTick()`  [INFERRED]
   src/components/AppleDock.tsx → src/components/haptics.ts
-- `AppleDock()` --indirect_call--> `prewarmPlayer()`  [INFERRED]
-  src/components/AppleDock.tsx → src/components/PlayerTransition.tsx
 
 ## Import Cycles
 - 2-file cycle: `src/components/AccountDrawer.tsx -> src/components/StreakAvatar.tsx -> src/components/AccountDrawer.tsx`
@@ -185,521 +198,573 @@
 - 2-file cycle: `src/components/glass/GlassLayer.tsx -> src/components/glass/Lens.tsx -> src/components/glass/GlassLayer.tsx`
 - 3-file cycle: `src/components/ActionSheet.tsx -> src/components/PostComposer.tsx -> src/components/PostCard.tsx -> src/components/ActionSheet.tsx`
 
-## Communities (144 total, 15 thin omitted)
+## Communities (157 total, 15 thin omitted)
 
-### Community 0 - "currentAccount"
-Cohesion: 0.05
-Nodes (105): CommentsPopup(), load(), remove(), send(), styles, FollowRow, Person, PersonPopup() (+97 more)
-
-### Community 1 - "Text"
-Cohesion: 0.05
-Nodes (86): ActionRow(), titleBar(), BentoTile(), ChipsRow(), InputBody(), OutputChip(), CoverCropper(), band() (+78 more)
-
-### Community 2 - "T.tsx"
+### Community 0 - "Text"
 Cohesion: 0.06
-Nodes (80): useActionSheet(), CreateRoomPopup(), create(), myPlaylists(), squareRadius(), HOME_TAB_ORDER, HomeBento, HomeTabTiles() (+72 more)
+Nodes (98): ActionRow(), titleBar(), ChipsRow(), InputBody(), AlexPopup(), AppGateLock(), styles, OutputChip() (+90 more)
 
-### Community 3 - "WrapScreen.tsx"
-Cohesion: 0.07
-Nodes (75): WrapData, artistCode(), Avatar(), Bars(), Boarding(), Cabin(), classOf(), closeWrap() (+67 more)
+### Community 1 - "HomeScreen.tsx"
+Cohesion: 0.06
+Nodes (79): play(), EdgeFade(), MaskedView, loadTaste(), SearchFocus(), styles, getRecent(), getTopArtists() (+71 more)
 
-### Community 5 - "SmartImage"
+### Community 2 - "AppleDock.tsx"
 Cohesion: 0.04
-Nodes (56): Cover(), SmartImage(), Freeze(), Pending, Suspender(), ArtSlab(), GlassInside(), NoLens() (+48 more)
+Nodes (68): AM, amBottom(), amEndPadding(), AppleDock(), armHold(), begin(), squish(), startLensUI() (+60 more)
 
-### Community 6 - "MyCollectionScreen.tsx"
-Cohesion: 0.06
-Nodes (46): fx(), Globe, GlobeHandle, Props, RECTS, GlobeTexture, hsl(), hueOf() (+38 more)
-
-### Community 7 - "AudioModeSheet.tsx"
-Cohesion: 0.06
-Nodes (57): Airplay, airplay(), AudioModeHost(), DarkGlass(), MenuPop(), openAudioMode(), Piece(), PRESETS (+49 more)
-
-### Community 8 - "alex.ts"
+### Community 3 - "appIcons.ts"
 Cohesion: 0.03
-Nodes (22): ACC, ALEX_ACCESSORIES, ALEX_GLOW, ALEX_PALETTES, ALEX_SOLIDS, AlexAccessory, AlexMood, AlexPalette (+14 more)
+Nodes (24): APP_ICONS, AppIcon, appIconPending(), applyOnLeave(), currentAppIcon(), native, nativeIcon(), NativeIcons (+16 more)
 
-### Community 9 - "rooms.ts"
-Cohesion: 0.06
-Nodes (57): Anchor, MenuCell(), ReactButton(), pick(), popIcon(), tap(), ReactMenu(), DEFAULT_REACTION (+49 more)
+### Community 4 - "WrapScreen.tsx"
+Cohesion: 0.07
+Nodes (78): artistCode(), Avatar(), Bars(), Boarding(), Cabin(), classOf(), closeWrap(), Cloud() (+70 more)
 
-### Community 10 - "HomeScreen.tsx"
-Cohesion: 0.08
-Nodes (51): CardDeck(), regionLabel(), cacheGet(), getTopArtists(), isSaved(), setSaved(), useDbVersion(), artistRefKey() (+43 more)
-
-### Community 11 - "ref_react_native_reanimated"
+### Community 6 - "FloatingDock.tsx"
 Cohesion: 0.05
-Nodes (41): clamp(), done(), CropRect, SPRING, styles, SPRING, computeSlots(), Geometry (+33 more)
+Nodes (60): DropPreview(), DockIcon(), FloatingDock(), ICONS, Origin, styles, withAlpha(), solidShadow() (+52 more)
 
-### Community 12 - "NowPlayingScreen.tsx"
+### Community 7 - "kit.tsx"
 Cohesion: 0.06
-Nodes (53): useSheetOpen(), PauseGlyph(), PlayGlyph(), PlayPauseGlyph(), Shape(), SkipGlyph(), tri(), useBounce() (+45 more)
+Nodes (61): hapticTick(), AboutStep(), next(), AGE_IDS, AGES, Chip(), JOBS, MOMENT_CHOICES (+53 more)
+
+### Community 8 - "ref_react_native"
+Cohesion: 0.06
+Nodes (55): AG, AppleGlass(), useGlassBackdrop(), countLiveBlur(), BlurTargetCtx, InsideBlurTargetCtx, EDGE, GlassFill() (+47 more)
+
+### Community 9 - "ThemeProvider.tsx"
+Cohesion: 0.05
+Nodes (58): hits, noteJank(), setAutoLensHandler(), setAutoLensState(), migrateMaterial(), outline(), RoomTicket(), isAccentId() (+50 more)
+
+### Community 10 - "spotifyImport.ts"
+Cohesion: 0.05
+Nodes (61): best(), cleanLine(), CUTS, fetchSoundCloudList(), fetchTracks(), FILLER, headOf(), isSoundCloudLink() (+53 more)
+
+### Community 11 - "ThemeStudioScreen.tsx"
+Cohesion: 0.07
+Nodes (49): GLASS_MATERIALS, GLASS_TYPES, GlassMaterial, LensLook, LensMaterial, lensPeak(), LensRim, flake() (+41 more)
+
+### Community 12 - "SmartImage"
+Cohesion: 0.09
+Nodes (41): Cover(), SmartImage(), GlassScroll(), ARTIST_W, ArtistCard(), styles, HeroPage, HeroPager() (+33 more)
 
 ### Community 13 - "SearchScreen.tsx"
-Cohesion: 0.06
-Nodes (52): useDockCollapse(), useRenderProbe(), EnterFrom, useRotateEnter(), SearchDiscover(), useDiscover(), SearchRail(), styles (+44 more)
+Cohesion: 0.07
+Nodes (48): prefetchThumbs(), OfflineBanner(), HEADER_GAP, HEADER_H, checkNetwork(), useBackOnline(), useOffline(), cachedGenre() (+40 more)
 
-### Community 14 - "Tap.tsx"
-Cohesion: 0.05
-Nodes (52): AccountDrawer(), card(), close(), fade(), go(), mini(), row(), tile() (+44 more)
-
-### Community 15 - "LibraryScreen.tsx"
+### Community 14 - "alex.ts"
 Cohesion: 0.04
-Nodes (49): PLANE_D, TOON_GAP, ProfileTab, openMyQr(), scanQr(), sheet(), dismissPublicSwitchNotice(), publicSwitchNotice() (+41 more)
+Nodes (9): ACC, ALEX_GLOW, DEFAULT, EYES, look, ORB, SOLID, SOLID_GLOW (+1 more)
 
-### Community 16 - "LogScreen.tsx"
-Cohesion: 0.07
-Nodes (50): DayMeta, dayOf(), fmtTime(), getDayLines(), KEEP_DAYS, listLogDays(), LogLine, LogTag (+42 more)
-
-### Community 17 - "HaloPlayer.tsx"
+### Community 15 - "PlayerProvider.tsx"
 Cohesion: 0.06
-Nodes (50): usePlayerActive(), Slider(), audio(), useProgress(), onVolume(), Backdrop, css(), EASY (+42 more)
+Nodes (46): bigThumb(), bgStats, PlayContext, localUri(), isOnline(), listeners, PROBES, schedule() (+38 more)
 
-### Community 18 - "useNav"
-Cohesion: 0.08
-Nodes (50): AvatarFrame(), useContentInsets(), GlassFill(), rimShadow(), PopPressFill(), popShadowOffset(), pressLook(), EDGE (+42 more)
+### Community 16 - "kvSet"
+Cohesion: 0.09
+Nodes (48): AuthError, callReset(), changeUsername(), chooseUsername(), cleanUsername(), continueAsGuest(), Current, EMAIL_RE (+40 more)
 
-### Community 19 - "db.ts"
+### Community 17 - "NowPlayingScreen.tsx"
 Cohesion: 0.07
-Nodes (55): alexReact(), addToPlaylist(), ContextKind, createPlaylist(), DB, dbVersion(), getArtistListening(), getHoursThisMonth() (+47 more)
+Nodes (42): useSheetOpen(), useBounce(), crumb(), ClassicNowPlaying(), controlRow(), controls(), matSide(), CtlBtn() (+34 more)
 
-### Community 21 - "ThemeProvider.tsx"
+### Community 18 - "db.ts"
 Cohesion: 0.08
-Nodes (46): AppBackground(), CoverBackdrop(), ImageBg(), PageBackdrop(), PopPattern(), TOON_SCENES, ToonBackground(), VideoBg() (+38 more)
+Nodes (47): addToPlaylist(), changed(), ContextKind, DB, deletePlaylist(), getArtistListening(), getHoursThisMonth(), getListeningStreak() (+39 more)
 
-### Community 22 - "ref_react_native"
-Cohesion: 0.08
-Nodes (43): AboutStep(), AGE_IDS, AGES, Chip(), JOBS, MOMENT_CHOICES, styles, Band (+35 more)
-
-### Community 23 - "SettingsScreen.tsx"
-Cohesion: 0.08
-Nodes (38): Chevron(), Group(), GROUP_COLORS, PageHeader(), Row(), Seg(), styles, Toggle() (+30 more)
-
-### Community 24 - "ytmusic"
+### Community 19 - "ref_react"
 Cohesion: 0.07
-Nodes (43): play(), Discover, Item, loadTaste(), styles, Tab, TABS, RAIL_W (+35 more)
+Nodes (27): CenterItem, styles, CropRect, SPRING, styles, SPRING, GlassNow(), hasAppleGlass (+19 more)
 
-### Community 25 - "PlayerProvider.tsx"
-Cohesion: 0.06
-Nodes (40): bigThumb(), bgStats, PlayContext, localUri(), makeT(), artistKey(), GENRE_QUERY, genreCache (+32 more)
+### Community 20 - "fxEngine.ts"
+Cohesion: 0.05
+Nodes (41): Api, Buf, buildChain(), buildEq(), cacheDir(), chainKey(), Ctx, eq (+33 more)
 
-### Community 26 - "FloatingDock.tsx"
+### Community 21 - "AudioModeSheet.tsx"
 Cohesion: 0.08
-Nodes (36): DropPreview(), DockIcon(), FloatingDock(), ICONS, Origin, PlayerItem(), styles, withAlpha() (+28 more)
+Nodes (38): SheetColors, Airplay, airplay(), AudioModeHost(), MenuPop(), openAudioMode(), Piece(), PRESETS (+30 more)
 
-### Community 27 - "kvSet"
+### Community 22 - "kvGet"
 Cohesion: 0.08
-Nodes (40): hits, noteJank(), comment(), openPost(), syncSession(), picked, kvGet(), kvSet() (+32 more)
+Nodes (42): AlexButton(), AlexMessageHost(), dismiss(), end(), play(), close(), emit(), Kind (+34 more)
 
-### Community 28 - "015_music_rooms.sql"
+### Community 23 - "QueueSheet.tsx"
+Cohesion: 0.07
+Nodes (32): DarkGlass(), computeSlots(), Geometry, GridResult, moveId(), Rect, slotIndexAt(), MaskedView (+24 more)
+
+### Community 24 - "BeachPlayer.tsx"
+Cohesion: 0.08
+Nodes (39): CloseZone(), usePlayerTransition(), QueueSheet, useSoundSheet(), useFxMode(), useFxSpeed(), BeachScene, buildBeach() (+31 more)
+
+### Community 25 - "015_music_rooms.sql"
 Cohesion: 0.11
 Nodes (30): public.create_room(), public.end_room(), public.free_room_code(), public.is_room_member(), public.join_room(), public.leave_room(), public.rejoin_room(), public.room_code_attempts (+22 more)
 
-### Community 29 - "BeachPlayer.tsx"
-Cohesion: 0.08
-Nodes (36): CloseZone(), usePlayerTransition(), QueueSheet, BeachScene, buildBeach(), band(), foamShape(), swellShape() (+28 more)
+### Community 26 - "LibraryScreen.tsx"
+Cohesion: 0.06
+Nodes (35): TOON_GAP, ProfileTab, openMyQr(), sheet(), dismissPublicSwitchNotice(), setOnlyDownloaded(), DOWNLOADS_BG, Entry (+27 more)
 
-### Community 30 - "AppleDock.tsx"
-Cohesion: 0.08
-Nodes (37): AM, amBottom(), amEndPadding(), Cell(), lastRef, LENS, SNAP, SQUISH (+29 more)
+### Community 27 - "log"
+Cohesion: 0.12
+Nodes (42): open(), open(), myPosition(), RoomSync(), Sync(), log(), Active, activeSubs (+34 more)
 
-### Community 31 - "NotificationsScreen.tsx"
-Cohesion: 0.09
-Nodes (36): openAccountDrawer(), AlexBubble(), Count(), LibraryCornerPill(), BORDER_COLORS, StreakAvatar(), styles, CLUSTER_H (+28 more)
-
-### Community 32 - "ThemeStudioScreen.tsx"
+### Community 28 - "FireplacePlayer.tsx"
 Cohesion: 0.07
-Nodes (30): copyIntoApp(), deleteAppFile(), rebaseAppFile(), DEFAULT_CHOICES, LookChoice, styles, NEON_COLORS, rgbHex() (+22 more)
+Nodes (33): readTime(), getLiveRate(), BACK, BLOWN, candle(), CandleFlame(), CANDLES, capL() (+25 more)
 
-### Community 33 - "ArtistScreen.tsx"
-Cohesion: 0.10
-Nodes (31): FadeBottom(), MaskedView, ARTIST_W, ArtistCard(), styles, HeroPage, HeroPager(), styles (+23 more)
+### Community 29 - "useContentInsets"
+Cohesion: 0.12
+Nodes (33): useContentInsets(), Chevron(), Group(), GROUP_COLORS, PageHeader(), Row(), Seg(), styles (+25 more)
 
-### Community 34 - "SwipeBack.tsx"
-Cohesion: 0.08
-Nodes (34): beginMotion(), endMotion(), endMotionAny(), heapMB(), JankMonitor(), jsTick(), M, marks (+26 more)
+### Community 30 - "Flow.tsx"
+Cohesion: 0.14
+Nodes (37): TextInput(), About, AGE_GROUPS, AgeGroup, getAbout(), Occupation, OCCUPATIONS, pullAbout() (+29 more)
 
-### Community 35 - "VinylPlayer.tsx"
-Cohesion: 0.10
-Nodes (39): markRender(), useScreenSize(), useVinylFlags(), AnimatedSvgCircle, AnimatedSvgPath, Btn(), discOpen, DiscOver (+31 more)
+### Community 31 - "ActionSheet.tsx"
+Cohesion: 0.07
+Nodes (27): ActionSheetProvider(), goArtist(), renderBody(), songActions(), BentoTile(), Colors, Content, Ctx (+19 more)
 
-### Community 36 - "log"
+### Community 32 - "VinylPlayer.tsx"
 Cohesion: 0.11
-Nodes (37): open(), AppUpdater(), musicBusy(), stopMusic(), AFFECTED, installedNativeVersion(), UpdateNotice(), activeAt (+29 more)
+Nodes (37): markRender(), useVinylFlags(), useProgress(), AnimatedSvgCircle, AnimatedSvgPath, Btn(), discOpen, DiscOver (+29 more)
 
-### Community 37 - "types.ts"
-Cohesion: 0.08
-Nodes (36): GlassMaterial, LensMaterial, flake(), ThemeArt(), face(), AccentId, defaultTheme, PopSettings (+28 more)
-
-### Community 38 - "fxEngine.ts"
-Cohesion: 0.05
-Nodes (34): Api, Buf, chainKey(), Ctx, eq, EQ_Q, EQ_READY, EqNode (+26 more)
-
-### Community 39 - "ActionSheet.tsx"
-Cohesion: 0.07
-Nodes (26): ActionSheetProvider(), goArtist(), renderBody(), songActions(), Colors, Content, Ctx, CustomBody (+18 more)
-
-### Community 40 - "Ambient.tsx"
-Cohesion: 0.13
-Nodes (35): AmbientEffect(), AURORA_BANDS, AuroraRibbons(), bakeSheet(), clockBase, CoffeeBeans(), getStarSprites(), Layer() (+27 more)
-
-### Community 41 - "MomentsSection.tsx"
+### Community 33 - "alexBrain.ts"
 Cohesion: 0.09
-Nodes (35): EdgeFade(), MaskedView, dayFor(), FREE, GRADS, MomentId, MomentsSection(), open() (+27 more)
+Nodes (34): CountryPicker(), choose(), fold(), styles, AlexPhase, BASE_EN, BASE_VI, baseFor() (+26 more)
 
-### Community 42 - "spotifyImport.ts"
-Cohesion: 0.09
-Nodes (36): Cached, cachedList(), clientToken(), core(), FALLBACK, fetchByPathfinder(), fetchEmbed(), fetchRest() (+28 more)
+### Community 34 - "FramePlayer.tsx"
+Cohesion: 0.10
+Nodes (33): Backdrop, css(), EASY, fmt(), FrameNowPlaying(), small(), tile(), Hsl (+25 more)
 
-### Community 43 - "frames.ts"
+### Community 35 - "frames.ts"
 Cohesion: 0.05
 Nodes (11): WHITE_ROSE_CARD, WHITE_ROSE_LAYERS, CardFrame, current, FRAME_IDS, FrameFx, FRAMES_ON, FREE_FRAMES (+3 more)
 
-### Community 44 - "Flow.tsx"
-Cohesion: 0.10
-Nodes (32): AlexPixel, choose(), fold(), styles, About, AGE_GROUPS, AgeGroup, getAbout() (+24 more)
+### Community 36 - "audio"
+Cohesion: 0.15
+Nodes (33): AppUpdater(), musicBusy(), stopMusic(), audio(), applyEq(), applyMode(), bufferSource(), catchUp() (+25 more)
 
-### Community 45 - "skinMode"
+### Community 37 - "CollectionScreen.tsx"
 Cohesion: 0.09
-Nodes (28): FALLBACK, ICONS, Id, LiveGlyph(), HomeTabId, TabIcon(), EASE, HomeSwitcher() (+20 more)
+Nodes (30): FadeBottom(), MaskedView, DotMark(), Stagger(), StretchyBg(), styles, useStretchScroll(), fetchSharedPlaylist() (+22 more)
 
-### Community 46 - "QrSheet.tsx"
-Cohesion: 0.07
-Nodes (26): Cam, cam(), QrScannerHost(), Scanner(), add(), btn(), styles, subs (+18 more)
-
-### Community 47 - "RoomScreen.tsx"
-Cohesion: 0.08
-Nodes (26): HallPanel(), styles, tick(), Zone(), set(), cache, cleanTitle(), fetchLyrics() (+18 more)
-
-### Community 48 - "Alex.tsx"
+### Community 38 - "SettingsScreen.tsx"
 Cohesion: 0.10
-Nodes (24): AlexChoice(), AlexLive(), EYES_FX, HOLD, Alex2D, EYES, Face, faceOf() (+16 more)
+Nodes (27): useRenderProbe(), cleanTag(), ProfileEditSheet(), EnterFrom, noteOrientation(), useRotateEnter(), SplitPane(), useSession() (+19 more)
 
-### Community 49 - "CollectionScreen.tsx"
+### Community 39 - "RoomCoverPicker.tsx"
 Cohesion: 0.09
-Nodes (31): DOT_RED(), DotMark(), StretchyBg(), styles, useStretchScroll(), changed(), deletePlaylist(), removeFromPlaylist() (+23 more)
+Nodes (30): popupFill(), myTracks(), albumItems(), CARD_IN, Item, pickRoomFile(), playlistItems(), RoomCoverPicker() (+22 more)
 
-### Community 50 - "downloads.ts"
-Cohesion: 0.12
-Nodes (34): getDownloadedTracks(), getDownloads(), setDownload(), backfillCovers(), Batch, batches, busy, cancelBatch() (+26 more)
+### Community 40 - "PostCard.tsx"
+Cohesion: 0.10
+Nodes (28): useActionSheet(), CommentsPopup(), InlineComments(), like(), row(), AttachmentCard(), AttachThumb(), PostCard() (+20 more)
 
-### Community 51 - "public.profiles"
+### Community 41 - "ToonSnow.tsx"
+Cohesion: 0.10
+Nodes (30): FallingFlake, FallingSnow(), Flake(), LAYERS, rng(), SnowCap, snowCapPath(), styles (+22 more)
+
+### Community 42 - "public.profiles"
 Cohesion: 0.12
 Nodes (30): public.posts, public.profiles, follows_followee, post_comments_post, post_likes_user, public.comment_rows(), public.follows, public.post_comments (+22 more)
 
-### Community 52 - "auth.ts"
-Cohesion: 0.14
-Nodes (31): AuthError, callReset(), changeUsername(), chooseUsername(), cleanUsername(), continueAsGuest(), Current, EMAIL_RE (+23 more)
-
-### Community 53 - "AlexMessage.tsx"
+### Community 43 - "RoomsPanel.tsx"
 Cohesion: 0.11
-Nodes (31): Alex(), AlexButton(), AlexMessageHost(), dismiss(), end(), play(), close(), emit() (+23 more)
+Nodes (29): Avatar(), PopInput(), fmtCount(), HostChip(), follow(), LIVE_RED, LiveArt(), LiveBadge() (+21 more)
 
-### Community 54 - "audioPlayer.ts"
+### Community 44 - "downloads.ts"
+Cohesion: 0.12
+Nodes (32): getDownloads(), backfillCovers(), Batch, batches, busy, cancelBatch(), coverKey(), dir() (+24 more)
+
+### Community 45 - "skin.ts"
+Cohesion: 0.08
+Nodes (25): circle, HEADER_SIDE, HeaderCircle(), MaskedView, ScrollEdge(), StatusVeil(), styles, usePal() (+17 more)
+
+### Community 46 - "audioPlayer.ts"
 Cohesion: 0.10
 Nodes (24): applyVolume(), askNotifyOnce(), CROSSFADE_SEC, crossfadeTick(), endCrossfade(), getPlayer(), hasNext(), keys (+16 more)
 
-### Community 55 - "LyricsView.tsx"
-Cohesion: 0.10
-Nodes (31): HeavyContext, LIGHT_OPEN, useHeavyReady(), buildRows(), currentIndex(), DIM, inkA(), InkCtx (+23 more)
-
-### Community 56 - "AuthScreen"
-Cohesion: 0.16
-Nodes (30): AuthGate(), Stage, AuthScreen(), changePassword(), create(), errText(), field(), forgot() (+22 more)
-
-### Community 57 - "perfFlags.ts"
-Cohesion: 0.10
-Nodes (26): BenchState, clearBench(), lostFrames, runBench(), sleep(), state, subs, sweep() (+18 more)
-
-### Community 58 - "RoomCoverPicker.tsx"
+### Community 47 - "ProfileHeroCard.tsx"
 Cohesion: 0.11
-Nodes (22): popupFill(), albumItems(), CARD_IN, Item, pickRoomFile(), pickRoomPhoto(), playlistItems(), RoomCoverPicker() (+14 more)
+Nodes (27): Bulb(), CARD_PETALS, CardFrameOverlay(), CardPetal(), Flake(), FLAKES, FlyingSleigh(), Inside() (+19 more)
 
-### Community 59 - "profile.ts"
+### Community 48 - "perfFlags.ts"
+Cohesion: 0.10
+Nodes (27): BenchState, clearBench(), lostFrames, runBench(), sleep(), state, subs, sweep() (+19 more)
+
+### Community 49 - "applog.ts"
+Cohesion: 0.13
+Nodes (30): activeAt, blackBox(), chunkKey(), clearLog(), crumbs, dayOf(), flushLog(), fmtTime() (+22 more)
+
+### Community 50 - "QrSheet.tsx"
+Cohesion: 0.08
+Nodes (21): Cam, cam(), QrScannerHost(), styles, subs, useOpen(), QrCard(), add() (+13 more)
+
+### Community 51 - "profile.ts"
+Cohesion: 0.14
+Nodes (27): copyIntoApp(), deleteAppFile(), rebaseAppFile(), CoverTone, CropRect, deleteFile(), ensureCoverTone(), getProfile() (+19 more)
+
+### Community 52 - "LyricsView.tsx"
+Cohesion: 0.11
+Nodes (29): HeavyContext, LIGHT_OPEN, useHeavyReady(), buildRows(), currentIndex(), DIM, inkA(), InkCtx (+21 more)
+
+### Community 53 - "HaloPlayer.tsx"
+Cohesion: 0.09
+Nodes (23): usePlayerActive(), Slider(), set(), ACircle, APath, DotGrid(), fmt(), HALO_BGS (+15 more)
+
+### Community 54 - "Track"
+Cohesion: 0.09
+Nodes (29): cacheGet(), HeardItem, ListenStats, publicSwitchNotice(), Taste, WrapData, isDownloaded(), fillKept() (+21 more)
+
+### Community 55 - "community.ts"
 Cohesion: 0.15
-Nodes (24): CoverTone, CropRect, deleteFile(), ensureCoverTone(), getProfile(), ImageSlot, key(), measureCoverTone() (+16 more)
+Nodes (28): load(), remove(), send(), styles, alexReact(), addComment(), addReply(), coverCache (+20 more)
 
-### Community 60 - "ref_shopify_react_native_skia"
-Cohesion: 0.15
-Nodes (20): flatten(), GlassBackdropProvider(), draw(), surface(), Backdrop, BackdropContext, EMPTY_BACKDROP, useGlassBackdrop() (+12 more)
+### Community 56 - "EditProfileScreen.tsx"
+Cohesion: 0.17
+Nodes (24): AvatarFrame(), Count(), DOT_RED(), useFrame(), BORDER_COLORS, RingAvatar(), StreakAvatar(), styles (+16 more)
 
-### Community 61 - "coverTint.ts"
+### Community 57 - "CreateRoomScreen.tsx"
+Cohesion: 0.13
+Nodes (23): CreateRoomPopup(), create(), label(), myPlaylists(), AVATAR_COLORS, canCopy(), CloseIcon(), colorFor() (+15 more)
+
+### Community 58 - "HomeScreen"
+Cohesion: 0.08
+Nodes (21): useDockCollapse(), HomeSwitcher(), Prof(), TabHeader(), registerBenchScroll(), onHomeReselect(), openLibraryPlaylists(), EditHome() (+13 more)
+
+### Community 59 - "PlayerTransition.tsx"
+Cohesion: 0.09
+Nodes (23): Freeze(), Pending, Suspender(), ArtSlab(), GlassInside(), MaskedView, NoLens(), ActiveContext (+15 more)
+
+### Community 60 - "GlassLayer.tsx"
+Cohesion: 0.11
+Nodes (22): engineName(), getGlassEngine(), GlassEngine, OFF, setGlassEngine(), sub(), subs, useGlassEngine() (+14 more)
+
+### Community 61 - "Ambient.tsx"
+Cohesion: 0.09
+Nodes (25): AmbientEffect(), AURORA_BANDS, clockBase, getStarSprites(), PETAL_COLORS, RunningContext, sharedClock, Sheet (+17 more)
+
+### Community 62 - "i18n/index.ts"
+Cohesion: 0.11
+Nodes (23): DOT_WELL_DARK, drawerDim, drawerShift, Icon, openAccountDrawer(), pushSubs, styles, subs (+15 more)
+
+### Community 63 - "coverTint.ts"
 Cohesion: 0.12
 Nodes (23): thumbCandidates(), build(), CoverTint, hex(), hsl(), pickHue(), rgba(), subs (+15 more)
 
-### Community 62 - "soundcloudImport.ts"
-Cohesion: 0.12
-Nodes (26): best(), cleanLine(), CUTS, fetchSoundCloudList(), fetchTracks(), FILLER, headOf(), isSoundCloudLink() (+18 more)
-
-### Community 63 - "ytmusic.ts"
+### Community 64 - "ytmusic.ts"
 Cohesion: 0.08
 Nodes (23): ArtistPage, AudioInfo, CARD_KINDS, CardKind, CLIENTS, Collection, coreTitle(), Genre (+15 more)
 
-### Community 64 - "MuseumScreen.tsx"
+### Community 65 - "AvatarFrame.tsx"
 Cohesion: 0.14
-Nodes (23): getListeningStreak(), getMuseumMonth(), setPlaylistCover(), deleteAppFile(), holdPortrait(), pickSquareImage(), pickSquareImageInner(), releasePortrait() (+15 more)
+Nodes (24): AvatarFrameDrawn(), Butterfly(), FrameFx(), FrameSwings(), INNER_PETALS, InnerPetal(), LayeredFrameView(), Petal() (+16 more)
 
-### Community 65 - "EffectOverlay.tsx"
+### Community 66 - "currentAccount"
+Cohesion: 0.18
+Nodes (22): ComposerHost(), composerListeners, entryToAttach(), post(), styles, trackToAttach(), onCode(), currentAccount() (+14 more)
+
+### Community 67 - "EffectOverlay.tsx"
 Cohesion: 0.17
 Nodes (23): EFFECT_MS, EffectOverlay(), effectReady(), makeBubbles(), makeFlakes(), makeLeaves(), makeSplash(), Props (+15 more)
 
-### Community 66 - "ref_react"
-Cohesion: 0.16
-Nodes (12): BackdropBlur(), BlurTargetCtx, InsideBlurTargetCtx, Props, HazeFill(), SkinFill(), SkinKind, Foot() (+4 more)
-
-### Community 67 - "AvatarFrame.tsx"
-Cohesion: 0.15
-Nodes (21): AvatarFrameDrawn(), Butterfly(), FrameFx(), INNER_PETALS, InnerPetal(), LayeredFrameView(), Petal(), place() (+13 more)
-
-### Community 68 - "hapticTick"
-Cohesion: 0.14
-Nodes (19): release(), H, h(), hapticSnap(), hapticTick(), set(), haptic(), Star() (+11 more)
-
-### Community 69 - "GenreScreen.tsx"
-Cohesion: 0.16
-Nodes (17): prefetchThumbs(), checkNetwork(), isOnline(), listeners, PROBES, schedule(), set(), cachedGenre() (+9 more)
-
-### Community 70 - "GlassLayer.tsx"
-Cohesion: 0.14
-Nodes (16): engineName(), getGlassEngine(), GlassEngine, OFF, setGlassEngine(), sub(), subs, useGlassEngine() (+8 more)
-
-### Community 71 - "applyMode"
-Cohesion: 0.30
-Nodes (21): applyMode(), catchUp(), crossfadeSource(), dropSource(), engineOn(), engineSetMode(), engineSetSpeed(), expected() (+13 more)
-
-### Community 72 - "skin.ts"
+### Community 68 - "SupportScreen.tsx"
 Cohesion: 0.13
-Nodes (16): cache, cartoon(), DOT_DARK, DOT_LIGHT, DOT_LOOK_DARK, DOT_LOOK_LIGHT, haze(), material() (+8 more)
+Nodes (19): build(), Donation, fetchFunding(), Funding, Milestone, num(), opt(), readFundingCache() (+11 more)
 
-### Community 73 - "EqualizerPanel.tsx"
+### Community 69 - "RoomPopups.tsx"
 Cohesion: 0.17
-Nodes (18): BandZone(), set(), EqualizerPanel(), hz(), styles, tick(), EQ_FREQS, EQ_MAX (+10 more)
+Nodes (21): alpha(), CoverBox(), FloatPopup(), PopButton(), PopCard(), inner(), PopupHeader(), ChatPanel() (+13 more)
 
-### Community 74 - "trending-sync/index.ts"
+### Community 70 - "SwipeBack.tsx"
+Cohesion: 0.14
+Nodes (19): release(), beginMotion(), endMotion(), endMotionAny(), jsTick(), MotionCache(), setSliding(), BackContext (+11 more)
+
+### Community 71 - "MyCollectionScreen.tsx"
+Cohesion: 0.16
+Nodes (20): h(), hapticPress(), hapticSnap(), BlurView(), landDockStrip(), haptic(), open(), onBubbleHold() (+12 more)
+
+### Community 72 - "lyrics.ts"
+Cohesion: 0.16
+Nodes (18): cache, cleanTitle(), fetchLyrics(), fromItem(), getJson(), inflight, LyricLine, Lyrics (+10 more)
+
+### Community 73 - "JankMonitor.tsx"
+Cohesion: 0.17
+Nodes (19): heapMB(), JankMonitor(), M, marks, P, perfFlush(), recent(), report() (+11 more)
+
+### Community 74 - "RoomScreen.tsx"
+Cohesion: 0.14
+Nodes (19): hostControl(), roomPlaylistTracks(), CoverRing(), FloatingEmoji(), fmtTime(), ListenerPlaylist(), ListenerQueue(), LiveDot() (+11 more)
+
+### Community 75 - "ref_shopify_react_native_skia"
+Cohesion: 0.20
+Nodes (15): flatten(), GlassBackdropProvider(), draw(), surface(), Backdrop, BackdropContext, EMPTY_BACKDROP, useCoverTint() (+7 more)
+
+### Community 76 - "blurLevel.ts"
+Cohesion: 0.14
+Nodes (20): BLUR_PICKS, BLUR_REDUCTION, BlurAuto, BlurLevel, BlurPick, born, FRESH, HAS_LIVE_BLUR (+12 more)
+
+### Community 77 - "FrostFill"
+Cohesion: 0.19
+Nodes (19): FrostFill(), ToonBadge(), DockPreview(), IconPreview(), lookSkin(), LookTiles(), Mini(), PlayerPreview() (+11 more)
+
+### Community 78 - "ReactButton.tsx"
+Cohesion: 0.18
+Nodes (16): Anchor, MenuCell(), ReactButton(), pick(), popIcon(), tap(), ReactMenu(), DEFAULT_REACTION (+8 more)
+
+### Community 79 - "useScreenSize"
+Cohesion: 0.31
+Nodes (21): useScreenSize(), AuroraRibbons(), bakeSheet(), CoffeeBeans(), Layer(), LeafCanvas(), MeteorShower(), OceanCanvas() (+13 more)
+
+### Community 80 - "deviceReport.ts"
+Cohesion: 0.20
+Nodes (18): DayMeta, getDayLines(), crashReportsOn(), subs, DayHealth, installDeviceReport(), reportDevice(), summariseDay() (+10 more)
+
+### Community 81 - "LogScreen.tsx"
+Cohesion: 0.11
+Nodes (18): KEEP_DAYS, LogLine, LogTag, isStableBuild(), ALL_ON, Flags, flags, resetVinylFlags() (+10 more)
+
+### Community 82 - "NotificationsScreen"
+Cohesion: 0.15
+Nodes (19): fetchNotifications(), markAllRead(), Noti, NotiKind, refreshUnread(), sb(), startNotificationWatch(), subs (+11 more)
+
+### Community 83 - "fonts.ts"
+Cohesion: 0.10
+Nodes (8): DISPLAY_FONT, epochSubs, fontEpoch, HAND_FONT, loadFonts(), NO_FONT, POP_FONT, waiting
+
+### Community 84 - "shareLink.ts"
+Cohesion: 0.19
+Nodes (17): findSharedPlaylist(), getDownloadedTracks(), getPlaylist(), getPlaylistTracks(), setPlaylistPublic(), COVERS(), coverUrl(), HASHES() (+9 more)
+
+### Community 85 - "getBrowseSession"
+Cohesion: 0.17
+Nodes (20): albumPlaylistId(), artistsOf(), getArtist(), getBrowseSession(), getBrowseSessionIn(), getChartShelves(), getCollection(), getExploreShelves() (+12 more)
+
+### Community 86 - "appGate.ts"
+Cohesion: 0.15
+Nodes (15): supabase, appBuildNumber(), channelName(), check(), GateState, getState(), listeners, OPEN (+7 more)
+
+### Community 87 - "HomeBento.tsx"
+Cohesion: 0.21
+Nodes (15): HOME_TAB_ORDER, HomeTabId, styles, TabIcon(), TABS, EASE, Icon(), KEY (+7 more)
+
+### Community 88 - "trending-sync/index.ts"
 Cohesion: 0.16
 Nodes (12): admin, cors, COUNTRIES, findAll(), Hit, norm(), playlistSongs(), readCountry() (+4 more)
 
-### Community 75 - "appGate.ts"
-Cohesion: 0.19
-Nodes (16): supabase, AppGateLock(), styles, appBuildNumber(), channelName(), check(), GateState, getState() (+8 more)
-
-### Community 76 - "AlexBubble.tsx"
+### Community 89 - "CardDeck.tsx"
 Cohesion: 0.16
-Nodes (15): BUBBLE_MIN, bubblePath(), BubbleSkin(), MaskedView, Skin, styles, useBubbleSkin(), Zzz() (+7 more)
+Nodes (18): CardDeck(), Deck(), goTo(), settle(), DeckItem, mod(), SPRING, styles (+10 more)
 
-### Community 77 - "CardFrame.tsx"
-Cohesion: 0.19
-Nodes (16): FrameSwings(), SwingPart(), Bulb(), CARD_PETALS, CardFrameOverlay(), CardPetal(), Flake(), FLAKES (+8 more)
+### Community 90 - "backup.ts"
+Cohesion: 0.23
+Nodes (18): CHECKED(), collectionBridge, HASH(), hashOf(), MARK(), markBackupDirty(), markNow(), quietFor() (+10 more)
 
-### Community 78 - "TicketPost.tsx"
-Cohesion: 0.15
-Nodes (15): ActionBox(), Burst(), IconName, Look, Particle(), PARTICLE_COLORS, piece(), PieceSvg() (+7 more)
+### Community 91 - "AppBackground.tsx"
+Cohesion: 0.21
+Nodes (11): DrawerPush(), AppBackground(), CoverBackdrop(), ImageBg(), PageBackdrop(), PopPattern(), TOON_SCENES, ToonBackground() (+3 more)
 
-### Community 79 - "TabHeader.tsx"
-Cohesion: 0.14
-Nodes (13): circle, HEADER_GAP, HEADER_H, HEADER_SIDE, MaskedView, ScrollEdge(), StatusVeil(), styles (+5 more)
+### Community 92 - "ThemeShelf.tsx"
+Cohesion: 0.12
+Nodes (4): Card, SHELF, Style, ThemeShelf()
 
-### Community 80 - "AppleDock"
-Cohesion: 0.14
-Nodes (12): AppleDock(), armHold(), begin(), squish(), startLensUI(), BaseCell(), DOCK_SPRING, dockCollapse (+4 more)
+### Community 93 - "EqualizerPanel.tsx"
+Cohesion: 0.18
+Nodes (16): BandZone(), set(), EqualizerPanel(), hz(), styles, tick(), EQ_FREQS, EQ_MAX (+8 more)
 
-### Community 81 - "glassShadow"
-Cohesion: 0.16
-Nodes (14): glassShadow(), solidShadow(), clamp(), dockRect(), edgeVertical(), miniSize(), resolveMini(), fit() (+6 more)
+### Community 94 - "LoopPost.tsx"
+Cohesion: 0.13
+Nodes (14): cache, InlineHandle, styles, BoldIcon(), BURST_IN, COUNT_IN, MaskView, notchPath() (+6 more)
 
-### Community 82 - "SpaceLyrics.tsx"
+### Community 95 - "SpaceLyrics.tsx"
 Cohesion: 0.23
 Nodes (16): build(), Data, FONT, IDENT, Letter(), mul(), rnd(), rx() (+8 more)
 
-### Community 83 - "AdminScreen.tsx"
-Cohesion: 0.19
-Nodes (16): useSession(), AdminDeviceScreen(), ask(), view(), AdminScreen(), ago(), Device, DOT (+8 more)
-
-### Community 84 - "lab-publish.js"
+### Community 96 - "lab-publish.js"
 Cohesion: 0.15
 Nodes (14): asset(), b64url(), { createClient }, crypto, db, expoClient, fs, keysOf() (+6 more)
 
-### Community 85 - "ProfileHeroCard.tsx"
-Cohesion: 0.16
-Nodes (14): CookieAvatar(), cookiePath(), Icon, MaskView, ProfileHeroCard(), ProfileRound, ProfileStat, styles (+6 more)
+### Community 97 - "Alex.tsx"
+Cohesion: 0.21
+Nodes (13): Alex(), AlexChoice(), AlexLive(), EYES_FX, HOLD, alexGlow(), alexLayers(), AlexLook (+5 more)
 
-### Community 86 - "backup.ts"
-Cohesion: 0.26
-Nodes (16): CHECKED(), HASH(), hashOf(), MARK(), markNow(), quietFor(), restore(), restoreShared() (+8 more)
+### Community 98 - "SearchDiscover.tsx"
+Cohesion: 0.15
+Nodes (11): Discover, Item, styles, Tab, TABS, useDiscover(), RAIL_W, styles (+3 more)
 
-### Community 87 - "Glass.tsx"
-Cohesion: 0.13
-Nodes (14): AG, AppleGlass(), EDGE, GlassInsideCtx, GlassNowCtx, LG, LGModule, MaskedView (+6 more)
+### Community 99 - "collection.ts"
+Cohesion: 0.21
+Nodes (15): addToCollection(), buildPlaces(), CAPACITY, collectionCount(), collectionHas(), CollectionList, CollectionSong, getCollection() (+7 more)
 
-### Community 88 - "GenresStep.tsx"
-Cohesion: 0.16
-Nodes (12): GENRES, GenresStep(), hitAt(), onEnd(), onGrant(), toggle(), Pill(), rows() (+4 more)
+### Community 100 - "sleepTimer.ts"
+Cohesion: 0.28
+Nodes (14): pickSleep(), PRESETS, useSleepTimerSheet(), cancelSleepTimer(), emit(), getSleepTimer(), setFade(), setSleepTimer() (+6 more)
 
-### Community 89 - "Nav.tsx"
-Cohesion: 0.12
-Nodes (13): FollowerStack(), styles, FollowerPeek, ArtistPage, CollectionPage, GenrePage, NavContext, NavValue (+5 more)
-
-### Community 90 - "FileCache"
+### Community 101 - "FileCache"
 Cohesion: 0.23
 Nodes (5): cacheLog(), FileCache, ICache, getSession(), warmSessionIfReady()
 
-### Community 91 - "lastThumb"
-Cohesion: 0.21
-Nodes (15): albumPlaylistId(), allButOne(), artistsOf(), collect(), getArtist(), getCollection(), lastThumb(), listCard() (+7 more)
-
-### Community 92 - "public.note_player_wanted"
+### Community 102 - "public.note_player_wanted"
 Cohesion: 0.19
 Nodes (8): public.player_wanted, public.refresh_player_wanted(), public.upload_problem_log(), device_logs_player_wanted, player_wanted_seen_last_seen, public.note_player_wanted(), public.player_wanted_seen, public.refresh_player_wanted()
 
-### Community 94 - "player-cache.mjs"
+### Community 103 - "player-cache.mjs"
 Cohesion: 0.13
 Nodes (6): cache, dir, DirCache, require, t0, written
 
-### Community 95 - "Lens.tsx"
+### Community 104 - "Globe.tsx"
 Cohesion: 0.19
-Nodes (12): useGlassLayer(), getEffect(), Lens(), lensAvailable(), PEAK, GLASS_MATERIALS, GLASS_TYPES, LENS (+4 more)
+Nodes (10): fx(), Globe, Props, RECTS, hsl(), TEX_SCALE, PLACE_GAP, PLACES (+2 more)
 
-### Community 96 - "presence.ts"
+### Community 105 - "GlobeTexture"
+Cohesion: 0.26
+Nodes (6): GlobeTexture, hueOf(), text(), CollectionItem, itemKey(), Place
+
+### Community 106 - "presence.ts"
 Cohesion: 0.26
 Nodes (13): PresenceReporter(), clearListening(), getListening(), getMutuals(), getMyFollowingCount(), getShowListening(), Listening, reportListening() (+5 more)
 
-### Community 97 - "liquidEpoch.ts"
-Cohesion: 0.15
-Nodes (8): bumpLiquid(), LiquidTabCtx, subs, subscribe(), tabEpoch, timers, useLiquidEpoch(), useLiquidEpochIf()
+### Community 107 - "AlexScreen.tsx"
+Cohesion: 0.14
+Nodes (13): ALEX_ACCESSORIES, ALEX_PALETTES, ALEX_SOLIDS, AlexAccessory, AlexMood, AlexPalette, AlexSolid, setAlexLook() (+5 more)
 
-### Community 98 - "CardDeck.tsx"
-Cohesion: 0.20
-Nodes (10): Deck(), goTo(), settle(), DeckCard(), DeckItem, mod(), Props, SPRING (+2 more)
-
-### Community 99 - "useDraggable"
-Cohesion: 0.23
-Nodes (11): targetPosition(), anchorKey(), isOver(), targetKey(), useDraggable(), afterMerge(), cancel(), finish() (+3 more)
-
-### Community 100 - "SettingsLook.tsx"
-Cohesion: 0.27
-Nodes (13): DockPreview(), IconPreview(), lookSkin(), LookTiles(), Mini(), PlayerPreview(), styles, ThemePreview() (+5 more)
-
-### Community 101 - "keptCollections.ts"
-Cohesion: 0.24
-Nodes (13): isDownloaded(), fillKept(), getKept(), ids, keep(), KeptCollection, keptHasDownloads(), KeptKind (+5 more)
-
-### Community 102 - "001_init.sql"
+### Community 108 - "001_init.sql"
 Cohesion: 0.20
 Nodes (9): on_auth_user_created, posts_user_time, public.handle_new_user(), public.login_email(), public.username_exists(), public.my_about(), public.set_about(), public.user_about (+1 more)
 
-### Community 103 - "020_notifications.sql"
+### Community 109 - "020_notifications.sql"
 Cohesion: 0.29
 Nodes (11): notifications_user_new, notify_comment, notify_follow, notify_live, notify_repost, public.notifications, public.notify_comment(), public.notify_follow() (+3 more)
 
-### Community 104 - "ThemeTransition.tsx"
-Cohesion: 0.17
-Nodes (9): ThemeEffect, Ctx, EFFECT_OF, loadSkiaImage(), Point, Shot, ThemeTransition(), TransitionContext (+1 more)
+### Community 110 - "AccountDrawer"
+Cohesion: 0.23
+Nodes (10): AccountDrawer(), card(), close(), fade(), go(), mini(), row(), tile() (+2 more)
 
-### Community 105 - "public"
+### Community 111 - "FollowRow.tsx"
+Cohesion: 0.19
+Nodes (10): styles, Person, styles, rankPage(), score(), applyPatch(), Comment, onPostPatch() (+2 more)
+
+### Community 112 - "liquidEpoch.ts"
+Cohesion: 0.17
+Nodes (7): bumpLiquid(), LiquidTabCtx, subs, subscribe(), tabEpoch, timers, useLiquidEpoch()
+
+### Community 113 - "public"
 Cohesion: 0.15
 Nodes (7): public.handle_new_user(), public.set_username(), public.library_backups, public.change_username(), public.user_by_username(), limit_library_backup, public.limit_library_backup()
 
-### Community 106 - "AppIconScreen"
-Cohesion: 0.27
-Nodes (12): appIconPending(), applyOnLeave(), currentAppIcon(), nativeIcon(), setAppIcon(), wordIconId(), AppIconScreen(), iconTile() (+4 more)
+### Community 114 - "images.ts"
+Cohesion: 0.30
+Nodes (9): pickRoomPhoto(), holdPortrait(), pickSquareImage(), pickSquareImageInner(), releasePortrait(), saveToApp(), pickProfileImage(), pick() (+1 more)
 
-### Community 107 - "ocean.ts"
+### Community 115 - "ThemeTransition.tsx"
 Cohesion: 0.18
-Nodes (11): StarrySky(), SvgScene(), ThemeScene(), Canvas, Color, FISH_BODY, FISH_COLORS, FISH_FIN (+3 more)
+Nodes (8): ThemeEffect, Ctx, EFFECT_OF, loadSkiaImage(), Point, Shot, ThemeTransition(), TransitionContext
 
-### Community 108 - "AppIconScreen.tsx"
+### Community 116 - "AlexBubble.tsx"
+Cohesion: 0.26
+Nodes (10): AlexBubble(), BUBBLE_MIN, bubblePath(), BubbleSkin(), MaskedView, Skin, styles, useBubbleSkin() (+2 more)
+
+### Community 117 - "AlexFlat.tsx"
+Cohesion: 0.24
+Nodes (8): Alex2D, AlexPixel, EYES, Face, faceOf(), rgbOf(), shade(), useFlatGaze()
+
+### Community 118 - "HallPanel.tsx"
+Cohesion: 0.24
+Nodes (9): HallPanel(), styles, tick(), Zone(), set(), HALL_KEYS, HallKey, setHallLevel() (+1 more)
+
+### Community 119 - "UserScreen.tsx"
+Cohesion: 0.21
+Nodes (10): alpha(), SegmentSwitch(), add(), setFollow(), SharedPlaylist, MaskedView, styles, UserScreen() (+2 more)
+
+### Community 120 - "blackbox.ts"
+Cohesion: 0.29
+Nodes (10): getLog(), logToText(), blackBoxSnapshot(), DAILY, lastSent, reportPreviousRun(), SAMPLE_RATE, scrubLog() (+2 more)
+
+### Community 121 - "Nav.tsx"
 Cohesion: 0.18
-Nodes (10): APP_ICONS, AppIcon, PARTNER_ICONS, SEASONAL_ICONS, WORD_COLORS, WORD_PREVIEWS, WORD_SHAPES, WordColor (+2 more)
+Nodes (9): ArtistPage, CollectionPage, GenrePage, NavContext, NavValue, SectionKind, SectionPage, StackContext (+1 more)
 
-### Community 109 - "getBrowseSession"
-Cohesion: 0.25
-Nodes (11): getBrowseSession(), getBrowseSessionIn(), getChartShelves(), getExploreShelves(), getGenre(), getHomeShelves(), getYTLyrics(), rawShelves() (+3 more)
-
-### Community 110 - "coverGradient.ts"
-Cohesion: 0.35
-Nodes (9): accentOf(), cache, coverGradient(), css(), fromHsl(), gradientOf(), palette(), Rgb (+1 more)
-
-### Community 112 - "fonts.ts"
-Cohesion: 0.20
-Nodes (8): DISPLAY_FONT, epochSubs, fontEpoch, fontsLoaded(), HAND_FONT, NO_FONT, POP_FONT, waiting
-
-### Community 113 - "ref_fs"
+### Community 122 - "ref_fs"
 Cohesion: 0.20
 Nodes (6): fs, j, fs, j, fs, j
 
-### Community 114 - "zing.ts"
-Cohesion: 0.38
-Nodes (8): LyricLine, call(), h256(), norm(), sign(), timed(), warm(), zingLyrics()
-
-### Community 115 - "GlassLab.tsx"
-Cohesion: 0.33
-Nodes (9): liquidGlassModule, Btn(), Busy(), Card(), CroppedGlass(), GlassLab(), MATERIALS, RimTest() (+1 more)
-
-### Community 116 - "ZyxDock"
+### Community 123 - "walk"
 Cohesion: 0.24
-Nodes (7): DockTab(), ZyxDock(), goSearch(), onBubblePress(), openPlayer(), squish(), solidChrome()
+Nodes (8): argb(), genreOf(), getGenres(), headerTitle(), rawCard(), rawShelves(), walk(), txt()
 
-### Community 117 - "ref_react_native_async_storage_async_storage"
+### Community 124 - "homeEvents.ts"
+Cohesion: 0.20
+Nodes (6): libSubs, onLibraryPlaylists(), RequestableTab, shownSubs, subs, tabSubs
+
+### Community 125 - "ref_react_native_async_storage_async_storage"
 Cohesion: 0.28
 Nodes (8): browse(), getAudio(), getAudioOnce(), getSuggestions(), loadPreferredClient(), rememberClient(), whyUnplayable(), withTimeout()
 
-### Community 118 - "android-signing.js"
+### Community 126 - "android-signing.js"
 Cohesion: 0.22
 Nodes (8): app, bt, fs, g, gradleFile, path, rel, use
 
-### Community 119 - "walk"
-Cohesion: 0.28
-Nodes (7): argb(), genreOf(), getGenres(), headerTitle(), rawCard(), walk(), txt()
-
-### Community 120 - "leaves.ts"
+### Community 127 - "leaves.ts"
 Cohesion: 0.33
 Nodes (7): almond(), f(), LEAF_COLORS, LEAF_SVGS, midrib(), serrated(), sideVeins()
 
-### Community 121 - "android-release-tuning.js"
+### Community 128 - "motion.ts"
+Cohesion: 0.22
+Nodes (7): DUR, EASE_IN_OUT, EASE_SHEET, popIn(), SPRING_FLICK, SPRING_SETTLE, timing
+
+### Community 129 - "android-release-tuning.js"
 Cohesion: 0.25
 Nodes (6): app, fs, g, gradleFile, path, rulesFile
 
-### Community 122 - "context"
-Cohesion: 0.25
-Nodes (5): applyEq(), bufferSource(), buildEq(), context(), lib()
+### Community 130 - "UpdateNotice.tsx"
+Cohesion: 0.29
+Nodes (5): AFFECTED, installedNativeVersion(), UpdateNotice(), setCrashReports(), initSentry()
 
-### Community 123 - "playerStage.ts"
-Cohesion: 0.32
-Nodes (6): listeners, Stage, stage, subscribe(), useAmbientOff(), usePlayerUp()
+### Community 131 - "CoverCropper"
+Cohesion: 0.29
+Nodes (5): clamp(), CoverCropper(), band(), done(), draw()
 
-### Community 124 - "lab-prune.js"
+### Community 132 - "readPosts.ts"
+Cohesion: 0.43
+Nodes (7): comment(), openPost(), isPostRead(), load(), markPostRead(), subs, usePostRead()
+
+### Community 133 - "lab-prune.js"
 Cohesion: 0.29
 Nodes (4): { createClient }, db, fs, manifest()
 
-### Community 127 - "snowflakes.ts"
+### Community 134 - "emitPostPatch"
+Cohesion: 0.33
+Nodes (7): load(), send(), like(), menu(), repost(), soon(), emitPostPatch()
+
+### Community 135 - "alexEyes.ts"
+Cohesion: 0.33
+Nodes (5): Ctx, AlexReaction, AlexReactionEvent, alexScroll, subs
+
+### Community 136 - "searchMusic"
+Cohesion: 0.43
+Nodes (6): allButOne(), collect(), searchFiltered(), searchMusic(), searchOnce(), topCard()
+
+### Community 139 - "scenes.ts"
+Cohesion: 0.48
+Nodes (6): auroraSkySvg(), f(), LOOSE_PETAL_PATH, meteorSkySvg(), PETAL_PATH, seeded()
+
+### Community 140 - "snowflakes.ts"
 Cohesion: 0.48
 Nodes (6): arm(), Branch, f(), flake(), FLAKE_SVGS, hexagon()
 
-### Community 128 - "public.post_rows"
+### Community 141 - "public.post_rows"
 Cohesion: 0.48
 Nodes (6): public.post_rows(), public.reposts, public.shared_playlists, reposts_post, reposts_time, shared_playlists_user
 
-### Community 129 - "crossfade.ts"
-Cohesion: 0.47
-Nodes (5): apply(), audio(), listeners, setCrossfade(), useCrossfade()
-
-### Community 130 - "buildChain"
-Cohesion: 0.40
-Nodes (3): buildChain(), impulse(), makeImpulse()
-
-### Community 131 - "fileFor"
-Cohesion: 0.50
-Nodes (5): cacheDir(), fileFor(), fs(), fxPrefetch(), safeName()
-
-### Community 132 - "build-number.js"
+### Community 144 - "build-number.js"
 Cohesion: 0.50
 Nodes (3): fs, j, n
 
-### Community 135 - "007_trending.sql"
+### Community 148 - "007_trending.sql"
 Cohesion: 0.83
 Nodes (3): public.trending_top(), public.trending_weekly, trending_weekly_region_week
 
-### Community 136 - "014_donations.sql"
+### Community 149 - "014_donations.sql"
 Cohesion: 0.67
 Nodes (3): donations_received_on_idx, public.donation_milestones, public.donations
 
@@ -709,17 +774,17 @@ Nodes (3): donations_received_on_idx, public.donation_milestones, public.donatio
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Text()` connect `Text` to `currentAccount`, `T.tsx`, `SmartImage`, `MyCollectionScreen.tsx`, `AudioModeSheet.tsx`, `alex.ts`, `rooms.ts`, `HomeScreen.tsx`, `ref_react_native_reanimated`, `NowPlayingScreen.tsx`, `SearchScreen.tsx`, `Tap.tsx`, `LibraryScreen.tsx`, `LogScreen.tsx`, `HaloPlayer.tsx`, `useNav`, `ref_react_native`, `SettingsScreen.tsx`, `ytmusic`, `FloatingDock.tsx`, `BeachPlayer.tsx`, `AppleDock.tsx`, `NotificationsScreen.tsx`, `ThemeStudioScreen.tsx`, `ArtistScreen.tsx`, `VinylPlayer.tsx`, `ActionSheet.tsx`, `MomentsSection.tsx`, `Flow.tsx`, `skinMode`, `QrSheet.tsx`, `RoomScreen.tsx`, `CollectionScreen.tsx`, `auth.ts`, `AlexMessage.tsx`, `LyricsView.tsx`, `AuthScreen`, `perfFlags.ts`, `RoomCoverPicker.tsx`, `MuseumScreen.tsx`, `hapticTick`, `GenreScreen.tsx`, `EqualizerPanel.tsx`, `appGate.ts`, `AlexBubble.tsx`, `TicketPost.tsx`, `TabHeader.tsx`, `AppleDock`, `SpaceLyrics.tsx`, `AdminScreen.tsx`, `ProfileHeroCard.tsx`, `GenresStep.tsx`, `Nav.tsx`, `ThemeShelf.tsx`, `CardDeck.tsx`, `SettingsLook.tsx`, `AppIconScreen`, `AppIconScreen.tsx`, `GlassLab.tsx`, `ZyxDock`?**
-  _High betweenness centrality (0.079) - this node is a cross-community bridge._
-- **Should `currentAccount` be split into smaller, more focused modules?**
-  _Cohesion score 0.04782549790001355 - nodes in this community are weakly interconnected._
-- **Why does `useTheme()` connect `Text` to `currentAccount`, `T.tsx`, `WrapScreen.tsx`, `SmartImage`, `MyCollectionScreen.tsx`, `AudioModeSheet.tsx`, `alex.ts`, `HomeScreen.tsx`, `ref_react_native_reanimated`, `NowPlayingScreen.tsx`, `SearchScreen.tsx`, `Tap.tsx`, `LibraryScreen.tsx`, `LogScreen.tsx`, `HaloPlayer.tsx`, `useNav`, `ThemeProvider.tsx`, `ref_react_native`, `SettingsScreen.tsx`, `ytmusic`, `PlayerProvider.tsx`, `FloatingDock.tsx`, `AppleDock.tsx`, `NotificationsScreen.tsx`, `ThemeStudioScreen.tsx`, `ArtistScreen.tsx`, `SwipeBack.tsx`, `ActionSheet.tsx`, `Ambient.tsx`, `MomentsSection.tsx`, `Flow.tsx`, `skinMode`, `QrSheet.tsx`, `RoomScreen.tsx`, `CollectionScreen.tsx`, `AlexMessage.tsx`, `AuthScreen`, `RoomCoverPicker.tsx`, `ref_shopify_react_native_skia`, `MuseumScreen.tsx`, `ref_react`, `GenreScreen.tsx`, `appGate.ts`, `AlexBubble.tsx`, `TicketPost.tsx`, `TabHeader.tsx`, `AppleDock`, `glassShadow`, `AdminScreen.tsx`, `ProfileHeroCard.tsx`, `Glass.tsx`, `ThemeShelf.tsx`, `CardDeck.tsx`, `useDraggable`, `SettingsLook.tsx`, `ThemeTransition.tsx`, `AppIconScreen`, `ocean.ts`, `AppIconScreen.tsx`, `fonts.ts`, `ZyxDock`, `RoomTicket.tsx`?**
-  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+- **Why does `useTheme()` connect `Text` to `HomeScreen.tsx`, `AppleDock.tsx`, `appIcons.ts`, `WrapScreen.tsx`, `FloatingDock.tsx`, `kit.tsx`, `ref_react_native`, `ThemeProvider.tsx`, `ThemeStudioScreen.tsx`, `SmartImage`, `SearchScreen.tsx`, `PlayerProvider.tsx`, `NowPlayingScreen.tsx`, `ref_react`, `AudioModeSheet.tsx`, `kvGet`, `QueueSheet.tsx`, `LibraryScreen.tsx`, `useContentInsets`, `Flow.tsx`, `ActionSheet.tsx`, `alexBrain.ts`, `CollectionScreen.tsx`, `SettingsScreen.tsx`, `RoomCoverPicker.tsx`, `PostCard.tsx`, `ToonSnow.tsx`, `RoomsPanel.tsx`, `skin.ts`, `ProfileHeroCard.tsx`, `QrSheet.tsx`, `HaloPlayer.tsx`, `EditProfileScreen.tsx`, `CreateRoomScreen.tsx`, `HomeScreen`, `PlayerTransition.tsx`, `Ambient.tsx`, `i18n/index.ts`, `currentAccount`, `SupportScreen.tsx`, `RoomPopups.tsx`, `SwipeBack.tsx`, `MyCollectionScreen.tsx`, `RoomScreen.tsx`, `ref_shopify_react_native_skia`, `FrostFill`, `useScreenSize`, `LogScreen.tsx`, `NotificationsScreen`, `fonts.ts`, `HomeBento.tsx`, `CardDeck.tsx`, `AppBackground.tsx`, `ThemeShelf.tsx`, `LoopPost.tsx`, `Alex.tsx`, `SearchDiscover.tsx`, `AlexScreen.tsx`, `AccountDrawer`, `FollowRow.tsx`, `ThemeTransition.tsx`, `AlexBubble.tsx`, `UserScreen.tsx`, `CoverCropper`, `PlayerItem`?**
+  _High betweenness centrality (0.060) - this node is a cross-community bridge._
 - **Should `Text` be split into smaller, more focused modules?**
-  _Cohesion score 0.052805280528052806 - nodes in this community are weakly interconnected._
-- **Why does `log()` connect `log` to `T.tsx`, `WrapScreen.tsx`, `rooms.ts`, `HomeScreen.tsx`, `NowPlayingScreen.tsx`, `SearchScreen.tsx`, `LibraryScreen.tsx`, `LogScreen.tsx`, `useNav`, `db.ts`, `appIcons.ts`, `ThemeProvider.tsx`, `ref_react_native`, `SettingsScreen.tsx`, `ytmusic`, `PlayerProvider.tsx`, `FloatingDock.tsx`, `kvSet`, `NotificationsScreen.tsx`, `SwipeBack.tsx`, `VinylPlayer.tsx`, `fxEngine.ts`, `ActionSheet.tsx`, `MomentsSection.tsx`, `spotifyImport.ts`, `QrSheet.tsx`, `downloads.ts`, `auth.ts`, `AlexMessage.tsx`, `perfFlags.ts`, `coverTint.ts`, `soundcloudImport.ts`, `ytmusic.ts`, `GenreScreen.tsx`, `GlassLayer.tsx`, `applyMode`, `appGate.ts`, `AlexBubble.tsx`, `backup.ts`, `Glass.tsx`, `GenresStep.tsx`, `Nav.tsx`, `FileCache`, `lastThumb`, `liquidEpoch.ts`, `useDraggable`, `keptCollections.ts`, `AppIconScreen`, `getBrowseSession`, `coverGradient.ts`, `loadFonts`, `fonts.ts`, `zing.ts`, `ref_react_native_async_storage_async_storage`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
-- **Should `T.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.057647801388596674 - nodes in this community are weakly interconnected._
-- **Should `WrapScreen.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.07292707292707293 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05749385749385749 - nodes in this community are weakly interconnected._
+- **Why does `Text()` connect `Text` to `HomeScreen.tsx`, `AppleDock.tsx`, `appIcons.ts`, `FloatingDock.tsx`, `kit.tsx`, `ref_react_native`, `ThemeStudioScreen.tsx`, `SmartImage`, `SearchScreen.tsx`, `kvSet`, `NowPlayingScreen.tsx`, `ref_react`, `AudioModeSheet.tsx`, `kvGet`, `QueueSheet.tsx`, `BeachPlayer.tsx`, `LibraryScreen.tsx`, `FireplacePlayer.tsx`, `useContentInsets`, `Flow.tsx`, `ActionSheet.tsx`, `VinylPlayer.tsx`, `alexBrain.ts`, `FramePlayer.tsx`, `CollectionScreen.tsx`, `SettingsScreen.tsx`, `RoomCoverPicker.tsx`, `PostCard.tsx`, `ToonSnow.tsx`, `RoomsPanel.tsx`, `skin.ts`, `ProfileHeroCard.tsx`, `perfFlags.ts`, `QrSheet.tsx`, `LyricsView.tsx`, `HaloPlayer.tsx`, `community.ts`, `EditProfileScreen.tsx`, `CreateRoomScreen.tsx`, `HomeScreen`, `i18n/index.ts`, `currentAccount`, `SupportScreen.tsx`, `RoomPopups.tsx`, `MyCollectionScreen.tsx`, `RoomScreen.tsx`, `FrostFill`, `ReactButton.tsx`, `LogScreen.tsx`, `NotificationsScreen`, `HomeBento.tsx`, `CardDeck.tsx`, `ThemeShelf.tsx`, `EqualizerPanel.tsx`, `LoopPost.tsx`, `SpaceLyrics.tsx`, `Alex.tsx`, `SearchDiscover.tsx`, `AlexScreen.tsx`, `AccountDrawer`, `FollowRow.tsx`, `AlexBubble.tsx`, `HallPanel.tsx`, `UserScreen.tsx`, `CoverCropper`?**
+  _High betweenness centrality (0.055) - this node is a cross-community bridge._
+- **Should `HomeScreen.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.055757575757575756 - nodes in this community are weakly interconnected._
+- **Why does `log()` connect `log` to `Text`, `HomeScreen.tsx`, `appIcons.ts`, `WrapScreen.tsx`, `FloatingDock.tsx`, `kit.tsx`, `ref_react_native`, `ThemeProvider.tsx`, `spotifyImport.ts`, `PlayerProvider.tsx`, `kvSet`, `NowPlayingScreen.tsx`, `db.ts`, `fxEngine.ts`, `kvGet`, `LibraryScreen.tsx`, `useContentInsets`, `ActionSheet.tsx`, `VinylPlayer.tsx`, `alexBrain.ts`, `FramePlayer.tsx`, `audio`, `SettingsScreen.tsx`, `RoomsPanel.tsx`, `downloads.ts`, `perfFlags.ts`, `applog.ts`, `QrSheet.tsx`, `Track`, `community.ts`, `CreateRoomScreen.tsx`, `HomeScreen`, `GlassLayer.tsx`, `coverTint.ts`, `ytmusic.ts`, `SupportScreen.tsx`, `SwipeBack.tsx`, `lyrics.ts`, `JankMonitor.tsx`, `deviceReport.ts`, `LogScreen.tsx`, `NotificationsScreen`, `fonts.ts`, `getBrowseSession`, `appGate.ts`, `backup.ts`, `FileCache`, `liquidEpoch.ts`, `AlexBubble.tsx`, `ref_react_native_async_storage_async_storage`, `UpdateNotice.tsx`, `searchMusic`?**
+  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Should `AppleDock.tsx` be split into smaller, more focused modules?**
+  _Cohesion score 0.04341164453524004 - nodes in this community are weakly interconnected._
+- **Should `appIcons.ts` be split into smaller, more focused modules?**
+  _Cohesion score 0.03126792885829031 - nodes in this community are weakly interconnected._

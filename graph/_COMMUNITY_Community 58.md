@@ -1,40 +1,42 @@
 ---
 type: community
-members: 27
+members: 29
 ---
 
 # Community 58
 
-**Members:** 27 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
+- [[EditHome()]] - code - src/screens/HomeScreen.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
 - [[MyPlaylists()_1]] - code - src/screens/HomeScreen.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
-- [[add()_3]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[close()_4]] - code - src/components/RoomCoverPicker.tsx
-- [[create()_2]] - code - src/screens/HomeScreen.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_5]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[styles_84]] - code - src/components/RoomCoverPicker.tsx
-- [[tile()_3]] - code - src/screens/HomeScreen.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[cover()_3]] - code - src/screens/HomeScreen.tsx
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[iconCover()]] - code - src/screens/HomeScreen.tsx
+- [[move()_1]] - code - src/screens/HomeScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[pick()_7]] - code - src/components/HomeSwitcher.tsx
+- [[popThumb()]] - code - src/theme/pop.ts
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[render()_1]] - code - src/screens/HomeScreen.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[toggle()_3]] - code - src/screens/HomeScreen.tsx
+- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,32 +46,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 23 edges to [[_COMMUNITY_Community 0]]
 - 18 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 19]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[RoomCoverPicker.tsx]] - degree 37, connects to 11 communities
-- [[getPlaylists()]] - degree 23, connects to 8 communities
-- [[MyPlaylists()_1]] - degree 14, connects to 6 communities
-- [[tile()_3]] - degree 7, connects to 5 communities
-- [[popupFill.ts]] - degree 7, connects to 5 communities
+- [[HomeScreen()]] - degree 40, connects to 17 communities
+- [[TabHeader()]] - degree 13, connects to 7 communities
+- [[useDockCollapse()]] - degree 12, connects to 6 communities
+- [[HomeSwitcher()]] - degree 17, connects to 4 communities
+- [[popThumb()]] - degree 9, connects to 4 communities

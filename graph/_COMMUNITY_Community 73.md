@@ -1,33 +1,35 @@
 ---
 type: community
-members: 20
+members: 22
 ---
 
 # Community 73
 
-**Members:** 20 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
-- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
-- [[eqChanged()]] - code - src/player/fxEngine.ts
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/EqualizerPanel.tsx
-- [[n()_1]] - code - src/components/EqualizerPanel.tsx
-- [[rampDuck()]] - code - src/player/fxEngine.ts
-- [[set()_7]] - code - src/components/EqualizerPanel.tsx
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[styles_90]] - code - src/components/EqualizerPanel.tsx
-- [[tick()_2]] - code - src/components/EqualizerPanel.tsx
-- [[transition()]] - code - src/player/fxEngine.ts
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[TIMER]] - code - src/components/jsTimers.ts
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTimers.ts]] - code - src/components/jsTimers.ts
+- [[justResumed()]] - code - src/data/applog.ts
+- [[lastTick]] - code - src/components/jsTimers.ts
+- [[loop()_1]] - code - src/data/applog.ts
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[report()_2]] - code - src/components/JankMonitor.tsx
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[timerTick()]] - code - src/components/jsTimers.ts
+- [[wakeTimers()]] - code - src/components/jsTimers.ts
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,22 +39,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 71]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 10 edges to [[_COMMUNITY_Community 70]]
+- 8 edges to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[EqualizerPanel.tsx]] - degree 29, connects to 9 communities
-- [[eqChanged()]] - degree 12, connects to 4 communities
-- [[rampDuck()]] - degree 6, connects to 3 communities
-- [[EqualizerPanel()]] - degree 13, connects to 2 communities
-- [[eqGains()]] - degree 6, connects to 2 communities
+- [[JankMonitor.tsx]] - degree 45, connects to 17 communities
+- [[jsTimers.ts]] - degree 9, connects to 4 communities
+- [[justResumed()]] - degree 9, connects to 3 communities
+- [[checkFrameLoop()]] - degree 8, connects to 3 communities
+- [[JankMonitor()]] - degree 11, connects to 2 communities

@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 47"
-location: "L16"
+community: "Community 33"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_33
 ---
 
 # tick()
 
 ## Connections
-- [[HallPanel.tsx]] - `contains` [EXTRACTED]
-- [[set()_3]] - `indirect_call` [INFERRED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
+- [[moodAt()]] - `calls` [EXTRACTED]
+- [[phaseAt()]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_33

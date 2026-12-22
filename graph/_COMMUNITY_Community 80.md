@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 80
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_2]] - code - src/components/AppleDock.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[choose()_2]] - code - src/components/AppleDock.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
-- [[pick()_8]] - code - src/components/AppleDock.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[squish()_2]] - code - src/components/AppleDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[subs_25]] - code - src/data/crashReports.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,28 +38,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 12 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 120]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[AppleDock()]] - degree 31, connects to 10 communities
-- [[dockCollapse.ts]] - degree 18, connects to 9 communities
-- [[setDockCollapsed()]] - degree 9, connects to 4 communities
-- [[beginMotionAny()]] - degree 7, connects to 2 communities
-- [[BaseCell()]] - degree 2, connects to 1 community
+- [[logShare.ts]] - degree 22, connects to 8 communities
+- [[deviceReport.ts]] - degree 22, connects to 7 communities
+- [[crashReports.ts]] - degree 11, connects to 6 communities
+- [[reportDevice()]] - degree 14, connects to 5 communities
+- [[getDayLines()]] - degree 13, connects to 4 communities

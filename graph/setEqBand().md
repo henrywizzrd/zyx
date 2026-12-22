@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 73"
+community: "Community 93"
 location: "L550"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_93
 ---
 
 # setEqBand()
@@ -17,6 +17,6 @@ tags:
 - [[eqChanged()]] - `calls` [EXTRACTED]
 - [[eqGains()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
-- [[set()_7]] - `indirect_call` [INFERRED]
+- [[set()_8]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_93

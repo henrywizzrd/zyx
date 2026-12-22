@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/toastBridge.ts"
 type: "code"
-community: "Community 39"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_31
 ---
 
 # toastBridge.ts
@@ -22,8 +22,9 @@ tags:
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[getToastImpl()]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[noteBlurMotion()]] - `imports_from` [EXTRACTED]
 - [[pushProfile()]] - `imports_from` [EXTRACTED]
 - [[setToastImpl()]] - `contains` [EXTRACTED]
 - [[showToast()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_31

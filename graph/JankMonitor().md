@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 34"
-location: "L195"
+community: "Community 73"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_73
 ---
 
 # JankMonitor()
@@ -20,6 +20,8 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
 - [[recent()_1]] - `calls` [EXTRACTED]
-- [[report()]] - `indirect_call` [INFERRED]
+- [[report()_2]] - `indirect_call` [INFERRED]
+- [[timerTick()]] - `calls` [EXTRACTED]
+- [[wakeTimers()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_73

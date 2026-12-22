@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[AppUpdater()]] - `calls` [EXTRACTED]
 - [[AppUpdater.tsx]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_36

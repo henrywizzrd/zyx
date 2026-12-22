@@ -1,34 +1,37 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 69
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[Card]] - code - src/music/ytmusic.ts
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
-- [[PROBES]] - code - src/data/net.ts
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[checkNetwork()]] - code - src/data/net.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[getOffline()]] - code - src/data/net.ts
-- [[inflight_2]] - code - src/music/genreCache.ts
-- [[isOnline()]] - code - src/data/net.ts
-- [[key()_2]] - code - src/music/genreCache.ts
-- [[listeners_6]] - code - src/data/net.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[mem_3]] - code - src/music/genreCache.ts
-- [[net.ts]] - code - src/data/net.ts
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[schedule()]] - code - src/data/net.ts
-- [[set()_6]] - code - src/data/net.ts
-- [[styles_88]] - code - src/screens/GenreScreen.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
+- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
+- [[CoverBox()_1]] - code - src/components/PopKit.tsx
+- [[FloatPopup()]] - code - src/components/PopKit.tsx
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[PopButton()]] - code - src/components/PopKit.tsx
+- [[PopCard()]] - code - src/components/PopKit.tsx
+- [[PopupHeader()]] - code - src/components/PopKit.tsx
+- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
+- [[alpha()_1]] - code - src/components/PopKit.tsx
+- [[close()_5]] - code - src/components/PopKit.tsx
+- [[fmtDur()]] - code - src/components/RoomPopups.tsx
+- [[hhmm()]] - code - src/components/RoomPopups.tsx
+- [[inner()]] - code - src/components/PopKit.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[row()_6]] - code - src/components/RoomPopups.tsx
+- [[sameGroup()]] - code - src/components/RoomPopups.tsx
+- [[send()_3]] - code - src/components/RoomPopups.tsx
+- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[toggle()_4]] - code - src/components/RoomPopups.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,38 +41,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 25]]
+- 27 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 - 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 119]]
 - 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[GenreScreen.tsx]] - degree 48, connects to 20 communities
-- [[net.ts]] - degree 26, connects to 14 communities
-- [[genreCache.ts]] - degree 19, connects to 8 communities
-- [[checkNetwork()]] - degree 12, connects to 5 communities
-- [[Card]] - degree 8, connects to 5 communities
+- [[RoomPopups.tsx]] - degree 49, connects to 20 communities
+- [[PopButton()]] - degree 25, connects to 7 communities
+- [[PopCard()]] - degree 19, connects to 7 communities
+- [[PeoplePopup()]] - degree 15, connects to 5 communities
+- [[ChatPanel()]] - degree 14, connects to 4 communities
