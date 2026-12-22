@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 58"
-location: "L484"
+community: "Community 71"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_71
 ---
 
 # styles
 
 ## Connections
-- [[AppleDock.tsx]] - `contains` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_71

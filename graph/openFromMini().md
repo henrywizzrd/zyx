@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 118"
-location: "L112"
+community: "Community 10"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_10
 ---
 
 # openFromMini()
 
 ## Connections
-- [[ZyxDock()]] - `contains` [EXTRACTED]
+- [[AppleDockLand()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 59"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_59
 ---
 
 # LyricsView.tsx
@@ -24,7 +24,7 @@ tags:
 - [[LyricsView()]] - `contains` [EXTRACTED]
 - [[LyricsViewInner()]] - `contains` [EXTRACTED]
 - [[MarkCtx]] - `contains` [EXTRACTED]
-- [[MaskedView_6]] - `contains` [EXTRACTED]
+- [[MaskedView_9]] - `contains` [EXTRACTED]
 - [[MusicNotes()]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -55,10 +55,10 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[singFor()]] - `contains` [EXTRACTED]
 - [[stateFor()]] - `contains` [EXTRACTED]
-- [[styles_73]] - `contains` [EXTRACTED]
+- [[styles_68]] - `contains` [EXTRACTED]
 - [[useInk()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_59

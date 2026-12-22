@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 80"
-location: "L180"
+community: "Community 92"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_92
 ---
 
 # toonDark()
@@ -18,4 +18,4 @@ tags:
 - [[derive()]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_92

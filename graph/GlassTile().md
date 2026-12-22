@@ -12,7 +12,7 @@ tags:
 # GlassTile()
 
 ## Connections
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]

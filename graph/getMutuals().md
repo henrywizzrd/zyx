@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 61"
+community: "Community 105"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_105
 ---
 
 # getMutuals()
@@ -15,6 +15,6 @@ tags:
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[presence.ts]] - `contains` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
+- [[sb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_105

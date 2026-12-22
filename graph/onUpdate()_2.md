@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 131"
-location: "L116"
+community: "Community 39"
+location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_39
 ---
 
 # onUpdate()
 
 ## Connections
-- [[SwipeBack()]] - `contains` [EXTRACTED]
+- [[ActionSheetProvider()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_39

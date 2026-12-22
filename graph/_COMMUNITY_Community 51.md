@@ -1,42 +1,45 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 51
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Airplay]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
 - [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
-- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS_2]] - code - src/components/AudioModeSheet.tsx
-- [[Piece()]] - code - src/components/AudioModeSheet.tsx
-- [[Route]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS_1]] - code - src/components/AudioModeSheet.tsx
-- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
-- [[Stack()]] - code - src/components/AudioModeSheet.tsx
-- [[airplay()]] - code - src/components/AudioModeSheet.tsx
-- [[close()_5]] - code - src/components/AudioModeSheet.tsx
-- [[finish()_5]] - code - src/components/AudioModeSheet.tsx
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[phone()]] - code - src/components/AudioModeSheet.tsx
-- [[ref_react_airplay]] - concept
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[setEqOn()]] - code - src/player/fxEngine.ts
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[stopLabel()_1]] - code - src/components/AudioModeSheet.tsx
-- [[styles_80]] - code - src/components/AudioModeSheet.tsx
-- [[subs_19]] - code - src/components/AudioModeSheet.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[Label()]] - code - src/components/SoundSheet.tsx
+- [[PRESETS_1]] - code - src/components/sleepTimerSheet.ts
+- [[STOPS]] - code - src/components/SoundSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Tile()_2]] - code - src/components/SoundSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_4]] - code - src/components/AudioModeSheet.tsx
+- [[emit()_2]] - code - src/player/sleepTimer.ts
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_3]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/SoundSheet.tsx
+- [[subs_16]] - code - src/player/sleepTimer.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,32 +49,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 48]]
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 112]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 20 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 69, connects to 17 communities
-- [[Stack()]] - degree 29, connects to 9 communities
-- [[showToast()]] - degree 14, connects to 7 communities
-- [[setFxMode()]] - degree 8, connects to 2 communities
-- [[setFxSpeed()]] - degree 8, connects to 2 communities
+- [[SoundSheet.tsx]] - degree 40, connects to 18 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 7 communities
+- [[sleepTimer.ts]] - degree 21, connects to 6 communities
+- [[SoundSheetBody()]] - degree 15, connects to 5 communities
+- [[useSleepTimerSheet()]] - degree 13, connects to 3 communities

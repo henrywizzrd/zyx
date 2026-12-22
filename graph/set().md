@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 112"
-location: "L85"
+community: "Community 103"
+location: "L33"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_112
+  - graphify/EXTRACTED
+  - community/Community_103
 ---
 
 # set()
 
 ## Connections
-- [[Zone()]] - `contains` [EXTRACTED]
-- [[setHallLevel()]] - `indirect_call` [INFERRED]
-- [[tick()]] - `indirect_call` [INFERRED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_103

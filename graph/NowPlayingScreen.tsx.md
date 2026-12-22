@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_11
 ---
 
 # NowPlayingScreen.tsx
@@ -18,7 +18,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CtlBtn()]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `imports` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_3]] - `contains` [EXTRACTED]
+- [[MaskedView_1]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 - [[PICK_SPRING]] - `contains` [EXTRACTED]
 - [[POP_INK_SHADOW]] - `contains` [EXTRACTED]
@@ -65,7 +65,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -80,10 +80,10 @@ tags:
 - [[VolumeBar]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
-- [[fmt()_2]] - `contains` [EXTRACTED]
+- [[fmt()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[layoutMemo]] - `contains` [EXTRACTED]
@@ -119,8 +119,9 @@ tags:
 - [[sleepLeftMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
+- [[solidChrome()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_42]] - `contains` [EXTRACTED]
+- [[styles_10]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useBounce()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -147,4 +148,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_11

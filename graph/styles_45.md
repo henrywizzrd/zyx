@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 2"
-location: "L330"
+community: "Community 34"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_34
 ---
 
 # styles
 
 ## Connections
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
+- [[RecentCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_34

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 28"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_28
 ---
 
 # arch()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AlexFlat.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_28

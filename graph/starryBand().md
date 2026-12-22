@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/starry.ts"
 type: "code"
-community: "Community 52"
+community: "Community 85"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_85
 ---
 
 # starryBand()
@@ -16,4 +16,4 @@ tags:
 - [[StarryDrift()]] - `calls` [EXTRACTED]
 - [[starry.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_85

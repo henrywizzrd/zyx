@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 21"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_21
 ---
 
 # menu()
@@ -16,4 +16,4 @@ tags:
 - [[deletePost()]] - `calls` [EXTRACTED]
 - [[emitPostPatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_21

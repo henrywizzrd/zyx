@@ -1,24 +1,25 @@
 ---
 type: community
-members: 11
+members: 12
 ---
 
 # Community 116
 
-**Members:** 11 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
-- [[flake()]] - code - src/components/ThemeArt.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallKey]] - code - src/player/fxEngine.ts
+- [[HallPanel()]] - code - src/components/HallPanel.tsx
+- [[HallPanel.tsx]] - code - src/components/HallPanel.tsx
+- [[Zone()]] - code - src/components/HallPanel.tsx
+- [[n()]] - code - src/components/HallPanel.tsx
+- [[set()_1]] - code - src/components/HallPanel.tsx
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[styles_13]] - code - src/components/HallPanel.tsx
+- [[tick()]] - code - src/components/HallPanel.tsx
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[yOf()]] - code - src/components/HallPanel.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,19 +29,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[presets.ts]] - degree 17, connects to 7 communities
-- [[Palette]] - degree 8, connects to 5 communities
-- [[ThemeArt.tsx]] - degree 7, connects to 4 communities
-- [[defaultTheme.ts]] - degree 6, connects to 2 communities
-- [[PRESETS]] - degree 5, connects to 2 communities
+- [[HallPanel.tsx]] - degree 21, connects to 11 communities
+- [[HallPanel()]] - degree 9, connects to 3 communities
+- [[setHallLevel()]] - degree 5, connects to 2 communities
+- [[useHall()]] - degree 3, connects to 1 community
+- [[HallKey]] - degree 2, connects to 1 community

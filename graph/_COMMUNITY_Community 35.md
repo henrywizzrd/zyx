@@ -8,43 +8,43 @@ members: 37
 **Members:** 37 nodes
 
 ## Members
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[BlurView()]] - code - src/components/kit/Blur.tsx
-- [[CAPACITY]] - code - src/data/collection.ts
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[Icon]] - code - src/components/AccountDrawer.tsx
-- [[SPRING_2]] - code - src/components/kit/CardDeck.tsx
-- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[TOON_BADGE]] - code - src/components/AccountDrawer.tsx
-- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[fold()_1]] - code - src/components/CountryPicker.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[plain()]] - code - src/screens/SupportScreen.tsx
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[settle()_1]] - code - src/components/kit/CardDeck.tsx
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[styles_63]] - code - src/components/AccountDrawer.tsx
-- [[styles_64]] - code - src/components/CountryPicker.tsx
-- [[styles_65]] - code - src/components/kit/CardDeck.tsx
-- [[subs_12]] - code - src/components/AccountDrawer.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[usd()_1]] - code - src/screens/SupportScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[Comment]] - code - src/data/community.ts
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[Patch]] - code - src/data/community.ts
+- [[ProfileCard]] - code - src/data/community.ts
+- [[ThreadComment]] - code - src/data/community.ts
+- [[UserRow]] - code - src/data/community.ts
+- [[addComment()]] - code - src/data/community.ts
+- [[addReply()]] - code - src/data/community.ts
+- [[cache_3]] - code - src/components/feed/InlineComments.tsx
+- [[community.ts]] - code - src/data/community.ts
+- [[coverCache]] - code - src/data/community.ts
+- [[deleteComment()]] - code - src/data/community.ts
+- [[fetchCommentTree()]] - code - src/data/community.ts
+- [[fetchComments()]] - code - src/data/community.ts
+- [[fetchPosts()]] - code - src/data/community.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[findByCode()]] - code - src/data/community.ts
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[getProfileCard()]] - code - src/data/community.ts
+- [[like()_1]] - code - src/components/feed/InlineComments.tsx
+- [[listeners_3]] - code - src/data/community.ts
+- [[load()_2]] - code - src/components/feed/InlineComments.tsx
+- [[load()_3]] - code - src/screens/UserScreen.tsx
+- [[nameOf()_2]] - code - src/data/community.ts
+- [[patch()]] - code - src/components/feed/InlineComments.tsx
+- [[requireAccount()]] - code - src/data/community.ts
+- [[row()_4]] - code - src/components/feed/InlineComments.tsx
+- [[sb()_5]] - code - src/data/community.ts
+- [[searchUsers()]] - code - src/data/community.ts
+- [[send()_3]] - code - src/components/feed/InlineComments.tsx
+- [[setCommentLike()]] - code - src/data/community.ts
+- [[setFollow()]] - code - src/data/community.ts
+- [[styles_47]] - code - src/components/feed/InlineComments.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,44 +54,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 48 edges to [[_COMMUNITY_Community 0]]
-- 19 edges to [[_COMMUNITY_Community 4]]
-- 13 edges to [[_COMMUNITY_Community 3]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 105]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 19 edges to [[_COMMUNITY_Community 21]]
+- 17 edges to [[_COMMUNITY_Community 86]]
+- 16 edges to [[_COMMUNITY_Community 64]]
+- 11 edges to [[_COMMUNITY_Community 43]]
+- 11 edges to [[_COMMUNITY_Community 73]]
+- 7 edges to [[_COMMUNITY_Community 103]]
+- 7 edges to [[_COMMUNITY_Community 93]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 74, connects to 24 communities
-- [[BlurView()]] - degree 29, connects to 10 communities
-- [[CardDeck.tsx]] - degree 29, connects to 8 communities
-- [[CountryPicker.tsx]] - degree 24, connects to 7 communities
-- [[SupportScreen()]] - degree 19, connects to 7 communities
+- [[community.ts]] - degree 64, connects to 17 communities
+- [[InlineComments.tsx]] - degree 33, connects to 15 communities
+- [[setFollow()]] - degree 16, connects to 8 communities
+- [[NeedAccount]] - degree 10, connects to 7 communities
+- [[InlineComments()]] - degree 13, connects to 4 communities

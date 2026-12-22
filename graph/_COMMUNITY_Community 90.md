@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 90
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_97]] - code - src/screens/onboarding/GenresStep.tsx
-- [[toggle()_5]] - code - src/screens/onboarding/GenresStep.tsx
+- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
+- [[Hit]] - code - supabase/functions/trending-sync/index.ts
+- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
+- [[admin]] - code - supabase/functions/reset-password/index.ts
+- [[cors]] - code - supabase/functions/reset-password/index.ts
+- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
+- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
+- [[json()]] - code - supabase/functions/reset-password/index.ts
+- [[mask()]] - code - supabase/functions/reset-password/index.ts
+- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
+- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
+- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
+- [[ref_npm_supabase]] - concept
+- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
+- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
+- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
+- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
+- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
+- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +34,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_90
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-
-## Top bridge nodes
-- [[GenresStep.tsx]] - degree 24, connects to 5 communities
-- [[GenresStep()]] - degree 15, connects to 3 communities
-- [[toggle()_5]] - degree 3, connects to 1 community
-- [[Pill()_1]] - degree 3, connects to 1 community

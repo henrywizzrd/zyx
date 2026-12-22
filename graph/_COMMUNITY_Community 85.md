@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 85
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[Flake()_3]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView_2]] - code - src/components/CardFrame.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()_1]] - code - src/components/kit/notch.ts
-- [[ref_react_native_masked_view_masked_view]] - concept
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_1]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[ref_shopify_react_native_skia]] - concept
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,28 +37,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 64]]
-- 9 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 26]]
+- 7 edges to [[_COMMUNITY_Community 53]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 135]]
+- 3 edges to [[_COMMUNITY_Community 140]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities
-- [[CardFrame.tsx]] - degree 32, connects to 7 communities
-- [[CardFrameOverlay()]] - degree 10, connects to 2 communities
-- [[LayeredCard]] - degree 3, connects to 2 communities
-- [[FX_SPRITES]] - degree 3, connects to 2 communities
+- [[ref_shopify_react_native_skia]] - degree 27, connects to 15 communities
+- [[backdrop.tsx]] - degree 25, connects to 10 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
+- [[smokeShader()]] - degree 8, connects to 3 communities
+- [[starryShader()]] - degree 7, connects to 3 communities

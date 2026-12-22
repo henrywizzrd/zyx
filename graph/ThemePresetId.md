@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/presets.ts"
 type: "code"
-community: "Community 54"
+community: "Community 74"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_74
 ---
 
 # ThemePresetId
@@ -22,4 +22,4 @@ tags:
 - [[presets.ts]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_74

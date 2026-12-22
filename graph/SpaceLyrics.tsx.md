@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 82"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_82
 ---
 
 # SpaceLyrics.tsx
@@ -36,11 +36,11 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[rnd()_2]] - `contains` [EXTRACTED]
+- [[rnd()_3]] - `contains` [EXTRACTED]
 - [[rx()]] - `contains` [EXTRACTED]
 - [[ry()]] - `contains` [EXTRACTED]
 - [[rz()]] - `contains` [EXTRACTED]
 - [[target()]] - `contains` [EXTRACTED]
 - [[tr()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_82

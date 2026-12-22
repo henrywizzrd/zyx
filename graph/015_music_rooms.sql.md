@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/015_music_rooms.sql"
 type: "code"
-community: "Community 23"
+community: "Community 22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_22
 ---
 
 # 015_music_rooms.sql
@@ -39,4 +39,4 @@ tags:
 - [[rooms_live_host]] - `contains` [EXTRACTED]
 - [[rooms_public_live]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_22

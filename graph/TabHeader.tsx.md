@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 49"
+community: "Community 96"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_96
 ---
 
 # TabHeader.tsx
@@ -24,13 +24,13 @@ tags:
 - [[IS_LAB]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_7]] - `contains` [EXTRACTED]
+- [[MaskedView_12]] - `contains` [EXTRACTED]
 - [[ScrollEdge()]] - `contains` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StatusVeil()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -51,10 +51,11 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_76]] - `contains` [EXTRACTED]
+- [[solidChrome()]] - `imports` [EXTRACTED]
+- [[styles_99]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `imports` [EXTRACTED]
 - [[usePerfFlags()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_96

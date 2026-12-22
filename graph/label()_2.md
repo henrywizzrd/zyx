@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/LogScreen.tsx"
+source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 46"
-location: "L116"
+community: "Community 58"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_58
 ---
 
 # label()
 
 ## Connections
-- [[LogScreen()]] - `contains` [EXTRACTED]
+- [[CreateRoomScreen()]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_58

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 97"
+community: "Community 10"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_10
 ---
 
 # DockIcon()
@@ -15,4 +15,4 @@ tags:
 - [[FloatingDock()]] - `calls` [EXTRACTED]
 - [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 146
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
+- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
+- [[onLayout()]] - code - src/components/RoomTicket.tsx
+- [[outline()]] - code - src/components/RoomTicket.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community
+- [[RoomTicket.tsx]] - degree 9, connects to 7 communities
+- [[RoomTicket()]] - degree 4, connects to 1 community

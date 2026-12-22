@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 6"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # Volume
@@ -15,6 +15,6 @@ tags:
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

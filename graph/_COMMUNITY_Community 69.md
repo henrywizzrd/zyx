@@ -1,34 +1,39 @@
 ---
 type: community
-members: 21
+members: 26
 ---
 
 # Community 69
 
-**Members:** 21 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M_1]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[release()_2]] - code - src/components/AppleDock.tsx
-- [[report()_2]] - code - src/components/JankMonitor.tsx
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[ArtistPage]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[GenreGroup]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SearchKind]] - code - src/music/ytmusic.ts
+- [[SearchResults]] - code - src/music/ytmusic.ts
+- [[SuggestItem]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[Suggestions]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()_4]] - code - src/music/ytmusic.ts
+- [[clean()]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,29 +43,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 112]]
+- 13 edges to [[_COMMUNITY_Community 118]]
+- 6 edges to [[_COMMUNITY_Community 44]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 128]]
+- 6 edges to [[_COMMUNITY_Community 136]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 
 ## Top bridge nodes
-- [[JankMonitor.tsx]] - degree 39, connects to 14 communities
-- [[useRenderProbe()]] - degree 17, connects to 8 communities
-- [[endMotion()]] - degree 14, connects to 6 communities
-- [[beginMotion()]] - degree 9, connects to 4 communities
-- [[Prof()]] - degree 6, connects to 4 communities
+- [[ytmusic.ts]] - degree 82, connects to 15 communities
+- [[getUpNext()]] - degree 4, connects to 2 communities
+- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[SuggestItem]] - degree 2, connects to 1 community
+- [[SearchResults]] - degree 2, connects to 1 community

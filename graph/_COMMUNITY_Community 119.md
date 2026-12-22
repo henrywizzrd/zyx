@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 119
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
-- [[HAND_FONT]] - code - src/theme/fonts.ts
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[fontsLoaded()]] - code - src/theme/fonts.ts
-- [[ref_expo_font]] - concept
-- [[waiting]] - code - src/theme/fonts.ts
+- [[close()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,24 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[fonts.ts]] - degree 31, connects to 13 communities
-- [[fontsLoaded()]] - degree 7, connects to 5 communities
-- [[DISPLAY_FONT]] - degree 2, connects to 1 community
-- [[HAND_FONT]] - degree 2, connects to 1 community
+- [[setBgPick()]] - degree 7, connects to 5 communities
+- [[pickRoomFile()]] - degree 5, connects to 2 communities
+- [[pickRoomPhoto()]] - degree 5, connects to 2 communities
+- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
+- [[pick()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 79"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_79
 ---
 
 # Tap.tsx
@@ -77,7 +77,7 @@ tags:
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
-- [[Props_5]] - `contains` [EXTRACTED]
+- [[Props_7]] - `contains` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -86,7 +86,7 @@ tags:
 - [[RoomCoverPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[SQUISH]] - `contains` [EXTRACTED]
+- [[SQUISH_3]] - `contains` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
@@ -101,7 +101,7 @@ tags:
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_SINK]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `contains` [EXTRACTED]
+- [[Tap()]] - `contains` [EXTRACTED]
 - [[TapHaptic]] - `contains` [EXTRACTED]
 - [[TapKind]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -129,4 +129,4 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_79

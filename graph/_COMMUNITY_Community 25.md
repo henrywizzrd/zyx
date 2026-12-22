@@ -1,56 +1,58 @@
 ---
 type: community
-members: 43
+members: 45
 ---
 
 # Community 25
 
-**Members:** 43 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[CHECKED()]] - code - src/data/backup.ts
-- [[Donation]] - code - src/data/donations.ts
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[HASH()]] - code - src/data/backup.ts
-- [[LibraryDump]] - code - src/data/db.ts
-- [[MARK()]] - code - src/data/backup.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[TopDonor]] - code - src/data/donations.ts
-- [[backup.ts]] - code - src/data/backup.ts
-- [[build()_1]] - code - src/data/donations.ts
-- [[cacheGet()]] - code - src/data/db.ts
-- [[cacheSet()]] - code - src/data/db.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[donations.ts]] - code - src/data/donations.ts
-- [[exportLibrary()]] - code - src/data/db.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[hashOf()]] - code - src/data/backup.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[inflight]] - code - src/music/genreCache.ts
-- [[key()]] - code - src/music/genreCache.ts
-- [[libraryMark()]] - code - src/data/db.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[markBackupDirty()]] - code - src/data/backup.ts
-- [[markNow()]] - code - src/data/backup.ts
-- [[mem]] - code - src/music/genreCache.ts
-- [[num()]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[quietFor()]] - code - src/data/backup.ts
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[restore()]] - code - src/data/backup.ts
-- [[restoreShared()]] - code - src/data/backup.ts
-- [[sb()_3]] - code - src/data/backup.ts
-- [[sb()_4]] - code - src/data/donations.ts
-- [[schedule()_1]] - code - src/data/backup.ts
-- [[startBackup()]] - code - src/data/backup.ts
+- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
+- [[EDGES]] - code - src/theme/ThemeProvider.tsx
+- [[LANGS]] - code - src/theme/ThemeProvider.tsx
+- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
+- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
+- [[RANGES]] - code - src/theme/ThemeProvider.tsx
+- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[TABS_1]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
+- [[clampN()]] - code - src/theme/ThemeProvider.tsx
+- [[derive()]] - code - src/theme/ThemeProvider.tsx
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
+- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
+- [[hits]] - code - src/components/glass/autoLens.ts
+- [[isAccentId()]] - code - src/theme/accents.ts
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[isLightBg()]] - code - src/theme/accents.ts
+- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
+- [[merge()]] - code - src/theme/ThemeProvider.tsx
+- [[migrate()]] - code - src/theme/ThemeProvider.tsx
+- [[migrateMaterial()]] - code - src/components/glass/materials.ts
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[noteOrientation()]] - code - src/components/rotateEnter.ts
+- [[orient()]] - code - src/theme/ThemeProvider.tsx
+- [[pick()_5]] - code - src/theme/ThemeProvider.tsx
+- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
+- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
+- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
+- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
+- [[setPopMode()]] - code - src/theme/pop.ts
+- [[setSkinMode()]] - code - src/theme/skin.ts
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
 - [[themeBridge]] - code - src/data/backup.ts
-- [[upload()]] - code - src/data/backup.ts
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
+- [[toonSeed()]] - code - src/theme/skin.ts
+- [[withCover()]] - code - src/theme/ThemeProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,36 +62,93 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 10]]
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 22]]
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 44]]
+- 23 edges to [[_COMMUNITY_Community 29]]
+- 15 edges to [[_COMMUNITY_Community 74]]
+- 12 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 131]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 135]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 89]]
 - 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
-- [[cacheGet()]] - degree 31, connects to 12 communities
-- [[cacheSet()]] - degree 26, connects to 9 communities
-- [[backup.ts]] - degree 28, connects to 7 communities
-- [[genreCache.ts]] - degree 19, connects to 6 communities
-- [[Shelf]] - degree 5, connects to 4 communities
+- [[ThemeProvider.tsx]] - degree 204, connects to 80 communities
+- [[isLightBg()]] - degree 19, connects to 10 communities
+- [[ThemeProvider()]] - degree 28, connects to 7 communities
+- [[autoLens.ts]] - degree 10, connects to 5 communities
+- [[isLens()]] - degree 9, connects to 5 communities

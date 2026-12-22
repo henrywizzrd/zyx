@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/FeedScreen.tsx"
 type: "code"
-community: "Community 49"
-location: "L1222"
+community: "Community 64"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_64
 ---
 
 # styles
 
 ## Connections
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[FeedScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 12"
-location: "L70"
+community: "Community 116"
+location: "L85"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_12
+  - graphify/INFERRED
+  - community/Community_116
 ---
 
 # set()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[Zone()]] - `contains` [EXTRACTED]
+- [[setHallLevel()]] - `indirect_call` [INFERRED]
+- [[tick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/INFERRED #community/Community_116

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_17
 ---
 
 # SearchScreen.tsx
@@ -54,7 +54,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -91,7 +91,7 @@ tags:
 - [[norm()_1]] - `contains` [EXTRACTED]
 - [[onSearchFocusRequest()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()]] - `imports` [EXTRACTED]
+- [[popEdge()_1]] - `imports` [EXTRACTED]
 - [[ref_expo_blur]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -108,7 +108,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_48]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[suggestCache]] - `contains` [EXTRACTED]
 - [[takePeopleRequest()]] - `imports` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -117,7 +117,7 @@ tags:
 - [[useDiscover()]] - `imports` [EXTRACTED]
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useDockCollapse()]] - `imports` [EXTRACTED]
-- [[useFrame()_1]] - `imports` [EXTRACTED]
+- [[useFrame()]] - `imports` [EXTRACTED]
 - [[useGenres()]] - `contains` [EXTRACTED]
 - [[useGlass()]] - `imports` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
@@ -134,4 +134,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_17

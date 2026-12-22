@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 2"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_2
 ---
 
 # HomeBento
@@ -22,4 +22,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_2

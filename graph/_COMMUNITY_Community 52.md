@@ -1,42 +1,45 @@
 ---
 type: community
-members: 29
+members: 32
 ---
 
 # Community 52
 
-**Members:** 29 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[Rgb_1]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_1]] - code - src/components/glass/backdrop.tsx
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[hex()_2]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[ref_shopify_react_native_skia]] - concept
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
-- [[to255()]] - code - src/theme/smokeTones.ts
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[cache_4]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[f()_4]] - code - src/theme/effects/leaves.ts
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_1]] - code - src/theme/effects/EffectOverlay.tsx
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,34 +49,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 101]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 8 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[ref_shopify_react_native_skia]] - degree 27, connects to 14 communities
-- [[backdrop.tsx]] - degree 25, connects to 7 communities
-- [[useCoverTint()]] - degree 14, connects to 7 communities
-- [[smokeTones.ts]] - degree 16, connects to 4 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 3 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
+- [[EffectOverlay()]] - degree 11, connects to 3 communities
+- [[drawLeaf()]] - degree 5, connects to 2 communities
+- [[makeLeafPaths()]] - degree 5, connects to 2 communities
+- [[leaves.ts]] - degree 11, connects to 1 community

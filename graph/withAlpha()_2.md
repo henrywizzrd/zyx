@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 97"
-location: "L38"
+community: "Community 24"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_24
 ---
 
 # withAlpha()
 
 ## Connections
-- [[FloatingDock()]] - `calls` [EXTRACTED]
-- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_24

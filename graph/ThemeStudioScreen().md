@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 68"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_68
 ---
 
 # ThemeStudioScreen()
@@ -20,14 +20,14 @@ tags:
 - [[MediaTile()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
-- [[Row()_2]] - `calls` [EXTRACTED]
-- [[Seg()]] - `calls` [EXTRACTED]
+- [[Row()_6]] - `calls` [EXTRACTED]
+- [[Seg()_4]] - `calls` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeShelf()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[Toggle()]] - `calls` [EXTRACTED]
+- [[Toggle()_3]] - `calls` [EXTRACTED]
 - [[ToneChip()]] - `calls` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[pickBg()]] - `contains` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[useThemeTransition()]] - `calls` [EXTRACTED]
 - [[useThrottle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,14 +1,17 @@
 ---
 type: community
-members: 1
+members: 4
 ---
 
 # Community 149
 
-**Members:** 1 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
+- [[007_trending.sql]] - code - supabase/007_trending.sql
+- [[public.trending_top()]] - code - supabase/007_trending.sql
+- [[public.trending_weekly]] - code - supabase/007_trending.sql
+- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
 
 ## Live Query (requires Dataview plugin)
 

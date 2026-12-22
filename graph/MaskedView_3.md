@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 14"
-location: "L49"
+community: "Community 13"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_13
 ---
 
 # MaskedView
 
 ## Connections
-- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_13

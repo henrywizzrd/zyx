@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 20"
-location: "L93"
+community: "Community 121"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_121
 ---
 
 # go()
 
 ## Connections
-- [[useDiscover()]] - `contains` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[close()_1]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_121

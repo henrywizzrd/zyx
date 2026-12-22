@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 129
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_4]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_2]] - code - scripts/ci/android-release-tuning.js
+- [[ref_path]] - concept
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,19 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 9, connects to 7 communities
-- [[getAudioOnce()]] - degree 6, connects to 2 communities
-- [[getAudio()]] - degree 4, connects to 2 communities
-- [[loadPreferredClient()]] - degree 3, connects to 1 community
-- [[rememberClient()]] - degree 3, connects to 1 community
+- [[ref_path]] - degree 3, connects to 2 communities
+- [[android-release-tuning.js]] - degree 8, connects to 1 community

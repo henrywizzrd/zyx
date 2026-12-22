@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 52"
+community: "Community 135"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_135
 ---
 
 # smokeTones.ts
@@ -21,7 +21,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
-- [[hex()_2]] - `contains` [EXTRACTED]
+- [[hex()]] - `contains` [EXTRACTED]
 - [[hexToRgb01()]] - `contains` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[smokePalette()]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[to255()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_135

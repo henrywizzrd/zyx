@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 102
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
+- [[Style]] - code - src/components/ThemeShelf.tsx
+- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
+- [[ref_assets_themes_cartoon_dark_webp]] - concept
+- [[ref_assets_themes_cartoon_light_webp]] - concept
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_glass_dark_webp]] - concept
+- [[ref_assets_themes_glass_light_webp]] - concept
+- [[ref_assets_themes_haze_dark_webp]] - concept
+- [[ref_assets_themes_haze_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_pop_dark_webp]] - concept
+- [[ref_assets_themes_pop_light_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +32,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 110]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[ThemeShelf.tsx]] - degree 37, connects to 14 communities

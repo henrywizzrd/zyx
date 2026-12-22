@@ -1,20 +1,19 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 27"
-location: "L122"
+community: "Community 16"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_16
 ---
 
 # pick()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[close()_2]] - `calls` [EXTRACTED]
-- [[fromFile()]] - `calls` [EXTRACTED]
-- [[fromPhone()]] - `calls` [EXTRACTED]
+- [[AuthScreen()]] - `contains` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[errText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_16

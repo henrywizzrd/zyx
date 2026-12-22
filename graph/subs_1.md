@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/liquidEpoch.ts"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 107"
-location: "L31"
+community: "Community 103"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_103
 ---
 
 # subs
 
 ## Connections
-- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_103

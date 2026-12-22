@@ -1,20 +1,17 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 12"
-location: "L82"
+community: "Community 6"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_6
 ---
 
 # at()
 
 ## Connections
-- [[css()_1]] - `calls` [EXTRACTED]
-- [[sceneOf()]] - `contains` [EXTRACTED]
-- [[tame()]] - `calls` [EXTRACTED]
-- [[toHsl()_2]] - `calls` [EXTRACTED]
+- [[Slider()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_6

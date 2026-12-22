@@ -1,21 +1,23 @@
 ---
 type: community
-members: 8
+members: 10
 ---
 
 # Community 123
 
-**Members:** 8 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_4]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_2]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[norm()]] - code - src/music/zing.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[zing.ts]] - degree 13, connects to 3 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[LyricLine]] - degree 2, connects to 1 community

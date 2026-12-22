@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/LibrarySwitch.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 0"
-location: "L167"
+community: "Community 103"
+location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_103
 ---
 
 # styles
 
 ## Connections
-- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_103

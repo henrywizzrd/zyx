@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 7"
-location: "L456"
+community: "Community 80"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_80
 ---
 
 # styles
 
 ## Connections
-- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_80

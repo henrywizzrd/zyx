@@ -1,20 +1,21 @@
 ---
 type: community
-members: 7
+members: 8
 ---
 
 # Community 133
 
-**Members:** 7 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
+- [[nameOf()_1]] - code - src/screens/AppIconScreen.tsx
+- [[pick()_1]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[AppIconScreen()]] - degree 17, connects to 5 communities
+- [[pick()_1]] - degree 6, connects to 2 communities
+- [[wordIconId()]] - degree 5, connects to 1 community
+- [[iconTile()]] - degree 5, connects to 1 community
+- [[appIconPending()]] - degree 3, connects to 1 community

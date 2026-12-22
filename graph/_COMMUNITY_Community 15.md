@@ -1,71 +1,65 @@
 ---
 type: community
-members: 58
+members: 52
 ---
 
 # Community 15
 
-**Members:** 58 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Active]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
-- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
-- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Status]] - code - src/data/rooms.ts
-- [[Sync()]] - code - src/components/RoomSync.tsx
-- [[activeSubs]] - code - src/data/rooms.ts
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[create()]] - code - src/components/CreateRoomPopup.tsx
-- [[createRoom()]] - code - src/data/rooms.ts
-- [[endLive()]] - code - src/data/rooms.ts
-- [[entries]] - code - src/data/rooms.ts
-- [[entry()]] - code - src/data/rooms.ts
-- [[getActiveRoom()]] - code - src/data/rooms.ts
-- [[goLive()_1]] - code - src/screens/CreateRoomScreen.tsx
-- [[hostControl()]] - code - src/data/rooms.ts
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[isReaction()]] - code - src/data/rooms.ts
-- [[joinRoomByCode()]] - code - src/data/rooms.ts
-- [[learnClock()]] - code - src/data/rooms.ts
-- [[leaveRoom()]] - code - src/data/rooms.ts
-- [[listPublicRooms()]] - code - src/data/rooms.ts
-- [[loadMembers()]] - code - src/data/rooms.ts
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[notify()]] - code - src/data/rooms.ts
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[open()_3]] - code - src/data/rooms.ts
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[release()]] - code - src/data/rooms.ts
-- [[roomEnded()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[rooms.ts]] - code - src/data/rooms.ts
-- [[sb()_1]] - code - src/data/rooms.ts
-- [[send()_2]] - code - src/components/RoomPopups.tsx
-- [[send()_3]] - code - src/screens/RoomScreen.tsx
-- [[sendMessage()]] - code - src/data/rooms.ts
-- [[setActive()]] - code - src/data/rooms.ts
-- [[setRoomCover()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[song()]] - code - src/screens/RoomScreen.tsx
-- [[toMember()]] - code - src/data/rooms.ts
-- [[toMessage()]] - code - src/data/rooms.ts
-- [[toRoom()]] - code - src/data/rooms.ts
-- [[tracksOfLocal()]] - code - src/data/rooms.ts
-- [[uploadTracks()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[BACK]] - code - src/screens/FireplacePlayer.tsx
+- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
+- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
+- [[COVER]] - code - src/screens/FireplacePlayer.tsx
+- [[CUT]] - code - src/screens/FireplacePlayer.tsx
+- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
+- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()]] - code - src/screens/FireplacePlayer.tsx
+- [[FB]] - code - src/screens/FireplacePlayer.tsx
+- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
+- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
+- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
+- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[candle()]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()]] - code - src/screens/FireplacePlayer.tsx
+- [[drop()]] - code - src/screens/FireplacePlayer.tsx
+- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
+- [[flames()]] - code - src/screens/FireplacePlayer.tsx
+- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[ref_assets_cartoon_door_jpg]] - concept
+- [[ref_assets_cartoon_fp_btns_on_png]] - concept
+- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
+- [[ref_assets_cartoon_fp_btns_play_png]] - concept
+- [[ref_assets_cartoon_fp_logs_png]] - concept
+- [[ref_assets_cartoon_fp_room_jpg]] - concept
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxhand_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[release()]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_22]] - code - src/screens/FireplacePlayer.tsx
+- [[tear()]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,39 +69,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 - 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[rooms.ts]] - degree 68, connects to 14 communities
-- [[RoomScreen()]] - degree 36, connects to 13 communities
-- [[RoomSync.tsx]] - degree 18, connects to 8 communities
-- [[playClock]] - degree 7, connects to 6 communities
-- [[joinRoomByCode()]] - degree 14, connects to 5 communities
+- [[FireplacePlayer.tsx]] - degree 72, connects to 25 communities
+- [[FireplaceNowPlaying()]] - degree 34, connects to 11 communities
+- [[CloseZone()]] - degree 13, connects to 5 communities
+- [[loadFonts()]] - degree 12, connects to 2 communities
+- [[btn()_2]] - degree 4, connects to 1 community

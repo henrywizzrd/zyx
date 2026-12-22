@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 34"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_34
 ---
 
 # SmartImage()
@@ -32,7 +32,7 @@ tags:
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `calls` [EXTRACTED]
+- [[Cover()]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
@@ -104,10 +104,10 @@ tags:
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[card()_2]] - `calls` [EXTRACTED]
-- [[cell()]] - `calls` [EXTRACTED]
-- [[cover()_3]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
+- [[cell()_3]] - `calls` [EXTRACTED]
+- [[cover()_1]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_34

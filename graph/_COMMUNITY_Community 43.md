@@ -1,47 +1,48 @@
 ---
 type: community
-members: 34
+members: 35
 ---
 
 # Community 43
 
-**Members:** 34 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[cache_3]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[f()_5]] - code - src/theme/effects/leaves.ts
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[AttachKind]] - code - src/data/social.ts
+- [[Attachment]] - code - src/data/social.ts
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[Author]] - code - src/data/social.ts
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[Counts]] - code - src/components/ProfileFeed.tsx
+- [[POST_MAX]] - code - src/data/social.ts
+- [[PostComposer()]] - code - src/components/PostComposer.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
+- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
+- [[Tab_4]] - code - src/components/ProfileFeed.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[createPost()]] - code - src/data/social.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[empty()]] - code - src/components/ProfileFeed.tsx
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()_1]] - code - src/data/social.ts
+- [[popInner()]] - code - src/theme/pop.ts
+- [[post()]] - code - src/components/PostComposer.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_7]] - code - src/data/social.ts
+- [[social.ts]] - code - src/data/social.ts
+- [[styles_54]] - code - src/components/PostComposer.tsx
+- [[styles_55]] - code - src/components/ProfileFeed.tsx
+- [[syncPosts()]] - code - src/data/social.ts
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[useProfile()]] - code - src/data/profile.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,15 +52,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 52]]
+- 24 edges to [[_COMMUNITY_Community 21]]
+- 22 edges to [[_COMMUNITY_Community 26]]
+- 16 edges to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 64]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 86]]
+- 9 edges to [[_COMMUNITY_Community 62]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 93]]
+- 6 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 105]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 4 communities
-- [[drawLeaf()]] - degree 5, connects to 2 communities
-- [[makeLeafPaths()]] - degree 5, connects to 2 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
-- [[drawFlake()]] - degree 5, connects to 2 communities
+- [[PostComposer.tsx]] - degree 53, connects to 24 communities
+- [[ProfileFeed.tsx]] - degree 45, connects to 24 communities
+- [[currentAccount()]] - degree 81, connects to 21 communities
+- [[useProfile()]] - degree 41, connects to 15 communities
+- [[social.ts]] - degree 41, connects to 14 communities

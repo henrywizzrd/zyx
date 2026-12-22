@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/screens/onboarding/NeedleStep.tsx"
 type: "code"
-community: "Community 24"
-location: "L170"
+community: "Community 37"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_37
 ---
 
 # styles
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
+- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_37

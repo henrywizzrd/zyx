@@ -1,9 +1,9 @@
 # Progress
 
-## Where it stands (2026-12-23, 02:55)
+## Where it stands (2026-12-23, 03:10)
 
-- `lab` is at `e3921b0b`, everything is pushed (2026-12-23, 02:50). `graph/` is built from it.
-- Styles on Lab: Default (glass), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
+- `lab` is at `464bb0a0`, everything is pushed (2026-12-23, 03:10). `graph/` is built from it.
+- Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
 - ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.
@@ -17,6 +17,11 @@
 4. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: new Default theme
+- Style id `haze` (`464bb0a0`), shown as Default: flat cards, live blur only on what floats (`src/components/kit/HazeFill.tsx`, reached through `SkinFill`). Palette in `src/theme/skin.ts`; light, dark, system and button colour are shared with the glass style. `solidChrome()` = flat styles whose chrome is a solid block (not Haze).
+- New installs open with it and with the Apple dock (`defaultTheme.ts`); saved themes are kept. The old glass Default (id still `glass`) is named "In development" and stands last on the shelf.
+- Android 12+: the pages are wrapped in the blur target while Haze is on (`seeDock` in `App.tsx`); buttons inside a page and older Android get a nearly solid sheet. Not measured on a phone.
 
 ### 2026-12-23: less lag, lighter backup
 - Database trigger `limit_library_backup` (`supabase/026_library_backup_limit.sql`, applied): a save that differs only in history, tracks or theme is skipped within 30 minutes of the last one. First 19 minutes: 48 writes for about 197 requests. `library_backups` had been 82% of the write log since 2026-12-19; not proven to be what brought the server down.

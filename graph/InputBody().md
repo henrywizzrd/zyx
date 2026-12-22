@@ -1,22 +1,22 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 13"
 location: "L646"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_13
 ---
 
 # InputBody()
 
 ## Connections
 - [[ActionSheet.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
 - [[submit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_13

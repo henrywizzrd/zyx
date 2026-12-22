@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 120"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_120
 ---
 
 # QueueSheet.tsx
@@ -16,7 +16,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
 - [[BlurView()]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DarkGlass()]] - `imports` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HeardItem]] - `imports` [EXTRACTED]
-- [[MaskedView_8]] - `contains` [EXTRACTED]
+- [[MaskedView_3]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueItem]] - `imports` [EXTRACTED]
@@ -34,11 +34,11 @@ tags:
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderableScrollView()]] - `imports` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_3]] - `contains` [EXTRACTED]
-- [[Sheet()_1]] - `indirect_call` [INFERRED]
+- [[SPRING_1]] - `contains` [EXTRACTED]
+- [[Sheet()]] - `indirect_call` [INFERRED]
 - [[SheetProps]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -60,7 +60,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_79]] - `contains` [EXTRACTED]
+- [[styles_16]] - `contains` [EXTRACTED]
 - [[subscribeOpen()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_120

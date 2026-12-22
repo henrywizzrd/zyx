@@ -1,31 +1,34 @@
 ---
 type: community
-members: 18
+members: 21
 ---
 
 # Community 80
 
-**Members:** 18 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
-- [[ToonBackground()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
-- [[toonDark()]] - code - src/theme/skin.ts
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
+- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
+- [[Count()]] - code - src/components/Count.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[isPremiumFrame()]] - code - src/data/frames.ts
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[ownedFrames()]] - code - src/data/frames.ts
+- [[rise()]] - code - src/components/Count.tsx
+- [[styles_86]] - code - src/components/StreakAvatar.tsx
+- [[styles_87]] - code - src/screens/BordersScreen.tsx
+- [[useFrame()_1]] - code - src/data/frames.ts
+- [[useStreak()]] - code - src/data/streak.ts
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,25 +38,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 66]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 26]]
+- 11 edges to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 60]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 127]]
 - 3 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 26, connects to 8 communities
-- [[PageBackdrop()]] - degree 12, connects to 5 communities
-- [[ref_expo_image]] - degree 7, connects to 5 communities
-- [[toonDark()]] - degree 5, connects to 3 communities
-- [[FadeLayer()]] - degree 4, connects to 3 communities
+- [[BordersScreen.tsx]] - degree 45, connects to 24 communities
+- [[StreakAvatar.tsx]] - degree 41, connects to 19 communities
+- [[useStreak()]] - degree 17, connects to 9 communities
+- [[BordersScreen()]] - degree 19, connects to 8 communities
+- [[RingAvatar()]] - degree 11, connects to 6 communities

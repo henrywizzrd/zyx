@@ -1,19 +1,21 @@
 ---
-source_file: "src/data/deviceReport.ts"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 46"
-location: "L11"
+community: "Community 62"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_62
 ---
 
 # sb()
 
 ## Connections
-- [[deviceReport.ts]] - `contains` [EXTRACTED]
-- [[reportDevice()]] - `calls` [EXTRACTED]
+- [[fetchNotifications()]] - `calls` [EXTRACTED]
+- [[markAllRead()]] - `calls` [EXTRACTED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
+- [[refreshUnread()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_62

@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 40"
-location: "L421"
+community: "Community 45"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_45
 ---
 
 # finish()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
-- [[crumb()]] - `calls` [EXTRACTED]
+- [[leaveWorklet()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_45

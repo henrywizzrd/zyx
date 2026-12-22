@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/mock.ts"
 type: "code"
-community: "Community 61"
+community: "Community 1"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_1
 ---
 
 # genres
@@ -15,4 +15,4 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_1

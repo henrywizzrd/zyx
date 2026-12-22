@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 58"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_10
 ---
 
 # AppleDock.tsx
@@ -16,7 +16,7 @@ tags:
 - [[AppleDock()]] - `contains` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[BaseCell()]] - `contains` [EXTRACTED]
-- [[Cell()_1]] - `contains` [EXTRACTED]
+- [[Cell()]] - `contains` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DockGlyph()]] - `imports` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -25,20 +25,20 @@ tags:
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LABELS]] - `imports` [EXTRACTED]
-- [[LENS_1]] - `contains` [EXTRACTED]
+- [[LENS]] - `contains` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
-- [[SNAP_1]] - `contains` [EXTRACTED]
-- [[SQUISH_2]] - `contains` [EXTRACTED]
+- [[SNAP]] - `contains` [EXTRACTED]
+- [[SQUISH]] - `contains` [EXTRACTED]
 - [[SkipGlyph()]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SnowLayer()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tab_3]] - `contains` [EXTRACTED]
+- [[Tab_1]] - `contains` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -72,7 +72,8 @@ tags:
 - [[setDockCollapsed()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_82]] - `contains` [EXTRACTED]
+- [[solidChrome()]] - `imports` [EXTRACTED]
+- [[styles_4]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[toonSky()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
@@ -80,4 +81,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_10

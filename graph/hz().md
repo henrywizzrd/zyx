@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 98"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_98
 ---
 
 # hz()
@@ -15,4 +15,4 @@ tags:
 - [[EqualizerPanel()]] - `calls` [EXTRACTED]
 - [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_98

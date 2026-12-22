@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 125"
+community: "Community 87"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_87
 ---
 
 # RoomIcon()
@@ -21,6 +21,6 @@ tags:
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[TabIcon()_1]] - `calls` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
-- [[line()]] - `calls` [EXTRACTED]
+- [[line()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_87

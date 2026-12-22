@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 86"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_86
 ---
 
 # InlineHandle
@@ -17,4 +17,4 @@ tags:
 - [[InlineComments.tsx]] - `contains` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_86

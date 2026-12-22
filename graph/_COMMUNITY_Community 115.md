@@ -8,18 +8,18 @@ members: 12
 **Members:** 12 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
+- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
+- [[CropRect]] - code - src/components/CoverCropper.tsx
+- [[SPRING]] - code - src/components/CoverCropper.tsx
+- [[band()]] - code - src/components/CoverCropper.tsx
+- [[begin()]] - code - src/components/CoverCropper.tsx
+- [[clamp()]] - code - src/components/CoverCropper.tsx
+- [[done()]] - code - src/components/CoverCropper.tsx
+- [[draw()]] - code - src/components/CoverCropper.tsx
+- [[end()]] - code - src/components/CoverCropper.tsx
+- [[settle()_1]] - code - src/components/CoverCropper.tsx
+- [[styles_12]] - code - src/components/CoverCropper.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,14 +29,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[CoverCropper.tsx]] - degree 23, connects to 15 communities
+- [[CoverCropper()]] - degree 16, connects to 5 communities

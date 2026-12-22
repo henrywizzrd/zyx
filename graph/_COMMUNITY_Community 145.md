@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 145
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[NativeIcons]] - code - src/data/appIcons.ts
+- [[dot-onClose()_2]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
-- [[NativeIcons]] - degree 3, connects to 1 community
+- [[Props_2]] - degree 4, connects to 1 community

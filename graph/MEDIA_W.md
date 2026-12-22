@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 34"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_34
 ---
 
 # MEDIA_W
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_34

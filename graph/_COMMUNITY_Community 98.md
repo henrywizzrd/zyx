@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 98
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES_1]] - code - src/data/country.ts
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[country.ts]] - code - src/data/country.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[getCountry()]] - code - src/data/country.ts
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[regionLabel()]] - code - src/data/country.ts
-- [[subs_26]] - code - src/data/country.ts
+- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
+- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/EqualizerPanel.tsx
+- [[n()_1]] - code - src/components/EqualizerPanel.tsx
+- [[set()_8]] - code - src/components/EqualizerPanel.tsx
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[styles_100]] - code - src/components/EqualizerPanel.tsx
+- [[tick()_2]] - code - src/components/EqualizerPanel.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,26 +34,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[country.ts]] - degree 28, connects to 11 communities
-- [[deviceRegion.ts]] - degree 9, connects to 5 communities
-- [[regionLabel()]] - degree 7, connects to 4 communities
-- [[getCountry()]] - degree 9, connects to 3 communities
-- [[deviceCountry()]] - degree 8, connects to 3 communities
+- [[EqualizerPanel.tsx]] - degree 29, connects to 12 communities
+- [[EqualizerPanel()]] - degree 13, connects to 3 communities
+- [[eqGains()]] - degree 6, connects to 2 communities
+- [[setEqBand()]] - degree 6, connects to 2 communities
+- [[setEqKind()]] - degree 4, connects to 2 communities

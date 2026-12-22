@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/OfflineBanner.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L37"
+community: "Community 11"
+location: "L1434"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_11
 ---
 
 # styles
 
 ## Connections
-- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_11

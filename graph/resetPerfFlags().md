@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 45"
+community: "Community 50"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_50
 ---
 
 # resetPerfFlags()
@@ -17,4 +17,4 @@ tags:
 - [[perfFlags.ts]] - `contains` [EXTRACTED]
 - [[save()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_50

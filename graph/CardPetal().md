@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 54"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_54
 ---
 
 # CardPetal()
@@ -15,4 +15,4 @@ tags:
 - [[CardFrame.tsx]] - `contains` [EXTRACTED]
 - [[LayeredCardView()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_54

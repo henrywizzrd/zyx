@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 144
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[pick()_1]] - code - src/screens/AlexScreen.tsx
-- [[rename()_1]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs_6]] - code - scripts/ci/build-number.js
+- [[j_3]] - code - scripts/ci/build-number.js
+- [[n]] - code - scripts/ci/build-number.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,11 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[setAlexLook()]] - degree 5, connects to 3 communities
-- [[pick()_1]] - degree 2, connects to 1 community
-- [[rename()_1]] - degree 2, connects to 1 community
+- [[build-number.js]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/001_init.sql"
 type: "code"
-community: "Community 102"
+community: "Community 107"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_107
 ---
 
 # posts_user_time
@@ -15,4 +15,4 @@ tags:
 - [[001_init.sql]] - `contains` [EXTRACTED]
 - [[public.posts]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_107

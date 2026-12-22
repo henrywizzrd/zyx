@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 3"
-location: "L157"
+community: "Community 12"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_12
 ---
 
 # open()
 
 ## Connections
-- [[RoomsPanel()]] - `contains` [EXTRACTED]
-- [[joinRoomByCode()]] - `calls` [EXTRACTED]
+- [[MomentsSection()]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_12

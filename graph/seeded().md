@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/scenes.ts"
 type: "code"
-community: "Community 134"
+community: "Community 140"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_134
+  - community/Community_140
 ---
 
 # seeded()
@@ -16,4 +16,4 @@ tags:
 - [[meteorSkySvg()]] - `calls` [EXTRACTED]
 - [[scenes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_134
+#graphify/code #graphify/EXTRACTED #community/Community_140

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 13"
+community: "Community 7"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_7
 ---
 
 # ref_assets_alex_eyes_heart_510_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[alex.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Community_7

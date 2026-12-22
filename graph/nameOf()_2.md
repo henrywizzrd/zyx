@@ -1,17 +1,22 @@
 ---
-source_file: "src/components/ThemeShelf.tsx"
+source_file: "src/data/community.ts"
 type: "code"
-community: "Community 4"
-location: "L110"
+community: "Community 35"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_35
 ---
 
 # nameOf()
 
 ## Connections
-- [[ThemeShelf()]] - `contains` [EXTRACTED]
+- [[community.ts]] - `contains` [EXTRACTED]
+- [[fetchComments()]] - `calls` [EXTRACTED]
+- [[fetchPosts()]] - `calls` [EXTRACTED]
+- [[getMyFollowers()]] - `calls` [EXTRACTED]
+- [[getProfileCard()]] - `calls` [EXTRACTED]
+- [[searchUsers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_35

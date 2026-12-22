@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 81"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_84
 ---
 
 # skin.ts
@@ -36,6 +36,7 @@ tags:
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[HazeFill.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
@@ -77,6 +78,8 @@ tags:
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[cache_5]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
+- [[haze()]] - `contains` [EXTRACTED]
+- [[isHaze()]] - `contains` [EXTRACTED]
 - [[isMat()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `contains` [EXTRACTED]
 - [[isToon()]] - `contains` [EXTRACTED]
@@ -91,10 +94,11 @@ tags:
 - [[shadeHex()]] - `contains` [EXTRACTED]
 - [[skinMode]] - `contains` [EXTRACTED]
 - [[skinPalette()]] - `contains` [EXTRACTED]
+- [[solidChrome()]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[toonDark()]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `contains` [EXTRACTED]
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_84

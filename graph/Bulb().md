@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 54"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_54
 ---
 
 # Bulb()
@@ -15,4 +15,4 @@ tags:
 - [[CardFrame.tsx]] - `contains` [EXTRACTED]
 - [[CardFrameOverlay()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_54

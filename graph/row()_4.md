@@ -1,24 +1,22 @@
 ---
-source_file: "src/components/RoomPopups.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 3"
-location: "L71"
+community: "Community 35"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_35
 ---
 
 # row()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
-- [[ChatPanel()]] - `contains` [EXTRACTED]
-- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[InlineComments()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[alpha()_1]] - `calls` [EXTRACTED]
-- [[hhmm()]] - `calls` [EXTRACTED]
-- [[sameGroup()]] - `calls` [EXTRACTED]
-- [[sig()]] - `calls` [EXTRACTED]
+- [[like()_1]] - `calls` [EXTRACTED]
+- [[row()_4]] - `calls` [EXTRACTED]
+- [[timeAgo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_35

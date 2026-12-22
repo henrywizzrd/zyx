@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 76"
+community: "Community 91"
 location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_91
 ---
 
 # AppleDock()
@@ -14,14 +14,14 @@ tags:
 ## Connections
 - [[AppleDock.tsx]] - `contains` [EXTRACTED]
 - [[BaseCell()]] - `calls` [EXTRACTED]
-- [[Cell()_1]] - `calls` [EXTRACTED]
+- [[Cell()]] - `calls` [EXTRACTED]
 - [[DockGlyph()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SnowLayer()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[amBottom()]] - `calls` [EXTRACTED]
 - [[armHold()]] - `contains` [EXTRACTED]
@@ -31,10 +31,11 @@ tags:
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `indirect_call` [INFERRED]
 - [[openFromMini()_2]] - `contains` [EXTRACTED]
-- [[pick()_8]] - `contains` [EXTRACTED]
+- [[pick()_10]] - `contains` [EXTRACTED]
 - [[prewarmPlayer()]] - `indirect_call` [INFERRED]
 - [[release()_2]] - `contains` [EXTRACTED]
 - [[setDockCollapsed()]] - `calls` [EXTRACTED]
+- [[solidChrome()]] - `calls` [EXTRACTED]
 - [[squish()_2]] - `contains` [EXTRACTED]
 - [[startLensUI()]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
@@ -43,4 +44,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_91

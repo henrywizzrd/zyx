@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 66"
+community: "Community 25"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_25
 ---
 
 # isAccentId()
@@ -15,6 +15,7 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[accents.ts]] - `contains` [EXTRACTED]
 - [[derive()]] - `calls` [EXTRACTED]
+- [[hazeSeed()]] - `calls` [EXTRACTED]
 - [[sanitize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -1,46 +1,47 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Community 45
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/perfFlags.ts
-- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
-- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
-- [[Meter()]] - code - src/debug/FpsMeter.tsx
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[col()]] - code - src/debug/FpsMeter.tsx
-- [[flags_3]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()_1]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
-- [[set()_5]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state]] - code - src/debug/bench.ts
-- [[styles_75]] - code - src/debug/FpsMeter.tsx
-- [[subs_15]] - code - src/debug/bench.ts
-- [[subs_16]] - code - src/debug/perfFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[useBench()]] - code - src/debug/bench.ts
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[finish()_3]] - code - src/nav/SwipeBack.tsx
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTick()]] - code - src/components/JankMonitor.tsx
+- [[justResumed()]] - code - src/data/applog.ts
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[loop()_1]] - code - src/data/applog.ts
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[report()_1]] - code - src/components/JankMonitor.tsx
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[where()]] - code - src/components/JankMonitor.tsx
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,24 +51,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 11 edges to [[_COMMUNITY_Community 67]]
+- 7 edges to [[_COMMUNITY_Community 83]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 11 communities
-- [[bench.ts]] - degree 26, connects to 6 communities
-- [[usePerfFlags()]] - degree 13, connects to 6 communities
-- [[FpsMeter.tsx]] - degree 16, connects to 3 communities
-- [[runBench()]] - degree 8, connects to 3 communities
+- [[SwipeBack.tsx]] - degree 44, connects to 30 communities
+- [[JankMonitor.tsx]] - degree 39, connects to 17 communities
+- [[endMotion()]] - degree 14, connects to 5 communities
+- [[checkFrameLoop()]] - degree 8, connects to 3 communities
+- [[SwipeBack()]] - degree 8, connects to 3 communities

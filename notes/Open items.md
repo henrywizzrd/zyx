@@ -14,3 +14,4 @@
 - Supabase stopped taking connections on 2026-12-23 at 00:53 (every request failed; even a size query took 15 s just before). A restart from the dashboard at 01:39 brought it back. Cause not known; the second time after 2026-12-19.
 - An Android client that is in no branch of this repo writes a `native` part into `library_backups` (10 accounts). Ask the owner whose it is.
 - Rotation and song change still redraw a lot; next targets for lag. A log from a real Android phone is wanted.
+- Haze on a real phone: blur strength on iOS, cost of the live dock blur on Android 12+. No photo or video background in it yet.

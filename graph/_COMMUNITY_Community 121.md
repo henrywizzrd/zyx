@@ -1,22 +1,24 @@
 ---
 type: community
-members: 9
+members: 11
 ---
 
 # Community 121
 
-**Members:** 9 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[rng()]] - code - src/components/kit/ToonSnow.tsx
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_41]] - code - src/components/kit/ToonSnow.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[card()_1]] - code - src/components/AccountDrawer.tsx
+- [[close()_1]] - code - src/components/AccountDrawer.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
+- [[finish()]] - code - src/components/AccountDrawer.tsx
+- [[go()_1]] - code - src/components/AccountDrawer.tsx
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
+- [[row()]] - code - src/components/AccountDrawer.tsx
+- [[tile()]] - code - src/components/AccountDrawer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +28,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[ToonSnow.tsx]] - degree 27, connects to 10 communities
-- [[FallingSnow()]] - degree 4, connects to 1 community
-- [[SnowCap]] - degree 3, connects to 1 community
+- [[AccountDrawer()]] - degree 31, connects to 13 communities
+- [[tile()]] - degree 8, connects to 3 communities
+- [[mini()]] - degree 6, connects to 2 communities
+- [[row()]] - degree 2, connects to 1 community

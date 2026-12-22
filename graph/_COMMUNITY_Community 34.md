@@ -1,51 +1,50 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 34
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_6]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[dot-onPress()_3]] - code - src/components/kit/HeroPager.tsx
+- [[dot-onPress()_4]] - code - src/components/PlaylistRows.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[GridTile()]] - code - src/screens/SectionScreen.tsx
+- [[Hero()]] - code - src/screens/SectionScreen.tsx
+- [[HeroCard()]] - code - src/components/search/SearchDiscover.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[PlaylistRowItem]] - code - src/components/PlaylistRows.tsx
+- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
+- [[PlaylistRows.tsx]] - code - src/components/PlaylistRows.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[SmartImage()]] - code - src/components/Cover.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
+- [[coverEdge()]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[coverWell()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[onImagePill()]] - code - src/components/kit/pill.ts
+- [[onImageText()]] - code - src/components/kit/pill.ts
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[styles_41]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_42]] - code - src/components/kit/HeroPager.tsx
+- [[styles_43]] - code - src/components/kit/MediaCard.tsx
+- [[styles_44]] - code - src/components/kit/PickCard.tsx
+- [[styles_45]] - code - src/components/kit/RecentCard.tsx
+- [[styles_46]] - code - src/components/PlaylistRows.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,29 +54,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 30]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 41 edges to [[_COMMUNITY_Community 2]]
+- 33 edges to [[_COMMUNITY_Community 13]]
+- 21 edges to [[_COMMUNITY_Community 44]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 36]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 125]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 54, connects to 13 communities
-- [[download()]] - degree 12, connects to 5 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[removeDownload()]] - degree 8, connects to 3 communities
-- [[useDownloads()]] - degree 6, connects to 3 communities
+- [[SmartImage()]] - degree 97, connects to 33 communities
+- [[ArtistCard.tsx]] - degree 24, connects to 13 communities
+- [[HeroPager.tsx]] - degree 21, connects to 12 communities
+- [[pill.ts]] - degree 24, connects to 11 communities
+- [[MediaCard.tsx]] - degree 19, connects to 10 communities

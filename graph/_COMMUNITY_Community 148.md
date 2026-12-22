@@ -1,15 +1,17 @@
 ---
 type: community
-members: 2
+members: 4
 ---
 
 # Community 148
 
-**Members:** 2 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
-- [[public.app_gate]] - code - supabase/010_app_gate.sql
+- [[dot-label()]] - code - src/screens/LogOverview.tsx
+- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
+- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
+- [[Props_1]] - code - src/screens/LogOverview.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +19,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_148
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 2]]
+
+## Top bridge nodes
+- [[Props_1]] - degree 4, connects to 1 community

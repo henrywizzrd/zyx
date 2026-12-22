@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 66"
-location: "L151"
+community: "Community 25"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_25
 ---
 
 # sanitize()
@@ -23,4 +23,4 @@ tags:
 - [[rebaseAppFile()]] - `calls` [EXTRACTED]
 - [[sanitizePop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_25

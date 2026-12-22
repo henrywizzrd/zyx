@@ -1,30 +1,33 @@
 ---
 type: community
-members: 17
+members: 20
 ---
 
 # Community 86
 
-**Members:** 17 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_12]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
+- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[alexReact()]] - code - src/data/alexEyes.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[styles_90]] - code - src/components/feed/LoopPost.tsx
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,21 +37,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 17 edges to [[_COMMUNITY_Community 35]]
+- 16 edges to [[_COMMUNITY_Community 21]]
+- 11 edges to [[_COMMUNITY_Community 64]]
+- 10 edges to [[_COMMUNITY_Community 43]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[social.ts]] - degree 41, connects to 10 communities
-- [[syncPosts()]] - degree 9, connects to 2 communities
-- [[deletePost()]] - degree 8, connects to 2 communities
-- [[createPost()]] - degree 7, connects to 2 communities
-- [[useMyPosts()]] - degree 5, connects to 2 communities
+- [[LoopPost.tsx]] - degree 68, connects to 30 communities
+- [[LoopPost]] - degree 35, connects to 11 communities
+- [[alexReact()]] - degree 12, connects to 6 communities
+- [[useOpenAttachment()]] - degree 10, connects to 6 communities
+- [[getPlaylist()]] - degree 11, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 66"
-location: "L187"
+community: "Community 6"
+location: "L212"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_6
 ---
 
 # skinPalette()
@@ -19,10 +19,11 @@ tags:
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[cartoon()]] - `calls` [EXTRACTED]
 - [[derive()]] - `calls` [EXTRACTED]
+- [[haze()]] - `calls` [EXTRACTED]
 - [[makePal()]] - `calls` [EXTRACTED]
 - [[material()]] - `calls` [EXTRACTED]
 - [[playerSkin()]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[usePal()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_6

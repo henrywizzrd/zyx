@@ -1,25 +1,26 @@
 ---
 type: community
-members: 12
+members: 13
 ---
 
 # Community 112
 
-**Members:** 12 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallPanel()]] - code - src/components/HallPanel.tsx
-- [[HallPanel.tsx]] - code - src/components/HallPanel.tsx
-- [[Zone()]] - code - src/components/HallPanel.tsx
-- [[n()]] - code - src/components/HallPanel.tsx
-- [[set()]] - code - src/components/HallPanel.tsx
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[styles_37]] - code - src/components/HallPanel.tsx
-- [[tick()]] - code - src/components/HallPanel.tsx
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[yOf()]] - code - src/components/HallPanel.tsx
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getCollection()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,18 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 14 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 
 ## Top bridge nodes
-- [[HallPanel.tsx]] - degree 21, connects to 7 communities
-- [[HallPanel()]] - degree 9, connects to 2 communities
-- [[setHallLevel()]] - degree 5, connects to 2 communities
-- [[useHall()]] - degree 3, connects to 1 community
-- [[HallKey]] - degree 2, connects to 1 community
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getCollection()]] - degree 8, connects to 2 communities
+- [[searchMusic()]] - degree 6, connects to 2 communities
+- [[artistsOf()]] - degree 5, connects to 2 communities
+- [[getArtist()]] - degree 5, connects to 2 communities

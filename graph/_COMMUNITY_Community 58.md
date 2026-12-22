@@ -1,39 +1,43 @@
 ---
 type: community
-members: 26
+members: 30
 ---
 
 # Community 58
 
-**Members:** 26 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[Cell()_1]] - code - src/components/AppleDock.tsx
-- [[LENS_1]] - code - src/components/AppleDock.tsx
-- [[SNAP_1]] - code - src/components/AppleDock.tsx
-- [[SNAP_2]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_2]] - code - src/components/AppleDock.tsx
-- [[SQUISH_3]] - code - src/components/AppleDockLand.tsx
-- [[Tab_3]] - code - src/components/AppleDock.tsx
-- [[Tab_4]] - code - src/components/AppleDockLand.tsx
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[amBottom()]] - code - src/components/AppleDock.tsx
-- [[amEndPadding()]] - code - src/components/AppleDock.tsx
-- [[lastRef]] - code - src/components/AppleDock.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
-- [[playerProgress]] - code - src/components/PlayerTransition.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
-- [[styles_82]] - code - src/components/AppleDock.tsx
-- [[styles_83]] - code - src/components/AppleDockLand.tsx
+- [[AText]] - code - src/components/T.tsx
+- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
+- [[CloseIcon()]] - code - src/components/PopKit.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
+- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[PopInput()]] - code - src/components/PopKit.tsx
+- [[PopKit.tsx]] - code - src/components/PopKit.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[TextInput()]] - code - src/components/T.tsx
+- [[canCopy()]] - code - src/components/PopKit.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
+- [[copyText()]] - code - src/components/PopKit.tsx
+- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
+- [[label()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[label()_2]] - code - src/screens/CreateRoomScreen.tsx
+- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[popMode]] - code - src/theme/pop.ts
+- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[squareRadius()]] - code - src/components/Glass.tsx
+- [[styles_66]] - code - src/components/PopKit.tsx
+- [[styles_67]] - code - src/screens/CreateRoomScreen.tsx
+- [[toggle()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_2]] - code - src/screens/CreateRoomScreen.tsx
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,36 +47,79 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 76]]
-- 8 edges to [[_COMMUNITY_Community 106]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 113]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 23 edges to [[_COMMUNITY_Community 56]]
+- 23 edges to [[_COMMUNITY_Community 75]]
+- 22 edges to [[_COMMUNITY_Community 2]]
+- 19 edges to [[_COMMUNITY_Community 13]]
+- 15 edges to [[_COMMUNITY_Community 44]]
+- 14 edges to [[_COMMUNITY_Community 24]]
+- 12 edges to [[_COMMUNITY_Community 26]]
+- 12 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 38]]
+- 11 edges to [[_COMMUNITY_Community 64]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 78]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 43]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 119]]
+- 5 edges to [[_COMMUNITY_Community 124]]
+- 5 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 60]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 146]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[AppleDock.tsx]] - degree 67, connects to 21 communities
-- [[AppleDockLand.tsx]] - degree 45, connects to 15 communities
-- [[AppleDockLand()]] - degree 15, connects to 8 communities
-- [[playerProgress]] - degree 8, connects to 6 communities
-- [[prewarmPlayer()]] - degree 9, connects to 5 communities
+- [[popMode]] - degree 50, connects to 40 communities
+- [[CreateRoomScreen.tsx]] - degree 67, connects to 36 communities
+- [[CreateRoomPopup.tsx]] - degree 46, connects to 25 communities
+- [[useActionSheet()]] - degree 56, connects to 24 communities
+- [[PopKit.tsx]] - degree 54, connects to 24 communities

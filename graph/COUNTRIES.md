@@ -1,17 +1,19 @@
 ---
-source_file: "supabase/functions/trending-sync/index.ts"
+source_file: "src/data/country.ts"
 type: "code"
-community: "Community 73"
-location: "L21"
+community: "Community 12"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_12
 ---
 
 # COUNTRIES
 
 ## Connections
-- [[trending-syncindex.ts]] - `contains` [EXTRACTED]
+- [[CountryPicker.tsx]] - `imports` [EXTRACTED]
+- [[Flow.tsx]] - `imports` [EXTRACTED]
+- [[country.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,35 +1,40 @@
 ---
 type: community
-members: 22
+members: 27
 ---
 
 # Community 66
 
-**Members:** 22 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[pick()_6]] - code - src/theme/ThemeProvider.tsx
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[skinPalette()]] - code - src/theme/skin.ts
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[CUTS]] - code - src/music/soundcloudImport.ts
+- [[FILLER]] - code - src/music/soundcloudImport.ts
+- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
+- [[ScPage]] - code - src/music/soundcloudImport.ts
+- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
+- [[ScTrack]] - code - src/music/soundcloudImport.ts
+- [[ScUser]] - code - src/music/soundcloudImport.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
+- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
+- [[best()]] - code - src/music/soundcloudImport.ts
+- [[cleanLine()]] - code - src/music/soundcloudImport.ts
+- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
+- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
+- [[headOf()]] - code - src/music/soundcloudImport.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[look()]] - code - src/music/soundcloudImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[pageUrl()]] - code - src/music/soundcloudImport.ts
+- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
+- [[partsOf()]] - code - src/music/soundcloudImport.ts
+- [[plain()]] - code - src/music/soundcloudImport.ts
+- [[remixerOf()]] - code - src/music/soundcloudImport.ts
+- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
+- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
+- [[toWanted()]] - code - src/music/soundcloudImport.ts
+- [[wordsOf()]] - code - src/music/soundcloudImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,30 +44,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[ThemeProvider()]] - degree 27, connects to 10 communities
-- [[autoLens.ts]] - degree 10, connects to 6 communities
-- [[skinPalette()]] - degree 12, connects to 5 communities
-- [[derive()]] - degree 10, connects to 4 communities
-- [[sanitize()]] - degree 10, connects to 4 communities
+- [[soundcloudImport.ts]] - degree 36, connects to 6 communities
+- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
+- [[matchUpload()]] - degree 7, connects to 3 communities
+- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
+- [[look()]] - degree 4, connects to 2 communities

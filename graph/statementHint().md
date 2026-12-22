@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 70"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_70
 ---
 
 # statementHint()
 
 ## Connections
 - [[SupportScreen()]] - `contains` [EXTRACTED]
-- [[plain()]] - `calls` [EXTRACTED]
+- [[plain()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_70

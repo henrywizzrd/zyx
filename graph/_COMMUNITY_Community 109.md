@@ -8,19 +8,19 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[Rgb]] - code - src/theme/coverGradient.ts
-- [[accentOf()]] - code - src/theme/coverGradient.ts
-- [[cache_1]] - code - src/theme/coverGradient.ts
-- [[coverGradient()]] - code - src/theme/coverGradient.ts
-- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
-- [[css()]] - code - src/theme/coverGradient.ts
-- [[f()_1]] - code - src/theme/coverGradient.ts
-- [[fromHsl()]] - code - src/theme/coverGradient.ts
-- [[gradientOf()]] - code - src/theme/coverGradient.ts
-- [[palette()]] - code - src/theme/coverGradient.ts
-- [[toHsl()_1]] - code - src/theme/coverGradient.ts
-- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[MaskedView]] - code - src/components/AlexBubble.tsx
+- [[Skin]] - code - src/components/AlexBubble.tsx
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[styles_9]] - code - src/components/AlexBubble.tsx
+- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,15 +30,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 80]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 1]]
 - 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[coverGradient.ts]] - degree 17, connects to 5 communities
-- [[CoverGradient]] - degree 4, connects to 3 communities
-- [[useCoverGradient()]] - degree 6, connects to 2 communities
-- [[coverGradient()]] - degree 5, connects to 2 communities
+- [[AlexBubble.tsx]] - degree 61, connects to 31 communities
+- [[AlexBubble()]] - degree 21, connects to 11 communities
+- [[BubbleSkin()]] - degree 8, connects to 4 communities
+- [[Cookie.tsx]] - degree 7, connects to 4 communities
+- [[CookieAvatar()]] - degree 6, connects to 2 communities

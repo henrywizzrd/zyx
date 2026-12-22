@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 66"
-location: "L39"
+community: "Community 25"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_25
 ---
 
 # derive()
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[ThemeProvider()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
+- [[hazeDark()]] - `calls` [EXTRACTED]
+- [[hazeSeed()]] - `calls` [EXTRACTED]
 - [[isAccentId()]] - `calls` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[isSkin()]] - `calls` [EXTRACTED]
@@ -23,4 +25,4 @@ tags:
 - [[toonDark()]] - `calls` [EXTRACTED]
 - [[toonSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_25

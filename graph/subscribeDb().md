@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 60"
+community: "Community 40"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_40
 ---
 
 # subscribeDb()
@@ -19,4 +19,4 @@ tags:
 - [[useLibrary()]] - `indirect_call` [INFERRED]
 - [[useStreak()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_40

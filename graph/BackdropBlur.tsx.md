@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/BackdropBlur.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 96"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_96
 ---
 
 # BackdropBlur.tsx
@@ -21,7 +21,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[skinMode]] - `imports` [EXTRACTED]
+- [[solidChrome()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_96

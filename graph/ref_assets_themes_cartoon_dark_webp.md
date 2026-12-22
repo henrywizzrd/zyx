@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 104"
+community: "Community 102"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_102
 ---
 
 # ref_assets_themes_cartoon_dark_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_104
+#graphify/concept #graphify/EXTRACTED #community/Community_102

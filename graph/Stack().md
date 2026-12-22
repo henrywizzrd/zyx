@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 57"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_57
 ---
 
 # Stack()
@@ -21,12 +21,12 @@ tags:
 - [[HallPanel()]] - `calls` [EXTRACTED]
 - [[MenuPop()]] - `calls` [EXTRACTED]
 - [[OutputChip()]] - `calls` [EXTRACTED]
-- [[Piece()]] - `calls` [EXTRACTED]
+- [[Piece()_1]] - `calls` [EXTRACTED]
 - [[SheetIn()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[close()_5]] - `contains` [EXTRACTED]
-- [[finish()_5]] - `contains` [EXTRACTED]
+- [[close()_4]] - `contains` [EXTRACTED]
+- [[finish()_4]] - `contains` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[pickSleep()]] - `contains` [EXTRACTED]
 - [[setEqOn()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/ThemeArt.tsx"
+source_file: "src/theme/effects/snowflakes.ts"
 type: "code"
-community: "Community 116"
-location: "L8"
+community: "Community 134"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_134
 ---
 
 # flake()
 
 ## Connections
-- [[ThemeArt()]] - `calls` [EXTRACTED]
-- [[ThemeArt.tsx]] - `contains` [EXTRACTED]
+- [[arm()]] - `calls` [EXTRACTED]
+- [[hexagon()]] - `calls` [EXTRACTED]
+- [[snowflakes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_134

@@ -1,39 +1,43 @@
 ---
 type: community
-members: 26
+members: 30
 ---
 
 # Community 57
 
-**Members:** 26 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
-- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
-- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
-- [[MaskedView_10]] - code - src/screens/ArtistScreen.tsx
-- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
-- [[flushLog()]] - code - src/data/applog.ts
-- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
-- [[lazy.ts]] - code - src/music/lazy.ts
-- [[musicBusy()]] - code - src/components/AppUpdater.tsx
-- [[musicSupported]] - code - src/music/lazy.ts
-- [[open()_9]] - code - src/screens/openContext.ts
-- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
-- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
-- [[openContext.ts]] - code - src/screens/openContext.ts
-- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
-- [[play()_2]] - code - src/components/AlexBubble.tsx
-- [[playGenre()]] - code - src/screens/GenreScreen.tsx
-- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[startMix()]] - code - src/screens/openContext.ts
-- [[stopMusic()]] - code - src/components/AppUpdater.tsx
-- [[toTrack()]] - code - src/music/lazy.ts
-- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
+- [[OutputChip()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_2]] - code - src/components/AudioModeSheet.tsx
+- [[Piece()_1]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS_1]] - code - src/components/AudioModeSheet.tsx
+- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[finish()_4]] - code - src/components/AudioModeSheet.tsx
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[phone()]] - code - src/components/AudioModeSheet.tsx
+- [[ref_react_airplay]] - concept
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[stopLabel()_1]] - code - src/components/AudioModeSheet.tsx
+- [[styles_65]] - code - src/components/AudioModeSheet.tsx
+- [[subs_18]] - code - src/components/AudioModeSheet.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,56 +47,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 0]]
-- 15 edges to [[_COMMUNITY_Community 4]]
-- 15 edges to [[_COMMUNITY_Community 20]]
-- 15 edges to [[_COMMUNITY_Community 44]]
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 68]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 49]]
+- 20 edges to [[_COMMUNITY_Community 51]]
+- 11 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 18]]
 - 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 
 ## Top bridge nodes
-- [[lazy.ts]] - degree 38, connects to 28 communities
-- [[ytmusic()]] - degree 51, connects to 21 communities
-- [[toTrack()]] - degree 38, connects to 16 communities
-- [[musicSupported]] - degree 21, connects to 16 communities
-- [[openContext.ts]] - degree 19, connects to 10 communities
+- [[AudioModeSheet.tsx]] - degree 69, connects to 24 communities
+- [[showToast()]] - degree 14, connects to 9 communities
+- [[Stack()]] - degree 29, connects to 8 communities
+- [[GlassNow()]] - degree 9, connects to 5 communities
+- [[setFxMode()]] - degree 8, connects to 2 communities

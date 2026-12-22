@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 112"
+community: "Community 116"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_116
 ---
 
 # Zone()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[HallPanel()]] - `calls` [EXTRACTED]
 - [[HallPanel.tsx]] - `contains` [EXTRACTED]
-- [[set()]] - `contains` [EXTRACTED]
+- [[set()_1]] - `contains` [EXTRACTED]
 - [[setHallLevel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_116

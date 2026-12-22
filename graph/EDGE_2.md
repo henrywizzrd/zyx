@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/FrostFill.tsx"
+source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 0"
-location: "L20"
+community: "Community 36"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_36
 ---
 
 # EDGE
 
 ## Connections
-- [[FrostFill.tsx]] - `contains` [EXTRACTED]
+- [[Glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_36

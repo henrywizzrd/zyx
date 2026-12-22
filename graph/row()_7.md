@@ -1,19 +1,24 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 50"
-location: "L230"
+community: "Community 75"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_75
 ---
 
 # row()
 
 ## Connections
-- [[Cover()_2]] - `calls` [EXTRACTED]
-- [[Sheet()_1]] - `contains` [EXTRACTED]
+- [[Avatar()_1]] - `calls` [EXTRACTED]
+- [[ChatPanel()]] - `contains` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
+- [[alpha()_1]] - `calls` [EXTRACTED]
+- [[hhmm()]] - `calls` [EXTRACTED]
+- [[sameGroup()]] - `calls` [EXTRACTED]
+- [[sig()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_75

@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 101"
+community: "Community 113"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_113
 ---
 
 # f()
 
 ## Connections
-- [[hsl()]] - `contains` [EXTRACTED]
+- [[fromHsl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_113

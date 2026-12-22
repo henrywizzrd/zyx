@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 0"
-location: "L31"
+community: "Community 36"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_36
 ---
 
 # skinMode
@@ -20,7 +20,6 @@ tags:
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[AvatarFrame.tsx]] - `imports` [EXTRACTED]
-- [[BackdropBlur.tsx]] - `imports` [EXTRACTED]
 - [[Blur.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[DotMark.tsx]] - `imports` [EXTRACTED]
@@ -29,6 +28,7 @@ tags:
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports` [EXTRACTED]
 - [[Glass.tsx]] - `imports` [EXTRACTED]
+- [[HazeFill.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_36

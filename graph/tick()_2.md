@@ -1,20 +1,18 @@
 ---
-source_file: "src/data/alexBrain.ts"
+source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 89"
-location: "L50"
+community: "Community 98"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_98
 ---
 
 # tick()
 
 ## Connections
-- [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[moodAt()]] - `calls` [EXTRACTED]
-- [[phaseAt()]] - `calls` [EXTRACTED]
-- [[start()_1]] - `calls` [EXTRACTED]
+- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
+- [[set()_8]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_98

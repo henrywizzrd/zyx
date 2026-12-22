@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/007_trending.sql"
 type: "code"
-community: "Community 142"
+community: "Community 149"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_149
 ---
 
 # public.trending_weekly
@@ -16,4 +16,4 @@ tags:
 - [[public.trending_top()]] - `reads_from` [EXTRACTED]
 - [[trending_weekly_region_week]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_149

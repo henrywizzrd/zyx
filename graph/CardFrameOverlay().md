@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CardFrame.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 54"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_54
 ---
 
 # CardFrameOverlay()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Bulb()]] - `calls` [EXTRACTED]
 - [[CardFrame.tsx]] - `contains` [EXTRACTED]
-- [[Flake()_3]] - `calls` [EXTRACTED]
+- [[Flake()_2]] - `calls` [EXTRACTED]
 - [[FlyingSleigh()]] - `calls` [EXTRACTED]
 - [[Inside()]] - `calls` [EXTRACTED]
 - [[LayeredCardView()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[SwingPart()]] - `calls` [EXTRACTED]
 - [[useFxClock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_54

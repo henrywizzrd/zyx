@@ -1,22 +1,20 @@
 ---
-source_file: "src/components/JankMonitor.tsx"
+source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 69"
-location: "L26"
+community: "Community 55"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_55
 ---
 
 # report()
 
 ## Connections
-- [[JankMonitor()]] - `indirect_call` [INFERRED]
-- [[JankMonitor.tsx]] - `contains` [EXTRACTED]
+- [[GlassLayer()]] - `indirect_call` [INFERRED]
+- [[GlassLayer.tsx]] - `contains` [EXTRACTED]
 - [[getLogContext()]] - `calls` [EXTRACTED]
-- [[justResumed()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[recent()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_55
