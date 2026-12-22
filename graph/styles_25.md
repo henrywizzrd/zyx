@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 19"
-location: "L170"
+community: "Community 11"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_11
 ---
 
 # styles
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_11

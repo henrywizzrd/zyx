@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 70"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_70
 ---
 
 # BubbleSkin()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[AlexBubble()]] - `calls` [EXTRACTED]
 - [[AlexBubble.tsx]] - `contains` [EXTRACTED]
-- [[MaskedView_2]] - `calls` [EXTRACTED]
+- [[MaskedView_12]] - `calls` [EXTRACTED]
 - [[bubblePath()]] - `calls` [EXTRACTED]
 - [[isLens()]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useGlassA11y()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_70

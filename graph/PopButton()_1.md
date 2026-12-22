@@ -1,27 +1,41 @@
 ---
-source_file: "src/screens/onboarding/kit.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 10"
-location: "L100"
+community: "Community 9"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_9
 ---
 
 # PopButton()
 
 ## Connections
-- [[AboutStep()]] - `calls` [EXTRACTED]
-- [[AboutStep.tsx]] - `imports` [EXTRACTED]
-- [[GenresStep()]] - `calls` [EXTRACTED]
-- [[GenresStep.tsx]] - `imports` [EXTRACTED]
-- [[Hard()]] - `calls` [EXTRACTED]
-- [[InsideStep()]] - `calls` [EXTRACTED]
-- [[InsideStep.tsx]] - `imports` [EXTRACTED]
-- [[LookStep()]] - `calls` [EXTRACTED]
-- [[LookStep.tsx]] - `imports` [EXTRACTED]
+- [[ChatPanel()]] - `calls` [EXTRACTED]
+- [[CreateRoomPopup()]] - `calls` [EXTRACTED]
+- [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
+- [[HomeBento]] - `calls` [EXTRACTED]
+- [[HomeBento.tsx]] - `imports` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
+- [[MenuCell()]] - `calls` [EXTRACTED]
+- [[PeoplePopup()]] - `calls` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[PopupHeader()]] - `calls` [EXTRACTED]
+- [[ReactButton()]] - `calls` [EXTRACTED]
+- [[ReactButton.tsx]] - `imports` [EXTRACTED]
+- [[RoomPopups.tsx]] - `imports` [EXTRACTED]
+- [[RoomsPanel()]] - `calls` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
+- [[TabTile()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[kit.tsx]] - `contains` [EXTRACTED]
+- [[alpha()_1]] - `calls` [EXTRACTED]
+- [[filterBtn()]] - `calls` [EXTRACTED]
+- [[glassShadow()]] - `calls` [EXTRACTED]
+- [[squareRadius()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_9

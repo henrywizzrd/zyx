@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/019_room_cover.sql"
 type: "code"
-community: "Community 147"
+community: "Community 143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_147
+  - community/Community_143
 ---
 
 # 019_room_cover.sql
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.set_room_cover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_147
+#graphify/code #graphify/EXTRACTED #community/Community_143

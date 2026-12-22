@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 54"
 location: "L1045"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_54
 ---
 
 # VinylArc
@@ -17,7 +17,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
-- [[fmt()_2]] - `calls` [EXTRACTED]
+- [[fmt()_3]] - `calls` [EXTRACTED]
 - [[labelAt()]] - `calls` [EXTRACTED]
 - [[markRender()]] - `calls` [EXTRACTED]
 - [[mix()]] - `calls` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useProgress()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_54

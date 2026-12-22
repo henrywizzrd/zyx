@@ -1,33 +1,34 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 75
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[Cell()_1]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_7]] - code - src/components/Reorderable.tsx
-- [[Rect_3]] - code - src/components/gridLayout.ts
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[begin()_2]] - code - src/components/Reorderable.tsx
-- [[cell()_2]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[styles_81]] - code - src/components/Reorderable.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_22]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +38,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[Reorderable.tsx]] - degree 30, connects to 10 communities
-- [[Reorderable()]] - degree 18, connects to 7 communities
-- [[useReorderContext()]] - degree 4, connects to 1 community
+- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
+- [[engine.ts]] - degree 14, connects to 4 communities
+- [[useGlassEngine()]] - degree 7, connects to 2 communities
+- [[getGlassEngine()]] - degree 4, connects to 1 community
+- [[report()_2]] - degree 4, connects to 1 community

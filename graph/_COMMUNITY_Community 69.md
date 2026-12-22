@@ -1,37 +1,36 @@
 ---
 type: community
-members: 24
+members: 23
 ---
 
 # Community 69
 
-**Members:** 24 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[HeardItem]] - code - src/data/db.ts
-- [[MaskedView_11]] - code - src/components/QueueSheet.tsx
-- [[Props_5]] - code - src/components/ReorderableScrollView.tsx
-- [[QueueItem]] - code - src/player/PlayerProvider.tsx
-- [[QueueSheet()]] - code - src/components/QueueSheet.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[SPRING_4]] - code - src/components/QueueSheet.tsx
-- [[dayOf()_1]] - code - src/components/QueueSheet.tsx
-- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
-- [[onBegin()]] - code - src/components/QueueSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/QueueSheet.tsx
-- [[onUpdate()_2]] - code - src/components/QueueSheet.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_74]] - code - src/components/QueueSheet.tsx
-- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
-- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
+- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
+- [[Donation]] - code - src/data/donations.ts
+- [[Funding]] - code - src/data/donations.ts
+- [[Milestone]] - code - src/data/donations.ts
+- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
+- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
+- [[TopDonor]] - code - src/data/donations.ts
+- [[build()_2]] - code - src/data/donations.ts
+- [[donations.ts]] - code - src/data/donations.ts
+- [[fetchFunding()]] - code - src/data/donations.ts
+- [[note()]] - code - src/screens/SupportScreen.tsx
+- [[num()_1]] - code - src/data/donations.ts
+- [[opt()]] - code - src/data/donations.ts
+- [[plain()_1]] - code - src/screens/SupportScreen.tsx
+- [[readFundingCache()]] - code - src/data/donations.ts
+- [[ref_assets_support_vcb_qr_only_png]] - concept
+- [[sb()_8]] - code - src/data/donations.ts
+- [[skin()]] - code - src/screens/SupportScreen.tsx
+- [[statementHint()]] - code - src/screens/SupportScreen.tsx
+- [[styles_78]] - code - src/screens/SupportScreen.tsx
+- [[title()]] - code - src/screens/SupportScreen.tsx
+- [[usd()_1]] - code - src/screens/SupportScreen.tsx
+- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,42 +40,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[QueueSheet.tsx]] - degree 52, connects to 27 communities
-- [[QueueSheet()]] - degree 30, connects to 13 communities
-- [[ReorderableScrollView.tsx]] - degree 19, connects to 9 communities
-- [[ReorderableScrollView()]] - degree 13, connects to 5 communities
-- [[registerBenchScroll()]] - degree 5, connects to 3 communities
+- [[SupportScreen.tsx]] - degree 44, connects to 14 communities
+- [[SupportScreen()]] - degree 19, connects to 5 communities
+- [[donations.ts]] - degree 15, connects to 4 communities
+- [[fetchFunding()]] - degree 10, connects to 2 communities
+- [[readFundingCache()]] - degree 6, connects to 2 communities

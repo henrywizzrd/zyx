@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 5"
-location: "L152"
+community: "Community 25"
+location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_25
 ---
 
 # setSkinMode()
@@ -16,4 +16,4 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_25

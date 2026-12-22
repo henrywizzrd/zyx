@@ -1,49 +1,53 @@
 ---
 type: community
-members: 36
+members: 40
 ---
 
 # Community 36
 
-**Members:** 36 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[AlexButton()]] - code - src/components/AlexMessage.tsx
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BorderId]] - code - src/data/streak.ts
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[Streak]] - code - src/data/streak.ts
-- [[addDays()]] - code - src/data/streak.ts
-- [[bump()]] - code - src/data/streak.ts
-- [[close()_3]] - code - src/components/AlexMessage.tsx
-- [[compute()]] - code - src/data/streak.ts
-- [[dayKey()]] - code - src/data/streak.ts
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()]] - code - src/components/AlexMessage.tsx
-- [[end()_1]] - code - src/components/AlexMessage.tsx
+- [[ContextKind]] - code - src/data/db.ts
+- [[DB]] - code - src/data/db.ts
+- [[HeardItem]] - code - src/data/db.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[Listener]] - code - src/data/db.ts
+- [[LocalPlaylist]] - code - src/data/db.ts
+- [[MuseumContext]] - code - src/data/db.ts
+- [[MuseumDay]] - code - src/data/db.ts
+- [[SavedItem]] - code - src/data/db.ts
+- [[SavedKind]] - code - src/data/db.ts
+- [[Taste]] - code - src/data/db.ts
+- [[TrackRow]] - code - src/data/db.ts
+- [[add()_3]] - code - src/components/PostComposer.tsx
+- [[add()_4]] - code - src/components/RoomCoverPicker.tsx
+- [[db.ts]] - code - src/data/db.ts
+- [[getArtistListening()]] - code - src/data/db.ts
+- [[getDownloadedTracks()]] - code - src/data/db.ts
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getListenStats()]] - code - src/data/db.ts
+- [[getMuseumDay()]] - code - src/data/db.ts
+- [[getPlayCountSince()]] - code - src/data/db.ts
 - [[getPlayDays()]] - code - src/data/db.ts
-- [[getStreak()]] - code - src/data/streak.ts
-- [[later()]] - code - src/data/streak.ts
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[play()_1]] - code - src/components/AlexMessage.tsx
-- [[playDays()]] - code - src/data/streak.ts
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[streak.ts]] - code - src/data/streak.ts
-- [[styles_50]] - code - src/components/AlexMessage.tsx
-- [[subs_14]] - code - src/components/AlexMessage.tsx
-- [[subs_15]] - code - src/data/streak.ts
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[useUnread()]] - code - src/components/AlexMessage.tsx
-- [[wearBorder()]] - code - src/data/streak.ts
-- [[weekOf()]] - code - src/data/streak.ts
-- [[z()]] - code - src/data/streak.ts
+- [[getPlayHistory()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[getTaste()]] - code - src/data/db.ts
+- [[getWrapData()]] - code - src/data/db.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[historyCount()]] - code - src/data/db.ts
+- [[isLibraryEmpty()]] - code - src/data/db.ts
+- [[listeners_2]] - code - src/data/db.ts
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[open()_8]] - code - src/data/db.ts
+- [[ref_expo_sqlite]] - concept
+- [[rowToTrack()]] - code - src/data/db.ts
+- [[safe()]] - code - src/data/db.ts
+- [[setLastPlaySecs()]] - code - src/data/db.ts
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[wrapReady()]] - code - src/data/db.ts
+- [[yearSpan()]] - code - src/data/db.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,38 +57,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 85]]
-- 8 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 16]]
+- 17 edges to [[_COMMUNITY_Community 68]]
+- 14 edges to [[_COMMUNITY_Community 101]]
+- 13 edges to [[_COMMUNITY_Community 11]]
+- 12 edges to [[_COMMUNITY_Community 100]]
+- 11 edges to [[_COMMUNITY_Community 53]]
+- 11 edges to [[_COMMUNITY_Community 46]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 42]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 67]]
 - 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 58, connects to 24 communities
-- [[streak.ts]] - degree 33, connects to 13 communities
-- [[AlexPopup()]] - degree 15, connects to 6 communities
-- [[AlexButton()]] - degree 10, connects to 6 communities
-- [[spendFreeze()]] - degree 9, connects to 3 communities
+- [[db.ts]] - degree 152, connects to 52 communities
+- [[safe()]] - degree 46, connects to 10 communities
+- [[getLikedTracks()]] - degree 19, connects to 9 communities
+- [[getPlaylistTracks()]] - degree 18, connects to 8 communities
+- [[songItems()]] - degree 6, connects to 3 communities

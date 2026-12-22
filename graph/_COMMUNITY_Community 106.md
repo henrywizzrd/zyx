@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 106
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[Place]] - code - src/data/collection.ts
-- [[itemKey()]] - code - src/data/collection.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +29,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 102]]
+- 13 edges to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[itemKey()]] - degree 9, connects to 3 communities
-- [[CollectionItem]] - degree 8, connects to 3 communities
-- [[GlobeTexture]] - degree 13, connects to 2 communities
-- [[Place]] - degree 4, connects to 2 communities
-- [[dot-paintCard()]] - degree 8, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities

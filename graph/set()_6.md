@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 42"
-location: "L70"
+community: "Community 60"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_60
 ---
 
 # set()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_60

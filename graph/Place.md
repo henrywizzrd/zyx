@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 106"
+community: "Community 21"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_21
 ---
 
 # Place
@@ -17,4 +17,4 @@ tags:
 - [[collection.ts]] - `contains` [EXTRACTED]
 - [[globeTexture.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_21

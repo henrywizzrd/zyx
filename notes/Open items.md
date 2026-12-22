@@ -6,7 +6,9 @@
 - What happens to people who installed the old ZYX Beta app.
 - Glass for all on iOS: check Search, Live and Settings on the phone after `84f9961`; measure fps with every tab kept live; test whether hidden tabs can be frozen again without losing the glass.
 - Library redesign from the approved mock: not built yet. Where the old Profile tab's posts go is undecided (Posts chip dropped for now).
-- Cartoon style: verdict on the Aurora and Ice chunks backgrounds; Santa (sleigh or on the reindeer, over or behind the cards, how often); whether snowfall follows the song's tempo. See [[Cartoon style]].
 - Concert hall: add a "Classic" level with the old plain hall sound, or not.
 - Donation row 8 ("Bao dung"): is that the sender's name.
-- `3ee099d0` (Beach player) is committed locally and not pushed.
+- Theme picker layout: A, B or C (`mock/theme-picker-options.png`).
+- Santa and the reindeer: on hold, not in the app.
+- To check on a phone: the first speed change after `b6a03951`; Frame player (a pull that starts on a button must not press it, the sung line centred, smoothness on Android); the Fireplace door on a real Android phone.
+- Whether to log what the app was doing at each JS stall (about 60% of the stalled time has no known cause).

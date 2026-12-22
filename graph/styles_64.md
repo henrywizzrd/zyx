@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogScreen.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 55"
-location: "L353"
+community: "Community 49"
+location: "L497"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_49
 ---
 
 # styles
 
 ## Connections
-- [[LogScreen.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_49

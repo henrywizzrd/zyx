@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 70"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_70
 ---
 
 # AlexBubble()
@@ -18,7 +18,7 @@ tags:
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Zzz()]] - `calls` [EXTRACTED]
 - [[cookiePath()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_70

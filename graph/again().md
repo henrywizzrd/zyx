@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 15"
 location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_15
 ---
 
 # again()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Scanner()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_15

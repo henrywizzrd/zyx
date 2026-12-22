@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 46"
+community: "Community 59"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_59
 ---
 
 # DotPal
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_59

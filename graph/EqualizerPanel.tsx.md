@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/EqualizerPanel.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 83"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_83
 ---
 
 # EqualizerPanel.tsx
@@ -20,7 +20,7 @@ tags:
 - [[EqKind]] - `imports` [EXTRACTED]
 - [[EqualizerPanel()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_2]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
@@ -37,9 +37,9 @@ tags:
 - [[setEqBand()]] - `imports` [EXTRACTED]
 - [[setEqKind()]] - `imports` [EXTRACTED]
 - [[setEqPreset()]] - `imports` [EXTRACTED]
-- [[styles_49]] - `contains` [EXTRACTED]
-- [[tick()_1]] - `contains` [EXTRACTED]
+- [[styles_93]] - `contains` [EXTRACTED]
+- [[tick()_2]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_83

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 56"
+community: "Community 6"
 location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # deleteFile()
@@ -18,4 +18,4 @@ tags:
 - [[removeProfileImage()]] - `calls` [EXTRACTED]
 - [[saveImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/net.ts"
 type: "code"
-community: "Community 29"
+community: "Community 124"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_124
 ---
 
 # net.ts
@@ -24,12 +24,12 @@ tags:
 - [[checkNetwork()]] - `contains` [EXTRACTED]
 - [[getOffline()]] - `contains` [EXTRACTED]
 - [[isOnline()]] - `contains` [EXTRACTED]
-- [[listeners_3]] - `contains` [EXTRACTED]
+- [[listeners]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[schedule()]] - `contains` [EXTRACTED]
-- [[set()_4]] - `contains` [EXTRACTED]
+- [[set()_1]] - `contains` [EXTRACTED]
 - [[useOffline()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_124

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 117
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[fs_1]] - code - scripts/ci/beta-variant.js
-- [[fs_2]] - code - scripts/ci/lab-variant.js
-- [[fs_3]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/lab-variant.js
-- [[j_2]] - code - scripts/ci/set-channel.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[ref_fs]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_4]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_2]] - code - scripts/ci/android-release-tuning.js
+- [[ref_path]] - concept
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 137]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 8, connects to 5 communities
+- [[ref_path]] - degree 3, connects to 2 communities
+- [[android-release-tuning.js]] - degree 8, connects to 1 community

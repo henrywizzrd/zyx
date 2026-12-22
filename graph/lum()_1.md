@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 17"
-location: "L73"
+community: "Community 41"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_41
 ---
 
 # lum()
 
 ## Connections
-- [[LibraryScreen()]] - `calls` [EXTRACTED]
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[tame()]] - `calls` [EXTRACTED]
+- [[toRgb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_41

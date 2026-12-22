@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/PickCard.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 22"
-location: "L33"
+community: "Community 15"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_15
 ---
 
 # styles
 
 ## Connections
-- [[PickCard.tsx]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_15

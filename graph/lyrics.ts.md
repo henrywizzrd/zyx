@@ -1,18 +1,20 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 70"
+community: "Community 72"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_72
 ---
 
 # lyrics.ts
 
 ## Connections
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricLine]] - `contains` [EXTRACTED]
 - [[Lyrics]] - `contains` [EXTRACTED]
@@ -29,11 +31,11 @@ tags:
 - [[fetchLyrics()]] - `contains` [EXTRACTED]
 - [[fromItem()]] - `contains` [EXTRACTED]
 - [[getJson()]] - `contains` [EXTRACTED]
-- [[inflight_1]] - `contains` [EXTRACTED]
+- [[inflight_2]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[parseLrc()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[useLyrics()]] - `contains` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,59 +1,66 @@
 ---
 type: community
-members: 46
+members: 53
 ---
 
 # Community 21
 
-**Members:** 46 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
-- [[FILTERS]] - code - src/screens/NotificationsScreen.tsx
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[Filter_1]] - code - src/screens/NotificationsScreen.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
-- [[HEADER_H]] - code - src/components/TabHeader.tsx
-- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[LiveTabScreen.tsx]] - code - src/screens/LiveTabScreen.tsx
-- [[MaskedView_5]] - code - src/components/kit/EdgeFade.tsx
-- [[MaskedView_6]] - code - src/components/TabHeader.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[Pulse()_1]] - code - src/components/Skeleton.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[TabHeader()]] - code - src/components/TabHeader.tsx
-- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[card()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[circle]] - code - src/components/TabHeader.tsx
-- [[cover()]] - code - src/screens/LiveTabScreen.tsx
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[fmt()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_3]] - code - src/screens/LiveTabScreen.tsx
-- [[ref_assets_zxal_mark_png]] - concept
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[styles_29]] - code - src/components/MomentsSection.tsx
-- [[styles_30]] - code - src/components/TabHeader.tsx
-- [[styles_31]] - code - src/screens/LiveTabScreen.tsx
-- [[styles_32]] - code - src/screens/NotificationsScreen.tsx
-- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
+- [[dot-card()]] - code - src/components/collection/globeTexture.ts
+- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
+- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
+- [[dot-face()]] - code - src/components/collection/Globe.tsx
+- [[dot-image()]] - code - src/components/collection/globeTexture.ts
+- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
+- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
+- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
+- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
+- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
+- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
+- [[dot-pop()]] - code - src/components/collection/Globe.tsx
+- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
+- [[dot-raise()]] - code - src/components/collection/Globe.tsx
+- [[dot-settle()]] - code - src/components/collection/Globe.tsx
+- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
+- [[CollectionItem]] - code - src/data/collection.ts
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[Globe]] - code - src/components/collection/Globe.tsx
+- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
+- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
+- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
+- [[PLACES]] - code - src/data/collection.ts
+- [[PLACE_GAP]] - code - src/data/collection.ts
+- [[Place]] - code - src/data/collection.ts
+- [[Props_3]] - code - src/components/collection/Globe.tsx
+- [[RECTS]] - code - src/components/collection/Globe.tsx
+- [[SURF_H]] - code - src/data/collection.ts
+- [[SURF_W]] - code - src/data/collection.ts
+- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[f()_2]] - code - src/components/collection/globeTexture.ts
+- [[fx()]] - code - src/components/collection/Globe.tsx
+- [[getCollection()_1]] - code - src/data/collection.ts
+- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
+- [[hsl()]] - code - src/components/collection/globeTexture.ts
+- [[hueOf()]] - code - src/components/collection/globeTexture.ts
+- [[itemKey()]] - code - src/data/collection.ts
+- [[play()_1]] - code - src/screens/MyCollectionScreen.tsx
+- [[read()]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()_1]] - code - src/data/collection.ts
+- [[songOf()]] - code - src/data/collection.ts
+- [[subs_5]] - code - src/data/collection.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[trackOf()]] - code - src/data/collection.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,53 +70,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 7]]
-- 21 edges to [[_COMMUNITY_Community 1]]
-- 19 edges to [[_COMMUNITY_Community 9]]
-- 18 edges to [[_COMMUNITY_Community 3]]
-- 13 edges to [[_COMMUNITY_Community 52]]
-- 12 edges to [[_COMMUNITY_Community 57]]
-- 10 edges to [[_COMMUNITY_Community 6]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 123]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 19 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 61, connects to 24 communities
-- [[MomentsSection.tsx]] - degree 44, connects to 20 communities
-- [[TabHeader.tsx]] - degree 40, connects to 19 communities
-- [[LiveTabScreen.tsx]] - degree 50, connects to 18 communities
-- [[MomentsSection()]] - degree 18, connects to 10 communities
+- [[collection.ts]] - degree 36, connects to 8 communities
+- [[Globe.tsx]] - degree 21, connects to 3 communities
+- [[globeTexture.ts]] - degree 19, connects to 3 communities
+- [[removeFromCollection()]] - degree 6, connects to 3 communities
+- [[Globe]] - degree 5, connects to 3 communities

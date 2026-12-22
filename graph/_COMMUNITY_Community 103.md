@@ -1,27 +1,26 @@
 ---
 type: community
-members: 14
+members: 13
 ---
 
 # Community 103
 
-**Members:** 14 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[MP_THICKNESS]] - code - src/components/layout.ts
-- [[MaskedView]] - code - src/components/Glass.tsx
-- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
-- [[clampV()]] - code - src/components/MiniPlayer.tsx
-- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[pressOut()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[ring()]] - code - src/components/Glass.tsx
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_9]] - code - src/components/MiniPlayer.tsx
-- [[useFrame()]] - code - src/components/layout.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[LOCKED]] - code - src/screens/AlexScreen.tsx
+- [[MOODS]] - code - src/screens/AlexScreen.tsx
+- [[pick()_2]] - code - src/screens/AlexScreen.tsx
+- [[rename()]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
+- [[styles_16]] - code - src/screens/AlexScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,34 +30,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 115]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 98]]
 - 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 47]]
 - 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[MiniPlayer.tsx]] - degree 30, connects to 14 communities
-- [[solidShadow()]] - degree 13, connects to 7 communities
-- [[useFrame()]] - degree 12, connects to 6 communities
-- [[prewarmPlayer()]] - degree 9, connects to 5 communities
-- [[MiniPlayer()]] - degree 12, connects to 4 communities
+- [[AlexScreen.tsx]] - degree 49, connects to 21 communities
+- [[setAlexLook()]] - degree 5, connects to 2 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community

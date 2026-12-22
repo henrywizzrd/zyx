@@ -1,97 +1,96 @@
 ---
 type: community
-members: 84
+members: 83
 ---
 
 # Community 2
 
-**Members:** 84 nodes
+**Members:** 83 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[AppIcon]] - code - src/data/appIcons.ts
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
-- [[NativeIcons]] - code - src/data/appIcons.ts
-- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[WORD_COLORS]] - code - src/data/appIcons.ts
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[WORD_SHAPES]] - code - src/data/appIcons.ts
-- [[WordColor]] - code - src/data/appIcons.ts
-- [[WordShape]] - code - src/data/appIcons.ts
-- [[appIconPending()]] - code - src/data/appIcons.ts
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
-- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
-- [[native]] - code - src/data/appIcons.ts
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[pick()_3]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
-- [[setAppIcon()]] - code - src/data/appIcons.ts
-- [[styles_27]] - code - src/screens/AppIconScreen.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[Avatar()]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[Field()_1]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[Gap()]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()]] - code - src/screens/WrapScreen.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapData]] - code - src/data/db.ts
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[num()]] - code - src/screens/WrapScreen.tsx
+- [[open()_2]] - code - src/components/WrapPill.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()_2]] - code - src/screens/WrapScreen.tsx
+- [[setState()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state]] - code - src/screens/WrapScreen.tsx
+- [[subs_4]] - code - src/screens/WrapScreen.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,26 +100,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 86]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 52]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 111]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[AppIconScreen.tsx]] - degree 38, connects to 13 communities
-- [[appIcons.ts]] - degree 83, connects to 6 communities
-- [[AppIconScreen()]] - degree 17, connects to 6 communities
-- [[currentAppIcon()]] - degree 6, connects to 1 community
-- [[setAppIcon()]] - degree 6, connects to 1 community
+- [[WrapScreen.tsx]] - degree 102, connects to 16 communities
+- [[fontsLoaded()]] - degree 7, connects to 4 communities
+- [[WrapHost()]] - degree 10, connects to 3 communities
+- [[Cabin()]] - degree 28, connects to 2 communities
+- [[wrapYear()]] - degree 4, connects to 2 communities

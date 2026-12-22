@@ -1,23 +1,21 @@
 ---
 source_file: "src/theme/coverGradient.ts"
 type: "code"
-community: "Community 113"
-location: "L84"
+community: "Community 41"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_113
+  - community/Community_41
 ---
 
 # coverGradient()
 
 ## Connections
-- [[accentOf()]] - `calls` [EXTRACTED]
 - [[coverGradient.ts]] - `contains` [EXTRACTED]
-- [[css()]] - `calls` [EXTRACTED]
+- [[gradientOf()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[palette()]] - `calls` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_41

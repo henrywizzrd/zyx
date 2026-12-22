@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/zing.ts"
 type: "code"
-community: "Community 70"
+community: "Community 72"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_72
 ---
 
 # sign()
@@ -16,4 +16,4 @@ tags:
 - [[h256()]] - `calls` [EXTRACTED]
 - [[zing.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_72

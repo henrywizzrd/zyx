@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 3"
-location: "L182"
+community: "Community 23"
+location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_23
 ---
 
 # Failed()
@@ -15,7 +15,7 @@ tags:
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[PlaylistPicks()]] - `calls` [EXTRACTED]
 - [[Recommended()]] - `calls` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[checkNetwork()]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_23

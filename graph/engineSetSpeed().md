@@ -1,19 +1,18 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 50"
+community: "Community 51"
 location: "L121"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_51
 ---
 
 # engineSetSpeed()
 
 ## Connections
 - [[applyMode()]] - `calls` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
 - [[engineOn()]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
@@ -21,7 +20,9 @@ tags:
 - [[rampDuck()]] - `calls` [EXTRACTED]
 - [[rate()]] - `calls` [EXTRACTED]
 - [[run()_1]] - `calls` [EXTRACTED]
+- [[settleRate()]] - `calls` [EXTRACTED]
 - [[stopGlide()]] - `calls` [EXTRACTED]
 - [[transition()]] - `calls` [EXTRACTED]
+- [[waitForSource()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_51

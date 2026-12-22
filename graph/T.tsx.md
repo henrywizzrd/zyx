@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_11
 ---
 
 # T.tsx
@@ -42,11 +42,13 @@ tags:
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
 - [[FpsMeter.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[GenresStep.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLab.tsx]] - `imports_from` [EXTRACTED]
@@ -111,11 +113,12 @@ tags:
 - [[TextInput()]] - `contains` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[face()_1]] - `contains` [EXTRACTED]
+- [[face()_2]] - `contains` [EXTRACTED]
 - [[fontEpoch]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fontsLoaded()]] - `imports` [EXTRACTED]
@@ -126,4 +129,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_11

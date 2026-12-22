@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/mock.ts"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 112"
-location: "L1"
+community: "Community 10"
+location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_10
 ---
 
 # Item
 
 ## Connections
-- [[mock.ts]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_10

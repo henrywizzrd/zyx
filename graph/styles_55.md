@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 41"
-location: "L182"
+community: "Community 39"
+location: "L978"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_39
 ---
 
 # styles
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_39

@@ -8,32 +8,32 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[close()_5]] - code - src/components/CommentsPopup.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()]] - code - src/components/PostCard.tsx
-- [[load()_2]] - code - src/components/CommentsPopup.tsx
-- [[load()_3]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[popInner()]] - code - src/theme/pop.ts
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[remove()]] - code - src/components/CommentsPopup.tsx
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[send()_3]] - code - src/components/CommentsPopup.tsx
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_72]] - code - src/components/PostCard.tsx
-- [[subs_22]] - code - src/data/readPosts.ts
-- [[timeAgo()]] - code - src/data/social.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_1]] - code - src/components/PostCard.tsx
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[ref_expo_constants]] - concept
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[sb()_7]] - code - src/data/deviceReport.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[subs_18]] - code - src/data/crashReports.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,37 +43,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 41]]
-- 13 edges to [[_COMMUNITY_Community 66]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 61]]
-- 9 edges to [[_COMMUNITY_Community 91]]
-- 8 edges to [[_COMMUNITY_Community 81]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 17 edges to [[_COMMUNITY_Community 32]]
+- 13 edges to [[_COMMUNITY_Community 58]]
+- 12 edges to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 60, connects to 22 communities
-- [[CommentsPopup()]] - degree 18, connects to 10 communities
-- [[PostCard()]] - degree 27, connects to 8 communities
-- [[timeAgo()]] - degree 13, connects to 6 communities
-- [[AttachmentCard()]] - degree 10, connects to 5 communities
+- [[logShare.ts]] - degree 22, connects to 6 communities
+- [[deviceReport.ts]] - degree 22, connects to 5 communities
+- [[crashReports.ts]] - degree 11, connects to 4 communities
+- [[ref_expo_updates]] - degree 8, connects to 4 communities
+- [[reportDevice()]] - degree 14, connects to 3 communities

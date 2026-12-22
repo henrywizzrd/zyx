@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 44"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_44
 ---
 
 # showAlexMessage()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 - [[AlexMessageHost()]] - `calls` [EXTRACTED]
-- [[emit()]] - `calls` [EXTRACTED]
+- [[emit()_2]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[markUnlockSeen()]] - `calls` [EXTRACTED]
 - [[reopenAlexMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_44

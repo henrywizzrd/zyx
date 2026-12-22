@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 1"
+community: "Community 9"
 location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_9
 ---
 
 # reserveRoomCode()
@@ -17,6 +17,6 @@ tags:
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_8]] - `calls` [EXTRACTED]
+- [[sb()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_9

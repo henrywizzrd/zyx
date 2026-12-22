@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 79"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_53
 ---
 
 # lazy.ts
@@ -18,6 +18,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -32,7 +33,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Song]] - `imports` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
-- [[audio()_1]] - `contains` [EXTRACTED]
+- [[audio()]] - `contains` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[fetchLyrics()]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
@@ -50,4 +51,4 @@ tags:
 - [[ytmusic()]] - `contains` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_53

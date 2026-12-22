@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 78"
+community: "Community 60"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_60
 ---
 
 # CLUSTER_W
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_60

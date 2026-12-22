@@ -1,34 +1,36 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 70
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[cache_4]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[inflight_1]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[norm()_2]] - code - src/music/zing.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[dot-alpha()]] - code - src/components/Glass.tsx
+- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
+- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[MaskedView_12]] - code - src/components/AlexBubble.tsx
+- [[Skin_1]] - code - src/components/AlexBubble.tsx
+- [[Zzz()]] - code - src/components/AlexBubble.tsx
+- [[a11y.ts]] - code - src/theme/a11y.ts
+- [[bubblePath()]] - code - src/components/AlexBubble.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[isLens()]] - code - src/components/glass/materials.ts
+- [[set()_7]] - code - src/theme/a11y.ts
+- [[start()_2]] - code - src/theme/a11y.ts
+- [[state_3]] - code - src/theme/a11y.ts
+- [[styles_82]] - code - src/components/AlexBubble.tsx
+- [[subs_20]] - code - src/theme/a11y.ts
+- [[subscribe()]] - code - src/theme/a11y.ts
+- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
+- [[useGlass()]] - code - src/components/Glass.tsx
+- [[useGlassA11y()]] - code - src/theme/a11y.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,22 +40,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 82]]
 - 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 23, connects to 10 communities
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[fetchLyrics()]] - degree 9, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 2 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[AlexBubble.tsx]] - degree 61, connects to 26 communities
+- [[AlexBubble()]] - degree 21, connects to 10 communities
+- [[isLens()]] - degree 9, connects to 5 communities
+- [[a11y.ts]] - degree 11, connects to 4 communities
+- [[useGlass()]] - degree 9, connects to 4 communities

@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L117"
+community: "Community 10"
+location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_10
 ---
 
 # tap()
 
 ## Connections
-- [[ReactButton()]] - `contains` [EXTRACTED]
-- [[popIcon()]] - `calls` [EXTRACTED]
-- [[reactionEmoji()]] - `calls` [EXTRACTED]
-- [[sendReaction()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[renderItems()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_10

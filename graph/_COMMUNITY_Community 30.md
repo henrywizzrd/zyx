@@ -1,52 +1,59 @@
 ---
 type: community
-members: 39
+members: 46
 ---
 
 # Community 30
 
-**Members:** 39 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
-- [[Edge]] - code - src/theme/types.ts
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[GLIDE]] - code - src/components/useDraggable.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[MiniRect]] - code - src/components/layout.ts
-- [[Position]] - code - src/theme/types.ts
-- [[Rect]] - code - src/components/layout.ts
-- [[Rect_1]] - code - src/components/useDraggable.ts
-- [[Target]] - code - src/components/useDraggable.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[layout.ts]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[out()]] - code - src/components/layout.ts
-- [[pick()_5]] - code - src/components/useDraggable.ts
-- [[place()]] - code - src/components/layout.ts
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[targetPosition()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[Label()_2]] - code - src/components/SoundSheet.tsx
+- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_2]] - code - src/components/sleepTimerSheet.ts
+- [[Piece()]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS_1]] - code - src/components/SoundSheet.tsx
+- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[Tile()_3]] - code - src/components/SoundSheet.tsx
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[close()_3]] - code - src/components/AudioModeSheet.tsx
+- [[emit()]] - code - src/player/sleepTimer.ts
+- [[finish()_3]] - code - src/components/AudioModeSheet.tsx
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_1]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
+- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
+- [[subs_8]] - code - src/player/sleepTimer.ts
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,31 +63,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 89]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 9 edges to [[_COMMUNITY_Community 103]]
-- 7 edges to [[_COMMUNITY_Community 115]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 26 edges to [[_COMMUNITY_Community 1]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 51]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 14 communities
-- [[layout.ts]] - degree 47, connects to 13 communities
-- [[DropPreview.tsx]] - degree 14, connects to 6 communities
-- [[MiniAnchor]] - degree 8, connects to 4 communities
-- [[Position]] - degree 7, connects to 3 communities
+- [[SoundSheet.tsx]] - degree 40, connects to 14 communities
+- [[Stack()]] - degree 29, connects to 9 communities
+- [[showToast()]] - degree 14, connects to 9 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
+- [[sleepTimer.ts]] - degree 21, connects to 5 communities

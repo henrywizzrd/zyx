@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 30"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_7
 ---
 
 # layout.ts
@@ -33,14 +33,14 @@ tags:
 - [[MiniRect]] - `contains` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Position]] - `imports` [EXTRACTED]
-- [[Rect]] - `contains` [EXTRACTED]
+- [[Rect_2]] - `contains` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[STACK_GAP]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
-- [[clamp()_1]] - `contains` [EXTRACTED]
+- [[clamp()]] - `contains` [EXTRACTED]
 - [[computeLayout()]] - `contains` [EXTRACTED]
 - [[dockCell()]] - `contains` [EXTRACTED]
 - [[dockRect()]] - `contains` [EXTRACTED]
@@ -60,4 +60,4 @@ tags:
 - [[useFrame()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_7

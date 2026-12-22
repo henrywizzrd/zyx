@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 29"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_27
 ---
 
 # PlayerProvider.tsx
@@ -26,7 +26,9 @@ tags:
 - [[DragContextValue]] - `contains` [EXTRACTED]
 - [[DragState]] - `contains` [EXTRACTED]
 - [[DropPreview.tsx]] - `imports_from` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -69,7 +71,7 @@ tags:
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bigThumb()]] - `imports` [EXTRACTED]
 - [[cachedUrl()]] - `contains` [EXTRACTED]
@@ -128,4 +130,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 11"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_56
 ---
 
 # types.ts
@@ -17,6 +17,7 @@ tags:
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[BackgroundType]] - `contains` [EXTRACTED]
+- [[CartoonBg]] - `contains` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[DockMode]] - `contains` [EXTRACTED]
 - [[DockPosition]] - `contains` [EXTRACTED]
@@ -67,4 +68,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_56

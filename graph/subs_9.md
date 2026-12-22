@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 19"
-location: "L30"
+community: "Community 32"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_32
 ---
 
 # subs
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 33"
-location: "L85"
+community: "Community 3"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_3
 ---
 
 # close()
 
 ## Connections
-- [[Stack()]] - `contains` [EXTRACTED]
-- [[pickSleep()]] - `calls` [EXTRACTED]
+- [[CommentsPopup()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_3

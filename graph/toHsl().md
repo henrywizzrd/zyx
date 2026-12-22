@@ -1,18 +1,19 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 102"
-location: "L40"
+community: "Community 41"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_41
 ---
 
 # toHsl()
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[at()_1]] - `calls` [EXTRACTED]
+- [[sceneOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_41

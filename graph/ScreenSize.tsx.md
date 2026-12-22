@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_1
 ---
 
 # ScreenSize.tsx
@@ -19,6 +19,8 @@ tags:
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Globe.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -44,4 +46,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[useScreenSize()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_1

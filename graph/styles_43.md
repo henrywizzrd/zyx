@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeBento.tsx"
+source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 28"
-location: "L144"
+community: "Community 29"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_29
 ---
 
 # styles
 
 ## Connections
-- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_29

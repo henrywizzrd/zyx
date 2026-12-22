@@ -1,44 +1,45 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 51
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[FxSpeed]] - code - src/player/fxEngine.ts
-- [[Label()]] - code - src/components/SoundSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SheetColors]] - code - src/components/ActionSheet.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Tile()_1]] - code - src/components/SoundSheet.tsx
-- [[follow()_1]] - code - src/components/DetentSlider.tsx
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[nearest()_1]] - code - src/components/DetentSlider.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[preview()_1]] - code - src/components/DetentSlider.tsx
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
-- [[toP()]] - code - src/components/DetentSlider.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[audio()]] - code - src/music/lazy.ts
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[context()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[ref_react_native_audio_api]] - concept
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[run()_1]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,32 +49,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 33]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 10 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 35 edges to [[_COMMUNITY_Community 24]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[SoundSheet.tsx]] - degree 38, connects to 14 communities
-- [[toastBridge.ts]] - degree 13, connects to 9 communities
-- [[showToast()]] - degree 14, connects to 7 communities
-- [[useFxMode()]] - degree 11, connects to 5 communities
-- [[useFxSpeed()]] - degree 11, connects to 5 communities
+- [[audio()]] - degree 26, connects to 10 communities
+- [[flog()]] - degree 16, connects to 4 communities
+- [[loadTrack()]] - degree 15, connects to 3 communities
+- [[eqChanged()]] - degree 12, connects to 3 communities
+- [[fxTick()]] - degree 9, connects to 3 communities

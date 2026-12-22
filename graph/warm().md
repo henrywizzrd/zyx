@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/zing.ts"
 type: "code"
-community: "Community 70"
+community: "Community 72"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_72
 ---
 
 # warm()
@@ -16,4 +16,4 @@ tags:
 - [[zing.ts]] - `contains` [EXTRACTED]
 - [[zingLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_72

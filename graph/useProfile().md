@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 61"
+community: "Community 3"
 location: "L187"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_3
 ---
 
 # useProfile()
@@ -54,4 +54,4 @@ tags:
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/NeedleStep.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 46"
-location: "L194"
+community: "Community 44"
+location: "L206"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_44
 ---
 
 # styles
 
 ## Connections
-- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_44

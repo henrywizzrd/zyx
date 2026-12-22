@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L300"
+community: "Community 12"
+location: "L302"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_12
 ---
 
 # LookCard
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[LyricsIcon()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
@@ -27,4 +29,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_12

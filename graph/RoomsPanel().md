@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 31"
 location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_31
 ---
 
 # RoomsPanel()
@@ -19,20 +19,20 @@ tags:
 - [[HomeScreen.tsx]] - `indirect_call` [INFERRED]
 - [[LiveArt()]] - `calls` [EXTRACTED]
 - [[LiveBadge()]] - `calls` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[RoomCard()]] - `calls` [EXTRACTED]
 - [[RoomIcon()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[fmtCount()]] - `calls` [EXTRACTED]
 - [[followed()]] - `contains` [EXTRACTED]
 - [[getFollowingIds()]] - `calls` [EXTRACTED]
 - [[listPublicRooms()]] - `calls` [EXTRACTED]
-- [[open()_8]] - `contains` [EXTRACTED]
+- [[open()_4]] - `contains` [EXTRACTED]
 - [[openRoom()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `calls` [EXTRACTED]
 - [[roomCover()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_31

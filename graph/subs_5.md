@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/crashReports.ts"
+source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 110"
-location: "L7"
+community: "Community 21"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_21
 ---
 
 # subs
 
 ## Connections
-- [[crashReports.ts]] - `contains` [EXTRACTED]
+- [[collection.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_21

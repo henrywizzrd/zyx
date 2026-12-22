@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 23"
 location: "L1154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_23
 ---
 
 # usePlayerPick()
@@ -32,8 +32,12 @@ tags:
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[Downloaded()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
 - [[FloatingDock()]] - `calls` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[GenreScreen()]] - `calls` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
@@ -75,7 +79,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sync()_1]] - `calls` [EXTRACTED]
+- [[Sync()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -91,4 +95,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_23

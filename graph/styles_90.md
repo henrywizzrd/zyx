@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/FloatingDock.tsx"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 89"
-location: "L281"
+community: "Community 8"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[FloatingDock.tsx]] - `contains` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_8

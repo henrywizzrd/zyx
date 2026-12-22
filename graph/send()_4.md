@@ -1,20 +1,22 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/data/blackbox.ts"
 type: "code"
-community: "Community 66"
-location: "L64"
+community: "Community 32"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_32
 ---
 
 # send()
 
 ## Connections
-- [[InlineComments()]] - `contains` [EXTRACTED]
-- [[addReply()]] - `calls` [EXTRACTED]
-- [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[load()_4]] - `calls` [EXTRACTED]
+- [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
+- [[blackbox.ts]] - `contains` [EXTRACTED]
+- [[logToText()]] - `calls` [EXTRACTED]
+- [[reportPreviousRun()]] - `calls` [EXTRACTED]
+- [[scrubLog()]] - `calls` [EXTRACTED]
+- [[skipReport()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_32

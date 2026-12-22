@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 6"
-location: "L57"
+community: "Community 44"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_44
 ---
 
 # close()
 
 ## Connections
-- [[ReactMenu()]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[emit()_2]] - `calls` [EXTRACTED]
+- [[end()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_44

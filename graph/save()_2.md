@@ -1,21 +1,20 @@
 ---
-source_file: "src/debug/perfFlags.ts"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 49"
-location: "L32"
+community: "Community 6"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_6
 ---
 
 # save()
 
 ## Connections
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[perfFlags.ts]] - `contains` [EXTRACTED]
-- [[resetPerfFlags()]] - `calls` [EXTRACTED]
-- [[setPerfFlag()]] - `calls` [EXTRACTED]
-- [[setPerfFlagsQuiet()]] - `calls` [EXTRACTED]
+- [[EditProfileScreen()]] - `contains` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[updateProfile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_6

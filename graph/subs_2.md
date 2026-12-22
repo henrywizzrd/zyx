@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 102"
-location: "L17"
+community: "Community 15"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_15
 ---
 
 # subs
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_15

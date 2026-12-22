@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 140
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[constructor()]] - code - src/music/polyfills.ts
+- [[g_2]] - code - src/music/polyfills.ts
+- [[polyfills.ts]] - code - src/music/polyfills.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[Props_1]] - degree 4, connects to 1 community
+- [[polyfills.ts]] - degree 3, connects to 1 community

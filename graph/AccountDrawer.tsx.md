@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 114"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_60
 ---
 
 # AccountDrawer.tsx
@@ -27,7 +27,7 @@ tags:
 - [[DrawerPush()]] - `contains` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassNow()]] - `imports` [EXTRACTED]
-- [[Icon]] - `contains` [EXTRACTED]
+- [[Icon_1]] - `contains` [EXTRACTED]
 - [[LANGUAGES]] - `imports` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PageBackdrop()]] - `imports` [EXTRACTED]
@@ -38,10 +38,14 @@ tags:
 - [[Shimmer()]] - `contains` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_2]] - `imports` [EXTRACTED]
+- [[TOON_BADGE]] - `contains` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonBadge()]] - `imports` [EXTRACTED]
+- [[ToonFill()]] - `imports` [EXTRACTED]
+- [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[TopCluster.tsx]] - `imports_from` [EXTRACTED]
 - [[collection.ts]] - `imports_from` [EXTRACTED]
 - [[country.ts]] - `imports_from` [EXTRACTED]
@@ -71,8 +75,8 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_13]] - `contains` [EXTRACTED]
-- [[subs_6]] - `contains` [EXTRACTED]
+- [[styles_73]] - `contains` [EXTRACTED]
+- [[subs_16]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `imports` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
@@ -83,4 +87,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_60

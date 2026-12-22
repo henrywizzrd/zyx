@@ -1,47 +1,50 @@
 ---
 type: community
-members: 34
+members: 37
 ---
 
 # Community 40
 
-**Members:** 34 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-onPress()_5]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
-- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[Flake()_2]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView]] - code - src/components/CardFrame.tsx
-- [[MaskView_1]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()]] - code - src/components/kit/notch.ts
-- [[ref_react_native_svg]] - concept
-- [[styles_53]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[hex()_1]] - code - src/music/spotifyImport.ts
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[norm()_1]] - code - src/music/spotifyImport.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[report()_1]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()]] - code - src/music/spotifyImport.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,41 +54,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 13 edges to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[ProfileHeroCard.tsx]] - degree 48, connects to 18 communities
-- [[ref_react_native_svg]] - degree 21, connects to 17 communities
-- [[ProfileHeroCard()]] - degree 19, connects to 9 communities
-- [[CardFrame.tsx]] - degree 32, connects to 8 communities
-- [[Cookie.tsx]] - degree 7, connects to 3 communities
+- [[spotifyImport.ts]] - degree 49, connects to 10 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
+- [[fetchByPathfinder()]] - degree 8, connects to 2 communities
+- [[clientToken()]] - degree 6, connects to 2 communities
+- [[matchAll()]] - degree 6, connects to 2 communities

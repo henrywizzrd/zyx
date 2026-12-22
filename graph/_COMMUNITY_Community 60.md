@@ -1,39 +1,40 @@
 ---
 type: community
-members: 26
+members: 27
 ---
 
 # Community 60
 
-**Members:** 26 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[CoverBox()_1]] - code - src/screens/LibraryScreen.tsx
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[MaskedView_10]] - code - src/components/FadeBottom.tsx
-- [[Row_1]] - code - src/screens/CollectionScreen.tsx
-- [[SheetAction]] - code - src/components/ActionSheet.tsx
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[cover()_2]] - code - src/screens/HomeScreen.tsx
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[iconCover()]] - code - src/screens/HomeScreen.tsx
-- [[popRow()]] - code - src/theme/pop.ts
-- [[popThumb()]] - code - src/theme/pop.ts
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[styles_67]] - code - src/screens/CollectionScreen.tsx
-- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[CAPACITY]] - code - src/data/collection.ts
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[Noti]] - code - src/data/notifications.ts
+- [[NotiKind]] - code - src/data/notifications.ts
+- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
+- [[Shimmer()]] - code - src/components/AccountDrawer.tsx
+- [[TOON_BADGE]] - code - src/components/AccountDrawer.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[notifications.ts]] - code - src/data/notifications.ts
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[set()_6]] - code - src/data/notifications.ts
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_73]] - code - src/components/AccountDrawer.tsx
+- [[styles_74]] - code - src/components/TopCluster.tsx
+- [[subs_16]] - code - src/components/AccountDrawer.tsx
+- [[subs_17]] - code - src/data/notifications.ts
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useUnreadCount()]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,58 +44,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 48]]
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 93]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 112]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 82]]
+- 7 edges to [[_COMMUNITY_Community 77]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 14]]
 - 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 129, connects to 41 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 12 communities
-- [[DotMark.tsx]] - degree 8, connects to 4 communities
-- [[usePal()_1]] - degree 6, connects to 4 communities
-- [[popThumb()]] - degree 9, connects to 3 communities
+- [[AccountDrawer.tsx]] - degree 74, connects to 26 communities
+- [[TopCluster.tsx]] - degree 20, connects to 9 communities
+- [[notifications.ts]] - degree 20, connects to 8 communities
+- [[TopCluster()]] - degree 7, connects to 2 communities
+- [[useUnreadCount()]] - degree 7, connects to 2 communities

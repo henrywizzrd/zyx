@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 94"
+community: "Community 88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_88
 ---
 
 # cron.job
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.upload_problem_log()]] - `reads_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_88

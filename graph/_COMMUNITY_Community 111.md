@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 111
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallPanel()]] - code - src/components/HallPanel.tsx
-- [[HallPanel.tsx]] - code - src/components/HallPanel.tsx
-- [[Zone()]] - code - src/components/HallPanel.tsx
-- [[n()]] - code - src/components/HallPanel.tsx
-- [[set()]] - code - src/components/HallPanel.tsx
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[styles_12]] - code - src/components/HallPanel.tsx
-- [[tick()]] - code - src/components/HallPanel.tsx
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[yOf()]] - code - src/components/HallPanel.tsx
+- [[H]] - code - src/components/haptics.ts
+- [[add()]] - code - src/screens/MyCollectionScreen.tsx
+- [[h()]] - code - src/components/haptics.ts
+- [[haptic()]] - code - src/components/Tap.tsx
+- [[hapticPress()]] - code - src/components/haptics.ts
+- [[hapticSnap()]] - code - src/components/haptics.ts
+- [[hapticTick()]] - code - src/components/haptics.ts
+- [[haptics.ts]] - code - src/components/haptics.ts
+- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
+- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,22 +27,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 9 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[HallPanel.tsx]] - degree 21, connects to 11 communities
-- [[HallPanel()]] - degree 9, connects to 3 communities
-- [[setHallLevel()]] - degree 5, connects to 2 communities
-- [[useHall()]] - degree 3, connects to 1 community
-- [[HallKey]] - degree 2, connects to 1 community
+- [[hapticTick()]] - degree 33, connects to 13 communities
+- [[haptics.ts]] - degree 23, connects to 13 communities
+- [[hapticSnap()]] - degree 21, connects to 10 communities
+- [[hapticPress()]] - degree 8, connects to 3 communities
+- [[add()]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-prune.js"
 type: "code"
-community: "Community 130"
+community: "Community 123"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_123
 ---
 
 # manifest()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lab-prune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_123

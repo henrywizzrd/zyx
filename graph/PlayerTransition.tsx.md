@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_26
 ---
 
 # PlayerTransition.tsx
@@ -25,7 +25,9 @@ tags:
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[Ctx_2]] - `contains` [EXTRACTED]
 - [[FADE_LAND]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Freeze()]] - `imports` [EXTRACTED]
 - [[Freeze.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
@@ -38,8 +40,8 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition()]] - `contains` [EXTRACTED]
-- [[Rect_2]] - `contains` [EXTRACTED]
-- [[SPRING_3]] - `contains` [EXTRACTED]
+- [[Rect]] - `contains` [EXTRACTED]
+- [[SPRING_4]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -49,6 +51,9 @@ tags:
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
 - [[beginMotion()]] - `imports` [EXTRACTED]
 - [[endMotion()]] - `imports` [EXTRACTED]
+- [[fireByPull()]] - `contains` [EXTRACTED]
+- [[fireDoor]] - `contains` [EXTRACTED]
+- [[fireSolo]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[hapticSnap()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
@@ -61,11 +66,11 @@ tags:
 - [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_71]] - `contains` [EXTRACTED]
+- [[styles_42]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vinylArt]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_26

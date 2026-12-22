@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 93"
+community: "Community 68"
 location: "L505"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_68
 ---
 
 # setPlaylistPublic()
@@ -16,8 +16,8 @@ tags:
 - [[changed()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
-- [[openMore()_1]] - `calls` [EXTRACTED]
+- [[openMore()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 - [[shareLink.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 129
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[build()]] - code - src/theme/effects/discImage.ts
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[mem]] - code - src/theme/effects/discImage.ts
+- [[pending_1]] - code - src/theme/effects/discImage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,18 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 9, connects to 6 communities
-- [[getAudioOnce()]] - degree 6, connects to 2 communities
-- [[getAudio()]] - degree 4, connects to 2 communities
-- [[loadPreferredClient()]] - degree 3, connects to 1 community
-- [[rememberClient()]] - degree 3, connects to 1 community
+- [[discImage.ts]] - degree 10, connects to 5 communities
+- [[build()]] - degree 5, connects to 3 communities
+- [[discImage()]] - degree 4, connects to 2 communities
+- [[discPad]] - degree 2, connects to 1 community

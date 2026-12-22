@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 25"
-location: "L71"
+community: "Community 54"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_54
 ---
 
 # CloseZone()
@@ -15,6 +15,10 @@ tags:
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
@@ -22,4 +26,4 @@ tags:
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_54

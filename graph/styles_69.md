@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 61"
-location: "L305"
+community: "Community 59"
+location: "L180"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_59
 ---
 
 # styles
 
 ## Connections
-- [[PostComposer.tsx]] - `contains` [EXTRACTED]
+- [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_59

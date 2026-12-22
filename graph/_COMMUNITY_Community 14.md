@@ -1,66 +1,71 @@
 ---
 type: community
-members: 53
+members: 58
 ---
 
 # Community 14
 
-**Members:** 53 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[ClassicNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
-- [[CtlBtn()]] - code - src/screens/NowPlayingScreen.tsx
-- [[LOOK_NAME]] - code - src/screens/NowPlayingScreen.tsx
-- [[LYRICS_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[LikePop()]] - code - src/screens/NowPlayingScreen.tsx
-- [[Look]] - code - src/screens/NowPlayingScreen.tsx
-- [[LookCard]] - code - src/screens/NowPlayingScreen.tsx
-- [[LyricsIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[MaskedView_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
-- [[NowPlayingScreen.tsx]] - code - src/screens/NowPlayingScreen.tsx
-- [[PICK_SPRING]] - code - src/screens/NowPlayingScreen.tsx
-- [[POP_INK_SHADOW]] - code - src/screens/NowPlayingScreen.tsx
-- [[Particle()]] - code - src/screens/NowPlayingScreen.tsx
-- [[PlayerLookScope()]] - code - src/theme/ThemeProvider.tsx
-- [[PlayerTheme]] - code - src/screens/NowPlayingScreen.tsx
-- [[ProgressBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[QUEUE_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[QueueIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[REPEAT_OPS]] - code - src/screens/NowPlayingScreen.tsx
-- [[RepeatIcon()]] - code - src/screens/NowPlayingScreen.tsx
-- [[TrackSwap()]] - code - src/screens/NowPlayingScreen.tsx
-- [[V_ICON]] - code - src/screens/NowPlayingScreen.tsx
-- [[VectorIcon()]] - code - src/components/VectorIcon.tsx
-- [[VinylNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
-- [[choose()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[controlRow()]] - code - src/screens/NowPlayingScreen.tsx
-- [[controls()]] - code - src/screens/NowPlayingScreen.tsx
-- [[crumb()]] - code - src/data/applog.ts
-- [[finish()_2]] - code - src/screens/NowPlayingScreen.tsx
-- [[fmt()]] - code - src/screens/NowPlayingScreen.tsx
-- [[go()]] - code - src/screens/NowPlayingScreen.tsx
-- [[layoutMemo]] - code - src/screens/NowPlayingScreen.tsx
-- [[matSide()]] - code - src/screens/NowPlayingScreen.tsx
-- [[onColor()]] - code - src/screens/NowPlayingScreen.tsx
-- [[onPressIn()]] - code - src/components/PlayerIcons.tsx
-- [[onPressOut()]] - code - src/components/PlayerIcons.tsx
-- [[playerSkin()]] - code - src/screens/NowPlayingScreen.tsx
-- [[playerSkinDark()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popPlay()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popPlayInk()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popRound()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popSkip()]] - code - src/screens/NowPlayingScreen.tsx
-- [[popToggle()]] - code - src/screens/NowPlayingScreen.tsx
-- [[posMemo]] - code - src/screens/NowPlayingScreen.tsx
-- [[remember()]] - code - src/screens/NowPlayingScreen.tsx
-- [[setInk()]] - code - src/screens/NowPlayingScreen.tsx
-- [[setShowLyrics()]] - code - src/screens/NowPlayingScreen.tsx
-- [[settle()_1]] - code - src/screens/NowPlayingScreen.tsx
-- [[styles_18]] - code - src/screens/NowPlayingScreen.tsx
-- [[updatePos()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useBounce()]] - code - src/components/PlayerIcons.tsx
-- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[Cell()_1]] - code - src/components/AppleDock.tsx
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[FALLBACK_1]] - code - src/components/DockIcons.tsx
+- [[ICONS]] - code - src/components/DockIcons.tsx
+- [[ICONS_1]] - code - src/components/FloatingDock.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LABELS]] - code - src/components/FloatingDock.tsx
+- [[LENS]] - code - src/components/AppleDock.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[SNAP]] - code - src/components/AppleDock.tsx
+- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
+- [[SNAP_2]] - code - src/components/ZyxDock.tsx
+- [[SQUISH]] - code - src/components/AppleDock.tsx
+- [[SQUISH_1]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_2]] - code - src/components/ZyxDock.tsx
+- [[Tab]] - code - src/components/AppleDock.tsx
+- [[Tab_1]] - code - src/components/AppleDockLand.tsx
+- [[Tab_2]] - code - src/components/ZyxDock.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[circle()_1]] - code - src/components/TabIcon.tsx
+- [[contentInsets()]] - code - src/components/FloatingDock.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()]] - code - src/components/AppleDockLand.tsx
+- [[openFromMini()_1]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()]] - code - src/components/ZyxDock.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[squish()]] - code - src/components/AppleDockLand.tsx
+- [[squish()_1]] - code - src/components/ZyxDock.tsx
+- [[styles_32]] - code - src/components/AppleDock.tsx
+- [[styles_33]] - code - src/components/AppleDockLand.tsx
+- [[styles_34]] - code - src/components/ZyxDock.tsx
+- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,52 +75,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 25]]
-- 13 edges to [[_COMMUNITY_Community 42]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 3]]
+- 24 edges to [[_COMMUNITY_Community 7]]
+- 21 edges to [[_COMMUNITY_Community 0]]
+- 19 edges to [[_COMMUNITY_Community 11]]
+- 18 edges to [[_COMMUNITY_Community 26]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 9 edges to [[_COMMUNITY_Community 111]]
 - 9 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 90]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[NowPlayingScreen.tsx]] - degree 130, connects to 42 communities
-- [[ClassicNowPlaying()]] - degree 42, connects to 15 communities
-- [[VinylNowPlaying()]] - degree 21, connects to 10 communities
-- [[NowPlayingScreen()]] - degree 14, connects to 6 communities
-- [[crumb()]] - degree 12, connects to 6 communities
+- [[AppleDock.tsx]] - degree 67, connects to 17 communities
+- [[ZyxDock.tsx]] - degree 57, connects to 15 communities
+- [[AppleDockLand.tsx]] - degree 45, connects to 14 communities
+- [[DockIcons.tsx]] - degree 26, connects to 9 communities
+- [[ZyxDock()]] - degree 22, connects to 7 communities

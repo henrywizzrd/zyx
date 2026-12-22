@@ -1,43 +1,44 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 53
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.post_rows()_2]] - code - supabase/006_reposts_shared.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[dot-run()_3]] - code - src/components/useSongMenu.ts
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_4]] - code - src/data/mock.ts
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[TABS_1]] - code - src/components/search/SearchDiscover.tsx
+- [[Tab_4]] - code - src/components/search/SearchDiscover.tsx
+- [[Track]] - code - src/data/mock.ts
+- [[Translate]] - code - src/i18n/index.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getRecent()]] - code - src/data/db.ts
+- [[go()_3]] - code - src/components/search/SearchDiscover.tsx
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[styles_67]] - code - src/components/search/SearchDiscover.tsx
+- [[tracks]] - code - src/data/mock.ts
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,17 +48,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 105]]
-- 6 edges to [[_COMMUNITY_Community 128]]
-- 5 edges to [[_COMMUNITY_Community 135]]
-- 5 edges to [[_COMMUNITY_Community 136]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 19 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 27]]
+- 14 edges to [[_COMMUNITY_Community 11]]
+- 13 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 36]]
+- 11 edges to [[_COMMUNITY_Community 39]]
+- 10 edges to [[_COMMUNITY_Community 46]]
+- 10 edges to [[_COMMUNITY_Community 67]]
+- 9 edges to [[_COMMUNITY_Community 85]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 6 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 1 community
+- [[lazy.ts]] - degree 38, connects to 26 communities
+- [[mock.ts]] - degree 43, connects to 23 communities
+- [[Track]] - degree 43, connects to 22 communities
+- [[musicSupported]] - degree 21, connects to 16 communities
+- [[SearchDiscover.tsx]] - degree 50, connects to 14 communities

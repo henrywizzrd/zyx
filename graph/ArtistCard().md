@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ArtistCard.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 11"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_11
 ---
 
 # ArtistCard()
@@ -15,11 +15,11 @@ tags:
 - [[ArtistCard.tsx]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TopArtists()]] - `calls` [EXTRACTED]
 - [[coverEdgeSunk()]] - `calls` [EXTRACTED]
 - [[coverWell()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_11

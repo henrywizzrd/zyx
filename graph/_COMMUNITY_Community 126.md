@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 126
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_5]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_3]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
+- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[VinylProps]] - degree 7, connects to 1 community

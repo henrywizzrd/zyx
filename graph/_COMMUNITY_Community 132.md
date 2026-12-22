@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 132
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[Branch]] - code - src/theme/effects/snowflakes.ts
-- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
-- [[arm()_1]] - code - src/theme/effects/snowflakes.ts
-- [[f()_3]] - code - src/theme/effects/snowflakes.ts
-- [[flake()_1]] - code - src/theme/effects/snowflakes.ts
-- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
-- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,9 +22,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[snowflakes.ts]] - degree 9, connects to 2 communities
-- [[FLAKE_SVGS]] - degree 3, connects to 2 communities
+- [[Bridge]] - degree 5, connects to 1 community

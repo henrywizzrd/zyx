@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 5"
-location: "L282"
+community: "Community 25"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_25
 ---
 
 # ThemeProvider()
@@ -34,9 +34,10 @@ tags:
 - [[systemPreset()]] - `calls` [EXTRACTED]
 - [[themeUsesCover()]] - `calls` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
+- [[toonSeed()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
 - [[useCoverTint()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[withCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_25

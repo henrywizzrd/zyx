@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 51"
-location: "L297"
+community: "Community 22"
+location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_22
 ---
 
 # useFxMode()
@@ -15,6 +15,8 @@ tags:
 - [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
@@ -24,4 +26,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[useFxPicker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_22

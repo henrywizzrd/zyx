@@ -165,6 +165,9 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `notch.ts` | The profile card's outline with the notch cut from its bottom-right corner (09/12), as an SVG path: used as a mask by |
 | `pill.ts` | Shared look for the small pills that sit on top of a cover image (owner / artist pill, "▶ Play", time). |
 | `popupFill.ts` | Cards and buttons inside a frosted popup (11/12, Tyson): a clearly lighter fill than the popup itself, so a tile, |
+| `ToonBlock.tsx` | Cartoon: the flat block with a thick lower edge. |
+| `ToonSnow.tsx` | Cartoon: the snow lying on cards and pills, and the falling flakes. |
+| `ToonTile.tsx` | Cartoon: tiles, icon badges. |
 
 ### `src/components/search/`
 
@@ -287,6 +290,8 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `DockSettingsScreen.tsx` | Dock options, moved out of Settings (27/11) so Settings stays short: dock style, labels, |
 | `EditProfileScreen.tsx` | Edit profile (09/12, Tyson's redesign "like Discord", approved mock): a page, not a sheet. On top the profile card |
 | `FeedScreen.tsx` | (comment in Vietnamese; read the file) |
+| `FireplacePlayer.tsx` | Player look Fireplace: the cartoon room behind a door. |
+| `FramePlayer.tsx` | Player look Frame: square cover, time round it, three columns. |
 | `GenreScreen.tsx` | (comment in Vietnamese; read the file) |
 | `HaloPlayer.tsx` | "Halo" player look (12/12, Tyson). Settings → Player → Halo. Upright only; sideways falls back to the classic player. |
 | `HomeEditScreen.tsx` | Settings → Edit Home (moved off the Home screen, Tyson 06/12): show / hide and reorder Home's sections |
@@ -344,6 +349,7 @@ Every source file on `lab`, by folder, with the first comment line written in th
 | `presets.ts` | (comment in Vietnamese; read the file) |
 | `skin.ts` | Dot and Material (11/12): two flat styles next to Glass and Pop. No background photo, no blur, no refraction — every |
 | `smokeTones.ts` | (comment in Vietnamese; read the file) |
+| `toonCover.ts` | Cartoon: a card colour from a cover picture. |
 | `types.ts` | (comment in Vietnamese; read the file) |
 
 ### `src/theme/effects/`

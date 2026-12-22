@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 11"
+community: "Community 120"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_120
 ---
 
 # smokePalette()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[derive()]] - `calls` [EXTRACTED]
-- [[hex()_1]] - `calls` [EXTRACTED]
+- [[hex()]] - `calls` [EXTRACTED]
 - [[smokeTones.ts]] - `contains` [EXTRACTED]
 - [[to255()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_120

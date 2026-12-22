@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/blackbox.ts"
 type: "code"
-community: "Community 45"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_32
 ---
 
 # blackbox.ts
@@ -27,7 +27,7 @@ tags:
 - [[ref_sentry_react_native]] - `imports_from` [EXTRACTED]
 - [[reportPreviousRun()]] - `contains` [EXTRACTED]
 - [[scrubLog()]] - `contains` [EXTRACTED]
-- [[send()]] - `contains` [EXTRACTED]
+- [[send()_4]] - `contains` [EXTRACTED]
 - [[skipReport()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_32

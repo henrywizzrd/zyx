@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 50"
-location: "L493"
+community: "Community 30"
+location: "L536"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_30
 ---
 
 # setEqOn()
@@ -19,4 +19,4 @@ tags:
 - [[fxSupported()]] - `calls` [EXTRACTED]
 - [[showToast()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_30

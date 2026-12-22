@@ -1,0 +1,85 @@
+---
+source_file: "src/screens/FramePlayer.tsx"
+type: "code"
+community: "Community 41"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_41
+---
+
+# FramePlayer.tsx
+
+## Connections
+- [[Backdrop_1]] - `contains` [EXTRACTED]
+- [[CloseZone()]] - `imports` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[CoverGradient]] - `imports` [EXTRACTED]
+- [[EASY]] - `contains` [EXTRACTED]
+- [[FrameNowPlaying()]] - `contains` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[Hsl]] - `contains` [EXTRACTED]
+- [[LyricsView()]] - `imports` [EXTRACTED]
+- [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
+- [[MOVE_1]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[Pal_1]] - `imports` [EXTRACTED]
+- [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
+- [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
+- [[QueueSheet()]] - `imports` [EXTRACTED]
+- [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[Ring]] - `imports` [EXTRACTED]
+- [[Scene]] - `contains` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SkipGlyph()]] - `imports` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[Times]] - `contains` [EXTRACTED]
+- [[VolumeBar()]] - `contains` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
+- [[coverGradient.ts]] - `imports_from` [EXTRACTED]
+- [[css()]] - `contains` [EXTRACTED]
+- [[fmt()_1]] - `contains` [EXTRACTED]
+- [[fxEngine.ts]] - `imports_from` [EXTRACTED]
+- [[hapticTick()]] - `imports` [EXTRACTED]
+- [[haptics.ts]] - `imports_from` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[lazy.ts]] - `imports_from` [EXTRACTED]
+- [[lum()_1]] - `contains` [EXTRACTED]
+- [[lyrics.ts]] - `imports_from` [EXTRACTED]
+- [[musicSupported]] - `imports` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[ringFraction()]] - `imports` [EXTRACTED]
+- [[sceneOf()]] - `contains` [EXTRACTED]
+- [[setScrubSec()]] - `imports` [EXTRACTED]
+- [[styles_56]] - `contains` [EXTRACTED]
+- [[tame()]] - `contains` [EXTRACTED]
+- [[toHsl()]] - `contains` [EXTRACTED]
+- [[toRgb()]] - `contains` [EXTRACTED]
+- [[useCoverGradient()]] - `imports` [EXTRACTED]
+- [[useFxMode()]] - `imports` [EXTRACTED]
+- [[useFxSpeed()]] - `imports` [EXTRACTED]
+- [[useLyrics()]] - `imports` [EXTRACTED]
+- [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[usePlayerTransition()]] - `imports` [EXTRACTED]
+- [[useProgress()]] - `imports` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
+- [[useScrubSec()]] - `imports` [EXTRACTED]
+- [[useSoundSheet()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_41

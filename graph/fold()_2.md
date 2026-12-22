@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 3"
-location: "L478"
+community: "Community 23"
+location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_23
 ---
 
 # fold()
@@ -15,4 +15,4 @@ tags:
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[RegionPicker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_23

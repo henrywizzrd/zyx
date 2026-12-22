@@ -1,62 +1,69 @@
 ---
 type: community
-members: 49
+members: 56
 ---
 
 # Community 16
 
-**Members:** 49 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[dot-run()_1]] - code - src/components/CenterMenu.tsx
-- [[AG]] - code - src/components/Glass.tsx
-- [[AlexBubble()]] - code - src/components/AlexBubble.tsx
-- [[AlexBubble.tsx]] - code - src/components/AlexBubble.tsx
-- [[AppleGlass()]] - code - src/components/Glass.tsx
-- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
-- [[BubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[EDGE_1]] - code - src/components/Glass.tsx
-- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
-- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
-- [[Glass.tsx]] - code - src/components/Glass.tsx
-- [[GlassFill()]] - code - src/components/Glass.tsx
-- [[GlassInsideCtx]] - code - src/components/Glass.tsx
-- [[GlassNow()]] - code - src/components/Glass.tsx
-- [[GlassNowCtx]] - code - src/components/Glass.tsx
-- [[LG]] - code - src/components/Glass.tsx
-- [[LGModule]] - code - src/components/Glass.tsx
-- [[MaskedView_2]] - code - src/components/AlexBubble.tsx
-- [[NoLensCtx]] - code - src/components/Glass.tsx
-- [[PageBornCtx]] - code - src/components/Glass.tsx
-- [[PopPressFill()]] - code - src/components/Glass.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[Skin_1]] - code - src/components/AlexBubble.tsx
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[Zzz()]] - code - src/components/AlexBubble.tsx
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[bubblePath()]] - code - src/components/AlexBubble.tsx
-- [[chip2()]] - code - src/screens/LibraryScreen.tsx
-- [[hasIosDockGlass]] - code - src/components/Glass.tsx
-- [[isLens()]] - code - src/components/glass/materials.ts
-- [[liquidGlassModule]] - code - src/components/Glass.tsx
-- [[popShadowOffset()]] - code - src/components/Glass.tsx
-- [[pressLook()]] - code - src/components/Glass.tsx
-- [[ref_expo_glass_effect]] - concept
-- [[rimShadow()]] - code - src/components/glass/materials.ts
-- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
-- [[set()_1]] - code - src/theme/a11y.ts
-- [[start()_1]] - code - src/theme/a11y.ts
-- [[state_1]] - code - src/theme/a11y.ts
-- [[styles_22]] - code - src/components/AlexBubble.tsx
-- [[styles_23]] - code - src/components/CenterMenu.tsx
-- [[subs_7]] - code - src/theme/a11y.ts
-- [[subscribe()_1]] - code - src/theme/a11y.ts
-- [[useBubbleSkin()]] - code - src/components/AlexBubble.tsx
-- [[useGlassA11y()]] - code - src/theme/a11y.ts
-- [[useGlassArmed()]] - code - src/components/Glass.tsx
+- [[BACK]] - code - src/screens/FireplacePlayer.tsx
+- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
+- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
+- [[COVER]] - code - src/screens/FireplacePlayer.tsx
+- [[CUT]] - code - src/screens/FireplacePlayer.tsx
+- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()]] - code - src/screens/FireplacePlayer.tsx
+- [[FB]] - code - src/screens/FireplacePlayer.tsx
+- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
+- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
+- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
+- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[candle()]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()]] - code - src/screens/FireplacePlayer.tsx
+- [[drop()]] - code - src/screens/FireplacePlayer.tsx
+- [[fireDoor]] - code - src/components/PlayerTransition.tsx
+- [[fireSolo]] - code - src/components/PlayerTransition.tsx
+- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
+- [[flames()]] - code - src/screens/FireplacePlayer.tsx
+- [[getLiveRate()]] - code - src/player/fxEngine.ts
+- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
+- [[loadFonts()]] - code - src/theme/fonts.ts
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[ref_assets_cartoon_door_jpg]] - concept
+- [[ref_assets_cartoon_fp_btns_on_png]] - concept
+- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
+- [[ref_assets_cartoon_fp_btns_play_png]] - concept
+- [[ref_assets_cartoon_fp_logs_png]] - concept
+- [[ref_assets_cartoon_fp_room_jpg]] - concept
+- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
+- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxhand_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
+- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
+- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[release()]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_37]] - code - src/screens/FireplacePlayer.tsx
+- [[tear()]] - code - src/screens/FireplacePlayer.tsx
+- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,63 +73,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 37 edges to [[_COMMUNITY_Community 9]]
-- 28 edges to [[_COMMUNITY_Community 7]]
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 17 edges to [[_COMMUNITY_Community 3]]
-- 17 edges to [[_COMMUNITY_Community 57]]
-- 16 edges to [[_COMMUNITY_Community 52]]
-- 15 edges to [[_COMMUNITY_Community 11]]
-- 14 edges to [[_COMMUNITY_Community 5]]
-- 12 edges to [[_COMMUNITY_Community 12]]
-- 11 edges to [[_COMMUNITY_Community 17]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 8 edges to [[_COMMUNITY_Community 85]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 69]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[Glass.tsx]] - degree 118, connects to 42 communities
-- [[GlassFill()]] - degree 82, connects to 28 communities
-- [[AlexBubble.tsx]] - degree 61, connects to 26 communities
-- [[FrostFill.tsx]] - degree 55, connects to 26 communities
-- [[CenterMenu.tsx]] - degree 25, connects to 14 communities
+- [[FireplacePlayer.tsx]] - degree 72, connects to 18 communities
+- [[FireplaceNowPlaying()]] - degree 34, connects to 11 communities
+- [[getLiveRate()]] - degree 12, connects to 5 communities
+- [[loadFonts()]] - degree 12, connects to 2 communities
+- [[btn()_2]] - degree 4, connects to 1 community

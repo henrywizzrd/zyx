@@ -1,47 +1,49 @@
 ---
 type: community
-members: 34
+members: 36
 ---
 
 # Community 42
 
-**Members:** 34 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath]] - code - src/screens/HaloPlayer.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[LyricsView()]] - code - src/components/LyricsView.tsx
-- [[MOVE_1]] - code - src/screens/HaloPlayer.tsx
-- [[MaskedView_7]] - code - src/screens/HaloPlayer.tsx
-- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[Slider()]] - code - src/components/Slider.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
-- [[at()]] - code - src/components/Slider.tsx
-- [[change()]] - code - src/components/Slider.tsx
-- [[commit()]] - code - src/components/Slider.tsx
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[dots()_1]] - code - src/components/Slider.tsx
-- [[fmt()_3]] - code - src/screens/HaloPlayer.tsx
-- [[hold()]] - code - src/components/Slider.tsx
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[set()_6]] - code - src/components/Slider.tsx
-- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
-- [[styles_56]] - code - src/screens/HaloPlayer.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
-- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[Batch]] - code - src/data/downloads.ts
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_1]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()_1]] - code - src/data/downloads.ts
+- [[fs()_2]] - code - src/data/rangeDownload.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_3]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[setDownload()]] - code - src/data/db.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,45 +53,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 51]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 10]]
 - 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[HaloPlayer.tsx]] - degree 81, connects to 33 communities
-- [[HaloNowPlaying()]] - degree 31, connects to 13 communities
-- [[Slider()]] - degree 16, connects to 5 communities
-- [[LyricsView()]] - degree 9, connects to 3 communities
-- [[useProgress()]] - degree 8, connects to 3 communities
+- [[downloads.ts]] - degree 54, connects to 12 communities
+- [[isDownloaded()]] - degree 6, connects to 4 communities
+- [[download()]] - degree 12, connects to 3 communities
+- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[setDownload()]] - degree 7, connects to 3 communities

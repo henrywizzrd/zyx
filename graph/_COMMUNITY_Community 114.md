@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 114
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[CAPACITY]] - code - src/data/collection.ts
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[Icon]] - code - src/components/AccountDrawer.tsx
-- [[SUPPORT]] - code - src/components/AccountDrawer.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[styles_13]] - code - src/components/AccountDrawer.tsx
-- [[subs_6]] - code - src/components/AccountDrawer.tsx
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[styles_30]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,34 +26,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 11]]
 - 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 90]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 70, connects to 26 communities
-- [[CAPACITY]] - degree 3, connects to 2 communities
-- [[hasAppleGlass]] - degree 3, connects to 1 community
+- [[AppIconScreen.tsx]] - degree 38, connects to 13 communities
+- [[appIconPending()]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community
+- [[WordColor]] - degree 2, connects to 1 community
+- [[WordShape]] - degree 2, connects to 1 community

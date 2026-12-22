@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 16"
+community: "Community 26"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_26
 ---
 
 # ref_expo_glass_effect
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AG]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_26

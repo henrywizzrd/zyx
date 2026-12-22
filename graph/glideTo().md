@@ -1,18 +1,19 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 50"
-location: "L157"
+community: "Community 51"
+location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_51
 ---
 
 # glideTo()
 
 ## Connections
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
+- [[catchUp()]] - `calls` [EXTRACTED]
 - [[crossfadeSource()]] - `calls` [EXTRACTED]
 - [[engineSetMode()]] - `calls` [EXTRACTED]
 - [[engineSetSpeed()]] - `calls` [EXTRACTED]
@@ -20,4 +21,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[stopGlide()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_51

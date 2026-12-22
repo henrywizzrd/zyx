@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppBackground.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 25"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_25
 ---
 
 # AppBackground.tsx
@@ -16,18 +16,27 @@ tags:
 - [[Ambient.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground()]] - `contains` [EXTRACTED]
 - [[CoverBackdrop()]] - `contains` [EXTRACTED]
+- [[FallingSnow()]] - `imports` [EXTRACTED]
 - [[ImageBg()]] - `contains` [EXTRACTED]
 - [[PageBackdrop()]] - `contains` [EXTRACTED]
 - [[PopPattern()]] - `contains` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
+- [[TOON_SCENES]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonBackground()]] - `contains` [EXTRACTED]
+- [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[VideoBg()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `imports` [EXTRACTED]
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_bg_night_light_jpg]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[toonDark()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_25

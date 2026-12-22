@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/perfFlags.ts"
+source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 49"
-location: "L22"
+community: "Community 32"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_32
 ---
 
 # flags
 
 ## Connections
-- [[perfFlags.ts]] - `contains` [EXTRACTED]
+- [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_32

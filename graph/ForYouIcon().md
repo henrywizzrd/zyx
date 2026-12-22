@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 10"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_10
 ---
 
 # ForYouIcon()
@@ -17,6 +17,6 @@ tags:
 - [[Icon()]] - `calls` [EXTRACTED]
 - [[TabIcon()]] - `calls` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
-- [[line()_1]] - `calls` [EXTRACTED]
+- [[line()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_10

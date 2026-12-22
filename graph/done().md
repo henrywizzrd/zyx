@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 127"
+community: "Community 71"
 location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_71
 ---
 
 # done()
 
 ## Connections
 - [[CoverCropper()]] - `contains` [EXTRACTED]
-- [[clamp()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_71

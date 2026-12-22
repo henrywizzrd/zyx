@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 2"
 location: "L1031"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_2
 ---
 
 # Cabin()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CloudLane()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
-- [[Field()]] - `calls` [EXTRACTED]
+- [[Field()_1]] - `calls` [EXTRACTED]
 - [[Gap()]] - `calls` [EXTRACTED]
 - [[In()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
@@ -35,10 +35,10 @@ tags:
 - [[num()]] - `calls` [EXTRACTED]
 - [[out3()]] - `calls` [EXTRACTED]
 - [[rankColors()]] - `calls` [EXTRACTED]
-- [[seg()]] - `calls` [EXTRACTED]
+- [[seg()_2]] - `calls` [EXTRACTED]
 - [[shortDate()]] - `calls` [EXTRACTED]
 - [[useLand()]] - `calls` [EXTRACTED]
 - [[usePal()]] - `calls` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_2

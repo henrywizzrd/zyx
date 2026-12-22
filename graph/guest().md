@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 43"
 location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_43
 ---
 
 # guest()
@@ -15,4 +15,4 @@ tags:
 - [[AuthScreen()]] - `contains` [EXTRACTED]
 - [[continueAsGuest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_43

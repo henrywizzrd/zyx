@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 119
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
+- [[HallPanel()]] - code - src/components/HallPanel.tsx
+- [[Zone()]] - code - src/components/HallPanel.tsx
+- [[n()]] - code - src/components/HallPanel.tsx
+- [[set()]] - code - src/components/HallPanel.tsx
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[tick()]] - code - src/components/HallPanel.tsx
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[yOf()]] - code - src/components/HallPanel.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,10 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[loadFonts()]] - degree 10, connects to 2 communities
-- [[ref_assets_fonts_zyxhand_ttf]] - degree 2, connects to 1 community
+- [[HallPanel()]] - degree 9, connects to 3 communities
+- [[setHallLevel()]] - degree 5, connects to 3 communities
+- [[useHall()]] - degree 3, connects to 2 communities
+- [[Zone()]] - degree 4, connects to 1 community
+- [[tick()]] - degree 2, connects to 1 community

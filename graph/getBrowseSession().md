@@ -1,20 +1,21 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 116"
+community: "Community 106"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_106
 ---
 
 # getBrowseSession()
 
 ## Connections
 - [[getArtist()]] - `calls` [EXTRACTED]
+- [[getBrowseSessionIn()]] - `calls` [EXTRACTED]
 - [[getChartShelves()]] - `calls` [EXTRACTED]
-- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[getCollection()]] - `calls` [EXTRACTED]
 - [[getExploreShelves()]] - `calls` [EXTRACTED]
 - [[getGenre()]] - `calls` [EXTRACTED]
 - [[getGenres()]] - `calls` [EXTRACTED]
@@ -23,8 +24,7 @@ tags:
 - [[getUpNext()]] - `calls` [EXTRACTED]
 - [[getYTLyrics()]] - `calls` [EXTRACTED]
 - [[searchMusic()]] - `calls` [EXTRACTED]
-- [[searchPlaylists()_1]] - `calls` [EXTRACTED]
 - [[searchSongs()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_106

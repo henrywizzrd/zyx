@@ -1,50 +1,56 @@
 ---
 type: community
-members: 37
+members: 43
 ---
 
 # Community 34
 
-**Members:** 37 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_1]] - code - src/components/AlexFlat.tsx
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[run()]] - code - src/components/Alex.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[subs_12]] - code - src/data/alexEyes.ts
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
-- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
+- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
+- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
+- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
+- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
+- [[host]] - code
+- [[m_1]] - code
+- [[me]] - code
+- [[pl]] - code
+- [[pos]] - code
+- [[prev]] - code
+- [[public.create_room()]] - code - supabase/015_music_rooms.sql
+- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.end_room()]] - code - supabase/015_music_rooms.sql
+- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
+- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
+- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
+- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
+- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
+- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
+- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
+- [[public.room_json()]] - code - supabase/015_music_rooms.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.room_members]] - code - supabase/015_music_rooms.sql
+- [[public.room_messages]] - code - supabase/015_music_rooms.sql
+- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
+- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
+- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
+- [[public.rooms]] - code - supabase/015_music_rooms.sql
+- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
+- [[r]] - code
+- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
+- [[room_members_seen]] - code - supabase/015_music_rooms.sql
+- [[room_messages_room]] - code - supabase/015_music_rooms.sql
+- [[room_messages_user]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
+- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
+- [[row_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,34 +60,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 85]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 121]]
+- 5 edges to [[_COMMUNITY_Community 55]]
 - 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 10 communities
-- [[alexEyes.ts]] - degree 16, connects to 7 communities
-- [[usePerfFlags()]] - degree 13, connects to 6 communities
-- [[AlexFlat.tsx]] - degree 23, connects to 5 communities
-- [[Alex()]] - degree 12, connects to 4 communities
+- [[public.rooms]] - degree 25, connects to 3 communities
+- [[public.rooms_cleanup()]] - degree 9, connects to 2 communities
+- [[public.room_members]] - degree 17, connects to 1 community
+- [[public.room_messages]] - degree 12, connects to 1 community
+- [[public.send_room_message()]] - degree 7, connects to 1 community

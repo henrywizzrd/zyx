@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 131
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[dot-close()]] - code - src/player/fxEngine.ts
-- [[dot-ended()]] - code - src/player/fxEngine.ts
-- [[dot-pause()]] - code - src/player/fxEngine.ts
-- [[dot-play()]] - code - src/player/fxEngine.ts
-- [[dot-pos()]] - code - src/player/fxEngine.ts
-- [[dot-setRate()]] - code - src/player/fxEngine.ts
-- [[FxSource]] - code - src/player/fxEngine.ts
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +23,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[FxSource]] - degree 7, connects to 1 community
+- [[public.comment_likes]] - degree 4, connects to 1 community
+- [[post_comments_same_post]] - degree 3, connects to 1 community
+- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
+- [[post_comments_parent]] - degree 2, connects to 1 community

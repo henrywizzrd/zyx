@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 31"
 location: "L273"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_31
 ---
 
 # PeoplePopup()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Avatar()_1]] - `calls` [EXTRACTED]
 - [[FloatPopup()]] - `calls` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopupHeader()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `contains` [EXTRACTED]
@@ -23,9 +23,9 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[getProfileCard()]] - `calls` [EXTRACTED]
 - [[real()]] - `contains` [EXTRACTED]
-- [[toggle()_4]] - `contains` [EXTRACTED]
+- [[toggle()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_31

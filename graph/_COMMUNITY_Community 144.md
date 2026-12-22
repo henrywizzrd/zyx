@@ -1,16 +1,14 @@
 ---
 type: community
-members: 3
+members: 1
 ---
 
 # Community 144
 
-**Members:** 3 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -18,9 +16,3 @@ members: 3
 TABLE source_file, type FROM #community/Community_144
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 64]]
-
-## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community

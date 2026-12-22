@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 127
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[band()]] - code - src/components/CoverCropper.tsx
-- [[begin()]] - code - src/components/CoverCropper.tsx
-- [[clamp()]] - code - src/components/CoverCropper.tsx
-- [[done()]] - code - src/components/CoverCropper.tsx
-- [[draw()]] - code - src/components/CoverCropper.tsx
-- [[end()]] - code - src/components/CoverCropper.tsx
-- [[settle()]] - code - src/components/CoverCropper.tsx
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,14 +23,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[CoverCropper()]] - degree 16, connects to 7 communities
-- [[clamp()]] - degree 2, connects to 1 community
+- [[Ctx_1]] - degree 6, connects to 1 community

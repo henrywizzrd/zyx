@@ -1,25 +1,23 @@
 ---
 type: community
-members: 12
+members: 10
 ---
 
 # Community 110
 
-**Members:** 12 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[ref_sentry_react_native]] - concept
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[subs_5]] - code - src/data/crashReports.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[Btn()]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_2]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[styles_29]] - code - src/debug/GlassLab.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,22 +27,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 55]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[crashReports.ts]] - degree 11, connects to 6 communities
-- [[UpdateNotice.tsx]] - degree 10, connects to 6 communities
-- [[ref_sentry_react_native]] - degree 6, connects to 2 communities
-- [[crashReportsOn()]] - degree 5, connects to 2 communities
-- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[GlassLab.tsx]] - degree 19, connects to 7 communities
+- [[GlassLab()]] - degree 9, connects to 2 communities
+- [[RimTest()]] - degree 5, connects to 1 community
+- [[Btn()]] - degree 4, connects to 1 community
+- [[Busy()]] - degree 4, connects to 1 community

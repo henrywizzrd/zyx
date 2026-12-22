@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 107"
-location: "L82"
+community: "Community 1"
+location: "L871"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_1
 ---
 
 # styles
 
 ## Connections
-- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,18 +1,18 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 13"
-location: "L48"
+community: "Community 128"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_128
 ---
 
 # open()
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
-- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
+- [[LiveTabScreen()]] - `contains` [EXTRACTED]
+- [[join()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_128

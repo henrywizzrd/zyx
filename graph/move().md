@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 27"
-location: "L221"
+community: "Community 135"
+location: "L799"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_135
 ---
 
 # move()
 
 ## Connections
-- [[AboutFlow()]] - `contains` [EXTRACTED]
+- [[EditHome()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_135

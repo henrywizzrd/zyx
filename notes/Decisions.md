@@ -2,6 +2,11 @@
 
 Taken from the owner's decisions; newest wins.
 
+- 2026-12-23 — iOS and Android stay in one code base; what must differ is split into files per platform, after v1.5.0.
+- 2026-12-22 — No Rust in the app for now; Home is built in steps instead.
+- 2026-12-22 — The colour themes are hidden, not removed: Default offers light, dark, photo and video.
+- 2026-12-22 — Live is closed in every style until the owner has reworked it.
+- 2026-12-22 — Cartoon stays for the long term and is also the Christmas theme. Its three drawn backgrounds are ice, night snow and the colour palette.
 - 2026-12-19 — Test glass section removed. Glass type gains "Glass for all" (4th choice): cards and every button, coloured ones too, are glass; Android uses ColorOS 17 for all. iOS dock and mini player in Liquid use Apple's glass as in the native app.
 
 - 2026-12-16 — Real iOS glass dropped; "Liquid" drawn with the app's own glass. Glass speed-up trials live in Theme Studio › Default › "Test glass" and must not affect the existing glass.

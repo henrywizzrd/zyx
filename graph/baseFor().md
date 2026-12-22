@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 82"
-location: "L94"
+community: "Community 29"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_29
 ---
 
 # baseFor()
 
 ## Connections
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[countryName()]] - `calls` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
+- [[pickFor()_1]] - `calls` [EXTRACTED]
+- [[queryFor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_29

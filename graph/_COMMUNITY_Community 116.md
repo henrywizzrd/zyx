@@ -1,24 +1,22 @@
 ---
 type: community
-members: 11
+members: 9
 ---
 
 # Community 116
 
-**Members:** 11 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,14 +26,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 64]]
-- 6 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 106]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 4 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[getGenre()]] - degree 5, connects to 1 community
+- [[getGenres()]] - degree 4, connects to 2 communities
+- [[walk()]] - degree 6, connects to 1 community
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community

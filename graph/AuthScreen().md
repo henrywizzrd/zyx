@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 17"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_17
 ---
 
 # AuthScreen()
@@ -19,7 +19,7 @@ tags:
 - [[DotPill()]] - `calls` [EXTRACTED]
 - [[DotTitle()]] - `calls` [EXTRACTED]
 - [[FlowTop()]] - `calls` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[WelcomeFrame()]] - `calls` [EXTRACTED]
@@ -29,21 +29,21 @@ tags:
 - [[create()_1]] - `contains` [EXTRACTED]
 - [[dotText()]] - `calls` [EXTRACTED]
 - [[errText()]] - `contains` [EXTRACTED]
-- [[field()_1]] - `contains` [EXTRACTED]
+- [[field()]] - `contains` [EXTRACTED]
 - [[forgot()]] - `contains` [EXTRACTED]
 - [[goVerify()]] - `contains` [EXTRACTED]
 - [[google()]] - `contains` [EXTRACTED]
 - [[guest()]] - `contains` [EXTRACTED]
 - [[login()]] - `contains` [EXTRACTED]
 - [[mainButton()]] - `contains` [EXTRACTED]
-- [[pick()_10]] - `contains` [EXTRACTED]
+- [[pick()_4]] - `contains` [EXTRACTED]
 - [[quickSignIn()]] - `contains` [EXTRACTED]
 - [[resend()]] - `contains` [EXTRACTED]
 - [[resendReset()]] - `contains` [EXTRACTED]
-- [[reset()_1]] - `contains` [EXTRACTED]
+- [[reset()]] - `contains` [EXTRACTED]
 - [[useDot()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 - [[verify()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_17

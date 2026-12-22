@@ -1,16 +1,15 @@
 ---
 type: community
-members: 3
+members: 2
 ---
 
 # Community 143
 
-**Members:** 3 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
-- [[squish()_1]] - code - src/components/AppleDockLand.tsx
+- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
+- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +19,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[squish()_1]] - degree 3, connects to 1 community
+- [[public.set_room_cover()]] - degree 2, connects to 1 community

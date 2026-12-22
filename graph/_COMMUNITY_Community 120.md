@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 120
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_4]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_2]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[Rgb]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[hex()]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[to255()]] - code - src/theme/smokeTones.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +25,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 126]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[smokeTones.ts]] - degree 16, connects to 4 communities
+- [[SMOKE_TONES]] - degree 3, connects to 2 communities
+- [[smokePalette()]] - degree 5, connects to 1 community
+- [[hexToRgb01()]] - degree 2, connects to 1 community
+- [[SMOKE_COLORS]] - degree 2, connects to 1 community

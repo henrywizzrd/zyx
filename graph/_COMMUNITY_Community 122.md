@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 122
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
-- [[squish()]] - code - src/components/ZyxDock.tsx
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,18 +24,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[ZyxDock()]] - degree 20, connects to 10 communities
-- [[onBubbleHold()]] - degree 2, connects to 1 community
+- [[ref_react_native_async_storage_async_storage]] - degree 9, connects to 6 communities
+- [[getAudioOnce()]] - degree 6, connects to 2 communities
+- [[getAudio()]] - degree 4, connects to 2 communities
+- [[loadPreferredClient()]] - degree 3, connects to 1 community
+- [[rememberClient()]] - degree 3, connects to 1 community

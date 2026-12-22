@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 90"
-location: "L42"
+community: "Community 14"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_14
 ---
 
 # ICONS
@@ -15,4 +15,4 @@ tags:
 - [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 - [[TabIcon.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_14

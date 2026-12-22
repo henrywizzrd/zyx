@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 25"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_25
 ---
 
 # derive()
@@ -20,5 +20,7 @@ tags:
 - [[sanitize()]] - `calls` [EXTRACTED]
 - [[skinPalette()]] - `calls` [EXTRACTED]
 - [[smokePalette()]] - `calls` [EXTRACTED]
+- [[toonDark()]] - `calls` [EXTRACTED]
+- [[toonSeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_25

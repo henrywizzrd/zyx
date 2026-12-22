@@ -1,44 +1,45 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 52
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[Cell()]] - code - src/components/AppleDock.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
-- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[OfflineBanner()]] - code - src/components/OfflineBanner.tsx
-- [[OfflineBanner.tsx]] - code - src/components/OfflineBanner.tsx
-- [[SPRING_1]] - code - src/components/kit/CardDeck.tsx
-- [[Seg()_2]] - code - src/screens/LogOverview.tsx
-- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
-- [[glassShadow()]] - code - src/components/Glass.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[openFromMini()_2]] - code - src/components/AppleDockLand.tsx
-- [[settle()_2]] - code - src/components/kit/CardDeck.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_60]] - code - src/components/kit/CardDeck.tsx
-- [[styles_61]] - code - src/components/OfflineBanner.tsx
-- [[styles_62]] - code - src/screens/LogOverview.tsx
-- [[useOffline()]] - code - src/data/net.ts
-- [[useTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[ACircle]] - code - src/screens/HaloPlayer.tsx
+- [[APath]] - code - src/screens/HaloPlayer.tsx
+- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
+- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
+- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
+- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
+- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
+- [[MaskedView_9]] - code - src/screens/HaloPlayer.tsx
+- [[Ring]] - code - src/screens/HaloPlayer.tsx
+- [[Slider()]] - code - src/components/Slider.tsx
+- [[TimeText]] - code - src/screens/HaloPlayer.tsx
+- [[Volume]] - code - src/screens/HaloPlayer.tsx
+- [[at()_2]] - code - src/components/Slider.tsx
+- [[change()]] - code - src/components/Slider.tsx
+- [[commit()]] - code - src/components/Slider.tsx
+- [[corner()]] - code - src/screens/HaloPlayer.tsx
+- [[dots()]] - code - src/components/Slider.tsx
+- [[fmt()_2]] - code - src/screens/HaloPlayer.tsx
+- [[hold()]] - code - src/components/Slider.tsx
+- [[onInk()]] - code - src/screens/HaloPlayer.tsx
+- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
+- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
+- [[round()]] - code - src/screens/HaloPlayer.tsx
+- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
+- [[set()_5]] - code - src/components/Slider.tsx
+- [[skinPalette()]] - code - src/theme/skin.ts
+- [[styles_66]] - code - src/screens/HaloPlayer.tsx
+- [[usePal()_1]] - code - src/screens/HaloPlayer.tsx
+- [[useProgress()]] - code - src/player/PlayerProvider.tsx
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,77 +49,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 46 edges to [[_COMMUNITY_Community 3]]
-- 38 edges to [[_COMMUNITY_Community 7]]
-- 32 edges to [[_COMMUNITY_Community 9]]
-- 29 edges to [[_COMMUNITY_Community 1]]
-- 23 edges to [[_COMMUNITY_Community 15]]
-- 22 edges to [[_COMMUNITY_Community 22]]
-- 16 edges to [[_COMMUNITY_Community 16]]
-- 13 edges to [[_COMMUNITY_Community 12]]
-- 13 edges to [[_COMMUNITY_Community 21]]
-- 12 edges to [[_COMMUNITY_Community 20]]
-- 12 edges to [[_COMMUNITY_Community 5]]
-- 10 edges to [[_COMMUNITY_Community 55]]
-- 10 edges to [[_COMMUNITY_Community 28]]
-- 10 edges to [[_COMMUNITY_Community 57]]
-- 9 edges to [[_COMMUNITY_Community 86]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 7 edges to [[_COMMUNITY_Community 38]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 85]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 5 edges to [[_COMMUNITY_Community 60]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 81]]
+- 12 edges to [[_COMMUNITY_Community 41]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 10 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 8]]
 - 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 99]]
 - 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 - 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[useTheme()]] - degree 300, connects to 59 communities
-- [[glassShadow()]] - degree 49, connects to 26 communities
-- [[LogOverview.tsx]] - degree 25, connects to 13 communities
-- [[CardDeck.tsx]] - degree 29, connects to 12 communities
-- [[OfflineBanner.tsx]] - degree 21, connects to 12 communities
+- [[HaloPlayer.tsx]] - degree 82, connects to 28 communities
+- [[HaloNowPlaying()]] - degree 31, connects to 14 communities
+- [[Slider()]] - degree 16, connects to 5 communities
+- [[useProgress()]] - degree 10, connects to 5 communities
+- [[skinPalette()]] - degree 12, connects to 4 communities

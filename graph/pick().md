@@ -1,19 +1,17 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 102"
-location: "L55"
+community: "Community 0"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_0
 ---
 
 # pick()
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[toHsl()]] - `calls` [EXTRACTED]
-- [[updateCoverTint()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_0

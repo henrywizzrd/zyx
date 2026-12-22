@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 36"
-location: "L76"
+community: "Community 30"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_30
 ---
 
 # close()
 
 ## Connections
-- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
-- [[emit()]] - `calls` [EXTRACTED]
-- [[end()_1]] - `calls` [EXTRACTED]
+- [[Stack()]] - `contains` [EXTRACTED]
+- [[pickSleep()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_30

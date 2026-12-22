@@ -1,21 +1,17 @@
 ---
-source_file: "src/theme/presets.ts"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 11"
-location: "L28"
+community: "Community 1"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_1
 ---
 
 # PRESETS
 
 ## Connections
-- [[LookStep.tsx]] - `imports` [EXTRACTED]
-- [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[defaultTheme.ts]] - `imports` [EXTRACTED]
-- [[presets.ts]] - `contains` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_1

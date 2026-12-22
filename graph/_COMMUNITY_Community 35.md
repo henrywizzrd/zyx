@@ -1,49 +1,55 @@
 ---
 type: community
-members: 36
+members: 42
 ---
 
 # Community 35
 
-**Members:** 36 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_13]] - code - src/data/frames.ts
+- [[AttachKind]] - code - src/data/social.ts
+- [[AttachPicker()]] - code - src/components/PostComposer.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[Author]] - code - src/data/social.ts
+- [[Chip()]] - code - src/screens/AdminScreen.tsx
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[Counts]] - code - src/components/ProfileFeed.tsx
+- [[POST_MAX]] - code - src/data/social.ts
+- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
+- [[PostComposer()]] - code - src/components/PostComposer.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
+- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
+- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
+- [[Tab_3]] - code - src/components/ProfileFeed.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[createPost()]] - code - src/data/social.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deletePost()]] - code - src/data/social.ts
+- [[empty()]] - code - src/components/ProfileFeed.tsx
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[has()]] - code - src/components/PostComposer.tsx
+- [[isServerId()]] - code - src/data/social.ts
+- [[key()]] - code - src/data/social.ts
+- [[popEdge()]] - code - src/theme/pop.ts
+- [[post()]] - code - src/components/PostComposer.tsx
+- [[readPosts()]] - code - src/data/social.ts
+- [[row()_4]] - code - src/components/PostComposer.tsx
+- [[sampleReposts()]] - code - src/data/social.ts
+- [[sb()_3]] - code - src/data/social.ts
+- [[section()_1]] - code - src/components/PostComposer.tsx
+- [[social.ts]] - code - src/data/social.ts
+- [[styles_51]] - code - src/components/PostComposer.tsx
+- [[styles_52]] - code - src/components/ProfileFeed.tsx
+- [[syncPosts()]] - code - src/data/social.ts
+- [[tabBtn()_1]] - code - src/components/PostComposer.tsx
+- [[tabBtn()_2]] - code - src/components/ProfileFeed.tsx
+- [[toggleLikePost()]] - code - src/data/social.ts
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[uploadPost()]] - code - src/data/social.ts
+- [[useMyPosts()]] - code - src/data/social.ts
+- [[writePosts()]] - code - src/data/social.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,21 +59,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 39 edges to [[_COMMUNITY_Community 3]]
+- 28 edges to [[_COMMUNITY_Community 0]]
+- 19 edges to [[_COMMUNITY_Community 47]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 11]]
+- 11 edges to [[_COMMUNITY_Community 15]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 53]]
+- 7 edges to [[_COMMUNITY_Community 100]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 77]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 12 communities
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
-- [[current_1]] - degree 2, connects to 1 community
+- [[PostComposer.tsx]] - degree 53, connects to 18 communities
+- [[ProfileFeed.tsx]] - degree 45, connects to 18 communities
+- [[currentAccount()]] - degree 81, connects to 17 communities
+- [[social.ts]] - degree 41, connects to 11 communities
+- [[ProfileFeed()]] - degree 24, connects to 8 communities

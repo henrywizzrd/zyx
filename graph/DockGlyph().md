@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DockIcons.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 14"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_14
 ---
 
 # DockGlyph()
@@ -18,7 +18,7 @@ tags:
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_1]] - `calls` [EXTRACTED]
 - [[DockIcons.tsx]] - `contains` [EXTRACTED]
 - [[DockTab()]] - `calls` [EXTRACTED]
 - [[LiveGlyph()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[VectorIcon()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 136
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[dot-label()]] - code - src/screens/LogOverview.tsx
+- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
+- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
+- [[Props_1]] - code - src/screens/LogOverview.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[public.comment_likes]] - degree 4, connects to 1 community
-- [[post_comments_same_post]] - degree 3, connects to 1 community
-- [[public.post_comments_same_post()]] - degree 3, connects to 1 community
-- [[post_comments_parent]] - degree 2, connects to 1 community
+- [[Props_1]] - degree 4, connects to 1 community

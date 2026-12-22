@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/FadeBottom.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 60"
-location: "L6"
+community: "Community 57"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_57
 ---
 
 # MaskedView
 
 ## Connections
-- [[FadeBottom()]] - `calls` [EXTRACTED]
-- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[LyricsViewInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_57

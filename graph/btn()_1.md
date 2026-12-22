@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 25"
-location: "L336"
+community: "Community 15"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_15
 ---
 
 # btn()
 
 ## Connections
-- [[BeachNowPlaying()]] - `contains` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Scanner()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_15

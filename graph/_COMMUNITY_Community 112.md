@@ -1,25 +1,22 @@
 ---
 type: community
-members: 12
+members: 9
 ---
 
 # Community 112
 
-**Members:** 12 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-run()]] - code - src/components/useSongMenu.ts
-- [[Action]] - code - src/components/useSongMenu.ts
-- [[Item_2]] - code - src/data/mock.ts
-- [[followers]] - code - src/data/mock.ts
-- [[genres_1]] - code - src/data/mock.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[profile_1]] - code - src/data/mock.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[tracks]] - code - src/data/mock.ts
-- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[ref_expo_status_bar]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,41 +26,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 11 edges to [[_COMMUNITY_Community 61]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 0]]
 - 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 36]]
 
 ## Top bridge nodes
-- [[mock.ts]] - degree 43, connects to 25 communities
-- [[useSongMenu.ts]] - degree 20, connects to 13 communities
-- [[genres_1]] - degree 2, connects to 1 community
-- [[profile_1]] - degree 2, connects to 1 community
+- [[Onboarding.tsx]] - degree 31, connects to 15 communities
+- [[Onboarding()]] - degree 10, connects to 5 communities
+- [[NeedleStep()]] - degree 9, connects to 3 communities
+- [[Vinyl()]] - degree 4, connects to 2 communities
+- [[afterLanding()]] - degree 2, connects to 1 community

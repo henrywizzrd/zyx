@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 5"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_8
 ---
 
 # skin.ts
@@ -30,16 +30,22 @@ tags:
 - [[DOT_LOOK_DARK]] - `contains` [EXTRACTED]
 - [[DOT_LOOK_LIGHT]] - `contains` [EXTRACTED]
 - [[DotMark.tsx]] - `imports_from` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
+- [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Palette]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
@@ -48,6 +54,7 @@ tags:
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SkinFill.tsx]] - `imports_from` [EXTRACTED]
 - [[SkinId]] - `contains` [EXTRACTED]
@@ -55,15 +62,24 @@ tags:
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[TOON_ACCENTS]] - `contains` [EXTRACTED]
+- [[TOON_BANDS]] - `contains` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonAccent]] - `contains` [EXTRACTED]
+- [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonTile.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_2]] - `contains` [EXTRACTED]
+- [[cache_5]] - `contains` [EXTRACTED]
+- [[cartoon()]] - `contains` [EXTRACTED]
 - [[isMat()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `contains` [EXTRACTED]
+- [[isToon()]] - `contains` [EXTRACTED]
 - [[matChip()]] - `contains` [EXTRACTED]
 - [[material()]] - `contains` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
@@ -72,7 +88,13 @@ tags:
 - [[ref_material_material_color_utilities]] - `imports_from` [EXTRACTED]
 - [[rgb()_1]] - `contains` [EXTRACTED]
 - [[setSkinMode()]] - `contains` [EXTRACTED]
+- [[shadeHex()]] - `contains` [EXTRACTED]
 - [[skinMode]] - `contains` [EXTRACTED]
 - [[skinPalette()]] - `contains` [EXTRACTED]
+- [[toonCover.ts]] - `imports_from` [EXTRACTED]
+- [[toonDark()]] - `contains` [EXTRACTED]
+- [[toonEdge()]] - `contains` [EXTRACTED]
+- [[toonSeed()]] - `contains` [EXTRACTED]
+- [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_8

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 22"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_22
 ---
 
 # QueueSheet()
@@ -17,30 +17,34 @@ tags:
 - [[BlurView()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[DarkGlass()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
-- [[MaskedView_11]] - `calls` [EXTRACTED]
+- [[MaskedView_3]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 - [[Reorderable()]] - `calls` [EXTRACTED]
 - [[ReorderableScrollView()]] - `calls` [EXTRACTED]
-- [[Tap()_2]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
-- [[dayOf()_1]] - `contains` [EXTRACTED]
+- [[dayOf()]] - `contains` [EXTRACTED]
 - [[enableScrollLater()]] - `contains` [EXTRACTED]
 - [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[onBegin()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_2]] - `contains` [EXTRACTED]
-- [[onUpdate()_2]] - `contains` [EXTRACTED]
+- [[onDeactivate()_1]] - `contains` [EXTRACTED]
+- [[onUpdate()_1]] - `contains` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
-- [[row()_7]] - `contains` [EXTRACTED]
-- [[seg()_4]] - `contains` [EXTRACTED]
+- [[row()_1]] - `contains` [EXTRACTED]
+- [[seg()_1]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_22

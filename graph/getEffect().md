@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/Lens.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 96"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_96
 ---
 
 # getEffect()
@@ -16,4 +16,4 @@ tags:
 - [[Lens.tsx]] - `contains` [EXTRACTED]
 - [[lensAvailable()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_96

@@ -1,45 +1,48 @@
 ---
 type: community
-members: 32
+members: 35
 ---
 
 # Community 45
 
-**Members:** 32 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[sb()_5]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
+- [[dot-onPress()_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[Icon]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/CardFrame.tsx
+- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[onImagePill()]] - code - src/components/kit/pill.ts
+- [[onImageText()]] - code - src/components/kit/pill.ts
+- [[run()]] - code - src/components/fxClock.ts
+- [[styles_59]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,23 +52,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 47]]
-- 18 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 73]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[deviceReport.ts]] - degree 22, connects to 8 communities
-- [[logShare.ts]] - degree 22, connects to 7 communities
-- [[reportDevice()]] - degree 14, connects to 5 communities
-- [[blackbox.ts]] - degree 17, connects to 4 communities
-- [[ref_expo_updates]] - degree 8, connects to 4 communities
+- [[ProfileHeroCard.tsx]] - degree 48, connects to 16 communities
+- [[ProfileHeroCard()]] - degree 19, connects to 7 communities
+- [[CardFrame.tsx]] - degree 32, connects to 6 communities
+- [[VideoCard()]] - degree 9, connects to 5 communities
+- [[onImagePill()]] - degree 7, connects to 4 communities

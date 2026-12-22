@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 142
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[014_donations.sql]] - code - supabase/014_donations.sql
-- [[donations_received_on_idx]] - code - supabase/014_donations.sql
-- [[public.donation_milestones]] - code - supabase/014_donations.sql
-- [[public.donations]] - code - supabase/014_donations.sql
+- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
+- [[public.app_gate]] - code - supabase/010_app_gate.sql
 
 ## Live Query (requires Dataview plugin)
 

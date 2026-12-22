@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 21"
+community: "Community 8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_8
 ---
 
 # ref_assets_zxal_mark_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_21
+#graphify/concept #graphify/EXTRACTED #community/Community_8

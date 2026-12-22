@@ -1,23 +1,33 @@
 # Progress
 
-## Where it stands (2026-12-21)
+## Where it stands (2026-12-23, 00:30)
 
-- Branch `lab` at `4f225c40` (2026-12-21); `graph/` is built from it. One commit is local only, not pushed: `3ee099d0` on `lab-fix40` (Beach player: cover centred in the sand opening, only the sung line shown, notes before the first line, foam patch stretching to the lyric's length). The owner has been asked three times whether to push it and has not answered.
-- Last Lab build from `ceb72c5` (later changes went out as Lab updates); stable `main` at `82a7f4c` (v1.4.0); v1.4.1 fixes on branch `v1.4.1` (`994f497`, not released).
-- ZYX Lab is the private test app and the closed-beta app. A push to `lab` reaches the testers.
-- Styles: Glass, Pop, Dot, Material. A fifth, Cartoon (also the Christmas theme), exists as a mock only: [[Cartoon style]].
-- Alex is hidden on Lab; the ZX AL lettering sits in his corner.
+- `lab` on GitHub is at `3c8af813`, published as a Lab update for iOS and Android. Two commits are local only and wait for the owner's word to push: `71f661db` (Frame player: the left pill button opens the lyrics) and `b6a03951` (speed change). `graph/` is built from `b6a03951`, so it is two commits ahead of GitHub.
+- Styles on Lab: Default (glass), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
+- Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
+- Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
+- ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.
 - `src/debug/*` stays untouched until the owner says so.
 
 ## Next, in order
 
-1. Cartoon style: get the owner's verdict on the Aurora and Ice chunks backgrounds and on Santa, then mock Home fully and the block kit, then build the skin on Lab. Christmas is 25/12. See [[Cartoon style]].
-2. Push `3ee099d0` only when the owner says so.
-3. Concert hall: the owner is deciding whether to bring back the old plain hall sound as a "Classic" level (see the 2026-12-21 entry).
-4. Waiting for the owner's device feedback: does 8D still crackle on / off, the Concert hall sound, the Material landscape button, the Queue remove button's width, whether "Play next" should turn shuffle off, the player-look picker lag fix, Beach player smoothness.
-5. Owner decides when to release v1.4.1 and what of Lab goes in.
+1. Push `71f661db` and `b6a03951` when the owner says so.
+2. Theme picker: five styles no longer fit the one-row switch (`KindSwitch` in `src/screens/ThemeStudioScreen.tsx`). Three layouts were sent (`mock/theme-picker-options.png`: A swipe through large previews, B grid of previews then a page per theme, C one row that opens a list). Wait for his choice, then build.
+3. v1.4.1 announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
+4. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
+5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-22 to 2026-12-23: Cartoon on Lab, Fireplace and Frame players, lighter Home, speed fix
+- Cartoon is in the app (`2d1f06e9` and four rounds of fixes up to `81740ca0`): blocks and snow in `src/components/kit/Toon*.tsx`, card colour from the cover in `src/theme/toonCover.ts`, Nunito as `ZyxToon`. See [[Cartoon style]].
+- Fireplace player (`src/screens/FireplacePlayer.tsx`), built on the owner's own room picture: a door opens into the room, the cover sits in a ring of bricks, lyrics rise as smoke into the chimney, buttons are pillows on the rug. Shuffle, repeat and like show their state with gold pillows (`59925423`); the two candles burn (`6d23e9fd`). The door is drawn by Skia (`d2ca0779`): Android drops the depth of a view's 3D turn, so a native view looked broken there.
+- For right now follows the country picked in the app (`queryFor` in `src/data/country.ts`, `59925423`).
+- Lab updates publish iOS and Android apart (`scripts/ci/lab-publish.js`, `42f7c0eb`): a platform whose code did not change gets nothing to download. `FORCE_PUBLISH=1` publishes both.
+- Home is built in steps (`useBuildSteps`, `66e054e0`): three sections at once, the rest one by one 60 ms apart. In a browser at 4x CPU slowdown the longest stall went from about 520 to 450 ms; the gain on a phone is not measured.
+- Rust was looked at and not taken: in 20 recent device logs (508 stalls) drawing made up about 40% of the stalled time, song links about 1%, and about 60% had no known cause. Offered, not decided: log what the app was doing at each stall.
+- Frame player (`src/screens/FramePlayer.tsx`, `1643ad9c`, `183d4f64`, `3c8af813`, `71f661db`): square cover with the time running round it, background from the cover's colours (`src/theme/coverGradient.ts`), volume left, lyrics in the middle, five buttons right, a pill with lyrics, sound and queue. Tapping the lyrics shrinks the cover into the corner. A pull down closes the player from anywhere except the lyrics, the time line and the volume.
+- Speed change from the plain player (`src/player/fxEngine.ts`, `b6a03951`). Reported by the owner with a log. Cause: the main player took the new speed at once, at the old pitch, and the effects took over about two seconds later, so one tap gave three steps (tempo jumps, volume dips, pitch jumps); a second pick in between opened the source again. Now the song keeps its speed until the effects are running, the sound moves over, and tempo and pitch glide together. If the effects need more than 2.5 s the main player takes the speed alone. Checked by running the real engine against a pretend player and library (first tap, quick taps, slow download, refused link, back to normal), not on a phone.
 
 ### 2026-12-21: Cartoon style mock, donations, Concert hall compared
 - Cartoon style (mock only, nothing in the app): playlist cards with snow caps, card colour from the cover, snow on both docks, dark blocks, five backgrounds (Night snow and Lake ice approved), six kinds of falling flake with five ways of falling, Santa crossing the screen. Tap-to-shake and slowly growing snow were dropped. Full record, how the snow is drawn, and a prompt for the next model: [[Cartoon style]]. Mock: `mock/cartoon/cartoon-bg.html`.

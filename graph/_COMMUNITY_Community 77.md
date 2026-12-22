@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Community 77
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[RANGE_MATCH]] - code - src/data/homeData.ts
-- [[SummedRange]] - code - src/data/trending.ts
-- [[SummedTrending]] - code - src/data/trending.ts
-- [[TTL]] - code - src/data/homeData.ts
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[charts()]] - code - src/data/homeData.ts
-- [[homeData.ts]] - code - src/data/homeData.ts
-- [[loadTrending()]] - code - src/data/homeData.ts
-- [[loadTrendingIn()]] - code - src/data/homeData.ts
-- [[loadTrendingSummed()]] - code - src/data/trending.ts
-- [[loadTrendingWeek()]] - code - src/data/trending.ts
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[remote]] - code - src/data/homeData.ts
-- [[score()_2]] - code - src/data/homeData.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
-- [[trending.ts]] - code - src/data/trending.ts
-- [[trendingId()]] - code - src/data/trending.ts
+- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
+- [[Filter_2]] - code - src/screens/NotificationsScreen.tsx
+- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
+- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
+- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
+- [[fetchNotifications()]] - code - src/data/notifications.ts
+- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
+- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
+- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
+- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
+- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[markAllRead()]] - code - src/data/notifications.ts
+- [[open()_12]] - code - src/screens/NotificationsScreen.tsx
+- [[pill()]] - code - src/screens/NotificationsScreen.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[refreshUnread()]] - code - src/data/notifications.ts
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[row()_6]] - code - src/screens/NotificationsScreen.tsx
+- [[sb()_10]] - code - src/data/notifications.ts
+- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
+- [[styles_84]] - code - src/screens/NotificationsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,38 +38,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 79]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 60]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 47]]
 - 4 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 21, connects to 17 communities
-- [[homeData.ts]] - degree 35, connects to 9 communities
-- [[trending.ts]] - degree 12, connects to 4 communities
-- [[TrendingRegion]] - degree 6, connects to 4 communities
-- [[loadTrending()]] - degree 12, connects to 3 communities
+- [[NotificationsScreen.tsx]] - degree 63, connects to 25 communities
+- [[NotificationsScreen()]] - degree 29, connects to 9 communities
+- [[markAllRead()]] - degree 7, connects to 3 communities
+- [[LIVE_RED]] - degree 5, connects to 3 communities
+- [[row()_6]] - degree 8, connects to 2 communities

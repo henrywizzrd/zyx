@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 54
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[FeedList.tsx]] - code - src/components/FeedList.tsx
-- [[Listening]] - code - src/data/presence.ts
-- [[MaskedView_8]] - code - src/screens/UserScreen.tsx
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[UserScreen()]] - code - src/screens/UserScreen.tsx
-- [[UserScreen.tsx]] - code - src/screens/UserScreen.tsx
-- [[applyPatch()]] - code - src/data/community.ts
-- [[clearListening()]] - code - src/data/presence.ts
-- [[cover()_1]] - code - src/screens/UserScreen.tsx
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[isMat()]] - code - src/theme/skin.ts
-- [[listenTogether()]] - code - src/screens/UserScreen.tsx
-- [[onPostPatch()]] - code - src/data/community.ts
-- [[presence.ts]] - code - src/data/presence.ts
-- [[rankPage()]] - code - src/components/FeedList.tsx
-- [[reportListening()]] - code - src/data/presence.ts
-- [[sb()_6]] - code - src/data/presence.ts
-- [[score()_1]] - code - src/components/FeedList.tsx
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[styles_63]] - code - src/screens/UserScreen.tsx
-- [[subs_20]] - code - src/data/presence.ts
-- [[useListening()]] - code - src/data/presence.ts
-- [[useShowListening()]] - code - src/data/presence.ts
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_4]] - code - src/screens/VinylPlayer.tsx
+- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
+- [[Shape()]] - code - src/components/PlayerIcons.tsx
+- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[bar()_1]] - code - src/components/PlayerIcons.tsx
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[fmt()_3]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[tri()]] - code - src/components/PlayerIcons.tsx
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,40 +47,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 9]]
-- 15 edges to [[_COMMUNITY_Community 41]]
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 91]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 40]]
+- 27 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 4]]
 - 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[UserScreen.tsx]] - degree 60, connects to 21 communities
-- [[UserScreen()]] - degree 28, connects to 10 communities
-- [[presence.ts]] - degree 24, connects to 9 communities
-- [[FeedList.tsx]] - degree 13, connects to 5 communities
-- [[applyPatch()]] - degree 10, connects to 4 communities
+- [[VinylPlayer]] - degree 23, connects to 8 communities
+- [[CloseZone()]] - degree 13, connects to 7 communities
+- [[PlayerIcons.tsx]] - degree 20, connects to 6 communities
+- [[PlayPauseGlyph()]] - degree 14, connects to 5 communities
+- [[SkipGlyph()]] - degree 14, connects to 5 communities

@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 48
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_5]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[CROSSFADE_SEC]] - code - src/music/audioPlayer.ts
+- [[applyVolume()]] - code - src/music/audioPlayer.ts
+- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
+- [[audioBusy()]] - code - src/music/audioPlayer.ts
+- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
+- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
+- [[endCrossfade()]] - code - src/music/audioPlayer.ts
+- [[getPlayer()]] - code - src/music/audioPlayer.ts
+- [[getSleepFade()]] - code - src/music/audioPlayer.ts
+- [[getUserVolume()]] - code - src/music/audioPlayer.ts
+- [[hasNext()]] - code - src/music/audioPlayer.ts
+- [[keys]] - code - src/music/audioPlayer.ts
+- [[onTrackChange()]] - code - src/music/audioPlayer.ts
+- [[onUserVolume()]] - code - src/music/audioPlayer.ts
+- [[ref_expo_audio]] - concept
+- [[releaseForReload()]] - code - src/music/audioPlayer.ts
+- [[releaseTail()]] - code - src/music/audioPlayer.ts
+- [[setCrossfadeEnabled()]] - code - src/music/audioPlayer.ts
+- [[setDuck()]] - code - src/music/audioPlayer.ts
+- [[setFxMix()]] - code - src/music/audioPlayer.ts
+- [[setLoopOne()]] - code - src/music/audioPlayer.ts
+- [[setNext()]] - code - src/music/audioPlayer.ts
+- [[setRate()]] - code - src/music/audioPlayer.ts
+- [[setSleepFade()]] - code - src/music/audioPlayer.ts
+- [[setUserVolume()]] - code - src/music/audioPlayer.ts
+- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
+- [[startTrack()]] - code - src/music/audioPlayer.ts
+- [[stepFade()]] - code - src/music/audioPlayer.ts
+- [[trimNext()]] - code - src/music/audioPlayer.ts
+- [[uris]] - code - src/music/audioPlayer.ts
+- [[v()]] - code - src/music/audioPlayer.ts
+- [[volListeners]] - code - src/music/audioPlayer.ts
+- [[volumeDebug()]] - code - src/music/audioPlayer.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,28 +50,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 60]]
-- 8 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 54, connects to 14 communities
-- [[download()]] - degree 12, connects to 4 communities
-- [[isDownloaded()]] - degree 6, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[fs()_1]] - degree 8, connects to 2 communities
+- [[audioPlayer.ts]] - degree 34, connects to 3 communities

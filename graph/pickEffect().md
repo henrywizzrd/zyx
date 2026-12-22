@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 92"
+community: "Community 4"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_4
 ---
 
 # pickEffect()
 
 ## Connections
 - [[Ambient.tsx]] - `contains` [EXTRACTED]
-- [[AmbientEffect()]] - `calls` [EXTRACTED]
+- [[AmbientEffect()_1]] - `calls` [EXTRACTED]
 - [[AuroraRibbons()]] - `calls` [EXTRACTED]
 - [[CoffeeBeans()]] - `calls` [EXTRACTED]
 - [[LeafCanvas()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[SnowCanvas()]] - `calls` [EXTRACTED]
 - [[StarryDrift()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_4

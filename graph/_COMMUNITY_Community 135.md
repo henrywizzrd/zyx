@@ -1,19 +1,17 @@
 ---
 type: community
-members: 6
+members: 4
 ---
 
 # Community 135
 
-**Members:** 6 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[EditHome()]] - code - src/screens/HomeScreen.tsx
+- [[move()]] - code - src/screens/HomeScreen.tsx
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[toggle()]] - code - src/screens/HomeScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,10 +21,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[006_reposts_shared.sql]] - degree 6, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[EditHome()]] - degree 10, connects to 4 communities
+- [[openHomeFilter()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 18"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_24
 ---
 
 # fxEngine.ts
@@ -29,6 +29,8 @@ tags:
 - [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FX_MODES]] - `contains` [EXTRACTED]
 - [[FX_SPEEDS]] - `contains` [EXTRACTED]
+- [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FxMode]] - `contains` [EXTRACTED]
 - [[FxSource]] - `contains` [EXTRACTED]
 - [[FxSpeed]] - `contains` [EXTRACTED]
@@ -42,6 +44,7 @@ tags:
 - [[Node]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[QUICK]] - `contains` [EXTRACTED]
 - [[SPEED_RATE]] - `contains` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -50,13 +53,14 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
 - [[buildEq()]] - `contains` [EXTRACTED]
 - [[bury()]] - `contains` [EXTRACTED]
 - [[cacheDir()]] - `contains` [EXTRACTED]
+- [[catchUp()]] - `contains` [EXTRACTED]
 - [[chainKey()]] - `contains` [EXTRACTED]
 - [[context()]] - `contains` [EXTRACTED]
 - [[crossfadeSource()]] - `contains` [EXTRACTED]
@@ -118,16 +122,18 @@ tags:
 - [[setFxSpeed()]] - `contains` [EXTRACTED]
 - [[setHallLevel()]] - `contains` [EXTRACTED]
 - [[setMix()]] - `contains` [EXTRACTED]
+- [[settleRate()]] - `contains` [EXTRACTED]
 - [[showToast()]] - `imports` [EXTRACTED]
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()]] - `contains` [EXTRACTED]
+- [[sync()_1]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useEq()]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `contains` [EXTRACTED]
 - [[useFxSpeed()]] - `contains` [EXTRACTED]
 - [[useHall()]] - `contains` [EXTRACTED]
+- [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_24

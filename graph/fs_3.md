@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/set-channel.js"
+source_file: "scripts/ci/android-signing.js"
 type: "code"
-community: "Community 117"
-location: "L2"
+community: "Community 113"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_113
 ---
 
 # fs
 
 ## Connections
-- [[set-channel.js]] - `contains` [EXTRACTED]
+- [[android-signing.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_113

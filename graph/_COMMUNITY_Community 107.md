@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 107
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[choose()]] - code - src/components/CountryPicker.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryPicked()]] - code - src/data/country.ts
-- [[fold()]] - code - src/components/CountryPicker.tsx
-- [[setCountry()]] - code - src/data/country.ts
-- [[styles_10]] - code - src/components/CountryPicker.tsx
-- [[subs_4]] - code - src/data/country.ts
-- [[useCountry()]] - code - src/data/country.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[card()_1]] - code - src/components/AccountDrawer.tsx
+- [[close()_1]] - code - src/components/AccountDrawer.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
+- [[finish()]] - code - src/components/AccountDrawer.tsx
+- [[go()]] - code - src/components/AccountDrawer.tsx
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
+- [[row()]] - code - src/components/AccountDrawer.tsx
+- [[tile()_1]] - code - src/components/AccountDrawer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,26 +28,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 114]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 12]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 60]]
 - 3 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[CountryPicker.tsx]] - degree 24, connects to 11 communities
-- [[country.ts]] - degree 25, connects to 9 communities
-- [[CountryPicker()]] - degree 13, connects to 6 communities
-- [[useCountry()]] - degree 10, connects to 5 communities
-- [[setCountry()]] - degree 7, connects to 2 communities
+- [[AccountDrawer()]] - degree 31, connects to 11 communities
+- [[tile()_1]] - degree 8, connects to 2 communities
+- [[mini()]] - degree 6, connects to 2 communities
+- [[row()]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/pressScale.ts"
 type: "code"
-community: "Community 44"
+community: "Community 8"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_8
 ---
 
 # PressScaleCtx
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[Lens.tsx]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
+- [[ToonBlock.tsx]] - `imports` [EXTRACTED]
 - [[pressScale.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_8

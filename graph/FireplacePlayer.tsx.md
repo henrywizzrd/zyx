@@ -1,0 +1,88 @@
+---
+source_file: "src/screens/FireplacePlayer.tsx"
+type: "code"
+community: "Community 16"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_16
+---
+
+# FireplacePlayer.tsx
+
+## Connections
+- [[BACK]] - `contains` [EXTRACTED]
+- [[BLOWN]] - `contains` [EXTRACTED]
+- [[CANDLES]] - `contains` [EXTRACTED]
+- [[COVER]] - `contains` [EXTRACTED]
+- [[CUT]] - `contains` [EXTRACTED]
+- [[CandleFlame()]] - `contains` [EXTRACTED]
+- [[CloseZone()]] - `imports` [EXTRACTED]
+- [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[Door()]] - `contains` [EXTRACTED]
+- [[FACE()]] - `contains` [EXTRACTED]
+- [[FB]] - `contains` [EXTRACTED]
+- [[FLAME]] - `contains` [EXTRACTED]
+- [[FRONT]] - `contains` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
+- [[LOGS_AT]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[PILLOW]] - `contains` [EXTRACTED]
+- [[PILLOWS_AT]] - `contains` [EXTRACTED]
+- [[PillowButton()]] - `contains` [EXTRACTED]
+- [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
+- [[QueueSheet()]] - `imports` [EXTRACTED]
+- [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[SkFontT]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `imports` [EXTRACTED]
+- [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[TRACK_1]] - `contains` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[candle()]] - `contains` [EXTRACTED]
+- [[capL()]] - `contains` [EXTRACTED]
+- [[clock()]] - `contains` [EXTRACTED]
+- [[fireByPull()]] - `imports` [EXTRACTED]
+- [[fireDoor]] - `imports` [EXTRACTED]
+- [[fireSolo]] - `imports` [EXTRACTED]
+- [[fitLine()]] - `contains` [EXTRACTED]
+- [[flames()]] - `contains` [EXTRACTED]
+- [[fxEngine.ts]] - `imports_from` [EXTRACTED]
+- [[getLiveRate()]] - `imports` [EXTRACTED]
+- [[hapticSnap()]] - `imports` [EXTRACTED]
+- [[hapticTick()]] - `imports` [EXTRACTED]
+- [[haptics.ts]] - `imports_from` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[lacks()]] - `contains` [EXTRACTED]
+- [[lyrics.ts]] - `imports_from` [EXTRACTED]
+- [[playClock]] - `imports` [EXTRACTED]
+- [[playerProgress]] - `imports` [EXTRACTED]
+- [[ref_assets_cartoon_door_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_fp_btns_on_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_fp_btns_pause_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_fp_btns_play_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_fp_logs_png]] - `imports_from` [EXTRACTED]
+- [[ref_assets_cartoon_fp_room_jpg]] - `imports_from` [EXTRACTED]
+- [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
+- [[tear()]] - `contains` [EXTRACTED]
+- [[useLyrics()]] - `imports` [EXTRACTED]
+- [[useNow()]] - `contains` [EXTRACTED]
+- [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[usePlayerTransition()]] - `imports` [EXTRACTED]
+- [[useScreenSize()]] - `imports` [EXTRACTED]
+- [[useSoundSheet()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_16

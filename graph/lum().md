@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
 community: "Community 10"
-location: "L18"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # lum()
 
 ## Connections
-- [[LookStep.tsx]] - `contains` [EXTRACTED]
-- [[Preview()]] - `calls` [EXTRACTED]
+- [[LibraryScreen()]] - `calls` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

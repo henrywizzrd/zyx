@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 87"
+community: "Community 89"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_89
 ---
 
 # check()
@@ -20,4 +20,4 @@ tags:
 - [[setState()_1]] - `calls` [EXTRACTED]
 - [[startAppGate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_89

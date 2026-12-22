@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
 community: "Community 38"
-location: "L134"
+location: "L666"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # pick()
 
 ## Connections
-- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[PopPane()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

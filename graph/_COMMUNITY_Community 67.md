@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 67
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_1]] - code - src/components/glass/backdrop.tsx
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starry.ts]] - code - src/theme/effects/starry.ts
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useGlassBackdrop()]] - code - src/components/glass/backdropContext.ts
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[MaskedView_11]] - code - src/screens/ArtistScreen.tsx
+- [[Shelf]] - code - src/music/ytmusic.ts
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[inflight_1]] - code - src/music/genreCache.ts
+- [[key()_2]] - code - src/music/genreCache.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[mem_2]] - code - src/music/genreCache.ts
+- [[openCard()_1]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
+- [[play()_4]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,26 +41,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 39]]
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 102]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 16 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 46]]
+- 13 edges to [[_COMMUNITY_Community 39]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 53]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[backdrop.tsx]] - degree 25, connects to 7 communities
-- [[useCoverTint()]] - degree 14, connects to 7 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 3 communities
-- [[SmokeSky()]] - degree 9, connects to 3 communities
-- [[backdropContext.ts]] - degree 8, connects to 3 communities
+- [[ytmusic()]] - degree 51, connects to 19 communities
+- [[toTrack()]] - degree 38, connects to 16 communities
+- [[ArtistScreen()]] - degree 35, connects to 14 communities
+- [[genreCache.ts]] - degree 19, connects to 8 communities
+- [[Shelf]] - degree 5, connects to 4 communities

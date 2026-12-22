@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/useSongMenu.ts"
+source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 112"
-location: "L7"
+community: "Community 10"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_10
 ---
 
 # .run()
 
 ## Connections
-- [[Action]] - `method` [EXTRACTED]
+- [[CenterItem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_10

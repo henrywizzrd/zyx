@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 102"
+community: "Community 64"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_64
 ---
 
 # thumbCandidates()
@@ -19,6 +19,8 @@ tags:
 - [[coverTint.ts]] - `imports` [EXTRACTED]
 - [[globeTexture.ts]] - `imports` [EXTRACTED]
 - [[prefetchThumbs()]] - `calls` [EXTRACTED]
+- [[read()_1]] - `calls` [EXTRACTED]
+- [[toonCover.ts]] - `imports` [EXTRACTED]
 - [[updateCoverTint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_64

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 54"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_54
 ---
 
 # SkipGlyph()
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[AppleDock()]] - `calls` [EXTRACTED]
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[LandPanel()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `contains` [EXTRACTED]
@@ -25,4 +27,4 @@ tags:
 - [[controlRow()]] - `calls` [EXTRACTED]
 - [[tri()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 62"
-location: "L84"
+community: "Community 26"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_26
 ---
 
 # PlayerTransition()
@@ -23,6 +23,7 @@ tags:
 - [[artScaleAt()]] - `contains` [EXTRACTED]
 - [[beginMotion()]] - `calls` [EXTRACTED]
 - [[endMotion()]] - `calls` [EXTRACTED]
+- [[fireByPull()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[hapticSnap()]] - `indirect_call` [INFERRED]
 - [[radiusAt()]] - `contains` [EXTRACTED]
@@ -30,4 +31,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_26

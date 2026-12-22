@@ -1,18 +1,18 @@
 ---
 source_file: "src/theme/effects/leaves.ts"
 type: "code"
-community: "Community 125"
+community: "Community 20"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_125
+  - community/Community_20
 ---
 
 # midrib()
 
 ## Connections
-- [[f()_2]] - `calls` [EXTRACTED]
+- [[f()]] - `calls` [EXTRACTED]
 - [[leaves.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_125
+#graphify/code #graphify/EXTRACTED #community/Community_20

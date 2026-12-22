@@ -1,19 +1,22 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 12"
-location: "L634"
+community: "Community 0"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_0
 ---
 
 # Thumb()
 
 ## Connections
-- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
-- [[ActionSheetProvider()]] - `calls` [EXTRACTED]
-- [[renderBody()]] - `calls` [EXTRACTED]
+- [[LibrarySheet()]] - `calls` [EXTRACTED]
+- [[ListPopup()]] - `calls` [EXTRACTED]
+- [[MyCollectionScreen()]] - `calls` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[SmartImage()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_0

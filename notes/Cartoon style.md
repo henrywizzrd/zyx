@@ -1,6 +1,6 @@
 # Cartoon style (also the Christmas theme)
 
-Status on 2026-12-21: **mock only**. Nothing of this is in the app yet. The mock is one self-contained page, `mock/cartoon/cartoon-bg.html` on this branch (open it in a browser; Nunito is embedded). Everything below was approved by the owner unless marked open.
+Status on 2026-12-23: **in ZYX Lab** since `2d1f06e9` (2026-12-22). Code: `src/components/kit/ToonSnow.tsx`, `ToonBlock.tsx`, `ToonTile.tsx`, `src/theme/toonCover.ts`, `src/screens/FireplacePlayer.tsx`. Where this note and the app differ, the app is newer: Aurora and Ice chunks were left out, Santa is on hold, and the full two-row Apple dock has snow on the mini player only. The mock is one self-contained page, `mock/cartoon/cartoon-bg.html` on this branch (open it in a browser; Nunito is embedded). Everything below was approved by the owner unless marked open.
 
 The owner's taste, learned the hard way in this work: he rejects decoration that is "just stuck on". Every detail needs a clear purpose, details must not overlap, and he judges by looking, so render before showing. He rejected: a garland round the screen edge, edge strings (lights, pine, tinsel), pine trees at the sides, pine boughs on top, flat colour alone ("still empty"), tone-on-tone patterns, hanging ornaments, a snowman, gift ribbons, corner snow, twinkling stars, snow that builds up slowly, and snow that falls off a card when tapped.
 
@@ -9,7 +9,7 @@ The owner's taste, learned the hard way in this work: he rejects decoration that
 | Part | Decision |
 | --- | --- |
 | Style | A new long-term style, Cartoon, drawn flat like Duolingo's; it is also the Christmas theme. Plan: a third skin id in `src/theme/skin.ts` next to `dot` and `material`. |
-| Font | Nunito (OFL). Duolingo's own fonts are proprietary and must not be used. Nunito is not in the app yet. |
+| Font | Nunito (OFL). Duolingo's own fonts are proprietary and must not be used. In the app as `ZyxToon`. |
 | Block | Flat face plus a thick lower edge in a darker shade of the same colour; pressing sinks the block onto its edge. |
 | Playlist card colour | Taken from the playlist's cover image (main colour, then saturation .74 and lightness .62). In the app `useCoverTint()` already gives an accent. |
 | Snow on cards | Always full (depth 1.2). A separate layer from the card. Tapping a card does **not** shake it off. |
