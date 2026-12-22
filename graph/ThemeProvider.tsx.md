@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_32
 ---
 
 # ThemeProvider.tsx
@@ -90,7 +90,7 @@ tags:
 - [[POP_THEMES]] - `imports` [EXTRACTED]
 - [[POP_THEME_ORDER]] - `imports` [EXTRACTED]
 - [[POSITIONS]] - `contains` [EXTRACTED]
-- [[PRESETS_2]] - `imports` [EXTRACTED]
+- [[PRESETS]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerLookScope()]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -133,7 +133,7 @@ tags:
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS_2]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
@@ -217,4 +217,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_32

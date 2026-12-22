@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppGateLock.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 75"
-location: "L68"
+community: "Community 85"
+location: "L222"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_85
 ---
 
 # styles
 
 ## Connections
-- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_85

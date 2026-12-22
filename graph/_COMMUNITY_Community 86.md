@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 86
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[applyMode()]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[buildEq()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[context()]] - code - src/player/fxEngine.ts
-- [[crossfadeSource()]] - code - src/player/fxEngine.ts
-- [[dropSource()]] - code - src/player/fxEngine.ts
-- [[expected()]] - code - src/player/fxEngine.ts
-- [[fxTick()]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[loadTrack()]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[reopen()]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
-- [[setMix()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
-- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[AG]] - code - src/components/Glass.tsx
+- [[AppleGlass()]] - code - src/components/Glass.tsx
+- [[EDGE_2]] - code - src/components/Glass.tsx
+- [[Glass.tsx]] - code - src/components/Glass.tsx
+- [[GlassInsideCtx]] - code - src/components/Glass.tsx
+- [[GlassNowCtx]] - code - src/components/Glass.tsx
+- [[LG]] - code - src/components/Glass.tsx
+- [[LGModule]] - code - src/components/Glass.tsx
+- [[MaskedView_11]] - code - src/components/Glass.tsx
+- [[NoLensCtx]] - code - src/components/Glass.tsx
+- [[PageBornCtx]] - code - src/components/Glass.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[hasIosDockGlass]] - code - src/components/Glass.tsx
+- [[pressLook()]] - code - src/components/Glass.tsx
+- [[ref_expo_glass_effect]] - concept
+- [[useGlassArmed()]] - code - src/components/Glass.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +33,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 89]]
-- 18 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 44]]
+- 22 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 5]]
 - 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[loadTrack()]] - degree 15, connects to 4 communities
-- [[fxTick()]] - degree 9, connects to 4 communities
-- [[applyMode()]] - degree 17, connects to 3 communities
-- [[reopen()]] - degree 10, connects to 3 communities
-- [[context()]] - degree 9, connects to 3 communities
+- [[Glass.tsx]] - degree 118, connects to 42 communities
+- [[AppleGlass()]] - degree 3, connects to 1 community
+- [[pressLook()]] - degree 2, connects to 1 community
+- [[hasIosDockGlass]] - degree 2, connects to 1 community
+- [[MaskedView_11]] - degree 2, connects to 1 community

@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 84"
-location: "L64"
+community: "Community 7"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_7
 ---
 
 # send()
 
 ## Connections
-- [[InlineComments()]] - `contains` [EXTRACTED]
-- [[addReply()]] - `calls` [EXTRACTED]
-- [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[load()_4]] - `calls` [EXTRACTED]
+- [[RoomScreen()]] - `contains` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_7

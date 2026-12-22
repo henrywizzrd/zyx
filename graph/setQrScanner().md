@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 60"
+community: "Community 4"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_4
 ---
 
 # setQrScanner()
@@ -15,4 +15,4 @@ tags:
 - [[QrScanner.tsx]] - `imports` [EXTRACTED]
 - [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_4

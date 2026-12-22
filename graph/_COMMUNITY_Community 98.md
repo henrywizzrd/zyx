@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 98
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Listening]] - code - src/data/presence.ts
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[clearListening()]] - code - src/data/presence.ts
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[presence.ts]] - code - src/data/presence.ts
-- [[reportListening()]] - code - src/data/presence.ts
-- [[sb()_12]] - code - src/data/presence.ts
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[subs_26]] - code - src/data/presence.ts
-- [[useListening()]] - code - src/data/presence.ts
-- [[useShowListening()]] - code - src/data/presence.ts
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()_1]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,24 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 103]]
 
 ## Top bridge nodes
-- [[presence.ts]] - degree 24, connects to 10 communities
-- [[useShowListening()]] - degree 8, connects to 3 communities
-- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
-- [[getMyFollowingCount()]] - degree 5, connects to 3 communities
-- [[setShowListening()]] - degree 4, connects to 2 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()_1]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

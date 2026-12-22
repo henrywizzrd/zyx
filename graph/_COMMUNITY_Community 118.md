@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 118
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[close()_2]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_3]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()]] - code - src/music/ytCache.ts
+- [[dot-set()]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,16 +26,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[pickRoomFile()]] - degree 5, connects to 2 communities
-- [[pickRoomPhoto()]] - degree 5, connects to 2 communities
-- [[ref_expo_image_picker]] - degree 4, connects to 2 communities
-- [[pickFile()]] - degree 3, connects to 2 communities
-- [[pickPhoto()]] - degree 3, connects to 2 communities
+- [[cacheLog()]] - degree 5, connects to 2 communities
+- [[FileCache]] - degree 9, connects to 1 community
+- [[dot-file()]] - degree 7, connects to 1 community
+- [[dot-fetchRemote()]] - degree 6, connects to 1 community

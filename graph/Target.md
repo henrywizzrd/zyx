@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 24"
-location: "L12"
+community: "Community 10"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_10
 ---
 
 # Target
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[useDraggable.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_10

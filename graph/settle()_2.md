@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
 community: "Community 9"
-location: "L438"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # settle()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

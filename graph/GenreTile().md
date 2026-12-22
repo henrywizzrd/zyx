@@ -19,7 +19,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[iconFor()]] - `calls` [EXTRACTED]
-- [[rgbOf()_1]] - `calls` [EXTRACTED]
+- [[rgbOf()]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 

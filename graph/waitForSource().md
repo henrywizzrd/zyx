@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 89"
+community: "Community 44"
 location: "L165"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_44
 ---
 
 # waitForSource()
@@ -18,6 +18,6 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[rate()]] - `calls` [EXTRACTED]
 - [[settleRate()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_44

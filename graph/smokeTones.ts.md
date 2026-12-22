@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 133"
+community: "Community 126"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_126
 ---
 
 # smokeTones.ts
@@ -29,4 +29,4 @@ tags:
 - [[to255()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_126

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 44"
+community: "Community 53"
 location: "L154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_53
 ---
 
 # markCrash()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[applog.ts]] - `contains` [EXTRACTED]
 - [[cacheSet()]] - `calls` [EXTRACTED]
-- [[dayOf()_1]] - `calls` [EXTRACTED]
+- [[dayOf()]] - `calls` [EXTRACTED]
 - [[loadDays()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_53

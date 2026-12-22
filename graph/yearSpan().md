@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 16"
+community: "Community 6"
 location: "L755"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_6
 ---
 
 # yearSpan()
@@ -16,4 +16,4 @@ tags:
 - [[getWrapData()]] - `calls` [EXTRACTED]
 - [[wrapReady()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_6

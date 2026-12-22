@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 46"
+community: "Community 2"
 location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_2
 ---
 
 # FloatingEmoji()
@@ -16,4 +16,4 @@ tags:
 - [[RoomScreen()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_2

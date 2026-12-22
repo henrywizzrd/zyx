@@ -1,19 +1,20 @@
 ---
-source_file: "src/screens/UserScreen.tsx"
+source_file: "src/data/readPosts.ts"
 type: "code"
-community: "Community 59"
-location: "L64"
+community: "Community 124"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_124
 ---
 
 # load()
 
 ## Connections
-- [[UserScreen()]] - `contains` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
+- [[isPostRead()]] - `calls` [EXTRACTED]
+- [[kvGet()]] - `calls` [EXTRACTED]
+- [[markPostRead()]] - `calls` [EXTRACTED]
+- [[readPosts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_124

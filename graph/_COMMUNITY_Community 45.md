@@ -1,48 +1,45 @@
 ---
 type: community
-members: 35
+members: 32
 ---
 
 # Community 45
 
-**Members:** 35 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[EDGE_2]] - code - src/components/kit/FrostFill.tsx
-- [[Edge]] - code - src/theme/types.ts
-- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
-- [[GLASS_MATERIALS]] - code - src/components/glass/materials.ts
-- [[GLASS_TYPES]] - code - src/components/glass/materials.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LENS_1]] - code - src/components/glass/materials.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LensRim]] - code - src/components/glass/materials.ts
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[PlayerLook]] - code - src/theme/types.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Position]] - code - src/theme/types.ts
-- [[Shade]] - code - src/theme/accents.ts
-- [[Side]] - code - src/theme/types.ts
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[TrendingRange]] - code - src/theme/types.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[materials.ts]] - code - src/components/glass/materials.ts
-- [[rimShadow()]] - code - src/components/glass/materials.ts
-- [[types.ts]] - code - src/theme/types.ts
+- [[dot-onPress()_4]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/CardFrame.tsx
+- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[ref_react_native_masked_view_masked_view]] - concept
+- [[ref_react_native_svg]] - concept
+- [[styles_68]] - code - src/components/kit/ProfileHeroCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,47 +49,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 40]]
-- 24 edges to [[_COMMUNITY_Community 31]]
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 133]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 114]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 57]]
+- 11 edges to [[_COMMUNITY_Community 62]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 104]]
 - 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[FrostFill.tsx]] - degree 55, connects to 29 communities
-- [[types.ts]] - degree 56, connects to 14 communities
-- [[accents.ts]] - degree 16, connects to 8 communities
-- [[Theme]] - degree 16, connects to 6 communities
-- [[materials.ts]] - degree 18, connects to 4 communities
+- [[ProfileHeroCard.tsx]] - degree 48, connects to 18 communities
+- [[ref_react_native_svg]] - degree 24, connects to 18 communities
+- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 13 communities
+- [[CardFrame.tsx]] - degree 32, connects to 7 communities
+- [[Cookie.tsx]] - degree 7, connects to 3 communities

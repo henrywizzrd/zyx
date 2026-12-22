@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 24"
-location: "L23"
+community: "Community 22"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_22
 ---
 
 # subs
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_22

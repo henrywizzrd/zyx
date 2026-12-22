@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 115
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[justResumed()]] - code - src/data/applog.ts
-- [[loop()]] - code - src/data/applog.ts
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[report()]] - code - src/components/JankMonitor.tsx
+- [[Btn()]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_1]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[styles_27]] - code - src/debug/GlassLab.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[justResumed()]] - degree 9, connects to 4 communities
-- [[checkFrameLoop()]] - degree 8, connects to 3 communities
-- [[getLogContext()]] - degree 8, connects to 3 communities
-- [[JankMonitor()]] - degree 9, connects to 2 communities
-- [[perfFlush()]] - degree 6, connects to 2 communities
+- [[GlassLab.tsx]] - degree 19, connects to 9 communities
+- [[GlassLab()]] - degree 9, connects to 3 communities
+- [[Btn()]] - degree 4, connects to 2 communities
+- [[Card()_1]] - degree 4, connects to 2 communities
+- [[RimTest()]] - degree 5, connects to 1 community

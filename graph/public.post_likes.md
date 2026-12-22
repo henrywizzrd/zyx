@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/004_community.sql"
 type: "code"
-community: "Community 43"
+community: "Community 41"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_41
 ---
 
 # public.post_likes
@@ -20,4 +20,4 @@ tags:
 - [[public.posts]] - `references` [EXTRACTED]
 - [[public.profiles]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_41

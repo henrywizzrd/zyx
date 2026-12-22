@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 54"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_54
 ---
 
 # RecentCard.tsx
@@ -29,7 +29,7 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_40]] - `contains` [EXTRACTED]
+- [[styles_84]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_54

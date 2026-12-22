@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 131"
+community: "Community 5"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_5
 ---
 
 # NotiKind
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[notifications.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_5

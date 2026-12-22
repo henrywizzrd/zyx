@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 0"
+community: "Community 11"
 location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_11
 ---
 
 # popThumb()
@@ -18,8 +18,8 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[Recent()]] - `calls` [EXTRACTED]
 - [[SongRow]] - `calls` [EXTRACTED]
-- [[cover()]] - `calls` [EXTRACTED]
+- [[cover()_2]] - `calls` [EXTRACTED]
 - [[iconCover()]] - `calls` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_11

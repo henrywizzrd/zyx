@@ -1,48 +1,43 @@
 ---
 type: community
-members: 35
+members: 30
 ---
 
 # Community 47
 
-**Members:** 35 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
-- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[DOT]] - code - src/screens/AdminScreen.tsx
-- [[Device]] - code - src/screens/AdminScreen.tsx
-- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
-- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
-- [[Dot()]] - code - src/screens/AdminScreen.tsx
-- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
-- [[Group()]] - code - src/components/SettingsUI.tsx
-- [[Health]] - code - src/screens/AdminScreen.tsx
-- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Row()_5]] - code - src/components/SettingsUI.tsx
-- [[Seg()_5]] - code - src/components/SettingsUI.tsx
-- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
-- [[Status_1]] - code - src/screens/AdminScreen.tsx
-- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[Toggle()_4]] - code - src/components/SettingsUI.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ago()]] - code - src/screens/AdminScreen.tsx
-- [[ask()]] - code - src/screens/AdminScreen.tsx
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[pick()_9]] - code - src/screens/ThemeStudioScreen.tsx
-- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[sb()_5]] - code - src/screens/AdminScreen.tsx
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[statusOf()]] - code - src/screens/AdminScreen.tsx
-- [[styles_61]] - code - src/components/SettingsUI.tsx
-- [[styles_62]] - code - src/screens/AdminScreen.tsx
-- [[tile()_4]] - code - src/screens/ThemeStudioScreen.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[view()]] - code - src/screens/AdminScreen.tsx
+- [[dot-onClose()_1]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[SPRING_3]] - code - src/components/kit/CardDeck.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_1]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[isHaze()]] - code - src/theme/skin.ts
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[pickFor()_1]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_screen_orientation]] - concept
+- [[saveToApp()]] - code - src/data/images.ts
+- [[settle()_1]] - code - src/components/kit/CardDeck.tsx
+- [[styles_71]] - code - src/components/kit/CardDeck.tsx
+- [[styles_72]] - code - src/screens/MuseumScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,43 +47,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 1]]
-- 16 edges to [[_COMMUNITY_Community 40]]
-- 15 edges to [[_COMMUNITY_Community 12]]
-- 15 edges to [[_COMMUNITY_Community 56]]
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 55]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 18 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[SettingsUI.tsx]] - degree 38, connects to 18 communities
-- [[AdminScreen.tsx]] - degree 41, connects to 16 communities
-- [[ThemeStudioScreen()]] - degree 30, connects to 13 communities
-- [[Group()]] - degree 21, connects to 10 communities
-- [[DockSettingsScreen.tsx]] - degree 17, connects to 9 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 25 communities
+- [[MuseumScreen()]] - degree 31, connects to 12 communities
+- [[CardDeck.tsx]] - degree 31, connects to 12 communities
+- [[images.ts]] - degree 12, connects to 6 communities
+- [[Deck()]] - degree 10, connects to 3 communities

@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 139
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[dot-face()]] - code - src/components/collection/Globe.tsx
-- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
-- [[dot-pop()]] - code - src/components/collection/Globe.tsx
-- [[dot-raise()]] - code - src/components/collection/Globe.tsx
-- [[dot-settle()]] - code - src/components/collection/Globe.tsx
-- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
+- [[pick()_3]] - code - src/screens/AlexScreen.tsx
+- [[rename()]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +20,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[GlobeHandle]] - degree 7, connects to 2 communities
+- [[setAlexLook()]] - degree 5, connects to 3 communities
+- [[pick()_3]] - degree 2, connects to 1 community
+- [[rename()]] - degree 2, connects to 1 community

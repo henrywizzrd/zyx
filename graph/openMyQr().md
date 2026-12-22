@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 9"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_9
 ---
 
 # openMyQr()
@@ -22,4 +22,4 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[openLibMore()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 16"
 location: "L196"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_16
 ---
 
 # setScrubSec()
@@ -17,4 +17,4 @@ tags:
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_16

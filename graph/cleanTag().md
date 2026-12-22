@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ProfileEditSheet.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 22"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_22
 ---
 
 # cleanTag()
@@ -15,4 +15,4 @@ tags:
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_22

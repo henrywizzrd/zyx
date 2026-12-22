@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
 community: "Community 0"
-location: "L93"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

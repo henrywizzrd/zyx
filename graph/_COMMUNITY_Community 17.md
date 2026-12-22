@@ -1,64 +1,71 @@
 ---
 type: community
-members: 51
+members: 58
 ---
 
 # Community 17
 
-**Members:** 51 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
-- [[starryBand()]] - code - src/theme/effects/starry.ts
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[native]] - code - src/data/appIcons.ts
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
+- [[ref_expo]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,52 +75,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 66]]
-- 14 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 11 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 72, connects to 35 communities
-- [[Ambient.tsx]] - degree 76, connects to 12 communities
-- [[SmokeSky()]] - degree 9, connects to 3 communities
-- [[LeafCanvas()]] - degree 12, connects to 1 community
-- [[ocean.ts]] - degree 12, connects to 1 community
+- [[appIcons.ts]] - degree 83, connects to 9 communities
+- [[ref_expo]] - degree 2, connects to 1 community

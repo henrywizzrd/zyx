@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/DotMark.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 42"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_42
 ---
 
 # DOT_RED()
@@ -16,6 +16,6 @@ tags:
 - [[DotMark.tsx]] - `contains` [EXTRACTED]
 - [[StreakAvatar()]] - `calls` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
-- [[usePal()_1]] - `indirect_call` [INFERRED]
+- [[usePal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_42

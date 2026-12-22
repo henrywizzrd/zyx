@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_1
 ---
 
 # UserScreen.tsx
@@ -21,7 +21,7 @@ tags:
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost]] - `imports` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_9]] - `contains` [EXTRACTED]
+- [[MaskedView]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[NeedAccount]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -62,7 +62,7 @@ tags:
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_90]] - `contains` [EXTRACTED]
+- [[styles_19]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_1

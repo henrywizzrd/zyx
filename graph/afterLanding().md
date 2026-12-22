@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/NeedleStep.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 65"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_65
 ---
 
 # afterLanding()
@@ -15,4 +15,4 @@ tags:
 - [[NeedleStep()]] - `contains` [EXTRACTED]
 - [[hapticSnap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_65

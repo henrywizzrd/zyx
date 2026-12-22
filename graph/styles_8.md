@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 10"
-location: "L249"
+community: "Community 0"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_0

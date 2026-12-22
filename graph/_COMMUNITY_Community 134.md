@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 134
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[db_1]] - code - scripts/ci/lab-prune.js
-- [[fs_5]] - code - scripts/ci/lab-prune.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[ref_supabase_supabase_js]] - concept
-- [[{ createClient }]] - code - scripts/ci/lab-prune.js
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[audio()]] - code - src/music/lazy.ts
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +23,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 7 edges to [[_COMMUNITY_Community 44]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[lab-prune.js]] - degree 7, connects to 1 community
-- [[manifest()]] - degree 2, connects to 1 community
+- [[audio()]] - degree 26, connects to 9 communities
+- [[AppUpdater.tsx]] - degree 13, connects to 7 communities
+- [[AppUpdater()]] - degree 7, connects to 4 communities
+- [[onVolume()]] - degree 2, connects to 1 community

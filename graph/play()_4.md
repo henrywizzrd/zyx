@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 64"
-location: "L192"
+community: "Community 37"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_37
 ---
 
 # play()
 
 ## Connections
-- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
-- [[trackOf()]] - `calls` [EXTRACTED]
+- [[AlexPopup()]] - `contains` [EXTRACTED]
+- [[dismiss()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_37

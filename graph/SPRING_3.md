@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 63"
-location: "L18"
+community: "Community 47"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_47
 ---
 
 # SPRING
 
 ## Connections
-- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
+- [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_47

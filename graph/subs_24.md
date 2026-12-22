@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/engine.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 92"
-location: "L19"
+community: "Community 9"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_9
 ---
 
 # subs
 
 ## Connections
-- [[engine.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_9

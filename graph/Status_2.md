@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 77"
-location: "L7"
+community: "Community 7"
+location: "L145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_7
 ---
 
 # Status
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_7

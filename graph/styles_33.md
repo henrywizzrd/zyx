@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ToonSnow.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 26"
-location: "L129"
+community: "Community 15"
+location: "L1437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_15
 ---
 
 # styles
 
 ## Connections
-- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_15

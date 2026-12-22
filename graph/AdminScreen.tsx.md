@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_0
 ---
 
 # AdminScreen.tsx
@@ -15,7 +15,7 @@ tags:
 - [[AdminDeviceScreen()]] - `contains` [EXTRACTED]
 - [[AdminScreen()]] - `contains` [EXTRACTED]
 - [[AuthGate.tsx]] - `imports_from` [EXTRACTED]
-- [[Chip()_1]] - `contains` [EXTRACTED]
+- [[Chip()]] - `contains` [EXTRACTED]
 - [[DOT]] - `contains` [EXTRACTED]
 - [[Device]] - `contains` [EXTRACTED]
 - [[Dot()]] - `contains` [EXTRACTED]
@@ -26,10 +26,10 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_5]] - `imports` [EXTRACTED]
+- [[Row()]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
-- [[Status_1]] - `contains` [EXTRACTED]
+- [[Status]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -39,19 +39,19 @@ tags:
 - [[ago()]] - `contains` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()_1]] - `imports` [EXTRACTED]
+- [[popEdge()]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[previewWelcome()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[sb()_5]] - `contains` [EXTRACTED]
+- [[sb()]] - `contains` [EXTRACTED]
 - [[statusOf()]] - `contains` [EXTRACTED]
-- [[styles_62]] - `contains` [EXTRACTED]
+- [[styles_5]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_0

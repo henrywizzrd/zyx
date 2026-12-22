@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BordersScreen.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 5"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_5
 ---
 
 # BordersScreen()
@@ -32,4 +32,4 @@ tags:
 - [[wearBorder()]] - `calls` [EXTRACTED]
 - [[wearFrame()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/player-cache.mjs"
 type: "code"
-community: "Community 96"
+community: "Community 90"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_90
 ---
 
 # player-cache.mjs
@@ -24,4 +24,4 @@ tags:
 - [[wantedIds()]] - `contains` [EXTRACTED]
 - [[written]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_90

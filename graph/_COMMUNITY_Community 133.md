@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 133
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[Rgb_1]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[smokeTones.ts]] - degree 16, connects to 5 communities
-- [[SmokeTone]] - degree 6, connects to 3 communities
-- [[SMOKE_TONES]] - degree 3, connects to 2 communities
-- [[smokePalette()]] - degree 5, connects to 1 community
-- [[SMOKE_COLORS]] - degree 2, connects to 1 community
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[public.post_rows()]] - degree 7, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

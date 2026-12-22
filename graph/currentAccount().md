@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 48"
+community: "Community 5"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_5
 ---
 
 # currentAccount()
@@ -94,4 +94,4 @@ tags:
 - [[uploadPost()]] - `calls` [EXTRACTED]
 - [[useProfileSyncError()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_5

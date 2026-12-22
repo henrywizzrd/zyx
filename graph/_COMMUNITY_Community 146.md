@@ -1,17 +1,14 @@
 ---
 type: community
-members: 4
+members: 1
 ---
 
 # Community 146
 
-**Members:** 4 nodes
+**Members:** 1 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[lab-updatesindex.ts]] - code - supabase/functions/lab-updates/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,9 +16,3 @@ members: 4
 TABLE source_file, type FROM #community/Community_146
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 92]]
-
-## Top bridge nodes
-- [[LayerCtx]] - degree 4, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 26"
+community: "Community 72"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_72
 ---
 
 # ref_material_material_color_utilities
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_26
+#graphify/concept #graphify/EXTRACTED #community/Community_72

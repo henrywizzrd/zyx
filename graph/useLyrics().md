@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 9"
+community: "Community 16"
 location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_16
 ---
 
 # useLyrics()
@@ -29,4 +29,4 @@ tags:
 - [[fetchLyrics()]] - `calls` [EXTRACTED]
 - [[lyrics.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_16

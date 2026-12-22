@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/HeroPager.tsx"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 30"
-location: "L80"
+community: "Community 2"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[HeroPager.tsx]] - `contains` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_33
 ---
 
 # BeachPlayer.tsx
@@ -35,7 +35,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word()]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `imports_from` [EXTRACTED]
 - [[buildBeach()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[sandTitle()]] - `imports` [EXTRACTED]
 - [[shoreOf()]] - `imports` [EXTRACTED]
 - [[starPath()]] - `imports` [EXTRACTED]
-- [[styles_30]] - `contains` [EXTRACTED]
+- [[styles_56]] - `contains` [EXTRACTED]
 - [[swellPhase()]] - `imports` [EXTRACTED]
 - [[tone()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -72,4 +72,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_33

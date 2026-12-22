@@ -1,49 +1,47 @@
 ---
 type: community
-members: 36
+members: 34
 ---
 
 # Community 43
 
-**Members:** 36 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/004_community.sql
-- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[cache_2]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[f()_5]] - code - src/theme/effects/leaves.ts
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()_2]] - code - src/theme/effects/EffectOverlay.tsx
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,15 +51,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 138]]
-- 7 edges to [[_COMMUNITY_Community 102]]
-- 6 edges to [[_COMMUNITY_Community 103]]
-- 6 edges to [[_COMMUNITY_Community 108]]
-- 6 edges to [[_COMMUNITY_Community 28]]
+- 14 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 5 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[drawFlake()]] - degree 5, connects to 2 communities
+- [[EffectOverlay()]] - degree 11, connects to 1 community
+- [[leaves.ts]] - degree 11, connects to 1 community
+- [[shaders.ts]] - degree 10, connects to 1 community

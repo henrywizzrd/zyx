@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 26"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_26
 ---
 
 # AuthScreen()
@@ -26,7 +26,7 @@ tags:
 - [[changePassword()]] - `contains` [EXTRACTED]
 - [[checkUsername()]] - `contains` [EXTRACTED]
 - [[cleanUsername()]] - `calls` [EXTRACTED]
-- [[create()_1]] - `contains` [EXTRACTED]
+- [[create()]] - `contains` [EXTRACTED]
 - [[dotText()]] - `calls` [EXTRACTED]
 - [[errText()]] - `contains` [EXTRACTED]
 - [[field()]] - `contains` [EXTRACTED]
@@ -40,10 +40,10 @@ tags:
 - [[quickSignIn()]] - `contains` [EXTRACTED]
 - [[resend()]] - `contains` [EXTRACTED]
 - [[resendReset()]] - `contains` [EXTRACTED]
-- [[reset()]] - `contains` [EXTRACTED]
+- [[reset()_1]] - `contains` [EXTRACTED]
 - [[useDot()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 - [[verify()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_26

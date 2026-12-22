@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/components/CountryPicker.tsx"
 type: "code"
-community: "Community 35"
-location: "L247"
+community: "Community 22"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_22
 ---
 
 # styles
 
 ## Connections
-- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
+- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_22

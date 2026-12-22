@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 5"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_5
 ---
 
 # EditProfileScreen()
@@ -25,10 +25,10 @@ tags:
 - [[cleanTag()_1]] - `calls` [EXTRACTED]
 - [[cleanUsername()]] - `calls` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
+- [[pick()_8]] - `contains` [EXTRACTED]
 - [[releasePortrait()]] - `calls` [EXTRACTED]
 - [[removeProfileImage()]] - `calls` [EXTRACTED]
-- [[save()_2]] - `contains` [EXTRACTED]
+- [[save()_1]] - `contains` [EXTRACTED]
 - [[saveCroppedCover()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wearBorder()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_5

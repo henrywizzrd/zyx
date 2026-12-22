@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 136
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[matchAll()]] - degree 6, connects to 3 communities

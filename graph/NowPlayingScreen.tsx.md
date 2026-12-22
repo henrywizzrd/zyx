@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_15
 ---
 
 # NowPlayingScreen.tsx
@@ -18,7 +18,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()_1]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CtlBtn()]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `imports` [EXTRACTED]
@@ -35,16 +35,16 @@ tags:
 - [[LOOK_NAME]] - `contains` [EXTRACTED]
 - [[LYRICS_OPS]] - `contains` [EXTRACTED]
 - [[LikePop()]] - `contains` [EXTRACTED]
-- [[Look_1]] - `contains` [EXTRACTED]
+- [[Look]] - `contains` [EXTRACTED]
 - [[LookCard]] - `contains` [EXTRACTED]
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_12]] - `contains` [EXTRACTED]
+- [[MaskedView_2]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 - [[PICK_SPRING]] - `contains` [EXTRACTED]
 - [[POP_INK_SHADOW]] - `contains` [EXTRACTED]
-- [[Particle()_1]] - `contains` [EXTRACTED]
+- [[Particle()]] - `contains` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerLookScope()]] - `imports` [EXTRACTED]
@@ -81,10 +81,10 @@ tags:
 - [[VolumeBar]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
-- [[fmt()_4]] - `contains` [EXTRACTED]
+- [[fmt()]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[layoutMemo]] - `contains` [EXTRACTED]
@@ -123,7 +123,7 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_99]] - `contains` [EXTRACTED]
+- [[styles_33]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useBounce()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -150,4 +150,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_15

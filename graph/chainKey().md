@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 86"
+community: "Community 27"
 location: "L655"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_27
 ---
 
 # chainKey()
@@ -16,4 +16,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[reverbOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_27

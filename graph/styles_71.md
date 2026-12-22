@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SettingsScreen.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 56"
-location: "L355"
+community: "Community 47"
+location: "L264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_47
 ---
 
 # styles
 
 ## Connections
-- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
+- [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_47

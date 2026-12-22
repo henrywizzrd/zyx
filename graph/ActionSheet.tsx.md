@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_24
 ---
 
 # ActionSheet.tsx
@@ -37,7 +37,7 @@ tags:
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Header]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName_1]] - `contains` [EXTRACTED]
+- [[IconName]] - `contains` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[InputBody()]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -70,7 +70,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Thumb()]] - `contains` [EXTRACTED]
+- [[Thumb()_1]] - `contains` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
@@ -96,7 +96,7 @@ tags:
 - [[playerProgress]] - `imports` [EXTRACTED]
 - [[playlistHas()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()]] - `contains` [EXTRACTED]
+- [[popEdge()_1]] - `contains` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[popupFill()]] - `imports` [EXTRACTED]
 - [[popupFill.ts]] - `imports_from` [EXTRACTED]
@@ -111,7 +111,7 @@ tags:
 - [[setToastImpl()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_59]] - `contains` [EXTRACTED]
+- [[styles_49]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `imports` [EXTRACTED]
@@ -125,4 +125,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_24

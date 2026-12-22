@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 27"
-location: "L344"
+community: "Community 16"
+location: "L512"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_16
 ---
 
 # styles
 
 ## Connections
-- [[Flow.tsx]] - `contains` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 30"
+community: "Community 54"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_54
 ---
 
 # ref_expo_linear_gradient
@@ -46,7 +46,6 @@ tags:
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -54,4 +53,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_30
+#graphify/concept #graphify/EXTRACTED #community/Community_54

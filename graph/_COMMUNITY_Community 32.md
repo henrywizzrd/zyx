@@ -8,48 +8,48 @@ members: 42
 **Members:** 42 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[Swing]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_9]] - code - src/data/frames.ts
+- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
+- [[EDGES]] - code - src/theme/ThemeProvider.tsx
+- [[LANGS]] - code - src/theme/ThemeProvider.tsx
+- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
+- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
+- [[RANGES]] - code - src/theme/ThemeProvider.tsx
+- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[TABS_2]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
+- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
+- [[clampN()]] - code - src/theme/ThemeProvider.tsx
+- [[derive()]] - code - src/theme/ThemeProvider.tsx
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
+- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
+- [[hits]] - code - src/components/glass/autoLens.ts
+- [[isAccentId()]] - code - src/theme/accents.ts
+- [[isLightBg()]] - code - src/theme/accents.ts
+- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
+- [[merge()]] - code - src/theme/ThemeProvider.tsx
+- [[migrate()]] - code - src/theme/ThemeProvider.tsx
+- [[migrateMaterial()]] - code - src/components/glass/materials.ts
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[noteOrientation()]] - code - src/components/rotateEnter.ts
+- [[orient()]] - code - src/theme/ThemeProvider.tsx
+- [[pick()_6]] - code - src/theme/ThemeProvider.tsx
+- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
+- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
+- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
+- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
+- [[setPopMode()]] - code - src/theme/pop.ts
+- [[setSkinMode()]] - code - src/theme/skin.ts
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
+- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
+- [[toonSeed()]] - code - src/theme/skin.ts
+- [[withCover()]] - code - src/theme/ThemeProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,19 +59,72 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 79]]
-- 8 edges to [[_COMMUNITY_Community 62]]
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 15]]
+- 24 edges to [[_COMMUNITY_Community 0]]
+- 19 edges to [[_COMMUNITY_Community 51]]
+- 15 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 7 edges to [[_COMMUNITY_Community 80]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 26]]
+- 6 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 126]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 58]]
 - 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 9 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[Swing]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
+- [[ThemeProvider.tsx]] - degree 204, connects to 59 communities
+- [[ThemeProvider()]] - degree 28, connects to 9 communities
+- [[isLightBg()]] - degree 19, connects to 5 communities
+- [[autoLens.ts]] - degree 10, connects to 5 communities
+- [[deviceRegion.ts]] - degree 9, connects to 4 communities

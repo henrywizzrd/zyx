@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 60"
+community: "Community 9"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_9
 ---
 
 # ref_react_native_qrcode_svg
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_60
+#graphify/concept #graphify/EXTRACTED #community/Community_9

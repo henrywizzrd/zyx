@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 97"
+community: "Community 12"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_12
 ---
 
 # TEX_SCALE
@@ -15,4 +15,4 @@ tags:
 - [[Globe.tsx]] - `imports` [EXTRACTED]
 - [[globeTexture.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_12

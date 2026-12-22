@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 108
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
-- [[authenticated]] - code
-- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[blackBox()]] - code - src/data/applog.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()_2]] - code - src/data/blackbox.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +29,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 95]]
+- 7 edges to [[_COMMUNITY_Community 53]]
+- 6 edges to [[_COMMUNITY_Community 48]]
+- 6 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 105]]
 
 ## Top bridge nodes
-- [[public]] - degree 9, connects to 4 communities
-- [[authenticated]] - degree 4, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 2 communities
-- [[public.limit_library_backup()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
+- [[blackbox.ts]] - degree 17, connects to 5 communities
+- [[logToText()]] - degree 8, connects to 3 communities
+- [[blackBox()]] - degree 4, connects to 2 communities
+- [[blackBoxSnapshot()]] - degree 5, connects to 1 community
+- [[getLog()]] - degree 4, connects to 1 community

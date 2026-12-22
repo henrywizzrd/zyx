@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 12"
 location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_12
 ---
 
 # ListPopup()
@@ -18,13 +18,13 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Thumb()_1]] - `calls` [EXTRACTED]
+- [[Thumb()]] - `calls` [EXTRACTED]
 - [[getLikedTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
-- [[play()_3]] - `contains` [EXTRACTED]
+- [[play()]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,39 +1,34 @@
 ---
 type: community
-members: 26
+members: 21
 ---
 
 # Community 71
 
-**Members:** 26 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[MaskedView_10]] - code - src/components/Glass.tsx
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_2]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_6]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[ring()_1]] - code - src/components/Glass.tsx
-- [[styles_91]] - code - src/components/PlayerTransition.tsx
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[MARK()]] - code - src/data/backup.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[libraryMark()]] - code - src/data/db.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_10]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,32 +38,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 53]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 84]]
 - 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 65, connects to 22 communities
-- [[PlayerTransition()]] - degree 18, connects to 7 communities
-- [[ArtSlab()]] - degree 9, connects to 4 communities
-- [[Freeze.tsx]] - degree 5, connects to 1 community
-- [[fireByPull()]] - degree 4, connects to 1 community
+- [[cacheGet()]] - degree 31, connects to 10 communities
+- [[backup.ts]] - degree 28, connects to 6 communities
+- [[upload()]] - degree 12, connects to 3 communities
+- [[startBackup()]] - degree 7, connects to 2 communities
+- [[markBackupDirty()]] - degree 6, connects to 2 communities

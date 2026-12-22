@@ -1,17 +1,23 @@
 ---
 type: community
-members: 54
+members: 60
 ---
 
 # Community 14
 
-**Members:** 54 nodes
+**Members:** 60 nodes
 
 ## Members
 - [[ACC]] - code - src/data/alex.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
 - [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexSolid]] - code - src/data/alex.ts
 - [[DEFAULT]] - code - src/data/alex.ts
-- [[EYES_1]] - code - src/data/alex.ts
+- [[EYES]] - code - src/data/alex.ts
 - [[ORB]] - code - src/data/alex.ts
 - [[SOLID]] - code - src/data/alex.ts
 - [[SOLID_GLOW]] - code - src/data/alex.ts
@@ -61,7 +67,7 @@ members: 54
 - [[ref_assets_alex_phones_ocean_510_webp]] - concept
 - [[ref_assets_alex_phones_shadow_126_webp]] - concept
 - [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_4]] - code - src/data/alex.ts
+- [[subs_5]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,15 +77,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 106]]
-- 6 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 9 communities
+- [[alex.ts]] - degree 76, connects to 10 communities
+- [[AlexAccessory]] - degree 2, connects to 1 community
+- [[AlexPalette]] - degree 2, connects to 1 community
+- [[AlexSolid]] - degree 2, connects to 1 community
+- [[ALEX_ACCESSORIES]] - degree 2, connects to 1 community

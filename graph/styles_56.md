@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CenterMenu.tsx"
+source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 4"
-location: "L73"
+community: "Community 33"
+location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_33
 ---
 
 # styles
 
 ## Connections
-- [[CenterMenu.tsx]] - `contains` [EXTRACTED]
+- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_33

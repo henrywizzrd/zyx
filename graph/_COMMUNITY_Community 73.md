@@ -1,37 +1,32 @@
 ---
 type: community
-members: 24
+members: 19
 ---
 
 # Community 73
 
-**Members:** 24 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[Funding]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[build()_2]] - code - src/data/donations.ts
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[plain()_1]] - code - src/screens/SupportScreen.tsx
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[sb()_9]] - code - src/data/donations.ts
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[styles_93]] - code - src/screens/SupportScreen.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[usd()_1]] - code - src/screens/SupportScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
+- [[Hit]] - code - supabase/functions/trending-sync/index.ts
+- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
+- [[admin]] - code - supabase/functions/reset-password/index.ts
+- [[cors]] - code - supabase/functions/reset-password/index.ts
+- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
+- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
+- [[json()]] - code - supabase/functions/reset-password/index.ts
+- [[mask()]] - code - supabase/functions/reset-password/index.ts
+- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
+- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
+- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
+- [[ref_npm_supabase]] - concept
+- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
+- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
+- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
+- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
+- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
+- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,35 +34,3 @@ members: 24
 TABLE source_file, type FROM #community/Community_73
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-
-## Top bridge nodes
-- [[SupportScreen.tsx]] - degree 44, connects to 19 communities
-- [[SupportScreen()]] - degree 19, connects to 6 communities
-- [[donations.ts]] - degree 15, connects to 4 communities
-- [[fetchFunding()]] - degree 10, connects to 2 communities
-- [[readFundingCache()]] - degree 6, connects to 2 communities

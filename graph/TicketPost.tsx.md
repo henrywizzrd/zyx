@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TicketPost.tsx"
 type: "code"
-community: "Community 105"
+community: "Community 88"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_88
 ---
 
 # TicketPost.tsx
@@ -15,11 +15,11 @@ tags:
 - [[ActionBox()]] - `contains` [EXTRACTED]
 - [[Burst()]] - `contains` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName]] - `contains` [EXTRACTED]
-- [[Look]] - `contains` [EXTRACTED]
+- [[IconName_1]] - `contains` [EXTRACTED]
+- [[Look_1]] - `contains` [EXTRACTED]
 - [[PARTICLE_COLORS]] - `contains` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[Particle()]] - `contains` [EXTRACTED]
+- [[Particle()_1]] - `contains` [EXTRACTED]
 - [[PieceSvg()]] - `contains` [EXTRACTED]
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[STUB_W]] - `contains` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[TicketShell()]] - `contains` [EXTRACTED]
-- [[piece()]] - `contains` [EXTRACTED]
+- [[piece()_1]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
@@ -39,10 +39,10 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
-- [[styles_9]] - `contains` [EXTRACTED]
+- [[styles_97]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useTicketLook()]] - `contains` [EXTRACTED]
 - [[zig()]] - `contains` [EXTRACTED]
 - [[zigPoints()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_88

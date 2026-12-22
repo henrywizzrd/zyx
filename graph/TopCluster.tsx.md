@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_5
 ---
 
 # TopCluster.tsx
@@ -27,10 +27,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[startNotificationWatch()]] - `imports` [EXTRACTED]
-- [[styles_49]] - `contains` [EXTRACTED]
+- [[styles_75]] - `contains` [EXTRACTED]
 - [[useAccountMenu()]] - `contains` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_5

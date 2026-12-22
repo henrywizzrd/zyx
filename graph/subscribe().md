@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/glass/liquidEpoch.ts"
+source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 100"
-location: "L56"
+community: "Community 123"
+location: "L18"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_100
+  - graphify/INFERRED
+  - community/Community_123
 ---
 
 # subscribe()
 
 ## Connections
-- [[liquidEpoch.ts]] - `contains` [EXTRACTED]
-- [[useLiquidEpoch()]] - `indirect_call` [INFERRED]
+- [[playerStage.ts]] - `contains` [EXTRACTED]
+- [[useAmbientOff()]] - `indirect_call` [INFERRED]
+- [[usePlayerUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/INFERRED #community/Community_123

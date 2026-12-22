@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 115"
 location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_115
 ---
 
 # liquidGlassModule
@@ -15,4 +15,4 @@ tags:
 - [[Glass.tsx]] - `contains` [EXTRACTED]
 - [[GlassLab.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_115

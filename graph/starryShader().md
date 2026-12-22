@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/starry.ts"
 type: "code"
-community: "Community 66"
+community: "Community 64"
 location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_64
 ---
 
 # starryShader()
@@ -17,7 +17,7 @@ tags:
 - [[StarrySky()]] - `calls` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[backdrop.tsx]] - `imports` [EXTRACTED]
-- [[draw()_1]] - `calls` [EXTRACTED]
+- [[draw()]] - `calls` [EXTRACTED]
 - [[starry.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_64

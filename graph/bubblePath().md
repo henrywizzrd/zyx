@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexBubble.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 74"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_74
 ---
 
 # bubblePath()
@@ -15,4 +15,4 @@ tags:
 - [[AlexBubble.tsx]] - `contains` [EXTRACTED]
 - [[BubbleSkin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_74

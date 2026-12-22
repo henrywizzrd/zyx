@@ -8,49 +8,49 @@ members: 43
 **Members:** 43 nodes
 
 ## Members
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[EnterFrom]] - code - src/components/rotateEnter.ts
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[TABS_1]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLens()]] - code - src/components/glass/materials.ts
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[noteOrientation()]] - code - src/components/rotateEnter.ts
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[pick()_6]] - code - src/theme/ThemeProvider.tsx
-- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[shapeMode]] - code - src/theme/pop.ts
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[BACK]] - code - src/screens/FireplacePlayer.tsx
+- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
+- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
+- [[COVER]] - code - src/screens/FireplacePlayer.tsx
+- [[CUT]] - code - src/screens/FireplacePlayer.tsx
+- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[FB]] - code - src/screens/FireplacePlayer.tsx
+- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
+- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
+- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
+- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[candle()]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()]] - code - src/screens/FireplacePlayer.tsx
+- [[drop()]] - code - src/screens/FireplacePlayer.tsx
+- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
+- [[flames()]] - code - src/screens/FireplacePlayer.tsx
+- [[getLiveRate()]] - code - src/player/fxEngine.ts
+- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[ref_assets_cartoon_door_jpg]] - concept
+- [[ref_assets_cartoon_fp_btns_on_png]] - concept
+- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
+- [[ref_assets_cartoon_fp_btns_play_png]] - concept
+- [[ref_assets_cartoon_fp_logs_png]] - concept
+- [[ref_assets_cartoon_fp_room_jpg]] - concept
+- [[release()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_55]] - code - src/screens/FireplacePlayer.tsx
+- [[tear()]] - code - src/screens/FireplacePlayer.tsx
+- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,79 +60,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 45]]
-- 19 edges to [[_COMMUNITY_Community 40]]
-- 12 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 133]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 104]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 18]]
 - 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 204, connects to 67 communities
-- [[ThemeProvider()]] - degree 28, connects to 10 communities
-- [[derive()]] - degree 12, connects to 4 communities
-- [[autoLens.ts]] - degree 10, connects to 4 communities
-- [[rotateEnter.ts]] - degree 9, connects to 4 communities
+- [[FireplacePlayer.tsx]] - degree 72, connects to 23 communities
+- [[FireplaceNowPlaying()]] - degree 34, connects to 10 communities
+- [[getLiveRate()]] - degree 12, connects to 5 communities
+- [[btn()_1]] - degree 4, connects to 1 community
+- [[carvedPlain()]] - degree 3, connects to 1 community

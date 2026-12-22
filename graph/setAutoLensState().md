@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/autoLens.ts"
 type: "code"
-community: "Community 31"
+community: "Community 32"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_32
 ---
 
 # setAutoLensState()
@@ -16,4 +16,4 @@ tags:
 - [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
 - [[autoLens.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_32

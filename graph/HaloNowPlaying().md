@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 16"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_16
 ---
 
 # HaloNowPlaying()
@@ -17,7 +17,7 @@ tags:
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 - [[LookCard]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
-- [[MaskedView_5]] - `calls` [EXTRACTED]
+- [[MaskedView_3]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
 - [[Ring]] - `calls` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
-- [[usePal()_1]] - `calls` [EXTRACTED]
+- [[usePal()]] - `calls` [EXTRACTED]
 - [[usePlayerActive()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 2"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_2
 ---
 
 # SmartImage()
@@ -32,7 +32,7 @@ tags:
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `calls` [EXTRACTED]
+- [[Cover()_1]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
@@ -97,7 +97,7 @@ tags:
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Thumb()_1]] - `calls` [EXTRACTED]
+- [[Thumb()]] - `calls` [EXTRACTED]
 - [[VideoCard()]] - `calls` [EXTRACTED]
 - [[VinylLabel]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
@@ -106,8 +106,8 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[card()_2]] - `calls` [EXTRACTED]
 - [[cell()_1]] - `calls` [EXTRACTED]
-- [[cover()]] - `calls` [EXTRACTED]
+- [[cover()_2]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_2

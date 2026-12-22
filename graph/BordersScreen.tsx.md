@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BordersScreen.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_5
 ---
 
 # BordersScreen.tsx
@@ -46,7 +46,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[spendFreeze()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_50]] - `contains` [EXTRACTED]
+- [[styles_76]] - `contains` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[wearBorder()]] - `imports` [EXTRACTED]
 - [[wearFrame()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_5

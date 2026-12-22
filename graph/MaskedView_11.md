@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 72"
-location: "L19"
+community: "Community 86"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_86
 ---
 
 # MaskedView
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
-- [[LyricsViewInner()]] - `calls` [EXTRACTED]
+- [[ArtSlab()]] - `calls` [EXTRACTED]
+- [[Glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_86

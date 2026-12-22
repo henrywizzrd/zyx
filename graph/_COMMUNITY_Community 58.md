@@ -1,43 +1,40 @@
 ---
 type: community
-members: 30
+members: 27
 ---
 
 # Community 58
 
-**Members:** 30 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
-- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
-- [[Post]] - code - src/data/social.ts
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[addComment()]] - code - src/data/community.ts
-- [[close()_6]] - code - src/components/CommentsPopup.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[deleteComment()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[load()_1]] - code - src/components/CommentsPopup.tsx
-- [[load()_2]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[pulse()_2]] - code - src/components/TicketPost.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[remove()]] - code - src/components/CommentsPopup.tsx
-- [[send()_3]] - code - src/components/CommentsPopup.tsx
-- [[styles_73]] - code - src/components/CommentsPopup.tsx
-- [[styles_74]] - code - src/components/PostCard.tsx
-- [[subs_19]] - code - src/data/readPosts.ts
-- [[timeAgo()]] - code - src/data/social.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_1]] - code - src/components/PostCard.tsx
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Item_2]] - code - src/data/mock.ts
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TTL]] - code - src/data/homeData.ts
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[parseTrendingId()]] - code - src/data/trending.ts
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()_2]] - code - src/data/homeData.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,41 +44,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 7]]
-- 15 edges to [[_COMMUNITY_Community 84]]
-- 13 edges to [[_COMMUNITY_Community 59]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 105]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 57]]
+- 17 edges to [[_COMMUNITY_Community 11]]
+- 15 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[PostCard.tsx]] - degree 60, connects to 25 communities
-- [[CommentsPopup.tsx]] - degree 41, connects to 24 communities
-- [[PostCard()]] - degree 27, connects to 8 communities
-- [[CommentsPopup()]] - degree 18, connects to 8 communities
-- [[timeAgo()]] - degree 13, connects to 6 communities
+- [[mock.ts]] - degree 43, connects to 22 communities
+- [[homeData.ts]] - degree 35, connects to 10 communities
+- [[trending.ts]] - degree 12, connects to 4 communities
+- [[loadTrending()]] - degree 12, connects to 3 communities
+- [[loadTrendingSummed()]] - degree 7, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 115"
+community: "Community 21"
 location: "L441"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_21
 ---
 
 # justResumed()
@@ -17,9 +17,9 @@ tags:
 - [[Prof()]] - `calls` [EXTRACTED]
 - [[applog.ts]] - `contains` [EXTRACTED]
 - [[checkFrameLoop()]] - `calls` [EXTRACTED]
-- [[loop()]] - `calls` [EXTRACTED]
+- [[loop()_1]] - `calls` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
-- [[report()]] - `calls` [EXTRACTED]
+- [[report()_1]] - `calls` [EXTRACTED]
 - [[useRenderProbe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_21

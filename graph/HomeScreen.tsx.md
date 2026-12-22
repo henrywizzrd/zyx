@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_11
 ---
 
 # HomeScreen.tsx
@@ -156,9 +156,10 @@ tags:
 - [[onTabShown()]] - `imports` [EXTRACTED]
 - [[once()]] - `imports` [EXTRACTED]
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
+- [[openLibraryPlaylists()]] - `imports` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()_1]] - `imports` [EXTRACTED]
+- [[popEdge()]] - `imports` [EXTRACTED]
 - [[popIn()]] - `contains` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
@@ -177,7 +178,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_2]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -204,4 +205,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_11

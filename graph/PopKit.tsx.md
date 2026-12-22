@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_2
 ---
 
 # PopKit.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AText]] - `imports` [EXTRACTED]
 - [[AVATAR_COLORS]] - `contains` [EXTRACTED]
-- [[Avatar()_1]] - `contains` [EXTRACTED]
+- [[Avatar()]] - `contains` [EXTRACTED]
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
 - [[BlurView()]] - `imports` [EXTRACTED]
 - [[CloseIcon()]] - `contains` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()_1]] - `contains` [EXTRACTED]
+- [[PopButton()]] - `contains` [EXTRACTED]
 - [[PopCard()]] - `contains` [EXTRACTED]
 - [[PopInput()]] - `contains` [EXTRACTED]
 - [[PopupHeader()]] - `contains` [EXTRACTED]
@@ -64,7 +64,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_28]] - `contains` [EXTRACTED]
+- [[styles_36]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_2

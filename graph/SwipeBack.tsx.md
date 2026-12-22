@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_21
 ---
 
 # SwipeBack.tsx
@@ -19,7 +19,6 @@ tags:
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[EASE_SHEET]] - `imports` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[EnteredContext]] - `contains` [EXTRACTED]
 - [[FadeLayer()]] - `contains` [EXTRACTED]
@@ -33,8 +32,12 @@ tags:
 - [[PageBackdrop()]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SHEET_R]] - `contains` [EXTRACTED]
+- [[SLIDE]] - `contains` [EXTRACTED]
+- [[SPRING_SETTLE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SheetShade()]] - `contains` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack()]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -45,16 +48,18 @@ tags:
 - [[endMotion()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
-- [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
+- [[pop.ts]] - `imports_from` [EXTRACTED]
+- [[popMode]] - `imports` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[styles_44]] - `contains` [EXTRACTED]
 - [[swipeLog()]] - `contains` [EXTRACTED]
 - [[useAnimatedBack()]] - `contains` [EXTRACTED]
 - [[useEntered()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_21

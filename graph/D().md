@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 3"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_3
 ---
 
 # D()
@@ -29,6 +29,6 @@ tags:
 - [[clockRow()]] - `calls` [EXTRACTED]
 - [[fontsLoaded()]] - `calls` [EXTRACTED]
 - [[stat()]] - `calls` [EXTRACTED]
-- [[usePal()]] - `calls` [EXTRACTED]
+- [[usePal()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_3

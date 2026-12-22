@@ -1,46 +1,41 @@
 ---
 type: community
-members: 33
+members: 28
 ---
 
 # Community 52
 
-**Members:** 33 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[CROSSFADE_SEC]] - code - src/music/audioPlayer.ts
-- [[applyVolume()]] - code - src/music/audioPlayer.ts
-- [[askNotifyOnce()]] - code - src/music/audioPlayer.ts
-- [[audioBusy()]] - code - src/music/audioPlayer.ts
-- [[audioPlayer.ts]] - code - src/music/audioPlayer.ts
-- [[crossfadeTick()]] - code - src/music/audioPlayer.ts
-- [[endCrossfade()]] - code - src/music/audioPlayer.ts
-- [[getPlayer()]] - code - src/music/audioPlayer.ts
-- [[getSleepFade()]] - code - src/music/audioPlayer.ts
-- [[getUserVolume()]] - code - src/music/audioPlayer.ts
-- [[hasNext()]] - code - src/music/audioPlayer.ts
-- [[keys]] - code - src/music/audioPlayer.ts
-- [[onTrackChange()]] - code - src/music/audioPlayer.ts
-- [[onUserVolume()]] - code - src/music/audioPlayer.ts
-- [[ref_expo_audio]] - concept
-- [[releaseForReload()]] - code - src/music/audioPlayer.ts
-- [[releaseTail()]] - code - src/music/audioPlayer.ts
-- [[setCrossfadeEnabled()]] - code - src/music/audioPlayer.ts
-- [[setDuck()]] - code - src/music/audioPlayer.ts
-- [[setFxMix()]] - code - src/music/audioPlayer.ts
-- [[setLoopOne()]] - code - src/music/audioPlayer.ts
-- [[setNext()]] - code - src/music/audioPlayer.ts
-- [[setRate()]] - code - src/music/audioPlayer.ts
-- [[setSleepFade()]] - code - src/music/audioPlayer.ts
-- [[setUserVolume()]] - code - src/music/audioPlayer.ts
-- [[showNowPlaying()]] - code - src/music/audioPlayer.ts
-- [[startTrack()]] - code - src/music/audioPlayer.ts
-- [[stepFade()]] - code - src/music/audioPlayer.ts
-- [[trimNext()]] - code - src/music/audioPlayer.ts
-- [[uris]] - code - src/music/audioPlayer.ts
-- [[v()]] - code - src/music/audioPlayer.ts
-- [[volListeners]] - code - src/music/audioPlayer.ts
-- [[volumeDebug()]] - code - src/music/audioPlayer.ts
+- [[Cell()_2]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_5]] - code - src/components/Reorderable.tsx
+- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
+- [[Rect_2]] - code - src/components/gridLayout.ts
+- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
+- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
+- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[Size]] - code - src/components/ScreenSize.tsx
+- [[SizeContext]] - code - src/components/ScreenSize.tsx
+- [[begin()_1]] - code - src/components/Reorderable.tsx
+- [[cell()_3]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[styles_79]] - code - src/components/Reorderable.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,9 +45,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 
 ## Top bridge nodes
-- [[audioPlayer.ts]] - degree 34, connects to 3 communities
+- [[ScreenSize.tsx]] - degree 34, connects to 25 communities
+- [[Reorderable.tsx]] - degree 30, connects to 10 communities
+- [[ReorderableScrollView.tsx]] - degree 19, connects to 9 communities
+- [[Reorderable()]] - degree 18, connects to 7 communities

@@ -1,71 +1,89 @@
 ---
 type: community
-members: 58
+members: 76
 ---
 
 # Community 8
 
-**Members:** 58 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[appIcons.ts]] - code - src/data/appIcons.ts
-- [[native]] - code - src/data/appIcons.ts
-- [[ref_assets_app_icons_previews_aurora_png]] - concept
-- [[ref_assets_app_icons_previews_autumn_png]] - concept
-- [[ref_assets_app_icons_previews_berry_png]] - concept
-- [[ref_assets_app_icons_previews_blue_png]] - concept
-- [[ref_assets_app_icons_previews_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_coral_png]] - concept
-- [[ref_assets_app_icons_previews_cyan_png]] - concept
-- [[ref_assets_app_icons_previews_default_png]] - concept
-- [[ref_assets_app_icons_previews_electric_png]] - concept
-- [[ref_assets_app_icons_previews_halloween_png]] - concept
-- [[ref_assets_app_icons_previews_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_lavender_png]] - concept
-- [[ref_assets_app_icons_previews_lime_png]] - concept
-- [[ref_assets_app_icons_previews_midnight_png]] - concept
-- [[ref_assets_app_icons_previews_mint_png]] - concept
-- [[ref_assets_app_icons_previews_ocean_png]] - concept
-- [[ref_assets_app_icons_previews_orange_png]] - concept
-- [[ref_assets_app_icons_previews_pink_png]] - concept
-- [[ref_assets_app_icons_previews_prism_png]] - concept
-- [[ref_assets_app_icons_previews_purple_png]] - concept
-- [[ref_assets_app_icons_previews_spring_png]] - concept
-- [[ref_assets_app_icons_previews_summer_png]] - concept
-- [[ref_assets_app_icons_previews_sunset_png]] - concept
-- [[ref_assets_app_icons_previews_teal_png]] - concept
-- [[ref_assets_app_icons_previews_violet_png]] - concept
-- [[ref_assets_app_icons_previews_winter_png]] - concept
-- [[ref_assets_app_icons_previews_yellow_png]] - concept
-- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
-- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
-- [[ref_expo]] - concept
+- [[frameLayers.ts]] - code - src/data/frameLayers.ts
+- [[ref_assets_frames_white_rose_card_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf14_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf15_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf16_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf17_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf18_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf19_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf20_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf21_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf22_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf23_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf24_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf25_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf26_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf27_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf28_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf29_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf30_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf31_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf32_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf33_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_vine_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_2_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_vine_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -75,18 +93,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 116]]
-- 4 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 153]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[appIcons.ts]] - degree 83, connects to 10 communities
-- [[ref_expo]] - degree 2, connects to 1 community
+- [[frameLayers.ts]] - degree 83, connects to 3 communities

@@ -1,17 +1,18 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 37"
-location: "L90"
+community: "Community 26"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_26
 ---
 
 # finish()
 
 ## Connections
-- [[leaveWorklet()]] - `contains` [EXTRACTED]
+- [[AboutFlow()]] - `contains` [EXTRACTED]
+- [[saveAbout()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_26

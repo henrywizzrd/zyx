@@ -1,50 +1,49 @@
 ---
 type: community
-members: 37
+members: 36
 ---
 
 # Community 41
 
-**Members:** 37 nodes
+**Members:** 36 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_1]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_3]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()]] - code - src/data/downloads.ts
+- [[004_community.sql]] - code - supabase/004_community.sql
+- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
+- [[012_scale.sql]] - code - supabase/012_scale.sql
+- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
+- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
+- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
+- [[follows_followee]] - code - supabase/004_community.sql
+- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
+- [[post_comments_post]] - code - supabase/004_community.sql
+- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
+- [[post_comments_user]] - code - supabase/012_scale.sql
+- [[post_likes_user]] - code - supabase/004_community.sql
+- [[profiles_fill]] - code - supabase/005_name_tag.sql
+- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
+- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
+- [[public.comment_rows()]] - code - supabase/004_community.sql
+- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
+- [[public.follows]] - code - supabase/004_community.sql
+- [[public.free_tag()]] - code - supabase/005_name_tag.sql
+- [[public.listening_now]] - code - supabase/017_profile_presence.sql
+- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
+- [[public.my_username()]] - code - supabase/005_name_tag.sql
+- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
+- [[public.post_comments]] - code - supabase/004_community.sql
+- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
+- [[public.post_likes]] - code - supabase/004_community.sql
+- [[public.post_rows()_1]] - code - supabase/004_community.sql
+- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
+- [[public.posts]] - code - supabase/001_init.sql
+- [[public.profile_card()]] - code - supabase/004_community.sql
+- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
+- [[public.profiles]] - code - supabase/001_init.sql
+- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
+- [[public.room_me()]] - code - supabase/015_music_rooms.sql
+- [[public.search_users()]] - code - supabase/004_community.sql
+- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,32 +53,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 57]]
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 133]]
+- 7 edges to [[_COMMUNITY_Community 98]]
+- 6 edges to [[_COMMUNITY_Community 103]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 54, connects to 16 communities
-- [[download()]] - degree 12, connects to 5 communities
-- [[useDownloads()]] - degree 6, connects to 4 communities
-- [[useOnlyDownloaded()]] - degree 6, connects to 4 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[public.profiles]] - degree 37, connects to 5 communities
+- [[public.posts]] - degree 13, connects to 3 communities
+- [[public.post_comments]] - degree 15, connects to 2 communities
+- [[public.follows]] - degree 13, connects to 2 communities
+- [[public.free_tag()]] - degree 5, connects to 2 communities

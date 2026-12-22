@@ -1,59 +1,62 @@
 ---
 type: community
-members: 46
+members: 49
 ---
 
 # Community 26
 
-**Members:** 46 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[DOT_DARK]] - code - src/theme/skin.ts
-- [[DOT_LIGHT]] - code - src/theme/skin.ts
-- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
-- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
-- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
-- [[SkinId]] - code - src/theme/skin.ts
-- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
-- [[SkinLook]] - code - src/theme/skin.ts
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[TOON_ACCENTS]] - code - src/theme/skin.ts
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[TOON_SINK]] - code - src/components/pressScale.ts
-- [[ToonAccent]] - code - src/theme/skin.ts
-- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[ToonTile()]] - code - src/components/kit/ToonTile.tsx
-- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
-- [[c()]] - code - src/theme/skin.ts
-- [[cache_1]] - code - src/theme/skin.ts
-- [[cartoon()]] - code - src/theme/skin.ts
-- [[haze()]] - code - src/theme/skin.ts
-- [[isHaze()]] - code - src/theme/skin.ts
-- [[isToon()]] - code - src/theme/skin.ts
-- [[material()]] - code - src/theme/skin.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[ref_material_material_color_utilities]] - concept
-- [[rgb()_1]] - code - src/theme/skin.ts
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[shadeHex()]] - code - src/theme/skin.ts
-- [[skin.ts]] - code - src/theme/skin.ts
-- [[skinMode]] - code - src/theme/skin.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_33]] - code - src/components/kit/ToonSnow.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
-- [[useToonFace()]] - code - src/theme/toonCover.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[Stage_1]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[choose()_2]] - code - src/components/CountryPicker.tsx
+- [[create()]] - code - src/screens/AuthScreen.tsx
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[field()]] - code - src/screens/AuthScreen.tsx
+- [[finish()_4]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[go()_3]] - code - src/screens/onboarding/Flow.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[move()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_3]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_51]] - code - src/screens/onboarding/Flow.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,53 +66,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 4]]
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 10]]
-- 14 edges to [[_COMMUNITY_Community 35]]
-- 9 edges to [[_COMMUNITY_Community 40]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 63]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 109]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 37]]
+- 38 edges to [[_COMMUNITY_Community 29]]
+- 15 edges to [[_COMMUNITY_Community 25]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 91]]
+- 3 edges to [[_COMMUNITY_Community 68]]
 - 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[skin.ts]] - degree 88, connects to 35 communities
-- [[skinMode]] - degree 49, connects to 29 communities
-- [[SnowLayer()]] - degree 25, connects to 12 communities
-- [[ToonTile.tsx]] - degree 26, connects to 11 communities
-- [[ToonSnow.tsx]] - degree 27, connects to 10 communities
+- [[Flow.tsx]] - degree 49, connects to 13 communities
+- [[AuthGate.tsx]] - degree 29, connects to 9 communities
+- [[about.ts]] - degree 23, connects to 6 communities
+- [[AboutFlow()]] - degree 22, connects to 5 communities
+- [[AuthGate()]] - degree 15, connects to 5 communities

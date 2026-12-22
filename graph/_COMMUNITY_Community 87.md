@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 87
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[BandZone()]] - code - src/components/EqualizerPanel.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqKind]] - code - src/player/fxEngine.ts
-- [[EqualizerPanel()]] - code - src/components/EqualizerPanel.tsx
-- [[EqualizerPanel.tsx]] - code - src/components/EqualizerPanel.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/EqualizerPanel.tsx
-- [[n()_1]] - code - src/components/EqualizerPanel.tsx
-- [[set()_8]] - code - src/components/EqualizerPanel.tsx
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[styles_98]] - code - src/components/EqualizerPanel.tsx
-- [[tick()_2]] - code - src/components/EqualizerPanel.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_96]] - code - src/screens/onboarding/GenresStep.tsx
+- [[toggle()_5]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 89]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[EqualizerPanel.tsx]] - degree 29, connects to 10 communities
-- [[EqualizerPanel()]] - degree 13, connects to 3 communities
-- [[eqGains()]] - degree 6, connects to 2 communities
-- [[setEqBand()]] - degree 6, connects to 2 communities
-- [[useEq()]] - degree 5, connects to 2 communities
+- [[GenresStep.tsx]] - degree 24, connects to 10 communities
+- [[GenresStep()]] - degree 15, connects to 4 communities
+- [[toggle()_5]] - degree 3, connects to 1 community
+- [[Pill()_1]] - degree 3, connects to 1 community

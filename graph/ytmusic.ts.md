@@ -1,18 +1,18 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 69"
+community: "Community 61"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_61
 ---
 
 # ytmusic.ts
 
 ## Connections
-- [[ArtistPage]] - `contains` [EXTRACTED]
+- [[ArtistPage_1]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioInfo]] - `contains` [EXTRACTED]
 - [[CARD_KINDS]] - `contains` [EXTRACTED]
@@ -95,4 +95,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_61

@@ -2,7 +2,7 @@
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L488"
+location: "L474"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -19,7 +19,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[fold()]] - `calls` [EXTRACTED]
-- [[popEdge()_1]] - `calls` [EXTRACTED]
+- [[popEdge()]] - `calls` [EXTRACTED]
 - [[regionLabel()]] - `calls` [EXTRACTED]
 - [[solidShadow()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]

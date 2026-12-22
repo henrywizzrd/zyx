@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 75"
+community: "Community 84"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_84
 ---
 
 # channelName()
@@ -17,4 +17,4 @@ tags:
 - [[ref_expo_application]] - `imports_from` [EXTRACTED]
 - [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_84

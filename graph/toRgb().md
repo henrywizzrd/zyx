@@ -1,18 +1,20 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 70"
-location: "L12"
+community: "Community 16"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_16
 ---
 
 # toRgb()
 
 ## Connections
-- [[toonCover.ts]] - `contains` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[css()_1]] - `calls` [EXTRACTED]
+- [[f()_4]] - `contains` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 39"
 location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_39
 ---
 
 # VinylPlayer
 
 ## Connections
-- [[Btn()_4]] - `calls` [EXTRACTED]
+- [[Btn()_3]] - `calls` [EXTRACTED]
 - [[CloseZone()]] - `calls` [EXTRACTED]
 - [[DiscOver_1]] - `calls` [EXTRACTED]
 - [[DiscUnder]] - `calls` [EXTRACTED]
@@ -36,4 +36,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useVinylFlags()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_39

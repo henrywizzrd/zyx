@@ -1,40 +1,34 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 69
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[ArtistPage]] - code - src/music/ytmusic.ts
-- [[AudioInfo]] - code - src/music/ytmusic.ts
-- [[CARD_KINDS]] - code - src/music/ytmusic.ts
-- [[CLIENTS]] - code - src/music/ytmusic.ts
-- [[CardKind]] - code - src/music/ytmusic.ts
-- [[Collection]] - code - src/music/ytmusic.ts
-- [[Genre]] - code - src/music/ytmusic.ts
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[Log]] - code - src/music/ytmusic.ts
-- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[SuggestKind]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[add()_5]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[hasSession()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[str()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
-- [[ytmusic.ts]] - code - src/music/ytmusic.ts
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[Status_1]] - code - src/music/lyrics.ts
+- [[cache_4]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[inflight_2]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[norm()_2]] - code - src/music/zing.ts
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,27 +38,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 101]]
-- 14 edges to [[_COMMUNITY_Community 117]]
-- 8 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 154]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 82, connects to 17 communities
-- [[searchMusic()]] - degree 6, connects to 1 community
-- [[collect()]] - degree 5, connects to 1 community
-- [[topCard()]] - degree 3, connects to 1 community
-- [[SuggestItem]] - degree 2, connects to 1 community
+- [[lyrics.ts]] - degree 25, connects to 11 communities
+- [[zing.ts]] - degree 13, connects to 2 communities
+- [[fetchLyrics()]] - degree 9, connects to 2 communities
+- [[Lyrics]] - degree 3, connects to 2 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community

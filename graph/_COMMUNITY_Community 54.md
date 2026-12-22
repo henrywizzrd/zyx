@@ -1,46 +1,40 @@
 ---
 type: community
-members: 33
+members: 27
 ---
 
 # Community 54
 
-**Members:** 33 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-subscribe()]] - code - src/player/PlayerProvider.tsx
-- [[DragContext]] - code - src/player/PlayerProvider.tsx
-- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
-- [[DragState]] - code - src/player/PlayerProvider.tsx
-- [[IDLE]] - code - src/player/PlayerProvider.tsx
-- [[PlayContext]] - code - src/data/db.ts
-- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
-- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
-- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
-- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
-- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
-- [[QueueItem]] - code - src/player/PlayerProvider.tsx
-- [[Repeat]] - code - src/player/PlayerProvider.tsx
-- [[SavedSession]] - code - src/player/PlayerProvider.tsx
-- [[Store]] - code - src/player/PlayerProvider.tsx
-- [[StoreContext]] - code - src/player/PlayerProvider.tsx
-- [[bigThumb()]] - code - src/components/Cover.tsx
-- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
-- [[enqueue()]] - code - src/player/PlayerProvider.tsx
-- [[leaveSong()]] - code - src/player/PlayerProvider.tsx
-- [[localUri()]] - code - src/data/downloads.ts
-- [[makeStore()]] - code - src/player/PlayerProvider.tsx
-- [[makeT()]] - code - src/i18n/index.ts
-- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
-- [[popKnown()]] - code - src/player/PlayerProvider.tsx
-- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
-- [[setFxResolver()]] - code - src/player/fxEngine.ts
-- [[setLastPlaySecs()]] - code - src/data/db.ts
-- [[single()]] - code - src/player/PlayerProvider.tsx
-- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
-- [[urlCache]] - code - src/player/PlayerProvider.tsx
-- [[urlPending]] - code - src/player/PlayerProvider.tsx
-- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
+- [[dot-onPress()_5]] - code - src/components/kit/HeroPager.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[Cover.tsx]] - code - src/components/Cover.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[coverWell()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[ref_expo_linear_gradient]] - concept
+- [[styles_80]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_81]] - code - src/components/kit/HeroPager.tsx
+- [[styles_82]] - code - src/components/kit/MediaCard.tsx
+- [[styles_83]] - code - src/components/kit/PickCard.tsx
+- [[styles_84]] - code - src/components/kit/RecentCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,60 +44,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 76]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 89]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 45]]
+- 25 edges to [[_COMMUNITY_Community 0]]
+- 20 edges to [[_COMMUNITY_Community 11]]
+- 19 edges to [[_COMMUNITY_Community 4]]
+- 18 edges to [[_COMMUNITY_Community 2]]
+- 16 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 16]]
 - 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 - 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 
 ## Top bridge nodes
-- [[PlayerProvider.tsx]] - degree 118, connects to 48 communities
-- [[PlayerProvider()]] - degree 35, connects to 13 communities
-- [[PlayContext]] - degree 6, connects to 4 communities
-- [[bigThumb()]] - degree 5, connects to 2 communities
-- [[resolveUrl()]] - degree 5, connects to 2 communities
+- [[Cover.tsx]] - degree 59, connects to 33 communities
+- [[ref_expo_linear_gradient]] - degree 41, connects to 29 communities
+- [[ArtistCard.tsx]] - degree 24, connects to 10 communities
+- [[pill.ts]] - degree 24, connects to 9 communities
+- [[HeroPager.tsx]] - degree 21, connects to 9 communities

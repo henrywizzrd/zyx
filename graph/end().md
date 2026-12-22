@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 127"
-location: "L98"
+community: "Community 37"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_127
+  - community/Community_37
 ---
 
 # end()
 
 ## Connections
-- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[close()_3]] - `calls` [EXTRACTED]
+- [[dismiss()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_127
+#graphify/code #graphify/EXTRACTED #community/Community_37

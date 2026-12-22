@@ -8,44 +8,44 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M_1]] - code - src/components/JankMonitor.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_1]] - code - src/components/AppleDock.tsx
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[choose()_1]] - code - src/components/AppleDock.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[finish()_4]] - code - src/nav/SwipeBack.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
-- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
-- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
-- [[pick()_7]] - code - src/components/AppleDock.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[squish()_2]] - code - src/components/AppleDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
+- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
+- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
+- [[BORDERS]] - code - src/data/streak.ts
+- [[BorderId]] - code - src/data/streak.ts
+- [[Kind]] - code - src/components/AlexMessage.tsx
+- [[Msg]] - code - src/components/AlexMessage.tsx
+- [[Streak]] - code - src/data/streak.ts
+- [[addDays()]] - code - src/data/streak.ts
+- [[bump()]] - code - src/data/streak.ts
+- [[close()_3]] - code - src/components/AlexMessage.tsx
+- [[compute()]] - code - src/data/streak.ts
+- [[dayKey()]] - code - src/data/streak.ts
+- [[dismiss()]] - code - src/components/AlexMessage.tsx
+- [[emit()_1]] - code - src/components/AlexMessage.tsx
+- [[end()]] - code - src/components/AlexMessage.tsx
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getStreak()]] - code - src/data/streak.ts
+- [[later()]] - code - src/data/streak.ts
+- [[markUnlockSeen()]] - code - src/data/streak.ts
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[play()_4]] - code - src/components/AlexMessage.tsx
+- [[playDays()]] - code - src/data/streak.ts
+- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
+- [[spendFreeze()]] - code - src/data/streak.ts
+- [[streak.ts]] - code - src/data/streak.ts
+- [[styles_57]] - code - src/components/AlexMessage.tsx
+- [[subs_11]] - code - src/components/AlexMessage.tsx
+- [[subs_12]] - code - src/data/streak.ts
+- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[useMsgState()]] - code - src/components/AlexMessage.tsx
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[weekOf()]] - code - src/data/streak.ts
+- [[z()]] - code - src/data/streak.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,49 +55,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 10]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 115]]
-- 6 edges to [[_COMMUNITY_Community 63]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 71]]
+- 17 edges to [[_COMMUNITY_Community 25]]
+- 15 edges to [[_COMMUNITY_Community 5]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 29]]
+- 7 edges to [[_COMMUNITY_Community 6]]
 - 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 
 ## Top bridge nodes
-- [[SwipeBack.tsx]] - degree 44, connects to 26 communities
-- [[JankMonitor.tsx]] - degree 39, connects to 16 communities
-- [[AppleDock()]] - degree 31, connects to 9 communities
-- [[dockCollapse.ts]] - degree 18, connects to 9 communities
-- [[endMotion()]] - degree 14, connects to 5 communities
+- [[AlexMessage.tsx]] - degree 58, connects to 22 communities
+- [[streak.ts]] - degree 33, connects to 8 communities
+- [[Alex()]] - degree 12, connects to 6 communities
+- [[AlexPopup()]] - degree 15, connects to 5 communities
+- [[AlexButton()]] - degree 10, connects to 4 communities

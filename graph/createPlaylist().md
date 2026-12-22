@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 16"
+community: "Community 6"
 location: "L483"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_6
 ---
 
 # createPlaylist()
@@ -18,13 +18,13 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[alexReact()]] - `calls` [EXTRACTED]
 - [[changed()]] - `calls` [EXTRACTED]
-- [[create()]] - `calls` [EXTRACTED]
+- [[create()_1]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[importYouTube()]] - `calls` [EXTRACTED]
 - [[newId()]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `calls` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_6

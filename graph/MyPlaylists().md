@@ -1,30 +1,30 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 11"
 location: "L243"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_11
 ---
 
 # MyPlaylists()
 
 ## Connections
-- [[CardDeck()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
-- [[cover()]] - `contains` [EXTRACTED]
-- [[create()]] - `contains` [EXTRACTED]
+- [[cover()_2]] - `contains` [EXTRACTED]
+- [[create()_1]] - `contains` [EXTRACTED]
 - [[getLikedIds()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
 - [[iconCover()]] - `contains` [EXTRACTED]
-- [[tile()]] - `contains` [EXTRACTED]
+- [[openLibraryPlaylists()]] - `indirect_call` [INFERRED]
+- [[tile()_4]] - `contains` [EXTRACTED]
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 79
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_1]] - code - src/components/AvatarFrame.tsx
-- [[run()_2]] - code - src/components/fxClock.ts
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[Data]] - code - src/components/SpaceLyrics.tsx
+- [[FONT]] - code - src/components/SpaceLyrics.tsx
+- [[IDENT]] - code - src/components/SpaceLyrics.tsx
+- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
+- [[Sky()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
+- [[Word]] - code - src/components/SpaceLyrics.tsx
+- [[build()_3]] - code - src/components/SpaceLyrics.tsx
+- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
+- [[mul()]] - code - src/components/SpaceLyrics.tsx
+- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
+- [[rx()]] - code - src/components/SpaceLyrics.tsx
+- [[ry()]] - code - src/components/SpaceLyrics.tsx
+- [[rz()]] - code - src/components/SpaceLyrics.tsx
+- [[target()]] - code - src/components/SpaceLyrics.tsx
+- [[tr()]] - code - src/components/SpaceLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,19 +35,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 62]]
-- 9 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 9 communities
-- [[useFxClock()]] - degree 9, connects to 2 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
-- [[SwayLayer()]] - degree 4, connects to 1 community
+- [[SpaceLyrics.tsx]] - degree 30, connects to 12 communities
+- [[SpaceLyrics()]] - degree 13, connects to 2 communities

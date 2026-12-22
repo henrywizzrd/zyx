@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L84"
+community: "Community 15"
+location: "L422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_15
 ---
 
 # finish()
 
 ## Connections
-- [[Stack()]] - `contains` [EXTRACTED]
-- [[setShown()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
+- [[crumb()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_15

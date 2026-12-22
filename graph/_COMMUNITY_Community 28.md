@@ -15,7 +15,7 @@ members: 45
 - [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
 - [[anon]] - code
 - [[host]] - code
-- [[m]] - code
+- [[m_1]] - code
 - [[me]] - code
 - [[pl]] - code
 - [[pos]] - code
@@ -62,10 +62,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 108]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 6 edges to [[_COMMUNITY_Community 103]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
 - [[anon]] - degree 7, connects to 3 communities

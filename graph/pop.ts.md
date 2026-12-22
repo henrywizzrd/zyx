@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 40"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_75
 ---
 
 # pop.ts
@@ -79,6 +79,7 @@ tags:
 - [[SettingsUI.tsx]] - `re_exports` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -87,7 +88,7 @@ tags:
 - [[dark()]] - `contains` [EXTRACTED]
 - [[light()]] - `contains` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()_1]] - `contains` [EXTRACTED]
+- [[popEdge()]] - `contains` [EXTRACTED]
 - [[popInner()]] - `contains` [EXTRACTED]
 - [[popMode]] - `contains` [EXTRACTED]
 - [[popRow()]] - `contains` [EXTRACTED]
@@ -98,4 +99,4 @@ tags:
 - [[shapeMode]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_75

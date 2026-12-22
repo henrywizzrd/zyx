@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 19"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_19
 ---
 
 # CollectionScreen()
@@ -37,9 +37,6 @@ tags:
 - [[editDescription()]] - `contains` [EXTRACTED]
 - [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
 - [[fmtTotal()]] - `calls` [EXTRACTED]
-- [[getLikedTracks()]] - `calls` [EXTRACTED]
-- [[getPlaylist()]] - `calls` [EXTRACTED]
-- [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[isDownloaded()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
@@ -50,11 +47,12 @@ tags:
 - [[openMore()_1]] - `contains` [EXTRACTED]
 - [[openOwner()]] - `contains` [EXTRACTED]
 - [[parseTrendingId()]] - `calls` [EXTRACTED]
+- [[readLocal()]] - `contains` [EXTRACTED]
 - [[removeCover()]] - `contains` [EXTRACTED]
 - [[rename()_1]] - `contains` [EXTRACTED]
 - [[reorderLiked()]] - `calls` [EXTRACTED]
 - [[reorderPlaylist()]] - `calls` [EXTRACTED]
-- [[roundGlass()_1]] - `contains` [EXTRACTED]
+- [[roundGlass()]] - `contains` [EXTRACTED]
 - [[setOnlyDownloaded()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[toTrack()]] - `indirect_call` [INFERRED]
@@ -79,4 +77,4 @@ tags:
 - [[useToonFace()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_19

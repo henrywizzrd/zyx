@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 13"
 location: "L370"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_13
 ---
 
 # renderTop()
@@ -16,8 +16,8 @@ tags:
 - [[SearchScreen()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[openCard()]] - `calls` [EXTRACTED]
-- [[play()]] - `contains` [EXTRACTED]
+- [[openCard()_1]] - `calls` [EXTRACTED]
+- [[play()_3]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_13

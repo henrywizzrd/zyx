@@ -1,34 +1,31 @@
 ---
 type: community
-members: 21
+members: 18
 ---
 
 # Community 77
 
-**Members:** 21 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[Lyrics]] - code - src/music/lyrics.ts
-- [[Status_2]] - code - src/music/lyrics.ts
-- [[cache_4]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[cleanTitle()]] - code - src/music/lyrics.ts
-- [[fetchLyrics()]] - code - src/music/lyrics.ts
-- [[fromItem()]] - code - src/music/lyrics.ts
-- [[getJson()]] - code - src/music/lyrics.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[inflight_2]] - code - src/music/lyrics.ts
-- [[keepPlain()]] - code - src/music/lyrics.ts
-- [[lyrics.ts]] - code - src/music/lyrics.ts
-- [[norm()_2]] - code - src/music/zing.ts
-- [[parseLrc()]] - code - src/music/lyrics.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[POP_THEMES]] - code - src/theme/pop.ts
+- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
+- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[Preview()_1]] - code - src/screens/onboarding/LookStep.tsx
+- [[card()_4]] - code - src/screens/onboarding/LookStep.tsx
+- [[en]] - code - src/i18n/strings.ts
+- [[lum()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[strings.ts]] - code - src/i18n/strings.ts
+- [[styles_92]] - code - src/screens/onboarding/LookStep.tsx
+- [[vi]] - code - src/i18n/strings.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,24 +35,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 13 edges to [[_COMMUNITY_Community 67]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 5 edges to [[_COMMUNITY_Community 65]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[lyrics.ts]] - degree 25, connects to 12 communities
-- [[zing.ts]] - degree 13, connects to 2 communities
-- [[fetchLyrics()]] - degree 9, connects to 2 communities
-- [[Lyrics]] - degree 3, connects to 2 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[Onboarding.tsx]] - degree 31, connects to 14 communities
+- [[LookStep.tsx]] - degree 34, connects to 12 communities
+- [[POP_THEME_NAMES]] - degree 5, connects to 4 communities
+- [[strings.ts]] - degree 9, connects to 3 communities
+- [[POP_THEME_ORDER]] - degree 4, connects to 3 communities

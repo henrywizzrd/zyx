@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/streak.ts"
 type: "code"
-community: "Community 49"
+community: "Community 37"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_37
 ---
 
 # weekOf()
 
 ## Connections
 - [[compute()]] - `calls` [EXTRACTED]
-- [[dayKey()_1]] - `calls` [EXTRACTED]
+- [[dayKey()]] - `calls` [EXTRACTED]
 - [[streak.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_37

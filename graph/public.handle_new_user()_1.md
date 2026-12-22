@@ -1,18 +1,19 @@
 ---
-source_file: "supabase/002_google_username.sql"
+source_file: "supabase/001_init.sql"
 type: "code"
-community: "Community 108"
-location: "L10"
+community: "Community 98"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_98
 ---
 
 # public.handle_new_user()
 
 ## Connections
-- [[002_google_username.sql]] - `contains` [EXTRACTED]
+- [[001_init.sql]] - `contains` [EXTRACTED]
+- [[on_auth_user_created]] - `executes` [EXTRACTED]
 - [[public.profiles]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_98

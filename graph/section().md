@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 53"
-location: "L181"
+community: "Community 4"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_4
 ---
 
 # section()
 
 ## Connections
-- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[AttachPicker()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_4

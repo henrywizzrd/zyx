@@ -1,8 +1,8 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
 community: "Community 4"
-location: "L8"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

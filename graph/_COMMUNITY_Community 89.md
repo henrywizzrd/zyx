@@ -1,31 +1,28 @@
 ---
 type: community
-members: 18
+members: 15
 ---
 
 # Community 89
 
-**Members:** 18 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[applyEq()]] - code - src/player/fxEngine.ts
-- [[audio()_1]] - code - src/music/lazy.ts
-- [[catchUp()]] - code - src/player/fxEngine.ts
-- [[engineOn()]] - code - src/player/fxEngine.ts
-- [[engineSetMode()]] - code - src/player/fxEngine.ts
-- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
-- [[eqChanged()]] - code - src/player/fxEngine.ts
-- [[flog()]] - code - src/player/fxEngine.ts
-- [[glide()]] - code - src/player/fxEngine.ts
-- [[glideTo()]] - code - src/player/fxEngine.ts
-- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
-- [[rampDuck()]] - code - src/player/fxEngine.ts
-- [[rate()]] - code - src/player/fxEngine.ts
-- [[run()_3]] - code - src/player/fxEngine.ts
-- [[settleRate()]] - code - src/player/fxEngine.ts
-- [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[transition()]] - code - src/player/fxEngine.ts
-- [[waitForSource()]] - code - src/player/fxEngine.ts
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,25 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 86]]
-- 16 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[audio()_1]] - degree 26, connects to 11 communities
-- [[flog()]] - degree 16, connects to 5 communities
-- [[eqChanged()]] - degree 12, connects to 4 communities
-- [[engineOn()]] - degree 12, connects to 3 communities
-- [[applyEq()]] - degree 6, connects to 3 communities
+- [[public.note_player_wanted()]] - degree 6, connects to 2 communities

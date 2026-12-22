@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/HomeSwitcher.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
 community: "Community 0"
-location: "L130"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # pick()
 
 ## Connections
-- [[HomeSwitcher()]] - `contains` [EXTRACTED]
+- [[PopPane()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

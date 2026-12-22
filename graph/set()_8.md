@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 87"
-location: "L149"
+community: "Community 9"
+location: "L31"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_87
+  - graphify/EXTRACTED
+  - community/Community_9
 ---
 
 # set()
 
 ## Connections
-- [[BandZone()]] - `contains` [EXTRACTED]
-- [[setEqBand()]] - `indirect_call` [INFERRED]
-- [[tick()_2]] - `indirect_call` [INFERRED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_9

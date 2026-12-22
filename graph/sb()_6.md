@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/profile.ts"
+source_file: "src/data/deviceReport.ts"
 type: "code"
 community: "Community 48"
-location: "L52"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,12 +12,8 @@ tags:
 # sb()
 
 ## Connections
-- [[checkNameTag()]] - `calls` [EXTRACTED]
-- [[profile.ts]] - `contains` [EXTRACTED]
-- [[pushProfile()]] - `calls` [EXTRACTED]
-- [[removeRemote()]] - `calls` [EXTRACTED]
+- [[deviceReport.ts]] - `contains` [EXTRACTED]
+- [[reportDevice()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[syncProfile()]] - `calls` [EXTRACTED]
-- [[uploadImage()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_48

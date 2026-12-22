@@ -1,69 +1,84 @@
 ---
 type: community
-members: 56
+members: 71
 ---
 
 # Community 11
 
-**Members:** 56 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[Airplay]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[Label()_1]] - code - src/components/SoundSheet.tsx
-- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS]] - code - src/components/AudioModeSheet.tsx
-- [[PRESETS_1]] - code - src/components/sleepTimerSheet.ts
-- [[Piece()_1]] - code - src/components/AudioModeSheet.tsx
-- [[Route]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS]] - code - src/components/AudioModeSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Stack()]] - code - src/components/AudioModeSheet.tsx
-- [[Tile()_2]] - code - src/components/SoundSheet.tsx
-- [[airplay()]] - code - src/components/AudioModeSheet.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[close()_1]] - code - src/components/AudioModeSheet.tsx
-- [[emit()]] - code - src/player/sleepTimer.ts
-- [[finish()_1]] - code - src/components/AudioModeSheet.tsx
-- [[follow()]] - code - src/components/DetentSlider.tsx
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[nearest()]] - code - src/components/DetentSlider.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[pickSleep()]] - code - src/components/AudioModeSheet.tsx
-- [[preview()]] - code - src/components/DetentSlider.tsx
-- [[ref_react_airplay]] - concept
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state]] - code - src/player/sleepTimer.ts
-- [[stopLabel()]] - code - src/components/AudioModeSheet.tsx
-- [[stopLabel()_1]] - code - src/components/SoundSheet.tsx
-- [[styles_12]] - code - src/components/AudioModeSheet.tsx
-- [[subs_1]] - code - src/components/AudioModeSheet.tsx
-- [[subs_2]] - code - src/player/sleepTimer.ts
-- [[toP()]] - code - src/components/DetentSlider.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[dot-onPress()]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_1]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_2]] - code - src/screens/SectionScreen.tsx
+- [[dot-open()]] - code - src/screens/HomeScreen.tsx
+- [[dot-retry()]] - code - src/data/homeData.ts
+- [[dot-retry()_1]] - code - src/screens/SectionScreen.tsx
+- [[BUBBLE_MIN]] - code - src/components/AlexBubble.tsx
+- [[Btn]] - code - src/screens/SectionScreen.tsx
+- [[HOME_TABS]] - code - src/screens/HomeScreen.tsx
+- [[HOME_TAB_ORDER]] - code - src/components/HomeBento.tsx
+- [[HRow()]] - code - src/screens/HomeScreen.tsx
+- [[HomeScreen.tsx]] - code - src/screens/HomeScreen.tsx
+- [[HomeTab]] - code - src/screens/HomeScreen.tsx
+- [[Item_1]] - code - src/screens/SectionScreen.tsx
+- [[Like]] - code - src/screens/SectionScreen.tsx
+- [[Model]] - code - src/screens/SectionScreen.tsx
+- [[MyPlaylists()]] - code - src/screens/HomeScreen.tsx
+- [[PlEntry]] - code - src/screens/HomeScreen.tsx
+- [[PlaylistPicks()]] - code - src/screens/HomeScreen.tsx
+- [[REGIONS]] - code - src/screens/HomeScreen.tsx
+- [[REGION_FLAG]] - code - src/screens/HomeScreen.tsx
+- [[Recent()]] - code - src/screens/HomeScreen.tsx
+- [[Recommended()]] - code - src/screens/HomeScreen.tsx
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[ScrollViewRef]] - code - src/screens/HomeScreen.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[SectionScreen.tsx]] - code - src/screens/SectionScreen.tsx
+- [[SectionTitle()]] - code - src/screens/HomeScreen.tsx
+- [[Skeleton()]] - code - src/screens/HomeScreen.tsx
+- [[SongSections]] - code - src/screens/HomeScreen.tsx
+- [[TUCKED]] - code - src/screens/HomeScreen.tsx
+- [[TopArtists()]] - code - src/screens/HomeScreen.tsx
+- [[Trending()]] - code - src/screens/HomeScreen.tsx
+- [[artistRefKey()]] - code - src/data/homeData.ts
+- [[cover()_2]] - code - src/screens/HomeScreen.tsx
+- [[explore()]] - code - src/data/homeData.ts
+- [[findArtist()]] - code - src/data/homeData.ts
+- [[fold()]] - code - src/screens/HomeScreen.tsx
+- [[getTopArtists()]] - code - src/data/db.ts
+- [[homeFeed()]] - code - src/data/homeData.ts
+- [[iconCover()]] - code - src/screens/HomeScreen.tsx
+- [[isSaved()]] - code - src/data/db.ts
+- [[lists()]] - code - src/screens/SectionScreen.tsx
+- [[noRefresh()]] - code - src/screens/HomeScreen.tsx
+- [[onTabShown()]] - code - src/nav/homeEvents.ts
+- [[once()]] - code - src/data/homeData.ts
+- [[open()_1]] - code - src/screens/HomeScreen.tsx
+- [[open()_2]] - code - src/screens/SectionScreen.tsx
+- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[popIn()]] - code - src/screens/HomeScreen.tsx
+- [[popThumb()]] - code - src/theme/pop.ts
+- [[reload()]] - code - src/screens/HomeScreen.tsx
+- [[setSaved()]] - code - src/data/db.ts
+- [[sig()]] - code - src/screens/HomeScreen.tsx
+- [[songItem()]] - code - src/screens/SectionScreen.tsx
+- [[styles_25]] - code - src/screens/HomeScreen.tsx
+- [[styles_26]] - code - src/screens/SectionScreen.tsx
+- [[toggleFollow()_1]] - code - src/screens/ArtistScreen.tsx
+- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
+- [[useArtistsModel()]] - code - src/screens/SectionScreen.tsx
+- [[useBuildSteps()]] - code - src/screens/HomeScreen.tsx
+- [[useDbVersion()]] - code - src/data/db.ts
+- [[useForYouModel()]] - code - src/screens/SectionScreen.tsx
+- [[useOpenContext()]] - code - src/screens/openContext.ts
+- [[usePicksModel()]] - code - src/screens/SectionScreen.tsx
+- [[useRemote()]] - code - src/data/homeData.ts
+- [[useSection()]] - code - src/screens/SectionScreen.tsx
+- [[useTrendingModel()]] - code - src/screens/SectionScreen.tsx
+- [[withRef()]] - code - src/screens/HomeScreen.tsx
+- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -73,41 +88,64 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 38]]
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 140]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 8 edges to [[_COMMUNITY_Community 63]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 54]]
+- 48 edges to [[_COMMUNITY_Community 0]]
+- 32 edges to [[_COMMUNITY_Community 13]]
+- 29 edges to [[_COMMUNITY_Community 2]]
+- 26 edges to [[_COMMUNITY_Community 1]]
+- 20 edges to [[_COMMUNITY_Community 4]]
+- 20 edges to [[_COMMUNITY_Community 54]]
+- 18 edges to [[_COMMUNITY_Community 38]]
+- 18 edges to [[_COMMUNITY_Community 6]]
+- 17 edges to [[_COMMUNITY_Community 58]]
+- 15 edges to [[_COMMUNITY_Community 25]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 10 edges to [[_COMMUNITY_Community 47]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 83]]
+- 6 edges to [[_COMMUNITY_Community 109]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 66]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 89]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 114]]
 - 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 52]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 69, connects to 22 communities
-- [[SoundSheet.tsx]] - degree 40, connects to 16 communities
-- [[Stack()]] - degree 29, connects to 10 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 6 communities
-- [[sleepTimer.ts]] - degree 21, connects to 5 communities
+- [[HomeScreen.tsx]] - degree 192, connects to 47 communities
+- [[SectionScreen.tsx]] - degree 101, connects to 31 communities
+- [[useDbVersion()]] - degree 39, connects to 18 communities
+- [[Trending()]] - degree 18, connects to 10 communities
+- [[Recent()]] - degree 22, connects to 7 communities

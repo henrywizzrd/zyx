@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 03:55)
+## Where it stands (2026-12-23, 05:10)
 
-- `lab` is at `86e20a9c`, everything is pushed (2026-12-23, 03:55). `graph/` is built from it.
+- `lab` is at `71cb170d`, everything is pushed (2026-12-23, 05:10). `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Planned by the owner: v1.4.1 announced Wednesday 2026-12-23, v1.5.0 on Friday 2026-12-25.
@@ -17,6 +17,14 @@
 4. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: pages and tabs slide side by side
+
+- `src/nav/SwipeBack.tsx`: a page no longer lies over the screen below. That screen moves out to the left with round right corners and a shade (`SheetShade`, `SLIDE`, `SHEET_R`), as Home does for the account panel; dock and mini player stay. The slide starts two frames after the page is built and logs `open page`.
+- `App.tsx` `TabStage`: tabs stand in dock order and one camera value moves them; going back is the same move reversed. With a page open on top, the new tab fades in place instead.
+- `CollectionScreen` reads its songs before the first draw (it was built twice). Home's All playlists box opens Library on the playlists (`openLibraryPlaylists`).
+- The old path is kept for Glass for all on iOS (style `glass`): Apple's glass there must not move or fade the same way.
+- Slowed browser, 60 songs: busy time while opening a playlist 266 to 208 ms, longest stall 111 to 128 ms. Not measured on a phone.
 
 ### 2026-12-23: Android lag, first step
 - Measured from logs of the last 14 hours (29 Android phones, 14 iPhones, all on stable): opening the player runs at 39% of the screen's rate on Android and 85% on iPhone; JS is busy 192 ms against 44 ms. Swiping it closed 50% / 98%, switching tabs 54% / 90%. Several 120 Hz phones run steadily at 60 although the app asks for the highest rate (`plugins/withHighRefreshRate.js`); why is not known.

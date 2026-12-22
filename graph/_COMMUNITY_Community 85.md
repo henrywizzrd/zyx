@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 85
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Card_1]] - code - src/components/ThemeShelf.tsx
-- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
-- [[Style]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf()]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
-- [[nameOf()_2]] - code - src/components/ThemeShelf.tsx
-- [[ref_assets_themes_cartoon_dark_webp]] - concept
-- [[ref_assets_themes_cartoon_light_webp]] - concept
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_glass_dark_webp]] - concept
-- [[ref_assets_themes_glass_light_webp]] - concept
-- [[ref_assets_themes_haze_dark_webp]] - concept
-- [[ref_assets_themes_haze_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_pop_dark_webp]] - concept
-- [[ref_assets_themes_pop_light_webp]] - concept
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_3]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[option()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()_10]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[styles_95]] - code - src/components/RoomCoverPicker.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +33,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[ThemeShelf.tsx]] - degree 37, connects to 12 communities
-- [[ThemeShelf()]] - degree 12, connects to 7 communities
-- [[Card_1]] - degree 3, connects to 1 community
+- [[RoomCoverPicker.tsx]] - degree 37, connects to 11 communities
+- [[RoomCoverPicker()]] - degree 19, connects to 6 communities
+- [[ref_expo_image_picker]] - degree 4, connects to 3 communities
+- [[option()]] - degree 4, connects to 2 communities
+- [[pickRoomFile()]] - degree 5, connects to 1 community

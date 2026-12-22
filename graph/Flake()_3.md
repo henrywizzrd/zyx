@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/CardFrame.tsx"
+source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 62"
-location: "L41"
+community: "Community 46"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_46
 ---
 
 # Flake()
 
 ## Connections
-- [[CardFrame.tsx]] - `contains` [EXTRACTED]
-- [[CardFrameOverlay()]] - `calls` [EXTRACTED]
+- [[FallingFlake]] - `calls` [EXTRACTED]
+- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_46

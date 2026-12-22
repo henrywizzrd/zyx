@@ -1,22 +1,21 @@
 ---
 type: community
-members: 9
+members: 8
 ---
 
 # Community 121
 
-**Members:** 9 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[android-signing.js]] - code - scripts/ci/android-signing.js
-- [[app]] - code - scripts/ci/android-signing.js
-- [[bt]] - code - scripts/ci/android-signing.js
-- [[fs_3]] - code - scripts/ci/android-signing.js
-- [[g]] - code - scripts/ci/android-signing.js
-- [[gradleFile]] - code - scripts/ci/android-signing.js
-- [[path_1]] - code - scripts/ci/android-signing.js
-- [[rel]] - code - scripts/ci/android-signing.js
-- [[use]] - code - scripts/ci/android-signing.js
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[follow()_1]] - code - src/components/DetentSlider.tsx
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[nearest()]] - code - src/components/DetentSlider.tsx
+- [[preview()]] - code - src/components/DetentSlider.tsx
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[toP()]] - code - src/components/DetentSlider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,8 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[android-signing.js]] - degree 10, connects to 2 communities
+- [[DetentSlider()]] - degree 13, connects to 3 communities
+- [[follow()_1]] - degree 3, connects to 1 community

@@ -1,60 +1,64 @@
 ---
 type: community
-members: 47
+members: 51
 ---
 
 # Community 24
 
-**Members:** 47 nodes
+**Members:** 51 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS]] - code - src/screens/LogScreen.tsx
-- [[Filter]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/perfFlags.ts
-- [[Flags_1]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[Target]] - code - src/debug/bench.ts
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[flags_2]] - code - src/debug/perfFlags.ts
-- [[flags_3]] - code - src/debug/vinylFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()]] - code - src/debug/perfFlags.ts
-- [[safeGet()_1]] - code - src/debug/vinylFlags.ts
-- [[save()_1]] - code - src/debug/perfFlags.ts
-- [[set()_4]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_2]] - code - src/debug/bench.ts
-- [[styles_31]] - code - src/screens/LogScreen.tsx
-- [[subs_6]] - code - src/debug/bench.ts
-- [[subs_7]] - code - src/debug/perfFlags.ts
-- [[subs_8]] - code - src/debug/vinylFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[ActionRow()]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[BentoTile()]] - code - src/components/ActionSheet.tsx
+- [[ChipsRow()]] - code - src/components/ActionSheet.tsx
+- [[Colors]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[EASE_SHEET]] - code - src/theme/motion.ts
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[SPRING_2]] - code - src/components/ActionSheet.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[Thumb()_1]] - code - src/components/ActionSheet.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[isMat()]] - code - src/theme/skin.ts
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[matChip()]] - code - src/theme/skin.ts
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[popEdge()_1]] - code - src/components/ActionSheet.tsx
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_49]] - code - src/components/ActionSheet.tsx
+- [[timing]] - code - src/theme/motion.ts
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,37 +68,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 12]]
-- 11 edges to [[_COMMUNITY_Community 15]]
-- 10 edges to [[_COMMUNITY_Community 44]]
-- 9 edges to [[_COMMUNITY_Community 65]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 141]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 21 edges to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 20 communities
-- [[perfFlags.ts]] - degree 30, connects to 11 communities
-- [[vinylFlags.ts]] - degree 19, connects to 7 communities
-- [[bench.ts]] - degree 26, connects to 6 communities
-- [[setVinylFlag()]] - degree 5, connects to 3 communities
+- [[ActionSheet.tsx]] - degree 112, connects to 37 communities
+- [[motion.ts]] - degree 25, connects to 11 communities
+- [[ActionSheetProvider()]] - degree 23, connects to 10 communities
+- [[toastBridge.ts]] - degree 13, connects to 8 communities
+- [[isMat()]] - degree 9, connects to 5 communities

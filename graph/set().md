@@ -1,20 +1,19 @@
 ---
-source_file: "src/data/net.ts"
+source_file: "src/components/HallPanel.tsx"
 type: "code"
-community: "Community 0"
-location: "L13"
+community: "Community 106"
+location: "L85"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_0
+  - graphify/INFERRED
+  - community/Community_106
 ---
 
 # set()
 
 ## Connections
-- [[alexReact()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[net.ts]] - `contains` [EXTRACTED]
-- [[schedule()]] - `calls` [EXTRACTED]
+- [[Zone()]] - `contains` [EXTRACTED]
+- [[setHallLevel()]] - `indirect_call` [INFERRED]
+- [[tick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/INFERRED #community/Community_106

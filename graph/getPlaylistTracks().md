@@ -1,18 +1,17 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 68"
+community: "Community 6"
 location: "L588"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_6
 ---
 
 # getPlaylistTracks()
 
 ## Connections
-- [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySheet()]] - `calls` [EXTRACTED]
@@ -23,6 +22,7 @@ tags:
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[hasDownloads()]] - `calls` [EXTRACTED]
 - [[myTracks()]] - `calls` [EXTRACTED]
+- [[readLocal()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `imports` [EXTRACTED]
 - [[rowToTrack()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 - [[tracksOfLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_6

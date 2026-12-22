@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 53"
+community: "Community 116"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_116
 ---
 
 # homeEvents.ts
@@ -14,18 +14,22 @@ tags:
 ## Connections
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RequestableTab]] - `contains` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[emitHomeReselect()]] - `contains` [EXTRACTED]
 - [[emitTabShown()]] - `contains` [EXTRACTED]
+- [[libSubs]] - `contains` [EXTRACTED]
 - [[onHomeReselect()]] - `contains` [EXTRACTED]
+- [[onLibraryPlaylists()]] - `contains` [EXTRACTED]
 - [[onTabRequest()]] - `contains` [EXTRACTED]
 - [[onTabShown()]] - `contains` [EXTRACTED]
+- [[openLibraryPlaylists()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `contains` [EXTRACTED]
 - [[shownSubs]] - `contains` [EXTRACTED]
-- [[subs_17]] - `contains` [EXTRACTED]
+- [[subs_1]] - `contains` [EXTRACTED]
 - [[tabSubs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_116

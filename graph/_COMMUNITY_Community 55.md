@@ -1,46 +1,40 @@
 ---
 type: community
-members: 33
+members: 27
 ---
 
 # Community 55
 
-**Members:** 33 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[dot-onPress()_1]] - code - src/components/PlaylistRows.tsx
-- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
-- [[AttachPicker()]] - code - src/components/PostComposer.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[Chip()_1]] - code - src/screens/AdminScreen.tsx
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[PlaylistRowItem]] - code - src/components/PlaylistRows.tsx
-- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
-- [[PlaylistRows.tsx]] - code - src/components/PlaylistRows.tsx
-- [[PostComposer()]] - code - src/components/PostComposer.tsx
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[Tab_4]] - code - src/components/ProfileFeed.tsx
-- [[TextInput()]] - code - src/components/T.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[empty()]] - code - src/components/ProfileFeed.tsx
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[has()]] - code - src/components/PostComposer.tsx
-- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
-- [[popEdge()_1]] - code - src/theme/pop.ts
-- [[popInner()]] - code - src/theme/pop.ts
-- [[row()_6]] - code - src/components/PostComposer.tsx
-- [[section()_1]] - code - src/components/PostComposer.tsx
-- [[styles_68]] - code - src/components/PlaylistRows.tsx
-- [[styles_69]] - code - src/components/PostComposer.tsx
-- [[styles_70]] - code - src/components/ProfileFeed.tsx
-- [[tabBtn()]] - code - src/components/PostComposer.tsx
-- [[tabBtn()_1]] - code - src/components/ProfileFeed.tsx
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
-- [[useMyPosts()]] - code - src/data/social.ts
+- [[Airplay]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[MenuPop()]] - code - src/components/AudioModeSheet.tsx
+- [[PRESETS_2]] - code - src/components/AudioModeSheet.tsx
+- [[Piece()]] - code - src/components/AudioModeSheet.tsx
+- [[Route]] - code - src/components/AudioModeSheet.tsx
+- [[STOPS_1]] - code - src/components/AudioModeSheet.tsx
+- [[SheetIn()]] - code - src/components/AudioModeSheet.tsx
+- [[Stack()]] - code - src/components/AudioModeSheet.tsx
+- [[airplay()]] - code - src/components/AudioModeSheet.tsx
+- [[close()_4]] - code - src/components/AudioModeSheet.tsx
+- [[finish()_5]] - code - src/components/AudioModeSheet.tsx
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[ref_react_airplay]] - concept
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[stopLabel()_1]] - code - src/components/AudioModeSheet.tsx
+- [[styles_85]] - code - src/components/AudioModeSheet.tsx
+- [[subs_18]] - code - src/components/AudioModeSheet.tsx
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,47 +44,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 1]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 7]]
-- 12 edges to [[_COMMUNITY_Community 68]]
-- 11 edges to [[_COMMUNITY_Community 47]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 58]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 20 edges to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 53, connects to 24 communities
-- [[TextInput()]] - degree 46, connects to 23 communities
-- [[ProfileFeed.tsx]] - degree 45, connects to 22 communities
-- [[ProfileFeed()]] - degree 24, connects to 11 communities
-- [[PlaylistRows.tsx]] - degree 15, connects to 8 communities
+- [[AudioModeSheet.tsx]] - degree 69, connects to 21 communities
+- [[Stack()]] - degree 29, connects to 10 communities
+- [[showToast()]] - degree 14, connects to 8 communities
+- [[setFxMode()]] - degree 8, connects to 2 communities
+- [[setFxSpeed()]] - degree 8, connects to 2 communities

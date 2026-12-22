@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 104"
+community: "Community 22"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_22
 ---
 
 # AccountDrawer()
@@ -22,17 +22,17 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_1]] - `contains` [EXTRACTED]
-- [[close()]] - `contains` [EXTRACTED]
+- [[card()_3]] - `contains` [EXTRACTED]
+- [[close()_2]] - `contains` [EXTRACTED]
 - [[fade()]] - `contains` [EXTRACTED]
-- [[finish()]] - `contains` [EXTRACTED]
-- [[go()]] - `contains` [EXTRACTED]
+- [[finish()_3]] - `contains` [EXTRACTED]
+- [[go()_2]] - `contains` [EXTRACTED]
 - [[mini()]] - `contains` [EXTRACTED]
 - [[onDeactivate()_1]] - `contains` [EXTRACTED]
 - [[onUpdate()_1]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
 - [[requestTab()]] - `calls` [EXTRACTED]
-- [[row()_1]] - `contains` [EXTRACTED]
+- [[row()_3]] - `contains` [EXTRACTED]
 - [[tile()_1]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `calls` [EXTRACTED]
 - [[useCountry()]] - `calls` [EXTRACTED]
@@ -44,4 +44,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_22

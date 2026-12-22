@@ -1,46 +1,41 @@
 ---
 type: community
-members: 33
+members: 28
 ---
 
 # Community 53
 
-**Members:** 33 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[FILTERS_1]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_1]] - code - src/screens/NotificationsScreen.tsx
-- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
-- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
-- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[PopInput()]] - code - src/components/PopKit.tsx
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
-- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
-- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
-- [[followed()]] - code - src/components/RoomsPanel.tsx
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
-- [[liveFor()]] - code - src/components/RoomsPanel.tsx
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[open()_10]] - code - src/components/RoomsPanel.tsx
-- [[openRoom()]] - code - src/components/RoomsPanel.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[ref_expo_haptics]] - concept
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[roomCover()]] - code - src/components/RoomsPanel.tsx
-- [[section()]] - code - src/components/RoomsPanel.tsx
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[styles_66]] - code - src/components/RoomsPanel.tsx
-- [[styles_67]] - code - src/screens/NotificationsScreen.tsx
-- [[subs_17]] - code - src/nav/homeEvents.ts
-- [[tabSubs]] - code - src/nav/homeEvents.ts
+- [[activeAt]] - code - src/data/applog.ts
+- [[applog.ts]] - code - src/data/applog.ts
+- [[cacheDel()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[chunkKey()]] - code - src/data/applog.ts
+- [[clearLog()]] - code - src/data/applog.ts
+- [[crumbs]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[flushLog()]] - code - src/data/applog.ts
+- [[installAppLog()]] - code - src/data/applog.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[load()_4]] - code - src/data/applog.ts
+- [[loadDays()]] - code - src/data/applog.ts
+- [[loop()_1]] - code - src/data/applog.ts
+- [[markCrash()]] - code - src/data/applog.ts
+- [[notify()]] - code - src/data/applog.ts
+- [[p2()]] - code - src/data/applog.ts
+- [[pending_2]] - code - src/data/applog.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[previousSession]] - code - src/data/applog.ts
+- [[pruneDays()]] - code - src/data/applog.ts
+- [[rafAt]] - code - src/data/applog.ts
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[safeJson()]] - code - src/data/applog.ts
+- [[startRaf()]] - code - src/data/applog.ts
+- [[subs_17]] - code - src/data/applog.ts
+- [[wrap()]] - code - src/data/applog.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,53 +45,65 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 21]]
-- 23 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 23]]
-- 10 edges to [[_COMMUNITY_Community 35]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 109]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 131]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 105]]
+- 17 edges to [[_COMMUNITY_Community 48]]
+- 13 edges to [[_COMMUNITY_Community 40]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 71]]
+- 7 edges to [[_COMMUNITY_Community 108]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 134]]
+- 2 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 118]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 63, connects to 31 communities
-- [[RoomsPanel.tsx]] - degree 66, connects to 23 communities
-- [[ref_expo_haptics]] - degree 20, connects to 12 communities
-- [[RoomsPanel()]] - degree 29, connects to 9 communities
-- [[PopInput()]] - degree 14, connects to 7 communities
+- [[applog.ts]] - degree 109, connects to 50 communities
+- [[cacheSet()]] - degree 26, connects to 9 communities
+- [[flushLog()]] - degree 12, connects to 5 communities
+- [[installAppLog()]] - degree 12, connects to 5 communities
+- [[load()_4]] - degree 8, connects to 4 communities

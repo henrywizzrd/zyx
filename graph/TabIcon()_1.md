@@ -1,20 +1,21 @@
 ---
-source_file: "src/components/TabIcon.tsx"
+source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 5"
-location: "L40"
+community: "Community 46"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_46
 ---
 
 # TabIcon()
 
 ## Connections
-- [[DockGlyph()]] - `calls` [EXTRACTED]
-- [[FloatingDock()]] - `calls` [EXTRACTED]
-- [[FloatingDock.tsx]] - `imports` [EXTRACTED]
-- [[TabIcon.tsx]] - `contains` [EXTRACTED]
+- [[FeedIcon()]] - `calls` [EXTRACTED]
+- [[ForYouIcon()]] - `calls` [EXTRACTED]
+- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[RoomIcon()]] - `calls` [EXTRACTED]
+- [[TabTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_46

@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/AmbientLayer.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_23
 ---
 
 # AmbientLayer.tsx
 
 ## Connections
 - [[Ambient.tsx]] - `imports_from` [EXTRACTED]
-- [[AmbientEffect()_1]] - `contains` [EXTRACTED]
+- [[AmbientEffect()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_23

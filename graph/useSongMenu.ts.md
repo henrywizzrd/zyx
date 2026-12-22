@@ -29,7 +29,7 @@ tags:
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[sheet()]] - `contains` [EXTRACTED]
+- [[sheet()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useSongMenu()]] - `contains` [EXTRACTED]
 

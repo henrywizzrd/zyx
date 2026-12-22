@@ -16,3 +16,4 @@
 - Rotation and song change still redraw a lot; next targets for lag. A log from a real Android phone is wanted.
 - Haze on a real phone: blur strength on iOS, cost of the live dock blur on Android 12+. No photo or video background in it yet.
 - Android: compare a log from the owner's S21 FE before and after the two-step opening. Next if it helps: the same for tab switches.
+- Side-by-side slide: read the `open page` and tab-change lines of a log from the owner's iPhone after `71cb170d`; not measured on a phone yet.

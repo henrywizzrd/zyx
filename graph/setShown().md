@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 55"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_55
 ---
 
 # setShown()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AudioModeHost()]] - `calls` [EXTRACTED]
 - [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
-- [[finish()_1]] - `calls` [EXTRACTED]
+- [[finish()_5]] - `calls` [EXTRACTED]
 - [[openAudioMode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
 community: "Community 9"
-location: "L1437"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9
