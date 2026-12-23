@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 8"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_8
 ---
 
 # LogCalendar()
@@ -18,11 +18,11 @@ tags:
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[dayOf()]] - `calls` [EXTRACTED]
+- [[dayOf()_1]] - `calls` [EXTRACTED]
 - [[getDayLines()]] - `calls` [EXTRACTED]
 - [[shift()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_8

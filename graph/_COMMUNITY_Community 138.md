@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[db_1]] - code - scripts/ci/lab-prune.js
-- [[fs_5]] - code - scripts/ci/lab-prune.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[ref_supabase_supabase_js]] - concept
-- [[{ createClient }]] - code - scripts/ci/lab-prune.js
+- [[allButOne()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[count()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchOnce()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +24,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[lab-prune.js]] - degree 7, connects to 1 community
-- [[manifest()]] - degree 2, connects to 1 community
+- [[searchMusic()]] - degree 7, connects to 3 communities
+- [[collect()]] - degree 5, connects to 2 communities
+- [[topCard()]] - degree 3, connects to 2 communities
+- [[searchOnce()]] - degree 7, connects to 1 community
+- [[searchFiltered()]] - degree 4, connects to 1 community

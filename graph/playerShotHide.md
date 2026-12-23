@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 53"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_53
 ---
 
 # playerShotHide
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_53

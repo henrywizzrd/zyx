@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/fonts.ts"
 type: "code"
-community: "Community 3"
+community: "Community 69"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_69
 ---
 
 # HAND_FONT
@@ -15,4 +15,4 @@ tags:
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_69

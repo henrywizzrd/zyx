@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/strings.ts"
 type: "code"
-community: "Community 136"
-location: "L1421"
+community: "Community 30"
+location: "L1424"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_30
 ---
 
 # en
@@ -16,4 +16,4 @@ tags:
 - [[i18nindex.ts]] - `imports` [EXTRACTED]
 - [[strings.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_30

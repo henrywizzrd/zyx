@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 5"
 location: "L1497"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_1
+  - community/Community_5
 ---
 
 # WindowSeat()
@@ -15,4 +15,4 @@ tags:
 - [[Story()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_1
+#graphify/code #graphify/INFERRED #community/Community_5

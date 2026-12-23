@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 20"
+community: "Community 10"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_10
 ---
 
 # popMode
@@ -64,4 +64,4 @@ tags:
 - [[pill.ts]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_10

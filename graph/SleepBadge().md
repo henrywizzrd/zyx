@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 86"
 location: "L1493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_86
 ---
 
 # SleepBadge()
@@ -20,4 +20,4 @@ tags:
 - [[sleepLeftMinutes()]] - `calls` [EXTRACTED]
 - [[useSleepTimer()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_86

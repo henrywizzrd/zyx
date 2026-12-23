@@ -1,40 +1,41 @@
 ---
 type: community
-members: 27
+members: 28
 ---
 
 # Community 67
 
-**Members:** 27 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
-- [[DockPreview()]] - code - src/components/SettingsLook.tsx
-- [[IconPreview()]] - code - src/components/SettingsLook.tsx
-- [[LookTiles()]] - code - src/components/SettingsLook.tsx
-- [[Mini()_1]] - code - src/components/SettingsLook.tsx
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
-- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[SupportCard()]] - code - src/components/SettingsLook.tsx
-- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[iconTile()_1]] - code - src/screens/AppIconScreen.tsx
-- [[lookOf()]] - code - src/player/looks.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[nameOf()_2]] - code - src/screens/AppIconScreen.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[pick()_8]] - code - src/screens/AppIconScreen.tsx
-- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
-- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
-- [[styles_88]] - code - src/components/SettingsLook.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
-- [[wordIconId()]] - code - src/data/appIcons.ts
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[LyricsProps]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_11]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_82]] - code - src/components/LyricsView.tsx
+- [[useInk()]] - code - src/components/LyricsView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,34 +45,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 11 edges to [[_COMMUNITY_Community 53]]
-- 8 edges to [[_COMMUNITY_Community 121]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 149]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[SettingsLook.tsx]] - degree 48, connects to 17 communities
-- [[AppIconScreen()]] - degree 17, connects to 5 communities
-- [[SupportCard()]] - degree 11, connects to 5 communities
-- [[LookTiles()]] - degree 16, connects to 4 communities
-- [[ProfileHero()]] - degree 9, connects to 4 communities
+- [[LyricsView.tsx]] - degree 53, connects to 21 communities
+- [[LyricsViewInner()]] - degree 23, connects to 8 communities
+- [[playClock]] - degree 7, connects to 6 communities
+- [[Lyrics]] - degree 3, connects to 2 communities
+- [[KText]] - degree 3, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Stretchy.tsx"
+source_file: "src/components/search/SearchFocus.tsx"
 type: "code"
-community: "Community 16"
-location: "L30"
+community: "Community 15"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_15
 ---
 
 # styles
 
 ## Connections
-- [[Stretchy.tsx]] - `contains` [EXTRACTED]
+- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_15

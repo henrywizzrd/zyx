@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 101"
-location: "L27"
+community: "Community 11"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_11
 ---
 
 # MaskedView
 
 ## Connections
-- [[ScrollEdge()]] - `calls` [EXTRACTED]
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[ArtistScreen()]] - `calls` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_11

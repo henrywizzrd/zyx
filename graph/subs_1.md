@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 10"
-location: "L8"
+community: "Community 110"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_110
 ---
 
 # subs
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[presence.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_110

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 74"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_74
 ---
 
 # CreateRoomPopup.tsx
@@ -23,7 +23,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `imports` [EXTRACTED]
+- [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopInput()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[getPlaylists()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
-- [[myPlaylists()]] - `contains` [EXTRACTED]
+- [[myPlaylists()_1]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popIn()_1]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -61,4 +61,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_74

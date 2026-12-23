@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 121"
 location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_121
 ---
 
 # PopWords()
@@ -20,4 +20,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WordsRow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_121

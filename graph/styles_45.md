@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 23"
-location: "L326"
+community: "Community 27"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_27
 ---
 
 # styles
 
 ## Connections
-- [[DeckSheet.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TicketPost.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 41"
-location: "L249"
+community: "Community 58"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_58
 ---
 
 # styles
 
 ## Connections
-- [[TicketPost.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_58

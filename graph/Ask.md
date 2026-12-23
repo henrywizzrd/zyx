@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 60"
+community: "Community 58"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_58
 ---
 
 # Ask
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GlassWarning.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_58

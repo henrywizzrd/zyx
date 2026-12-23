@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ProfileHeroCard.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 57"
-location: "L214"
+community: "Community 64"
+location: "L394"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_64
 ---
 
 # styles
 
 ## Connections
-- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_64

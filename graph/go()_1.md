@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 44"
-location: "L467"
+community: "Community 15"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_15
 ---
 
 # go()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
+- [[useDiscover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/engine.ts"
+source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 63"
-location: "L19"
+community: "Community 8"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_8
 ---
 
 # subs
 
 ## Connections
-- [[engine.ts]] - `contains` [EXTRACTED]
+- [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_8

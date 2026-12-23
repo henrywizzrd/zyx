@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchRail.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 15"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_15
 ---
 
 # SearchRail()
@@ -21,4 +21,4 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_15

@@ -1,17 +1,21 @@
 ---
-source_file: "src/data/collection.ts"
+source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 13"
-location: "L29"
+community: "Community 72"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_72
 ---
 
 # rnd()
 
 ## Connections
-- [[buildPlaces()]] - `contains` [EXTRACTED]
+- [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
+- [[makeBubbles()]] - `calls` [EXTRACTED]
+- [[makeFlakes()]] - `calls` [EXTRACTED]
+- [[makeLeaves()]] - `calls` [EXTRACTED]
+- [[makeSplash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_72

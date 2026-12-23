@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 1"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_1
 ---
 
 # HEADER_GAP
@@ -18,4 +18,4 @@ tags:
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/keptCollections.ts"
+source_file: "src/music/genreCache.ts"
 type: "code"
-community: "Community 49"
-location: "L22"
+community: "Community 37"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_37
 ---
 
 # mem
 
 ## Connections
-- [[keptCollections.ts]] - `contains` [EXTRACTED]
+- [[genreCache.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_37

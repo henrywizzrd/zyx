@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Onboarding.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 23"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_23
 ---
 
 # Onboarding()
@@ -19,8 +19,8 @@ tags:
 - [[NeedleStep()]] - `calls` [EXTRACTED]
 - [[Onboarding.tsx]] - `contains` [EXTRACTED]
 - [[WelcomeFrame()]] - `calls` [EXTRACTED]
-- [[finish()_5]] - `contains` [EXTRACTED]
+- [[finish()_4]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_23

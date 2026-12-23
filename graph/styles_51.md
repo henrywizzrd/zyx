@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileEditSheet.tsx"
+source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 28"
-location: "L141"
+community: "Community 31"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_31
 ---
 
 # styles
 
 ## Connections
-- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
+- [[DeckSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_31

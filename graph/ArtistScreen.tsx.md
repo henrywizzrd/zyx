@@ -1,20 +1,20 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_11
 ---
 
 # ArtistScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[ArtistPage]] - `imports` [EXTRACTED]
 - [[ArtistPage_1]] - `imports` [EXTRACTED]
+- [[ArtistPage]] - `imports` [EXTRACTED]
 - [[ArtistScreen()]] - `contains` [EXTRACTED]
 - [[Card]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
@@ -27,7 +27,8 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[GlassScroll()]] - `imports` [EXTRACTED]
-- [[MaskedView_3]] - `contains` [EXTRACTED]
+- [[MaskedView_1]] - `contains` [EXTRACTED]
+- [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard()]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
@@ -37,6 +38,7 @@ tags:
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[RecentCard()]] - `imports` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
+- [[RowDots()]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[Stretchy.tsx]] - `imports_from` [EXTRACTED]
@@ -78,7 +80,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_28]] - `contains` [EXTRACTED]
+- [[styles_14]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -98,4 +100,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_11

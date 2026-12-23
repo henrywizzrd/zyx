@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 3"
-location: "L133"
+community: "Community 38"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_38
 ---
 
 # styles
 
 ## Connections
-- [[LookStep.tsx]] - `contains` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_38

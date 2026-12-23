@@ -1,11 +1,13 @@
 # Progress
 
-## Where it stands (2026-12-23, evening)
+## Where it stands (2026-12-24, 00:45)
 
-- `lab` is at `067f49ed`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `436a3800` (run 51331582216, with the audio library patch). `graph/` is built from it.
+- v1.5.0 is built from `211531cd` (branch `release-1.5.0`, run 51390563979, Android and iOS) and waits as a **draft** release with three files. The owner publishes it himself on the Releases page. `main` is already at `f2210548`, the same code.
+- `lab` is at `8f968d60`. It does not have these yet: Import from ZYX links, the bigger three dots, the Library memory, the audio library patch of `dd78de5d` (needs a Lab build).
+- Stable gets no over-the-air updates: Expo answers 429, the free quota of monthly updating users is used up. A fix for v1.5.0 needs a new build until the quota resets or updates move elsewhere. Lab has its own update server and is not affected.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
-- Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
+- `v1.4.1` (`994f497`) is not released; its fixes are in v1.5.0.
 - ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.
 - `src/debug/*` stays untouched until the owner says so.
 
@@ -20,6 +22,13 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-24: v1.5.0
+- `ef556e33`: a push with `[build]` on a branch named `release-<version>` builds with the production channel and makes a draft release; an older draft of the same version is replaced.
+- `0de360eb`: ZYX dock, the open tab is only as wide as the longest name needs (`src/components/ZyxDock.tsx`).
+- `dd78de5d`: audio library patch for the crash in `AudioFileSourceNode::releaseMediaElementSource`. The old code reproduces the use-after-free in a test, the new code is clean in 60 random runs and under the thread sanitizer. Not confirmed on a phone.
+- `dd77afc9`: Import takes ZYX share links (`zyxListIn` in `src/data/shareLink.ts`, `importShared` in `src/screens/ImportScreen.tsx`).
+- `211531cd`: three dots with a 44 by 44 touch area in every song list and in the Vinyl, Frame and Fireplace players (`src/components/MoreDots.tsx`); Library keeps its kind and order (key `zyx.libraryView`), and a tap on the lit button shows everything together. Reported on Discord. That the small button caused the "long press needed" report is likely, not proven.
 
 ### 2026-12-23 (night, Lab `067f49ed`)
 - `436a3800`: build with the audio patch (APK and IPA). Not yet confirmed by ear on a phone.

@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[ArtistRef]] - code - src/data/homeData.ts
-- [[RANGE_MATCH]] - code - src/data/homeData.ts
-- [[SummedRange]] - code - src/data/trending.ts
-- [[SummedTrending]] - code - src/data/trending.ts
-- [[TTL]] - code - src/data/homeData.ts
-- [[TrendingRange]] - code - src/theme/types.ts
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[charts()]] - code - src/data/homeData.ts
-- [[homeData.ts]] - code - src/data/homeData.ts
-- [[loadTrendingIn()]] - code - src/data/homeData.ts
-- [[loadTrendingSummed()]] - code - src/data/trending.ts
-- [[loadTrendingWeek()]] - code - src/data/trending.ts
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[remote]] - code - src/data/homeData.ts
-- [[score()]] - code - src/data/homeData.ts
-- [[trending.ts]] - code - src/data/trending.ts
-- [[trendingId()]] - code - src/data/trending.ts
+- [[Avatar()]] - code - src/components/PopKit.tsx
+- [[HostChip()]] - code - src/components/RoomsPanel.tsx
+- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
+- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
+- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
+- [[findFriends()]] - code - src/screens/NotificationsScreen.tsx
+- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
+- [[followed()]] - code - src/components/RoomsPanel.tsx
+- [[getFollowingIds()]] - code - src/data/community.ts
+- [[liveFor()]] - code - src/components/RoomsPanel.tsx
+- [[openRoom()]] - code - src/components/RoomsPanel.tsx
+- [[requestTab()]] - code - src/nav/homeEvents.ts
+- [[roomCover()]] - code - src/components/RoomsPanel.tsx
+- [[section()]] - code - src/components/RoomsPanel.tsx
+- [[styles_8]] - code - src/components/RoomsPanel.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,21 +34,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 125]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 64]]
+- 10 edges to [[_COMMUNITY_Community 75]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 70]]
+- 8 edges to [[_COMMUNITY_Community 74]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 42]]
+- 6 edges to [[_COMMUNITY_Community 88]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[homeData.ts]] - degree 38, connects to 8 communities
-- [[trending.ts]] - degree 12, connects to 3 communities
-- [[TrendingRegion]] - degree 6, connects to 3 communities
-- [[TrendingRange]] - degree 5, connects to 3 communities
-- [[loadTrendingIn()]] - degree 8, connects to 2 communities
+- [[RoomsPanel.tsx]] - degree 70, connects to 28 communities
+- [[RoomsPanel()]] - degree 31, connects to 13 communities
+- [[Avatar()]] - degree 16, connects to 7 communities
+- [[HostChip()]] - degree 12, connects to 7 communities
+- [[getFollowingIds()]] - degree 10, connects to 5 communities

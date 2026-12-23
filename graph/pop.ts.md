@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 96"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_7
 ---
 
 # pop.ts
@@ -91,7 +91,7 @@ tags:
 - [[popEdge()]] - `contains` [EXTRACTED]
 - [[popInner()]] - `contains` [EXTRACTED]
 - [[popMode]] - `contains` [EXTRACTED]
-- [[popRow()_1]] - `contains` [EXTRACTED]
+- [[popRow()]] - `contains` [EXTRACTED]
 - [[popSystemTheme()]] - `contains` [EXTRACTED]
 - [[popThumb()]] - `contains` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
@@ -99,4 +99,4 @@ tags:
 - [[shapeMode]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_7

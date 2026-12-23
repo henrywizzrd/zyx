@@ -21,7 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
 - [[build-number.js]] - degree 4, connects to 1 community

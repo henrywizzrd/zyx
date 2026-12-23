@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 75"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_75
 ---
 
 # LibraryCornerPill()
@@ -24,4 +24,4 @@ tags:
 - [[mono()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_75

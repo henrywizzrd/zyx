@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 78"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_22
 ---
 
 # beachFlat.ts
@@ -24,7 +24,7 @@ tags:
 - [[buildBeach()]] - `contains` [EXTRACTED]
 - [[lobes()]] - `contains` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[rng()_1]] - `contains` [EXTRACTED]
+- [[rng()]] - `contains` [EXTRACTED]
 - [[same()]] - `contains` [EXTRACTED]
 - [[sandTitle()]] - `contains` [EXTRACTED]
 - [[shoreOf()]] - `contains` [EXTRACTED]
@@ -32,4 +32,4 @@ tags:
 - [[swellPhase()]] - `contains` [EXTRACTED]
 - [[trace()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_22

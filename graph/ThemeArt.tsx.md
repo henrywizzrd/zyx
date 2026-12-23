@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeArt.tsx"
 type: "code"
-community: "Community 51"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_7
 ---
 
 # ThemeArt.tsx
@@ -15,9 +15,9 @@ tags:
 - [[ThemeArt()]] - `contains` [EXTRACTED]
 - [[ThemePresetId]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[flake()_2]] - `contains` [EXTRACTED]
+- [[flake()_3]] - `contains` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_7

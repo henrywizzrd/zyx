@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 22"
+community: "Community 67"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_67
 ---
 
 # playClock
@@ -20,4 +20,4 @@ tags:
 - [[RoomSync.tsx]] - `imports` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_67

@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 53
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[Donation]] - code - src/data/donations.ts
-- [[EnterFrom]] - code - src/components/rotateEnter.ts
-- [[Funding]] - code - src/data/donations.ts
-- [[IconTile()]] - code - src/screens/SettingsScreen.tsx
-- [[Milestone]] - code - src/data/donations.ts
-- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
-- [[SplitPane()]] - code - src/components/SplitPane.tsx
-- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[apply()_3]] - code - src/data/historyPause.ts
-- [[build()_2]] - code - src/data/donations.ts
-- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[historyPause.ts]] - code - src/data/historyPause.ts
-- [[listeners_4]] - code - src/data/historyPause.ts
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
-- [[sb()_7]] - code - src/data/donations.ts
-- [[setHistoryPaused()]] - code - src/data/historyPause.ts
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_78]] - code - src/screens/SettingsScreen.tsx
-- [[usd()_1]] - code - src/screens/SettingsScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useHaptics()]] - code - src/components/vibrate.ts
-- [[useHistoryPaused()]] - code - src/data/historyPause.ts
-- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
-- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
-- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
-- [[useSession()]] - code - src/data/auth.ts
+- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
+- [[dot-resolve()]] - code - src/components/Freeze.tsx
+- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
+- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
+- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[Freeze()]] - code - src/components/Freeze.tsx
+- [[Freeze.tsx]] - code - src/components/Freeze.tsx
+- [[GlassInside()]] - code - src/components/Glass.tsx
+- [[HeavyContext]] - code - src/components/lightOpen.ts
+- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
+- [[NoLens()]] - code - src/components/Glass.tsx
+- [[Pending]] - code - src/components/Freeze.tsx
+- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
+- [[Rect_2]] - code - src/components/PlayerTransition.tsx
+- [[SPRING_4]] - code - src/components/PlayerTransition.tsx
+- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
+- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
+- [[Size]] - code - src/components/ScreenSize.tsx
+- [[SizeContext]] - code - src/components/ScreenSize.tsx
+- [[Suspender()]] - code - src/components/Freeze.tsx
+- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
+- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
+- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
+- [[fireDoor]] - code - src/components/PlayerTransition.tsx
+- [[fireSolo]] - code - src/components/PlayerTransition.tsx
+- [[lightOpen.ts]] - code - src/components/lightOpen.ts
+- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
+- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
+- [[styles_67]] - code - src/components/PlayerTransition.tsx
+- [[vinylArt]] - code - src/components/PlayerTransition.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,63 +50,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 37]]
-- 13 edges to [[_COMMUNITY_Community 4]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 11 edges to [[_COMMUNITY_Community 67]]
-- 8 edges to [[_COMMUNITY_Community 21]]
-- 8 edges to [[_COMMUNITY_Community 34]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 111]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 11 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 75]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[SettingsScreen.tsx]] - degree 111, connects to 40 communities
-- [[SettingsScreen()]] - degree 49, connects to 19 communities
-- [[useRenderProbe()]] - degree 17, connects to 9 communities
-- [[solidShadow()]] - degree 13, connects to 8 communities
-- [[useSession()]] - degree 13, connects to 8 communities
+- [[ScreenSize.tsx]] - degree 38, connects to 27 communities
+- [[PlayerTransition.tsx]] - degree 71, connects to 23 communities
+- [[PlayerTransition()]] - degree 20, connects to 10 communities
+- [[lightOpen.ts]] - degree 9, connects to 5 communities
+- [[LIGHT_OPEN]] - degree 5, connects to 3 communities

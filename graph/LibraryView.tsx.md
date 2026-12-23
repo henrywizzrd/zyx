@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 121"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_121
 ---
 
 # LibraryView.tsx
@@ -22,18 +22,18 @@ tags:
 - [[PopSwitch()]] - `imports` [EXTRACTED]
 - [[PopWords()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
-- [[Sort_1]] - `contains` [EXTRACTED]
+- [[Sort]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ViewItem]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
-- [[place()_2]] - `contains` [EXTRACTED]
+- [[place()]] - `contains` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_91]] - `contains` [EXTRACTED]
+- [[styles_21]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_121

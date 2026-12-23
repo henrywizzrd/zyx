@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeShelf.tsx"
 type: "code"
-community: "Community 64"
+community: "Community 58"
 location: "L53"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_58
 ---
 
 # ThemeShelf()
@@ -21,9 +21,9 @@ tags:
 - [[beforeGlass()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[isLightBg()]] - `calls` [EXTRACTED]
-- [[nameOf()_1]] - `contains` [EXTRACTED]
+- [[nameOf()_3]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_58

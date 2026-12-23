@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 63
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[show()_1]] - code - src/components/glass/Lens.tsx
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_23]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[Batch]] - code - src/data/downloads.ts
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadedCount()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()_1]] - code - src/data/downloads.ts
+- [[fs()_2]] - code - src/data/downloads.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()_1]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_7]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[worker()_1]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,25 +47,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 8 communities
-- [[Lens.tsx]] - degree 20, connects to 6 communities
-- [[engine.ts]] - degree 14, connects to 5 communities
-- [[report()_2]] - degree 4, connects to 2 communities
-- [[useGlassEngine()]] - degree 7, connects to 1 community
+- [[downloads.ts]] - degree 57, connects to 16 communities
+- [[download()]] - degree 12, connects to 5 communities
+- [[known()_1]] - degree 10, connects to 3 communities
+- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[localCover()]] - degree 8, connects to 3 communities

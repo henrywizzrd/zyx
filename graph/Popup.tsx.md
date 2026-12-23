@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 56"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_56
 ---
 
 # Popup.tsx
@@ -33,7 +33,7 @@ tags:
 - [[PopGrab()]] - `contains` [EXTRACTED]
 - [[PopHero()]] - `contains` [EXTRACTED]
 - [[PopLook]] - `contains` [EXTRACTED]
-- [[PopRow()]] - `contains` [EXTRACTED]
+- [[PopRow()_1]] - `contains` [EXTRACTED]
 - [[PopSwitch()]] - `contains` [EXTRACTED]
 - [[PopTitle()]] - `contains` [EXTRACTED]
 - [[PopWords()]] - `contains` [EXTRACTED]
@@ -69,10 +69,10 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_90]] - `contains` [EXTRACTED]
+- [[styles_71]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_56

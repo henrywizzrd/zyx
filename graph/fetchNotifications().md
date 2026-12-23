@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 75"
+community: "Community 42"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_42
 ---
 
 # fetchNotifications()
@@ -16,6 +16,6 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[notifications.ts]] - `contains` [EXTRACTED]
-- [[sb()_9]] - `calls` [EXTRACTED]
+- [[sb()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_42

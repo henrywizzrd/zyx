@@ -1,45 +1,44 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 58
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[cache_5]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[f()_7]] - code - src/theme/effects/leaves.ts
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()_1]] - code - src/theme/effects/EffectOverlay.tsx
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[Ask]] - code - src/components/GlassWarning.tsx
+- [[Card_1]] - code - src/components/ThemeShelf.tsx
+- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
+- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
+- [[PICKS]] - code - src/components/GlassWarning.tsx
+- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
+- [[Sheet()_2]] - code - src/components/GlassWarning.tsx
+- [[Style]] - code - src/components/ThemeShelf.tsx
+- [[ThemeShelf()]] - code - src/components/ThemeShelf.tsx
+- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
+- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
+- [[memoryGb()]] - code - src/components/GlassWarning.tsx
+- [[nameOf()_2]] - code - src/components/GlassWarning.tsx
+- [[nameOf()_3]] - code - src/components/ThemeShelf.tsx
+- [[open()_11]] - code - src/components/GlassWarning.tsx
+- [[ref_assets_themes_cartoon_dark_webp]] - concept
+- [[ref_assets_themes_cartoon_light_webp]] - concept
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_glass_dark_webp]] - concept
+- [[ref_assets_themes_glass_light_webp]] - concept
+- [[ref_assets_themes_haze_dark_webp]] - concept
+- [[ref_assets_themes_haze_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_minimal_dark_webp]] - concept
+- [[ref_assets_themes_minimal_light_webp]] - concept
+- [[ref_assets_themes_pop_dark_webp]] - concept
+- [[ref_assets_themes_pop_light_webp]] - concept
+- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
+- [[styles_72]] - code - src/components/GlassWarning.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,17 +48,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 120]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 54]]
 - 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
-- [[EffectOverlay()]] - degree 11, connects to 2 communities
-- [[drawLeaf()]] - degree 5, connects to 2 communities
-- [[makeLeafPaths()]] - degree 5, connects to 2 communities
-- [[leaves.ts]] - degree 11, connects to 1 community
+- [[GlassWarning.tsx]] - degree 38, connects to 17 communities
+- [[ThemeShelf.tsx]] - degree 41, connects to 12 communities
+- [[ThemeShelf()]] - degree 13, connects to 8 communities
+- [[Sheet()_2]] - degree 12, connects to 7 communities
+- [[shouldWarn()]] - degree 6, connects to 2 communities

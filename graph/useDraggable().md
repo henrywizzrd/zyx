@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 48"
+community: "Community 4"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_4
 ---
 
 # useDraggable()
@@ -21,11 +21,11 @@ tags:
 - [[arm()_1]] - `contains` [EXTRACTED]
 - [[cancel()]] - `contains` [EXTRACTED]
 - [[disarm()]] - `contains` [EXTRACTED]
-- [[finish()_3]] - `contains` [EXTRACTED]
+- [[finish()_5]] - `contains` [EXTRACTED]
 - [[isOver()]] - `calls` [EXTRACTED]
 - [[onTarget()]] - `contains` [EXTRACTED]
-- [[pick()_6]] - `contains` [EXTRACTED]
-- [[reset()_1]] - `contains` [EXTRACTED]
+- [[pick()_5]] - `contains` [EXTRACTED]
+- [[reset()]] - `contains` [EXTRACTED]
 - [[snapBack()]] - `contains` [EXTRACTED]
 - [[targetKey()]] - `calls` [EXTRACTED]
 - [[useDrag()]] - `calls` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_4

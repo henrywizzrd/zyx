@@ -1,18 +1,20 @@
 ---
-source_file: "src/data/historyPause.ts"
+source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 53"
-location: "L11"
+community: "Community 78"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_78
 ---
 
 # apply()
 
 ## Connections
-- [[historyPause.ts]] - `contains` [EXTRACTED]
-- [[setHistoryPaused()]] - `calls` [EXTRACTED]
+- [[keepUpright()]] - `calls` [EXTRACTED]
+- [[letTurn()]] - `calls` [EXTRACTED]
+- [[ref_expo_screen_orientation]] - `imports_from` [EXTRACTED]
+- [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_78

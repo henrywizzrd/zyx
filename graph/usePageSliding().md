@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 47"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_47
 ---
 
 # usePageSliding()
@@ -16,6 +16,6 @@ tags:
 - [[SwipeBack()]] - `calls` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[motion.tsx]] - `contains` [EXTRACTED]
-- [[subscribe()_2]] - `indirect_call` [INFERRED]
+- [[subscribe()_3]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_47

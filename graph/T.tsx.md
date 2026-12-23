@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 69"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_69
 ---
 
 # T.tsx
@@ -124,7 +124,7 @@ tags:
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[face()]] - `contains` [EXTRACTED]
+- [[face()_1]] - `contains` [EXTRACTED]
 - [[fontEpoch]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fontsLoaded()]] - `imports` [EXTRACTED]
@@ -136,4 +136,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_69

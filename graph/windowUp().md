@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 81"
+community: "Community 19"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_19
 ---
 
 # windowUp()
@@ -16,4 +16,4 @@ tags:
 - [[Modal.tsx]] - `imports` [EXTRACTED]
 - [[touchWatch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_19

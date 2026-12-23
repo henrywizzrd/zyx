@@ -1,24 +1,24 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 75"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_75
 ---
 
 # Image()
 
 ## Connections
-- [[Avatar()_1]] - `calls` [EXTRACTED]
+- [[Avatar()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()]] - `calls` [EXTRACTED]
-- [[CoverBox()]] - `calls` [EXTRACTED]
+- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[DiscoverSide()]] - `calls` [EXTRACTED]
@@ -70,10 +70,10 @@ tags:
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
-- [[cover()_3]] - `calls` [EXTRACTED]
+- [[cover()_2]] - `calls` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `calls` [EXTRACTED]
-- [[row()_8]] - `calls` [EXTRACTED]
-- [[row()_2]] - `calls` [EXTRACTED]
+- [[row()_7]] - `calls` [EXTRACTED]
+- [[row()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_75

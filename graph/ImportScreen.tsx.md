@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ImportScreen.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_20
 ---
 
 # ImportScreen.tsx
@@ -20,7 +20,7 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_6]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SpotifyList]] - `imports` [EXTRACTED]
 - [[SpotifyTrack]] - `imports` [EXTRACTED]
@@ -33,8 +33,10 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[addToPlaylist()]] - `imports` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[community.ts]] - `imports_from` [EXTRACTED]
 - [[createPlaylist()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
+- [[fetchSharedPlaylist()]] - `imports` [EXTRACTED]
 - [[fetchSoundCloudList()]] - `imports` [EXTRACTED]
 - [[fetchSpotifyList()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -48,7 +50,9 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[setPlaylistCover()]] - `imports` [EXTRACTED]
 - [[setPlaylistDescription()]] - `imports` [EXTRACTED]
+- [[shareLink.ts]] - `imports_from` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[spotifyImport.ts]] - `imports_from` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -57,5 +61,6 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
+- [[zyxListIn()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_20

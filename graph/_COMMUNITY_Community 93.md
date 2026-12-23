@@ -1,31 +1,32 @@
 ---
 type: community
-members: 18
+members: 19
 ---
 
 # Community 93
 
-**Members:** 18 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[DUR]] - code - src/theme/motion.ts
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[Marks_1]] - code - src/components/deck/Scale.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
-- [[clean()_2]] - code - src/components/deck/Scale.tsx
-- [[drop()_2]] - code - src/components/deck/Scale.tsx
-- [[end()_2]] - code - src/components/deck/Scale.tsx
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[nudge()]] - code - src/components/deck/Scale.tsx
-- [[popIn()_1]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[styles_107]] - code - src/components/deck/Scale.tsx
-- [[timing]] - code - src/theme/motion.ts
+- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
+- [[dot-image()]] - code - src/components/collection/globeTexture.ts
+- [[CollectionList]] - code - src/data/collection.ts
+- [[CollectionSong]] - code - src/data/collection.ts
+- [[MyCollectionScreen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_5]] - code - src/screens/MyCollectionScreen.tsx
+- [[buildPlaces()]] - code - src/data/collection.ts
+- [[collection.ts]] - code - src/data/collection.ts
+- [[collectionBridge]] - code - src/data/backup.ts
+- [[collectionCount()]] - code - src/data/collection.ts
+- [[getCollection()_1]] - code - src/data/collection.ts
+- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
+- [[play()_4]] - code - src/screens/MyCollectionScreen.tsx
+- [[read()_1]] - code - src/data/collection.ts
+- [[removeFromCollection()]] - code - src/data/collection.ts
+- [[rnd()_2]] - code - src/data/collection.ts
+- [[subs_27]] - code - src/data/collection.ts
+- [[trackOf()]] - code - src/data/collection.ts
+- [[useCollection()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,31 +36,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 20 edges to [[_COMMUNITY_Community 19]]
+- 14 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 - 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[motion.ts]] - degree 30, connects to 18 communities
-- [[Scale.tsx]] - degree 21, connects to 7 communities
-- [[Scale()]] - degree 11, connects to 2 communities
-- [[EASE_SHEET]] - degree 3, connects to 2 communities
-- [[SPRING_SETTLE]] - degree 3, connects to 2 communities
+- [[MyCollectionScreen()]] - degree 30, connects to 14 communities
+- [[collection.ts]] - degree 36, connects to 9 communities
+- [[add()_5]] - degree 7, connects to 3 communities
+- [[read()_1]] - degree 9, connects to 2 communities
+- [[useCollection()]] - degree 7, connects to 2 communities

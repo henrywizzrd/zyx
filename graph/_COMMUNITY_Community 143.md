@@ -23,7 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[GlobeHandle]] - degree 7, connects to 1 community
+- [[GlobeHandle]] - degree 7, connects to 2 communities

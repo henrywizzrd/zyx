@@ -1,19 +1,19 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 4"
+community: "Community 10"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_10
 ---
 
 # greyTile()
 
 ## Connections
 - [[AttachThumb()]] - `calls` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
+- [[CoverBox()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[Piece()_1]] - `calls` [EXTRACTED]
@@ -24,8 +24,8 @@ tags:
 - [[RecentCard.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
-- [[cover()_1]] - `calls` [EXTRACTED]
+- [[cover()]] - `calls` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_10

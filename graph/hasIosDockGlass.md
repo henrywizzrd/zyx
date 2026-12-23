@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 94"
+community: "Community 41"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_41
 ---
 
 # hasIosDockGlass
@@ -15,4 +15,4 @@ tags:
 - [[Glass.tsx]] - `contains` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_41

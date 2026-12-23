@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 30"
-location: "L145"
+community: "Community 24"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_24
 ---
 
 # Status
 
 ## Connections
-- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_24

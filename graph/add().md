@@ -1,23 +1,18 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 13"
-location: "L125"
+community: "Community 107"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_107
 ---
 
 # add()
 
 ## Connections
-- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
-- [[addToCollection()]] - `calls` [EXTRACTED]
-- [[getCollection()]] - `calls` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[hapticTick()]] - `calls` [EXTRACTED]
-- [[itemKey()]] - `calls` [EXTRACTED]
-- [[removeFromCollection()]] - `calls` [EXTRACTED]
+- [[Scanner()]] - `contains` [EXTRACTED]
+- [[setFollow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_107

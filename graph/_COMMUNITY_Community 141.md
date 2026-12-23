@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[f()_4]] - code - src/theme/effects/scenes.ts
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_3]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,12 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[scenes.ts]] - degree 8, connects to 2 communities
-- [[auroraSkySvg()]] - degree 5, connects to 2 communities
-- [[meteorSkySvg()]] - degree 5, connects to 2 communities
-- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
-- [[PETAL_PATH]] - degree 2, connects to 1 community
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/looks.ts"
 type: "code"
-community: "Community 51"
+community: "Community 26"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_26
 ---
 
 # SIDEWAYS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[looks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_26

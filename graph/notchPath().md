@@ -1,21 +1,18 @@
 ---
-source_file: "src/components/kit/notch.ts"
+source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 57"
-location: "L6"
+community: "Community 21"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_21
 ---
 
 # notchPath()
 
 ## Connections
-- [[CardFrame.tsx]] - `imports` [EXTRACTED]
-- [[Inside()]] - `calls` [EXTRACTED]
-- [[ProfileHeroCard()]] - `calls` [EXTRACTED]
-- [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
-- [[notch.ts]] - `contains` [EXTRACTED]
+- [[LoopPost]] - `calls` [EXTRACTED]
+- [[LoopPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_21

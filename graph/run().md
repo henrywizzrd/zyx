@@ -1,20 +1,20 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 106"
-location: "L178"
+community: "Community 0"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_0
 ---
 
 # run()
 
 ## Connections
-- [[editImage()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[engineSetMode()]] - `calls` [EXTRACTED]
+- [[engineSetReverb()]] - `calls` [EXTRACTED]
+- [[engineSetSpeed()]] - `calls` [EXTRACTED]
+- [[scheduleCommit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_0

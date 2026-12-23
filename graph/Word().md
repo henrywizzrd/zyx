@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Letter()]] - `calls` [EXTRACTED]
-- [[Row()_1]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_22

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Flow.tsx]] - `imports` [EXTRACTED]
 - [[about.ts]] - `contains` [EXTRACTED]
-- [[finish()_2]] - `calls` [EXTRACTED]
+- [[finish()_1]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[pushAbout()]] - `calls` [EXTRACTED]
 - [[setCountry()]] - `calls` [EXTRACTED]

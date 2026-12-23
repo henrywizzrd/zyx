@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[CloseZone()]] - `calls` [EXTRACTED]
-- [[Cover()]] - `calls` [EXTRACTED]
+- [[Cover()_1]] - `calls` [EXTRACTED]
 - [[CtlBtn()]] - `calls` [EXTRACTED]
 - [[LikePop()]] - `calls` [EXTRACTED]
 - [[LookBody]] - `calls` [EXTRACTED]

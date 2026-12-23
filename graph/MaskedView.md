@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/components/FadeBottom.tsx"
 type: "code"
-community: "Community 10"
-location: "L45"
+community: "Community 11"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_11
 ---
 
 # MaskedView
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
-- [[BubbleSkin()]] - `calls` [EXTRACTED]
+- [[FadeBottom()]] - `calls` [EXTRACTED]
+- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_11

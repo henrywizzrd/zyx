@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/bench.ts"
+source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 55"
-location: "L22"
+community: "Community 86"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_86
 ---
 
 # state
 
 ## Connections
-- [[bench.ts]] - `contains` [EXTRACTED]
+- [[sleepTimer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_86

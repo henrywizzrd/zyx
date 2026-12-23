@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SkinFill.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 52"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_52
 ---
 
 # SkinKind
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[SkinFill.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_52

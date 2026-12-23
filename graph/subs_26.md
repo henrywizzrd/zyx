@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/vinylFlags.ts"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 82"
-location: "L26"
+community: "Community 92"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_92
 ---
 
 # subs
 
 ## Connections
-- [[vinylFlags.ts]] - `contains` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_92

@@ -8,46 +8,46 @@ members: 40
 **Members:** 40 nodes
 
 ## Members
-- [[dot-run()_2]] - code - src/components/CenterMenu.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[Sheet()_1]] - code - src/components/GlassWarning.tsx
-- [[TextInput()]] - code - src/components/T.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[close()_3]] - code - src/components/kit/Popup.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()]] - code - src/components/kit/Popup.tsx
-- [[fold()_2]] - code - src/components/CountryPicker.tsx
-- [[gone()]] - code - src/components/kit/Popup.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[nameOf()]] - code - src/components/GlassWarning.tsx
-- [[ref_expo_clipboard]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[set()_4]] - code - src/components/QrSheet.tsx
-- [[share()_1]] - code - src/components/QrSheet.tsx
-- [[styles_70]] - code - src/components/CountryPicker.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
-- [[subs_17]] - code - src/components/QrSheet.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[useCountry()]] - code - src/data/country.ts
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[CardFrame]] - code - src/data/frames.ts
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_IDS]] - code - src/data/frames.ts
+- [[FREE_FRAMES]] - code - src/data/frames.ts
+- [[FrameFx]] - code - src/data/frames.ts
+- [[IMG]] - code - src/data/frames.ts
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
+- [[Swing]] - code - src/data/frames.ts
+- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
+- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
+- [[current_1]] - code - src/data/frames.ts
+- [[frames.ts]] - code - src/data/frames.ts
+- [[ref_assets_frames_christmas_216_webp]] - concept
+- [[ref_assets_frames_christmas_486_webp]] - concept
+- [[ref_assets_frames_christmas_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
+- [[ref_assets_frames_christmas_card_mid_webp]] - concept
+- [[ref_assets_frames_christmas_card_sock_webp]] - concept
+- [[ref_assets_frames_christmas_card_top_webp]] - concept
+- [[ref_assets_frames_fx_butterfly_webp]] - concept
+- [[ref_assets_frames_fx_glow_png]] - concept
+- [[ref_assets_frames_fx_petal_png]] - concept
+- [[ref_assets_frames_fx_sleigh_webp]] - concept
+- [[ref_assets_frames_fx_star_png]] - concept
+- [[ref_assets_frames_golden_laurel_192_webp]] - concept
+- [[ref_assets_frames_golden_laurel_432_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
+- [[ref_assets_frames_white_rose_216_webp]] - concept
+- [[ref_assets_frames_white_rose_486_webp]] - concept
+- [[subs_10]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,53 +57,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 73]]
-- 12 edges to [[_COMMUNITY_Community 42]]
-- 11 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 8]]
-- 10 edges to [[_COMMUNITY_Community 28]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 27]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 116]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 9 edges to [[_COMMUNITY_Community 81]]
+- 8 edges to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[TextInput()]] - degree 46, connects to 20 communities
-- [[QrSheet.tsx]] - degree 41, connects to 18 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 9 communities
-- [[PopupSheet()]] - degree 24, connects to 9 communities
-- [[PopButtons()]] - degree 19, connects to 7 communities
+- [[frames.ts]] - degree 69, connects to 11 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[Swing]] - degree 2, connects to 1 community
+- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
+- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community

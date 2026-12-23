@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 21"
+community: "Community 14"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_14
 ---
 
 # ytmusic()
@@ -52,7 +52,7 @@ tags:
 - [[look()_2]] - `calls` [EXTRACTED]
 - [[matchTrack()]] - `calls` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
-- [[play()_2]] - `calls` [EXTRACTED]
+- [[play()]] - `calls` [EXTRACTED]
 - [[playGenre()]] - `calls` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
 - [[resolveUrl()]] - `calls` [EXTRACTED]
@@ -66,4 +66,4 @@ tags:
 - [[warmUp()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_14

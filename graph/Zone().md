@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 50"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_50
 ---
 
 # Zone()
@@ -16,4 +16,4 @@ tags:
 - [[pages.tsx]] - `contains` [EXTRACTED]
 - [[put()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_50

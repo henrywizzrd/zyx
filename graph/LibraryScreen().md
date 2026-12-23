@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 4"
-location: "L152"
+community: "Community 13"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_13
 ---
 
 # LibraryScreen()
@@ -26,7 +26,7 @@ tags:
 - [[Image()]] - `calls` [EXTRACTED]
 - [[LAND_LEFT()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[PopCard()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
@@ -54,12 +54,12 @@ tags:
 - [[getMyFollowingCount()]] - `calls` [EXTRACTED]
 - [[hasDownloads()]] - `contains` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
-- [[lum()_2]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 - [[matches()]] - `contains` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `calls` [EXTRACTED]
-- [[open()_6]] - `contains` [EXTRACTED]
+- [[open()_4]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
 - [[openLib2Menu()]] - `contains` [EXTRACTED]
@@ -70,8 +70,11 @@ tags:
 - [[renderItems()]] - `contains` [EXTRACTED]
 - [[reorderSubset()]] - `contains` [EXTRACTED]
 - [[saveCroppedCover()]] - `calls` [EXTRACTED]
+- [[savedView()]] - `calls` [EXTRACTED]
 - [[scanQr()]] - `calls` [EXTRACTED]
+- [[setFilter()]] - `contains` [EXTRACTED]
 - [[setOnlyDownloaded()]] - `calls` [EXTRACTED]
+- [[setSort()]] - `contains` [EXTRACTED]
 - [[shareMine()]] - `contains` [EXTRACTED]
 - [[shortSubOf()]] - `contains` [EXTRACTED]
 - [[showSection()]] - `contains` [EXTRACTED]
@@ -103,4 +106,4 @@ tags:
 - [[viewIcon()]] - `contains` [EXTRACTED]
 - [[withAlpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_13

@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/kit/SleepRuler.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 50"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_50
 ---
 
 # clock()
 
 ## Connections
-- [[SleepBody()]] - `calls` [EXTRACTED]
-- [[SleepRuler.tsx]] - `contains` [EXTRACTED]
+- [[SleepPage()]] - `calls` [EXTRACTED]
+- [[SleepValue()]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_50

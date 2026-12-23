@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonBlock.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 59"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_59
 ---
 
 # Foot()
@@ -15,4 +15,4 @@ tags:
 - [[ToonBlock()]] - `calls` [EXTRACTED]
 - [[ToonBlock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_59

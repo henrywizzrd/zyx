@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 85"
-location: "L58"
+community: "Community 99"
+location: "L250"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_99
 ---
 
 # close()
 
 ## Connections
-- [[ReactMenu()]] - `contains` [EXTRACTED]
+- [[PopupSheet()]] - `contains` [EXTRACTED]
+- [[leave()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_99

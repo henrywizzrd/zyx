@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 67"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_26
 ---
 
 # SettingsLook.tsx
@@ -21,7 +21,7 @@ tags:
 - [[IconPreview()]] - `contains` [EXTRACTED]
 - [[LOOK_NAME]] - `imports` [EXTRACTED]
 - [[LookTiles()]] - `contains` [EXTRACTED]
-- [[Mini()_1]] - `contains` [EXTRACTED]
+- [[Mini()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_THEME_NAMES]] - `imports` [EXTRACTED]
 - [[PlayerPreview()]] - `contains` [EXTRACTED]
@@ -55,10 +55,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_88]] - `contains` [EXTRACTED]
+- [[styles_43]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_26

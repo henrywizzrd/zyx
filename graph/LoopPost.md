@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 21"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_21
 ---
 
 # LoopPost
@@ -23,7 +23,7 @@ tags:
 - [[Image()]] - `calls` [EXTRACTED]
 - [[InlineComments()]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `contains` [EXTRACTED]
-- [[MaskView_2]] - `calls` [EXTRACTED]
+- [[MaskView]] - `calls` [EXTRACTED]
 - [[PersonPopup()]] - `calls` [EXTRACTED]
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
@@ -35,10 +35,10 @@ tags:
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[face()]] - `calls` [EXTRACTED]
+- [[face()_1]] - `calls` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
-- [[notchPath()_1]] - `calls` [EXTRACTED]
+- [[notchPath()]] - `calls` [EXTRACTED]
 - [[renderPost()]] - `calls` [EXTRACTED]
 - [[setLike()]] - `calls` [EXTRACTED]
 - [[setRepost()]] - `calls` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_21

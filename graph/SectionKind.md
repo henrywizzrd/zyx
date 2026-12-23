@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 85"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_85
 ---
 
 # SectionKind
@@ -15,4 +15,4 @@ tags:
 - [[Nav.tsx]] - `contains` [EXTRACTED]
 - [[SectionScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_85

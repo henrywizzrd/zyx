@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/LibrarySwitch.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 39"
-location: "L168"
+community: "Community 49"
+location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_49
 ---
 
 # styles
 
 ## Connections
-- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_49

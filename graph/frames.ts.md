@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 43"
+community: "Community 40"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_40
 ---
 
 # frames.ts
@@ -76,10 +76,10 @@ tags:
 - [[ref_assets_frames_white_rose_216_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_frames_white_rose_486_webp]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
-- [[subs_19]] - `contains` [EXTRACTED]
+- [[subs_10]] - `contains` [EXTRACTED]
 - [[useFrame()_1]] - `contains` [EXTRACTED]
 - [[usesLargeFrame()]] - `contains` [EXTRACTED]
 - [[variant.ts]] - `re_exports` [EXTRACTED]
 - [[wearFrame()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_40

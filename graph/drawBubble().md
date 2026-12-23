@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/ocean.ts"
 type: "code"
-community: "Community 56"
+community: "Community 72"
 location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_72
 ---
 
 # drawBubble()
@@ -18,4 +18,4 @@ tags:
 - [[OceanCanvas()]] - `calls` [EXTRACTED]
 - [[ocean.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_72

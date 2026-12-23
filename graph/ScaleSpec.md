@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 18"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_18
 ---
 
 # ScaleSpec
@@ -16,4 +16,4 @@ tags:
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[Scale.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_18

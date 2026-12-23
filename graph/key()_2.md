@@ -1,20 +1,19 @@
 ---
-source_file: "src/data/social.ts"
+source_file: "src/music/genreCache.ts"
 type: "code"
-community: "Community 74"
-location: "L55"
+community: "Community 37"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_37
 ---
 
 # key()
 
 ## Connections
-- [[currentAccount()]] - `calls` [EXTRACTED]
-- [[readPosts()]] - `calls` [EXTRACTED]
-- [[social.ts]] - `contains` [EXTRACTED]
-- [[writePosts()]] - `calls` [EXTRACTED]
+- [[cachedGenre()]] - `calls` [EXTRACTED]
+- [[genreCache.ts]] - `contains` [EXTRACTED]
+- [[loadGenre()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_37

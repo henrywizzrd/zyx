@@ -33,9 +33,9 @@ tags:
 - [[set()_5]] - `contains` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `imports` [EXTRACTED]
 - [[sleep()]] - `contains` [EXTRACTED]
-- [[state_3]] - `contains` [EXTRACTED]
+- [[state_2]] - `contains` [EXTRACTED]
 - [[subs_20]] - `contains` [EXTRACTED]
-- [[sweep()]] - `contains` [EXTRACTED]
+- [[sweep()_1]] - `contains` [EXTRACTED]
 - [[targets]] - `contains` [EXTRACTED]
 - [[useBench()]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 13"
+community: "Community 93"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_93
 ---
 
 # CollectionList
@@ -15,4 +15,4 @@ tags:
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[collection.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_93

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 74"
+community: "Community 104"
 location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_104
 ---
 
 # syncPosts()
@@ -17,9 +17,9 @@ tags:
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[isServerId()]] - `calls` [EXTRACTED]
 - [[readPosts()]] - `calls` [EXTRACTED]
-- [[sb()_8]] - `calls` [EXTRACTED]
+- [[sb()]] - `calls` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 - [[uploadPost()]] - `calls` [EXTRACTED]
 - [[writePosts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_104

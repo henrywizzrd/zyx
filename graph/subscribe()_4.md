@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/appGate.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 80"
-location: "L130"
+community: "Community 52"
+location: "L64"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_80
+  - graphify/INFERRED
+  - community/Community_52
 ---
 
 # subscribe()
 
 ## Connections
-- [[appGate.ts]] - `contains` [EXTRACTED]
-- [[useAppGate()]] - `indirect_call` [INFERRED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[useBlurLevel()]] - `indirect_call` [INFERRED]
+- [[useBlurPick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/INFERRED #community/Community_52

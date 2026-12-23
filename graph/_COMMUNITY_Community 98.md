@@ -8,23 +8,23 @@ members: 17
 **Members:** 17 nodes
 
 ## Members
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[EYES_1]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_3]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[MIME]] - code - scripts/ci/lab-publish.js
+- [[asset()]] - code - scripts/ci/lab-publish.js
+- [[b64url()]] - code - scripts/ci/lab-publish.js
+- [[crypto]] - code - scripts/ci/lab-publish.js
+- [[current()]] - code - scripts/ci/lab-publish.js
+- [[db_2]] - code - scripts/ci/lab-publish.js
+- [[expoClient]] - code - scripts/ci/lab-publish.js
+- [[fs_7]] - code - scripts/ci/lab-publish.js
+- [[keysOf()]] - code - scripts/ci/lab-publish.js
+- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
+- [[meta]] - code - scripts/ci/lab-publish.js
+- [[path_3]] - code - scripts/ci/lab-publish.js
+- [[publicUrl()]] - code - scripts/ci/lab-publish.js
+- [[put()_1]] - code - scripts/ci/lab-publish.js
+- [[ref_crypto]] - concept
+- [[unchanged()]] - code - scripts/ci/lab-publish.js
+- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,27 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
-- [[fxClock.ts]] - degree 10, connects to 7 communities
-- [[AlexFlat.tsx]] - degree 23, connects to 6 communities
-- [[Alex()]] - degree 12, connects to 6 communities
-- [[tabFade.ts]] - degree 7, connects to 4 communities
-- [[AlexMood]] - degree 6, connects to 4 communities
+- [[lab-publish.js]] - degree 19, connects to 3 communities

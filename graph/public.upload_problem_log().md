@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/013_log_limits.sql"
 type: "code"
-community: "Community 105"
+community: "Community 106"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_106
 ---
 
 # public.upload_problem_log()
@@ -18,4 +18,4 @@ tags:
 - [[device_logs]] - `writes_to` [EXTRACTED]
 - [[public.device_logs]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_106

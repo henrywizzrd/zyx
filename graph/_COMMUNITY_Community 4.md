@@ -1,91 +1,93 @@
 ---
 type: community
-members: 78
+members: 80
 ---
 
 # Community 4
 
-**Members:** 78 nodes
+**Members:** 80 nodes
 
 ## Members
-- [[dot-run()_1]] - code - src/components/ActionSheet.tsx
-- [[AddHero()]] - code - src/screens/LibraryScreen.tsx
-- [[CoverBox()_1]] - code - src/screens/LibraryScreen.tsx
-- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
-- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
-- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
-- [[Filter_1]] - code - src/screens/LibraryScreen.tsx
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
-- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
-- [[GreyBox()]] - code - src/components/kit/Img.tsx
-- [[Image()]] - code - src/components/kit/Img.tsx
-- [[Img.tsx]] - code - src/components/kit/Img.tsx
-- [[Item_2]] - code - src/screens/LibraryScreen.tsx
-- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
-- [[MaskedView_8]] - code - src/screens/LibraryScreen.tsx
-- [[MyPlaylists()_1]] - code - src/screens/HomeScreen.tsx
-- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
-- [[PLANE_D]] - code - src/components/feed/LoopPost.tsx
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[SheetAction]] - code - src/components/ActionSheet.tsx
-- [[SmartImage()]] - code - src/components/Cover.tsx
-- [[Sort]] - code - src/screens/LibraryScreen.tsx
-- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
-- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
-- [[cover()_1]] - code - src/screens/HomeScreen.tsx
-- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
-- [[greyOn()]] - code - src/components/kit/Img.tsx
-- [[greyTile()]] - code - src/theme/skin.ts
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[iconCover()]] - code - src/screens/HomeScreen.tsx
-- [[isMinimal()]] - code - src/theme/skin.ts
-- [[libSubs]] - code - src/nav/homeEvents.ts
-- [[lum()_2]] - code - src/screens/LibraryScreen.tsx
-- [[matches()]] - code - src/screens/LibraryScreen.tsx
-- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[open()_6]] - code - src/screens/LibraryScreen.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
-- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[popThumb()]] - code - src/theme/pop.ts
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[side()]] - code - src/screens/LibraryScreen.tsx
-- [[styles_67]] - code - src/components/FollowerStack.tsx
-- [[styles_68]] - code - src/components/kit/Img.tsx
-- [[styles_69]] - code - src/screens/LibraryScreen.tsx
-- [[subs_16]] - code - src/nav/homeEvents.ts
-- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[tabSubs]] - code - src/nav/homeEvents.ts
-- [[tap()_1]] - code - src/screens/LibraryScreen.tsx
-- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
-- [[withAlpha()]] - code - src/screens/LibraryScreen.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[Edge]] - code - src/theme/types.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[ICONS]] - code - src/components/FloatingDock.tsx
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MaskedView_9]] - code - src/components/Glass.tsx
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Origin]] - code - src/components/FloatingDock.tsx
+- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
+- [[Position]] - code - src/theme/types.ts
+- [[Rect]] - code - src/components/layout.ts
+- [[Rect_1]] - code - src/components/useDraggable.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[TabIcon()]] - code - src/components/TabIcon.tsx
+- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
+- [[Target]] - code - src/components/useDraggable.ts
+- [[VinylIcon()]] - code - src/components/TabIcon.tsx
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[circle()]] - code - src/components/TabIcon.tsx
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detach()]] - code - src/components/FloatingDock.tsx
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[finish()_5]] - code - src/components/useDraggable.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[open()_8]] - code - src/components/FloatingDock.tsx
+- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
+- [[out()]] - code - src/components/layout.ts
+- [[pick()_5]] - code - src/components/useDraggable.ts
+- [[place()_1]] - code - src/components/layout.ts
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[reset()]] - code - src/components/useDraggable.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[styles_57]] - code - src/components/FloatingDock.tsx
+- [[styles_58]] - code - src/components/MiniPlayer.tsx
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
+- [[withAlpha()_2]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -95,82 +97,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 0]]
-- 36 edges to [[_COMMUNITY_Community 20]]
-- 31 edges to [[_COMMUNITY_Community 8]]
-- 30 edges to [[_COMMUNITY_Community 9]]
-- 30 edges to [[_COMMUNITY_Community 14]]
-- 23 edges to [[_COMMUNITY_Community 28]]
-- 22 edges to [[_COMMUNITY_Community 24]]
-- 17 edges to [[_COMMUNITY_Community 31]]
-- 17 edges to [[_COMMUNITY_Community 16]]
-- 17 edges to [[_COMMUNITY_Community 34]]
-- 13 edges to [[_COMMUNITY_Community 53]]
-- 11 edges to [[_COMMUNITY_Community 21]]
-- 11 edges to [[_COMMUNITY_Community 6]]
-- 10 edges to [[_COMMUNITY_Community 73]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 9 edges to [[_COMMUNITY_Community 109]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 101]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 61]]
-- 7 edges to [[_COMMUNITY_Community 75]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 133]]
+- 28 edges to [[_COMMUNITY_Community 9]]
+- 15 edges to [[_COMMUNITY_Community 7]]
+- 13 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 61]]
+- 8 edges to [[_COMMUNITY_Community 59]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 41]]
 - 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 111]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 125]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[LibraryScreen.tsx]] - degree 188, connects to 51 communities
-- [[SmartImage()]] - degree 111, connects to 36 communities
-- [[LibraryScreen()]] - degree 90, connects to 31 communities
-- [[Image()]] - degree 63, connects to 23 communities
-- [[Img.tsx]] - degree 36, connects to 19 communities
+- [[FloatingDock.tsx]] - degree 86, connects to 37 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 14 communities
+- [[layout.ts]] - degree 47, connects to 12 communities
+- [[SnowLayer()]] - degree 25, connects to 12 communities
+- [[useDraggable.ts]] - degree 36, connects to 10 communities

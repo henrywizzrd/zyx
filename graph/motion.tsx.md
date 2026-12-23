@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_47
 ---
 
 # motion.tsx
@@ -30,10 +30,10 @@ tags:
 - [[runLoop()]] - `contains` [EXTRACTED]
 - [[setSliding()]] - `contains` [EXTRACTED]
 - [[subs_14]] - `contains` [EXTRACTED]
-- [[subscribe()_2]] - `contains` [EXTRACTED]
+- [[subscribe()_3]] - `contains` [EXTRACTED]
 - [[useAmbientOff()]] - `imports` [EXTRACTED]
 - [[usePageSliding()]] - `contains` [EXTRACTED]
 - [[useSliding()]] - `contains` [EXTRACTED]
 - [[useStill()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_47

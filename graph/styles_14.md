@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
 community: "Community 11"
-location: "L249"
+location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

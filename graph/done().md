@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 40"
-location: "L227"
+community: "Community 120"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_120
 ---
 
 # done()
 
 ## Connections
-- [[leave()]] - `contains` [EXTRACTED]
+- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[clamp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_120

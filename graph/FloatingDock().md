@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 91"
+community: "Community 4"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_4
 ---
 
 # FloatingDock()
@@ -17,7 +17,7 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[PlayerItem()]] - `calls` [EXTRACTED]
 - [[SnowLayer()]] - `calls` [EXTRACTED]
-- [[TabIcon()_1]] - `calls` [EXTRACTED]
+- [[TabIcon()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[computeLayout()]] - `calls` [EXTRACTED]
 - [[detachPlayer()]] - `contains` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[withAlpha()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_4

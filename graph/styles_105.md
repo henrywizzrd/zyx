@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
 community: "Community 9"
-location: "L913"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

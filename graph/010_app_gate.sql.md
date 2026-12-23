@@ -1,11 +1,11 @@
 ---
 source_file: "supabase/010_app_gate.sql"
 type: "code"
-community: "Community 153"
+community: "Community 151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_151
 ---
 
 # 010_app_gate.sql
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.app_gate]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_151

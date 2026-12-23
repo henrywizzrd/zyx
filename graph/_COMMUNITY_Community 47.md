@@ -1,49 +1,50 @@
 ---
 type: community
-members: 36
+members: 37
 ---
 
 # Community 47
 
-**Members:** 36 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[dot-set()_3]] - code - src/components/deck/pages.tsx
-- [[APath_1]] - code - src/components/deck/pages.tsx
-- [[Band]] - code - src/components/deck/pages.tsx
-- [[Bands()]] - code - src/components/deck/pages.tsx
-- [[EQ_FREQS]] - code - src/player/fxEngine.ts
-- [[EQ_MAX]] - code - src/player/fxEngine.ts
-- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
-- [[EqPage()]] - code - src/components/deck/pages.tsx
-- [[FadePage()]] - code - src/components/deck/pages.tsx
-- [[HALL_KEYS]] - code - src/player/fxEngine.ts
-- [[HallPage()]] - code - src/components/deck/pages.tsx
-- [[Left()]] - code - src/components/deck/pages.tsx
-- [[LeftAt()]] - code - src/components/deck/pages.tsx
-- [[LeftSong()]] - code - src/components/deck/pages.tsx
-- [[SleepOff()]] - code - src/components/deck/pages.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[Word()_1]] - code - src/components/deck/pages.tsx
-- [[Zone()]] - code - src/components/deck/pages.tsx
-- [[at()_3]] - code - src/components/deck/pages.tsx
-- [[big()]] - code - src/components/deck/pages.tsx
-- [[clock()_1]] - code - src/components/deck/pages.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/deck/pages.tsx
-- [[pages.tsx]] - code - src/components/deck/pages.tsx
-- [[put()]] - code - src/components/deck/pages.tsx
-- [[ramp()]] - code - src/components/deck/pages.tsx
-- [[resetHall()]] - code - src/player/fxEngine.ts
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[signed()]] - code - src/components/deck/pages.tsx
-- [[styles_75]] - code - src/components/deck/pages.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[x()]] - code - src/components/deck/pages.tsx
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[GREY_DARK]] - code - src/components/WrapPill.tsx
+- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[Stage_1]] - code - src/components/playerStage.ts
+- [[Star()_1]] - code - src/components/WrapPill.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[Who]] - code - src/nav/motion.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[listeners_6]] - code - src/components/playerStage.ts
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[open()_10]] - code - src/components/WrapPill.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[styles_63]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_64]] - code - src/components/WrapPill.tsx
+- [[subs_14]] - code - src/nav/motion.tsx
+- [[subscribe()_2]] - code - src/components/playerStage.ts
+- [[subscribe()_3]] - code - src/nav/motion.tsx
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[useSliding()]] - code - src/nav/motion.tsx
+- [[useStill()]] - code - src/nav/motion.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,26 +54,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 23]]
-- 13 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 9 edges to [[_COMMUNITY_Community 59]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 36]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 14]]
 - 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[pages.tsx]] - degree 62, connects to 15 communities
-- [[Word()_1]] - degree 10, connects to 4 communities
-- [[FadePage()]] - degree 8, connects to 4 communities
-- [[SleepPage()]] - degree 12, connects to 3 communities
-- [[EqPage()]] - degree 12, connects to 2 communities
+- [[ToonSnow.tsx]] - degree 32, connects to 14 communities
+- [[WrapPill.tsx]] - degree 31, connects to 13 communities
+- [[motion.tsx]] - degree 23, connects to 7 communities
+- [[WrapPill()]] - degree 12, connects to 5 communities
+- [[useStill()]] - degree 12, connects to 4 communities

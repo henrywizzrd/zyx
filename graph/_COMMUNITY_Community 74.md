@@ -1,38 +1,37 @@
 ---
 type: community
-members: 25
+members: 24
 ---
 
 # Community 74
 
-**Members:** 25 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[Attachment]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[POST_MAX]] - code - src/data/social.ts
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_8]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[styles_92]] - code - src/components/PostComposer.tsx
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[AText]] - code - src/components/T.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
+- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[LIVE_RED]] - code - src/components/RoomsPanel.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomPlaylist]] - code - src/data/rooms.ts
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[canCopy()]] - code - src/components/PopKit.tsx
+- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
+- [[copyText()]] - code - src/components/PopKit.tsx
+- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
+- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
+- [[label()]] - code - src/components/CreateRoomPopup.tsx
+- [[label()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[ref_expo_clipboard]] - concept
+- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[styles_89]] - code - src/screens/CreateRoomScreen.tsx
+- [[toggle()_3]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_4]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,43 +41,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 28]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 10 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 17 edges to [[_COMMUNITY_Community 64]]
+- 12 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 9 edges to [[_COMMUNITY_Community 75]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 100]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 78]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 101]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 59, connects to 29 communities
-- [[social.ts]] - degree 41, connects to 13 communities
-- [[AttachThumb()]] - degree 9, connects to 6 communities
-- [[deletePost()]] - degree 8, connects to 3 communities
-- [[Attachment]] - degree 5, connects to 3 communities
+- [[CreateRoomScreen.tsx]] - degree 69, connects to 30 communities
+- [[CreateRoomPopup.tsx]] - degree 48, connects to 25 communities
+- [[CreateRoomScreen()]] - degree 29, connects to 14 communities
+- [[CreateRoomPopup()]] - degree 27, connects to 12 communities
+- [[selectionAsync()]] - degree 15, connects to 9 communities

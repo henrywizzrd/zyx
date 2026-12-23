@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 9"
+community: "Community 63"
 location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_63
 ---
 
 # removeDownload()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
-- [[emit()_2]] - `calls` [EXTRACTED]
-- [[fs()_1]] - `calls` [EXTRACTED]
+- [[emit()_1]] - `calls` [EXTRACTED]
+- [[fs()_2]] - `calls` [EXTRACTED]
 - [[known()_1]] - `calls` [EXTRACTED]
-- [[quick()_1]] - `calls` [EXTRACTED]
+- [[quick()]] - `calls` [EXTRACTED]
 - [[removeAll()]] - `calls` [EXTRACTED]
 - [[setDownload()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_63

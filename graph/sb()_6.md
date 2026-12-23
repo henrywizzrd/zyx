@@ -1,23 +1,23 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 37"
-location: "L17"
+community: "Community 33"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_33
 ---
 
 # sb()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
-- [[ask()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[pushProfile()]] - `calls` [EXTRACTED]
+- [[removeRemote()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[useIsAdmin()]] - `calls` [EXTRACTED]
-- [[view()]] - `calls` [EXTRACTED]
+- [[syncProfile()]] - `calls` [EXTRACTED]
+- [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_33

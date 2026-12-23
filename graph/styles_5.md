@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/components/kit/PickCard.tsx"
 type: "code"
 community: "Community 10"
-location: "L319"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
+- [[PickCard.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,43 +1,44 @@
 ---
 type: community
-members: 30
+members: 31
 ---
 
 # Community 60
 
-**Members:** 30 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[Ask]] - code - src/components/GlassWarning.tsx
-- [[GlassWarning.tsx]] - code - src/components/GlassWarning.tsx
-- [[GlassWarningHost()]] - code - src/components/GlassWarning.tsx
-- [[PICKS]] - code - src/components/GlassWarning.tsx
-- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
-- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
-- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
-- [[Size]] - code - src/components/ScreenSize.tsx
-- [[SizeContext]] - code - src/components/ScreenSize.tsx
-- [[Style]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
-- [[beforeGlass()]] - code - src/components/GlassWarning.tsx
-- [[memoryGb()]] - code - src/components/GlassWarning.tsx
-- [[open()_10]] - code - src/components/GlassWarning.tsx
-- [[ref_assets_themes_cartoon_dark_webp]] - concept
-- [[ref_assets_themes_cartoon_light_webp]] - concept
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_glass_dark_webp]] - concept
-- [[ref_assets_themes_glass_light_webp]] - concept
-- [[ref_assets_themes_haze_dark_webp]] - concept
-- [[ref_assets_themes_haze_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[ref_assets_themes_pop_dark_webp]] - concept
-- [[ref_assets_themes_pop_light_webp]] - concept
-- [[shouldWarn()]] - code - src/components/GlassWarning.tsx
-- [[styles_82]] - code - src/components/GlassWarning.tsx
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[Airplay]] - code - src/components/deck/OutputChip.tsx
+- [[CASS_H]] - code - src/components/deck/Cassette.tsx
+- [[CASS_W]] - code - src/components/deck/Cassette.tsx
+- [[Cassette()]] - code - src/components/deck/Cassette.tsx
+- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[HUBS]] - code - src/components/deck/Cassette.tsx
+- [[Hub]] - code - src/components/deck/Cassette.tsx
+- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
+- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
+- [[Reels]] - code - src/components/deck/Cassette.tsx
+- [[Route]] - code - src/components/deck/OutputChip.tsx
+- [[Screw()]] - code - src/components/deck/Cassette.tsx
+- [[Shell]] - code - src/components/deck/Cassette.tsx
+- [[TEETH]] - code - src/components/deck/Cassette.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[bar()_2]] - code - src/components/deck/look.ts
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[f()_6]] - code - src/components/deck/look.ts
+- [[hsl()_1]] - code - src/components/deck/look.ts
+- [[hueOf()]] - code - src/components/deck/look.ts
+- [[look.ts]] - code - src/components/deck/look.ts
+- [[phone()]] - code - src/components/deck/OutputChip.tsx
+- [[ref_react_airplay]] - concept
+- [[strand()]] - code - src/components/deck/Cassette.tsx
+- [[styles_73]] - code - src/components/deck/Cassette.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,52 +48,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 3]]
+- 13 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 59]]
 - 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[ScreenSize.tsx]] - degree 38, connects to 28 communities
-- [[GlassWarning.tsx]] - degree 38, connects to 15 communities
-- [[ThemeShelf.tsx]] - degree 41, connects to 14 communities
-- [[shouldWarn()]] - degree 6, connects to 2 communities
-- [[GlassWarningHost()]] - degree 4, connects to 2 communities
+- [[OutputChip.tsx]] - degree 16, connects to 9 communities
+- [[look.ts]] - degree 21, connects to 8 communities
+- [[Cassette.tsx]] - degree 22, connects to 7 communities
+- [[DeckLook]] - degree 8, connects to 4 communities
+- [[OutputChip()]] - degree 8, connects to 4 communities

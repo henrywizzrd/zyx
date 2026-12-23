@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 57"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_57
 ---
 
 # Ambient.tsx
@@ -67,7 +67,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[rgb01()]] - `contains` [EXTRACTED]
-- [[rnd()_3]] - `contains` [EXTRACTED]
+- [[rnd()_1]] - `contains` [EXTRACTED]
 - [[scaled()]] - `contains` [EXTRACTED]
 - [[scenes.ts]] - `imports_from` [EXTRACTED]
 - [[sharedClock]] - `contains` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[whitePaint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_57

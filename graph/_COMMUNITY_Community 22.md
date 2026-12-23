@@ -1,62 +1,64 @@
 ---
 type: community
-members: 49
+members: 51
 ---
 
 # Community 22
 
-**Members:** 49 nodes
+**Members:** 51 nodes
 
 ## Members
 - [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
 - [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[DARK]] - code - src/screens/MinimalPlayer.tsx
-- [[LIGHT]] - code - src/screens/MinimalPlayer.tsx
+- [[BeachScene]] - code - src/screens/beachFlat.ts
 - [[Letter()]] - code - src/screens/BeachPlayer.tsx
-- [[MOVE_2]] - code - src/screens/MinimalPlayer.tsx
-- [[MinimalNowPlaying()]] - code - src/screens/MinimalPlayer.tsx
-- [[MinimalPlayer.tsx]] - code - src/screens/MinimalPlayer.tsx
-- [[Pal_2]] - code - src/screens/MinimalPlayer.tsx
-- [[Row()_1]] - code - src/screens/BeachPlayer.tsx
+- [[Map]] - code - src/screens/beachFlat.ts
+- [[POSES]] - code - src/screens/beachFlat.ts
+- [[Pt]] - code - src/screens/beachFlat.ts
+- [[Row()_3]] - code - src/screens/BeachPlayer.tsx
+- [[SURGE]] - code - src/screens/beachFlat.ts
+- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
+- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
+- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
 - [[Slider()]] - code - src/components/Slider.tsx
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
-- [[Timeline]] - code - src/screens/MinimalPlayer.tsx
+- [[Star()]] - code - src/screens/BeachPlayer.tsx
 - [[Volume]] - code - src/screens/HaloPlayer.tsx
-- [[Volume_1]] - code - src/screens/MinimalPlayer.tsx
 - [[VolumeBar]] - code - src/screens/NowPlayingScreen.tsx
 - [[Word()]] - code - src/screens/BeachPlayer.tsx
-- [[at()_1]] - code - src/components/Slider.tsx
+- [[arcFront()]] - code - src/screens/beachFlat.ts
+- [[at()]] - code - src/components/Slider.tsx
 - [[audio()]] - code - src/music/lazy.ts
-- [[btn()_1]] - code - src/screens/BeachPlayer.tsx
+- [[band()_1]] - code - src/screens/beachFlat.ts
+- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
+- [[btn()_2]] - code - src/screens/BeachPlayer.tsx
+- [[buildBeach()]] - code - src/screens/beachFlat.ts
 - [[change()]] - code - src/components/Slider.tsx
 - [[commit()]] - code - src/components/Slider.tsx
-- [[controls()_1]] - code - src/screens/MinimalPlayer.tsx
 - [[dots()]] - code - src/components/Slider.tsx
-- [[fmt()_3]] - code - src/screens/MinimalPlayer.tsx
-- [[gap()_1]] - code - src/screens/MinimalPlayer.tsx
-- [[hold()]] - code - src/components/Slider.tsx
-- [[icon()]] - code - src/screens/MinimalPlayer.tsx
+- [[foamShape()]] - code - src/screens/beachFlat.ts
+- [[hold()_1]] - code - src/components/Slider.tsx
+- [[lay()]] - code - src/screens/beachFlat.ts
 - [[line()]] - code - src/screens/BeachPlayer.tsx
+- [[lobes()]] - code - src/screens/beachFlat.ts
+- [[loop()]] - code - src/screens/beachFlat.ts
 - [[onVolume()]] - code - src/screens/BeachPlayer.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[picture()]] - code - src/screens/MinimalPlayer.tsx
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
 - [[rgb()]] - code - src/screens/BeachPlayer.tsx
+- [[rng()]] - code - src/screens/beachFlat.ts
+- [[same()]] - code - src/screens/beachFlat.ts
+- [[sandTitle()]] - code - src/screens/beachFlat.ts
+- [[shoreOf()]] - code - src/screens/beachFlat.ts
 - [[starPath()]] - code - src/screens/beachFlat.ts
-- [[styles_43]] - code - src/screens/BeachPlayer.tsx
-- [[styles_44]] - code - src/screens/MinimalPlayer.tsx
+- [[styles_37]] - code - src/screens/BeachPlayer.tsx
 - [[swellPhase()]] - code - src/screens/beachFlat.ts
+- [[swellShape()]] - code - src/screens/beachFlat.ts
 - [[tone()]] - code - src/screens/BeachPlayer.tsx
+- [[trace()]] - code - src/screens/beachFlat.ts
+- [[turn()]] - code - src/screens/beachFlat.ts
+- [[useCoverTint()]] - code - src/theme/coverTint.ts
 - [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[useFxMode()]] - code - src/player/fxEngine.ts
-- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
-- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
 - [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[useReverb()]] - code - src/player/fxEngine.ts
-- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[waterShape()]] - code - src/screens/beachFlat.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,51 +68,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 18]]
-- 24 edges to [[_COMMUNITY_Community 12]]
-- 13 edges to [[_COMMUNITY_Community 36]]
-- 11 edges to [[_COMMUNITY_Community 20]]
-- 10 edges to [[_COMMUNITY_Community 78]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 32]]
-- 7 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 122]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 24]]
+- 28 edges to [[_COMMUNITY_Community 3]]
+- 16 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 15]]
 - 5 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 136]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 86]]
 - 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 38]]
 
 ## Top bridge nodes
-- [[MinimalPlayer.tsx]] - degree 62, connects to 26 communities
-- [[BeachPlayer.tsx]] - degree 60, connects to 25 communities
-- [[BeachNowPlaying()]] - degree 34, connects to 11 communities
-- [[MinimalNowPlaying()]] - degree 27, connects to 11 communities
-- [[audio()]] - degree 28, connects to 9 communities
+- [[BeachPlayer.tsx]] - degree 60, connects to 20 communities
+- [[BeachNowPlaying()]] - degree 34, connects to 8 communities
+- [[audio()]] - degree 28, connects to 8 communities
+- [[useCoverTint()]] - degree 14, connects to 6 communities
+- [[Slider()]] - degree 19, connects to 5 communities

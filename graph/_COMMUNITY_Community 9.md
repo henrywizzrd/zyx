@@ -1,77 +1,82 @@
 ---
 type: community
-members: 64
+members: 69
 ---
 
 # Community 9
 
-**Members:** 64 nodes
+**Members:** 69 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[MaskedView_12]] - code - src/components/FadeBottom.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[Row_2]] - code - src/screens/CollectionScreen.tsx
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[Stagger()]] - code - src/components/Stagger.tsx
-- [[Stagger.tsx]] - code - src/components/Stagger.tsx
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[chip2()]] - code - src/screens/LibraryScreen.tsx
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_2]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()_1]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_8]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[popRow()_1]] - code - src/theme/pop.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()_1]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[squareRadius()]] - code - src/components/Glass.tsx
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_105]] - code - src/screens/CollectionScreen.tsx
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[dot-onPressIn()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDockLand.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[Cell()_4]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[DockGlyph()]] - code - src/components/DockIcons.tsx
+- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[FALLBACK_2]] - code - src/components/DockIcons.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[ICONS_1]] - code - src/components/DockIcons.tsx
+- [[Id]] - code - src/components/DockIcons.tsx
+- [[LABELS]] - code - src/components/FloatingDock.tsx
+- [[LENS_1]] - code - src/components/AppleDock.tsx
+- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
+- [[MiniLine()]] - code - src/components/AppleDock.tsx
+- [[SNAP]] - code - src/components/AppleDock.tsx
+- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
+- [[SNAP_2]] - code - src/components/ZyxDock.tsx
+- [[SQUISH_1]] - code - src/components/AppleDock.tsx
+- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
+- [[Tab_2]] - code - src/components/AppleDock.tsx
+- [[Tab_3]] - code - src/components/AppleDockLand.tsx
+- [[Tab_4]] - code - src/components/ZyxDock.tsx
+- [[TabId]] - code - src/theme/types.ts
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_2]] - code - src/components/AppleDock.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[contentInsets()]] - code - src/components/FloatingDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[glassShadow()]] - code - src/components/Glass.tsx
+- [[hasLiquidGlass]] - code - src/components/Glass.tsx
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_2]] - code - src/components/AppleDockLand.tsx
+- [[pick()_9]] - code - src/components/AppleDock.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[playerProgress]] - code - src/components/PlayerTransition.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[solidShadow()]] - code - src/components/Glass.tsx
+- [[squish()_1]] - code - src/components/AppleDock.tsx
+- [[squish()_2]] - code - src/components/AppleDockLand.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[styles_104]] - code - src/components/AppleDock.tsx
+- [[styles_105]] - code - src/components/AppleDockLand.tsx
+- [[styles_106]] - code - src/components/ZyxDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,65 +86,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 4]]
-- 27 edges to [[_COMMUNITY_Community 6]]
-- 19 edges to [[_COMMUNITY_Community 16]]
-- 19 edges to [[_COMMUNITY_Community 49]]
-- 18 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 21]]
-- 16 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 24]]
-- 9 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 39]]
-- 8 edges to [[_COMMUNITY_Community 31]]
-- 8 edges to [[_COMMUNITY_Community 77]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 76]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 109]]
+- 28 edges to [[_COMMUNITY_Community 4]]
+- 18 edges to [[_COMMUNITY_Community 10]]
+- 16 edges to [[_COMMUNITY_Community 18]]
+- 14 edges to [[_COMMUNITY_Community 38]]
+- 13 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Community 75]]
+- 10 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 59]]
+- 9 edges to [[_COMMUNITY_Community 53]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 128]]
 - 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 30]]
 - 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 62]]
 - 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 145, connects to 41 communities
-- [[CollectionScreen()]] - degree 70, connects to 22 communities
-- [[downloads.ts]] - degree 57, connects to 12 communities
-- [[squareRadius()]] - degree 35, connects to 12 communities
-- [[ReorderableScrollView()]] - degree 13, connects to 7 communities
+- [[glassShadow()]] - degree 49, connects to 24 communities
+- [[AppleDock.tsx]] - degree 72, connects to 23 communities
+- [[ZyxDock.tsx]] - degree 60, connects to 22 communities
+- [[AppleDockLand.tsx]] - degree 47, connects to 17 communities
+- [[AppleDock()]] - degree 34, connects to 12 communities

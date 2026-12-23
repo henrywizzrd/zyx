@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_29
 ---
 
 # FireplacePlayer.tsx
@@ -21,16 +21,18 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[Door()]] - `contains` [EXTRACTED]
-- [[FACE()_1]] - `contains` [EXTRACTED]
+- [[FACE()]] - `contains` [EXTRACTED]
 - [[FB]] - `contains` [EXTRACTED]
 - [[FLAME]] - `contains` [EXTRACTED]
 - [[FRONT]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
 - [[LOGS_AT]] - `contains` [EXTRACTED]
+- [[MoreDots.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PILLOW]] - `contains` [EXTRACTED]
 - [[PILLOWS_AT]] - `contains` [EXTRACTED]
 - [[PillowButton()]] - `contains` [EXTRACTED]
+- [[PlayerDots()]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
@@ -46,7 +48,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[candle()]] - `contains` [EXTRACTED]
 - [[capL()]] - `contains` [EXTRACTED]
-- [[clock()]] - `contains` [EXTRACTED]
+- [[clock()_1]] - `contains` [EXTRACTED]
 - [[fireByPull()]] - `imports` [EXTRACTED]
 - [[fireDoor]] - `imports` [EXTRACTED]
 - [[fireSolo]] - `imports` [EXTRACTED]
@@ -75,7 +77,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[styles_61]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 - [[tear()]] - `contains` [EXTRACTED]
 - [[useLyrics()]] - `imports` [EXTRACTED]
 - [[useNow()]] - `contains` [EXTRACTED]
@@ -85,4 +87,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_29

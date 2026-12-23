@@ -61,7 +61,7 @@ members: 54
 - [[ref_assets_alex_phones_ocean_510_webp]] - concept
 - [[ref_assets_alex_phones_shadow_126_webp]] - concept
 - [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_8]] - code - src/data/alex.ts
+- [[subs_5]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,15 +71,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 117]]
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 9 communities
+- [[alex.ts]] - degree 76, connects to 8 communities

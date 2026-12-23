@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 36"
-location: "L154"
+community: "Community 29"
+location: "L155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_29
 ---
 
 # CandleFlame()
@@ -16,4 +16,4 @@ tags:
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 - [[candle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_29

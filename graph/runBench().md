@@ -19,6 +19,6 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `calls` [EXTRACTED]
 - [[sleep()]] - `calls` [EXTRACTED]
-- [[sweep()]] - `calls` [EXTRACTED]
+- [[sweep()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

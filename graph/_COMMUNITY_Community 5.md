@@ -1,89 +1,90 @@
 ---
 type: community
-members: 76
+members: 77
 ---
 
 # Community 5
 
-**Members:** 76 nodes
+**Members:** 77 nodes
 
 ## Members
-- [[frameLayers.ts]] - code - src/data/frameLayers.ts
-- [[ref_assets_frames_white_rose_card_leaf0_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf10_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf11_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf12_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf13_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf14_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf15_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf16_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf17_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf18_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf19_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf1_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf20_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf21_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf22_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf23_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf24_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf25_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf26_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf27_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf28_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf29_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf2_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf30_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf31_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf32_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf33_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf3_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf4_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf5_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf6_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf7_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf8_webp]] - concept
-- [[ref_assets_frames_white_rose_card_leaf9_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose0_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose10_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose11_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose1_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose2_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose3_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose4_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose5_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose6_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose7_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose8_webp]] - concept
-- [[ref_assets_frames_white_rose_card_rose9_webp]] - concept
-- [[ref_assets_frames_white_rose_card_vine_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf0_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf10_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf11_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf12_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf13_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf1_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf2_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf3_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf4_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf5_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf6_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf7_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf8_webp]] - concept
-- [[ref_assets_frames_white_rose_leaf9_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_blush_0_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_blush_1_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_blush_2_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_white_0_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_white_1_webp]] - concept
-- [[ref_assets_frames_white_rose_petal_white_2_webp]] - concept
-- [[ref_assets_frames_white_rose_rose0_webp]] - concept
-- [[ref_assets_frames_white_rose_rose1_webp]] - concept
-- [[ref_assets_frames_white_rose_rose2_webp]] - concept
-- [[ref_assets_frames_white_rose_rose3_webp]] - concept
-- [[ref_assets_frames_white_rose_rose4_webp]] - concept
-- [[ref_assets_frames_white_rose_rose5_webp]] - concept
-- [[ref_assets_frames_white_rose_rose6_webp]] - concept
-- [[ref_assets_frames_white_rose_vine_webp]] - concept
+- [[Avatar()_1]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[Field()]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[Gap()_1]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin_1]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal_2]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()_2]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()]] - code - src/screens/WrapScreen.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[num()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()_3]] - code - src/screens/WrapScreen.tsx
+- [[setState()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state_1]] - code - src/screens/WrapScreen.tsx
+- [[subs_17]] - code - src/screens/WrapScreen.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()_1]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -93,9 +94,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[frameLayers.ts]] - degree 83, connects to 3 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 18 communities
+- [[WrapHost()]] - degree 10, connects to 4 communities
+- [[Cabin()]] - degree 28, connects to 2 communities
+- [[Boarding()]] - degree 20, connects to 1 community
+- [[MostFlown()]] - degree 20, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 36"
-location: "L197"
+community: "Community 29"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_29
 ---
 
 # FireplaceNowPlaying()
@@ -15,21 +15,22 @@ tags:
 - [[CandleFlame()]] - `calls` [EXTRACTED]
 - [[CloseZone()]] - `calls` [EXTRACTED]
 - [[Door()]] - `calls` [EXTRACTED]
-- [[FACE()_1]] - `calls` [EXTRACTED]
+- [[FACE()]] - `calls` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 - [[LookBody]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[PlayerDots()]] - `calls` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[along()]] - `contains` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
-- [[btn()_4]] - `contains` [EXTRACTED]
+- [[at()_1]] - `contains` [EXTRACTED]
+- [[btn()_3]] - `contains` [EXTRACTED]
 - [[capL()]] - `calls` [EXTRACTED]
 - [[carved()]] - `contains` [EXTRACTED]
 - [[carvedPlain()]] - `contains` [EXTRACTED]
-- [[clock()]] - `calls` [EXTRACTED]
+- [[clock()_1]] - `calls` [EXTRACTED]
 - [[fireByPull()]] - `calls` [EXTRACTED]
 - [[fitLine()]] - `calls` [EXTRACTED]
 - [[flames()]] - `calls` [EXTRACTED]
@@ -38,7 +39,7 @@ tags:
 - [[lacks()]] - `calls` [EXTRACTED]
 - [[ref_assets_fonts_zyxhand_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxtoon_black_ttf]] - `imports_from` [EXTRACTED]
-- [[release()_2]] - `contains` [EXTRACTED]
+- [[release()]] - `contains` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
 - [[useNow()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
@@ -47,4 +48,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_29

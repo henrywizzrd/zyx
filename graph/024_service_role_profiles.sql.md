@@ -1,13 +1,13 @@
 ---
 source_file: "supabase/024_service_role_profiles.sql"
 type: "code"
-community: "Community 156"
+community: "Community 154"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_154
 ---
 
 # 024_service_role_profiles.sql
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_154

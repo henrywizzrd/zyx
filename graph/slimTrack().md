@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 68"
+community: "Community 32"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_32
 ---
 
 # slimTrack()
@@ -16,4 +16,4 @@ tags:
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[tracksOfLocal()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_32

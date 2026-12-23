@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 21"
-location: "L152"
+community: "Community 14"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_14
 ---
 
 # SearchScreen()
@@ -19,7 +19,8 @@ tags:
 - [[GenreTile()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
 - [[MaskedView_6]] - `calls` [EXTRACTED]
-- [[Pulse()_1]] - `calls` [EXTRACTED]
+- [[Pulse()]] - `calls` [EXTRACTED]
+- [[RowDots()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchFocus()]] - `calls` [EXTRACTED]
 - [[SearchRail()]] - `calls` [EXTRACTED]
@@ -31,7 +32,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[blurSearch()]] - `contains` [EXTRACTED]
-- [[clear()_1]] - `contains` [EXTRACTED]
+- [[clear()]] - `contains` [EXTRACTED]
 - [[fmtLong()]] - `calls` [EXTRACTED]
 - [[getResults()]] - `calls` [EXTRACTED]
 - [[getSuggest()]] - `calls` [EXTRACTED]
@@ -73,4 +74,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,35 +1,34 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 81
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
-- [[CropRect_1]] - code - src/components/CoverCropper.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[Modal()]] - code - src/components/kit/Modal.tsx
-- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
-- [[SPRING_6]] - code - src/components/CoverCropper.tsx
-- [[band()_1]] - code - src/components/CoverCropper.tsx
-- [[begin()_2]] - code - src/components/CoverCropper.tsx
-- [[clamp()_1]] - code - src/components/CoverCropper.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[done()_1]] - code - src/components/CoverCropper.tsx
-- [[draw()_1]] - code - src/components/CoverCropper.tsx
-- [[end()_1]] - code - src/components/CoverCropper.tsx
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[settle()_3]] - code - src/components/CoverCropper.tsx
-- [[styles_102]] - code - src/components/CoverCropper.tsx
-- [[subs_25]] - code - src/components/AudioModeSheet.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[frameScale()]] - code - src/data/frames.ts
+- [[place()_2]] - code - src/components/AvatarFrame.tsx
+- [[run()_4]] - code - src/components/fxClock.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,45 +38,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 123]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 11 edges to [[_COMMUNITY_Community 65]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[Modal()]] - degree 43, connects to 22 communities
-- [[Modal.tsx]] - degree 25, connects to 18 communities
-- [[CoverCropper.tsx]] - degree 25, connects to 14 communities
-- [[CoverCropper()]] - degree 17, connects to 6 communities
-- [[AudioModeSheet.tsx]] - degree 17, connects to 6 communities
+- [[AvatarFrame.tsx]] - degree 41, connects to 10 communities
+- [[useFxClock()]] - degree 10, connects to 3 communities
+- [[frameScale()]] - degree 5, connects to 2 communities
+- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community
+- [[LayeredFrameView()]] - degree 5, connects to 1 community

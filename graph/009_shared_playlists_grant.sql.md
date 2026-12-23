@@ -1,13 +1,13 @@
 ---
 source_file: "supabase/009_shared_playlists_grant.sql"
 type: "code"
-community: "Community 155"
+community: "Community 153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_153
 ---
 
 # 009_shared_playlists_grant.sql
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_153

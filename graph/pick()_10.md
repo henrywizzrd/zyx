@@ -1,21 +1,19 @@
 ---
-source_file: "src/components/ReactButton.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 85"
-location: "L128"
+community: "Community 95"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_95
 ---
 
 # pick()
 
 ## Connections
-- [[ReactButton()]] - `contains` [EXTRACTED]
-- [[cacheSet()]] - `calls` [EXTRACTED]
-- [[popIcon()]] - `calls` [EXTRACTED]
-- [[reactionEmoji()]] - `calls` [EXTRACTED]
-- [[sendReaction()]] - `calls` [EXTRACTED]
+- [[AuthScreen()]] - `contains` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[errText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_95

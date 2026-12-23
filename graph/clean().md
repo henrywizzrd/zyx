@@ -1,19 +1,20 @@
 ---
-source_file: "src/player/crossfade.ts"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 23"
-location: "L16"
+community: "Community 18"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_18
 ---
 
 # clean()
 
 ## Connections
-- [[apply()_1]] - `calls` [EXTRACTED]
-- [[crossfade.ts]] - `contains` [EXTRACTED]
-- [[setCrossfade()]] - `calls` [EXTRACTED]
+- [[Scale()]] - `contains` [EXTRACTED]
+- [[drop()]] - `calls` [EXTRACTED]
+- [[live()]] - `calls` [EXTRACTED]
+- [[nudge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_18

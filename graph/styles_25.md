@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
 community: "Community 14"
-location: "L361"
+location: "L1002"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
+- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

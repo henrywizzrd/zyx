@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/blackbox.ts"
 type: "code"
-community: "Community 2"
+community: "Community 8"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_8
 ---
 
 # blackBoxSnapshot()
@@ -16,6 +16,6 @@ tags:
 - [[LogScreen.tsx]] - `imports` [EXTRACTED]
 - [[blackbox.ts]] - `contains` [EXTRACTED]
 - [[getLog()]] - `calls` [EXTRACTED]
-- [[send()]] - `calls` [EXTRACTED]
+- [[send()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_8

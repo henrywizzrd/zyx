@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/liquidEpoch.ts"
 type: "code"
-community: "Community 114"
+community: "Community 112"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_114
+  - community/Community_112
 ---
 
 # liquidEpoch.ts
@@ -22,12 +22,12 @@ tags:
 - [[noSub()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setLiquidTab()]] - `contains` [EXTRACTED]
-- [[subs_3]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `contains` [EXTRACTED]
+- [[subs_2]] - `contains` [EXTRACTED]
+- [[subscribe()]] - `contains` [EXTRACTED]
 - [[tabEpoch]] - `contains` [EXTRACTED]
 - [[timers]] - `contains` [EXTRACTED]
 - [[useLiquidEpoch()]] - `contains` [EXTRACTED]
 - [[useLiquidEpochIf()]] - `contains` [EXTRACTED]
 - [[zero()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_114
+#graphify/code #graphify/EXTRACTED #community/Community_112

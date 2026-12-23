@@ -1,66 +1,67 @@
 ---
 type: community
-members: 53
+members: 54
 ---
 
 # Community 19
 
-**Members:** 53 nodes
+**Members:** 54 nodes
 
 ## Members
-- [[AuthError]] - code - src/data/auth.ts
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
-- [[Current]] - code - src/data/auth.ts
-- [[EMAIL_RE]] - code - src/data/auth.ts
-- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
-- [[PASSWORD_MIN]] - code - src/data/auth.ts
-- [[ResetStart]] - code - src/data/auth.ts
-- [[Session]] - code - src/data/auth.ts
-- [[Step]] - code - src/screens/AuthScreen.tsx
-- [[USERNAME_RE]] - code - src/data/auth.ts
-- [[auth.ts]] - code - src/data/auth.ts
-- [[callReset()]] - code - src/data/auth.ts
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[changeUsername()]] - code - src/data/auth.ts
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[chooseUsername()]] - code - src/data/auth.ts
-- [[cleanUsername()]] - code - src/data/auth.ts
-- [[continueAsGuest()]] - code - src/data/auth.ts
-- [[create()]] - code - src/screens/AuthScreen.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[field()_1]] - code - src/screens/AuthScreen.tsx
-- [[finishOAuth()]] - code - src/data/auth.ts
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[isNetwork()]] - code - src/data/auth.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[pick()_3]] - code - src/screens/AuthScreen.tsx
-- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
-- [[ref_expo_web_browser]] - concept
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendCode()]] - code - src/data/auth.ts
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()]] - code - src/screens/AuthScreen.tsx
-- [[resetFinish()]] - code - src/data/auth.ts
-- [[resetStart()]] - code - src/data/auth.ts
-- [[sb()_1]] - code - src/data/auth.ts
-- [[signIn()]] - code - src/data/auth.ts
-- [[signInEmail()]] - code - src/data/auth.ts
-- [[signInWithGoogle()]] - code - src/data/auth.ts
-- [[signOut()]] - code - src/data/auth.ts
-- [[signUp()]] - code - src/data/auth.ts
-- [[styles_32]] - code - src/screens/AuthScreen.tsx
-- [[syncSession()]] - code - src/data/auth.ts
-- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[usernameExists()]] - code - src/data/auth.ts
-- [[verify()]] - code - src/screens/AuthScreen.tsx
-- [[verifyCode()]] - code - src/data/auth.ts
+- [[AttachPicker()]] - code - src/components/PostComposer.tsx
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[LibraryEntry]] - code - src/data/library.ts
+- [[LibraryKind]] - code - src/data/library.ts
+- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
+- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
+- [[Modal()]] - code - src/components/kit/Modal.tsx
+- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
+- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step]] - code - src/components/RoomCoverPicker.tsx
+- [[TextInput()]] - code - src/components/T.tsx
+- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
+- [[add()_1]] - code - src/components/PostComposer.tsx
+- [[add()_2]] - code - src/components/RoomCoverPicker.tsx
+- [[addToCollection()]] - code - src/data/collection.ts
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
+- [[collectionHas()]] - code - src/data/collection.ts
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[create()_1]] - code - src/screens/HomeScreen.tsx
+- [[dbVersion()]] - code - src/data/db.ts
+- [[entryToAttach()]] - code - src/components/PostComposer.tsx
+- [[getLibrary()]] - code - src/data/library.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[getSaved()]] - code - src/data/db.ts
+- [[has()]] - code - src/components/PostComposer.tsx
+- [[library.ts]] - code - src/data/library.ts
+- [[librarySnapshot()]] - code - src/data/library.ts
+- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
+- [[myTracks()]] - code - src/components/PostComposer.tsx
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[play()_2]] - code - src/screens/MyCollectionScreen.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
+- [[section()_1]] - code - src/components/PostComposer.tsx
+- [[showToast()]] - code - src/components/toastBridge.ts
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[songOf()]] - code - src/data/collection.ts
+- [[styles_30]] - code - src/components/PostComposer.tsx
+- [[styles_31]] - code - src/components/RoomCoverPicker.tsx
+- [[styles_32]] - code - src/screens/MyCollectionScreen.tsx
+- [[subscribeDb()]] - code - src/data/db.ts
+- [[swapPlaces()]] - code - src/data/collection.ts
+- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
+- [[trackToAttach()]] - code - src/components/PostComposer.tsx
+- [[useLibrary()]] - code - src/data/library.ts
+- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[write()]] - code - src/data/collection.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,62 +71,74 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 27]]
-- 16 edges to [[_COMMUNITY_Community 31]]
-- 9 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 77]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 22 edges to [[_COMMUNITY_Community 20]]
+- 20 edges to [[_COMMUNITY_Community 93]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 30]]
+- 14 edges to [[_COMMUNITY_Community 10]]
+- 13 edges to [[_COMMUNITY_Community 116]]
+- 13 edges to [[_COMMUNITY_Community 62]]
+- 13 edges to [[_COMMUNITY_Community 11]]
+- 11 edges to [[_COMMUNITY_Community 15]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 14]]
+- 10 edges to [[_COMMUNITY_Community 56]]
+- 10 edges to [[_COMMUNITY_Community 74]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 75]]
+- 7 edges to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 92]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 109]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 120]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 143]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 101, connects to 37 communities
-- [[auth.ts]] - degree 69, connects to 26 communities
-- [[AuthScreen.tsx]] - degree 45, connects to 11 communities
-- [[AuthScreen()]] - degree 34, connects to 5 communities
-- [[syncSession()]] - degree 7, connects to 3 communities
+- [[MyCollectionScreen.tsx]] - degree 83, connects to 32 communities
+- [[PostComposer.tsx]] - degree 59, connects to 25 communities
+- [[TextInput()]] - degree 46, connects to 22 communities
+- [[Modal.tsx]] - degree 25, connects to 19 communities
+- [[Modal()]] - degree 43, connects to 18 communities

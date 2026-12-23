@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 36"
-location: "L192"
+community: "Community 18"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_18
 ---
 
 # clock()
 
 ## Connections
-- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
-- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
+- [[SleepBody()]] - `calls` [EXTRACTED]
+- [[SleepRuler.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_18

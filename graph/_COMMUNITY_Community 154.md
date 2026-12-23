@@ -8,7 +8,7 @@ members: 1
 **Members:** 1 nodes
 
 ## Members
-- [[003_profile_sync.sql]] - code - supabase/003_profile_sync.sql
+- [[024_service_role_profiles.sql]] - code - supabase/024_service_role_profiles.sql
 
 ## Live Query (requires Dataview plugin)
 

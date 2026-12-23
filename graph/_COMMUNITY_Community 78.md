@@ -1,37 +1,35 @@
 ---
 type: community
-members: 24
+members: 22
 ---
 
 # Community 78
 
-**Members:** 24 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[band()]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()_1]] - code - src/screens/beachFlat.ts
-- [[rng()_1]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[apply()_3]] - code - src/nav/upright.ts
+- [[held]] - code - src/nav/upright.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[keepUpright()]] - code - src/nav/upright.ts
+- [[letTurn()]] - code - src/nav/upright.ts
+- [[pick()_7]] - code - src/screens/EditProfileScreen.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[ref_expo_document_picker]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[run()_3]] - code - src/screens/LibraryScreen.tsx
+- [[saveToApp()]] - code - src/data/images.ts
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[upright.ts]] - code - src/nav/upright.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,12 +39,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 8 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 54]]
 
 ## Top bridge nodes
-- [[beachFlat.ts]] - degree 19, connects to 2 communities
-- [[buildBeach()]] - degree 14, connects to 1 community
-- [[sandTitle()]] - degree 5, connects to 1 community
-- [[shoreOf()]] - degree 4, connects to 1 community
-- [[SURGE]] - degree 2, connects to 1 community
+- [[images.ts]] - degree 15, connects to 6 communities
+- [[setBgPick()]] - degree 7, connects to 4 communities
+- [[pickProfileImage()]] - degree 9, connects to 3 communities
+- [[pickRoomFile()]] - degree 5, connects to 3 communities
+- [[pickRoomPhoto()]] - degree 5, connects to 3 communities

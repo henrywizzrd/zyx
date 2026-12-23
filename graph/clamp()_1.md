@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 81"
-location: "L18"
+community: "Community 4"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_4
 ---
 
 # clamp()
 
 ## Connections
-- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
-- [[done()_1]] - `calls` [EXTRACTED]
+- [[fit()]] - `calls` [EXTRACTED]
+- [[layout.ts]] - `contains` [EXTRACTED]
+- [[resolveMini()]] - `calls` [EXTRACTED]
+- [[targetAnchor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_4

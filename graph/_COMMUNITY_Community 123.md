@@ -8,17 +8,17 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[cam()]] - code - src/components/QrScanner.tsx
-- [[ref_expo_camera]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[set()_1]] - code - src/components/QrScanner.tsx
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[styles_20]] - code - src/components/QrScanner.tsx
-- [[subs_4]] - code - src/components/QrScanner.tsx
-- [[useOpen()]] - code - src/components/QrScanner.tsx
+- [[Status]] - code - src/music/lyrics.ts
+- [[cache_3]] - code - src/music/lyrics.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[inflight]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[useLyrics()]] - code - src/music/lyrics.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,29 +28,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[QrScanner.tsx]] - degree 39, connects to 18 communities
-- [[QrScannerHost()]] - degree 4, connects to 2 communities
-- [[cam()]] - degree 3, connects to 1 community
-- [[setQrScanner()]] - degree 2, connects to 1 community
-- [[ref_expo_modules_core]] - degree 2, connects to 1 community
+- [[lyrics.ts]] - degree 26, connects to 11 communities
+- [[useLyrics()]] - degree 18, connects to 5 communities
+- [[fetchLyrics()]] - degree 9, connects to 2 communities

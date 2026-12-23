@@ -28,16 +28,16 @@ members: 33
 - [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
 - [[runBench()]] - code - src/debug/bench.ts
 - [[safeGet()]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
+- [[save()_3]] - code - src/debug/perfFlags.ts
 - [[set()_5]] - code - src/debug/bench.ts
 - [[setPerfFlag()]] - code - src/debug/perfFlags.ts
 - [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
 - [[sleep()]] - code - src/debug/bench.ts
-- [[state_3]] - code - src/debug/bench.ts
-- [[styles_79]] - code - src/debug/FpsMeter.tsx
+- [[state_2]] - code - src/debug/bench.ts
+- [[styles_69]] - code - src/debug/FpsMeter.tsx
 - [[subs_20]] - code - src/debug/bench.ts
 - [[subs_21]] - code - src/debug/perfFlags.ts
-- [[sweep()]] - code - src/debug/bench.ts
+- [[sweep()_1]] - code - src/debug/bench.ts
 - [[targets]] - code - src/debug/bench.ts
 - [[useBench()]] - code - src/debug/bench.ts
 - [[usePerfFlags()]] - code - src/debug/perfFlags.ts
@@ -50,30 +50,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 12 communities
-- [[bench.ts]] - degree 26, connects to 7 communities
-- [[usePerfFlags()]] - degree 13, connects to 7 communities
+- [[perfFlags.ts]] - degree 30, connects to 11 communities
+- [[usePerfFlags()]] - degree 13, connects to 6 communities
 - [[FpsMeter.tsx]] - degree 16, connects to 5 communities
+- [[bench.ts]] - degree 26, connects to 4 communities
 - [[runBench()]] - degree 8, connects to 2 communities

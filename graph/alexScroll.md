@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 88"
+community: "Community 77"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_77
 ---
 
 # alexScroll
@@ -17,4 +17,4 @@ tags:
 - [[alexEyes.ts]] - `contains` [EXTRACTED]
 - [[scrollContext.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_77

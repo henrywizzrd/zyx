@@ -14,7 +14,7 @@ members: 8
 - [[ref_sentry_react_native]] - concept
 - [[sentry.ts]] - code - src/sentry.ts
 - [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[subs_7]] - code - src/data/crashReports.ts
+- [[subs_4]] - code - src/data/crashReports.ts
 - [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
@@ -25,17 +25,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
 - [[crashReports.ts]] - degree 11, connects to 6 communities
 - [[ref_sentry_react_native]] - degree 6, connects to 2 communities
 - [[crashReportsOn()]] - degree 5, connects to 2 communities
 - [[setCrashReports()]] - degree 4, connects to 2 communities
-- [[useCrashReports()]] - degree 4, connects to 1 community
+- [[initSentry()]] - degree 4, connects to 2 communities

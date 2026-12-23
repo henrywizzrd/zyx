@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 21
 ---
 
 # Community 80
 
-**Members:** 22 nodes
+**Members:** 21 nodes
 
 ## Members
 - [[AppGateLock()]] - code - src/components/AppGateLock.tsx
@@ -19,16 +19,15 @@ members: 22
 - [[check()]] - code - src/data/appGate.ts
 - [[getState()]] - code - src/data/appGate.ts
 - [[isLab()]] - code - src/data/variant.ts
-- [[listeners_7]] - code - src/data/appGate.ts
+- [[listeners_8]] - code - src/data/appGate.ts
 - [[loadSavedGate()]] - code - src/data/appGate.ts
 - [[oauthRedirect()]] - code - src/data/auth.ts
 - [[ref_expo_application]] - concept
+- [[ref_expo_updates]] - concept
 - [[setState()_1]] - code - src/data/appGate.ts
 - [[startAppGate()]] - code - src/data/appGate.ts
-- [[styles_101]] - code - src/components/AppGateLock.tsx
-- [[subscribe()_4]] - code - src/data/appGate.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[styles_97]] - code - src/components/AppGateLock.tsx
+- [[subscribe()_5]] - code - src/data/appGate.ts
 - [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
@@ -39,40 +38,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 100]]
+- 8 edges to [[_COMMUNITY_Community 39]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 - 2 edges to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 21, connects to 17 communities
-- [[AppGateLock.tsx]] - degree 24, connects to 13 communities
-- [[appGate.ts]] - degree 23, connects to 6 communities
-- [[AppGateLock()]] - degree 11, connects to 6 communities
+- [[AppGateLock.tsx]] - degree 24, connects to 15 communities
+- [[appGate.ts]] - degree 23, connects to 7 communities
+- [[AppGateLock()]] - degree 11, connects to 7 communities
+- [[ref_expo_updates]] - degree 8, connects to 4 communities
 - [[check()]] - degree 7, connects to 2 communities

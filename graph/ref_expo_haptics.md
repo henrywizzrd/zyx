@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 44"
+community: "Community 101"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_101
 ---
 
 # ref_expo_haptics
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_44
+#graphify/concept #graphify/EXTRACTED #community/Community_101

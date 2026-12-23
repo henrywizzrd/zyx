@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/beachFlat.ts"
+source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 78"
-location: "L34"
+community: "Community 47"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_47
 ---
 
 # rng()
 
 ## Connections
-- [[beachFlat.ts]] - `contains` [EXTRACTED]
-- [[buildBeach()]] - `calls` [EXTRACTED]
-- [[sandTitle()]] - `calls` [EXTRACTED]
+- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[snowCapPath()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_47

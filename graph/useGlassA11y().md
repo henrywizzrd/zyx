@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 10"
+community: "Community 41"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_41
 ---
 
 # useGlassA11y()
@@ -21,7 +21,7 @@ tags:
 - [[HazeFill()]] - `calls` [EXTRACTED]
 - [[HazeFill.tsx]] - `imports` [EXTRACTED]
 - [[a11y.ts]] - `contains` [EXTRACTED]
-- [[subscribe()]] - `indirect_call` [INFERRED]
+- [[subscribe()_1]] - `indirect_call` [INFERRED]
 - [[useBubbleSkin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_41

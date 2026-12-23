@@ -1,64 +1,65 @@
 ---
 type: community
-members: 51
+members: 52
 ---
 
 # Community 21
 
-**Members:** 51 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
-- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
-- [[KINDS]] - code - src/screens/SearchScreen.tsx
-- [[MaskedView_6]] - code - src/screens/SearchScreen.tsx
-- [[PROBES]] - code - src/data/net.ts
-- [[Pulse()_1]] - code - src/screens/SearchScreen.tsx
-- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
-- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
-- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
-- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
-- [[addHistory()]] - code - src/screens/SearchScreen.tsx
-- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
-- [[cached()]] - code - src/screens/SearchScreen.tsx
-- [[checkNetwork()]] - code - src/data/net.ts
-- [[clear()_1]] - code - src/screens/SearchScreen.tsx
-- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
-- [[getOffline()]] - code - src/data/net.ts
-- [[getResults()]] - code - src/screens/SearchScreen.tsx
-- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
-- [[iconFor()]] - code - src/screens/SearchScreen.tsx
-- [[isEmpty()]] - code - src/screens/SearchScreen.tsx
-- [[isMat()]] - code - src/theme/skin.ts
-- [[isOnline()]] - code - src/data/net.ts
-- [[listeners]] - code - src/data/net.ts
-- [[matChip()]] - code - src/theme/skin.ts
-- [[matRow()]] - code - src/screens/SearchScreen.tsx
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[net.ts]] - code - src/data/net.ts
-- [[norm()_1]] - code - src/screens/SearchScreen.tsx
-- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
-- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
-- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
-- [[openLib()]] - code - src/screens/SearchScreen.tsx
-- [[play()_2]] - code - src/components/AlexBubble.tsx
-- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
-- [[runSearch()]] - code - src/screens/SearchScreen.tsx
-- [[runUsers()]] - code - src/screens/SearchScreen.tsx
-- [[schedule()]] - code - src/data/net.ts
-- [[searchCache]] - code - src/screens/SearchScreen.tsx
-- [[set()_2]] - code - src/data/net.ts
-- [[styles_41]] - code - src/components/search/SearchRail.tsx
-- [[styles_42]] - code - src/screens/SearchScreen.tsx
-- [[suggestCache]] - code - src/screens/SearchScreen.tsx
-- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
-- [[useBackOnline()]] - code - src/data/net.ts
-- [[useFrame()]] - code - src/components/layout.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[useOffline()]] - code - src/data/net.ts
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView]] - code - src/components/feed/LoopPost.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[Piece()_1]] - code - src/components/kit/Popup.tsx
+- [[Post]] - code - src/data/social.ts
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[cache_4]] - code - src/components/feed/InlineComments.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[emitPostPatch()]] - code - src/data/community.ts
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()]] - code - src/components/PostCard.tsx
+- [[load()]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[notchPath()]] - code - src/components/feed/LoopPost.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[pulse()_1]] - code - src/components/TicketPost.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_34]] - code - src/components/feed/InlineComments.tsx
+- [[styles_35]] - code - src/components/feed/LoopPost.tsx
+- [[styles_36]] - code - src/components/PostCard.tsx
+- [[subs_6]] - code - src/data/readPosts.ts
+- [[timeAgo()]] - code - src/data/social.ts
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[withAlpha()_1]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -68,61 +69,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 47 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 16]]
-- 18 edges to [[_COMMUNITY_Community 9]]
-- 15 edges to [[_COMMUNITY_Community 24]]
-- 13 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 11 edges to [[_COMMUNITY_Community 29]]
-- 10 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 49]]
-- 9 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 53]]
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 5 edges to [[_COMMUNITY_Community 101]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 133]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 39]]
+- 38 edges to [[_COMMUNITY_Community 46]]
+- 24 edges to [[_COMMUNITY_Community 75]]
+- 23 edges to [[_COMMUNITY_Community 10]]
+- 22 edges to [[_COMMUNITY_Community 62]]
+- 20 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 24]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 104]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 103]]
+- 6 edges to [[_COMMUNITY_Community 74]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 70]]
 - 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[SearchScreen.tsx]] - degree 132, connects to 39 communities
-- [[SearchScreen()]] - degree 60, connects to 17 communities
-- [[ytmusic()]] - degree 53, connects to 16 communities
-- [[net.ts]] - degree 26, connects to 12 communities
-- [[SearchRail.tsx]] - degree 13, connects to 7 communities
+- [[LoopPost.tsx]] - degree 71, connects to 26 communities
+- [[PostCard.tsx]] - degree 68, connects to 25 communities
+- [[useActionSheet()]] - degree 55, connects to 20 communities
+- [[InlineComments.tsx]] - degree 36, connects to 16 communities
+- [[LoopPost]] - degree 38, connects to 11 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 30"
+community: "Community 32"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_32
 ---
 
 # goLive()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CreateRoomScreen()]] - `contains` [EXTRACTED]
 - [[createRoom()]] - `calls` [EXTRACTED]
-- [[deleteAppFile()_1]] - `calls` [EXTRACTED]
+- [[deleteAppFile()]] - `calls` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[notificationAsync()]] - `calls` [EXTRACTED]
 - [[setRoomCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_32

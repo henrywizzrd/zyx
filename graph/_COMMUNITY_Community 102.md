@@ -33,15 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 108]]
+- 13 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 69]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[GenresStep.tsx]] - degree 24, connects to 6 communities
-- [[GenresStep()]] - degree 15, connects to 3 communities
+- [[GenresStep.tsx]] - degree 24, connects to 5 communities
+- [[GenresStep()]] - degree 15, connects to 2 communities
 - [[toggle()]] - degree 3, connects to 1 community
 - [[Pill()]] - degree 3, connects to 1 community

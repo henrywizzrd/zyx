@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 103"
+community: "Community 111"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_111
 ---
 
 # touchWatch.ts
@@ -21,7 +21,7 @@ tags:
 - [[afterWindow()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[changed()]] - `contains` [EXTRACTED]
-- [[down]] - `contains` [EXTRACTED]
+- [[down_1]] - `contains` [EXTRACTED]
 - [[getLogContext()]] - `imports` [EXTRACTED]
 - [[lift()]] - `indirect_call` [INFERRED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[windowUp()]] - `contains` [EXTRACTED]
 - [[windowsUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_111
