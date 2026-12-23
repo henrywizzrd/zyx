@@ -1,17 +1,18 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_28
 ---
 
 # SettingsScreen.tsx
 
 ## Connections
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Chevron()]] - `imports` [EXTRACTED]
 - [[DeviceInfo]] - `imports` [EXTRACTED]
@@ -38,7 +39,7 @@ tags:
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()_7]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Seg()_3]] - `imports` [EXTRACTED]
@@ -50,7 +51,7 @@ tags:
 - [[SupportCard()]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -95,9 +96,10 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_91]] - `contains` [EXTRACTED]
+- [[styles_40]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
+- [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useCrashReports()]] - `imports` [EXTRACTED]
 - [[useCrossfade()]] - `imports` [EXTRACTED]
@@ -122,4 +124,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_28

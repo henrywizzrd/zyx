@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 15:35)
+## Where it stands (2026-12-23, evening)
 
-- `lab` is at `d6cc63e1`, everything is pushed (2026-12-23, 15:30). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
+- `lab` is at `6a516ddd`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
@@ -11,7 +11,7 @@
 
 ## Next, in order
 
-0. Popups: the owner approved one shared frame (solid sheet, centred title, the real thing in the middle, at most two buttons; two-way choices sit in the row itself, no popup). Build the frame first, then move the popups over one by one. Every style keeps the layout and brings its own material. Country gets a map with the disputed islands as the owner decided; the map data must be checked before it ships. Minimal theme: mock stage, waiting for black and white or coloured covers.
+0. Popups are in the shared frame (`6a516ddd`). Left: the Country map (its data must be checked first: Hoàng Sa, Trường Sa and other islands), comments, the song list of a list in My Collection, Live's own popups, queue.
 1. Owner tests on his phones. iPhone: Library to Home about ten times with music on, then off, and send the log. S21 FE with the new build: the same, plus opening playlists; look for `auto blur:` and `đổi tab` lines. Still open from before: airplane mode, Library > Downloaded, search after the network is back.
 2. Owner listens to Underwater and checks on his phones: Audio mode, the Haptics switch, the account panel, Edit Home. Playing effects inside the main player (one player instead of two) is explained to him, not decided; after v1.5.0.
 2. v1.5.0, when the owner says so: version and `runtimeVersion` in `app.json` (still 1.4.0), release notes, a test build. The two Android crash fixes only exist in a new build, so try leaving and reopening the app on a real Android phone first.
@@ -20,6 +20,14 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: one frame for every popup
+
+- `6a516ddd`: `src/components/kit/Popup.tsx` holds the frame (`PopupSheet`), its parts and the material of each style (`usePopLook`). `ActionSheet.tsx` draws the same parts: cover as header, four quick icons that stay open, plain rows, `openConfirm` for questions, `about` on `openInput`, `toggle` and `value` on rows.
+- New bodies: `LibraryView.tsx` (order, layout, downloaded only, with a moving preview), `kit/SleepRuler.tsx` (1 to 600 minutes). Language is a choice in the account panel's row, no popup. Settings reset and Log clear use `openConfirm` instead of the system alert.
+- The mocked "Sort songs" popup was not built: the playlist page sorts with one tap.
+- `deck/Cassette.tsx`: the tape is the line touching both reels.
+- Checked on the web build in all styles, sideways and at 360x640, plus both bundles; not on a phone. The sign-in popup, delete post, "Collection is full" and a friend's code were not opened.
 
 ### 2026-12-23 (15:30): Minimal theme
 

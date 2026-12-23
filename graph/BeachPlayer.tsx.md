@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 31"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_31
 ---
 
 # BeachPlayer.tsx
@@ -16,13 +16,13 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[HAND_FONT]] - `imports` [EXTRACTED]
-- [[Letter()]] - `contains` [EXTRACTED]
+- [[Letter()_1]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_5]] - `contains` [EXTRACTED]
+- [[Row()_2]] - `contains` [EXTRACTED]
 - [[SURGE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
@@ -31,7 +31,7 @@ tags:
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Star()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word()_1]] - `contains` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[sandTitle()]] - `imports` [EXTRACTED]
 - [[shoreOf()]] - `imports` [EXTRACTED]
 - [[starPath()]] - `imports` [EXTRACTED]
-- [[styles_54]] - `contains` [EXTRACTED]
+- [[styles_48]] - `contains` [EXTRACTED]
 - [[swellPhase()]] - `imports` [EXTRACTED]
 - [[tone()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -72,4 +72,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_31

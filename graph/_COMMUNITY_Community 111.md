@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Community 111
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[subs_1]] - code - src/components/AudioModeSheet.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
+- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
+- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
+- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
+- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
+- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
+- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
+- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
+- [[subs_2]] - code - src/components/glass/liquidEpoch.ts
+- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
+- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
+- [[timers]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
+- [[useLiquidEpochIf()]] - code - src/components/glass/liquidEpoch.ts
+- [[zero()]] - code - src/components/glass/liquidEpoch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[AudioModeSheet.tsx]] - degree 17, connects to 5 communities
-- [[DarkGlass()]] - degree 4, connects to 3 communities
-- [[AudioModeHost()]] - degree 4, connects to 2 communities
-- [[openAudioMode()]] - degree 4, connects to 2 communities
+- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
+- [[useLiquidEpochIf()]] - degree 3, connects to 1 community
+- [[bumpLiquid()]] - degree 2, connects to 1 community

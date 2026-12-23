@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 2"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_2
 ---
 
 # CountUp()
@@ -16,6 +16,6 @@ tags:
 - [[D()]] - `calls` [EXTRACTED]
 - [[MostFlown()]] - `calls` [EXTRACTED]
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
-- [[num()_1]] - `calls` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_2

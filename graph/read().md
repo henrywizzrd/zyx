@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 16"
+community: "Community 39"
 location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_39
 ---
 
 # read()
@@ -16,10 +16,10 @@ tags:
 - [[collection.ts]] - `contains` [EXTRACTED]
 - [[collectionCount()]] - `calls` [EXTRACTED]
 - [[collectionHas()]] - `calls` [EXTRACTED]
-- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[getCollection()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[removeFromCollection()]] - `calls` [EXTRACTED]
 - [[swapPlaces()]] - `calls` [EXTRACTED]
 - [[useCollection()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_39

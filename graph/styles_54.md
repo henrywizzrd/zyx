@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 3"
-location: "L480"
+community: "Community 37"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_37
 ---
 
 # styles
 
 ## Connections
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
+- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_37

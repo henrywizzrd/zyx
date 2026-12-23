@@ -8,40 +8,40 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[AlexPopup()]] - code - src/components/AlexMessage.tsx
-- [[BORDERS]] - code - src/data/streak.ts
-- [[BorderId]] - code - src/data/streak.ts
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[Streak]] - code - src/data/streak.ts
-- [[addDays()]] - code - src/data/streak.ts
-- [[bump()]] - code - src/data/streak.ts
-- [[close()_5]] - code - src/components/AlexMessage.tsx
-- [[compute()]] - code - src/data/streak.ts
-- [[dayKey()_1]] - code - src/data/streak.ts
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()]] - code - src/components/AlexMessage.tsx
-- [[end()_1]] - code - src/components/AlexMessage.tsx
-- [[getPlayDays()]] - code - src/data/db.ts
-- [[getStreak()]] - code - src/data/streak.ts
-- [[later()]] - code - src/data/streak.ts
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[play()_4]] - code - src/components/AlexMessage.tsx
-- [[playDays()]] - code - src/data/streak.ts
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[streak.ts]] - code - src/data/streak.ts
-- [[styles_82]] - code - src/components/AlexMessage.tsx
-- [[subs_14]] - code - src/components/AlexMessage.tsx
-- [[subs_15]] - code - src/data/streak.ts
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[wearBorder()]] - code - src/data/streak.ts
-- [[weekOf()]] - code - src/data/streak.ts
-- [[z()]] - code - src/data/streak.ts
+- [[alone()]] - code - src/player/fxEngine.ts
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[applyMode()]] - code - src/player/fxEngine.ts
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[context()]] - code - src/player/fxEngine.ts
+- [[crossfadeSource()]] - code - src/player/fxEngine.ts
+- [[dropSource()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[expected()]] - code - src/player/fxEngine.ts
+- [[flog()]] - code - src/player/fxEngine.ts
+- [[fxTick()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[loadTrack()]] - code - src/player/fxEngine.ts
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[ref_react_native_audio_api]] - concept
+- [[reopen()]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[run()_1]] - code - src/player/fxEngine.ts
+- [[setMix()]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
+- [[sync()_1]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,33 +51,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 12 edges to [[_COMMUNITY_Community 61]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 35 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 60, connects to 21 communities
-- [[streak.ts]] - degree 33, connects to 8 communities
-- [[AlexPopup()]] - degree 16, connects to 6 communities
-- [[spendFreeze()]] - degree 9, connects to 2 communities
-- [[wearBorder()]] - degree 9, connects to 2 communities
+- [[flog()]] - degree 17, connects to 5 communities
+- [[loadTrack()]] - degree 15, connects to 3 communities
+- [[eqChanged()]] - degree 12, connects to 3 communities
+- [[context()]] - degree 9, connects to 3 communities
+- [[fxTick()]] - degree 9, connects to 3 communities

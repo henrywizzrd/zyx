@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/ProfileEditSheet.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 17"
-location: "L19"
+community: "Community 43"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_43
 ---
 
 # cleanTag()
 
 ## Connections
-- [[ProfileEditSheet()]] - `calls` [EXTRACTED]
-- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
+- [[EditProfileScreen()]] - `calls` [EXTRACTED]
+- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_43

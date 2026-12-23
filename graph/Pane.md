@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 81"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_81
 ---
 
 # Pane
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_81

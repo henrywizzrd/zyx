@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_27
 ---
 
 # ThemeStudioScreen.tsx
@@ -52,7 +52,7 @@ tags:
 - [[Palette]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `contains` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
-- [[Row()_7]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SHOWN_PRESETS]] - `contains` [EXTRACTED]
 - [[SMOKE_COLORS]] - `imports` [EXTRACTED]
 - [[SMOKE_TONES]] - `imports` [EXTRACTED]
@@ -68,7 +68,7 @@ tags:
 - [[TOON_ACCENTS]] - `imports` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TOON_SCENE_THUMBS]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeArt()]] - `imports` [EXTRACTED]
@@ -112,7 +112,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinShadow()]] - `contains` [EXTRACTED]
 - [[smokeTones.ts]] - `imports_from` [EXTRACTED]
-- [[styles_84]] - `contains` [EXTRACTED]
+- [[styles_38]] - `contains` [EXTRACTED]
 - [[systemPreset()]] - `imports` [EXTRACTED]
 - [[themeUsesCover()]] - `imports` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
@@ -128,4 +128,4 @@ tags:
 - [[useThemeTransition()]] - `imports` [EXTRACTED]
 - [[useThrottle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_27

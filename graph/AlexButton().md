@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 85"
+community: "Community 44"
 location: "L184"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_44
 ---
 
 # AlexButton()
@@ -16,7 +16,7 @@ tags:
 - [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
 - [[reopenAlexMessage()]] - `calls` [EXTRACTED]
 - [[useAlexNow()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useUnread()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_44

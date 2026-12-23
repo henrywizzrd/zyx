@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 16"
-location: "L54"
+community: "Community 50"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_50
 ---
 
 # MyCollectionScreen()
@@ -14,30 +14,33 @@ tags:
 ## Connections
 - [[dot-dispose()]] - `calls` [INFERRED]
 - [[dot-image()]] - `calls` [INFERRED]
-- [[BlurView()]] - `calls` [EXTRACTED]
 - [[Globe]] - `calls` [EXTRACTED]
 - [[GlobeTexture]] - `calls` [EXTRACTED]
 - [[LibrarySheet()]] - `calls` [EXTRACTED]
 - [[ListPopup()]] - `calls` [EXTRACTED]
-- [[Modal()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[PopButtons()]] - `calls` [EXTRACTED]
+- [[PopHero()]] - `calls` [EXTRACTED]
+- [[PopRow()_1]] - `calls` [EXTRACTED]
+- [[PopTitle()]] - `calls` [EXTRACTED]
+- [[PopupSheet()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Thumb()]] - `calls` [EXTRACTED]
-- [[add()_1]] - `contains` [EXTRACTED]
+- [[add()_2]] - `contains` [EXTRACTED]
 - [[hapticPress()]] - `calls` [EXTRACTED]
 - [[landDockStrip()]] - `calls` [EXTRACTED]
 - [[onHold()]] - `contains` [EXTRACTED]
 - [[onTap()]] - `contains` [EXTRACTED]
-- [[play()_3]] - `contains` [EXTRACTED]
+- [[play()_1]] - `contains` [EXTRACTED]
 - [[removeFromCollection()]] - `calls` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useCollection()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_50

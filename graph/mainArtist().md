@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 9"
-location: "L91"
+community: "Community 21"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_21
 ---
 
 # mainArtist()
@@ -14,5 +14,6 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 - [[goArtist()]] - `calls` [EXTRACTED]
+- [[songActions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_21

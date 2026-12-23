@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/keptCollections.ts"
 type: "code"
-community: "Community 38"
+community: "Community 14"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_14
 ---
 
 # keptHasDownloads()
@@ -19,4 +19,4 @@ tags:
 - [[keptCollections.ts]] - `contains` [EXTRACTED]
 - [[keyOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_14

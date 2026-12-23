@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 13"
+community: "Community 20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_20
 ---
 
 # ref_react_native_safe_area_context
@@ -18,7 +18,6 @@ tags:
 - [[AppleDockLand.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
-- [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[DropPreview.tsx]] - `imports_from` [EXTRACTED]
@@ -34,6 +33,7 @@ tags:
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
+- [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[layout.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_13
+#graphify/concept #graphify/EXTRACTED #community/Community_20

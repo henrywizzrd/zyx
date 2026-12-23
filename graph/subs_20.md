@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/motion.tsx"
+source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 58"
-location: "L14"
+community: "Community 55"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_55
 ---
 
 # subs
 
 ## Connections
-- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[perfFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_55

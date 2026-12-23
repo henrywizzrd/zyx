@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/coverTint.ts"
 type: "code"
-community: "Community 52"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_53
 ---
 
 # coverTint.ts
@@ -24,19 +24,19 @@ tags:
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
 - [[build()_2]] - `contains` [EXTRACTED]
 - [[getCoverTint()]] - `contains` [EXTRACTED]
-- [[hex()_2]] - `contains` [EXTRACTED]
-- [[hsl()_2]] - `contains` [EXTRACTED]
+- [[hex()_1]] - `contains` [EXTRACTED]
+- [[hsl()_1]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
 - [[pickHue()]] - `contains` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[rgba()]] - `contains` [EXTRACTED]
-- [[subs_19]] - `contains` [EXTRACTED]
+- [[subs_17]] - `contains` [EXTRACTED]
 - [[thumbCandidates()]] - `imports` [EXTRACTED]
-- [[toHsl()_1]] - `contains` [EXTRACTED]
+- [[toHsl()_2]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[updateCoverTint()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_53

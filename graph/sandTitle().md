@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 60"
+community: "Community 31"
 location: "L221"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_31
 ---
 
 # sandTitle()
@@ -16,6 +16,6 @@ tags:
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 - [[lay()]] - `contains` [EXTRACTED]
-- [[rng()_1]] - `calls` [EXTRACTED]
+- [[rng()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 13"
+community: "Community 112"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_112
 ---
 
 # useDraggable()
@@ -18,20 +18,20 @@ tags:
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
 - [[afterMerge()]] - `contains` [EXTRACTED]
 - [[anchorKey()]] - `calls` [EXTRACTED]
-- [[arm()_1]] - `contains` [EXTRACTED]
+- [[arm()]] - `contains` [EXTRACTED]
 - [[cancel()]] - `contains` [EXTRACTED]
 - [[disarm()]] - `contains` [EXTRACTED]
-- [[finish()]] - `contains` [EXTRACTED]
+- [[finish()_1]] - `contains` [EXTRACTED]
 - [[isOver()]] - `calls` [EXTRACTED]
 - [[onTarget()]] - `contains` [EXTRACTED]
-- [[pick()_2]] - `contains` [EXTRACTED]
+- [[pick()]] - `contains` [EXTRACTED]
 - [[reset()]] - `contains` [EXTRACTED]
 - [[snapBack()]] - `contains` [EXTRACTED]
 - [[targetKey()]] - `calls` [EXTRACTED]
 - [[useDrag()]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `contains` [EXTRACTED]
-- [[useFrame()_1]] - `calls` [EXTRACTED]
+- [[useFrame()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_112

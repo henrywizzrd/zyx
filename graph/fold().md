@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 17"
-location: "L15"
+community: "Community 12"
+location: "L482"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_12
 ---
 
 # fold()
 
 ## Connections
-- [[CountryPicker()]] - `calls` [EXTRACTED]
-- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
+- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[RegionPicker()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_12

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 16"
+community: "Community 50"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_50
 ---
 
 # globeTexture.ts
@@ -32,4 +32,4 @@ tags:
 - [[text()_1]] - `contains` [EXTRACTED]
 - [[thumbCandidates()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 59"
+community: "Community 36"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_36
 ---
 
 # EffectOverlay()
@@ -24,4 +24,4 @@ tags:
 - [[makeSplash()]] - `calls` [EXTRACTED]
 - [[shaderOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 49"
 location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_49
 ---
 
 # endMotion()
@@ -24,9 +24,9 @@ tags:
 - [[endMotionAny()]] - `indirect_call` [INFERRED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[noteBlurMotion()]] - `calls` [EXTRACTED]
-- [[release()]] - `indirect_call` [INFERRED]
+- [[release()_1]] - `indirect_call` [INFERRED]
 - [[setDockCollapsed()]] - `indirect_call` [INFERRED]
 - [[swipeLog()]] - `calls` [EXTRACTED]
 - [[where()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_49

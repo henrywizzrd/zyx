@@ -1,35 +1,41 @@
 ---
 type: community
-members: 22
+members: 28
 ---
 
 # Community 64
 
-**Members:** 22 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
-- [[Backdrop]] - code - src/components/glass/backdropContext.ts
-- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
-- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
-- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
-- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
-- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
-- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
-- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
-- [[draw()_2]] - code - src/components/glass/backdrop.tsx
-- [[f()_6]] - code - src/theme/effects/scenes.ts
-- [[flatten()]] - code - src/components/glass/backdrop.tsx
-- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
-- [[scenes.ts]] - code - src/theme/effects/scenes.ts
-- [[seeded()]] - code - src/theme/effects/scenes.ts
-- [[smoke.ts]] - code - src/theme/effects/smoke.ts
-- [[smokeShader()]] - code - src/theme/effects/smoke.ts
-- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
-- [[starryShader()]] - code - src/theme/effects/starry.ts
-- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[GlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[MaskedView_9]] - code - src/components/TabHeader.tsx
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[Star()_1]] - code - src/components/WrapPill.tsx
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[render()_1]] - code - src/screens/HomeScreen.tsx
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[styles_78]] - code - src/components/TabHeader.tsx
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[toonSky()]] - code - src/theme/skin.ts
+- [[useStill()]] - code - src/nav/motion.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,22 +45,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 19 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 14]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 83]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[backdrop.tsx]] - degree 25, connects to 10 communities
-- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
-- [[smokeShader()]] - degree 8, connects to 3 communities
-- [[starryShader()]] - degree 7, connects to 3 communities
-- [[smokeUniformColors()]] - degree 7, connects to 3 communities
+- [[TabHeader.tsx]] - degree 45, connects to 20 communities
+- [[HomeScreen()]] - degree 40, connects to 17 communities
+- [[TabHeader()]] - degree 13, connects to 8 communities
+- [[useStill()]] - degree 12, connects to 7 communities
+- [[WrapPill()]] - degree 12, connects to 6 communities

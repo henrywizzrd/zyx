@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Community 112
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[follow()]] - code - src/components/DetentSlider.tsx
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[nearest()]] - code - src/components/DetentSlider.tsx
-- [[preview()]] - code - src/components/DetentSlider.tsx
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[toP()]] - code - src/components/DetentSlider.tsx
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[finish()_1]] - code - src/components/useDraggable.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[pick()]] - code - src/components/useDraggable.ts
+- [[reset()]] - code - src/components/useDraggable.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDraggable()]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,9 +31,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 11 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[DetentSlider()]] - degree 11, connects to 2 communities
-- [[follow()]] - degree 3, connects to 1 community
+- [[useDraggable()]] - degree 21, connects to 4 communities
+- [[finish()_1]] - degree 7, connects to 2 communities
+- [[anchorKey()]] - degree 4, connects to 1 community
+- [[pick()]] - degree 4, connects to 1 community
+- [[targetPosition()]] - degree 3, connects to 1 community

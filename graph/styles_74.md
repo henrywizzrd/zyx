@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/LoopPost.tsx"
+source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 4"
-location: "L360"
+community: "Community 60"
+location: "L213"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_60
 ---
 
 # styles
 
 ## Connections
-- [[LoopPost.tsx]] - `contains` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_60

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_0
 ---
 
 # MinimalPlayer.tsx
@@ -36,7 +36,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[Volume_1]] - `contains` [EXTRACTED]
 - [[audio()]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
-- [[fmt()_3]] - `contains` [EXTRACTED]
+- [[fmt()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[grayCover.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
-- [[styles_57]] - `contains` [EXTRACTED]
+- [[styles_2]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
 - [[useFxSpeed()]] - `imports` [EXTRACTED]
 - [[useGrayCover()]] - `imports` [EXTRACTED]
@@ -74,4 +74,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_0

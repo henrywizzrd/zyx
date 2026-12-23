@@ -1,23 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 0"
-location: "L277"
+community: "Community 1"
+location: "L373"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_1
 ---
 
 # tile()
 
 ## Connections
-- [[GlassFill()]] - `calls` [EXTRACTED]
-- [[MyPlaylists()]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[ToonTile()]] - `calls` [EXTRACTED]
-- [[dotSunk()]] - `calls` [EXTRACTED]
-- [[glassShadow()]] - `calls` [EXTRACTED]
+- [[FrameNowPlaying()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 18"
-location: "L285"
+community: "Community 7"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_7
 ---
 
 # rename()
@@ -15,4 +15,4 @@ tags:
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
 - [[renamePlaylist()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_7

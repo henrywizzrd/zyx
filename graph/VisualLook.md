@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/drawer/visuals.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 56"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_56
 ---
 
 # VisualLook
@@ -15,4 +15,4 @@ tags:
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
 - [[visuals.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_56

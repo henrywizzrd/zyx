@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 24"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_24
 ---
 
 # QueueItem
@@ -15,4 +15,4 @@ tags:
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_24

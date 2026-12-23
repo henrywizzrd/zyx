@@ -1,34 +1,34 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 19"
-location: "L72"
+community: "Community 16"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_16
 ---
 
 # QrCard()
 
 ## Connections
-- [[Image()]] - `calls` [EXTRACTED]
+- [[PopButtons()]] - `calls` [EXTRACTED]
+- [[PopFace()]] - `calls` [EXTRACTED]
+- [[PopTitle()]] - `calls` [EXTRACTED]
+- [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[QrSheet.tsx]] - `contains` [EXTRACTED]
 - [[QrSheetHost()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[add()_3]] - `contains` [EXTRACTED]
+- [[add()_5]] - `contains` [EXTRACTED]
 - [[back()]] - `contains` [EXTRACTED]
 - [[copy()]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[find()]] - `contains` [EXTRACTED]
-- [[mono()]] - `calls` [EXTRACTED]
+- [[share()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
+- [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
 - [[userLink()]] - `calls` [EXTRACTED]
-- [[wide()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_16

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 1"
+community: "Community 15"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_15
 ---
 
 # mono()
@@ -17,9 +17,11 @@ tags:
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[ArtSlab()]] - `calls` [EXTRACTED]
+- [[CenterMenu()]] - `calls` [EXTRACTED]
+- [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `calls` [EXTRACTED]
+- [[Cover()]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
@@ -37,8 +39,11 @@ tags:
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
+- [[Piece()]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `calls` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
+- [[PopFace()]] - `calls` [EXTRACTED]
+- [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[PostCard()]] - `calls` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[PostComposer()]] - `calls` [EXTRACTED]
@@ -47,9 +52,7 @@ tags:
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard()]] - `calls` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
-- [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports` [EXTRACTED]
-- [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RingAvatar()]] - `calls` [EXTRACTED]
 - [[RoomCard()]] - `calls` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
@@ -68,7 +71,7 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
 - [[row()]] - `calls` [EXTRACTED]
-- [[row()_3]] - `calls` [EXTRACTED]
+- [[row()_7]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_15

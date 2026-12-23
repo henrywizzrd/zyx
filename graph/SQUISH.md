@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Tap.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 0"
-location: "L57"
+community: "Community 23"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_23
 ---
 
 # SQUISH
 
 ## Connections
-- [[Tap.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_23

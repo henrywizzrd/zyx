@@ -1,28 +1,33 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 89
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Point]] - code - src/components/touchWatch.ts
-- [[Touch]] - code - src/components/touchWatch.ts
-- [[afterWindow()]] - code - src/components/touchWatch.ts
-- [[changed()_1]] - code - src/components/touchWatch.ts
-- [[down_1]] - code - src/components/touchWatch.ts
-- [[lift()]] - code - src/components/touchWatch.ts
-- [[look()_1]] - code - src/components/touchWatch.ts
-- [[look()_2]] - code - src/components/touchWatch.ts
-- [[onHomeBar()]] - code - src/components/touchWatch.ts
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[since]] - code - src/components/touchWatch.ts
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[whenHandsOff()]] - code - src/components/touchWatch.ts
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,16 +37,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 21 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[touchWatch.ts]] - degree 22, connects to 6 communities
-- [[afterWindow()]] - degree 4, connects to 2 communities
-- [[whenHandsOff()]] - degree 5, connects to 1 community
-- [[look()_2]] - degree 3, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[searchPlaylists()]] - degree 7, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 2 communities
+- [[listCard()]] - degree 5, connects to 2 communities

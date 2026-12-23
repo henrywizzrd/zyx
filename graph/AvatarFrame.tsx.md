@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 78"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_78
 ---
 
 # AvatarFrame.tsx
@@ -32,7 +32,7 @@ tags:
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Petal()]] - `contains` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
-- [[Pulse()_3]] - `contains` [EXTRACTED]
+- [[Pulse()_2]] - `contains` [EXTRACTED]
 - [[Sleigh()]] - `contains` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SwayLayer()]] - `contains` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[frameScale()]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 - [[fxClock.ts]] - `imports_from` [EXTRACTED]
-- [[place()_1]] - `contains` [EXTRACTED]
+- [[place()_2]] - `contains` [EXTRACTED]
 - [[ref_expo_image]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useFxClock()]] - `imports` [EXTRACTED]
 - [[usesLargeFrame()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_78

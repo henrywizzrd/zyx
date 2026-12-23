@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 98"
 location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_98
 ---
 
 # ArtSlab()
 
 ## Connections
 - [[Glass.tsx]] - `contains` [EXTRACTED]
-- [[MaskedView_5]] - `calls` [EXTRACTED]
+- [[MaskedView_12]] - `calls` [EXTRACTED]
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
 - [[PlayerTransition()]] - `calls` [EXTRACTED]
@@ -21,6 +21,6 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
-- [[ring()]] - `contains` [EXTRACTED]
+- [[ring()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_98

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 1"
+community: "Community 43"
 location: "L237"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_43
 ---
 
 # saveCroppedCover()
@@ -23,4 +23,4 @@ tags:
 - [[updateProfile()]] - `calls` [EXTRACTED]
 - [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_43

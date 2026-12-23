@@ -1,23 +1,31 @@
 ---
 type: community
-members: 10
+members: 18
 ---
 
 # Community 101
 
-**Members:** 10 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[LyricLine]] - code - src/music/lyrics.ts
-- [[call()]] - code - src/music/zing.ts
-- [[h256()]] - code - src/music/zing.ts
-- [[norm()_1]] - code - src/music/zing.ts
-- [[ref_noble_hashes]] - concept
-- [[sign()]] - code - src/music/zing.ts
-- [[timed()]] - code - src/music/zing.ts
-- [[warm()]] - code - src/music/zing.ts
-- [[zing.ts]] - code - src/music/zing.ts
-- [[zingLyrics()]] - code - src/music/zing.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[Stage]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +35,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 26 edges to [[_COMMUNITY_Community 63]]
+- 12 edges to [[_COMMUNITY_Community 93]]
+- 12 edges to [[_COMMUNITY_Community 61]]
+- 12 edges to [[_COMMUNITY_Community 47]]
+- 8 edges to [[_COMMUNITY_Community 92]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[zing.ts]] - degree 13, connects to 3 communities
-- [[zingLyrics()]] - degree 6, connects to 1 community
-- [[LyricLine]] - degree 2, connects to 1 community
+- [[AuthGate.tsx]] - degree 29, connects to 12 communities
+- [[AuthGate()]] - degree 15, connects to 7 communities
+- [[AboutFlow()]] - degree 23, connects to 6 communities
+- [[dotText()]] - degree 14, connects to 5 communities
+- [[FlowTop()]] - degree 9, connects to 5 communities

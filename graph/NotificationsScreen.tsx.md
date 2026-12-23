@@ -1,20 +1,20 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_70
 ---
 
 # NotificationsScreen.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[FILTERS]] - `contains` [EXTRACTED]
-- [[Filter]] - `contains` [EXTRACTED]
+- [[FILTERS_1]] - `contains` [EXTRACTED]
+- [[Filter_2]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_6]] - `contains` [EXTRACTED]
+- [[styles_82]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -79,4 +79,4 @@ tags:
 - [[userLink()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_70

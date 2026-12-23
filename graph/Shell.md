@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 77"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_77
 ---
 
 # Shell
@@ -16,4 +16,4 @@ tags:
 - [[Cassette.tsx]] - `contains` [EXTRACTED]
 - [[Screw()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_77

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 103"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_103
 ---
 
 # openAccountDrawer()
@@ -16,4 +16,4 @@ tags:
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 - [[TopCluster.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_103

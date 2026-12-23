@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 60"
+community: "Community 31"
 location: "L170"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_31
 ---
 
 # loop()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[buildBeach()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_31

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 33"
 location: "L524"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_33
 ---
 
 # useTheme()
@@ -55,12 +55,10 @@ tags:
 - [[BubbleSkin()]] - `calls` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
-- [[CenterMenu()]] - `calls` [EXTRACTED]
-- [[CenterMenu.tsx]] - `imports` [EXTRACTED]
+- [[Cell()_2]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[Chevron()]] - `calls` [EXTRACTED]
-- [[Chip()_1]] - `calls` [EXTRACTED]
+- [[Chip()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CloseIcon()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
@@ -69,8 +67,6 @@ tags:
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
 - [[CommunityEmpty()]] - `calls` [EXTRACTED]
 - [[CommunityInline()]] - `calls` [EXTRACTED]
-- [[CountryPicker()]] - `calls` [EXTRACTED]
-- [[CountryPicker.tsx]] - `imports` [EXTRACTED]
 - [[CoverBackdrop()]] - `calls` [EXTRACTED]
 - [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
@@ -160,7 +156,7 @@ tags:
 - [[MediaCard()]] - `calls` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
-- [[Mini()_1]] - `calls` [EXTRACTED]
+- [[Mini()]] - `calls` [EXTRACTED]
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
@@ -204,6 +200,7 @@ tags:
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[PopPane()]] - `calls` [EXTRACTED]
 - [[PopPattern()]] - `calls` [EXTRACTED]
+- [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[PopupHeader()]] - `calls` [EXTRACTED]
 - [[PostCard()]] - `calls` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
@@ -217,9 +214,7 @@ tags:
 - [[ProfileHeroCard()]] - `calls` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
 - [[ProgressBar]] - `calls` [EXTRACTED]
-- [[QrCard()]] - `calls` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports` [EXTRACTED]
-- [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[RangeChips()]] - `calls` [EXTRACTED]
 - [[Recent()]] - `calls` [EXTRACTED]
@@ -240,7 +235,7 @@ tags:
 - [[RoomTicket.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_7]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[ScrollEdge()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -283,7 +278,7 @@ tags:
 - [[TabHeader()]] - `calls` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ThemePreview()]] - `calls` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
@@ -319,8 +314,9 @@ tags:
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useHomeReset()]] - `calls` [EXTRACTED]
 - [[usePal()]] - `calls` [EXTRACTED]
+- [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTicketLook()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_33

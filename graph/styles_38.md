@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 19"
-location: "L186"
+community: "Community 27"
+location: "L522"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_27
 ---
 
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 53"
+community: "Community 27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_27
 ---
 
 # ref_expo_modules_core
@@ -14,4 +14,4 @@ tags:
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_53
+#graphify/concept #graphify/EXTRACTED #community/Community_27

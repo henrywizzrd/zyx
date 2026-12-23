@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_110
 ---
 
 # Cover.tsx
@@ -20,7 +20,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_2]] - `contains` [EXTRACTED]
+- [[Cover()]] - `contains` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -47,6 +47,7 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
+- [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
@@ -81,4 +82,4 @@ tags:
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_110

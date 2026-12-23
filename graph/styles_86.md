@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/GenreScreen.tsx"
+source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 56"
-location: "L164"
+community: "Community 8"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
+- [[FollowRow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_8

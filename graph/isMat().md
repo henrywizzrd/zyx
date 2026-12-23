@@ -12,8 +12,6 @@ tags:
 # isMat()
 
 ## Connections
-- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
-- [[ChipsRow()]] - `calls` [EXTRACTED]
 - [[RangeChips()]] - `calls` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]

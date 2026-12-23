@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/homeEvents.ts"
+source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 25"
-location: "L2"
+community: "Community 2"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_2
 ---
 
 # subs
 
 ## Connections
-- [[homeEvents.ts]] - `contains` [EXTRACTED]
+- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_2

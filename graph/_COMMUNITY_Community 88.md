@@ -1,28 +1,33 @@
 ---
 type: community
-members: 15
+members: 20
 ---
 
 # Community 88
 
-**Members:** 15 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Listening]] - code - src/data/presence.ts
-- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
-- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
-- [[clearListening()]] - code - src/data/presence.ts
-- [[getListening()]] - code - src/data/presence.ts
-- [[getMutuals()]] - code - src/data/presence.ts
-- [[getMyFollowingCount()]] - code - src/data/presence.ts
-- [[getShowListening()]] - code - src/data/presence.ts
-- [[presence.ts]] - code - src/data/presence.ts
-- [[reportListening()]] - code - src/data/presence.ts
-- [[sb()_12]] - code - src/data/presence.ts
-- [[setShowListening()]] - code - src/data/presence.ts
-- [[subs_27]] - code - src/data/presence.ts
-- [[useListening()]] - code - src/data/presence.ts
-- [[useShowListening()]] - code - src/data/presence.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[close()_7]] - code - src/components/ReactButton.tsx
+- [[pick()_10]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()_2]] - code - src/components/ReactButton.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,21 +37,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[presence.ts]] - degree 24, connects to 8 communities
-- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
-- [[useShowListening()]] - degree 8, connects to 2 communities
-- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
-- [[setShowListening()]] - degree 4, connects to 2 communities
+- [[ReactButton.tsx]] - degree 29, connects to 12 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 5 communities
+- [[ReactButton()]] - degree 11, connects to 4 communities
+- [[ReactMenu()]] - degree 7, connects to 3 communities
+- [[ReactionGlyph()]] - degree 6, connects to 2 communities

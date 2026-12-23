@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/autoLens.ts"
 type: "code"
-community: "Community 40"
+community: "Community 30"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_30
 ---
 
 # hits
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[autoLens.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_30

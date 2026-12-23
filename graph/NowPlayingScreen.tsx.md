@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_10
 ---
 
 # NowPlayingScreen.tsx
@@ -18,7 +18,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CtlBtn()]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `imports` [EXTRACTED]
@@ -35,12 +35,12 @@ tags:
 - [[LOOK_NAME]] - `contains` [EXTRACTED]
 - [[LYRICS_OPS]] - `contains` [EXTRACTED]
 - [[LikePop()]] - `contains` [EXTRACTED]
-- [[Look_1]] - `contains` [EXTRACTED]
+- [[Look]] - `contains` [EXTRACTED]
 - [[LookCard]] - `contains` [EXTRACTED]
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_6]] - `contains` [EXTRACTED]
+- [[MaskedView_1]] - `contains` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen()]] - `contains` [EXTRACTED]
@@ -68,7 +68,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -86,7 +86,7 @@ tags:
 - [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
-- [[fmt()]] - `contains` [EXTRACTED]
+- [[fmt()_3]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[layoutMemo]] - `contains` [EXTRACTED]
@@ -124,7 +124,7 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_42]] - `contains` [EXTRACTED]
+- [[styles_10]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useBounce()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -152,4 +152,4 @@ tags:
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_10

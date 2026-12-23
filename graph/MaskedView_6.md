@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 21"
-location: "L51"
+community: "Community 59"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_59
 ---
 
 # MaskedView
 
 ## Connections
-- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[LyricsViewInner()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_59

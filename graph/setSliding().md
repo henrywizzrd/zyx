@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 58"
+community: "Community 37"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_37
 ---
 
 # setSliding()
@@ -16,6 +16,6 @@ tags:
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
 - [[motion.tsx]] - `contains` [EXTRACTED]
 - [[onActivate()]] - `indirect_call` [INFERRED]
-- [[onDeactivate()_3]] - `indirect_call` [INFERRED]
+- [[onDeactivate()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_37

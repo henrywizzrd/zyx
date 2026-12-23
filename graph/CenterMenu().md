@@ -1,33 +1,31 @@
 ---
 source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 17"
-location: "L19"
+community: "Community 16"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_16
 ---
 
 # CenterMenu()
 
 ## Connections
-- [[AccountDrawer()]] - `calls` [EXTRACTED]
-- [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
-- [[BlurView()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `contains` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
-- [[GlassFill()]] - `calls` [EXTRACTED]
-- [[GlassNow()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[Modal()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
+- [[PopButtons()]] - `calls` [EXTRACTED]
+- [[PopFace()]] - `calls` [EXTRACTED]
+- [[PopHero()]] - `calls` [EXTRACTED]
+- [[PopRow()_1]] - `calls` [EXTRACTED]
+- [[PopTitle()]] - `calls` [EXTRACTED]
+- [[PopupSheet()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[useT()]] - `calls` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
+- [[mono()]] - `calls` [EXTRACTED]
+- [[usePopLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_16

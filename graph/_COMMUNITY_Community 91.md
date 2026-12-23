@@ -1,26 +1,32 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Community 91
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[card()_3]] - code - src/screens/LiveTabScreen.tsx
+- [[cover()_3]] - code - src/screens/LiveTabScreen.tsx
+- [[create()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[fmt()_5]] - code - src/screens/LiveTabScreen.tsx
+- [[go()_3]] - code - src/screens/onboarding/Flow.tsx
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[open()_11]] - code - src/components/RoomsPanel.tsx
+- [[open()_12]] - code - src/screens/LiveTabScreen.tsx
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[run()_4]] - code - src/components/vibrate.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +36,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 12 edges to [[_COMMUNITY_Community 5]]
+- 7 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[LiveTabScreen()]] - degree 23, connects to 13 communities
+- [[impactAsync()]] - degree 19, connects to 8 communities
+- [[goLive()]] - degree 9, connects to 5 communities
+- [[setRoomCover()]] - degree 7, connects to 5 communities
+- [[card()_3]] - degree 7, connects to 3 communities

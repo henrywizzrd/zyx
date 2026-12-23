@@ -1,18 +1,19 @@
 ---
 source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 81"
 location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_81
 ---
 
 # RoomScreen()
 
 ## Connections
 - [[Avatar()_1]] - `calls` [EXTRACTED]
+- [[EndLivePopup()]] - `calls` [EXTRACTED]
 - [[FloatingEmoji()]] - `calls` [EXTRACTED]
 - [[HostChip()]] - `calls` [EXTRACTED]
 - [[HostQueue()]] - `calls` [EXTRACTED]
@@ -20,12 +21,11 @@ tags:
 - [[LiveArt()]] - `calls` [EXTRACTED]
 - [[LiveDot()]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
-- [[Modal()]] - `calls` [EXTRACTED]
 - [[PeoplePopup()]] - `calls` [EXTRACTED]
 - [[ReactButton()]] - `calls` [EXTRACTED]
 - [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[control()]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_81

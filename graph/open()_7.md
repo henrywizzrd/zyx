@@ -1,26 +1,18 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/screens/openContext.ts"
 type: "code"
-community: "Community 30"
-location: "L198"
+community: "Community 6"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_6
 ---
 
 # open()
 
 ## Connections
-- [[isReaction()]] - `calls` [EXTRACTED]
-- [[loadMembers()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[notify()]] - `calls` [EXTRACTED]
-- [[roomEnded()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_4]] - `calls` [EXTRACTED]
-- [[setActive()]] - `calls` [EXTRACTED]
-- [[toMessage()]] - `indirect_call` [INFERRED]
-- [[toRoom()]] - `calls` [EXTRACTED]
+- [[startMix()]] - `calls` [EXTRACTED]
+- [[useOpenContext()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_6

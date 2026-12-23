@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Blur.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_3
 ---
 
 # Blur.tsx
@@ -18,9 +18,7 @@ tags:
 - [[BlurTargetCtx]] - `imports` [EXTRACTED]
 - [[BlurView()]] - `contains` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
-- [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
-- [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[InsideBlurTargetCtx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -38,4 +36,4 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[useBlurLevel()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeShelf.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 27"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_27
 ---
 
 # nameOf()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ThemeShelf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_27

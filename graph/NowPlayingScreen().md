@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 10"
 location: "L363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_10
 ---
 
 # NowPlayingScreen()
@@ -15,12 +15,12 @@ tags:
 - [[LookCard]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[choose()_1]] - `contains` [EXTRACTED]
+- [[choose()]] - `contains` [EXTRACTED]
 - [[crumb()]] - `calls` [EXTRACTED]
-- [[finish()_2]] - `contains` [EXTRACTED]
-- [[go()_2]] - `contains` [EXTRACTED]
+- [[finish()]] - `contains` [EXTRACTED]
+- [[go()]] - `contains` [EXTRACTED]
 - [[impactAsync()]] - `calls` [EXTRACTED]
-- [[settle()_2]] - `contains` [EXTRACTED]
+- [[settle()_1]] - `contains` [EXTRACTED]
 - [[usePlayerTransition()]] - `calls` [EXTRACTED]
 - [[useQueueOpen()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_10

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/alex.ts"
+source_file: "src/components/AlexFlat.tsx"
 type: "code"
-community: "Community 20"
-location: "L94"
+community: "Community 29"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_29
 ---
 
 # EYES
 
 ## Connections
-- [[alex.ts]] - `contains` [EXTRACTED]
+- [[AlexFlat.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_29

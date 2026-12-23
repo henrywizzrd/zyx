@@ -1,35 +1,42 @@
 ---
 type: community
-members: 22
+members: 29
 ---
 
 # Community 63
 
-**Members:** 22 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[DOT_DARK]] - code - src/theme/skin.ts
-- [[DOT_LIGHT]] - code - src/theme/skin.ts
-- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
-- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
-- [[MINIMAL_DARK]] - code - src/theme/skin.ts
-- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
-- [[SkinId]] - code - src/theme/skin.ts
-- [[SkinLook]] - code - src/theme/skin.ts
-- [[TOON_ACCENTS]] - code - src/theme/skin.ts
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[ToonAccent]] - code - src/theme/skin.ts
-- [[c()]] - code - src/theme/skin.ts
-- [[cache_5]] - code - src/theme/skin.ts
-- [[cartoon()]] - code - src/theme/skin.ts
-- [[haze()]] - code - src/theme/skin.ts
-- [[isToon()]] - code - src/theme/skin.ts
-- [[material()]] - code - src/theme/skin.ts
-- [[ref_material_material_color_utilities]] - concept
-- [[rgb()_1]] - code - src/theme/skin.ts
-- [[shadeHex()]] - code - src/theme/skin.ts
-- [[skin.ts]] - code - src/theme/skin.ts
-- [[skinPalette()]] - code - src/theme/skin.ts
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[about.ts]] - code - src/data/about.ts
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[finish()_5]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[picked]] - code - src/data/country.ts
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_7]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_77]] - code - src/screens/onboarding/Flow.tsx
+- [[subs_24]] - code - src/data/country.ts
+- [[useAboutDone()]] - code - src/data/about.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,40 +46,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 29]]
+- 26 edges to [[_COMMUNITY_Community 101]]
+- 8 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 115]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 43]]
 - 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[skin.ts]] - degree 108, connects to 30 communities
-- [[skinPalette()]] - degree 13, connects to 4 communities
-- [[TOON_BANDS]] - degree 3, connects to 2 communities
-- [[shadeHex()]] - degree 3, connects to 1 community
-- [[ToonAccent]] - degree 2, connects to 1 community
+- [[Flow.tsx]] - degree 49, connects to 12 communities
+- [[country.ts]] - degree 28, connects to 11 communities
+- [[about.ts]] - degree 23, connects to 8 communities
+- [[pushAbout()]] - degree 9, connects to 3 communities
+- [[getCountry()]] - degree 9, connects to 3 communities

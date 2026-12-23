@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/DetentSlider.tsx"
 type: "code"
-community: "Community 112"
+community: "Community 65"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_65
 ---
 
 # DetentSlider()
@@ -19,9 +19,9 @@ tags:
 - [[grab()]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `indirect_call` [INFERRED]
 - [[land()]] - `contains` [EXTRACTED]
-- [[nearest()]] - `contains` [EXTRACTED]
-- [[preview()]] - `contains` [EXTRACTED]
+- [[nearest()_1]] - `contains` [EXTRACTED]
+- [[preview()_1]] - `contains` [EXTRACTED]
 - [[select()]] - `contains` [EXTRACTED]
 - [[toP()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_65

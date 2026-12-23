@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 26"
+community: "Community 54"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_54
 ---
 
 # fxSupported()
@@ -20,4 +20,4 @@ tags:
 - [[setFxMode()]] - `calls` [EXTRACTED]
 - [[setFxSpeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/alexEyes.ts"
+source_file: "src/data/crashReports.ts"
 type: "code"
-community: "Community 79"
-location: "L16"
+community: "Community 74"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_74
 ---
 
 # subs
 
 ## Connections
-- [[alexEyes.ts]] - `contains` [EXTRACTED]
+- [[crashReports.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_74

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 9"
-location: "L212"
+community: "Community 21"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_21
 ---
 
 # songActions()
@@ -14,10 +14,11 @@ tags:
 ## Connections
 - [[ActionSheetProvider()]] - `contains` [EXTRACTED]
 - [[afterWindow()]] - `calls` [EXTRACTED]
-- [[download()]] - `calls` [EXTRACTED]
+- [[getPlaylists()]] - `calls` [EXTRACTED]
 - [[goArtist()]] - `calls` [EXTRACTED]
+- [[mainArtist()]] - `calls` [EXTRACTED]
 - [[openComposer()]] - `calls` [EXTRACTED]
-- [[removeDownload()]] - `calls` [EXTRACTED]
+- [[playlistHas()]] - `calls` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,51 +1,48 @@
 ---
 type: community
-members: 38
+members: 35
 ---
 
 # Community 46
 
-**Members:** 38 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[PRESETS_1]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PlayerLook]] - code - src/theme/types.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[face()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[flake()_2]] - code - src/components/ThemeArt.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[types.ts]] - code - src/theme/types.ts
-- [[vi]] - code - src/i18n/strings.ts
+- [[AppBackground()]] - code - src/components/AppBackground.tsx
+- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
+- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
+- [[ImageBg()]] - code - src/components/AppBackground.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
+- [[PopPattern()]] - code - src/components/AppBackground.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[Stage_1]] - code - src/components/playerStage.ts
+- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
+- [[ToonBackground()]] - code - src/components/AppBackground.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[VideoBg()]] - code - src/components/AppBackground.tsx
+- [[isSkin()]] - code - src/theme/skin.ts
+- [[listeners_2]] - code - src/components/playerStage.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
+- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
+- [[ref_expo_image]] - concept
+- [[ref_expo_video]] - concept
+- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[styles_59]] - code - src/components/kit/ToonSnow.tsx
+- [[subscribe()_3]] - code - src/components/playerStage.ts
+- [[toonDark()]] - code - src/theme/skin.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,32 +52,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 40]]
-- 17 edges to [[_COMMUNITY_Community 53]]
-- 16 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 116]]
-- 4 edges to [[_COMMUNITY_Community 14]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 56]]
 - 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 
 ## Top bridge nodes
-- [[types.ts]] - degree 58, connects to 13 communities
-- [[presets.ts]] - degree 18, connects to 9 communities
-- [[Palette]] - degree 9, connects to 6 communities
-- [[Theme]] - degree 17, connects to 4 communities
-- [[ThemePresetId]] - degree 9, connects to 4 communities
+- [[ToonSnow.tsx]] - degree 32, connects to 17 communities
+- [[AppBackground.tsx]] - degree 26, connects to 9 communities
+- [[ref_expo_image]] - degree 8, connects to 6 communities
+- [[PageBackdrop()]] - degree 12, connects to 3 communities
+- [[DrawerPush()]] - degree 4, connects to 3 communities

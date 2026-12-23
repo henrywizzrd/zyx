@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_33
 ---
 
 # AdminScreen.tsx
@@ -15,10 +15,10 @@ tags:
 - [[AdminDeviceScreen()]] - `contains` [EXTRACTED]
 - [[AdminScreen()]] - `contains` [EXTRACTED]
 - [[AuthGate.tsx]] - `imports_from` [EXTRACTED]
-- [[Chip()_1]] - `contains` [EXTRACTED]
+- [[Chip()]] - `contains` [EXTRACTED]
 - [[DOT]] - `contains` [EXTRACTED]
 - [[Device]] - `contains` [EXTRACTED]
-- [[Dot()]] - `contains` [EXTRACTED]
+- [[Dot()_1]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[GROUP_COLORS]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
@@ -26,12 +26,12 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `imports` [EXTRACTED]
-- [[Row()_7]] - `imports` [EXTRACTED]
+- [[Row()_3]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
-- [[Status_2]] - `contains` [EXTRACTED]
+- [[Status_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -39,19 +39,19 @@ tags:
 - [[ago()]] - `contains` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()_1]] - `imports` [EXTRACTED]
+- [[popEdge()]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[previewWelcome()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[sb()_6]] - `contains` [EXTRACTED]
+- [[sb()_3]] - `contains` [EXTRACTED]
 - [[statusOf()]] - `contains` [EXTRACTED]
-- [[styles_90]] - `contains` [EXTRACTED]
+- [[styles_52]] - `contains` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_33

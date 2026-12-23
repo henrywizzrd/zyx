@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/autoLens.ts"
 type: "code"
-community: "Community 61"
+community: "Community 30"
 location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_30
 ---
 
 # noteJank()
@@ -16,4 +16,4 @@ tags:
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_30

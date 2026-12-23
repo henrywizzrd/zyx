@@ -1,33 +1,40 @@
 ---
 type: community
-members: 20
+members: 27
 ---
 
 # Community 71
 
-**Members:** 20 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[Cell()_2]] - code - src/components/Reorderable.tsx
-- [[CellProps]] - code - src/components/Reorderable.tsx
-- [[Geometry]] - code - src/components/gridLayout.ts
-- [[GridResult]] - code - src/components/gridLayout.ts
-- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
-- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
-- [[Placeholders]] - code - src/components/Reorderable.tsx
-- [[Props_6]] - code - src/components/Reorderable.tsx
-- [[Rect_3]] - code - src/components/gridLayout.ts
-- [[Reorderable()]] - code - src/components/Reorderable.tsx
-- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
-- [[Shared]] - code - src/components/Reorderable.tsx
-- [[begin()_2]] - code - src/components/Reorderable.tsx
-- [[cell()_3]] - code - src/components/Reorderable.tsx
-- [[computeSlots()]] - code - src/components/gridLayout.ts
-- [[gridLayout.ts]] - code - src/components/gridLayout.ts
-- [[moveId()]] - code - src/components/gridLayout.ts
-- [[slotIndexAt()]] - code - src/components/gridLayout.ts
-- [[styles_94]] - code - src/components/Reorderable.tsx
-- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
+- [[Active]] - code - src/data/rooms.ts
+- [[Status_2]] - code - src/data/rooms.ts
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[notify()_1]] - code - src/data/rooms.ts
+- [[open()_10]] - code - src/data/rooms.ts
+- [[release()_2]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_8]] - code - src/data/rooms.ts
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,19 +44,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 21 edges to [[_COMMUNITY_Community 5]]
+- 11 edges to [[_COMMUNITY_Community 121]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
-- [[Reorderable.tsx]] - degree 30, connects to 9 communities
-- [[Reorderable()]] - degree 18, connects to 8 communities
-- [[useReorderContext()]] - degree 4, connects to 1 community
+- [[rooms.ts]] - degree 68, connects to 18 communities
+- [[sb()_8]] - degree 16, connects to 4 communities
+- [[createRoom()]] - degree 14, connects to 4 communities
+- [[joinRoomByCode()]] - degree 14, connects to 4 communities
+- [[sendMessage()]] - degree 9, connects to 3 communities

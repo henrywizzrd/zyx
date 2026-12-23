@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Stretchy.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 56"
-location: "L30"
+community: "Community 79"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_79
 ---
 
 # styles
 
 ## Connections
-- [[Stretchy.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_79

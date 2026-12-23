@@ -1,21 +1,17 @@
 ---
-source_file: "src/theme/effects/leaves.ts"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 109"
-location: "L5"
+community: "Community 0"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_0
 ---
 
 # f()
 
 ## Connections
-- [[almond()]] - `calls` [EXTRACTED]
-- [[leaves.ts]] - `contains` [EXTRACTED]
-- [[midrib()]] - `calls` [EXTRACTED]
-- [[serrated()]] - `calls` [EXTRACTED]
-- [[sideVeins()]] - `calls` [EXTRACTED]
+- [[toRgb()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_0

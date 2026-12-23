@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/shaders.ts"
 type: "code"
-community: "Community 59"
+community: "Community 36"
 location: "L150"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_36
 ---
 
 # inkRevealShader()
@@ -16,4 +16,4 @@ tags:
 - [[make()]] - `calls` [EXTRACTED]
 - [[shaders.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_36

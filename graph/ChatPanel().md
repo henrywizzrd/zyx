@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 5"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_5
 ---
 
 # ChatPanel()
@@ -17,9 +17,9 @@ tags:
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[alpha()_1]] - `calls` [EXTRACTED]
+- [[alpha()]] - `calls` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[row()_8]] - `contains` [EXTRACTED]
+- [[row()_5]] - `contains` [EXTRACTED]
 - [[sameGroup()]] - `contains` [EXTRACTED]
 - [[send()_3]] - `contains` [EXTRACTED]
 - [[sig()_1]] - `contains` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_5

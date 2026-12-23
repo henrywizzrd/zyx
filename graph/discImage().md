@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 34"
+community: "Community 38"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_38
 ---
 
 # discImage()
@@ -17,4 +17,4 @@ tags:
 - [[build()_1]] - `calls` [EXTRACTED]
 - [[discImage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_38

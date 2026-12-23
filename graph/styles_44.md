@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/GenresStep.tsx"
+source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 23"
-location: "L263"
+community: "Community 3"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_3
 ---
 
 # styles
 
 ## Connections
-- [[GenresStep.tsx]] - `contains` [EXTRACTED]
+- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_3

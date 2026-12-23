@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 18"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_18
 ---
 
 # DeckSheet()
@@ -31,7 +31,7 @@ tags:
 - [[TapeTime()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Word()]] - `calls` [EXTRACTED]
-- [[close()_1]] - `contains` [EXTRACTED]
+- [[close()_2]] - `contains` [EXTRACTED]
 - [[custom()]] - `contains` [EXTRACTED]
 - [[deckLook()]] - `calls` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_18

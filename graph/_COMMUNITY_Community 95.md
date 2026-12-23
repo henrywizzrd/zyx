@@ -1,26 +1,31 @@
 ---
 type: community
-members: 13
+members: 18
 ---
 
 # Community 95
 
-**Members:** 13 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
-- [[authenticated]] - code
-- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved_1]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[listeners_8]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[oauthRedirect()]] - code - src/data/auth.ts
+- [[ref_expo_application]] - concept
+- [[setState()_1]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[subscribe()_5]] - code - src/data/appGate.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +35,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 90]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[public]] - degree 9, connects to 4 communities
-- [[authenticated]] - degree 4, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 2 communities
-- [[public.limit_library_backup()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
+- [[appGate.ts]] - degree 23, connects to 7 communities
+- [[AppGateLock()]] - degree 11, connects to 7 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[loadSavedGate()]] - degree 6, connects to 2 communities
+- [[startAppGate()]] - degree 5, connects to 1 community

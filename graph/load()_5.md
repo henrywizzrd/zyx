@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 68"
+community: "Community 87"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_87
 ---
 
 # load()
@@ -19,4 +19,4 @@ tags:
 - [[useBlurLevel()]] - `calls` [EXTRACTED]
 - [[useBlurPick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_87

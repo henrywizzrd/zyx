@@ -1,40 +1,46 @@
 ---
 type: community
-members: 27
+members: 33
 ---
 
 # Community 55
 
-**Members:** 27 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[look()]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()_1]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_2]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_3]] - code - src/debug/bench.ts
+- [[styles_68]] - code - src/debug/FpsMeter.tsx
+- [[subs_19]] - code - src/debug/bench.ts
+- [[subs_20]] - code - src/debug/perfFlags.ts
+- [[sweep()]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,17 +50,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 10 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 7 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
-- [[look()]] - degree 4, connects to 2 communities
+- [[perfFlags.ts]] - degree 30, connects to 13 communities
+- [[bench.ts]] - degree 26, connects to 8 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 6 communities
+- [[usePerfFlags()]] - degree 13, connects to 5 communities
+- [[runBench()]] - degree 8, connects to 2 communities

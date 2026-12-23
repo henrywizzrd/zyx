@@ -1,20 +1,24 @@
 ---
 type: community
-members: 7
+members: 11
 ---
 
 # Community 121
 
-**Members:** 7 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[playClock]] - code - src/player/PlayerProvider.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +28,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 11 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[public.post_rows()]] - degree 7, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[RoomSync.tsx]] - degree 18, connects to 8 communities
+- [[playClock]] - degree 7, connects to 6 communities
+- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
+- [[Sync()]] - degree 10, connects to 2 communities
+- [[useRoom()]] - degree 7, connects to 2 communities

@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 133
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
-- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
-- [[NativeIcons]] - code - src/data/appIcons.ts
+- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
+- [[band()]] - code - src/components/CoverCropper.tsx
+- [[begin()]] - code - src/components/CoverCropper.tsx
+- [[clamp()]] - code - src/components/CoverCropper.tsx
+- [[done()]] - code - src/components/CoverCropper.tsx
+- [[draw()]] - code - src/components/CoverCropper.tsx
+- [[end()]] - code - src/components/CoverCropper.tsx
+- [[settle()_2]] - code - src/components/CoverCropper.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[NativeIcons]] - degree 3, connects to 1 community
+- [[CoverCropper()]] - degree 17, connects to 9 communities
+- [[clamp()]] - degree 2, connects to 1 community

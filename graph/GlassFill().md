@@ -1,18 +1,17 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 19"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_19
 ---
 
 # GlassFill()
 
 ## Connections
-- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[AlexScreen()]] - `calls` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports` [EXTRACTED]
 - [[AppleDock()]] - `calls` [EXTRACTED]
@@ -23,10 +22,8 @@ tags:
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
-- [[Btn()]] - `calls` [EXTRACTED]
-- [[Card()_1]] - `calls` [EXTRACTED]
-- [[CenterMenu()]] - `calls` [EXTRACTED]
-- [[CenterMenu.tsx]] - `imports` [EXTRACTED]
+- [[Btn()_3]] - `calls` [EXTRACTED]
+- [[Card()_4]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -72,7 +69,7 @@ tags:
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -87,7 +84,7 @@ tags:
 - [[renderItems()]] - `calls` [EXTRACTED]
 - [[rimShadow()]] - `calls` [EXTRACTED]
 - [[roundGlass()_1]] - `calls` [EXTRACTED]
-- [[tile()]] - `calls` [EXTRACTED]
+- [[tile()_3]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useGlassA11y()]] - `calls` [EXTRACTED]
 - [[useGlassBackdrop()]] - `calls` [EXTRACTED]
@@ -95,4 +92,4 @@ tags:
 - [[useLiquidEpochIf()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_19

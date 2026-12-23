@@ -1,14 +1,20 @@
 ---
 type: community
-members: 1
+members: 7
 ---
 
 # Community 138
 
-**Members:** 1 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[009_shared_playlists_grant.sql]] - code - supabase/009_shared_playlists_grant.sql
+- [[allButOne()]] - code - src/music/ytmusic.ts
+- [[collect()]] - code - src/music/ytmusic.ts
+- [[count()]] - code - src/music/ytmusic.ts
+- [[searchFiltered()]] - code - src/music/ytmusic.ts
+- [[searchMusic()]] - code - src/music/ytmusic.ts
+- [[searchOnce()]] - code - src/music/ytmusic.ts
+- [[topCard()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -16,3 +22,16 @@ members: 1
 TABLE source_file, type FROM #community/Community_138
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+
+## Top bridge nodes
+- [[searchMusic()]] - degree 7, connects to 3 communities
+- [[collect()]] - degree 5, connects to 2 communities
+- [[topCard()]] - degree 3, connects to 2 communities
+- [[searchOnce()]] - degree 7, connects to 1 community
+- [[searchFiltered()]] - degree 4, connects to 1 community

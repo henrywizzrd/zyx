@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppUpdater.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 25"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_25
 ---
 
 # stopMusic()
@@ -16,4 +16,4 @@ tags:
 - [[AppUpdater.tsx]] - `contains` [EXTRACTED]
 - [[audio()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_25

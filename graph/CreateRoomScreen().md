@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 76"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_76
 ---
 
 # CreateRoomScreen()
@@ -18,14 +18,14 @@ tags:
 - [[RoomCoverPicker()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[canCopy()]] - `calls` [EXTRACTED]
 - [[copyCode()]] - `contains` [EXTRACTED]
 - [[goLive()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[label()_2]] - `contains` [EXTRACTED]
+- [[label()_3]] - `contains` [EXTRACTED]
 - [[myPlaylists()_1]] - `indirect_call` [INFERRED]
 - [[pickFile()]] - `contains` [EXTRACTED]
 - [[pickPhoto()]] - `contains` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_76

@@ -1,19 +1,18 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 8"
+community: "Community 5"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_5
 ---
 
 # popMode
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
-- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports` [EXTRACTED]
@@ -40,11 +39,11 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
+- [[Popup.tsx]] - `imports` [EXTRACTED]
 - [[PostCard.tsx]] - `imports` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports` [EXTRACTED]
-- [[QrSheet.tsx]] - `imports` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -65,4 +64,4 @@ tags:
 - [[pill.ts]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_5

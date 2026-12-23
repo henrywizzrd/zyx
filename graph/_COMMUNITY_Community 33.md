@@ -1,61 +1,55 @@
 ---
 type: community
-members: 48
+members: 42
 ---
 
 # Community 33
 
-**Members:** 48 nodes
+**Members:** 42 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[BY_CODE]] - code - src/data/country.ts
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[MaskedView_9]] - code - src/components/kit/EdgeFade.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[Pulse()_1]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[country.ts]] - code - src/data/country.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[getPlayCountSince()]] - code - src/data/db.ts
-- [[inflight]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[open()_8]] - code - src/components/MomentsSection.tsx
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()_1]] - code - src/data/alexBrain.ts
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[saved()]] - code - src/components/MomentsSection.tsx
-- [[searchPlaylists()]] - code - src/music/ytmusic.ts
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[start()_2]] - code - src/data/alexBrain.ts
-- [[styles_65]] - code - src/components/MomentsSection.tsx
-- [[subs_10]] - code - src/data/alexBrain.ts
-- [[subs_11]] - code - src/data/country.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
-- [[useCountry()]] - code - src/data/country.ts
-- [[useStill()]] - code - src/nav/motion.tsx
+- [[AdminDeviceScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen()]] - code - src/screens/AdminScreen.tsx
+- [[AdminScreen.tsx]] - code - src/screens/AdminScreen.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Chevron()]] - code - src/components/SettingsUI.tsx
+- [[Chip()]] - code - src/screens/AdminScreen.tsx
+- [[DOT]] - code - src/screens/AdminScreen.tsx
+- [[Device]] - code - src/screens/AdminScreen.tsx
+- [[DockSettingsScreen()]] - code - src/screens/DockSettingsScreen.tsx
+- [[DockSettingsScreen.tsx]] - code - src/screens/DockSettingsScreen.tsx
+- [[Dot()_1]] - code - src/screens/AdminScreen.tsx
+- [[GROUP_COLORS]] - code - src/components/SettingsUI.tsx
+- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Group()]] - code - src/components/SettingsUI.tsx
+- [[Health]] - code - src/screens/AdminScreen.tsx
+- [[ImportScreen()]] - code - src/screens/ImportScreen.tsx
+- [[ImportScreen.tsx]] - code - src/screens/ImportScreen.tsx
+- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[POP_ACCENTS]] - code - src/theme/pop.ts
+- [[PageHeader()]] - code - src/components/SettingsUI.tsx
+- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Row()_3]] - code - src/components/SettingsUI.tsx
+- [[Seg()_3]] - code - src/components/SettingsUI.tsx
+- [[SettingsUI.tsx]] - code - src/components/SettingsUI.tsx
+- [[Status_1]] - code - src/screens/AdminScreen.tsx
+- [[Step]] - code - src/screens/ImportScreen.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Toggle()_3]] - code - src/components/SettingsUI.tsx
+- [[ago()]] - code - src/screens/AdminScreen.tsx
+- [[ask()]] - code - src/screens/AdminScreen.tsx
+- [[onRefresh()]] - code - src/screens/AdminScreen.tsx
+- [[openPlaylist()]] - code - src/screens/ImportScreen.tsx
+- [[pick()_5]] - code - src/screens/ThemeStudioScreen.tsx
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[popEdge()]] - code - src/theme/pop.ts
+- [[sb()_3]] - code - src/screens/AdminScreen.tsx
+- [[statusOf()]] - code - src/screens/AdminScreen.tsx
+- [[styles_51]] - code - src/components/SettingsUI.tsx
+- [[styles_52]] - code - src/screens/AdminScreen.tsx
+- [[useContentInsets()]] - code - src/components/FloatingDock.tsx
+- [[useTheme()]] - code - src/theme/ThemeProvider.tsx
+- [[view()]] - code - src/screens/AdminScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,39 +59,89 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 15 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 61]]
-- 12 edges to [[_COMMUNITY_Community 32]]
-- 10 edges to [[_COMMUNITY_Community 48]]
-- 9 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 113]]
+- 45 edges to [[_COMMUNITY_Community 1]]
+- 38 edges to [[_COMMUNITY_Community 28]]
+- 35 edges to [[_COMMUNITY_Community 5]]
+- 34 edges to [[_COMMUNITY_Community 12]]
+- 29 edges to [[_COMMUNITY_Community 27]]
+- 23 edges to [[_COMMUNITY_Community 3]]
+- 20 edges to [[_COMMUNITY_Community 8]]
+- 19 edges to [[_COMMUNITY_Community 92]]
+- 18 edges to [[_COMMUNITY_Community 19]]
+- 18 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 82]]
+- 12 edges to [[_COMMUNITY_Community 11]]
+- 11 edges to [[_COMMUNITY_Community 83]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 10 edges to [[_COMMUNITY_Community 20]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 32]]
+- 9 edges to [[_COMMUNITY_Community 70]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 35]]
+- 7 edges to [[_COMMUNITY_Community 99]]
+- 7 edges to [[_COMMUNITY_Community 122]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 7 edges to [[_COMMUNITY_Community 86]]
+- 6 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 84]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 101]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[MomentsSection.tsx]] - degree 48, connects to 18 communities
-- [[alexBrain.ts]] - degree 38, connects to 11 communities
-- [[MomentsSection()]] - degree 21, connects to 8 communities
-- [[country.ts]] - degree 28, connects to 7 communities
-- [[useStill()]] - degree 12, connects to 7 communities
+- [[useTheme()]] - degree 306, connects to 68 communities
+- [[useContentInsets()]] - degree 63, connects to 27 communities
+- [[ImportScreen.tsx]] - degree 45, connects to 16 communities
+- [[SettingsUI.tsx]] - degree 38, connects to 16 communities
+- [[ThemeStudioScreen()]] - degree 31, connects to 13 communities

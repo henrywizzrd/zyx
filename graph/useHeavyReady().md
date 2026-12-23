@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/lightOpen.ts"
 type: "code"
-community: "Community 42"
+community: "Community 59"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_59
 ---
 
 # useHeavyReady()
@@ -18,4 +18,4 @@ tags:
 - [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[lightOpen.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_59

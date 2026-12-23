@@ -1,24 +1,26 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 12"
+community: "Community 65"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_65
 ---
 
 # hapticTick()
 
 ## Connections
 - [[AboutStep.tsx]] - `imports` [EXTRACTED]
+- [[AccountDrawer()]] - `calls` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
 - [[AppleDock()]] - `indirect_call` [INFERRED]
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
-- [[Chip()]] - `calls` [EXTRACTED]
+- [[Chip()_1]] - `calls` [EXTRACTED]
 - [[DeckKey()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[DetentSlider()]] - `indirect_call` [INFERRED]
@@ -38,6 +40,8 @@ tags:
 - [[Ruler()]] - `indirect_call` [INFERRED]
 - [[Sea]] - `indirect_call` [INFERRED]
 - [[Sea.tsx]] - `imports` [EXTRACTED]
+- [[SleepBody()]] - `calls` [EXTRACTED]
+- [[SleepRuler.tsx]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports` [EXTRACTED]
 - [[Story()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
@@ -45,16 +49,16 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[VolumeBar()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_2]] - `calls` [EXTRACTED]
 - [[follow()]] - `indirect_call` [INFERRED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
-- [[put()]] - `indirect_call` [INFERRED]
-- [[seg()_2]] - `calls` [EXTRACTED]
-- [[set()_3]] - `indirect_call` [INFERRED]
+- [[put()_1]] - `indirect_call` [INFERRED]
+- [[seg()_4]] - `calls` [EXTRACTED]
+- [[set()_5]] - `indirect_call` [INFERRED]
 - [[toggle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_65

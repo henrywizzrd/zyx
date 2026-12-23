@@ -1,0 +1,17 @@
+---
+source_file: "src/components/ActionSheet.tsx"
+type: "code"
+community: "Community 21"
+location: "L59"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_21
+---
+
+# .body()
+
+## Connections
+- [[Confirm]] - `method` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_21

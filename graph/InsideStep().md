@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 47"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_47
 ---
 
 # InsideStep()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[BackButton()]] - `calls` [EXTRACTED]
 - [[BandView()]] - `calls` [EXTRACTED]
-- [[Dots()]] - `calls` [EXTRACTED]
+- [[Dots()_1]] - `calls` [EXTRACTED]
 - [[Headline()]] - `calls` [EXTRACTED]
 - [[InsideStep.tsx]] - `contains` [EXTRACTED]
 - [[Onboarding()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[PopButton()]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_47

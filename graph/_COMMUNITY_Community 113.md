@@ -1,21 +1,27 @@
 ---
 type: community
-members: 8
+members: 14
 ---
 
 # Community 113
 
-**Members:** 8 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[Stage]] - code - src/components/playerStage.ts
-- [[listeners]] - code - src/components/playerStage.ts
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[subscribe()_1]] - code - src/components/playerStage.ts
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,12 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 118]]
 
 ## Top bridge nodes
-- [[useAmbientOff()]] - degree 6, connects to 4 communities
-- [[playerStage.ts]] - degree 10, connects to 3 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

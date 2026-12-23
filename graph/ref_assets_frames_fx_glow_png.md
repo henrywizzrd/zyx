@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 43"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_40
 ---
 
 # ref_assets_frames_fx_glow_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_43
+#graphify/concept #graphify/EXTRACTED #community/Community_40

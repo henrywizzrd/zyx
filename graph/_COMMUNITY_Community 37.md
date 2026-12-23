@@ -1,56 +1,53 @@
 ---
 type: community
-members: 43
+members: 40
 ---
 
 # Community 37
 
-**Members:** 43 nodes
+**Members:** 40 nodes
 
 ## Members
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Colors]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[SPRING_6]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
-- [[Thumb()_1]] - code - src/components/ActionSheet.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[close()_3]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()_2]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()_2]] - code - src/components/ActionSheet.tsx
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_9]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[ref_expo_document_picker]] - concept
-- [[ref_expo_image_picker]] - concept
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[styles_68]] - code - src/components/ActionSheet.tsx
-- [[styles_69]] - code - src/components/RoomCoverPicker.tsx
-- [[titleBar()]] - code - src/components/ActionSheet.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[Point_1]] - code - src/components/touchWatch.ts
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[Who]] - code - src/nav/motion.tsx
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down_1]] - code - src/components/touchWatch.ts
+- [[finish()_2]] - code - src/nav/SwipeBack.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_2]] - code - src/nav/SwipeBack.tsx
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[onUpdate()_2]] - code - src/nav/SwipeBack.tsx
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[since]] - code - src/components/touchWatch.ts
+- [[styles_54]] - code - src/nav/SwipeBack.tsx
+- [[subs_12]] - code - src/nav/motion.tsx
+- [[subscribe()_2]] - code - src/nav/motion.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[useSliding()]] - code - src/nav/motion.tsx
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,52 +57,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 23 edges to [[_COMMUNITY_Community 8]]
-- 18 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 17]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 41]]
+- 15 edges to [[_COMMUNITY_Community 49]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 135]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 70]]
 - 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 118, connects to 34 communities
-- [[RoomCoverPicker.tsx]] - degree 39, connects to 12 communities
-- [[ActionSheetProvider()]] - degree 24, connects to 11 communities
-- [[toastBridge.ts]] - degree 14, connects to 9 communities
-- [[RoomCoverPicker()]] - degree 20, connects to 7 communities
+- [[SwipeBack.tsx]] - degree 58, connects to 26 communities
+- [[motion.tsx]] - degree 23, connects to 9 communities
+- [[touchWatch.ts]] - degree 22, connects to 4 communities
+- [[SwipeBack()]] - degree 15, connects to 4 communities
+- [[FadeLayer()]] - degree 7, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 41"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_42
 ---
 
 # spotifyImport.ts
@@ -45,13 +45,13 @@ tags:
 - [[matchAll()]] - `contains` [EXTRACTED]
 - [[matchTrack()]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[norm()_2]] - `contains` [EXTRACTED]
+- [[norm()_1]] - `contains` [EXTRACTED]
 - [[overlap()]] - `contains` [EXTRACTED]
 - [[parseRef()]] - `contains` [EXTRACTED]
 - [[pathfinderPage()]] - `contains` [EXTRACTED]
 - [[queryRe()]] - `contains` [EXTRACTED]
 - [[resolveLink()]] - `contains` [EXTRACTED]
-- [[score()_2]] - `contains` [EXTRACTED]
+- [[score()_1]] - `contains` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[splitArtists()]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_42

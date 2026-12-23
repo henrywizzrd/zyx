@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 17"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_17
 ---
 
 # FireplaceNowPlaying()
@@ -21,11 +21,11 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[along()]] - `contains` [EXTRACTED]
 - [[at()_2]] - `contains` [EXTRACTED]
-- [[btn()_4]] - `contains` [EXTRACTED]
+- [[btn()]] - `contains` [EXTRACTED]
 - [[capL()]] - `calls` [EXTRACTED]
 - [[carved()]] - `contains` [EXTRACTED]
 - [[carvedPlain()]] - `contains` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[lacks()]] - `calls` [EXTRACTED]
 - [[ref_assets_fonts_zyxhand_ttf]] - `imports_from` [EXTRACTED]
 - [[ref_assets_fonts_zyxtoon_black_ttf]] - `imports_from` [EXTRACTED]
-- [[release()_2]] - `contains` [EXTRACTED]
+- [[release()]] - `contains` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
 - [[useNow()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_17

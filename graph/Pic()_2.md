@@ -1,25 +1,20 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/drawer/visuals.tsx"
 type: "code"
-community: "Community 7"
-location: "L100"
+community: "Community 56"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_56
 ---
 
 # Pic()
 
 ## Connections
-- [[Cabin()]] - `calls` [EXTRACTED]
-- [[D()]] - `calls` [EXTRACTED]
-- [[Destinations()]] - `calls` [EXTRACTED]
-- [[Landed()]] - `calls` [EXTRACTED]
-- [[MostFlown()]] - `calls` [EXTRACTED]
-- [[Route()]] - `calls` [EXTRACTED]
+- [[HistoryVisual()]] - `calls` [EXTRACTED]
+- [[ImportVisual()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
-- [[usePal()_1]] - `calls` [EXTRACTED]
+- [[visuals.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_56

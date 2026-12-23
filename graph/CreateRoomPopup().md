@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 5"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_5
 ---
 
 # CreateRoomPopup()
@@ -27,7 +27,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[canCopy()]] - `calls` [EXTRACTED]
 - [[copyText()]] - `calls` [EXTRACTED]
-- [[create()_2]] - `contains` [EXTRACTED]
+- [[create()_1]] - `contains` [EXTRACTED]
 - [[label()_1]] - `contains` [EXTRACTED]
 - [[myPlaylists()_1]] - `indirect_call` [INFERRED]
 - [[reserveRoomCode()]] - `calls` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_5

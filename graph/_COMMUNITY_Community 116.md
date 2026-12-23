@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 116
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Rgb]] - code - src/theme/smokeTones.ts
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[to255()]] - code - src/theme/smokeTones.ts
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_19]] - code - src/screens/onboarding/InsideStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 11 edges to [[_COMMUNITY_Community 47]]
+- 6 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[smokeTones.ts]] - degree 16, connects to 5 communities
-- [[SMOKE_TONES]] - degree 3, connects to 2 communities
-- [[smokePalette()]] - degree 5, connects to 1 community
-- [[hexToRgb01()]] - degree 2, connects to 1 community
-- [[SMOKE_COLORS]] - degree 2, connects to 1 community
+- [[InsideStep.tsx]] - degree 33, connects to 7 communities
+- [[BandView()]] - degree 8, connects to 3 communities
+- [[StatsDemo()]] - degree 4, connects to 1 community
+- [[LyricsDemo()]] - degree 3, connects to 1 community
+- [[PeopleDemo()]] - degree 3, connects to 1 community

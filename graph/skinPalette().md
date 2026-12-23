@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 63"
+community: "Community 0"
 location: "L234"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_0
 ---
 
 # skinPalette()
@@ -26,4 +26,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[usePal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_0

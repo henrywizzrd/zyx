@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 45"
-location: "L94"
+community: "Community 77"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_77
 ---
 
 # Cassette()
@@ -21,4 +21,4 @@ tags:
 - [[pages.tsx]] - `imports` [EXTRACTED]
 - [[runLoop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_77

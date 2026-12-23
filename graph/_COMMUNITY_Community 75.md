@@ -1,31 +1,39 @@
 ---
 type: community
-members: 18
+members: 26
 ---
 
 # Community 75
 
-**Members:** 18 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[AppBackground()]] - code - src/components/AppBackground.tsx
-- [[AppBackground.tsx]] - code - src/components/AppBackground.tsx
-- [[CoverBackdrop()]] - code - src/components/AppBackground.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[ImageBg()]] - code - src/components/AppBackground.tsx
-- [[PageBackdrop()]] - code - src/components/AppBackground.tsx
-- [[PopPattern()]] - code - src/components/AppBackground.tsx
-- [[TOON_SCENES]] - code - src/components/AppBackground.tsx
-- [[ToonBackground()]] - code - src/components/AppBackground.tsx
-- [[VideoBg()]] - code - src/components/AppBackground.tsx
-- [[isSkin()]] - code - src/theme/skin.ts
-- [[ref_assets_cartoon_bg_ice_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_ice_light_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_dark_jpg]] - concept
-- [[ref_assets_cartoon_bg_night_light_jpg]] - concept
-- [[ref_expo_image]] - concept
-- [[ref_expo_video]] - concept
-- [[toonDark()]] - code - src/theme/skin.ts
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
+- [[option()]] - code - src/components/RoomCoverPicker.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[pick()_7]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[ref_expo_document_picker]] - concept
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[styles_83]] - code - src/components/RoomCoverPicker.tsx
+- [[ytLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,27 +43,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 14 edges to [[_COMMUNITY_Community 7]]
+- 10 edges to [[_COMMUNITY_Community 5]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 115]]
+- 5 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[AppBackground.tsx]] - degree 26, connects to 10 communities
-- [[ref_expo_image]] - degree 8, connects to 5 communities
-- [[PageBackdrop()]] - degree 12, connects to 3 communities
-- [[isSkin()]] - degree 8, connects to 2 communities
-- [[PopPattern()]] - degree 5, connects to 2 communities
+- [[RoomCoverPicker.tsx]] - degree 39, connects to 15 communities
+- [[getPlaylists()]] - degree 28, connects to 12 communities
+- [[shareLink.ts]] - degree 21, connects to 9 communities
+- [[RoomCoverPicker()]] - degree 20, connects to 9 communities
+- [[getPlaylist()]] - degree 12, connects to 4 communities

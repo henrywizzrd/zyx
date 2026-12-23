@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 69"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_27
 ---
 
 # accents.ts
@@ -15,7 +15,6 @@ tags:
 - [[ACCENTS]] - `contains` [EXTRACTED]
 - [[ACCENT_IDS]] - `contains` [EXTRACTED]
 - [[AccentId]] - `contains` [EXTRACTED]
-- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -29,4 +28,4 @@ tags:
 - [[isLightBg()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_27

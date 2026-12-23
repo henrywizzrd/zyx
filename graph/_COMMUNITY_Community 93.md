@@ -1,26 +1,32 @@
 ---
 type: community
-members: 13
+members: 19
 ---
 
 # Community 93
 
-**Members:** 13 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
-- [[Ctx]] - code - src/theme/ThemeTransition.tsx
-- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
-- [[Point_1]] - code - src/theme/ThemeTransition.tsx
-- [[Shot]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
-- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
-- [[TransitionContext_1]] - code - src/theme/ThemeTransition.tsx
-- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
-- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
-- [[ref_react_native_view_shot]] - concept
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[create()_2]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_11]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[resetStart()]] - code - src/data/auth.ts
+- [[verify()]] - code - src/screens/AuthScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,22 +36,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 16 edges to [[_COMMUNITY_Community 61]]
+- 12 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 16]]
 
 ## Top bridge nodes
-- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
-- [[ThemeTransition()]] - degree 8, connects to 4 communities
-- [[loadSkiaImage()]] - degree 4, connects to 2 communities
-- [[useThemeTransition()]] - degree 3, connects to 2 communities
-- [[ThemeEffect]] - degree 2, connects to 1 community
+- [[AuthScreen()]] - degree 34, connects to 8 communities
+- [[cleanUsername()]] - degree 6, connects to 2 communities
+- [[field()_1]] - degree 3, connects to 2 communities
+- [[quickSignIn()]] - degree 6, connects to 1 community
+- [[resetStart()]] - degree 5, connects to 1 community

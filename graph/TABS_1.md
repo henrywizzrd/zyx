@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/ThemeProvider.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 40"
-location: "L31"
+community: "Community 6"
+location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_6
 ---
 
 # TABS
 
 ## Connections
-- [[ThemeProvider.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_6

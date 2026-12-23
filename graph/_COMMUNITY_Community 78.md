@@ -1,30 +1,38 @@
 ---
 type: community
-members: 17
+members: 25
 ---
 
 # Community 78
 
-**Members:** 17 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[current()]] - code - scripts/ci/lab-publish.js
-- [[db_2]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs_7]] - code - scripts/ci/lab-publish.js
-- [[keysOf()]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_3]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()_1]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[unchanged()]] - code - scripts/ci/lab-publish.js
-- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[frameScale()]] - code - src/data/frames.ts
+- [[place()_2]] - code - src/components/AvatarFrame.tsx
+- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +42,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 13 edges to [[_COMMUNITY_Community 60]]
+- 10 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 19, connects to 3 communities
+- [[AvatarFrame.tsx]] - degree 41, connects to 11 communities
+- [[useFxClock()]] - degree 10, connects to 4 communities
+- [[frameScale()]] - degree 5, connects to 2 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[FX_SPRITES]] - degree 3, connects to 2 communities

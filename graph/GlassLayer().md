@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/GlassLayer.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 58"
 location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_58
 ---
 
 # GlassLayer()
@@ -18,4 +18,4 @@ tags:
 - [[report()_2]] - `indirect_call` [INFERRED]
 - [[useGlassEngine()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_58

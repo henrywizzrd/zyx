@@ -1,34 +1,41 @@
 ---
 type: community
-members: 21
+members: 28
 ---
 
 # Community 67
 
-**Members:** 21 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[GateState]] - code - src/data/appGate.ts
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[OPEN]] - code - src/data/appGate.ts
-- [[Saved_1]] - code - src/data/appGate.ts
-- [[appBuildNumber()]] - code - src/data/appGate.ts
-- [[appGate.ts]] - code - src/data/appGate.ts
-- [[channelName()]] - code - src/data/appGate.ts
-- [[check()]] - code - src/data/appGate.ts
-- [[getState()]] - code - src/data/appGate.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[listeners_5]] - code - src/data/appGate.ts
-- [[loadSavedGate()]] - code - src/data/appGate.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[ref_expo_application]] - concept
-- [[setState()]] - code - src/data/appGate.ts
-- [[startAppGate()]] - code - src/data/appGate.ts
-- [[subscribe()_3]] - code - src/data/appGate.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
-- [[useAppGate()]] - code - src/data/appGate.ts
-- [[variant.ts]] - code - src/data/variant.ts
+- [[Cell()_3]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_6]] - code - src/components/Reorderable.tsx
+- [[Props_7]] - code - src/components/ReorderableScrollView.tsx
+- [[Rect_2]] - code - src/components/gridLayout.ts
+- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
+- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
+- [[ScreenSize.tsx]] - code - src/components/ScreenSize.tsx
+- [[ScreenSizeProvider()]] - code - src/components/ScreenSize.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[Size]] - code - src/components/ScreenSize.tsx
+- [[SizeContext]] - code - src/components/ScreenSize.tsx
+- [[begin()_2]] - code - src/components/Reorderable.tsx
+- [[cell()_4]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[styles_80]] - code - src/components/Reorderable.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,34 +45,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 38]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 21, connects to 16 communities
-- [[IS_LAB]] - degree 9, connects to 7 communities
-- [[appGate.ts]] - degree 23, connects to 6 communities
-- [[variant.ts]] - degree 9, connects to 6 communities
-- [[check()]] - degree 7, connects to 2 communities
+- [[ScreenSize.tsx]] - degree 37, connects to 25 communities
+- [[Reorderable.tsx]] - degree 30, connects to 10 communities
+- [[ReorderableScrollView.tsx]] - degree 19, connects to 10 communities
+- [[Reorderable()]] - degree 18, connects to 6 communities

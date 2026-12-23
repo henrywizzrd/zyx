@@ -1,53 +1,50 @@
 ---
 type: community
-members: 40
+members: 37
 ---
 
 # Community 41
 
-**Members:** 40 nodes
+**Members:** 37 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[hex()_1]] - code - src/music/spotifyImport.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[log()]] - code - src/data/applog.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[open()_9]] - code - src/components/AlexBubble.tsx
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_2]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[KeptCollection]] - code - src/data/keptCollections.ts
+- [[KeptKind]] - code - src/data/keptCollections.ts
+- [[MARK()]] - code - src/data/backup.ts
+- [[artistRefKey()]] - code - src/data/homeData.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[cacheGet()]] - code - src/data/db.ts
+- [[cacheSet()]] - code - src/data/db.ts
+- [[exportLibrary()]] - code - src/data/db.ts
+- [[fillKept()]] - code - src/data/keptCollections.ts
+- [[findArtist()]] - code - src/data/homeData.ts
+- [[getKept()]] - code - src/data/keptCollections.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[ids]] - code - src/data/keptCollections.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[keep()_1]] - code - src/data/keptCollections.ts
+- [[keptCollections.ts]] - code - src/data/keptCollections.ts
+- [[keyOf()]] - code - src/data/keptCollections.ts
+- [[libraryMark()]] - code - src/data/db.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[mem_2]] - code - src/data/keptCollections.ts
+- [[onDisk]] - code - src/data/keptCollections.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[quietFor()]] - code - src/data/backup.ts
+- [[readCovers()]] - code - src/components/HomeMini.tsx
+- [[remember()_1]] - code - src/data/keptCollections.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_4]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
+- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
+- [[withRef()]] - code - src/screens/HomeScreen.tsx
+- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,63 +54,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 39]]
-- 13 edges to [[_COMMUNITY_Community 61]]
-- 8 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 8]]
+- 18 edges to [[_COMMUNITY_Community 7]]
+- 16 edges to [[_COMMUNITY_Community 25]]
+- 14 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 9 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 82]]
+- 4 edges to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 43]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[log()]] - degree 159, connects to 51 communities
-- [[spotifyImport.ts]] - degree 49, connects to 9 communities
-- [[UpdateNotice.tsx]] - degree 10, connects to 5 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 2 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 1 community
+- [[cacheGet()]] - degree 36, connects to 12 communities
+- [[cacheSet()]] - degree 28, connects to 10 communities
+- [[keptCollections.ts]] - degree 27, connects to 9 communities
+- [[backup.ts]] - degree 28, connects to 6 communities
+- [[findArtist()]] - degree 12, connects to 4 communities

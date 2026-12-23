@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/data/keptCollections.ts"
 type: "code"
-community: "Community 52"
-location: "L33"
+community: "Community 41"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_41
 ---
 
 # mem
 
 ## Connections
-- [[toonCover.ts]] - `contains` [EXTRACTED]
+- [[keptCollections.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_41

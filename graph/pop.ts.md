@@ -1,19 +1,18 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 4"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_27
 ---
 
 # pop.ts
 
 ## Connections
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
-- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AdminScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports_from` [EXTRACTED]
@@ -59,12 +58,12 @@ tags:
 - [[PopShadow]] - `contains` [EXTRACTED]
 - [[PopShadowColor]] - `contains` [EXTRACTED]
 - [[PopThemeId]] - `contains` [EXTRACTED]
+- [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
-- [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ReactButton.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
@@ -89,7 +88,7 @@ tags:
 - [[light()]] - `contains` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()_1]] - `contains` [EXTRACTED]
+- [[popEdge()]] - `contains` [EXTRACTED]
 - [[popInner()]] - `contains` [EXTRACTED]
 - [[popMode]] - `contains` [EXTRACTED]
 - [[popRow()]] - `contains` [EXTRACTED]
@@ -100,4 +99,4 @@ tags:
 - [[shapeMode]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_27

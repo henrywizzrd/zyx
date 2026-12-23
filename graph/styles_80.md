@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Cassette.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 45"
-location: "L123"
+community: "Community 67"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_67
 ---
 
 # styles
 
 ## Connections
-- [[Cassette.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_67

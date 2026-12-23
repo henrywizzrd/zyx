@@ -1,17 +1,23 @@
 ---
 type: community
-members: 4
+members: 10
 ---
 
 # Community 124
 
-**Members:** 4 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
+- [[fs_1]] - code - scripts/ci/beta-variant.js
+- [[fs_2]] - code - scripts/ci/lab-variant.js
+- [[fs_3]] - code - scripts/ci/set-channel.js
+- [[j]] - code - scripts/ci/beta-variant.js
+- [[j_1]] - code - scripts/ci/lab-variant.js
+- [[j_2]] - code - scripts/ci/set-channel.js
+- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
+- [[ref_fs]] - concept
+- [[set-channel.js]] - code - scripts/ci/set-channel.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 102]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[ref_fs]] - degree 8, connects to 5 communities

@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 16"
+community: "Community 50"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_50
 ---
 
 # hsl()
 
 ## Connections
 - [[dot-paintCard()]] - `calls` [EXTRACTED]
-- [[f()_2]] - `contains` [EXTRACTED]
+- [[f()_5]] - `contains` [EXTRACTED]
 - [[globeTexture.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_50

@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/openContext.ts"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 10"
-location: "L27"
+community: "Community 12"
+location: "L704"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_12
 ---
 
 # open()
 
 ## Connections
-- [[startMix()]] - `calls` [EXTRACTED]
-- [[useOpenContext()]] - `contains` [EXTRACTED]
+- [[usePicksModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_12

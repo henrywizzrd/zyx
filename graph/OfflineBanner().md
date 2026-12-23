@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/OfflineBanner.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 83"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_83
 ---
 
 # OfflineBanner()
@@ -20,4 +20,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_83

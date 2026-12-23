@@ -1,97 +1,77 @@
 ---
 type: community
-members: 84
+members: 64
 ---
 
 # Community 9
 
-**Members:** 84 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadState]] - code - src/data/downloads.ts
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[MaskedView_12]] - code - src/components/FadeBottom.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[Row_2]] - code - src/screens/CollectionScreen.tsx
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[Translate]] - code - src/i18n/index.ts
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[deleteAppFile()_1]] - code - src/data/images.ts
-- [[deleteFile()]] - code - src/data/profile.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()_2]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[fs()_1]] - code - src/data/downloads.ts
-- [[fs()_2]] - code - src/data/rangeDownload.ts
-- [[getDownloadedTracks()]] - code - src/data/db.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()_1]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[listeners_7]] - code - src/data/downloads.ts
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[openComposer()]] - code - src/components/PostComposer.tsx
-- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
-- [[openMore()]] - code - src/screens/ArtistScreen.tsx
-- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[popRow()]] - code - src/theme/pop.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
-- [[ref_expo_file_system]] - concept
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[roundGlass()_1]] - code - src/screens/CollectionScreen.tsx
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[saveImage()]] - code - src/data/profile.ts
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[styles_103]] - code - src/screens/CollectionScreen.tsx
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[useToonFace()]] - code - src/theme/toonCover.ts
-- [[worker()_1]] - code - src/data/downloads.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
+- [[ACC]] - code - src/data/alex.ts
+- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
+- [[ALEX_GLOW]] - code - src/data/alex.ts
+- [[ALEX_PALETTES]] - code - src/data/alex.ts
+- [[ALEX_SOLIDS]] - code - src/data/alex.ts
+- [[AlexAccessory]] - code - src/data/alex.ts
+- [[AlexPalette]] - code - src/data/alex.ts
+- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
+- [[AlexSolid]] - code - src/data/alex.ts
+- [[DEFAULT]] - code - src/data/alex.ts
+- [[EYES_1]] - code - src/data/alex.ts
+- [[LOCKED]] - code - src/screens/AlexScreen.tsx
+- [[MOODS]] - code - src/screens/AlexScreen.tsx
+- [[ORB]] - code - src/data/alex.ts
+- [[SOLID]] - code - src/data/alex.ts
+- [[SOLID_GLOW]] - code - src/data/alex.ts
+- [[alex.ts]] - code - src/data/alex.ts
+- [[getAlexLook()]] - code - src/data/alex.ts
+- [[look_3]] - code - src/data/alex.ts
+- [[ref_assets_alex_eyes_asleep_126_png]] - concept
+- [[ref_assets_alex_eyes_asleep_510_png]] - concept
+- [[ref_assets_alex_eyes_blink_126_png]] - concept
+- [[ref_assets_alex_eyes_blink_510_png]] - concept
+- [[ref_assets_alex_eyes_happy_126_png]] - concept
+- [[ref_assets_alex_eyes_happy_510_png]] - concept
+- [[ref_assets_alex_eyes_heart_126_png]] - concept
+- [[ref_assets_alex_eyes_heart_510_png]] - concept
+- [[ref_assets_alex_eyes_note_126_png]] - concept
+- [[ref_assets_alex_eyes_note_510_png]] - concept
+- [[ref_assets_alex_eyes_open_126_png]] - concept
+- [[ref_assets_alex_eyes_open_510_png]] - concept
+- [[ref_assets_alex_eyes_repost_126_png]] - concept
+- [[ref_assets_alex_eyes_repost_510_png]] - concept
+- [[ref_assets_alex_eyes_sad_126_png]] - concept
+- [[ref_assets_alex_eyes_sad_510_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
+- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
+- [[ref_assets_alex_hat_noel_126_webp]] - concept
+- [[ref_assets_alex_hat_noel_510_webp]] - concept
+- [[ref_assets_alex_hat_shadow_126_webp]] - concept
+- [[ref_assets_alex_hat_shadow_510_webp]] - concept
+- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_noel_126_webp]] - concept
+- [[ref_assets_alex_orb_noel_510_webp]] - concept
+- [[ref_assets_alex_orb_ocean_126_webp]] - concept
+- [[ref_assets_alex_orb_ocean_510_webp]] - concept
+- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_sunset_126_webp]] - concept
+- [[ref_assets_alex_orb_sunset_510_webp]] - concept
+- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_126_webp]] - concept
+- [[ref_assets_alex_orb_violet_510_webp]] - concept
+- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
+- [[ref_assets_alex_phones_ocean_126_webp]] - concept
+- [[ref_assets_alex_phones_ocean_510_webp]] - concept
+- [[ref_assets_alex_phones_shadow_126_webp]] - concept
+- [[ref_assets_alex_phones_shadow_510_webp]] - concept
+- [[styles_98]] - code - src/screens/AlexScreen.tsx
+- [[subs_27]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -101,57 +81,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_Community 18]]
-- 33 edges to [[_COMMUNITY_Community 1]]
-- 25 edges to [[_COMMUNITY_Community 10]]
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 38]]
-- 17 edges to [[_COMMUNITY_Community 4]]
-- 15 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 61]]
-- 11 edges to [[_COMMUNITY_Community 31]]
-- 11 edges to [[_COMMUNITY_Community 37]]
-- 11 edges to [[_COMMUNITY_Community 56]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 27]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 71]]
+- 17 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 3]]
 - 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 33]]
 - 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 44]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 7]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 145, connects to 36 communities
-- [[CollectionScreen()]] - degree 70, connects to 20 communities
-- [[downloads.ts]] - degree 57, connects to 11 communities
-- [[ref_expo_file_system]] - degree 18, connects to 10 communities
-- [[shareLink.ts]] - degree 21, connects to 9 communities
+- [[AlexScreen.tsx]] - degree 49, connects to 20 communities
+- [[alex.ts]] - degree 76, connects to 8 communities

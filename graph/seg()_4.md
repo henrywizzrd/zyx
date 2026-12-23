@@ -1,21 +1,20 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 7"
-location: "L806"
+community: "Community 65"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_65
 ---
 
 # seg()
 
 ## Connections
-- [[Cabin()]] - `calls` [EXTRACTED]
-- [[FlyLetter()]] - `calls` [EXTRACTED]
-- [[Puff()]] - `calls` [EXTRACTED]
-- [[Wind()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[LookStep()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_65

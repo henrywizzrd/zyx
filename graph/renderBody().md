@@ -1,27 +1,33 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 18"
-location: "L335"
+community: "Community 21"
+location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_21
 ---
 
 # renderBody()
 
 ## Connections
 - [[ActionSheetProvider()]] - `contains` [EXTRACTED]
-- [[BentoTile()]] - `calls` [EXTRACTED]
 - [[InputBody()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Piece()]] - `calls` [EXTRACTED]
+- [[PopButtons()]] - `calls` [EXTRACTED]
+- [[PopRow()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Thumb()_1]] - `calls` [EXTRACTED]
+- [[ToggleRow()]] - `calls` [EXTRACTED]
+- [[WordsRow()]] - `calls` [EXTRACTED]
 - [[addToPlaylist()]] - `calls` [EXTRACTED]
 - [[createPlaylist()]] - `calls` [EXTRACTED]
+- [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
 - [[playlistHas()]] - `calls` [EXTRACTED]
+- [[quick()]] - `calls` [EXTRACTED]
+- [[removeFromPlaylist()]] - `calls` [EXTRACTED]
 - [[songActions()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,84 +1,70 @@
 ---
 type: community
-members: 71
+members: 57
 ---
 
 # Community 15
 
-**Members:** 71 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
-- [[Filter_2]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[fmtTime()]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()]] - code - src/screens/LogScreen.tsx
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[pad()]] - code - src/data/applog.ts
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[sb()_1]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[styles_28]] - code - src/screens/LogScreen.tsx
-- [[subs_2]] - code - src/data/crashReports.ts
-- [[subs_3]] - code - src/debug/vinylFlags.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
+- [[InputBody()]] - code - src/components/ActionSheet.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView]] - code - src/components/feed/LoopPost.tsx
+- [[Piece()]] - code - src/components/kit/Popup.tsx
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[cache_4]] - code - src/components/feed/InlineComments.tsx
+- [[close()]] - code - src/components/CommentsPopup.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[emitPostPatch()]] - code - src/data/community.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()]] - code - src/components/feed/InlineComments.tsx
+- [[like()_1]] - code - src/components/PostCard.tsx
+- [[load()]] - code - src/components/CommentsPopup.tsx
+- [[load()_1]] - code - src/components/feed/InlineComments.tsx
+- [[load()_2]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[mono()]] - code - src/theme/skin.ts
+- [[notchPath()]] - code - src/components/feed/LoopPost.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[patch()]] - code - src/components/feed/InlineComments.tsx
+- [[popInner()]] - code - src/theme/pop.ts
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[remove()]] - code - src/components/CommentsPopup.tsx
+- [[renderPost()]] - code - src/screens/FeedScreen.tsx
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[row()]] - code - src/components/feed/InlineComments.tsx
+- [[send()]] - code - src/components/CommentsPopup.tsx
+- [[send()_1]] - code - src/components/feed/InlineComments.tsx
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_23]] - code - src/components/feed/InlineComments.tsx
+- [[styles_24]] - code - src/components/feed/LoopPost.tsx
+- [[styles_25]] - code - src/components/PostCard.tsx
+- [[submit()]] - code - src/components/ActionSheet.tsx
+- [[subs_4]] - code - src/data/readPosts.ts
+- [[timeAgo()]] - code - src/data/social.ts
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[withAlpha()_1]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -88,34 +74,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 39]]
-- 21 edges to [[_COMMUNITY_Community 61]]
-- 16 edges to [[_COMMUNITY_Community 19]]
-- 15 edges to [[_COMMUNITY_Community 6]]
-- 10 edges to [[_COMMUNITY_Community 49]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 102]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 59 edges to [[_COMMUNITY_Community 8]]
+- 28 edges to [[_COMMUNITY_Community 5]]
+- 22 edges to [[_COMMUNITY_Community 12]]
+- 20 edges to [[_COMMUNITY_Community 80]]
+- 18 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 110]]
+- 15 edges to [[_COMMUNITY_Community 3]]
+- 13 edges to [[_COMMUNITY_Community 86]]
+- 12 edges to [[_COMMUNITY_Community 92]]
+- 12 edges to [[_COMMUNITY_Community 14]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 10 edges to [[_COMMUNITY_Community 16]]
+- 10 edges to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 81]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 20 communities
-- [[LogScreen()]] - degree 37, connects to 11 communities
-- [[vinylFlags.ts]] - degree 19, connects to 7 communities
-- [[deviceReport.ts]] - degree 22, connects to 5 communities
-- [[logShare.ts]] - degree 22, connects to 5 communities
+- [[LoopPost.tsx]] - degree 71, connects to 26 communities
+- [[PostCard.tsx]] - degree 68, connects to 23 communities
+- [[mono()]] - degree 61, connects to 22 communities
+- [[useActionSheet()]] - degree 58, connects to 21 communities
+- [[InlineComments.tsx]] - degree 36, connects to 14 communities

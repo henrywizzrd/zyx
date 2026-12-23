@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/bench.ts"
 type: "code"
-community: "Community 49"
+community: "Community 55"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_55
 ---
 
 # bench.ts
@@ -33,10 +33,10 @@ tags:
 - [[set()_4]] - `contains` [EXTRACTED]
 - [[setPerfFlagsQuiet()]] - `imports` [EXTRACTED]
 - [[sleep()]] - `contains` [EXTRACTED]
-- [[state_1]] - `contains` [EXTRACTED]
-- [[subs_16]] - `contains` [EXTRACTED]
-- [[sweep()_1]] - `contains` [EXTRACTED]
+- [[state_3]] - `contains` [EXTRACTED]
+- [[subs_19]] - `contains` [EXTRACTED]
+- [[sweep()]] - `contains` [EXTRACTED]
 - [[targets]] - `contains` [EXTRACTED]
 - [[useBench()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_55

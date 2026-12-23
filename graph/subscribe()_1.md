@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/playerStage.ts"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 113"
-location: "L18"
+community: "Community 19"
+location: "L25"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_113
+  - graphify/EXTRACTED
+  - community/Community_19
 ---
 
 # subscribe()
 
 ## Connections
-- [[playerStage.ts]] - `contains` [EXTRACTED]
-- [[useAmbientOff()]] - `indirect_call` [INFERRED]
-- [[usePlayerUp()]] - `indirect_call` [INFERRED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[start()]] - `calls` [EXTRACTED]
+- [[useGlassA11y()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_113
+#graphify/code #graphify/EXTRACTED #community/Community_19

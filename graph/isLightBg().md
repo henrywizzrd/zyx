@@ -1,21 +1,17 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 0"
+community: "Community 27"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_27
 ---
 
 # isLightBg()
 
 ## Connections
-- [[ActionSheet.tsx]] - `imports` [EXTRACTED]
-- [[ActionSheetProvider()]] - `calls` [EXTRACTED]
-- [[BentoTile()]] - `calls` [EXTRACTED]
-- [[ChipsRow()]] - `calls` [EXTRACTED]
 - [[FollowRow]] - `calls` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
@@ -32,4 +28,4 @@ tags:
 - [[derive()]] - `calls` [EXTRACTED]
 - [[hazeDark()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_27
