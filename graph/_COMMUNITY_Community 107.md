@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 107
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Covers]] - code - src/components/HomeMini.tsx
-- [[H_1]] - code - src/components/HomeMini.tsx
-- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
-- [[HomeSection]] - code - src/theme/types.ts
-- [[Look]] - code - src/components/HomeMini.tsx
-- [[Mini]] - code - src/components/HomeMini.tsx
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[Pic()]] - code - src/components/HomeMini.tsx
-- [[Spots]] - code - src/components/HomeMini.tsx
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[styles_9]] - code - src/components/HomeMini.tsx
-- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[EYES]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[rgbOf()]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,28 +32,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[HomeMini.tsx]] - degree 55, connects to 18 communities
-- [[defaultTheme.ts]] - degree 7, connects to 3 communities
-- [[PRESETS]] - degree 5, connects to 3 communities
-- [[HomeSection]] - degree 4, connects to 3 communities
-- [[Mini]] - degree 4, connects to 1 community
+- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
+- [[fxClock.ts]] - degree 10, connects to 7 communities
+- [[AlexMood]] - degree 6, connects to 5 communities
+- [[tabFade.ts]] - degree 7, connects to 4 communities
+- [[TabFadeCtx]] - degree 5, connects to 2 communities

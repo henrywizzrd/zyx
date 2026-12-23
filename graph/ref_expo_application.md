@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 72"
+community: "Community 78"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_78
 ---
 
 # ref_expo_application
@@ -16,4 +16,4 @@ tags:
 - [[isLab()]] - `imports_from` [EXTRACTED]
 - [[oauthRedirect()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_72
+#graphify/concept #graphify/EXTRACTED #community/Community_78

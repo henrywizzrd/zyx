@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 40"
-location: "L414"
+community: "Community 2"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_2
 ---
 
 # choose()
 
 ## Connections
-- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_2

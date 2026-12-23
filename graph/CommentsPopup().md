@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CommentsPopup.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 134"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_134
 ---
 
 # CommentsPopup()
@@ -21,15 +21,15 @@ tags:
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[close()_2]] - `contains` [EXTRACTED]
+- [[close()]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
-- [[load()_3]] - `contains` [EXTRACTED]
+- [[load()]] - `contains` [EXTRACTED]
 - [[remove()]] - `contains` [EXTRACTED]
-- [[send()_1]] - `contains` [EXTRACTED]
+- [[send()]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_134

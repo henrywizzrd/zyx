@@ -8,34 +8,34 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
-- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
-- [[BEANS]] - code - src/theme/effects/beans.ts
-- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
-- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
-- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
-- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
-- [[Sheet]] - code - src/theme/effects/Ambient.tsx
-- [[beans.ts]] - code - src/theme/effects/beans.ts
-- [[clockBase]] - code - src/theme/effects/Ambient.tsx
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
-- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
-- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
-- [[slowClock]] - code - src/theme/effects/Ambient.tsx
-- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
-- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[POP_ACCENTS]] - code - src/theme/pop.ts
+- [[POP_LINES]] - code - src/theme/pop.ts
+- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
+- [[POP_PATTERNS]] - code - src/theme/pop.ts
+- [[POP_SHADOWS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
+- [[PopLine]] - code - src/theme/pop.ts
+- [[PopPattern]] - code - src/theme/pop.ts
+- [[PopShadow]] - code - src/theme/pop.ts
+- [[PopShadowColor]] - code - src/theme/pop.ts
+- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dark()]] - code - src/theme/pop.ts
+- [[light()]] - code - src/theme/pop.ts
+- [[pop.ts]] - code - src/theme/pop.ts
+- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[styles_79]] - code - src/screens/ThemeStudioScreen.tsx
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
+- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,26 +45,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 93]]
-- 6 edges to [[_COMMUNITY_Community 69]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 5 edges to [[_COMMUNITY_Community 140]]
-- 5 edges to [[_COMMUNITY_Community 132]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 35 edges to [[_COMMUNITY_Community 1]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 18 edges to [[_COMMUNITY_Community 51]]
+- 12 edges to [[_COMMUNITY_Community 34]]
+- 11 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 100]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[Ambient.tsx]] - degree 76, connects to 16 communities
-- [[ocean.ts]] - degree 12, connects to 2 communities
-- [[AmbientEffect()_1]] - degree 3, connects to 2 communities
-- [[drawFish()]] - degree 3, connects to 1 community
-- [[getStarSprites()]] - degree 2, connects to 1 community
+- [[pop.ts]] - degree 87, connects to 35 communities
+- [[ThemeStudioScreen.tsx]] - degree 115, connects to 24 communities
+- [[POP_ACCENTS]] - degree 22, connects to 14 communities
+- [[popSystemTheme()]] - degree 5, connects to 2 communities
+- [[POP_THEME_NAMES]] - degree 5, connects to 2 communities

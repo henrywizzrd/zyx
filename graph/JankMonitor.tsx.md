@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_42
 ---
 
 # JankMonitor.tsx
@@ -17,7 +17,7 @@ tags:
 - [[JankMonitor()]] - `contains` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[M]] - `contains` [EXTRACTED]
+- [[M_1]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[P_1]] - `contains` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[wakeTimers()]] - `imports` [EXTRACTED]
 - [[winStart]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_42

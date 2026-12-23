@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ArtistCard.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_24
 ---
 
 # ArtistCard.tsx
@@ -34,7 +34,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_88]] - `contains` [EXTRACTED]
+- [[styles_42]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_24

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 55"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_55
 ---
 
 # fireDoor
@@ -15,4 +15,4 @@ tags:
 - [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_55

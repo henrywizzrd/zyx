@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 138
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,10 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[buildChain()]] - degree 5, connects to 2 communities
-- [[impulse()]] - degree 3, connects to 1 community
-- [[makeImpulse()]] - degree 2, connects to 1 community
+- [[matchAll()]] - degree 6, connects to 3 communities

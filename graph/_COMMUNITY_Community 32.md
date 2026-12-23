@@ -1,56 +1,57 @@
 ---
 type: community
-members: 43
+members: 44
 ---
 
 # Community 32
 
-**Members:** 43 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
-- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[Letter()]] - code - src/screens/BeachPlayer.tsx
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[QueueSheet]] - code - src/components/QueueSheet.tsx
-- [[Row()_3]] - code - src/screens/BeachPlayer.tsx
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
-- [[Word()_1]] - code - src/screens/BeachPlayer.tsx
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[band()_1]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[btn()_3]] - code - src/screens/BeachPlayer.tsx
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[line()]] - code - src/screens/BeachPlayer.tsx
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()]] - code - src/screens/beachFlat.ts
-- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
-- [[rgb()]] - code - src/screens/BeachPlayer.tsx
-- [[rng()_1]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[starPath()]] - code - src/screens/beachFlat.ts
-- [[styles_44]] - code - src/screens/BeachPlayer.tsx
-- [[swellPhase()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[tone()]] - code - src/screens/BeachPlayer.tsx
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[Stage_1]] - code - src/components/playerStage.ts
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[Who]] - code - src/nav/motion.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotion()]] - code - src/components/JankMonitor.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[endMotion()]] - code - src/components/JankMonitor.tsx
+- [[finish()_3]] - code - src/nav/SwipeBack.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[listeners_3]] - code - src/components/playerStage.ts
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_1]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_1]] - code - src/nav/SwipeBack.tsx
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[styles_55]] - code - src/nav/SwipeBack.tsx
+- [[subs_12]] - code - src/nav/motion.tsx
+- [[subscribe()_1]] - code - src/components/playerStage.ts
+- [[subscribe()_2]] - code - src/nav/motion.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[useSliding()]] - code - src/nav/motion.tsx
+- [[where()]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,40 +61,45 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 8 edges to [[_COMMUNITY_Community 4]]
-- 7 edges to [[_COMMUNITY_Community 18]]
-- 7 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 15 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 3]]
 - 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[BeachPlayer.tsx]] - degree 59, connects to 25 communities
-- [[BeachNowPlaying()]] - degree 33, connects to 11 communities
-- [[useCoverTint()]] - degree 14, connects to 8 communities
-- [[CloseZone()]] - degree 13, connects to 5 communities
-- [[QueueSheet]] - degree 12, connects to 4 communities
+- [[SwipeBack.tsx]] - degree 58, connects to 24 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[motion.tsx]] - degree 23, connects to 8 communities
+- [[endMotion()]] - degree 16, connects to 5 communities
+- [[SwipeBack()]] - degree 15, connects to 5 communities

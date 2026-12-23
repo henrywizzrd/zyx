@@ -1,21 +1,19 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 38"
-location: "L50"
+community: "Community 59"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_59
 ---
 
 # load()
 
 ## Connections
-- [[CommentsPopup()]] - `contains` [EXTRACTED]
-- [[emitPostPatch()]] - `calls` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[remove()]] - `calls` [EXTRACTED]
-- [[send()_1]] - `calls` [EXTRACTED]
+- [[InlineComments()]] - `contains` [EXTRACTED]
+- [[fetchCommentTree()]] - `calls` [EXTRACTED]
+- [[send()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_59

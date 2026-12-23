@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 27"
-location: "L21"
+community: "Community 29"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_29
 ---
 
 # SPRING
 
 ## Connections
-- [[Slider.tsx]] - `contains` [EXTRACTED]
+- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_29

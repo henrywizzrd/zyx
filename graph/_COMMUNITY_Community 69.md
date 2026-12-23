@@ -1,38 +1,39 @@
 ---
 type: community
-members: 25
+members: 26
 ---
 
 # Community 69
 
-**Members:** 25 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[cache_3]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[CUTS]] - code - src/music/soundcloudImport.ts
+- [[FILLER]] - code - src/music/soundcloudImport.ts
+- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
+- [[ScPage]] - code - src/music/soundcloudImport.ts
+- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
+- [[ScTrack]] - code - src/music/soundcloudImport.ts
+- [[ScUser]] - code - src/music/soundcloudImport.ts
+- [[SpotifyList]] - code - src/music/spotifyImport.ts
+- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
+- [[best()]] - code - src/music/soundcloudImport.ts
+- [[cleanLine()]] - code - src/music/soundcloudImport.ts
+- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
+- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
+- [[headOf()]] - code - src/music/soundcloudImport.ts
+- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
+- [[look()_2]] - code - src/music/soundcloudImport.ts
+- [[matchUpload()]] - code - src/music/soundcloudImport.ts
+- [[pageUrl()]] - code - src/music/soundcloudImport.ts
+- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
+- [[partsOf()]] - code - src/music/soundcloudImport.ts
+- [[plain()]] - code - src/music/soundcloudImport.ts
+- [[remixerOf()]] - code - src/music/soundcloudImport.ts
+- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
+- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
+- [[toWanted()]] - code - src/music/soundcloudImport.ts
+- [[wordsOf()]] - code - src/music/soundcloudImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,19 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 126]]
-- 4 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
-- [[drawLeaf()]] - degree 5, connects to 3 communities
-- [[makeLeafPaths()]] - degree 5, connects to 3 communities
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[soundcloudImport.ts]] - degree 36, connects to 9 communities
+- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
+- [[matchUpload()]] - degree 7, connects to 3 communities
+- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
+- [[look()_2]] - degree 4, connects to 2 communities

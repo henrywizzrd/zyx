@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 50"
+community: "Community 110"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_110
 ---
 
 # alexBrain.ts
@@ -41,9 +41,9 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[searchPlaylists()]] - `imports` [EXTRACTED]
-- [[start()_2]] - `contains` [EXTRACTED]
+- [[start()]] - `contains` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[subs_14]] - `contains` [EXTRACTED]
+- [[subs_4]] - `contains` [EXTRACTED]
 - [[taste()]] - `contains` [EXTRACTED]
 - [[tick()]] - `contains` [EXTRACTED]
 - [[useAlexNow()]] - `contains` [EXTRACTED]
@@ -51,4 +51,4 @@ tags:
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_110

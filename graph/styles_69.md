@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 5"
-location: "L133"
+community: "Community 54"
+location: "L393"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_54
 ---
 
 # styles
 
 ## Connections
-- [[LookStep.tsx]] - `contains` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_54

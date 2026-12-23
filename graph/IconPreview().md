@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 94"
+community: "Community 1"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_1
 ---
 
 # IconPreview()
@@ -15,4 +15,4 @@ tags:
 - [[LookTiles()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_1

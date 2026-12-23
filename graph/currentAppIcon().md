@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 118"
+community: "Community 1"
 location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_1
 ---
 
 # currentAppIcon()
@@ -19,4 +19,4 @@ tags:
 - [[nativeIcon()]] - `calls` [EXTRACTED]
 - [[useIconNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_1

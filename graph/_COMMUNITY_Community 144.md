@@ -8,9 +8,9 @@ members: 3
 **Members:** 3 nodes
 
 ## Members
-- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
-- [[squish()]] - code - src/components/AppleDockLand.tsx
+- [[pick()_4]] - code - src/screens/AlexScreen.tsx
+- [[rename()]] - code - src/screens/AlexScreen.tsx
+- [[setAlexLook()]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +20,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[squish()]] - degree 3, connects to 1 community
+- [[setAlexLook()]] - degree 5, connects to 3 communities
+- [[pick()_4]] - degree 2, connects to 1 community
+- [[rename()]] - degree 2, connects to 1 community

@@ -15,7 +15,7 @@ tags:
 - [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[sb()_1]] - `calls` [EXTRACTED]
+- [[sb()]] - `calls` [EXTRACTED]
 - [[useSession()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

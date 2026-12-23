@@ -1,17 +1,18 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 63"
-location: "L405"
+community: "Community 7"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_7
 ---
 
 # play()
 
 ## Connections
-- [[ListPopup()]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
+- [[trackOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/screens/onboarding/GenresStep.tsx"
 type: "code"
-community: "Community 45"
-location: "L223"
+community: "Community 5"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
+- [[GenresStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_5

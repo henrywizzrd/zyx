@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LiveTabScreen.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 56"
-location: "L239"
+community: "Community 6"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_6
 ---
 
 # styles
 
 ## Connections
-- [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_6

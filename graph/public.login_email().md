@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/001_init.sql"
 type: "code"
-community: "Community 108"
+community: "Community 111"
 location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_111
 ---
 
 # public.login_email()
@@ -19,4 +19,4 @@ tags:
 - [[v_email]] - `writes_to` [EXTRACTED]
 - [[v_email, v_hash]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_111

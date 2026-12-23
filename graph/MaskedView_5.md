@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/FadeBottom.tsx"
 type: "code"
-community: "Community 16"
-location: "L15"
+community: "Community 25"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_25
 ---
 
 # MaskedView
 
 ## Connections
-- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
+- [[FadeBottom()]] - `calls` [EXTRACTED]
+- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_25

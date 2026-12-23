@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 4"
+community: "Community 1"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_1
 ---
 
 # useT()
@@ -46,7 +46,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()_2]] - `calls` [EXTRACTED]
+- [[Cell()]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
@@ -135,6 +135,8 @@ tags:
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 - [[MediaTile()]] - `calls` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[MomentsSection()]] - `calls` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports` [EXTRACTED]
 - [[MuseumScreen()]] - `calls` [EXTRACTED]
@@ -183,7 +185,7 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
+- [[Row()_3]] - `calls` [EXTRACTED]
 - [[Ruler()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -246,4 +248,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_1

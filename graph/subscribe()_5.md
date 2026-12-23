@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 76"
+community: "Community 84"
 location: "L64"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_76
+  - community/Community_84
 ---
 
 # subscribe()
@@ -16,4 +16,4 @@ tags:
 - [[useBlurLevel()]] - `indirect_call` [INFERRED]
 - [[useBlurPick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_76
+#graphify/code #graphify/INFERRED #community/Community_84

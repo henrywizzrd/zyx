@@ -1,57 +1,58 @@
 ---
 type: community
-members: 44
+members: 45
 ---
 
 # Community 31
 
-**Members:** 44 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[dot-next()_1]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()_1]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()_1]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_2]] - code - src/screens/VinylPlayer.tsx
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE]] - code - src/screens/VinylPlayer.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
-- [[build()_1]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
-- [[styles_43]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
+- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
+- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
+- [[BeachScene]] - code - src/screens/beachFlat.ts
+- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
+- [[Letter()]] - code - src/screens/BeachPlayer.tsx
+- [[Map]] - code - src/screens/beachFlat.ts
+- [[POSES]] - code - src/screens/beachFlat.ts
+- [[Pt]] - code - src/screens/beachFlat.ts
+- [[QueueSheet]] - code - src/components/QueueSheet.tsx
+- [[Row()_1]] - code - src/screens/BeachPlayer.tsx
+- [[SURGE]] - code - src/screens/beachFlat.ts
+- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
+- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
+- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
+- [[Star()_1]] - code - src/screens/BeachPlayer.tsx
+- [[Word()_1]] - code - src/screens/BeachPlayer.tsx
+- [[arcFront()]] - code - src/screens/beachFlat.ts
+- [[band()_1]] - code - src/screens/beachFlat.ts
+- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
+- [[btn()_2]] - code - src/screens/BeachPlayer.tsx
+- [[buildBeach()]] - code - src/screens/beachFlat.ts
+- [[foamShape()]] - code - src/screens/beachFlat.ts
+- [[lay()]] - code - src/screens/beachFlat.ts
+- [[line()]] - code - src/screens/BeachPlayer.tsx
+- [[lobes()]] - code - src/screens/beachFlat.ts
+- [[loop()]] - code - src/screens/beachFlat.ts
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[rgb()_1]] - code - src/screens/BeachPlayer.tsx
+- [[rng()_1]] - code - src/screens/beachFlat.ts
+- [[same()]] - code - src/screens/beachFlat.ts
+- [[sandTitle()]] - code - src/screens/beachFlat.ts
+- [[shoreOf()]] - code - src/screens/beachFlat.ts
+- [[starPath()]] - code - src/screens/beachFlat.ts
+- [[styles_54]] - code - src/screens/BeachPlayer.tsx
+- [[swellPhase()]] - code - src/screens/beachFlat.ts
+- [[swellShape()]] - code - src/screens/beachFlat.ts
+- [[tone()]] - code - src/screens/BeachPlayer.tsx
+- [[trace()]] - code - src/screens/beachFlat.ts
+- [[turn()]] - code - src/screens/beachFlat.ts
+- [[useCoverTint()]] - code - src/theme/coverTint.ts
+- [[useFontsReady()]] - code - src/theme/fonts.ts
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
+- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
+- [[waterShape()]] - code - src/screens/beachFlat.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,32 +62,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 87]]
-- 4 edges to [[_COMMUNITY_Community 40]]
+- 16 edges to [[_COMMUNITY_Community 15]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 62]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 75]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 39]]
 - 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 20 communities
-- [[VinylPlayer]] - degree 23, connects to 8 communities
-- [[VinylArc]] - degree 12, connects to 3 communities
-- [[build()_1]] - degree 5, connects to 3 communities
-- [[discImage.ts]] - degree 10, connects to 2 communities
+- [[BeachPlayer.tsx]] - degree 59, connects to 22 communities
+- [[BeachNowPlaying()]] - degree 33, connects to 11 communities
+- [[CloseZone()]] - degree 15, connects to 7 communities
+- [[useSoundSheet()]] - degree 14, connects to 7 communities
+- [[useCoverTint()]] - degree 14, connects to 7 communities

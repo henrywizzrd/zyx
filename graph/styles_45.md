@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/LogOverview.tsx"
+source_file: "src/components/kit/PickCard.tsx"
 type: "code"
-community: "Community 33"
-location: "L186"
+community: "Community 24"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_24
 ---
 
 # styles
 
 ## Connections
-- [[LogOverview.tsx]] - `contains` [EXTRACTED]
+- [[PickCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_24

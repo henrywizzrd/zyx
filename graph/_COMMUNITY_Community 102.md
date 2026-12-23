@@ -1,28 +1,30 @@
 ---
 type: community
-members: 15
+members: 17
 ---
 
 # Community 102
 
-**Members:** 15 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[dot-card()]] - code - src/components/collection/globeTexture.ts
-- [[dot-constructor()]] - code - src/components/collection/globeTexture.ts
-- [[dot-dispose()]] - code - src/components/collection/globeTexture.ts
-- [[dot-image()]] - code - src/components/collection/globeTexture.ts
-- [[dot-loadCover()]] - code - src/components/collection/globeTexture.ts
-- [[dot-ok()]] - code - src/components/collection/globeTexture.ts
-- [[dot-paintCard()]] - code - src/components/collection/globeTexture.ts
-- [[dot-pump()]] - code - src/components/collection/globeTexture.ts
-- [[dot-sync()]] - code - src/components/collection/globeTexture.ts
-- [[CollectionItem]] - code - src/data/collection.ts
-- [[GlobeTexture]] - code - src/components/collection/globeTexture.ts
-- [[Place]] - code - src/data/collection.ts
-- [[hueOf()]] - code - src/components/collection/globeTexture.ts
-- [[itemKey()]] - code - src/data/collection.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[Point]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down_1]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,14 +34,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 101]]
-- 6 edges to [[_COMMUNITY_Community 63]]
-- 5 edges to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[itemKey()]] - degree 9, connects to 3 communities
-- [[CollectionItem]] - degree 8, connects to 3 communities
-- [[GlobeTexture]] - degree 13, connects to 2 communities
-- [[Place]] - degree 4, connects to 2 communities
-- [[dot-paintCard()]] - degree 8, connects to 1 community
+- [[touchWatch.ts]] - degree 22, connects to 5 communities
+- [[touchPressed()]] - degree 3, connects to 2 communities
+- [[windowUp()]] - degree 3, connects to 2 communities
+- [[whenHandsOff()]] - degree 5, connects to 1 community
+- [[afterWindow()]] - degree 4, connects to 1 community

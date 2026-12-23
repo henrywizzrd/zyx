@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 54"
-location: "L93"
+community: "Community 58"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_58
 ---
 
 # styles
 
 ## Connections
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_58

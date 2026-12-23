@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 45"
-location: "L386"
+community: "Community 5"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_5
 ---
 
 # styles
 
 ## Connections
-- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[InsideStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_5

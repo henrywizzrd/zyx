@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 117"
-location: "L254"
+community: "Community 100"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_100
 ---
 
 # pick()
 
 ## Connections
-- [[Ruler()]] - `contains` [EXTRACTED]
-- [[setFxSpeed()]] - `calls` [EXTRACTED]
+- [[EditProfileScreen()]] - `contains` [EXTRACTED]
+- [[holdPortrait()]] - `calls` [EXTRACTED]
+- [[pickProfileImage()]] - `calls` [EXTRACTED]
+- [[releasePortrait()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_100

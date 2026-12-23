@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_34
 ---
 
 # ThemeProvider.tsx
@@ -78,6 +78,7 @@ tags:
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniAnchor]] - `imports` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -92,7 +93,7 @@ tags:
 - [[POP_THEMES]] - `imports` [EXTRACTED]
 - [[POP_THEME_ORDER]] - `imports` [EXTRACTED]
 - [[POSITIONS]] - `contains` [EXTRACTED]
-- [[PRESETS]] - `imports` [EXTRACTED]
+- [[PRESETS_2]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerLook]] - `imports` [EXTRACTED]
 - [[PlayerLookScope()]] - `contains` [EXTRACTED]
@@ -136,7 +137,7 @@ tags:
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_1]] - `contains` [EXTRACTED]
+- [[TABS]] - `contains` [EXTRACTED]
 - [[TOON_BANDS]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
@@ -222,4 +223,4 @@ tags:
 - [[useTheme()]] - `contains` [EXTRACTED]
 - [[withCover()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_34

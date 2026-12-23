@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 33"
+community: "Community 10"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_10
 ---
 
 # DayHealth
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[deviceReport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_10

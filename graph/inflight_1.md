@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "src/music/genreCache.ts"
 type: "code"
-community: "Community 74"
-location: "L13"
+community: "Community 60"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_60
 ---
 
 # inflight
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[genreCache.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_60

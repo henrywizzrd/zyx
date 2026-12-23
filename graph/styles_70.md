@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/NeedleStep.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 5"
-location: "L194"
+community: "Community 55"
+location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_55
 ---
 
 # styles
 
 ## Connections
-- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_55

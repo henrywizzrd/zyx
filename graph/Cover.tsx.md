@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 24"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_24
 ---
 
 # Cover.tsx
@@ -20,7 +20,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_2]] - `contains` [EXTRACTED]
+- [[Cover()_1]] - `contains` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -35,6 +35,7 @@ tags:
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -63,6 +64,7 @@ tags:
 - [[downloads.ts]] - `imports_from` [EXTRACTED]
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
 - [[globeTexture.ts]] - `imports_from` [EXTRACTED]
+- [[grayCover.ts]] - `imports_from` [EXTRACTED]
 - [[localCover()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[prefetchThumbs()]] - `contains` [EXTRACTED]
@@ -74,4 +76,4 @@ tags:
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_24

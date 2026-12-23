@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/Globe.tsx"
 type: "code"
-community: "Community 136"
+community: "Community 7"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_7
 ---
 
 # .nearest()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GlobeHandle]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_7

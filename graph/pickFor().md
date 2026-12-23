@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 50"
+community: "Community 19"
 location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_19
 ---
 
 # pickFor()
@@ -23,4 +23,4 @@ tags:
 - [[taste()]] - `calls` [EXTRACTED]
 - [[useAlexSay()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_19

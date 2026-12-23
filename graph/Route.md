@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/OutputChip.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 94"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_94
 ---
 
 # Route
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[OutputChip.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_94

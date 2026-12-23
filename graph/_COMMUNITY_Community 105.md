@@ -1,27 +1,28 @@
 ---
 type: community
-members: 14
+members: 15
 ---
 
 # Community 105
 
-**Members:** 14 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,22 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 104]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 30]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 6 communities
-- [[Alex()]] - degree 12, connects to 6 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[AlexPixel]] - degree 6, connects to 2 communities
-- [[Alex2D]] - degree 8, connects to 1 community
+- [[public.note_player_wanted()]] - degree 6, connects to 2 communities

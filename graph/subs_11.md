@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/sleepTimer.ts"
+source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 48"
-location: "L14"
+community: "Community 3"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_3
 ---
 
 # subs
 
 ## Connections
-- [[sleepTimer.ts]] - `contains` [EXTRACTED]
+- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_3

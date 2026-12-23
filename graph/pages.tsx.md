@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_20
 ---
 
 # pages.tsx
@@ -30,7 +30,7 @@ tags:
 - [[LeftAt()]] - `contains` [EXTRACTED]
 - [[LeftSong()]] - `contains` [EXTRACTED]
 - [[PAGE_H]] - `contains` [EXTRACTED]
-- [[PRESETS_1]] - `contains` [EXTRACTED]
+- [[PRESETS]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepKeyLabel()]] - `contains` [EXTRACTED]
 - [[SleepOff()]] - `contains` [EXTRACTED]
@@ -68,11 +68,11 @@ tags:
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepNote()]] - `contains` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_33]] - `contains` [EXTRACTED]
+- [[styles_39]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_20

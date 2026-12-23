@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/snowflakes.ts"
 type: "code"
-community: "Community 133"
+community: "Community 131"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_131
 ---
 
 # snowflakes.ts
@@ -16,10 +16,10 @@ tags:
 - [[Branch]] - `contains` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `imports_from` [EXTRACTED]
 - [[FLAKE_SVGS]] - `contains` [EXTRACTED]
-- [[arm()]] - `contains` [EXTRACTED]
+- [[arm()_1]] - `contains` [EXTRACTED]
 - [[drawFlake()]] - `contains` [EXTRACTED]
-- [[f()_3]] - `contains` [EXTRACTED]
+- [[f()]] - `contains` [EXTRACTED]
 - [[flake()]] - `contains` [EXTRACTED]
 - [[hexagon()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_131

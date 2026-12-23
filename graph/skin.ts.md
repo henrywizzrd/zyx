@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 70"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_26
 ---
 
 # skin.ts
@@ -76,7 +76,7 @@ tags:
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_4]] - `contains` [EXTRACTED]
+- [[cache_3]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
 - [[isHaze()]] - `contains` [EXTRACTED]
@@ -90,7 +90,7 @@ tags:
 - [[popupFill.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
 - [[ref_material_material_color_utilities]] - `imports_from` [EXTRACTED]
-- [[rgb()_1]] - `contains` [EXTRACTED]
+- [[rgb()]] - `contains` [EXTRACTED]
 - [[setSkinMode()]] - `contains` [EXTRACTED]
 - [[shadeHex()]] - `contains` [EXTRACTED]
 - [[skinMode]] - `contains` [EXTRACTED]
@@ -102,4 +102,4 @@ tags:
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_26

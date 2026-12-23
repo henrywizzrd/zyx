@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_0
 ---
 
 # HomeMini.tsx
@@ -27,7 +27,7 @@ tags:
 - [[Look]] - `contains` [EXTRACTED]
 - [[Mini]] - `contains` [EXTRACTED]
 - [[Pic()]] - `contains` [EXTRACTED]
-- [[Row()_4]] - `contains` [EXTRACTED]
+- [[Row()_3]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[Spots]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -61,11 +61,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_9]] - `contains` [EXTRACTED]
+- [[styles_6]] - `contains` [EXTRACTED]
 - [[topOf()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useHomeReset()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_0

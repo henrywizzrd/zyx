@@ -22,7 +22,7 @@ tags:
 - [[PopButton()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[back()_1]] - `contains` [EXTRACTED]
+- [[back()]] - `contains` [EXTRACTED]
 - [[next()]] - `contains` [EXTRACTED]
 - [[skip()]] - `contains` [EXTRACTED]
 

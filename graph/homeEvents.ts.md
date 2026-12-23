@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 20"
+community: "Community 13"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_13
 ---
 
 # homeEvents.ts
@@ -29,7 +29,7 @@ tags:
 - [[openLibraryPlaylists()]] - `contains` [EXTRACTED]
 - [[requestTab()]] - `contains` [EXTRACTED]
 - [[shownSubs]] - `contains` [EXTRACTED]
-- [[subs_6]] - `contains` [EXTRACTED]
+- [[subs_8]] - `contains` [EXTRACTED]
 - [[tabSubs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_13

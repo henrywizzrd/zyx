@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 12"
+community: "Community 25"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_25
 ---
 
 # Translate
@@ -17,4 +17,4 @@ tags:
 - [[pages.tsx]] - `imports` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_25

@@ -2,7 +2,7 @@
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
 community: "Community 15"
-location: "L303"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -18,6 +18,7 @@ tags:
 - [[FrameNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[LyricsIcon()]] - `calls` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[PlayerLookScope()]] - `calls` [EXTRACTED]

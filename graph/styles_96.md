@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeBento.tsx"
+source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 88"
-location: "L144"
+community: "Community 8"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[GlassLab.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_8

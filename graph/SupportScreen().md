@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 72"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_72
 ---
 
 # SupportScreen()
@@ -32,4 +32,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wayTile()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_72

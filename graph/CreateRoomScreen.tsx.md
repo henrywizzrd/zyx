@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_0
 ---
 
 # CreateRoomScreen.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AText]] - `imports` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()]] - `imports` [EXTRACTED]
+- [[Avatar()_1]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen()]] - `contains` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[saveToApp()]] - `imports` [EXTRACTED]
 - [[setRoomCover()]] - `imports` [EXTRACTED]
-- [[styles_63]] - `contains` [EXTRACTED]
+- [[styles_13]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -82,4 +82,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_0

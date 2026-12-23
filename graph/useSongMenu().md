@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/useSongMenu.ts"
 type: "code"
-community: "Community 11"
+community: "Community 9"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_9
 ---
 
 # useSongMenu()
@@ -20,6 +20,8 @@ tags:
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -30,4 +32,4 @@ tags:
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useSongMenu.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_9

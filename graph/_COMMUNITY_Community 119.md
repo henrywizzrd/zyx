@@ -8,16 +8,16 @@ members: 10
 **Members:** 10 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[fs]] - code - scripts/ci/beta-variant.js
-- [[fs_1]] - code - scripts/ci/lab-variant.js
-- [[fs_2]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/lab-variant.js
-- [[j_2]] - code - scripts/ci/set-channel.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[ref_fs]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[argb()]] - code - src/music/ytmusic.ts
+- [[flex()]] - code - src/music/ytmusic.ts
+- [[genreOf()]] - code - src/music/ytmusic.ts
+- [[getGenres()]] - code - src/music/ytmusic.ts
+- [[headerTitle()]] - code - src/music/ytmusic.ts
+- [[itemOf()]] - code - src/music/ytmusic.ts
+- [[rawCard()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[txt()]] - code - src/music/ytmusic.ts
+- [[walk()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +27,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 130]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 7 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 8, connects to 5 communities
+- [[getGenres()]] - degree 4, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[headerTitle()]] - degree 5, connects to 1 community
+- [[txt()]] - degree 5, connects to 1 community
+- [[genreOf()]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 124"
+community: "Community 11"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_11
 ---
 
 # AppIcon
@@ -15,4 +15,4 @@ tags:
 - [[AppIconScreen.tsx]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_11

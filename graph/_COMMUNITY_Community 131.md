@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-close()]] - code - src/player/fxEngine.ts
-- [[dot-ended()]] - code - src/player/fxEngine.ts
-- [[dot-pause()]] - code - src/player/fxEngine.ts
-- [[dot-play()]] - code - src/player/fxEngine.ts
-- [[dot-pos()]] - code - src/player/fxEngine.ts
-- [[dot-setRate()]] - code - src/player/fxEngine.ts
-- [[FxSource]] - code - src/player/fxEngine.ts
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()_1]] - code - src/theme/effects/snowflakes.ts
+- [[f()]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[FxSource]] - degree 7, connects to 1 community
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

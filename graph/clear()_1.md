@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/LogScreen.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 36"
-location: "L110"
+community: "Community 9"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_9
 ---
 
 # clear()
 
 ## Connections
-- [[LogScreen()]] - `contains` [EXTRACTED]
-- [[clearLog()]] - `indirect_call` [INFERRED]
+- [[SearchScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_9

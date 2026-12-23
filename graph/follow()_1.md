@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/DetentSlider.tsx"
 type: "code"
-community: "Community 75"
-location: "L70"
+community: "Community 56"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_56
 ---
 
 # follow()
 
 ## Connections
-- [[HostChip()]] - `contains` [EXTRACTED]
-- [[impactAsync()]] - `calls` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
+- [[DetentSlider()]] - `contains` [EXTRACTED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[nearest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_56

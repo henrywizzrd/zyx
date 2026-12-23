@@ -8,40 +8,40 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[AlexButton()]] - code - src/components/AlexMessage.tsx
-- [[AlexMessage.tsx]] - code - src/components/AlexMessage.tsx
-- [[AlexMessageHost()]] - code - src/components/AlexMessage.tsx
-- [[BorderId]] - code - src/data/streak.ts
-- [[Kind]] - code - src/components/AlexMessage.tsx
-- [[Msg]] - code - src/components/AlexMessage.tsx
-- [[Streak]] - code - src/data/streak.ts
-- [[addDays()]] - code - src/data/streak.ts
-- [[bump()]] - code - src/data/streak.ts
-- [[close()_4]] - code - src/components/AlexMessage.tsx
-- [[compute()]] - code - src/data/streak.ts
-- [[dayKey()]] - code - src/data/streak.ts
-- [[dismiss()]] - code - src/components/AlexMessage.tsx
-- [[emit()_2]] - code - src/components/AlexMessage.tsx
-- [[end()_1]] - code - src/components/AlexMessage.tsx
-- [[getPlayDays()]] - code - src/data/db.ts
-- [[getStreak()]] - code - src/data/streak.ts
-- [[later()]] - code - src/data/streak.ts
-- [[markUnlockSeen()]] - code - src/data/streak.ts
-- [[pickMessage()]] - code - src/components/AlexMessage.tsx
-- [[play()_2]] - code - src/components/AlexMessage.tsx
-- [[playDays()]] - code - src/data/streak.ts
-- [[reopenAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[showAlexMessage()]] - code - src/components/AlexMessage.tsx
-- [[spendFreeze()]] - code - src/data/streak.ts
-- [[streak.ts]] - code - src/data/streak.ts
-- [[styles_64]] - code - src/components/AlexMessage.tsx
-- [[subs_12]] - code - src/components/AlexMessage.tsx
-- [[subs_13]] - code - src/data/streak.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useMsgState()]] - code - src/components/AlexMessage.tsx
-- [[useUnread()]] - code - src/components/AlexMessage.tsx
-- [[weekOf()]] - code - src/data/streak.ts
-- [[z()]] - code - src/data/streak.ts
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
+- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[almond()]] - code - src/theme/effects/leaves.ts
+- [[cache_5]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[f()_4]] - code - src/theme/effects/leaves.ts
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leaves.ts]] - code - src/theme/effects/leaves.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[midrib()]] - code - src/theme/effects/leaves.ts
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[serrated()]] - code - src/theme/effects/leaves.ts
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[sideVeins()]] - code - src/theme/effects/leaves.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[width()]] - code - src/theme/effects/leaves.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,35 +51,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 34]]
-- 12 edges to [[_COMMUNITY_Community 50]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 53]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 105]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 9 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[AlexMessage.tsx]] - degree 60, connects to 23 communities
-- [[streak.ts]] - degree 33, connects to 9 communities
-- [[AlexButton()]] - degree 11, connects to 5 communities
-- [[spendFreeze()]] - degree 9, connects to 3 communities
-- [[getStreak()]] - degree 8, connects to 3 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[drawLeaf()]] - degree 5, connects to 2 communities
+- [[makeLeafPaths()]] - degree 5, connects to 2 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities

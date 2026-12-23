@@ -22,6 +22,6 @@ tags:
 - [[Shape()]] - `calls` [EXTRACTED]
 - [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[render()]] - `calls` [EXTRACTED]
+- [[render()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_15

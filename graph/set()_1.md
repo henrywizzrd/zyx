@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/data/net.ts"
 type: "code"
 community: "Community 60"
-location: "L34"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,9 @@ tags:
 # set()
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
+- [[alexReact()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

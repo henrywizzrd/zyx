@@ -1,26 +1,27 @@
 ---
 type: community
-members: 13
+members: 14
 ---
 
 # Community 110
 
-**Members:** 13 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[apply()]] - code - src/data/historyPause.ts
-- [[browse()]] - code - src/music/ytmusic.ts
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[historyPause.ts]] - code - src/data/historyPause.ts
-- [[listeners_1]] - code - src/data/historyPause.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[setHistoryPaused()]] - code - src/data/historyPause.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[AlexPhase]] - code - src/data/alexBrain.ts
+- [[BASE_EN]] - code - src/data/alexBrain.ts
+- [[BASE_VI]] - code - src/data/alexBrain.ts
+- [[alexBrain.ts]] - code - src/data/alexBrain.ts
+- [[baseFor()]] - code - src/data/alexBrain.ts
+- [[inflight]] - code - src/data/alexBrain.ts
+- [[isStudent()]] - code - src/data/alexBrain.ts
+- [[moodAt()]] - code - src/data/alexBrain.ts
+- [[now]] - code - src/data/alexBrain.ts
+- [[phaseAt()]] - code - src/data/alexBrain.ts
+- [[queryFor()]] - code - src/data/country.ts
+- [[start()]] - code - src/data/alexBrain.ts
+- [[subs_4]] - code - src/data/alexBrain.ts
+- [[tick()]] - code - src/data/alexBrain.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,23 +31,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 71]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 7 communities
-- [[historyPause.ts]] - degree 9, connects to 3 communities
-- [[getAudioOnce()]] - degree 7, connects to 3 communities
-- [[browse()]] - degree 6, connects to 3 communities
-- [[getAudio()]] - degree 5, connects to 3 communities
+- [[alexBrain.ts]] - degree 38, connects to 14 communities
+- [[queryFor()]] - degree 6, connects to 2 communities
+- [[moodAt()]] - degree 4, connects to 1 community
+- [[baseFor()]] - degree 3, connects to 1 community
+- [[start()]] - degree 3, connects to 1 community

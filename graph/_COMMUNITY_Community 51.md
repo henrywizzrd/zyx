@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 51
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[ArtistPage]] - code - src/music/ytmusic.ts
-- [[AudioInfo]] - code - src/music/ytmusic.ts
-- [[CARD_KINDS]] - code - src/music/ytmusic.ts
-- [[CLIENTS]] - code - src/music/ytmusic.ts
-- [[CardKind]] - code - src/music/ytmusic.ts
-- [[Collection]] - code - src/music/ytmusic.ts
-- [[Genre]] - code - src/music/ytmusic.ts
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[Log]] - code - src/music/ytmusic.ts
-- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[SuggestKind]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[clean()]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[hasSession()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[str()]] - code - src/music/ytmusic.ts
-- [[timedFetch]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
-- [[ytmusic.ts]] - code - src/music/ytmusic.ts
+- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
+- [[AccentId]] - code - src/theme/accents.ts
+- [[AmbientPresetId]] - code - src/theme/presets.ts
+- [[BackgroundType]] - code - src/theme/types.ts
+- [[CartoonBg]] - code - src/theme/types.ts
+- [[DockMode]] - code - src/theme/types.ts
+- [[DockPosition]] - code - src/theme/types.ts
+- [[GlassMaterial]] - code - src/components/glass/materials.ts
+- [[HomeSection]] - code - src/theme/types.ts
+- [[Language]] - code - src/i18n/strings.ts
+- [[LensMaterial]] - code - src/components/glass/materials.ts
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LyricLook]] - code - src/theme/types.ts
+- [[PRESETS_2]] - code - src/theme/presets.ts
+- [[PRESET_ORDER]] - code - src/theme/presets.ts
+- [[Palette]] - code - src/theme/presets.ts
+- [[PlayerLook]] - code - src/theme/types.ts
+- [[PopSettings]] - code - src/theme/pop.ts
+- [[Side]] - code - src/theme/types.ts
+- [[SmokeTone]] - code - src/theme/smokeTones.ts
+- [[Theme]] - code - src/theme/types.ts
+- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
+- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
+- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
+- [[ThemePresetId]] - code - src/theme/presets.ts
+- [[UiStyle]] - code - src/theme/types.ts
+- [[_DockModeNote]] - code - src/theme/types.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[face()_2]] - code - src/screens/ThemeStudioScreen.tsx
+- [[flake()_1]] - code - src/components/ThemeArt.tsx
+- [[presets.ts]] - code - src/theme/presets.ts
+- [[types.ts]] - code - src/theme/types.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,26 +50,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 121]]
-- 10 edges to [[_COMMUNITY_Community 110]]
-- 8 edges to [[_COMMUNITY_Community 122]]
-- 8 edges to [[_COMMUNITY_Community 125]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 19 edges to [[_COMMUNITY_Community 34]]
+- 18 edges to [[_COMMUNITY_Community 61]]
+- 10 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 88, connects to 16 communities
-- [[getBrowseSession()]] - degree 14, connects to 3 communities
-- [[toShelves()]] - degree 7, connects to 1 community
-- [[toCard()]] - degree 5, connects to 1 community
-- [[getUpNext()]] - degree 4, connects to 1 community
+- [[types.ts]] - degree 58, connects to 15 communities
+- [[presets.ts]] - degree 18, connects to 8 communities
+- [[Palette]] - degree 9, connects to 5 communities
+- [[Theme]] - degree 17, connects to 4 communities
+- [[ThemePresetId]] - degree 9, connects to 4 communities

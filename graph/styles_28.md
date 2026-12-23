@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CenterMenu.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 20"
-location: "L74"
+community: "Community 13"
+location: "L1060"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_13
 ---
 
 # styles
 
 ## Connections
-- [[CenterMenu.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_13

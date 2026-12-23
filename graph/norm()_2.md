@@ -1,18 +1,19 @@
 ---
-source_file: "src/music/zing.ts"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 74"
-location: "L47"
+community: "Community 9"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_9
 ---
 
 # norm()
 
 ## Connections
-- [[zing.ts]] - `contains` [EXTRACTED]
-- [[zingLyrics()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
+- [[getResults()]] - `calls` [EXTRACTED]
+- [[getSuggest()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_9

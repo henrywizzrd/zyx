@@ -8,55 +8,55 @@ members: 49
 **Members:** 49 nodes
 
 ## Members
-- [[BackContext]] - code - src/nav/SwipeBack.tsx
-- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
-- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
-- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
-- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
-- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
-- [[M]] - code - src/components/JankMonitor.tsx
-- [[MotionCache()]] - code - src/nav/motion.tsx
-- [[P_1]] - code - src/components/JankMonitor.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
-- [[SLIDE]] - code - src/nav/SwipeBack.tsx
-- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
-- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
-- [[TIMER]] - code - src/components/jsTimers.ts
-- [[beginMotion()]] - code - src/components/JankMonitor.tsx
-- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[dockCollapse]] - code - src/components/dockCollapse.ts
-- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
-- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
-- [[endMotion()]] - code - src/components/JankMonitor.tsx
-- [[endMotionAny()]] - code - src/components/JankMonitor.tsx
-- [[finish()_2]] - code - src/nav/SwipeBack.tsx
-- [[getLogContext()]] - code - src/data/applog.ts
-- [[heapMB()]] - code - src/components/JankMonitor.tsx
-- [[jsTick()]] - code - src/components/JankMonitor.tsx
-- [[jsTimers.ts]] - code - src/components/jsTimers.ts
-- [[justResumed()]] - code - src/data/applog.ts
-- [[lastTick]] - code - src/components/jsTimers.ts
-- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
-- [[marks]] - code - src/components/JankMonitor.tsx
-- [[onActivate()]] - code - src/nav/SwipeBack.tsx
-- [[onDeactivate()_1]] - code - src/nav/SwipeBack.tsx
-- [[onUpdate()_1]] - code - src/nav/SwipeBack.tsx
-- [[perfFlush()]] - code - src/components/JankMonitor.tsx
-- [[recent()_1]] - code - src/components/JankMonitor.tsx
-- [[report()_1]] - code - src/components/JankMonitor.tsx
-- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
-- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
-- [[setSliding()]] - code - src/nav/motion.tsx
-- [[styles_31]] - code - src/nav/SwipeBack.tsx
-- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
-- [[target_2]] - code - src/components/dockCollapse.ts
-- [[timerTick()]] - code - src/components/jsTimers.ts
-- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
-- [[wakeTimers()]] - code - src/components/jsTimers.ts
-- [[where()]] - code - src/components/JankMonitor.tsx
-- [[winStart]] - code - src/components/JankMonitor.tsx
+- [[AuthError]] - code - src/data/auth.ts
+- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[Current]] - code - src/data/auth.ts
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Session]] - code - src/data/auth.ts
+- [[Step_1]] - code - src/screens/AuthScreen.tsx
+- [[USERNAME_RE]] - code - src/data/auth.ts
+- [[auth.ts]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changePassword()]] - code - src/screens/AuthScreen.tsx
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[cleanUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[create()]] - code - src/screens/AuthScreen.tsx
+- [[errText()]] - code - src/screens/AuthScreen.tsx
+- [[field()]] - code - src/screens/AuthScreen.tsx
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[forgot()]] - code - src/screens/AuthScreen.tsx
+- [[goVerify()]] - code - src/screens/AuthScreen.tsx
+- [[google()]] - code - src/screens/AuthScreen.tsx
+- [[guest()]] - code - src/screens/AuthScreen.tsx
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[login()]] - code - src/screens/AuthScreen.tsx
+- [[mainButton()]] - code - src/screens/AuthScreen.tsx
+- [[pick()_7]] - code - src/screens/AuthScreen.tsx
+- [[quickSignIn()]] - code - src/screens/AuthScreen.tsx
+- [[ref_expo_web_browser]] - concept
+- [[resend()]] - code - src/screens/AuthScreen.tsx
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resendReset()]] - code - src/screens/AuthScreen.tsx
+- [[reset()_1]] - code - src/screens/AuthScreen.tsx
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_6]] - code - src/data/auth.ts
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signOut()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[styles_41]] - code - src/screens/AuthScreen.tsx
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,48 +66,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 36]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 11]]
-- 6 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 93]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 24 edges to [[_COMMUNITY_Community 22]]
+- 13 edges to [[_COMMUNITY_Community 19]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[SwipeBack.tsx]] - degree 56, connects to 23 communities
-- [[JankMonitor.tsx]] - degree 45, connects to 15 communities
-- [[dockCollapse.ts]] - degree 18, connects to 9 communities
-- [[useRenderProbe()]] - degree 17, connects to 9 communities
-- [[endMotion()]] - degree 16, connects to 5 communities
+- [[auth.ts]] - degree 69, connects to 28 communities
+- [[AuthScreen.tsx]] - degree 45, connects to 8 communities
+- [[AuthScreen()]] - degree 34, connects to 5 communities
+- [[sb()_6]] - degree 15, connects to 2 communities
+- [[changeUsername()]] - degree 7, connects to 2 communities

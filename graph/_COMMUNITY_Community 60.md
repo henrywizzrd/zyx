@@ -8,34 +8,34 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[Scanner()]] - code - src/components/QrScanner.tsx
-- [[add()_1]] - code - src/components/QrScanner.tsx
-- [[add()_2]] - code - src/components/QrSheet.tsx
-- [[again()]] - code - src/components/QrScanner.tsx
-- [[btn()_4]] - code - src/components/QrScanner.tsx
-- [[cam()]] - code - src/components/QrScanner.tsx
-- [[onCode()]] - code - src/components/QrScanner.tsx
-- [[ref_expo_camera]] - concept
-- [[ref_expo_clipboard]] - concept
-- [[ref_expo_modules_core]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[set()_1]] - code - src/components/QrScanner.tsx
-- [[set()_2]] - code - src/components/QrSheet.tsx
-- [[setFollow()]] - code - src/data/community.ts
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[styles_78]] - code - src/components/QrScanner.tsx
-- [[styles_79]] - code - src/components/QrSheet.tsx
-- [[subs_18]] - code - src/components/QrScanner.tsx
-- [[subs_19]] - code - src/components/QrSheet.tsx
-- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
-- [[useOpen()]] - code - src/components/QrScanner.tsx
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
+- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
+- [[PROBES]] - code - src/data/net.ts
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[StretchyBg()]] - code - src/components/Stretchy.tsx
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[checkNetwork()]] - code - src/data/net.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[getOffline()]] - code - src/data/net.ts
+- [[inflight_1]] - code - src/music/genreCache.ts
+- [[isOnline()]] - code - src/data/net.ts
+- [[key()_2]] - code - src/music/genreCache.ts
+- [[listeners_7]] - code - src/data/net.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[mem_2]] - code - src/music/genreCache.ts
+- [[net.ts]] - code - src/data/net.ts
+- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
+- [[prefetchThumbs()]] - code - src/components/Cover.tsx
+- [[schedule()]] - code - src/data/net.ts
+- [[set()_1]] - code - src/data/net.ts
+- [[styles_77]] - code - src/components/Stretchy.tsx
+- [[styles_78]] - code - src/screens/GenreScreen.tsx
+- [[useBackOnline()]] - code - src/data/net.ts
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[useOffline()]] - code - src/data/net.ts
+- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,35 +45,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 3]]
-- 15 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 24]]
+- 16 edges to [[_COMMUNITY_Community 9]]
+- 14 edges to [[_COMMUNITY_Community 25]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 17]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 71]]
 - 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 15]]
 - 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[QrSheet.tsx]] - degree 45, connects to 20 communities
-- [[QrScanner.tsx]] - degree 35, connects to 15 communities
-- [[setFollow()]] - degree 16, connects to 6 communities
-- [[Scanner()]] - degree 13, connects to 4 communities
-- [[QrSheetHost()]] - degree 4, connects to 2 communities
+- [[GenreScreen.tsx]] - degree 48, connects to 18 communities
+- [[net.ts]] - degree 26, connects to 13 communities
+- [[GenreScreen()]] - degree 21, connects to 9 communities
+- [[genreCache.ts]] - degree 19, connects to 8 communities
+- [[useOffline()]] - degree 15, connects to 7 communities

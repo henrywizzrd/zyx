@@ -1,21 +1,21 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 24"
+community: "Community 38"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_38
 ---
 
 # targetAnchor()
 
 ## Connections
-- [[clamp()]] - `calls` [EXTRACTED]
+- [[clamp()_1]] - `calls` [EXTRACTED]
 - [[edgeVertical()]] - `calls` [EXTRACTED]
 - [[layout.ts]] - `contains` [EXTRACTED]
-- [[pick()_5]] - `calls` [EXTRACTED]
+- [[pick()_3]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_38

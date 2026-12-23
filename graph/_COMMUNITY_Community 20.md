@@ -1,63 +1,65 @@
 ---
 type: community
-members: 50
+members: 52
 ---
 
 # Community 20
 
-**Members:** 50 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[dot-run()_1]] - code - src/components/CenterMenu.tsx
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[Box()]] - code - src/components/drawer/visuals.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[GlassNow()]] - code - src/components/Glass.tsx
-- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
-- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Icon_1]] - code - src/components/AccountDrawer.tsx
-- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Pic()_1]] - code - src/components/drawer/visuals.tsx
-- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[Sweep()]] - code - src/components/AccountDrawer.tsx
-- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[VisualLook]] - code - src/components/drawer/visuals.tsx
-- [[card()_2]] - code - src/components/AccountDrawer.tsx
-- [[close()]] - code - src/components/AccountDrawer.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[fade()]] - code - src/components/AccountDrawer.tsx
-- [[finish()]] - code - src/components/AccountDrawer.tsx
-- [[go()_1]] - code - src/components/AccountDrawer.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[libSubs]] - code - src/nav/homeEvents.ts
-- [[mini()]] - code - src/components/AccountDrawer.tsx
-- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
-- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
-- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[row()_1]] - code - src/components/AccountDrawer.tsx
-- [[see()]] - code - src/components/AccountDrawer.tsx
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[styles_27]] - code - src/components/AccountDrawer.tsx
-- [[styles_28]] - code - src/components/CenterMenu.tsx
-- [[subs_5]] - code - src/components/AccountDrawer.tsx
-- [[subs_6]] - code - src/nav/homeEvents.ts
-- [[tabSubs]] - code - src/nav/homeEvents.ts
-- [[tile()]] - code - src/components/AccountDrawer.tsx
-- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[dot-set()_3]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[FxSpeed]] - code - src/player/fxEngine.ts
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[PRESETS]] - code - src/components/deck/pages.tsx
+- [[Ruler()]] - code - src/components/deck/DeckSheet.tsx
+- [[STOPS]] - code - src/components/deck/DeckSheet.tsx
+- [[SleepKeyLabel()]] - code - src/components/deck/pages.tsx
+- [[SleepOff()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[TapeTime()]] - code - src/components/deck/pages.tsx
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[Word()]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[clock()_1]] - code - src/components/deck/pages.tsx
+- [[close()_1]] - code - src/components/deck/DeckSheet.tsx
+- [[custom()]] - code - src/components/deck/DeckSheet.tsx
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[pick()_6]] - code - src/components/deck/DeckSheet.tsx
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[sleepNote()]] - code - src/components/deck/pages.tsx
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_38]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_39]] - code - src/components/deck/pages.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[useProgress()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -67,44 +69,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 4]]
-- 19 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 16]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 78]]
+- 26 edges to [[_COMMUNITY_Community 41]]
+- 19 edges to [[_COMMUNITY_Community 21]]
+- 15 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 13 edges to [[_COMMUNITY_Community 73]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 94]]
+- 9 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 80, connects to 29 communities
-- [[CenterMenu.tsx]] - degree 27, connects to 12 communities
-- [[AccountDrawer()]] - degree 39, connects to 10 communities
-- [[CenterMenu()]] - degree 17, connects to 8 communities
-- [[homeEvents.ts]] - degree 19, connects to 5 communities
+- [[DeckSheet.tsx]] - degree 70, connects to 15 communities
+- [[pages.tsx]] - degree 62, connects to 12 communities
+- [[DeckSheet()]] - degree 37, connects to 7 communities
+- [[useProgress()]] - degree 16, connects to 6 communities
+- [[SleepPage()]] - degree 10, connects to 3 communities

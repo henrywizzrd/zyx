@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
-- [[btn()_1]] - `calls` [EXTRACTED]
+- [[btn()]] - `calls` [EXTRACTED]
 - [[carvedPlain()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

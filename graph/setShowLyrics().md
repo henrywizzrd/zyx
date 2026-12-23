@@ -2,7 +2,7 @@
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
 community: "Community 15"
-location: "L676"
+location: "L685"
 tags:
   - graphify/code
   - graphify/EXTRACTED

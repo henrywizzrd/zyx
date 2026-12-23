@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[AdminDeviceScreen()]] - `contains` [EXTRACTED]
-- [[sb()_1]] - `calls` [EXTRACTED]
+- [[sb()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

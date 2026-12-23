@@ -1,58 +1,59 @@
 ---
 type: community
-members: 45
+members: 46
 ---
 
 # Community 29
 
-**Members:** 45 nodes
+**Members:** 46 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[anon]] - code
-- [[host]] - code
-- [[m_1]] - code
-- [[me]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[ActionRow()]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[BentoTile()]] - code - src/components/ActionSheet.tsx
+- [[ChipsRow()]] - code - src/components/ActionSheet.tsx
+- [[Colors]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[SPRING_2]] - code - src/components/ActionSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[Thumb()]] - code - src/components/ActionSheet.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[isMat()]] - code - src/theme/skin.ts
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[matChip()]] - code - src/theme/skin.ts
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()]] - code - src/components/ActionSheet.tsx
+- [[openComposer()]] - code - src/components/PostComposer.tsx
+- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
+- [[playlistHas()]] - code - src/data/db.ts
+- [[popEdge()_1]] - code - src/components/ActionSheet.tsx
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[styles_52]] - code - src/components/ActionSheet.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,14 +63,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 29 edges to [[_COMMUNITY_Community 0]]
+- 18 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 25]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[anon]] - degree 7, connects to 3 communities
-- [[public.rooms]] - degree 25, connects to 2 communities
-- [[015_music_rooms.sql]] - degree 27, connects to 1 community
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
+- [[ActionSheet.tsx]] - degree 116, connects to 44 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 9 communities
+- [[toastBridge.ts]] - degree 14, connects to 9 communities
+- [[isMat()]] - degree 9, connects to 6 communities
+- [[popupFill()]] - degree 11, connects to 4 communities

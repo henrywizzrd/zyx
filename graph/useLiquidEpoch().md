@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[liquidEpoch.ts]] - `contains` [EXTRACTED]
-- [[subscribe()_1]] - `indirect_call` [INFERRED]
+- [[subscribe()]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_113

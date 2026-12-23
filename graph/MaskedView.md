@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AlexBubble.tsx"
+source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 0"
-location: "L45"
+community: "Community 12"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_12
 ---
 
 # MaskedView
 
 ## Connections
-- [[AlexBubble.tsx]] - `contains` [EXTRACTED]
-- [[BubbleSkin()]] - `calls` [EXTRACTED]
+- [[ScrollEdge()]] - `calls` [EXTRACTED]
+- [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_12

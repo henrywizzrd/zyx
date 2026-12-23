@@ -8,54 +8,54 @@ members: 48
 **Members:** 48 nodes
 
 ## Members
-- [[dot-set()_3]] - code - src/components/deck/pages.tsx
-- [[Band]] - code - src/components/deck/pages.tsx
-- [[Bands()]] - code - src/components/deck/pages.tsx
-- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
-- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
-- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
-- [[EightPage()]] - code - src/components/deck/pages.tsx
-- [[EqPage()]] - code - src/components/deck/pages.tsx
-- [[FOOT_H]] - code - src/components/deck/pages.tsx
-- [[HallPage()]] - code - src/components/deck/pages.tsx
-- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
-- [[Left()]] - code - src/components/deck/pages.tsx
-- [[LeftAt()]] - code - src/components/deck/pages.tsx
-- [[LeftSong()]] - code - src/components/deck/pages.tsx
-- [[PAGE_H]] - code - src/components/deck/pages.tsx
-- [[PRESETS_1]] - code - src/components/deck/pages.tsx
-- [[Ruler()]] - code - src/components/deck/DeckSheet.tsx
-- [[STOPS]] - code - src/components/deck/DeckSheet.tsx
-- [[Sea]] - code - src/components/deck/Sea.tsx
-- [[SleepKeyLabel()]] - code - src/components/deck/pages.tsx
-- [[SleepOff()]] - code - src/components/deck/pages.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[TapeTime()]] - code - src/components/deck/pages.tsx
-- [[Word()]] - code - src/components/deck/pages.tsx
-- [[Zone()]] - code - src/components/deck/pages.tsx
-- [[clock()_1]] - code - src/components/deck/pages.tsx
-- [[close()_1]] - code - src/components/deck/DeckSheet.tsx
-- [[custom()]] - code - src/components/deck/DeckSheet.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/deck/pages.tsx
-- [[pages.tsx]] - code - src/components/deck/pages.tsx
-- [[press()]] - code - src/components/deck/DeckSheet.tsx
-- [[resetHall()]] - code - src/player/fxEngine.ts
-- [[setDepth()]] - code - src/player/fxEngine.ts
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqKind()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[signed()]] - code - src/components/deck/pages.tsx
-- [[sleepNote()]] - code - src/components/deck/pages.tsx
-- [[styles_32]] - code - src/components/deck/DeckSheet.tsx
-- [[styles_33]] - code - src/components/deck/pages.tsx
-- [[useDepth()]] - code - src/player/fxEngine.ts
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useHall()]] - code - src/player/fxEngine.ts
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[DOT_DARK]] - code - src/theme/skin.ts
+- [[DOT_LIGHT]] - code - src/theme/skin.ts
+- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
+- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
+- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
+- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
+- [[PressScaleCtx]] - code - src/components/pressScale.ts
+- [[Props_5]] - code - src/components/kit/Blur.tsx
+- [[SegmentSwitch()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[SkinFill()]] - code - src/components/kit/SkinFill.tsx
+- [[SkinFill.tsx]] - code - src/components/kit/SkinFill.tsx
+- [[SkinId]] - code - src/theme/skin.ts
+- [[SkinKind]] - code - src/components/kit/SkinFill.tsx
+- [[SkinLook]] - code - src/theme/skin.ts
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[TOON_ACCENTS]] - code - src/theme/skin.ts
+- [[TOON_BANDS]] - code - src/theme/skin.ts
+- [[TOON_SINK]] - code - src/components/pressScale.ts
+- [[ToonAccent]] - code - src/theme/skin.ts
+- [[ToonBlock()]] - code - src/components/kit/ToonBlock.tsx
+- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
+- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonTile.tsx]] - code - src/components/kit/ToonTile.tsx
+- [[alpha()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[cache_3]] - code - src/theme/skin.ts
+- [[cartoon()]] - code - src/theme/skin.ts
+- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
+- [[isToon()]] - code - src/theme/skin.ts
+- [[pressScale.ts]] - code - src/components/pressScale.ts
+- [[ref_expo_blur]] - concept
+- [[ref_material_material_color_utilities]] - concept
+- [[rng()]] - code - src/components/kit/ToonSnow.tsx
+- [[shadeHex()]] - code - src/theme/skin.ts
+- [[skin.ts]] - code - src/theme/skin.ts
+- [[skinMode]] - code - src/theme/skin.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_49]] - code - src/components/kit/LibrarySwitch.tsx
+- [[styles_50]] - code - src/components/kit/ToonSnow.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,35 +65,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 4]]
-- 22 edges to [[_COMMUNITY_Community 48]]
-- 18 edges to [[_COMMUNITY_Community 30]]
-- 10 edges to [[_COMMUNITY_Community 62]]
-- 8 edges to [[_COMMUNITY_Community 115]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 116]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 117]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 62 edges to [[_COMMUNITY_Community 0]]
+- 34 edges to [[_COMMUNITY_Community 2]]
+- 26 edges to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 24]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 61]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 84]]
+- 7 edges to [[_COMMUNITY_Community 66]]
+- 7 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[DeckSheet.tsx]] - degree 70, connects to 18 communities
-- [[pages.tsx]] - degree 62, connects to 15 communities
-- [[DeckSheet()]] - degree 37, connects to 7 communities
-- [[Sea]] - degree 9, connects to 3 communities
-- [[Ruler()]] - degree 7, connects to 3 communities
+- [[skin.ts]] - degree 89, connects to 33 communities
+- [[skinMode]] - degree 49, connects to 25 communities
+- [[LibrarySwitch.tsx]] - degree 38, connects to 11 communities
+- [[ToonSnow.tsx]] - degree 32, connects to 11 communities
+- [[ToonTile.tsx]] - degree 26, connects to 9 communities

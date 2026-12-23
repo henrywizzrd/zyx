@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 129
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[afterWindow()]] - code - src/components/touchWatch.ts
-- [[look()]] - code - src/components/touchWatch.ts
-- [[rootTouch]] - code - src/components/touchWatch.ts
-- [[since]] - code - src/components/touchWatch.ts
-- [[touchPressed()]] - code - src/components/touchWatch.ts
-- [[touchWatch.ts]] - code - src/components/touchWatch.ts
-- [[up]] - code - src/components/touchWatch.ts
-- [[windowsUp()]] - code - src/components/touchWatch.ts
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[touchWatch.ts]] - degree 14, connects to 6 communities
-- [[touchPressed()]] - degree 3, connects to 2 communities
-- [[afterWindow()]] - degree 4, connects to 1 community
+- [[FxSource]] - degree 7, connects to 1 community

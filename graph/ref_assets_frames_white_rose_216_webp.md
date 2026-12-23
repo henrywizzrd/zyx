@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 44"
+community: "Community 40"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_40
 ---
 
 # ref_assets_frames_white_rose_216_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_44
+#graphify/concept #graphify/EXTRACTED #community/Community_40

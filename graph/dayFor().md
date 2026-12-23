@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/MomentsSection.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 71"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_71
 ---
 
 # dayFor()
@@ -15,4 +15,4 @@ tags:
 - [[MomentsSection.tsx]] - `contains` [EXTRACTED]
 - [[slotNow()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_71

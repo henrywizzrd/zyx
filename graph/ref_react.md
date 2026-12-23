@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 19"
+community: "Community 0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_0
 ---
 
 # ref_react
@@ -101,6 +101,7 @@ tags:
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -208,6 +209,7 @@ tags:
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 - [[fxClock.ts]] - `imports_from` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
+- [[grayCover.ts]] - `imports_from` [EXTRACTED]
 - [[historyPause.ts]] - `imports_from` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -241,4 +243,4 @@ tags:
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_19
+#graphify/concept #graphify/EXTRACTED #community/Community_0

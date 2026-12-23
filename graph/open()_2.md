@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 19"
-location: "L74"
+community: "Community 13"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_13
 ---
 
 # open()
 
 ## Connections
-- [[WrapPill()]] - `contains` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[LibraryScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_13

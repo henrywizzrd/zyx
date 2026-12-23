@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 24"
 location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_24
 ---
 
 # ArtistScreen()
@@ -16,7 +16,7 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
-- [[MaskedView_11]] - `calls` [EXTRACTED]
+- [[MaskedView_4]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[StretchyBg()]] - `calls` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
@@ -27,8 +27,8 @@ tags:
 - [[getArtistListening()]] - `calls` [EXTRACTED]
 - [[isSaved()]] - `calls` [EXTRACTED]
 - [[lastDay()]] - `contains` [EXTRACTED]
-- [[openCard()_1]] - `contains` [EXTRACTED]
-- [[openMore()]] - `contains` [EXTRACTED]
+- [[openCard()]] - `contains` [EXTRACTED]
+- [[openMore()_1]] - `contains` [EXTRACTED]
 - [[shelfKind()]] - `contains` [EXTRACTED]
 - [[shelvesEl()]] - `contains` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_24

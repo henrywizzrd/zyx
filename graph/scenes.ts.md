@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/scenes.ts"
 type: "code"
-community: "Community 132"
+community: "Community 48"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_48
 ---
 
 # scenes.ts
@@ -17,8 +17,8 @@ tags:
 - [[PETAL_PATH]] - `contains` [EXTRACTED]
 - [[auroraSkySvg()]] - `contains` [EXTRACTED]
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
-- [[f()_2]] - `contains` [EXTRACTED]
+- [[f()_3]] - `contains` [EXTRACTED]
 - [[meteorSkySvg()]] - `contains` [EXTRACTED]
 - [[seeded()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_48

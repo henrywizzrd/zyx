@@ -1,43 +1,41 @@
 ---
 type: community
-members: 30
+members: 28
 ---
 
 # Community 58
 
-**Members:** 30 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
-- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
-- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
-- [[CloseIcon()]] - code - src/components/PopKit.tsx
-- [[CoverBox()_1]] - code - src/components/PopKit.tsx
-- [[Digit()]] - code - src/components/PopKit.tsx
-- [[FloatPopup()]] - code - src/components/PopKit.tsx
-- [[POP_ACCENTS]] - code - src/theme/pop.ts
-- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
-- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
-- [[PopButton()_1]] - code - src/components/PopKit.tsx
-- [[PopCard()]] - code - src/components/PopKit.tsx
-- [[PopKit.tsx]] - code - src/components/PopKit.tsx
-- [[PopupHeader()]] - code - src/components/PopKit.tsx
-- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
-- [[RollingNumber()]] - code - src/components/PopKit.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
-- [[alpha()_1]] - code - src/components/PopKit.tsx
-- [[close()_5]] - code - src/components/PopKit.tsx
-- [[fmtDur()]] - code - src/components/RoomPopups.tsx
-- [[hhmm()]] - code - src/components/RoomPopups.tsx
-- [[inner()]] - code - src/components/PopKit.tsx
-- [[real()]] - code - src/components/RoomPopups.tsx
-- [[row()_7]] - code - src/components/RoomPopups.tsx
-- [[sameGroup()]] - code - src/components/RoomPopups.tsx
-- [[send()_2]] - code - src/components/RoomPopups.tsx
-- [[sig()_1]] - code - src/components/RoomPopups.tsx
-- [[styles_77]] - code - src/components/PopKit.tsx
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
+- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Count()_1]] - code - src/components/Count.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[isPremiumFrame()]] - code - src/data/frames.ts
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[ownedFrames()]] - code - src/data/frames.ts
+- [[rise()]] - code - src/components/Count.tsx
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_71]] - code - src/components/StreakAvatar.tsx
+- [[styles_72]] - code - src/components/TopCluster.tsx
+- [[styles_73]] - code - src/screens/BordersScreen.tsx
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
+- [[useFrame()]] - code - src/data/frames.ts
+- [[useProfile()]] - code - src/data/profile.ts
+- [[useStreak()]] - code - src/data/streak.ts
+- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[wearBorder()]] - code - src/data/streak.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,40 +45,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 45]]
-- 19 edges to [[_COMMUNITY_Community 4]]
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 16 edges to [[_COMMUNITY_Community 56]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 16]]
-- 7 edges to [[_COMMUNITY_Community 80]]
-- 6 edges to [[_COMMUNITY_Community 85]]
-- 6 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 38 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 1]]
+- 21 edges to [[_COMMUNITY_Community 44]]
+- 11 edges to [[_COMMUNITY_Community 46]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 7 edges to [[_COMMUNITY_Community 76]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 122]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[PopKit.tsx]] - degree 56, connects to 22 communities
-- [[RoomPopups.tsx]] - degree 49, connects to 20 communities
-- [[POP_ACCENTS]] - degree 22, connects to 12 communities
-- [[PopButton()_1]] - degree 25, connects to 10 communities
-- [[PopCard()]] - degree 19, connects to 8 communities
+- [[useAnimatedBack()]] - degree 35, connects to 19 communities
+- [[useProfile()]] - degree 41, connects to 18 communities
+- [[StreakAvatar.tsx]] - degree 41, connects to 14 communities
+- [[BordersScreen.tsx]] - degree 45, connects to 13 communities
+- [[useStreak()]] - degree 17, connects to 9 communities

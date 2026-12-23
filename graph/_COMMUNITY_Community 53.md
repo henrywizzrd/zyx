@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 53
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[COVERS()]] - code - src/data/sharedSync.ts
-- [[HASHES()]] - code - src/data/sharedSync.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[coverUrl()]] - code - src/data/sharedSync.ts
-- [[deleteAppFile()_1]] - code - src/data/images.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
-- [[hashOf()]] - code - src/data/sharedSync.ts
-- [[hex()_3]] - code - src/music/spotifyImport.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[kvGet()]] - code - src/data/db.ts
-- [[kvSet()]] - code - src/data/db.ts
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
-- [[sb()_9]] - code - src/data/sharedSync.ts
-- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
-- [[sharedSync.ts]] - code - src/data/sharedSync.ts
-- [[subs_15]] - code - src/data/readPosts.ts
-- [[syncSession()]] - code - src/data/auth.ts
-- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
-- [[toAuth()]] - code - src/screens/AuthGate.tsx
-- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[writeLocal()]] - code - src/data/profile.ts
+- [[dot-onPress()_4]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[Cookie.tsx]] - code - src/components/kit/Cookie.tsx
+- [[CookieAvatar()]] - code - src/components/kit/Cookie.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[Flake()_2]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameId]] - code - src/data/frames.ts
+- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[cookiePath()]] - code - src/components/kit/Cookie.tsx
+- [[hasCardFrame()]] - code - src/data/frames.ts
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()]] - code - src/components/kit/notch.ts
+- [[run()_3]] - code - src/components/fxClock.ts
+- [[styles_68]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,52 +49,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 25]]
-- 16 edges to [[_COMMUNITY_Community 21]]
-- 13 edges to [[_COMMUNITY_Community 22]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 11 edges to [[_COMMUNITY_Community 12]]
-- 11 edges to [[_COMMUNITY_Community 49]]
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 10 edges to [[_COMMUNITY_Community 33]]
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 8 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 4 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 44]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 5 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[kvSet()]] - degree 99, connects to 32 communities
-- [[kvGet()]] - degree 94, connects to 30 communities
-- [[sharedSync.ts]] - degree 16, connects to 7 communities
-- [[goLive()]] - degree 9, connects to 5 communities
-- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
+- [[ProfileHeroCard.tsx]] - degree 48, connects to 16 communities
+- [[ProfileHeroCard()]] - degree 19, connects to 9 communities
+- [[CardFrame.tsx]] - degree 32, connects to 8 communities
+- [[Cookie.tsx]] - degree 7, connects to 4 communities
+- [[useFxClock()]] - degree 10, connects to 3 communities

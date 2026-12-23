@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 49"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_49
 ---
 
 # EffectOverlay.tsx
@@ -47,4 +47,4 @@ tags:
 - [[snowflakes.ts]] - `imports_from` [EXTRACTED]
 - [[sunRevealShader()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_49

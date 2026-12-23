@@ -1,12 +1,12 @@
 ---
 source_file: "src/backend/supabase.ts"
 type: "code"
-community: "Community 72"
+community: "Community 78"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_78
 ---
 
 # supabase
@@ -15,4 +15,4 @@ tags:
 - [[appGate.ts]] - `imports` [EXTRACTED]
 - [[supabase.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_78

@@ -1,20 +1,17 @@
 ---
 source_file: "src/music/ytCache.ts"
 type: "code"
-community: "Community 98"
-location: "L71"
+community: "Community 104"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_104
 ---
 
 # .get()
 
 ## Connections
-- [[dot-fetchRemote()]] - `calls` [EXTRACTED]
-- [[dot-file()]] - `calls` [EXTRACTED]
-- [[FileCache]] - `method` [EXTRACTED]
-- [[cacheLog()]] - `calls` [EXTRACTED]
+- [[ICache]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_104

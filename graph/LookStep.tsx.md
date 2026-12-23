@@ -24,7 +24,7 @@ tags:
 - [[POP_THEMES]] - `imports` [EXTRACTED]
 - [[POP_THEME_NAMES]] - `imports` [EXTRACTED]
 - [[POP_THEME_ORDER]] - `imports` [EXTRACTED]
-- [[PRESETS]] - `imports` [EXTRACTED]
+- [[PRESETS_2]] - `imports` [EXTRACTED]
 - [[PopButton()]] - `imports` [EXTRACTED]
 - [[PopThemeId]] - `imports` [EXTRACTED]
 - [[Preview()]] - `contains` [EXTRACTED]
@@ -45,6 +45,6 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[strings.ts]] - `imports_from` [EXTRACTED]
-- [[styles_69]] - `contains` [EXTRACTED]
+- [[styles_65]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_5

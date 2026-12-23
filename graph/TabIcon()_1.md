@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 88"
+community: "Community 66"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_66
 ---
 
 # TabIcon()
@@ -18,4 +18,4 @@ tags:
 - [[RoomIcon()]] - `calls` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_66

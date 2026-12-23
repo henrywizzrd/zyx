@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/lightOpen.ts"
 type: "code"
-community: "Community 40"
+community: "Community 55"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_55
 ---
 
 # LIGHT_OPEN
@@ -18,4 +18,4 @@ tags:
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[lightOpen.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 22"
+community: "Community 23"
 location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_23
 ---
 
 # resendCode()
@@ -16,6 +16,6 @@ tags:
 - [[auth.ts]] - `contains` [EXTRACTED]
 - [[isNetwork()]] - `calls` [EXTRACTED]
 - [[resend()]] - `calls` [EXTRACTED]
-- [[sb()_4]] - `calls` [EXTRACTED]
+- [[sb()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_23

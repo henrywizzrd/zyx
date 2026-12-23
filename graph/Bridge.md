@@ -1,21 +1,21 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 137"
+community: "Community 136"
 location: "L460"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_136
 ---
 
 # Bridge
 
 ## Connections
 - [[dot-isPlaying()]] - `method` [EXTRACTED]
-- [[dot-next()]] - `method` [EXTRACTED]
-- [[dot-prev()]] - `method` [EXTRACTED]
-- [[dot-togglePlay()]] - `method` [EXTRACTED]
+- [[dot-next()_1]] - `method` [EXTRACTED]
+- [[dot-prev()_1]] - `method` [EXTRACTED]
+- [[dot-togglePlay()_1]] - `method` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_136

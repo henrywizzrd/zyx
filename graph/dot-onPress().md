@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ProfileHeroCard.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L35"
+community: "Community 17"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_17
 ---
 
 # .onPress()
 
 ## Connections
-- [[ProfileRound]] - `method` [EXTRACTED]
+- [[Btn]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_17

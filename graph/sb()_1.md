@@ -1,23 +1,19 @@
 ---
-source_file: "src/screens/AdminScreen.tsx"
+source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 1"
-location: "L17"
+community: "Community 10"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_10
 ---
 
 # sb()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
-- [[ask()]] - `calls` [EXTRACTED]
+- [[deviceReport.ts]] - `contains` [EXTRACTED]
+- [[reportDevice()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
-- [[useIsAdmin()]] - `calls` [EXTRACTED]
-- [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_10

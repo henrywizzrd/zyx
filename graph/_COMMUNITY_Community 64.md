@@ -1,40 +1,39 @@
 ---
 type: community
-members: 27
+members: 26
 ---
 
 # Community 64
 
-**Members:** 27 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[FILTERS]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_1]] - code - src/screens/NotificationsScreen.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[NotificationsScreen()]] - code - src/screens/NotificationsScreen.tsx
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[followBack()]] - code - src/screens/NotificationsScreen.tsx
-- [[glassCircle()]] - code - src/screens/NotificationsScreen.tsx
-- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
-- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[open()_10]] - code - src/screens/NotificationsScreen.tsx
-- [[pill()]] - code - src/screens/NotificationsScreen.tsx
-- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[row()_8]] - code - src/screens/NotificationsScreen.tsx
-- [[sb()_10]] - code - src/data/notifications.ts
-- [[sentence()]] - code - src/screens/NotificationsScreen.tsx
-- [[set()_3]] - code - src/data/notifications.ts
-- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
-- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[shareProfile()]] - code - src/screens/UserScreen.tsx
-- [[styles_82]] - code - src/screens/NotificationsScreen.tsx
-- [[subs_20]] - code - src/data/notifications.ts
-- [[userLink()]] - code - src/data/shareLink.ts
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[ProfileCard]] - code - src/data/community.ts
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[UserRow]] - code - src/data/community.ts
+- [[add()_4]] - code - src/components/QrSheet.tsx
+- [[back()_1]] - code - src/components/QrSheet.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[copy()]] - code - src/components/QrSheet.tsx
+- [[find()]] - code - src/components/QrSheet.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[ref_react_native_qrcode_svg]] - concept
+- [[scanQr()]] - code - src/components/QrSheet.tsx
+- [[set()_3]] - code - src/components/QrScanner.tsx
+- [[set()_4]] - code - src/components/QrSheet.tsx
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[styles_81]] - code - src/components/QrScanner.tsx
+- [[styles_82]] - code - src/components/QrSheet.tsx
+- [[subs_21]] - code - src/components/QrScanner.tsx
+- [[subs_22]] - code - src/components/QrSheet.tsx
+- [[useOpen()]] - code - src/components/QrScanner.tsx
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,41 +43,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 17 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 57]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[NotificationsScreen.tsx]] - degree 63, connects to 28 communities
-- [[NotificationsScreen()]] - degree 29, connects to 10 communities
-- [[notifications.ts]] - degree 20, connects to 6 communities
-- [[userLink()]] - degree 9, connects to 5 communities
-- [[row()_8]] - degree 8, connects to 2 communities
+- [[QrSheet.tsx]] - degree 45, connects to 21 communities
+- [[QrScanner.tsx]] - degree 35, connects to 12 communities
+- [[QrCard()]] - degree 16, connects to 6 communities
+- [[ProfileCard]] - degree 5, connects to 2 communities
+- [[QrScannerHost()]] - degree 4, connects to 2 communities

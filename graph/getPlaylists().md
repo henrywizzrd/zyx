@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 10"
+community: "Community 35"
 location: "L461"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_35
 ---
 
 # getPlaylists()
@@ -24,7 +24,7 @@ tags:
 - [[ProfileFeed()]] - `calls` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports` [EXTRACTED]
-- [[create()]] - `calls` [EXTRACTED]
+- [[create()_1]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[getLibrary()]] - `calls` [EXTRACTED]
 - [[getPlaylist()]] - `calls` [EXTRACTED]
@@ -40,4 +40,4 @@ tags:
 - [[songItems()]] - `calls` [EXTRACTED]
 - [[syncSharedPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_35

@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 94"
+community: "Community 1"
 location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_1
 ---
 
 # DockPreview()
 
 ## Connections
 - [[LookTiles()]] - `calls` [EXTRACTED]
-- [[Mini()_1]] - `calls` [EXTRACTED]
+- [[Mini()]] - `calls` [EXTRACTED]
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_1

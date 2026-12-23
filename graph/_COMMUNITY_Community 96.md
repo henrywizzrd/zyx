@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 96
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[applyMode()]] - code - src/player/fxEngine.ts
-- [[catchUp()]] - code - src/player/fxEngine.ts
-- [[crossfadeSource()]] - code - src/player/fxEngine.ts
-- [[dropSource()]] - code - src/player/fxEngine.ts
-- [[engineOn()]] - code - src/player/fxEngine.ts
-- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
-- [[expected()]] - code - src/player/fxEngine.ts
-- [[flog()]] - code - src/player/fxEngine.ts
-- [[fxTick()]] - code - src/player/fxEngine.ts
-- [[glideTo()]] - code - src/player/fxEngine.ts
-- [[loadTrack()]] - code - src/player/fxEngine.ts
-- [[rate()]] - code - src/player/fxEngine.ts
-- [[reopen()]] - code - src/player/fxEngine.ts
-- [[settleRate()]] - code - src/player/fxEngine.ts
-- [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[sync()_1]] - code - src/player/fxEngine.ts
-- [[waitForSource()]] - code - src/player/fxEngine.ts
+- [[dot-eyes()]] - code - src/data/alex.ts
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[Alex.tsx]] - code - src/components/Alex.tsx
+- [[AlexChoice()]] - code - src/components/Alex.tsx
+- [[AlexLive()]] - code - src/components/Alex.tsx
+- [[AlexLook]] - code - src/data/alex.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
+- [[EYES_FX]] - code - src/components/Alex.tsx
+- [[HOLD]] - code - src/components/Alex.tsx
+- [[alexGlow()]] - code - src/data/alex.ts
+- [[alexLayers()]] - code - src/data/alex.ts
+- [[circle()_1]] - code - src/screens/AlexScreen.tsx
+- [[effectiveLook()]] - code - src/data/alex.ts
+- [[newEyes()]] - code - src/components/Alex.tsx
+- [[run()_4]] - code - src/components/Alex.tsx
+- [[useAlexLook()]] - code - src/data/alex.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +35,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 116]]
-- 17 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 139]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 9 edges to [[_COMMUNITY_Community 107]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 4 edges to [[_COMMUNITY_Community 127]]
+- 4 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 
 ## Top bridge nodes
-- [[loadTrack()]] - degree 15, connects to 6 communities
-- [[flog()]] - degree 17, connects to 5 communities
-- [[applyMode()]] - degree 17, connects to 4 communities
-- [[engineOn()]] - degree 12, connects to 4 communities
-- [[engineSetSpeed()]] - degree 12, connects to 3 communities
+- [[Alex.tsx]] - degree 34, connects to 12 communities
+- [[AlexScreen()]] - degree 21, connects to 10 communities
+- [[Alex()]] - degree 12, connects to 5 communities
+- [[useAlexLook()]] - degree 8, connects to 3 communities
+- [[alexGlow()]] - degree 6, connects to 2 communities

@@ -1,50 +1,48 @@
 ---
 type: community
-members: 37
+members: 35
 ---
 
 # Community 44
 
-**Members:** 37 nodes
+**Members:** 35 nodes
 
 ## Members
-- [[CardFrame]] - code - src/data/frames.ts
-- [[FRAMES_ON]] - code - src/data/frames.ts
-- [[FRAME_IDS]] - code - src/data/frames.ts
-- [[FREE_FRAMES]] - code - src/data/frames.ts
-- [[FrameFx]] - code - src/data/frames.ts
-- [[IMG]] - code - src/data/frames.ts
-- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
-- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
-- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
-- [[current_1]] - code - src/data/frames.ts
-- [[frames.ts]] - code - src/data/frames.ts
-- [[ref_assets_frames_christmas_216_webp]] - concept
-- [[ref_assets_frames_christmas_486_webp]] - concept
-- [[ref_assets_frames_christmas_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
-- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
-- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
-- [[ref_assets_frames_christmas_card_mid_webp]] - concept
-- [[ref_assets_frames_christmas_card_sock_webp]] - concept
-- [[ref_assets_frames_christmas_card_top_webp]] - concept
-- [[ref_assets_frames_fx_butterfly_webp]] - concept
-- [[ref_assets_frames_fx_glow_png]] - concept
-- [[ref_assets_frames_fx_petal_png]] - concept
-- [[ref_assets_frames_fx_sleigh_webp]] - concept
-- [[ref_assets_frames_fx_star_png]] - concept
-- [[ref_assets_frames_golden_laurel_192_webp]] - concept
-- [[ref_assets_frames_golden_laurel_432_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
-- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
-- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
-- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
-- [[ref_assets_frames_white_rose_216_webp]] - concept
-- [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_9]] - code - src/data/frames.ts
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
+- [[CoverTone]] - code - src/data/profile.ts
+- [[CropRect_1]] - code - src/data/profile.ts
+- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
+- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
+- [[PENDING()]] - code - src/data/profile.ts
+- [[PickResult]] - code - src/data/profile.ts
+- [[Profile]] - code - src/data/profile.ts
+- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[SYNC_ERR()]] - code - src/data/profile.ts
+- [[TEXT_REGION]] - code - src/data/profile.ts
+- [[checkNameTag()]] - code - src/data/profile.ts
+- [[cleanTag()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[deleteFile()]] - code - src/data/profile.ts
+- [[ensureCoverTone()]] - code - src/data/profile.ts
+- [[getProfile()]] - code - src/data/profile.ts
+- [[key()_1]] - code - src/data/profile.ts
+- [[measureCoverTone()]] - code - src/data/profile.ts
+- [[profile.ts]] - code - src/data/profile.ts
+- [[pushProfile()]] - code - src/data/profile.ts
+- [[ref_expo_image_manipulator]] - concept
+- [[removeProfileImage()]] - code - src/data/profile.ts
+- [[removeRemote()]] - code - src/data/profile.ts
+- [[save()_1]] - code - src/screens/EditProfileScreen.tsx
+- [[saveCroppedCover()]] - code - src/data/profile.ts
+- [[saveImage()]] - code - src/data/profile.ts
+- [[sb()_8]] - code - src/data/profile.ts
+- [[styles_59]] - code - src/screens/EditProfileScreen.tsx
+- [[syncProfile()]] - code - src/data/profile.ts
+- [[toRow()]] - code - src/data/profile.ts
+- [[updateProfile()]] - code - src/data/profile.ts
+- [[uploadImage()]] - code - src/data/profile.ts
+- [[useProfileSyncError()]] - code - src/data/profile.ts
+- [[writeLocal()]] - code - src/data/profile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,21 +52,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 71]]
-- 8 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 21 edges to [[_COMMUNITY_Community 58]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 19 edges to [[_COMMUNITY_Community 1]]
+- 17 edges to [[_COMMUNITY_Community 13]]
+- 16 edges to [[_COMMUNITY_Community 100]]
+- 13 edges to [[_COMMUNITY_Community 76]]
+- 10 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 11 communities
-- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
-- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
-- [[current_1]] - degree 2, connects to 1 community
-- [[FRAMES_ON]] - degree 2, connects to 1 community
+- [[EditProfileScreen.tsx]] - degree 64, connects to 23 communities
+- [[profile.ts]] - degree 62, connects to 20 communities
+- [[EditProfileScreen()]] - degree 28, connects to 12 communities
+- [[RingAvatar()]] - degree 11, connects to 5 communities
+- [[updateProfile()]] - degree 15, connects to 4 communities

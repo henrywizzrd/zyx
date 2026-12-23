@@ -1,42 +1,41 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 59
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
-- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[AppleDock()]] - code - src/components/AppleDock.tsx
-- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
-- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
-- [[BaseCell()]] - code - src/components/AppleDock.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
-- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[armHold()]] - code - src/components/AppleDock.tsx
-- [[begin()_2]] - code - src/components/AppleDock.tsx
-- [[choose()_2]] - code - src/components/AppleDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDock.tsx
-- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
-- [[pick()_9]] - code - src/components/AppleDock.tsx
-- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[solidChrome()]] - code - src/theme/skin.ts
-- [[squish()_1]] - code - src/components/AppleDock.tsx
-- [[squish()_2]] - code - src/components/ZyxDock.tsx
-- [[startLensUI()]] - code - src/components/AppleDock.tsx
-- [[tile()_3]] - code - src/screens/ThemeStudioScreen.tsx
-- [[toonEdge()]] - code - src/theme/skin.ts
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
+- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
+- [[MaskedView_6]] - code - src/screens/UserScreen.tsx
+- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
+- [[UserScreen()]] - code - src/screens/UserScreen.tsx
+- [[cover()_2]] - code - src/screens/UserScreen.tsx
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[like()]] - code - src/components/feed/InlineComments.tsx
+- [[listenTogether()]] - code - src/screens/UserScreen.tsx
+- [[load()_3]] - code - src/components/feed/InlineComments.tsx
+- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
+- [[patch()]] - code - src/components/feed/InlineComments.tsx
+- [[renderPost()]] - code - src/screens/FeedScreen.tsx
+- [[row()_4]] - code - src/components/feed/InlineComments.tsx
+- [[send()_4]] - code - src/components/feed/InlineComments.tsx
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[styles_74]] - code - src/components/feed/LoopPost.tsx
+- [[timeAgo()]] - code - src/data/social.ts
+- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,37 +45,55 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 37]]
-- 10 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 92]]
+- 30 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 6]]
+- 15 edges to [[_COMMUNITY_Community 57]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 86]]
+- 11 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 116]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 25]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 29]]
 - 3 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[SnowLayer()]] - degree 25, connects to 12 communities
-- [[AppleDock()]] - degree 31, connects to 11 communities
-- [[ZyxDock()]] - degree 23, connects to 10 communities
-- [[toonEdge()]] - degree 16, connects to 8 communities
-- [[BackdropBlur.tsx]] - degree 11, connects to 8 communities
+- [[LoopPost.tsx]] - degree 68, connects to 26 communities
+- [[useActionSheet()]] - degree 56, connects to 24 communities
+- [[LoopPost]] - degree 36, connects to 12 communities
+- [[UserScreen()]] - degree 28, connects to 12 communities
+- [[timeAgo()]] - degree 13, connects to 7 communities

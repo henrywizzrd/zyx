@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/leaves.ts"
 type: "code"
-community: "Community 126"
+community: "Community 49"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_126
+  - community/Community_49
 ---
 
 # width()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[serrated()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_126
+#graphify/code #graphify/EXTRACTED #community/Community_49

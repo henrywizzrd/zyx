@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 148
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
-- [[public.app_gate]] - code - supabase/010_app_gate.sql
+- [[Lazy()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +18,9 @@ members: 2
 TABLE source_file, type FROM #community/Community_148
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 1 edge to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[lazyScreen.tsx]] - degree 2, connects to 1 community

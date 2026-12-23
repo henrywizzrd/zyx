@@ -1,34 +1,35 @@
 ---
 type: community
-members: 21
+members: 22
 ---
 
 # Community 78
 
-**Members:** 21 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[ArtistPage_1]] - code - src/nav/Nav.tsx
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[GateState]] - code - src/data/appGate.ts
+- [[OPEN]] - code - src/data/appGate.ts
+- [[Saved_1]] - code - src/data/appGate.ts
+- [[appBuildNumber()]] - code - src/data/appGate.ts
+- [[appGate.ts]] - code - src/data/appGate.ts
+- [[channelName()]] - code - src/data/appGate.ts
+- [[check()]] - code - src/data/appGate.ts
+- [[getState()]] - code - src/data/appGate.ts
+- [[isLab()]] - code - src/data/variant.ts
+- [[listeners_8]] - code - src/data/appGate.ts
+- [[loadSavedGate()]] - code - src/data/appGate.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[oauthRedirect()]] - code - src/data/auth.ts
+- [[ref_expo_application]] - concept
+- [[setState()_1]] - code - src/data/appGate.ts
+- [[startAppGate()]] - code - src/data/appGate.ts
+- [[subscribe()_3]] - code - src/data/appGate.ts
+- [[supabase]] - code - src/backend/supabase.ts
+- [[supabase.ts]] - code - src/backend/supabase.ts
+- [[useAppGate()]] - code - src/data/appGate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,41 +39,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 19]]
 - 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 53]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 125]]
 
 ## Top bridge nodes
-- [[Nav.tsx]] - degree 56, connects to 27 communities
-- [[shareLink.ts]] - degree 21, connects to 9 communities
-- [[getPlaylist()]] - degree 11, connects to 4 communities
-- [[linkForMyPlaylist()]] - degree 9, connects to 4 communities
-- [[openMore()_1]] - degree 7, connects to 4 communities
+- [[supabase.ts]] - degree 21, connects to 16 communities
+- [[AppGateLock()]] - degree 11, connects to 6 communities
+- [[appGate.ts]] - degree 23, connects to 5 communities
+- [[check()]] - degree 7, connects to 2 communities
+- [[loadTrendingSummed()]] - degree 7, connects to 2 communities

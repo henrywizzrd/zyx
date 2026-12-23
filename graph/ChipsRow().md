@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 29"
 location: "L529"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_29
 ---
 
 # ChipsRow()
@@ -22,4 +22,4 @@ tags:
 - [[matChip()]] - `calls` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_29

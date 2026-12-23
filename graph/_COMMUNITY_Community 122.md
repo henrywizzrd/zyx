@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 122
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[add()]] - code - src/music/ytmusic.ts
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[Range]] - code - src/screens/StatsScreen.tsx
+- [[SQUIRCLE]] - code - src/components/Glass.tsx
+- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
+- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
+- [[barLabel()]] - code - src/screens/StatsScreen.tsx
+- [[card()]] - code - src/screens/StatsScreen.tsx
+- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
+- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
+- [[styles_27]] - code - src/screens/StatsScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,14 +26,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[searchOnce()]] - degree 7, connects to 2 communities
-- [[searchFiltered()]] - degree 4, connects to 2 communities
-- [[topCard()]] - degree 3, connects to 2 communities
-- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[StatsScreen.tsx]] - degree 40, connects to 18 communities
+- [[StatsScreen()]] - degree 19, connects to 9 communities
+- [[card()]] - degree 2, connects to 1 community
+- [[SQUIRCLE]] - degree 2, connects to 1 community

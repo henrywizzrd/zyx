@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 48"
+community: "Community 20"
 location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_20
 ---
 
 # solo()
@@ -15,4 +15,4 @@ tags:
 - [[DeckSheet()]] - `contains` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_20

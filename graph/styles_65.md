@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/OfflineBanner.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
 community: "Community 5"
-location: "L37"
+location: "L133"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
+- [[LookStep.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_5

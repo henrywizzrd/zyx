@@ -1,15 +1,16 @@
 ---
 type: community
-members: 2
+members: 3
 ---
 
 # Community 147
 
-**Members:** 2 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
+- [[constructor()]] - code - src/music/polyfills.ts
+- [[g_2]] - code - src/music/polyfills.ts
+- [[polyfills.ts]] - code - src/music/polyfills.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -19,10 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 
 ## Top bridge nodes
-- [[reverbOn()]] - degree 4, connects to 3 communities
-- [[chainKey()]] - degree 3, connects to 2 communities
+- [[polyfills.ts]] - degree 3, connects to 1 community

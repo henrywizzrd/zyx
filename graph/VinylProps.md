@@ -1,23 +1,23 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 130"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_130
 ---
 
 # VinylProps
 
 ## Connections
-- [[dot-next()_1]] - `method` [EXTRACTED]
-- [[dot-onClose()]] - `method` [EXTRACTED]
-- [[dot-prev()_1]] - `method` [EXTRACTED]
+- [[dot-next()]] - `method` [EXTRACTED]
+- [[dot-onClose()_1]] - `method` [EXTRACTED]
+- [[dot-prev()]] - `method` [EXTRACTED]
 - [[dot-seekTo()]] - `method` [EXTRACTED]
 - [[dot-setLyricsOpen()]] - `method` [EXTRACTED]
-- [[dot-togglePlay()_1]] - `method` [EXTRACTED]
+- [[dot-togglePlay()]] - `method` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_130

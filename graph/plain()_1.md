@@ -1,18 +1,18 @@
 ---
-source_file: "src/music/soundcloudImport.ts"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L68"
+community: "Community 72"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_72
 ---
 
 # plain()
 
 ## Connections
-- [[soundcloudImport.ts]] - `contains` [EXTRACTED]
-- [[wordsOf()]] - `calls` [EXTRACTED]
+- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[statementHint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 94
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[APP_ICONS]] - code - src/data/appIcons.ts
-- [[DockPreview()]] - code - src/components/SettingsLook.tsx
-- [[IconPreview()]] - code - src/components/SettingsLook.tsx
-- [[LookTiles()]] - code - src/components/SettingsLook.tsx
-- [[Mini()_1]] - code - src/components/SettingsLook.tsx
-- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
-- [[SEASONAL_ICONS]] - code - src/data/appIcons.ts
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[WORD_PREVIEWS]] - code - src/data/appIcons.ts
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[styles_101]] - code - src/components/SettingsLook.tsx
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[Airplay]] - code - src/components/deck/OutputChip.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
+- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
+- [[Route]] - code - src/components/deck/OutputChip.tsx
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[bar()_3]] - code - src/components/deck/look.ts
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[f()_7]] - code - src/components/deck/look.ts
+- [[hsl()_2]] - code - src/components/deck/look.ts
+- [[hueOf()_1]] - code - src/components/deck/look.ts
+- [[look.ts]] - code - src/components/deck/look.ts
+- [[phone()]] - code - src/components/deck/OutputChip.tsx
+- [[ref_react_airplay]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,27 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 118]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[SettingsLook.tsx]] - degree 45, connects to 15 communities
-- [[LookTiles()]] - degree 15, connects to 3 communities
-- [[parseWordIcon()]] - degree 5, connects to 3 communities
-- [[useNavStack()]] - degree 5, connects to 2 communities
-- [[appIconsAvailable()]] - degree 4, connects to 2 communities
+- [[look.ts]] - degree 19, connects to 6 communities
+- [[OutputChip.tsx]] - degree 16, connects to 4 communities
+- [[OutputChip()]] - degree 8, connects to 3 communities
+- [[DeckLook]] - degree 6, connects to 2 communities
+- [[deckLook()]] - degree 10, connects to 1 community

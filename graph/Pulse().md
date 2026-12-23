@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 11"
-location: "L921"
+community: "Community 70"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_70
 ---
 
 # Pulse()
 
 ## Connections
-- [[SearchScreen()]] - `calls` [EXTRACTED]
-- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
-- [[useStill()]] - `calls` [EXTRACTED]
+- [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
+- [[FrameFx()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_70

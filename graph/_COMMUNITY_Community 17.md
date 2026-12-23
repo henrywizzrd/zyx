@@ -1,67 +1,68 @@
 ---
 type: community
-members: 54
+members: 55
 ---
 
 # Community 17
 
-**Members:** 54 nodes
+**Members:** 55 nodes
 
 ## Members
-- [[ACC]] - code - src/data/alex.ts
-- [[ALEX_GLOW]] - code - src/data/alex.ts
-- [[DEFAULT]] - code - src/data/alex.ts
-- [[EYES_1]] - code - src/data/alex.ts
-- [[ORB]] - code - src/data/alex.ts
-- [[SOLID]] - code - src/data/alex.ts
-- [[SOLID_GLOW]] - code - src/data/alex.ts
-- [[alex.ts]] - code - src/data/alex.ts
-- [[getAlexLook()]] - code - src/data/alex.ts
-- [[look_3]] - code - src/data/alex.ts
-- [[ref_assets_alex_eyes_asleep_126_png]] - concept
-- [[ref_assets_alex_eyes_asleep_510_png]] - concept
-- [[ref_assets_alex_eyes_blink_126_png]] - concept
-- [[ref_assets_alex_eyes_blink_510_png]] - concept
-- [[ref_assets_alex_eyes_happy_126_png]] - concept
-- [[ref_assets_alex_eyes_happy_510_png]] - concept
-- [[ref_assets_alex_eyes_heart_126_png]] - concept
-- [[ref_assets_alex_eyes_heart_510_png]] - concept
-- [[ref_assets_alex_eyes_note_126_png]] - concept
-- [[ref_assets_alex_eyes_note_510_png]] - concept
-- [[ref_assets_alex_eyes_open_126_png]] - concept
-- [[ref_assets_alex_eyes_open_510_png]] - concept
-- [[ref_assets_alex_eyes_repost_126_png]] - concept
-- [[ref_assets_alex_eyes_repost_510_png]] - concept
-- [[ref_assets_alex_eyes_sad_126_png]] - concept
-- [[ref_assets_alex_eyes_sad_510_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_126_png]] - concept
-- [[ref_assets_alex_eyes_sleepy_510_png]] - concept
-- [[ref_assets_alex_hat_noel_126_webp]] - concept
-- [[ref_assets_alex_hat_noel_510_webp]] - concept
-- [[ref_assets_alex_hat_shadow_126_webp]] - concept
-- [[ref_assets_alex_hat_shadow_510_webp]] - concept
-- [[ref_assets_alex_orb_blue_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_gold_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_graphite_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_green_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_noel_126_webp]] - concept
-- [[ref_assets_alex_orb_noel_510_webp]] - concept
-- [[ref_assets_alex_orb_ocean_126_webp]] - concept
-- [[ref_assets_alex_orb_ocean_510_webp]] - concept
-- [[ref_assets_alex_orb_orange_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_pink_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_red_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_sunset_126_webp]] - concept
-- [[ref_assets_alex_orb_sunset_510_webp]] - concept
-- [[ref_assets_alex_orb_teal_solid_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_126_webp]] - concept
-- [[ref_assets_alex_orb_violet_510_webp]] - concept
-- [[ref_assets_alex_orb_violet_solid_510_webp]] - concept
-- [[ref_assets_alex_phones_ocean_126_webp]] - concept
-- [[ref_assets_alex_phones_ocean_510_webp]] - concept
-- [[ref_assets_alex_phones_shadow_126_webp]] - concept
-- [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_3]] - code - src/data/alex.ts
+- [[dot-onPress()]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_1]] - code - src/screens/SectionScreen.tsx
+- [[dot-onPress()_2]] - code - src/screens/SectionScreen.tsx
+- [[dot-retry()]] - code - src/data/homeData.ts
+- [[dot-retry()_1]] - code - src/screens/SectionScreen.tsx
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Btn]] - code - src/screens/SectionScreen.tsx
+- [[Item_1]] - code - src/screens/SectionScreen.tsx
+- [[Like]] - code - src/screens/SectionScreen.tsx
+- [[Model]] - code - src/screens/SectionScreen.tsx
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[SectionScreen.tsx]] - code - src/screens/SectionScreen.tsx
+- [[TTL]] - code - src/data/homeData.ts
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[artistRefKey()]] - code - src/data/homeData.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[explore()]] - code - src/data/homeData.ts
+- [[findArtist()]] - code - src/data/homeData.ts
+- [[getTopArtists()]] - code - src/data/db.ts
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[homeFeed()]] - code - src/data/homeData.ts
+- [[isSaved()]] - code - src/data/db.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[lists()]] - code - src/screens/SectionScreen.tsx
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[once()]] - code - src/data/homeData.ts
+- [[open()_4]] - code - src/screens/openContext.ts
+- [[open()_5]] - code - src/screens/SectionScreen.tsx
+- [[openCard()]] - code - src/screens/ArtistScreen.tsx
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[remote]] - code - src/data/homeData.ts
+- [[score()_1]] - code - src/data/homeData.ts
+- [[setSaved()]] - code - src/data/db.ts
+- [[songItem()]] - code - src/screens/SectionScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_30]] - code - src/screens/SectionScreen.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[trendingId()]] - code - src/data/trending.ts
+- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
+- [[useArtistsModel()]] - code - src/screens/SectionScreen.tsx
+- [[useDbVersion()]] - code - src/data/db.ts
+- [[useForYouModel()]] - code - src/screens/SectionScreen.tsx
+- [[useOpenContext()]] - code - src/screens/openContext.ts
+- [[usePicksModel()]] - code - src/screens/SectionScreen.tsx
+- [[useRemote()]] - code - src/data/homeData.ts
+- [[useSection()]] - code - src/screens/SectionScreen.tsx
+- [[useTrendingModel()]] - code - src/screens/SectionScreen.tsx
+- [[withRef()]] - code - src/screens/HomeScreen.tsx
+- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,15 +72,63 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 104]]
-- 6 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 60 edges to [[_COMMUNITY_Community 12]]
+- 38 edges to [[_COMMUNITY_Community 9]]
+- 22 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 24]]
+- 18 edges to [[_COMMUNITY_Community 25]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 14 edges to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 16]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 12 edges to [[_COMMUNITY_Community 60]]
+- 10 edges to [[_COMMUNITY_Community 87]]
+- 8 edges to [[_COMMUNITY_Community 67]]
+- 8 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 83]]
+- 7 edges to [[_COMMUNITY_Community 7]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 71]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 4 edges to [[_COMMUNITY_Community 78]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 - 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 9 communities
+- [[SectionScreen.tsx]] - degree 101, connects to 29 communities
+- [[lazy.ts]] - degree 40, connects to 28 communities
+- [[ytmusic()]] - degree 53, connects to 18 communities
+- [[musicSupported]] - degree 23, connects to 18 communities
+- [[useDbVersion()]] - degree 39, connects to 17 communities

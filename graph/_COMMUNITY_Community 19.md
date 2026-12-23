@@ -1,67 +1,66 @@
 ---
 type: community
-members: 54
+members: 53
 ---
 
 # Community 19
 
-**Members:** 54 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[AmbientEffect()]] - code - src/components/AmbientLayer.tsx
-- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[Lazy()]] - code - src/nav/lazyScreen.tsx
-- [[PICK_W]] - code - src/components/kit/PickCard.tsx
-- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
-- [[Pulse()_1]] - code - src/components/Skeleton.tsx
-- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[Stage]] - code - src/components/playerStage.ts
-- [[Star()]] - code - src/components/WrapPill.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[Who]] - code - src/nav/motion.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
-- [[listeners_3]] - code - src/components/playerStage.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[open()_2]] - code - src/components/WrapPill.tsx
-- [[openWrap()]] - code - src/screens/WrapScreen.tsx
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[ref_react]] - concept
-- [[ref_react_native]] - concept
-- [[rng()]] - code - src/components/kit/ToonSnow.tsx
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[styles_21]] - code - src/components/kit/PickCard.tsx
-- [[styles_22]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_23]] - code - src/components/search/SearchRail.tsx
-- [[styles_24]] - code - src/components/WrapPill.tsx
-- [[subs_4]] - code - src/nav/motion.tsx
-- [[subscribe()_2]] - code - src/components/playerStage.ts
-- [[subscribe()_3]] - code - src/nav/motion.tsx
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[toon]] - code - src/components/WrapPill.tsx
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePageSliding()]] - code - src/nav/motion.tsx
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
-- [[useSliding()]] - code - src/nav/motion.tsx
-- [[useStill()]] - code - src/nav/motion.tsx
-- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK]] - code - src/music/spotifyImport.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[WebInfo]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[clientToken()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[hex()_1]] - code - src/music/spotifyImport.ts
+- [[keepList()]] - code - src/music/spotifyImport.ts
+- [[kvGet()]] - code - src/data/db.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[norm()]] - code - src/music/spotifyImport.ts
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[pickFor()]] - code - src/data/alexBrain.ts
+- [[pickMessage()]] - code - src/components/AlexMessage.tsx
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[sb()_4]] - code - src/data/sharedSync.ts
+- [[score()_2]] - code - src/music/spotifyImport.ts
+- [[setBgPick()]] - code - src/screens/CreateRoomScreen.tsx
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[syncSession()]] - code - src/data/auth.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[taste()]] - code - src/data/alexBrain.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[webInfo()]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,111 +70,58 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 33 edges to [[_COMMUNITY_Community 0]]
-- 29 edges to [[_COMMUNITY_Community 8]]
-- 28 edges to [[_COMMUNITY_Community 5]]
-- 20 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 11]]
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 14 edges to [[_COMMUNITY_Community 27]]
-- 12 edges to [[_COMMUNITY_Community 4]]
-- 12 edges to [[_COMMUNITY_Community 37]]
-- 11 edges to [[_COMMUNITY_Community 50]]
-- 10 edges to [[_COMMUNITY_Community 56]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 23]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 46]]
-- 9 edges to [[_COMMUNITY_Community 34]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 62]]
-- 8 edges to [[_COMMUNITY_Community 115]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 45]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 52]]
-- 6 edges to [[_COMMUNITY_Community 79]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 105]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 58]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 4 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 101]]
-- 3 edges to [[_COMMUNITY_Community 61]]
+- 21 edges to [[_COMMUNITY_Community 10]]
+- 18 edges to [[_COMMUNITY_Community 22]]
+- 16 edges to [[_COMMUNITY_Community 46]]
+- 13 edges to [[_COMMUNITY_Community 23]]
+- 11 edges to [[_COMMUNITY_Community 42]]
+- 10 edges to [[_COMMUNITY_Community 44]]
+- 9 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 110]]
+- 7 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 78]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 103]]
+- 4 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 83]]
+- 3 edges to [[_COMMUNITY_Community 40]]
 - 3 edges to [[_COMMUNITY_Community 71]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 106]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 112]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 33]]
 
 ## Top bridge nodes
-- [[ref_react]] - degree 229, connects to 98 communities
-- [[ref_react_native]] - degree 205, connects to 88 communities
-- [[ToonSnow.tsx]] - degree 32, connects to 14 communities
-- [[WrapPill.tsx]] - degree 29, connects to 11 communities
-- [[PickCard.tsx]] - degree 19, connects to 7 communities
+- [[kvGet()]] - degree 94, connects to 32 communities
+- [[kvSet()]] - degree 99, connects to 31 communities
+- [[spotifyImport.ts]] - degree 49, connects to 11 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[pickFor()]] - degree 10, connects to 5 communities

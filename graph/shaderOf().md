@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 49"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_49
 ---
 
 # shaderOf()
@@ -16,4 +16,4 @@ tags:
 - [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
 - [[effectReady()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_49

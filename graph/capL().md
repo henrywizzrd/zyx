@@ -12,7 +12,7 @@ tags:
 # capL()
 
 ## Connections
-- [[FACE()]] - `calls` [EXTRACTED]
+- [[FACE()_1]] - `calls` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
 

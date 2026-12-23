@@ -1,30 +1,31 @@
 ---
 type: community
-members: 17
+members: 18
 ---
 
 # Community 95
 
-**Members:** 17 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[CAPACITY]] - code - src/data/collection.ts
-- [[CollectionList]] - code - src/data/collection.ts
-- [[CollectionSong]] - code - src/data/collection.ts
-- [[add()_5]] - code - src/screens/MyCollectionScreen.tsx
-- [[addToCollection()]] - code - src/data/collection.ts
-- [[buildPlaces()]] - code - src/data/collection.ts
-- [[collection.ts]] - code - src/data/collection.ts
-- [[collectionBridge]] - code - src/data/backup.ts
-- [[collectionCount()]] - code - src/data/collection.ts
-- [[collectionHas()]] - code - src/data/collection.ts
-- [[getCollection()_1]] - code - src/data/collection.ts
-- [[read()_1]] - code - src/data/collection.ts
-- [[removeFromCollection()]] - code - src/data/collection.ts
-- [[rnd()_3]] - code - src/data/collection.ts
-- [[subs_28]] - code - src/data/collection.ts
-- [[swapPlaces()]] - code - src/data/collection.ts
-- [[write()]] - code - src/data/collection.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[Box()_1]] - code - src/components/drawer/visuals.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[Sweep()_1]] - code - src/components/AccountDrawer.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[close()_6]] - code - src/components/AccountDrawer.tsx
+- [[finish()_5]] - code - src/components/AccountDrawer.tsx
+- [[go()_3]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_3]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_3]] - code - src/components/AccountDrawer.tsx
+- [[row()_8]] - code - src/components/AccountDrawer.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,20 +35,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 63]]
-- 6 edges to [[_COMMUNITY_Community 101]]
-- 5 edges to [[_COMMUNITY_Community 102]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[collection.ts]] - degree 36, connects to 9 communities
-- [[add()_5]] - degree 7, connects to 3 communities
-- [[read()_1]] - degree 9, connects to 2 communities
-- [[collectionHas()]] - degree 6, connects to 2 communities
-- [[write()]] - degree 6, connects to 2 communities
+- [[AccountDrawer()]] - degree 39, connects to 12 communities
+- [[visuals.tsx]] - degree 14, connects to 3 communities
+- [[HistoryVisual()]] - degree 5, connects to 1 community
+- [[ImportVisual()]] - degree 5, connects to 1 community
+- [[HomeVisual()]] - degree 4, connects to 1 community

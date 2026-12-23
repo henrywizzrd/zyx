@@ -1,22 +1,20 @@
 ---
-source_file: "src/components/glass/backdrop.tsx"
+source_file: "src/theme/grayCover.ts"
 type: "code"
-community: "Community 87"
-location: "L90"
+community: "Community 50"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_50
 ---
 
 # draw()
 
 ## Connections
-- [[GlassBackdropProvider()]] - `contains` [EXTRACTED]
-- [[flatten()]] - `calls` [EXTRACTED]
-- [[smokeShader()]] - `calls` [EXTRACTED]
-- [[smokeUniformColors()]] - `calls` [EXTRACTED]
-- [[starryShader()]] - `calls` [EXTRACTED]
-- [[surface()]] - `calls` [EXTRACTED]
+- [[grayCover.ts]] - `contains` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
+- [[useGrayCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_50

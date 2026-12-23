@@ -1,18 +1,19 @@
 ---
-source_file: "src/components/RoomCoverPicker.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 45"
-location: "L118"
+community: "Community 46"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_46
 ---
 
 # close()
 
 ## Connections
-- [[RoomCoverPicker()]] - `contains` [EXTRACTED]
-- [[pick()_8]] - `calls` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[emit()_1]] - `calls` [EXTRACTED]
+- [[end()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_46

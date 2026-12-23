@@ -1,81 +1,77 @@
 ---
 type: community
-members: 68
+members: 64
 ---
 
 # Community 10
 
-**Members:** 68 nodes
+**Members:** 64 nodes
 
 ## Members
-- [[ContextKind]] - code - src/data/db.ts
-- [[DB]] - code - src/data/db.ts
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[Listener]] - code - src/data/db.ts
-- [[LocalPlaylist]] - code - src/data/db.ts
-- [[MuseumContext]] - code - src/data/db.ts
-- [[MuseumDay]] - code - src/data/db.ts
-- [[SavedItem]] - code - src/data/db.ts
-- [[SavedKind]] - code - src/data/db.ts
-- [[TrackRow]] - code - src/data/db.ts
-- [[addToPlaylist()]] - code - src/data/db.ts
-- [[alexReact()]] - code - src/data/alexEyes.ts
-- [[changed()]] - code - src/data/db.ts
-- [[create()]] - code - src/screens/HomeScreen.tsx
-- [[createPlaylist()]] - code - src/data/db.ts
-- [[db.ts]] - code - src/data/db.ts
-- [[dbVersion()]] - code - src/data/db.ts
-- [[deletePlaylist()]] - code - src/data/db.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[getArtistListening()]] - code - src/data/db.ts
-- [[getDownloadedTracks()]] - code - src/data/db.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getHoursThisMonth()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getListenStats()]] - code - src/data/db.ts
-- [[getListeningStreak()]] - code - src/data/db.ts
-- [[getMuseumDay()]] - code - src/data/db.ts
-- [[getMuseumMonth()]] - code - src/data/db.ts
-- [[getPlayCountSince()]] - code - src/data/db.ts
-- [[getPlayHistory()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[getTaste()]] - code - src/data/db.ts
-- [[getWrapData()]] - code - src/data/db.ts
-- [[historyCount()]] - code - src/data/db.ts
-- [[historyPaused()]] - code - src/data/historyPause.ts
-- [[importLibrary()]] - code - src/data/db.ts
-- [[importYouTube()]] - code - src/screens/ImportScreen.tsx
-- [[isLibraryEmpty()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[listeners]] - code - src/data/db.ts
-- [[newId()]] - code - src/data/db.ts
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[open()]] - code - src/data/db.ts
-- [[playlistHas()]] - code - src/data/db.ts
-- [[recordPlay()]] - code - src/data/db.ts
-- [[ref_expo_sqlite]] - concept
-- [[removeFromPlaylist()]] - code - src/data/db.ts
-- [[renamePlaylist()]] - code - src/data/db.ts
-- [[reorderLiked()]] - code - src/data/db.ts
-- [[reorderPlaylist()]] - code - src/data/db.ts
-- [[rowToTrack()]] - code - src/data/db.ts
-- [[safe()]] - code - src/data/db.ts
-- [[saveTrack()]] - code - src/data/db.ts
-- [[setDownload()]] - code - src/data/db.ts
-- [[setLastPlaySecs()]] - code - src/data/db.ts
-- [[setLiked()]] - code - src/data/db.ts
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistDescription()]] - code - src/data/db.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[start()_1]] - code - src/screens/ImportScreen.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
-- [[wrapReady()]] - code - src/data/db.ts
-- [[yearSpan()]] - code - src/data/db.ts
+- [[ALL_ON]] - code - src/debug/vinylFlags.ts
+- [[Badges()]] - code - src/screens/LogOverview.tsx
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[EMPTY]] - code - src/screens/LogScreen.tsx
+- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
+- [[Filter_1]] - code - src/screens/LogScreen.tsx
+- [[Flags]] - code - src/debug/vinylFlags.ts
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
+- [[LogDayList()]] - code - src/screens/LogOverview.tsx
+- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
+- [[LogTag]] - code - src/data/applog.ts
+- [[Seg()_1]] - code - src/screens/LogOverview.tsx
+- [[SendResult]] - code - src/data/logShare.ts
+- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
+- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
+- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
+- [[VinylFlag]] - code - src/debug/vinylFlags.ts
+- [[channel.ts]] - code - src/data/channel.ts
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[dayLabel()]] - code - src/screens/LogScreen.tsx
+- [[dayOf()]] - code - src/data/applog.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[flags_2]] - code - src/debug/vinylFlags.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[isStableBuild()]] - code - src/data/channel.ts
+- [[label()]] - code - src/screens/LogScreen.tsx
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[ref_expo_updates]] - concept
+- [[ref_sentry_react_native]] - concept
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[safeGet()]] - code - src/debug/vinylFlags.ts
+- [[sb()_1]] - code - src/data/deviceReport.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[shift()]] - code - src/screens/LogOverview.tsx
+- [[styles_22]] - code - src/screens/LogOverview.tsx
+- [[styles_23]] - code - src/screens/LogScreen.tsx
+- [[subs_1]] - code - src/data/crashReports.ts
+- [[subs_2]] - code - src/debug/vinylFlags.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
+- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -85,62 +81,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 12]]
-- 25 edges to [[_COMMUNITY_Community 2]]
-- 17 edges to [[_COMMUNITY_Community 41]]
-- 13 edges to [[_COMMUNITY_Community 28]]
-- 13 edges to [[_COMMUNITY_Community 63]]
-- 11 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 90]]
-- 9 edges to [[_COMMUNITY_Community 57]]
-- 9 edges to [[_COMMUNITY_Community 45]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 7 edges to [[_COMMUNITY_Community 78]]
-- 7 edges to [[_COMMUNITY_Community 68]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 34]]
+- 41 edges to [[_COMMUNITY_Community 33]]
+- 27 edges to [[_COMMUNITY_Community 1]]
+- 21 edges to [[_COMMUNITY_Community 19]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 52]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 27]]
 - 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[db.ts]] - degree 157, connects to 49 communities
-- [[getPlaylists()]] - degree 27, connects to 12 communities
-- [[safe()]] - degree 47, connects to 7 communities
-- [[library.ts]] - degree 16, connects to 5 communities
-- [[alexReact()]] - degree 12, connects to 5 communities
+- [[LogScreen.tsx]] - degree 72, connects to 18 communities
+- [[LogScreen()]] - degree 37, connects to 11 communities
+- [[LogOverview.tsx]] - degree 25, connects to 9 communities
+- [[vinylFlags.ts]] - degree 19, connects to 7 communities
+- [[deviceReport.ts]] - degree 22, connects to 5 communities

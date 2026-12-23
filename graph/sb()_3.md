@@ -1,20 +1,23 @@
 ---
-source_file: "src/data/about.ts"
+source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 21"
-location: "L17"
+community: "Community 108"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_108
 ---
 
 # sb()
 
 ## Connections
-- [[about.ts]] - `contains` [EXTRACTED]
-- [[pullAbout()]] - `calls` [EXTRACTED]
-- [[pushAbout()]] - `calls` [EXTRACTED]
+- [[clearListening()]] - `calls` [EXTRACTED]
+- [[getListening()]] - `calls` [EXTRACTED]
+- [[getMutuals()]] - `calls` [EXTRACTED]
+- [[getMyFollowingCount()]] - `calls` [EXTRACTED]
+- [[presence.ts]] - `contains` [EXTRACTED]
+- [[reportListening()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_108

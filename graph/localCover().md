@@ -1,22 +1,24 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 12"
+community: "Community 47"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_47
 ---
 
 # localCover()
 
 ## Connections
 - [[Cover.tsx]] - `imports` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[coverKey()]] - `calls` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
-- [[fs()]] - `calls` [EXTRACTED]
+- [[fs()_1]] - `calls` [EXTRACTED]
 - [[knownCovers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_47

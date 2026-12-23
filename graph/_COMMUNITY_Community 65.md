@@ -8,32 +8,32 @@ members: 26
 **Members:** 26 nodes
 
 ## Members
-- [[BenchState]] - code - src/debug/bench.ts
-- [[DEFAULTS]] - code - src/debug/perfFlags.ts
-- [[Flags]] - code - src/debug/perfFlags.ts
-- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
-- [[PerfFlag]] - code - src/debug/perfFlags.ts
-- [[Target_1]] - code - src/debug/bench.ts
-- [[bench.ts]] - code - src/debug/bench.ts
-- [[clearBench()]] - code - src/debug/bench.ts
-- [[flags_2]] - code - src/debug/perfFlags.ts
-- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[lostFrames]] - code - src/debug/bench.ts
-- [[perfFlag()]] - code - src/debug/perfFlags.ts
-- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
-- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
-- [[runBench()]] - code - src/debug/bench.ts
-- [[safeGet()]] - code - src/debug/perfFlags.ts
-- [[save()_2]] - code - src/debug/perfFlags.ts
-- [[set()_4]] - code - src/debug/bench.ts
-- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
-- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
-- [[sleep()]] - code - src/debug/bench.ts
-- [[state_3]] - code - src/debug/bench.ts
-- [[subs_21]] - code - src/debug/bench.ts
-- [[subs_22]] - code - src/debug/perfFlags.ts
-- [[sweep()_1]] - code - src/debug/bench.ts
-- [[targets]] - code - src/debug/bench.ts
+- [[AText]] - code - src/components/T.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[EASE_SHEET]] - code - src/theme/motion.ts
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[canCopy()]] - code - src/components/PopKit.tsx
+- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
+- [[copyText()]] - code - src/components/PopKit.tsx
+- [[go()_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[label()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[label()_3]] - code - src/screens/CreateRoomScreen.tsx
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[myPlaylists()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[ref_expo_clipboard]] - concept
+- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[timing]] - code - src/theme/motion.ts
+- [[toggle()_3]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_4]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,24 +43,50 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 54]]
+- 8 edges to [[_COMMUNITY_Community 1]]
 - 7 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 97]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 59]]
+- 5 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 77]]
 - 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 32]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[perfFlags.ts]] - degree 30, connects to 11 communities
-- [[bench.ts]] - degree 26, connects to 7 communities
-- [[runBench()]] - degree 8, connects to 3 communities
-- [[setPerfFlag()]] - degree 5, connects to 3 communities
-- [[resetPerfFlags()]] - degree 4, connects to 2 communities
+- [[CreateRoomPopup.tsx]] - degree 46, connects to 22 communities
+- [[CreateRoomScreen()]] - degree 29, connects to 15 communities
+- [[motion.ts]] - degree 27, connects to 15 communities
+- [[CreateRoomPopup()]] - degree 26, connects to 10 communities
+- [[selectionAsync()]] - degree 15, connects to 7 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
 community: "Community 0"
-location: "L8"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

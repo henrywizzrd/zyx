@@ -1,32 +1,34 @@
 ---
 type: community
-members: 19
+members: 21
 ---
 
 # Community 84
 
-**Members:** 19 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[currentAccount()]] - code - src/data/auth.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_11]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
+- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
+- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
+- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
+- [[BlurPick]] - code - src/components/glass/blurLevel.ts
+- [[FRESH]] - code - src/components/glass/blurLevel.ts
+- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
+- [[MEASURED]] - code - src/components/glass/blurLevel.ts
+- [[Saved]] - code - src/components/glass/blurLevel.ts
+- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
+- [[born]] - code - src/components/glass/blurLevel.ts
+- [[levelOf()]] - code - src/components/glass/blurLevel.ts
+- [[load()_4]] - code - src/components/glass/blurLevel.ts
+- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
+- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
+- [[save()_3]] - code - src/components/glass/blurLevel.ts
+- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[subs_26]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_5]] - code - src/components/glass/blurLevel.ts
+- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
+- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,36 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 3]]
-- 12 edges to [[_COMMUNITY_Community 25]]
-- 11 edges to [[_COMMUNITY_Community 38]]
-- 9 edges to [[_COMMUNITY_Community 64]]
-- 8 edges to [[_COMMUNITY_Community 41]]
-- 7 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[currentAccount()]] - degree 81, connects to 21 communities
-- [[social.ts]] - degree 41, connects to 11 communities
-- [[useMyPosts()]] - degree 5, connects to 3 communities
-- [[entryToAttach()]] - degree 3, connects to 2 communities
-- [[readPosts()]] - degree 9, connects to 1 community
+- [[blurLevel.ts]] - degree 30, connects to 6 communities
+- [[noteBlurMotion()]] - degree 7, connects to 3 communities
+- [[useBlurLevel()]] - degree 8, connects to 2 communities
+- [[useBlurPick()]] - degree 5, connects to 2 communities
+- [[load()_4]] - degree 6, connects to 1 community

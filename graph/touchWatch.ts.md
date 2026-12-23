@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 129"
+community: "Community 102"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_129
+  - community/Community_102
 ---
 
 # touchWatch.ts
@@ -14,17 +14,25 @@ tags:
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
+- [[Point]] - `contains` [EXTRACTED]
+- [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[Touch]] - `contains` [EXTRACTED]
 - [[afterWindow()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
+- [[changed()]] - `contains` [EXTRACTED]
+- [[down_1]] - `contains` [EXTRACTED]
 - [[getLogContext()]] - `imports` [EXTRACTED]
+- [[lift()]] - `indirect_call` [INFERRED]
 - [[log()]] - `imports` [EXTRACTED]
+- [[onHomeBar()]] - `contains` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[rootTouch]] - `contains` [EXTRACTED]
 - [[since]] - `contains` [EXTRACTED]
 - [[touchPressed()]] - `contains` [EXTRACTED]
 - [[up]] - `contains` [EXTRACTED]
+- [[whenHandsOff()]] - `contains` [EXTRACTED]
 - [[windowUp()]] - `contains` [EXTRACTED]
 - [[windowsUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_129
+#graphify/code #graphify/EXTRACTED #community/Community_102

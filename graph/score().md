@@ -1,22 +1,18 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 14"
-location: "L439"
+community: "Community 135"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_135
 ---
 
 # score()
 
 ## Connections
-- [[core()]] - `calls` [EXTRACTED]
-- [[matchTrack()]] - `calls` [EXTRACTED]
-- [[norm()_1]] - `calls` [EXTRACTED]
-- [[overlap()]] - `calls` [EXTRACTED]
-- [[spotifyImport.ts]] - `contains` [EXTRACTED]
-- [[versionOf()]] - `calls` [EXTRACTED]
+- [[FeedList.tsx]] - `contains` [EXTRACTED]
+- [[rankPage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_135

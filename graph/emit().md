@@ -1,23 +1,18 @@
 ---
-source_file: "src/data/downloads.ts"
+source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 12"
-location: "L20"
+community: "Community 41"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_41
 ---
 
 # emit()
 
 ## Connections
-- [[backfillCovers()]] - `calls` [EXTRACTED]
-- [[cancelBatch()]] - `calls` [EXTRACTED]
-- [[download()]] - `calls` [EXTRACTED]
-- [[downloadAll()]] - `calls` [EXTRACTED]
-- [[downloads.ts]] - `contains` [EXTRACTED]
-- [[removeDownload()]] - `calls` [EXTRACTED]
-- [[worker()]] - `calls` [EXTRACTED]
+- [[setSleepTimer()]] - `calls` [EXTRACTED]
+- [[sleepTimer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_41
