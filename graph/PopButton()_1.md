@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 84"
+community: "Community 6"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_6
 ---
 
 # PopButton()
@@ -32,10 +32,10 @@ tags:
 - [[TabTile()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[alpha()]] - `calls` [EXTRACTED]
+- [[alpha()_1]] - `calls` [EXTRACTED]
 - [[filterBtn()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_6

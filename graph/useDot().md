@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 39"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_39
 ---
 
 # useDot()
@@ -30,4 +30,4 @@ tags:
 - [[WelcomeStep()]] - `calls` [EXTRACTED]
 - [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_39

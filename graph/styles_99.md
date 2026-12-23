@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/GlassLab.tsx"
+source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 92"
-location: "L130"
+community: "Community 9"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[GlassLab.tsx]] - `contains` [EXTRACTED]
+- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_9

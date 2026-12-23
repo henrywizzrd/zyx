@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 110"
+community: "Community 21"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_21
 ---
 
 # Grey()
@@ -15,4 +15,4 @@ tags:
 - [[Img.tsx]] - `contains` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_21

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 47"
+community: "Community 17"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_17
 ---
 
 # EASE_OUT
@@ -26,10 +26,11 @@ tags:
 - [[OfflineBanner.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
+- [[Scale.tsx]] - `imports` [EXTRACTED]
 - [[Sea.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
 - [[kit.tsx]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_17

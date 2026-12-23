@@ -1,19 +1,19 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L366"
+community: "Community 21"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_21
 ---
 
 # openCard()
 
 ## Connections
-- [[SearchScreen()]] - `contains` [EXTRACTED]
-- [[play()_4]] - `calls` [EXTRACTED]
-- [[renderTop()]] - `calls` [EXTRACTED]
+- [[ArtistScreen()]] - `contains` [EXTRACTED]
+- [[shelvesEl()]] - `calls` [EXTRACTED]
+- [[toTrack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_21

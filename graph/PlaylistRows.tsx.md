@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 9"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_9
 ---
 
 # PlaylistRows.tsx
@@ -25,7 +25,7 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_44]] - `contains` [EXTRACTED]
+- [[styles_99]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 3"
 location: "L402"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_3
 ---
 
 # round()
@@ -15,4 +15,4 @@ tags:
 - [[HaloNowPlaying()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_3

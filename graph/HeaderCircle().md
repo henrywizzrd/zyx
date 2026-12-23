@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 83"
+community: "Community 1"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_1
 ---
 
 # HeaderCircle()
@@ -19,4 +19,4 @@ tags:
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_1

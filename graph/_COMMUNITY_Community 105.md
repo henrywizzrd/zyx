@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 105
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[DAILY]] - code - src/data/blackbox.ts
+- [[LogLine]] - code - src/data/applog.ts
+- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
+- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
+- [[blackbox.ts]] - code - src/data/blackbox.ts
+- [[fmtTime()]] - code - src/data/applog.ts
+- [[getLog()]] - code - src/data/applog.ts
+- [[lastSent]] - code - src/data/blackbox.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportPreviousRun()]] - code - src/data/blackbox.ts
+- [[scrubLog()]] - code - src/data/blackbox.ts
+- [[send()]] - code - src/data/blackbox.ts
+- [[skipReport()]] - code - src/data/blackbox.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 33]]
+- 10 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[blackbox.ts]] - degree 17, connects to 4 communities
+- [[logToText()]] - degree 8, connects to 3 communities
+- [[fmtTime()]] - degree 7, connects to 3 communities
+- [[LogLine]] - degree 4, connects to 3 communities
+- [[blackBoxSnapshot()]] - degree 5, connects to 2 communities

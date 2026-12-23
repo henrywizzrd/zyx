@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_7
 ---
 
 # PostCard.tsx
@@ -68,7 +68,7 @@ tags:
 - [[sharedPlaylistCover()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_25]] - `contains` [EXTRACTED]
+- [[styles_90]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[toggleLikePost()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -79,6 +79,6 @@ tags:
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
-- [[withAlpha()_1]] - `contains` [EXTRACTED]
+- [[withAlpha()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_7

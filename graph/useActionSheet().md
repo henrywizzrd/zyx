@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 6"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_6
 ---
 
 # useActionSheet()
@@ -27,8 +27,6 @@ tags:
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[DeckSheet()]] - `calls` [EXTRACTED]
-- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[GenreScreen()]] - `calls` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
@@ -71,4 +69,4 @@ tags:
 - [[useSongMenu()]] - `calls` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_6

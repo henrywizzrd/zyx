@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 12"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_12
 ---
 
 # RepostIcon()
@@ -17,4 +17,4 @@ tags:
 - [[LoopPost]] - `calls` [EXTRACTED]
 - [[LoopPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_12

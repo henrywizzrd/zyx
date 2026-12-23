@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 103
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()]] - code - src/data/notifications.ts
-- [[set()]] - code - src/data/notifications.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_11]] - code - src/components/TopCluster.tsx
-- [[subs]] - code - src/data/notifications.ts
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[Listening]] - code - src/data/presence.ts
+- [[PresenceReporter()]] - code - src/components/PresenceReporter.tsx
+- [[PresenceReporter.tsx]] - code - src/components/PresenceReporter.tsx
+- [[clearListening()]] - code - src/data/presence.ts
+- [[getListening()]] - code - src/data/presence.ts
+- [[getMutuals()]] - code - src/data/presence.ts
+- [[getMyFollowingCount()]] - code - src/data/presence.ts
+- [[getShowListening()]] - code - src/data/presence.ts
+- [[presence.ts]] - code - src/data/presence.ts
+- [[reportListening()]] - code - src/data/presence.ts
+- [[sb()_1]] - code - src/data/presence.ts
+- [[setShowListening()]] - code - src/data/presence.ts
+- [[subs]] - code - src/data/presence.ts
+- [[useListening()]] - code - src/data/presence.ts
+- [[useShowListening()]] - code - src/data/presence.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,24 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[TopCluster.tsx]] - degree 20, connects to 8 communities
-- [[notifications.ts]] - degree 20, connects to 8 communities
-- [[TopCluster()]] - degree 7, connects to 3 communities
-- [[useUnreadCount()]] - degree 7, connects to 2 communities
-- [[fetchNotifications()]] - degree 5, connects to 2 communities
+- [[presence.ts]] - degree 24, connects to 9 communities
+- [[PresenceReporter.tsx]] - degree 7, connects to 3 communities
+- [[useShowListening()]] - degree 8, connects to 2 communities
+- [[getMyFollowingCount()]] - degree 5, connects to 2 communities
+- [[setShowListening()]] - degree 4, connects to 2 communities

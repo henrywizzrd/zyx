@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 34"
+community: "Community 20"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_20
 ---
 
 # score()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[loadTrendingIn()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_20

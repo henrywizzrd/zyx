@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 105"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_105
 ---
 
 # renderItem()
@@ -15,7 +15,7 @@ tags:
 - [[LogScreen()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[fmtTime()_1]] - `calls` [EXTRACTED]
+- [[fmtTime()]] - `calls` [EXTRACTED]
 - [[logToText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_105

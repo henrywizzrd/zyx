@@ -1,26 +1,20 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 71"
-location: "L198"
+community: "Community 74"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_74
 ---
 
 # open()
 
 ## Connections
-- [[isReaction()]] - `calls` [EXTRACTED]
-- [[loadMembers()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[notify()_1]] - `calls` [EXTRACTED]
-- [[roomEnded()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_8]] - `calls` [EXTRACTED]
-- [[setActive()]] - `calls` [EXTRACTED]
-- [[toMessage()]] - `indirect_call` [INFERRED]
-- [[toRoom()]] - `calls` [EXTRACTED]
+- [[RoomsPanel()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[joinRoomByCode()]] - `calls` [EXTRACTED]
+- [[notificationAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_74

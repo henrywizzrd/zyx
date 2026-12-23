@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 12"
+community: "Community 34"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_34
 ---
 
 # useT()
@@ -46,7 +46,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()_2]] - `calls` [EXTRACTED]
+- [[Cell()_1]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[ChatPopup()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
@@ -77,6 +77,7 @@ tags:
 - [[EightPage()]] - `calls` [EXTRACTED]
 - [[EndLivePopup()]] - `calls` [EXTRACTED]
 - [[EqPage()]] - `calls` [EXTRACTED]
+- [[FadePage()]] - `calls` [EXTRACTED]
 - [[Failed()]] - `calls` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
@@ -188,7 +189,7 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
+- [[Row()_8]] - `calls` [EXTRACTED]
 - [[Ruler()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
@@ -204,11 +205,11 @@ tags:
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[SleepBody()]] - `calls` [EXTRACTED]
-- [[SleepKeyLabel()]] - `calls` [EXTRACTED]
 - [[SleepOff()]] - `calls` [EXTRACTED]
 - [[SleepPage()]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports` [EXTRACTED]
 - [[SleepTile()]] - `calls` [EXTRACTED]
+- [[SleepValue()]] - `calls` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports` [EXTRACTED]
 - [[SoundSheetBody()]] - `calls` [EXTRACTED]
@@ -253,4 +254,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_34

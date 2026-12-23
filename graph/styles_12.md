@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/GenresStep.tsx"
+source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 104"
-location: "L263"
+community: "Community 1"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_1
 ---
 
 # styles
 
 ## Connections
-- [[GenresStep.tsx]] - `contains` [EXTRACTED]
+- [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_1

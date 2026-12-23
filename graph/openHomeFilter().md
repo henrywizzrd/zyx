@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 53"
 location: "L937"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_53
 ---
 
 # openHomeFilter()
@@ -15,4 +15,4 @@ tags:
 - [[EditHome()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_53

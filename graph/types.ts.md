@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 69"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_38
 ---
 
 # types.ts
@@ -72,4 +72,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_38

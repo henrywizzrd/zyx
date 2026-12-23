@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_3
 ---
 
 # FramePlayer.tsx
@@ -22,10 +22,10 @@ tags:
 - [[Hsl]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE]] - `contains` [EXTRACTED]
+- [[MOVE_1]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pal]] - `imports` [EXTRACTED]
+- [[Pal_1]] - `imports` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -46,15 +46,15 @@ tags:
 - [[VolumeBar()]] - `contains` [EXTRACTED]
 - [[audio()]] - `imports` [EXTRACTED]
 - [[coverGradient.ts]] - `imports_from` [EXTRACTED]
-- [[css()]] - `contains` [EXTRACTED]
-- [[fmt()]] - `contains` [EXTRACTED]
+- [[css()_1]] - `contains` [EXTRACTED]
+- [[fmt()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lineWidth()]] - `contains` [EXTRACTED]
-- [[lum()]] - `contains` [EXTRACTED]
+- [[lum()_3]] - `contains` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -68,10 +68,10 @@ tags:
 - [[ringFraction()]] - `imports` [EXTRACTED]
 - [[sceneOf()]] - `contains` [EXTRACTED]
 - [[setScrubSec()]] - `imports` [EXTRACTED]
-- [[styles]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 - [[tame()]] - `contains` [EXTRACTED]
-- [[toHsl()]] - `contains` [EXTRACTED]
-- [[toRgb()]] - `contains` [EXTRACTED]
+- [[toHsl()_2]] - `contains` [EXTRACTED]
+- [[toRgb()_1]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
 - [[useFxSpeed()]] - `imports` [EXTRACTED]
@@ -84,4 +84,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_3

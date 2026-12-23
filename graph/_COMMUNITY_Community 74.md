@@ -1,39 +1,36 @@
 ---
 type: community
-members: 26
+members: 23
 ---
 
 # Community 74
 
-**Members:** 26 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[sb()_9]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[subs_25]] - code - src/data/crashReports.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
+- [[ImpactFeedbackStyle]] - code - src/components/vibrate.ts
+- [[NotificationFeedbackType]] - code - src/components/vibrate.ts
+- [[apply()_2]] - code - src/components/vibrate.ts
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[create()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[go()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[go()_3]] - code - src/screens/onboarding/Flow.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[join()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[listeners_7]] - code - src/components/vibrate.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[open()_10]] - code - src/components/RoomsPanel.tsx
+- [[open()_11]] - code - src/screens/LiveTabScreen.tsx
+- [[pick()_9]] - code - src/components/HomeSwitcher.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[ref_expo_haptics]] - concept
+- [[run()_3]] - code - src/components/vibrate.ts
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[setHaptics()]] - code - src/components/vibrate.ts
+- [[toggle()_2]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_3]] - code - src/screens/CreateRoomScreen.tsx
+- [[vibrate.ts]] - code - src/components/vibrate.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,21 +40,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 25]]
-- 13 edges to [[_COMMUNITY_Community 32]]
-- 9 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 115]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 76]]
+- 18 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
-- [[deviceReport.ts]] - degree 22, connects to 7 communities
-- [[logShare.ts]] - degree 22, connects to 7 communities
-- [[reportDevice()]] - degree 14, connects to 5 communities
-- [[crashReports.ts]] - degree 11, connects to 5 communities
-- [[ref_expo_updates]] - degree 8, connects to 3 communities
+- [[vibrate.ts]] - degree 32, connects to 14 communities
+- [[impactAsync()]] - degree 19, connects to 9 communities
+- [[selectionAsync()]] - degree 15, connects to 6 communities
+- [[join()_1]] - degree 6, connects to 2 communities
+- [[open()_10]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/sharedSync.ts"
 type: "code"
-community: "Community 115"
+community: "Community 110"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_115
+  - community/Community_110
 ---
 
 # syncSharedPlaylists()
@@ -25,4 +25,4 @@ tags:
 - [[shareLink.ts]] - `imports` [EXTRACTED]
 - [[sharedSync.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_115
+#graphify/code #graphify/EXTRACTED #community/Community_110

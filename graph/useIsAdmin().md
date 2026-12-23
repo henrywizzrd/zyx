@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 0"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_0
 ---
 
 # useIsAdmin()
@@ -15,7 +15,7 @@ tags:
 - [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[sb()_3]] - `calls` [EXTRACTED]
+- [[sb()]] - `calls` [EXTRACTED]
 - [[useSession()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_0

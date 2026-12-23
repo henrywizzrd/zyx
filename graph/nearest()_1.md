@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/DetentSlider.tsx"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 65"
-location: "L66"
+community: "Community 62"
+location: "L516"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_62
 ---
 
 # nearest()
 
 ## Connections
-- [[DetentSlider()]] - `contains` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
+- [[CoverRing()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_62

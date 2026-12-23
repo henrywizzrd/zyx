@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchDiscover.tsx"
+source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 6"
-location: "L343"
+community: "Community 54"
+location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_54
 ---
 
 # styles
 
 ## Connections
-- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
+- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 18"
-location: "L276"
+community: "Community 5"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_5
 ---
 
 # SleepOff()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
-- [[Word()]] - `calls` [EXTRACTED]
+- [[Word()_1]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_5

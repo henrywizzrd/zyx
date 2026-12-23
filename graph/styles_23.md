@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 15"
-location: "L183"
+community: "Community 14"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_14

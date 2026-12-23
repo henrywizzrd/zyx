@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 133"
+community: "Community 52"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_52
 ---
 
 # CoverCropper()
@@ -20,14 +20,14 @@ tags:
 - [[Modal()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[band()]] - `contains` [EXTRACTED]
+- [[band()_1]] - `contains` [EXTRACTED]
 - [[begin()]] - `contains` [EXTRACTED]
 - [[done()]] - `contains` [EXTRACTED]
-- [[draw()]] - `contains` [EXTRACTED]
-- [[end()]] - `contains` [EXTRACTED]
+- [[draw()_1]] - `contains` [EXTRACTED]
+- [[end()_2]] - `contains` [EXTRACTED]
 - [[settle()_2]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_52

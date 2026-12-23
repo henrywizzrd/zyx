@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 93"
+community: "Community 84"
 location: "L178"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_84
 ---
 
 # resendReset()
@@ -16,4 +16,4 @@ tags:
 - [[errText()]] - `calls` [EXTRACTED]
 - [[resetStart()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_84

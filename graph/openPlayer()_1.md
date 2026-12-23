@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 98"
-location: "L176"
+community: "Community 22"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_22
 ---
 
 # openPlayer()
 
 ## Connections
-- [[MiniPlayer()]] - `contains` [EXTRACTED]
+- [[ZyxDock()]] - `contains` [EXTRACTED]
+- [[onBubblePress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_22

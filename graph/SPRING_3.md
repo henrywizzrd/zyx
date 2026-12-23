@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/components/DetentSlider.tsx"
 type: "code"
-community: "Community 21"
-location: "L89"
+community: "Community 2"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_2
 ---
 
 # SPRING
 
 ## Connections
-- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
+- [[DetentSlider.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[collect()]] - degree 5, connects to 2 communities
-- [[topCard()]] - degree 3, connects to 2 communities
-- [[searchOnce()]] - degree 7, connects to 1 community
-- [[searchFiltered()]] - degree 4, connects to 1 community
+- [[FxSource]] - degree 7, connects to 1 community

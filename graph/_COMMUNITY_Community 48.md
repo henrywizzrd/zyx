@@ -1,47 +1,46 @@
 ---
 type: community
-members: 34
+members: 33
 ---
 
 # Community 48
 
-**Members:** 34 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[alone()]] - code - src/player/fxEngine.ts
-- [[applyEq()]] - code - src/player/fxEngine.ts
-- [[applyMode()]] - code - src/player/fxEngine.ts
-- [[bufferSource()]] - code - src/player/fxEngine.ts
-- [[catchUp()]] - code - src/player/fxEngine.ts
-- [[chainKey()]] - code - src/player/fxEngine.ts
-- [[context()]] - code - src/player/fxEngine.ts
-- [[crossfadeSource()]] - code - src/player/fxEngine.ts
-- [[dropSource()]] - code - src/player/fxEngine.ts
-- [[engineOn()]] - code - src/player/fxEngine.ts
-- [[engineSetMode()]] - code - src/player/fxEngine.ts
-- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
-- [[eqChanged()]] - code - src/player/fxEngine.ts
-- [[expected()]] - code - src/player/fxEngine.ts
-- [[flog()]] - code - src/player/fxEngine.ts
-- [[fxTick()]] - code - src/player/fxEngine.ts
-- [[glide()]] - code - src/player/fxEngine.ts
-- [[glideTo()]] - code - src/player/fxEngine.ts
-- [[lib()]] - code - src/player/fxEngine.ts
-- [[loadTrack()]] - code - src/player/fxEngine.ts
-- [[rampDuck()]] - code - src/player/fxEngine.ts
-- [[rate()]] - code - src/player/fxEngine.ts
-- [[ref_react_native_audio_api]] - concept
-- [[reopen()]] - code - src/player/fxEngine.ts
-- [[reverbOn()]] - code - src/player/fxEngine.ts
-- [[run()_1]] - code - src/player/fxEngine.ts
-- [[setMix()]] - code - src/player/fxEngine.ts
-- [[settleRate()]] - code - src/player/fxEngine.ts
-- [[stopGlide()]] - code - src/player/fxEngine.ts
-- [[stopNode()]] - code - src/player/fxEngine.ts
-- [[streamSource()]] - code - src/player/fxEngine.ts
-- [[sync()_1]] - code - src/player/fxEngine.ts
-- [[transition()]] - code - src/player/fxEngine.ts
-- [[waitForSource()]] - code - src/player/fxEngine.ts
+- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[BlurView()]] - code - src/components/kit/Blur.tsx
+- [[Cover()_1]] - code - src/components/Cover.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[MaskedView_9]] - code - src/components/QueueSheet.tsx
+- [[QueueItem]] - code - src/player/PlayerProvider.tsx
+- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
+- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
+- [[SPRING_5]] - code - src/components/QueueSheet.tsx
+- [[Sheet()_1]] - code - src/components/QueueSheet.tsx
+- [[SheetProps]] - code - src/components/QueueSheet.tsx
+- [[closed()]] - code - src/components/AudioModeSheet.tsx
+- [[dayOf()]] - code - src/components/QueueSheet.tsx
+- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
+- [[fresh()]] - code - src/player/PlayerProvider.tsx
+- [[onBegin()]] - code - src/components/QueueSheet.tsx
+- [[onDeactivate()_1]] - code - src/components/QueueSheet.tsx
+- [[onUpdate()_1]] - code - src/components/QueueSheet.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[openListeners]] - code - src/components/QueueSheet.tsx
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[row()_5]] - code - src/components/QueueSheet.tsx
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[styles_61]] - code - src/components/QueueSheet.tsx
+- [[subs_17]] - code - src/components/AudioModeSheet.tsx
+- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
+- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
+- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,19 +50,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 14 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 3 edges to [[_COMMUNITY_Community 78]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 102]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 93]]
 
 ## Top bridge nodes
-- [[flog()]] - degree 17, connects to 5 communities
-- [[loadTrack()]] - degree 15, connects to 3 communities
-- [[eqChanged()]] - degree 12, connects to 3 communities
-- [[context()]] - degree 9, connects to 3 communities
-- [[fxTick()]] - degree 9, connects to 3 communities
+- [[QueueSheet.tsx]] - degree 62, connects to 25 communities
+- [[BlurView()]] - degree 25, connects to 11 communities
+- [[Sheet()_1]] - degree 25, connects to 10 communities
+- [[AudioModeSheet.tsx]] - degree 17, connects to 5 communities
+- [[ReorderableScrollView()]] - degree 13, connects to 4 communities

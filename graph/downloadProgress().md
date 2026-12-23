@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 11"
+community: "Community 18"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_18
 ---
 
 # downloadProgress()
@@ -16,4 +16,4 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_18

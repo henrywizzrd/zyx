@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TicketPost.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 86"
-location: "L249"
+community: "Community 9"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[TicketPost.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_9

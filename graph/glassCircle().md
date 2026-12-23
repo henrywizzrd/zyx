@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 70"
+community: "Community 10"
 location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_10
 ---
 
 # glassCircle()
@@ -16,4 +16,4 @@ tags:
 - [[NotificationsScreen()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_10

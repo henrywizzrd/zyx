@@ -1,20 +1,18 @@
 ---
-source_file: "src/screens/BeachPlayer.tsx"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 31"
-location: "L52"
+community: "Community 88"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_88
 ---
 
 # Letter()
 
 ## Connections
-- [[BeachPlayer.tsx]] - `contains` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[Word()_1]] - `calls` [EXTRACTED]
-- [[swellPhase()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[SpaceWord()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_88

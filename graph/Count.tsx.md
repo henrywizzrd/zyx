@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Count.tsx"
 type: "code"
-community: "Community 99"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_52
 ---
 
 # Count.tsx
@@ -23,4 +23,4 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[rise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_52

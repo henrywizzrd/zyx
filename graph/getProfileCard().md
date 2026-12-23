@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 8"
+community: "Community 7"
 location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_7
 ---
 
 # getProfileCard()
@@ -18,9 +18,9 @@ tags:
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[findByCode()]] - `calls` [EXTRACTED]
-- [[load()_4]] - `calls` [EXTRACTED]
+- [[load()_5]] - `calls` [EXTRACTED]
 - [[nameOf()_2]] - `calls` [EXTRACTED]
 - [[onCode()]] - `calls` [EXTRACTED]
-- [[sb()_10]] - `calls` [EXTRACTED]
+- [[sb()_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_7

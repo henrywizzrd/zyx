@@ -12,7 +12,7 @@ tags:
 # lobes()
 
 ## Connections
-- [[band()_1]] - `calls` [EXTRACTED]
+- [[band()]] - `calls` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 - [[buildBeach()]] - `calls` [EXTRACTED]
 

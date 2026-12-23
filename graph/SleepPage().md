@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 18"
-location: "L252"
+community: "Community 5"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_5
 ---
 
 # SleepPage()
@@ -16,11 +16,13 @@ tags:
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[Left()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Word()]] - `calls` [EXTRACTED]
-- [[clock()_2]] - `calls` [EXTRACTED]
+- [[Word()_1]] - `calls` [EXTRACTED]
+- [[at()_3]] - `calls` [EXTRACTED]
+- [[big()]] - `contains` [EXTRACTED]
+- [[cancelSleepTimer()]] - `calls` [EXTRACTED]
+- [[clock()_1]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
-- [[sleepMinutes()]] - `calls` [EXTRACTED]
-- [[sleepNote()]] - `calls` [EXTRACTED]
+- [[sleepAtEndOfTrack()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_5

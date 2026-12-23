@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsUI.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_0
 ---
 
 # SettingsUI.tsx
@@ -27,8 +27,8 @@ tags:
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `contains` [EXTRACTED]
-- [[Row()_3]] - `contains` [EXTRACTED]
-- [[Seg()_3]] - `contains` [EXTRACTED]
+- [[Row()]] - `contains` [EXTRACTED]
+- [[Seg()]] - `contains` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()_3]] - `contains` [EXTRACTED]
+- [[Toggle()]] - `contains` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `re_exports` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_51]] - `contains` [EXTRACTED]
+- [[styles_1]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_0

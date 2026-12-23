@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_92
 ---
 
 # QrSheet.tsx
@@ -42,16 +42,16 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_qrcode_svg]] - `imports_from` [EXTRACTED]
 - [[scanQr()]] - `contains` [EXTRACTED]
-- [[set()_2]] - `contains` [EXTRACTED]
+- [[set()_6]] - `contains` [EXTRACTED]
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[setQrScanner()]] - `contains` [EXTRACTED]
 - [[shareLink.ts]] - `imports_from` [EXTRACTED]
-- [[subs_5]] - `contains` [EXTRACTED]
+- [[subs_28]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
-- [[useOpen()]] - `contains` [EXTRACTED]
+- [[useOpen()_1]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_92

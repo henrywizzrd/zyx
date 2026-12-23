@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 52"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_52
 ---
 
 # cleanTag()
@@ -15,4 +15,4 @@ tags:
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_52

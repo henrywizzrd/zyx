@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 11"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_11
 ---
 
 # warmUp()
@@ -16,4 +16,4 @@ tags:
 - [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,44 +1,43 @@
 ---
 type: community
-members: 31
+members: 30
 ---
 
 # Community 59
 
-**Members:** 31 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[DIM]] - code - src/components/LyricsView.tsx
-- [[HeavyContext]] - code - src/components/lightOpen.ts
-- [[InkCtx]] - code - src/components/LyricsView.tsx
-- [[KText]] - code - src/components/T.tsx
-- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
-- [[LineState]] - code - src/components/LyricsView.tsx
-- [[LyricLine_1]] - code - src/components/LyricsView.tsx
-- [[LyricsProps]] - code - src/components/LyricsView.tsx
-- [[LyricsView()]] - code - src/components/LyricsView.tsx
-- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
-- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
-- [[MarkCtx]] - code - src/components/LyricsView.tsx
-- [[MaskedView_6]] - code - src/components/LyricsView.tsx
-- [[MusicNotes()]] - code - src/components/LyricsView.tsx
-- [[PopMarker()]] - code - src/components/LyricsView.tsx
-- [[Row_1]] - code - src/components/LyricsView.tsx
-- [[ScaleCtx]] - code - src/components/LyricsView.tsx
-- [[buildRows()]] - code - src/components/LyricsView.tsx
-- [[cancelBack()]] - code - src/components/LyricsView.tsx
-- [[currentIndex()]] - code - src/components/LyricsView.tsx
-- [[inkA()]] - code - src/components/LyricsView.tsx
-- [[lightOpen.ts]] - code - src/components/lightOpen.ts
-- [[scheduleBack()]] - code - src/components/LyricsView.tsx
-- [[scrollToLine()]] - code - src/components/LyricsView.tsx
-- [[singFor()]] - code - src/components/LyricsView.tsx
-- [[startBrowse()]] - code - src/components/LyricsView.tsx
-- [[stateFor()]] - code - src/components/LyricsView.tsx
-- [[stopBrowse()]] - code - src/components/LyricsView.tsx
-- [[styles_71]] - code - src/components/LyricsView.tsx
-- [[useHeavyReady()]] - code - src/components/lightOpen.ts
-- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[AuthError]] - code - src/data/auth.ts
+- [[AuthScreen.tsx]] - code - src/screens/AuthScreen.tsx
+- [[Current]] - code - src/data/auth.ts
+- [[EMAIL_RE]] - code - src/data/auth.ts
+- [[OAUTH_REDIRECT]] - code - src/data/auth.ts
+- [[PASSWORD_MIN]] - code - src/data/auth.ts
+- [[ResetStart]] - code - src/data/auth.ts
+- [[Session]] - code - src/data/auth.ts
+- [[Step_2]] - code - src/screens/AuthScreen.tsx
+- [[USERNAME_RE]] - code - src/data/auth.ts
+- [[auth.ts]] - code - src/data/auth.ts
+- [[callReset()]] - code - src/data/auth.ts
+- [[changeUsername()]] - code - src/data/auth.ts
+- [[chooseUsername()]] - code - src/data/auth.ts
+- [[continueAsGuest()]] - code - src/data/auth.ts
+- [[finishOAuth()]] - code - src/data/auth.ts
+- [[isNetwork()]] - code - src/data/auth.ts
+- [[ref_expo_web_browser]] - concept
+- [[resendCode()]] - code - src/data/auth.ts
+- [[resetFinish()]] - code - src/data/auth.ts
+- [[resetStart()]] - code - src/data/auth.ts
+- [[sb()_7]] - code - src/data/auth.ts
+- [[signIn()]] - code - src/data/auth.ts
+- [[signInEmail()]] - code - src/data/auth.ts
+- [[signInWithGoogle()]] - code - src/data/auth.ts
+- [[signOut()]] - code - src/data/auth.ts
+- [[signUp()]] - code - src/data/auth.ts
+- [[styles_74]] - code - src/screens/AuthScreen.tsx
+- [[usernameExists()]] - code - src/data/auth.ts
+- [[verifyCode()]] - code - src/data/auth.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,31 +47,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 120]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 16 edges to [[_COMMUNITY_Community 84]]
+- 15 edges to [[_COMMUNITY_Community 37]]
+- 9 edges to [[_COMMUNITY_Community 39]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 110]]
 - 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 - 1 edge to [[_COMMUNITY_Community 24]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 67]]
 
 ## Top bridge nodes
-- [[LyricsView.tsx]] - degree 53, connects to 21 communities
-- [[LyricsViewInner()]] - degree 23, connects to 6 communities
-- [[LyricsView()]] - degree 14, connects to 3 communities
-- [[lightOpen.ts]] - degree 9, connects to 3 communities
-- [[LIGHT_OPEN]] - degree 5, connects to 3 communities
+- [[auth.ts]] - degree 69, connects to 27 communities
+- [[AuthScreen.tsx]] - degree 45, connects to 12 communities
+- [[changeUsername()]] - degree 7, connects to 3 communities
+- [[sb()_7]] - degree 15, connects to 2 communities
+- [[signIn()]] - degree 8, connects to 2 communities

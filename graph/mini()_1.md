@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 51"
 location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_51
 ---
 
 # mini()
@@ -16,7 +16,7 @@ tags:
 - [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_2]] - `calls` [EXTRACTED]
+- [[card()_3]] - `calls` [EXTRACTED]
 - [[fade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_51

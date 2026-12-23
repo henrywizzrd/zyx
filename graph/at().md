@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 0"
-location: "L69"
+community: "Community 28"
+location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_28
 ---
 
 # at()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
+- [[btn()_2]] - `calls` [EXTRACTED]
+- [[carvedPlain()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_28

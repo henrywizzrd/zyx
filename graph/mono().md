@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 15"
+community: "Community 9"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_9
 ---
 
 # mono()
@@ -21,7 +21,7 @@ tags:
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup()]] - `calls` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
-- [[Cover()]] - `calls` [EXTRACTED]
+- [[Cover()_1]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `imports` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
@@ -70,8 +70,8 @@ tags:
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[isMinimal()]] - `calls` [EXTRACTED]
-- [[row()]] - `calls` [EXTRACTED]
-- [[row()_7]] - `calls` [EXTRACTED]
+- [[row()_1]] - `calls` [EXTRACTED]
+- [[row()_3]] - `calls` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_9

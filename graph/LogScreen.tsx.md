@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_34
 ---
 
 # LogScreen.tsx
@@ -15,8 +15,8 @@ tags:
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[DayMeta]] - `imports` [EXTRACTED]
 - [[EMPTY]] - `contains` [EXTRACTED]
-- [[FILTERS]] - `contains` [EXTRACTED]
-- [[Filter_1]] - `contains` [EXTRACTED]
+- [[FILTERS_1]] - `contains` [EXTRACTED]
+- [[Filter_2]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLab()]] - `imports` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[copyDay()]] - `imports` [EXTRACTED]
 - [[dayOf()_1]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[fmtTime()_1]] - `imports` [EXTRACTED]
+- [[fmtTime()]] - `imports` [EXTRACTED]
 - [[getDayLines()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isStableBuild()]] - `imports` [EXTRACTED]
@@ -71,7 +71,7 @@ tags:
 - [[setPerfFlag()]] - `imports` [EXTRACTED]
 - [[setVinylFlag()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_50]] - `contains` [EXTRACTED]
+- [[styles_56]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -85,4 +85,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_34

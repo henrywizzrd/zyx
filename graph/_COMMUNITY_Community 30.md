@@ -1,56 +1,57 @@
 ---
 type: community
-members: 43
+members: 44
 ---
 
 # Community 30
 
-**Members:** 43 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[LOOKS]] - code - src/theme/ThemeProvider.tsx
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[TABS]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLook()]] - code - src/theme/ThemeProvider.tsx
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[noteOrientation()]] - code - src/components/rotateEnter.ts
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[pick()_4]] - code - src/theme/ThemeProvider.tsx
-- [[playerFor()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[themeBridge]] - code - src/data/backup.ts
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
+- [[AttachmentCard()]] - code - src/components/PostCard.tsx
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
+- [[ComposerHost()]] - code - src/components/PostComposer.tsx
+- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[Modal()]] - code - src/components/kit/Modal.tsx
+- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
+- [[PostComposer()]] - code - src/components/PostComposer.tsx
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
+- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
+- [[RegionPicker()]] - code - src/screens/HomeScreen.tsx
+- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
+- [[T.tsx]] - code - src/components/T.tsx
+- [[TABLES]] - code - src/i18n/index.ts
+- [[TextInput()]] - code - src/components/T.tsx
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[cleanTag()]] - code - src/components/ProfileEditSheet.tsx
+- [[close()]] - code - src/components/CommentsPopup.tsx
+- [[close()_1]] - code - src/components/RoomCoverPicker.tsx
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[face()_1]] - code - src/components/T.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[i18nindex.ts]] - code - src/i18n/index.ts
+- [[option()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()_4]] - code - src/components/RoomCoverPicker.tsx
+- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[save()]] - code - src/components/ProfileEditSheet.tsx
+- [[styles_49]] - code - src/components/AppGateLock.tsx
+- [[styles_50]] - code - src/components/PostComposer.tsx
+- [[styles_51]] - code - src/components/ProfileEditSheet.tsx
+- [[styles_52]] - code - src/components/RoomCoverPicker.tsx
+- [[windowUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,79 +61,80 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 27]]
-- 17 edges to [[_COMMUNITY_Community 69]]
-- 13 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 63]]
-- 7 edges to [[_COMMUNITY_Community 46]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 5]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 66]]
-- 4 edges to [[_COMMUNITY_Community 85]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 21]]
+- 38 edges to [[_COMMUNITY_Community 0]]
+- 34 edges to [[_COMMUNITY_Community 10]]
+- 34 edges to [[_COMMUNITY_Community 9]]
+- 31 edges to [[_COMMUNITY_Community 6]]
+- 28 edges to [[_COMMUNITY_Community 1]]
+- 27 edges to [[_COMMUNITY_Community 2]]
+- 26 edges to [[_COMMUNITY_Community 7]]
+- 19 edges to [[_COMMUNITY_Community 34]]
+- 14 edges to [[_COMMUNITY_Community 52]]
+- 14 edges to [[_COMMUNITY_Community 48]]
+- 14 edges to [[_COMMUNITY_Community 65]]
+- 13 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 21]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 82]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 51]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 102]]
+- 4 edges to [[_COMMUNITY_Community 121]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 4 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 53]]
 - 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 123]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 63]]
 - 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 - 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 - 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 208, connects to 67 communities
-- [[ThemeProvider()]] - degree 29, connects to 10 communities
-- [[autoLens.ts]] - degree 10, connects to 5 communities
-- [[derive()]] - degree 12, connects to 4 communities
-- [[sanitize()]] - degree 11, connects to 3 communities
+- [[T.tsx]] - degree 123, connects to 53 communities
+- [[i18nindex.ts]] - degree 102, connects to 47 communities
+- [[PostComposer.tsx]] - degree 59, connects to 19 communities
+- [[TextInput()]] - degree 46, connects to 17 communities
+- [[Modal()]] - degree 43, connects to 16 communities

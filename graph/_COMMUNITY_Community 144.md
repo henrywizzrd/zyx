@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[applyOnLeave()]] - code - src/data/appIcons.ts
-- [[currentAppIcon()]] - code - src/data/appIcons.ts
-- [[nativeIcon()]] - code - src/data/appIcons.ts
-- [[parseWordIcon()]] - code - src/data/appIcons.ts
-- [[setAppIcon()]] - code - src/data/appIcons.ts
-- [[useIconNow()]] - code - src/components/SettingsLook.tsx
+- [[GREY]] - code - src/theme/grayCover.ts
+- [[ROW_3]] - code - src/theme/grayCover.ts
+- [[cache_2]] - code - src/theme/grayCover.ts
+- [[draw()]] - code - src/theme/grayCover.ts
+- [[grayCover.ts]] - code - src/theme/grayCover.ts
+- [[useGrayCover()]] - code - src/theme/grayCover.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,16 +23,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 134]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[currentAppIcon()]] - degree 6, connects to 4 communities
-- [[setAppIcon()]] - degree 6, connects to 4 communities
-- [[parseWordIcon()]] - degree 5, connects to 4 communities
-- [[useIconNow()]] - degree 5, connects to 2 communities
-- [[applyOnLeave()]] - degree 3, connects to 2 communities
+- [[grayCover.ts]] - degree 12, connects to 6 communities
+- [[useGrayCover()]] - degree 5, connects to 2 communities
+- [[draw()]] - degree 4, connects to 2 communities

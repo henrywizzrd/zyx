@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
 community: "Community 2"
-location: "L148"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[WrapPill.tsx]] - `contains` [EXTRACTED]
+- [[Scale.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 19"
 location: "L1367"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_19
 ---
 
 # ProgressBar
@@ -16,11 +16,11 @@ tags:
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[fmt()_3]] - `calls` [EXTRACTED]
+- [[fmt()]] - `calls` [EXTRACTED]
 - [[playerSkin()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_19

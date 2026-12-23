@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Sea.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 2"
 location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_2
 ---
 
 # Swelling
@@ -17,4 +17,4 @@ tags:
 - [[crest()]] - `calls` [EXTRACTED]
 - [[runLoop()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/NeedleStep.tsx"
 type: "code"
-community: "Community 47"
+community: "Community 17"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_17
 ---
 
 # NeedleStep()
@@ -22,4 +22,4 @@ tags:
 - [[afterLanding()]] - `contains` [EXTRACTED]
 - [[fly()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_17

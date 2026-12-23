@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 52"
+community: "Community 47"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_47
 ---
 
 # ref_expo_audio
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[audioPlayer.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_52
+#graphify/concept #graphify/EXTRACTED #community/Community_47

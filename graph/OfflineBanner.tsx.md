@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/OfflineBanner.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_1
 ---
 
 # OfflineBanner.tsx
@@ -29,9 +29,9 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
-- [[styles_43]] - `contains` [EXTRACTED]
+- [[styles_8]] - `contains` [EXTRACTED]
 - [[useOffline()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_1

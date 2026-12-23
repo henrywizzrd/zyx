@@ -1,17 +1,17 @@
 ---
-source_file: "src/theme/grayCover.ts"
+source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 53"
-location: "L11"
+community: "Community 72"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_72
 ---
 
 # cache
 
 ## Connections
-- [[grayCover.ts]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_72

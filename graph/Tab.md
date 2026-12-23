@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDockLand.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 23"
-location: "L29"
+community: "Community 20"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_20
 ---
 
 # Tab
 
 ## Connections
-- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_20

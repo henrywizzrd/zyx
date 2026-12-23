@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()_1]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[f()_4]] - code - src/theme/effects/scenes.ts
+- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[scenes.ts]] - code - src/theme/effects/scenes.ts
+- [[seeded()]] - code - src/theme/effects/scenes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 87]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[scenes.ts]] - degree 8, connects to 2 communities
+- [[auroraSkySvg()]] - degree 5, connects to 2 communities
+- [[meteorSkySvg()]] - degree 5, connects to 2 communities
+- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
+- [[PETAL_PATH]] - degree 2, connects to 1 community

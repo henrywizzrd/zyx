@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/FollowRow.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 8"
-location: "L166"
+community: "Community 68"
+location: "L501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_68
 ---
 
 # styles
 
 ## Connections
-- [[FollowRow.tsx]] - `contains` [EXTRACTED]
+- [[AppleDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_68

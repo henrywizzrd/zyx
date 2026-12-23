@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/FadeBottom.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
 community: "Community 11"
-location: "L6"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # MaskedView
 
 ## Connections
-- [[FadeBottom()]] - `calls` [EXTRACTED]
-- [[FadeBottom.tsx]] - `contains` [EXTRACTED]
+- [[SearchScreen()]] - `calls` [EXTRACTED]
+- [[SearchScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

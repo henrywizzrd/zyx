@@ -1,43 +1,42 @@
 ---
 type: community
-members: 30
+members: 29
 ---
 
 # Community 60
 
-**Members:** 30 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-onPress()_6]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
-- [[Bulb()]] - code - src/components/CardFrame.tsx
-- [[CARD_FRAMES]] - code - src/data/frames.ts
-- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
-- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
-- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
-- [[CardPetal()]] - code - src/components/CardFrame.tsx
-- [[FLAKES]] - code - src/components/CardFrame.tsx
-- [[Flake()_3]] - code - src/components/CardFrame.tsx
-- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
-- [[FrameId]] - code - src/data/frames.ts
-- [[Icon_1]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Inside()]] - code - src/components/CardFrame.tsx
-- [[LAYERED_CARDS]] - code - src/data/frames.ts
-- [[LayeredCard]] - code - src/data/frameLayers.ts
-- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
-- [[MaskView_1]] - code - src/components/CardFrame.tsx
-- [[MaskView_2]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[Notch]] - code - src/components/kit/notch.ts
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileHeroCard.tsx]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileRound]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileStat]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
-- [[hasCardFrame()]] - code - src/data/frames.ts
-- [[notch.ts]] - code - src/components/kit/notch.ts
-- [[notchPath()_1]] - code - src/components/kit/notch.ts
-- [[ref_react_native_masked_view_masked_view]] - concept
-- [[styles_74]] - code - src/components/kit/ProfileHeroCard.tsx
+- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
+- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
+- [[KEEP_DAYS]] - code - src/data/applog.ts
+- [[LogTag]] - code - src/data/applog.ts
+- [[activeAt]] - code - src/data/applog.ts
+- [[applog.ts]] - code - src/data/applog.ts
+- [[blackBox()]] - code - src/data/applog.ts
+- [[cacheDel()]] - code - src/data/db.ts
+- [[chunkKey()]] - code - src/data/applog.ts
+- [[clearLog()]] - code - src/data/applog.ts
+- [[crumbs]] - code - src/data/applog.ts
+- [[dayOf()_1]] - code - src/data/applog.ts
+- [[flushLog()]] - code - src/data/applog.ts
+- [[installAppLog()]] - code - src/data/applog.ts
+- [[load()_1]] - code - src/data/applog.ts
+- [[loadDays()]] - code - src/data/applog.ts
+- [[markCrash()]] - code - src/data/applog.ts
+- [[musicBusy()]] - code - src/components/AppUpdater.tsx
+- [[p2()]] - code - src/data/applog.ts
+- [[pending_2]] - code - src/data/applog.ts
+- [[persistPending()]] - code - src/data/applog.ts
+- [[previousSession]] - code - src/data/applog.ts
+- [[pruneDays()]] - code - src/data/applog.ts
+- [[rafAt]] - code - src/data/applog.ts
+- [[safeJson()]] - code - src/data/applog.ts
+- [[startRaf()]] - code - src/data/applog.ts
+- [[stopMusic()]] - code - src/components/AppUpdater.tsx
+- [[subs_20]] - code - src/data/applog.ts
+- [[wrap()]] - code - src/data/applog.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,41 +46,69 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 78]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 20 edges to [[_COMMUNITY_Community 33]]
+- 19 edges to [[_COMMUNITY_Community 56]]
+- 11 edges to [[_COMMUNITY_Community 34]]
+- 10 edges to [[_COMMUNITY_Community 105]]
+- 7 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 121]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 150]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[ProfileHeroCard.tsx]] - degree 51, connects to 20 communities
-- [[ref_react_native_masked_view_masked_view]] - degree 16, connects to 14 communities
-- [[ProfileHeroCard()]] - degree 21, connects to 11 communities
-- [[CardFrame.tsx]] - degree 32, connects to 8 communities
-- [[AvatarFrame()]] - degree 10, connects to 4 communities
+- [[applog.ts]] - degree 115, connects to 56 communities
+- [[AppUpdater.tsx]] - degree 13, connects to 6 communities
+- [[installAppLog()]] - degree 12, connects to 5 communities
+- [[flushLog()]] - degree 12, connects to 4 communities
+- [[clearLog()]] - degree 8, connects to 4 communities

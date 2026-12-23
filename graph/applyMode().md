@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 48"
+community: "Community 111"
 location: "L1387"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_111
 ---
 
 # applyMode()
@@ -27,6 +27,6 @@ tags:
 - [[loadTrack()]] - `calls` [EXTRACTED]
 - [[reverbOn()]] - `calls` [EXTRACTED]
 - [[setMix()]] - `calls` [EXTRACTED]
-- [[sync()_1]] - `calls` [EXTRACTED]
+- [[sync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_111

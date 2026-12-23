@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 22"
+community: "Community 32"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_32
 ---
 
 # fxEngine.ts
@@ -133,7 +133,7 @@ tags:
 - [[stopGlide()]] - `contains` [EXTRACTED]
 - [[streamSource()]] - `contains` [EXTRACTED]
 - [[stuck]] - `contains` [EXTRACTED]
-- [[sync()_1]] - `contains` [EXTRACTED]
+- [[sync()]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
 - [[useDepth()]] - `contains` [EXTRACTED]
@@ -143,4 +143,4 @@ tags:
 - [[useHall()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_32

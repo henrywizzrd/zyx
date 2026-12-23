@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsLook.tsx"
+source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 28"
-location: "L239"
+community: "Community 21"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_21
 ---
 
 # styles
 
 ## Connections
-- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
+- [[RecentCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_21

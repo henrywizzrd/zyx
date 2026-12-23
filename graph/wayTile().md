@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 10"
 location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_10
 ---
 
 # wayTile()
@@ -19,4 +19,4 @@ tags:
 - [[ToonBadge()]] - `calls` [EXTRACTED]
 - [[skin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_10

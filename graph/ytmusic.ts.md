@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 73"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_45
 ---
 
 # ytmusic.ts
@@ -55,7 +55,7 @@ tags:
 - [[getBrowseSession()]] - `contains` [EXTRACTED]
 - [[getBrowseSessionIn()]] - `contains` [EXTRACTED]
 - [[getChartShelves()]] - `contains` [EXTRACTED]
-- [[getCollection()_1]] - `contains` [EXTRACTED]
+- [[getCollection()]] - `contains` [EXTRACTED]
 - [[getExploreShelves()]] - `contains` [EXTRACTED]
 - [[getGenre()]] - `contains` [EXTRACTED]
 - [[getGenres()]] - `contains` [EXTRACTED]
@@ -101,4 +101,4 @@ tags:
 - [[youtubeId()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_45

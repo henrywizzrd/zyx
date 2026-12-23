@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 44"
-location: "L207"
+community: "Community 4"
+location: "L1155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_4

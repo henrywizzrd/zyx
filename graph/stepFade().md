@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 52"
-location: "L301"
+community: "Community 47"
+location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_47
 ---
 
 # stepFade()
@@ -16,5 +16,6 @@ tags:
 - [[audioPlayer.ts]] - `contains` [EXTRACTED]
 - [[crossfadeTick()]] - `calls` [EXTRACTED]
 - [[endCrossfade()]] - `calls` [EXTRACTED]
+- [[startFade()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_47

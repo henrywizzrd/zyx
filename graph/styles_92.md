@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/SupportScreen.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 82"
-location: "L298"
+community: "Community 78"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_78
 ---
 
 # styles
 
 ## Connections
-- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_78

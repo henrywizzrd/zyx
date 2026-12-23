@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/accents.ts"
 type: "code"
-community: "Community 27"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_1
 ---
 
 # accents.ts
@@ -28,4 +28,4 @@ tags:
 - [[isLightBg()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_1

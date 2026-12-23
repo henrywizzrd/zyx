@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/QrScanner.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 96"
-location: "L41"
+community: "Community 92"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_92
 ---
 
 # useOpen()
 
 ## Connections
-- [[QrScanner.tsx]] - `contains` [EXTRACTED]
-- [[QrScannerHost()]] - `calls` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[QrSheetHost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_92

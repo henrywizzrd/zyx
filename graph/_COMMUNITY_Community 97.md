@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 97
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[Airplay]] - code - src/components/deck/OutputChip.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
-- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
-- [[Route]] - code - src/components/deck/OutputChip.tsx
-- [[airplay()]] - code - src/components/deck/OutputChip.tsx
-- [[bar()_3]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_7]] - code - src/components/deck/look.ts
-- [[hsl()_2]] - code - src/components/deck/look.ts
-- [[hueOf()_1]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[phone()]] - code - src/components/deck/OutputChip.tsx
-- [[ref_react_airplay]] - concept
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()_1]] - code - src/music/ytCache.ts
+- [[dot-get()_2]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()_1]] - code - src/music/ytCache.ts
+- [[dot-remove()_2]] - code - src/music/ytCache.ts
+- [[dot-set()_1]] - code - src/music/ytCache.ts
+- [[dot-set()_2]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[ICache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
+- [[getSession()]] - code - src/music/ytmusic.ts
+- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
+- [[ytCache.ts]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 114]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 71]]
 
 ## Top bridge nodes
-- [[look.ts]] - degree 19, connects to 7 communities
-- [[OutputChip.tsx]] - degree 16, connects to 7 communities
-- [[OutputChip()]] - degree 8, connects to 4 communities
-- [[DeckLook]] - degree 6, connects to 2 communities
-- [[deckLook()]] - degree 10, connects to 1 community
+- [[getSession()]] - degree 6, connects to 3 communities
+- [[dot-file()]] - degree 7, connects to 1 community
+- [[dot-fetchRemote()]] - degree 6, connects to 1 community
+- [[cacheLog()]] - degree 5, connects to 1 community
+- [[warmSessionIfReady()]] - degree 3, connects to 1 community

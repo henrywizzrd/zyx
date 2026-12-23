@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 47"
+community: "Community 17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_17
 ---
 
 # ref_expo_status_bar
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_47
+#graphify/concept #graphify/EXTRACTED #community/Community_17

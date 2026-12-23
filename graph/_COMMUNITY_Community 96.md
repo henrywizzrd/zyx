@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 96
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Cam]] - code - src/components/QrScanner.tsx
-- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
-- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
-- [[Scanner()]] - code - src/components/QrScanner.tsx
-- [[add()_4]] - code - src/components/QrScanner.tsx
-- [[add()_5]] - code - src/components/QrSheet.tsx
-- [[again()]] - code - src/components/QrScanner.tsx
-- [[btn()_4]] - code - src/components/QrScanner.tsx
-- [[cam()]] - code - src/components/QrScanner.tsx
-- [[follow()_1]] - code - src/components/RoomsPanel.tsx
-- [[ref_expo_camera]] - concept
-- [[set()_6]] - code - src/components/QrScanner.tsx
-- [[setFollow()]] - code - src/data/community.ts
-- [[styles_100]] - code - src/components/QrScanner.tsx
-- [[subs_28]] - code - src/components/QrScanner.tsx
-- [[toggle()_4]] - code - src/components/RoomPopups.tsx
-- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
-- [[useOpen()_1]] - code - src/components/QrScanner.tsx
+- [[CHECKED()]] - code - src/data/backup.ts
+- [[HASH()]] - code - src/data/backup.ts
+- [[LibraryDump]] - code - src/data/db.ts
+- [[MARK()]] - code - src/data/backup.ts
+- [[backup.ts]] - code - src/data/backup.ts
+- [[hashOf()_1]] - code - src/data/backup.ts
+- [[markBackupDirty()]] - code - src/data/backup.ts
+- [[markNow()]] - code - src/data/backup.ts
+- [[quietFor()]] - code - src/data/backup.ts
+- [[restore()]] - code - src/data/backup.ts
+- [[restoreShared()]] - code - src/data/backup.ts
+- [[sb()_12]] - code - src/data/backup.ts
+- [[schedule()_1]] - code - src/data/backup.ts
+- [[startBackup()]] - code - src/data/backup.ts
+- [[themeBridge]] - code - src/data/backup.ts
+- [[upload()]] - code - src/data/backup.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,29 +33,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 10 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[QrScanner.tsx]] - degree 39, connects to 16 communities
-- [[Scanner()]] - degree 15, connects to 7 communities
-- [[setFollow()]] - degree 16, connects to 5 communities
-- [[btn()_4]] - degree 3, connects to 2 communities
-- [[toggle()_4]] - degree 3, connects to 2 communities
+- [[backup.ts]] - degree 28, connects to 8 communities
+- [[upload()]] - degree 12, connects to 5 communities
+- [[startBackup()]] - degree 7, connects to 3 communities
+- [[markBackupDirty()]] - degree 6, connects to 3 communities
+- [[restore()]] - degree 6, connects to 2 communities

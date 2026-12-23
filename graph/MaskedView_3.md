@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L47"
+community: "Community 12"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_12
 ---
 
 # MaskedView
 
 ## Connections
-- [[ArtistScreen()]] - `calls` [EXTRACTED]
-- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_12

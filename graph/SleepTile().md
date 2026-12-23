@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SoundSheet.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 29"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_29
 ---
 
 # SleepTile()
@@ -14,10 +14,10 @@ tags:
 ## Connections
 - [[SoundSheet.tsx]] - `contains` [EXTRACTED]
 - [[SoundSheetBody()]] - `calls` [EXTRACTED]
-- [[Tile()_1]] - `calls` [EXTRACTED]
+- [[Tile()_2]] - `calls` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[sleepLeftMinutes()]] - `calls` [EXTRACTED]
 - [[useSleepTimer()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_29

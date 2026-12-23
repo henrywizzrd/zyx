@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Sea.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 5"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_5
 ---
 
 # Sea
@@ -22,4 +22,4 @@ tags:
 - [[setDepth()]] - `indirect_call` [INFERRED]
 - [[useDepth()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_5

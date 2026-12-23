@@ -12,7 +12,7 @@ tags:
 # end()
 
 ## Connections
-- [[close()_3]] - `calls` [EXTRACTED]
+- [[close()_2]] - `calls` [EXTRACTED]
 - [[dismiss()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 12"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_12
 ---
 
 # LibraryScreen()
@@ -59,7 +59,7 @@ tags:
 - [[mono()]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `calls` [EXTRACTED]
-- [[open()_2]] - `contains` [EXTRACTED]
+- [[open()_1]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
 - [[openLib2Menu()]] - `contains` [EXTRACTED]
@@ -103,4 +103,4 @@ tags:
 - [[viewIcon()]] - `contains` [EXTRACTED]
 - [[withAlpha()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_12

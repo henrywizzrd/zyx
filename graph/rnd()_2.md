@@ -1,21 +1,19 @@
 ---
-source_file: "src/theme/effects/EffectOverlay.tsx"
+source_file: "src/components/SpaceLyrics.tsx"
 type: "code"
-community: "Community 36"
-location: "L41"
+community: "Community 88"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_88
 ---
 
 # rnd()
 
 ## Connections
-- [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
-- [[makeBubbles()]] - `calls` [EXTRACTED]
-- [[makeFlakes()]] - `calls` [EXTRACTED]
-- [[makeLeaves()]] - `calls` [EXTRACTED]
-- [[makeSplash()]] - `calls` [EXTRACTED]
+- [[Sky()]] - `calls` [EXTRACTED]
+- [[SpaceLyrics.tsx]] - `contains` [EXTRACTED]
+- [[build()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_88

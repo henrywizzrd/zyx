@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 23"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_22
 ---
 
 # ZyxDock.tsx
@@ -28,12 +28,12 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[SNAP_1]] - `contains` [EXTRACTED]
-- [[SQUISH_1]] - `contains` [EXTRACTED]
+- [[SQUISH_2]] - `contains` [EXTRACTED]
 - [[SkipGlyph()]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SnowLayer()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tab_1]] - `contains` [EXTRACTED]
+- [[Tab_2]] - `contains` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -64,7 +64,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
-- [[styles_37]] - `contains` [EXTRACTED]
+- [[styles_42]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[zxBottom()]] - `contains` [EXTRACTED]
 - [[zxEndPadding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_22

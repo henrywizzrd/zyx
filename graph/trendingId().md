@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/trending.ts"
 type: "code"
-community: "Community 34"
+community: "Community 20"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_20
 ---
 
 # trendingId()
@@ -17,4 +17,4 @@ tags:
 - [[loadTrendingIn()]] - `calls` [EXTRACTED]
 - [[trending.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_20

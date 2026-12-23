@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 4"
 location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_4
 ---
 
 # readCovers()
@@ -20,4 +20,4 @@ tags:
 - [[getRecent()]] - `calls` [EXTRACTED]
 - [[getTopArtists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_4

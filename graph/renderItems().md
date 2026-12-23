@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 21"
 location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_21
 ---
 
 # renderItems()
@@ -29,4 +29,4 @@ tags:
 - [[tap()_1]] - `contains` [EXTRACTED]
 - [[titleOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_21

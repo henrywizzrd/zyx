@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Img.tsx"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 110"
-location: "L40"
+community: "Community 109"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_110
+  - community/Community_109
 ---
 
 # styles
 
 ## Connections
-- [[Img.tsx]] - `contains` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_110
+#graphify/code #graphify/EXTRACTED #community/Community_109

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 21"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_21
 ---
 
 # MediaCard.tsx
@@ -29,7 +29,7 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_5]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_21

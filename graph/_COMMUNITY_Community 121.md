@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 121
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Sync()]] - code - src/components/RoomSync.tsx
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[DISPLAY_FONT]] - code - src/theme/fonts.ts
+- [[HAND_FONT]] - code - src/theme/fonts.ts
+- [[NO_FONT]] - code - src/theme/fonts.ts
+- [[POP_FONT]] - code - src/theme/fonts.ts
+- [[epochSubs]] - code - src/theme/fonts.ts
+- [[fontEpoch]] - code - src/theme/fonts.ts
+- [[fonts.ts]] - code - src/theme/fonts.ts
+- [[fontsLoaded()]] - code - src/theme/fonts.ts
+- [[ref_expo_font]] - concept
+- [[waiting]] - code - src/theme/fonts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,25 +27,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 81]]
-- 3 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 31]]
 - 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[RoomSync.tsx]] - degree 18, connects to 8 communities
-- [[playClock]] - degree 7, connects to 6 communities
-- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
-- [[Sync()]] - degree 10, connects to 2 communities
-- [[useRoom()]] - degree 7, connects to 2 communities
+- [[fonts.ts]] - degree 31, connects to 14 communities
+- [[fontsLoaded()]] - degree 7, connects to 5 communities
+- [[fontEpoch]] - degree 3, connects to 2 communities
+- [[DISPLAY_FONT]] - degree 2, connects to 1 community
+- [[HAND_FONT]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 99"
+community: "Community 52"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_52
 ---
 
 # isPremiumFrame()
@@ -20,4 +20,4 @@ tags:
 - [[frames.ts]] - `contains` [EXTRACTED]
 - [[ownedFrames()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_52

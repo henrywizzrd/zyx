@@ -1,18 +1,17 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 52"
+community: "Community 47"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_47
 ---
 
 # audioPlayer.ts
 
 ## Connections
-- [[CROSSFADE_SEC]] - `contains` [EXTRACTED]
 - [[applyVolume()]] - `contains` [EXTRACTED]
 - [[askNotifyOnce()]] - `contains` [EXTRACTED]
 - [[audio()]] - `imports_from` [EXTRACTED]
@@ -31,7 +30,7 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[releaseForReload()]] - `contains` [EXTRACTED]
 - [[releaseTail()]] - `contains` [EXTRACTED]
-- [[setCrossfadeEnabled()]] - `contains` [EXTRACTED]
+- [[setCrossfadeSeconds()]] - `contains` [EXTRACTED]
 - [[setDuck()]] - `contains` [EXTRACTED]
 - [[setFxMix()]] - `contains` [EXTRACTED]
 - [[setLoopOne()]] - `contains` [EXTRACTED]
@@ -40,6 +39,7 @@ tags:
 - [[setSleepFade()]] - `contains` [EXTRACTED]
 - [[setUserVolume()]] - `contains` [EXTRACTED]
 - [[showNowPlaying()]] - `contains` [EXTRACTED]
+- [[startFade()]] - `contains` [EXTRACTED]
 - [[startTrack()]] - `contains` [EXTRACTED]
 - [[stepFade()]] - `contains` [EXTRACTED]
 - [[trimNext()]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[volListeners]] - `contains` [EXTRACTED]
 - [[volumeDebug()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_47

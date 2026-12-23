@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 55"
+community: "Community 70"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_70
 ---
 
 # setPerfFlagsQuiet()
@@ -15,6 +15,6 @@ tags:
 - [[bench.ts]] - `imports` [EXTRACTED]
 - [[perfFlags.ts]] - `contains` [EXTRACTED]
 - [[runBench()]] - `calls` [EXTRACTED]
-- [[save()_2]] - `calls` [EXTRACTED]
+- [[save()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_70

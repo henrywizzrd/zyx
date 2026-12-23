@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_4
 ---
 
 # HomeScreen.tsx
@@ -133,7 +133,7 @@ tags:
 - [[explore()]] - `imports` [EXTRACTED]
 - [[feedKey()]] - `imports` [EXTRACTED]
 - [[findArtist()]] - `imports` [EXTRACTED]
-- [[fold()]] - `contains` [EXTRACTED]
+- [[fold()_1]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getLikedIds()]] - `imports` [EXTRACTED]
@@ -182,7 +182,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_20]] - `contains` [EXTRACTED]
+- [[styles_58]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -209,4 +209,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_4

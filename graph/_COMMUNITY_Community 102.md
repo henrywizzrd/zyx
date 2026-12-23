@@ -1,30 +1,28 @@
 ---
 type: community
-members: 17
+members: 15
 ---
 
 # Community 102
 
-**Members:** 17 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[current()]] - code - scripts/ci/lab-publish.js
-- [[db_1]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs]] - code - scripts/ci/lab-publish.js
-- [[keysOf()]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_1]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[unchanged()]] - code - scripts/ci/lab-publish.js
-- [[{ createClient }]] - code - scripts/ci/lab-publish.js
+- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[SPRING]] - code - src/components/kit/CardDeck.tsx
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[isHaze()]] - code - src/theme/skin.ts
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[settle()]] - code - src/components/kit/CardDeck.tsx
+- [[styles_16]] - code - src/components/kit/CardDeck.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +32,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 136]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 109]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 19, connects to 3 communities
+- [[CardDeck.tsx]] - degree 33, connects to 13 communities
+- [[CardDeck()]] - degree 9, connects to 4 communities
+- [[Deck()]] - degree 10, connects to 3 communities
+- [[DeckCard()]] - degree 6, connects to 3 communities
+- [[DeckItem]] - degree 3, connects to 2 communities

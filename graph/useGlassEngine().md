@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/engine.ts"
 type: "code"
-community: "Community 58"
+community: "Community 43"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_43
 ---
 
 # useGlassEngine()
@@ -20,4 +20,4 @@ tags:
 - [[getGlassEngine()]] - `indirect_call` [INFERRED]
 - [[sub()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_43

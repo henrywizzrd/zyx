@@ -1,40 +1,37 @@
 ---
 type: community
-members: 27
+members: 24
 ---
 
 # Community 73
 
-**Members:** 27 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[ArtistPage_1]] - code - src/music/ytmusic.ts
-- [[AudioInfo]] - code - src/music/ytmusic.ts
-- [[CARD_KINDS]] - code - src/music/ytmusic.ts
-- [[CLIENTS]] - code - src/music/ytmusic.ts
-- [[CardKind]] - code - src/music/ytmusic.ts
-- [[Collection]] - code - src/music/ytmusic.ts
-- [[Genre]] - code - src/music/ytmusic.ts
-- [[GenreGroup]] - code - src/music/ytmusic.ts
-- [[Log]] - code - src/music/ytmusic.ts
-- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
-- [[SearchKind]] - code - src/music/ytmusic.ts
-- [[SearchResults]] - code - src/music/ytmusic.ts
-- [[SuggestItem]] - code - src/music/ytmusic.ts
-- [[SuggestKind]] - code - src/music/ytmusic.ts
-- [[Suggestions]] - code - src/music/ytmusic.ts
-- [[YTLyrics]] - code - src/music/ytmusic.ts
-- [[add()_3]] - code - src/music/ytmusic.ts
-- [[clean()]] - code - src/music/ytmusic.ts
-- [[coreTitle()]] - code - src/music/ytmusic.ts
-- [[getUpNext()]] - code - src/music/ytmusic.ts
-- [[hasSession()]] - code - src/music/ytmusic.ts
-- [[searchYouTube()]] - code - src/music/ytmusic.ts
-- [[str()]] - code - src/music/ytmusic.ts
-- [[timedFetch]] - code - src/music/ytmusic.ts
-- [[videoSong()]] - code - src/music/ytmusic.ts
-- [[youtubeId()]] - code - src/music/ytmusic.ts
-- [[ytmusic.ts]] - code - src/music/ytmusic.ts
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[frameScale()]] - code - src/data/frames.ts
+- [[place()_2]] - code - src/components/AvatarFrame.tsx
+- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,29 +41,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 89]]
-- 8 edges to [[_COMMUNITY_Community 129]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 127]]
-- 7 edges to [[_COMMUNITY_Community 138]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 105]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 50]]
+- 10 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 62]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[ytmusic.ts]] - degree 88, connects to 19 communities
-- [[getUpNext()]] - degree 4, connects to 2 communities
-- [[searchYouTube()]] - degree 4, connects to 1 community
-- [[SuggestItem]] - degree 2, connects to 1 community
-- [[SearchResults]] - degree 2, connects to 1 community
+- [[AvatarFrame.tsx]] - degree 41, connects to 10 communities
+- [[useFxClock()]] - degree 10, connects to 3 communities
+- [[frameScale()]] - degree 5, connects to 2 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[FX_SPRITES]] - degree 3, connects to 2 communities

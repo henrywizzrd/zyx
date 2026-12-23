@@ -1,67 +1,71 @@
 ---
 type: community
-members: 54
+members: 58
 ---
 
 # Community 17
 
-**Members:** 54 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[BACK]] - code - src/screens/FireplacePlayer.tsx
-- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
-- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
-- [[COVER]] - code - src/screens/FireplacePlayer.tsx
-- [[CUT]] - code - src/screens/FireplacePlayer.tsx
-- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
-- [[Door()]] - code - src/screens/FireplacePlayer.tsx
-- [[FACE()]] - code - src/screens/FireplacePlayer.tsx
-- [[FB]] - code - src/screens/FireplacePlayer.tsx
-- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
-- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
-- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
-- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
-- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
-- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
-- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
-- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
-- [[along()]] - code - src/screens/FireplacePlayer.tsx
-- [[at()_2]] - code - src/screens/FireplacePlayer.tsx
-- [[btn()]] - code - src/screens/FireplacePlayer.tsx
-- [[candle()]] - code - src/screens/FireplacePlayer.tsx
-- [[capL()]] - code - src/screens/FireplacePlayer.tsx
-- [[carved()]] - code - src/screens/FireplacePlayer.tsx
-- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
-- [[clock()_1]] - code - src/screens/FireplacePlayer.tsx
-- [[drop()]] - code - src/screens/FireplacePlayer.tsx
-- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
-- [[flames()]] - code - src/screens/FireplacePlayer.tsx
-- [[getLiveRate()]] - code - src/player/fxEngine.ts
-- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[readTime()]] - code - src/components/LyricsView.tsx
-- [[ref_assets_cartoon_door_jpg]] - concept
-- [[ref_assets_cartoon_fp_btns_on_png]] - concept
-- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
-- [[ref_assets_cartoon_fp_btns_play_png]] - concept
-- [[ref_assets_cartoon_fp_logs_png]] - concept
-- [[ref_assets_cartoon_fp_room_jpg]] - concept
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxhand_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
-- [[release()]] - code - src/screens/FireplacePlayer.tsx
-- [[styles_28]] - code - src/screens/FireplacePlayer.tsx
-- [[tear()]] - code - src/screens/FireplacePlayer.tsx
-- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
+- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Bar()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
+- [[Chip()_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[DOT_D]] - code - src/screens/onboarding/kit.tsx
+- [[DOT_L]] - code - src/screens/onboarding/kit.tsx
+- [[DotPal]] - code - src/screens/onboarding/kit.tsx
+- [[Dots()]] - code - src/screens/onboarding/kit.tsx
+- [[EASE_IN_OUT]] - code - src/theme/motion.ts
+- [[EASE_OUT]] - code - src/theme/motion.ts
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS_1]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[OB]] - code - src/screens/onboarding/kit.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Preview()]] - code - src/screens/onboarding/LookStep.tsx
+- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
+- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[Vinyl()]] - code - src/screens/onboarding/kit.tsx
+- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[card()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[finish()_1]] - code - src/screens/onboarding/Onboarding.tsx
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[kit.tsx]] - code - src/screens/onboarding/kit.tsx
+- [[lum()_2]] - code - src/screens/onboarding/LookStep.tsx
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_24]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_25]] - code - src/screens/onboarding/InsideStep.tsx
+- [[styles_26]] - code - src/screens/onboarding/kit.tsx
+- [[styles_27]] - code - src/screens/onboarding/LookStep.tsx
+- [[styles_28]] - code - src/screens/onboarding/NeedleStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -71,36 +75,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 31]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 120]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 12]]
+- 33 edges to [[_COMMUNITY_Community 2]]
+- 28 edges to [[_COMMUNITY_Community 10]]
+- 14 edges to [[_COMMUNITY_Community 39]]
+- 11 edges to [[_COMMUNITY_Community 94]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 121]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
-- [[FireplacePlayer.tsx]] - degree 72, connects to 22 communities
-- [[FireplaceNowPlaying()]] - degree 34, connects to 10 communities
-- [[getLiveRate()]] - degree 12, connects to 5 communities
-- [[loadFonts()]] - degree 12, connects to 2 communities
-- [[btn()]] - degree 4, connects to 1 community
+- [[EASE_OUT]] - degree 20, connects to 13 communities
+- [[kit.tsx]] - degree 39, connects to 10 communities
+- [[Onboarding.tsx]] - degree 31, connects to 10 communities
+- [[LookStep.tsx]] - degree 34, connects to 7 communities
+- [[AboutStep.tsx]] - degree 28, connects to 7 communities

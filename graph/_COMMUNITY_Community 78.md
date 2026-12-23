@@ -1,38 +1,33 @@
 ---
 type: community
-members: 25
+members: 20
 ---
 
 # Community 78
 
-**Members:** 25 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
-- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
-- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
-- [[FRAME_FX]] - code - src/data/frames.ts
-- [[FRAME_SWINGS]] - code - src/data/frames.ts
-- [[FX_SPRITES]] - code - src/data/frames.ts
-- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
-- [[FrameLayer]] - code - src/data/frameLayers.ts
-- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
-- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
-- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
-- [[LAYERED_FRAMES]] - code - src/data/frames.ts
-- [[LayeredFrame]] - code - src/data/frameLayers.ts
-- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
-- [[Petal()]] - code - src/components/AvatarFrame.tsx
-- [[Pulse()_2]] - code - src/components/AvatarFrame.tsx
-- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
-- [[Swing]] - code - src/data/frames.ts
-- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
-- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
-- [[frameImage()]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
-- [[place()_2]] - code - src/components/AvatarFrame.tsx
-- [[useFxClock()]] - code - src/components/fxClock.ts
-- [[usesLargeFrame()]] - code - src/data/frames.ts
+- [[Cell()_3]] - code - src/components/Reorderable.tsx
+- [[CellProps]] - code - src/components/Reorderable.tsx
+- [[Geometry]] - code - src/components/gridLayout.ts
+- [[GridResult]] - code - src/components/gridLayout.ts
+- [[LIFT_SPRING]] - code - src/components/Reorderable.tsx
+- [[MOVE_SPRING]] - code - src/components/Reorderable.tsx
+- [[Placeholders]] - code - src/components/Reorderable.tsx
+- [[Props_7]] - code - src/components/Reorderable.tsx
+- [[Rect_3]] - code - src/components/gridLayout.ts
+- [[Reorderable()]] - code - src/components/Reorderable.tsx
+- [[Reorderable.tsx]] - code - src/components/Reorderable.tsx
+- [[Shared]] - code - src/components/Reorderable.tsx
+- [[begin()_2]] - code - src/components/Reorderable.tsx
+- [[cell()_4]] - code - src/components/Reorderable.tsx
+- [[computeSlots()]] - code - src/components/gridLayout.ts
+- [[gridLayout.ts]] - code - src/components/gridLayout.ts
+- [[moveId()]] - code - src/components/gridLayout.ts
+- [[slotIndexAt()]] - code - src/components/gridLayout.ts
+- [[styles_92]] - code - src/components/Reorderable.tsx
+- [[useReorderContext()]] - code - src/components/ReorderableScrollView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,23 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 60]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 
 ## Top bridge nodes
-- [[AvatarFrame.tsx]] - degree 41, connects to 11 communities
-- [[useFxClock()]] - degree 10, connects to 4 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[LayeredFrame]] - degree 3, connects to 2 communities
-- [[FX_SPRITES]] - degree 3, connects to 2 communities
+- [[Reorderable.tsx]] - degree 30, connects to 7 communities
+- [[Reorderable()]] - degree 18, connects to 7 communities
+- [[useReorderContext()]] - degree 4, connects to 1 community

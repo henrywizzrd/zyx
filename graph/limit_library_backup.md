@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/026_library_backup_limit.sql"
 type: "code"
-community: "Community 118"
+community: "Community 116"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_116
 ---
 
 # limit_library_backup
@@ -15,4 +15,4 @@ tags:
 - [[026_library_backup_limit.sql]] - `contains` [EXTRACTED]
 - [[public.library_backups]] - `triggers` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_116

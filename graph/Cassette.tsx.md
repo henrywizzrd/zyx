@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 77"
+community: "Community 75"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_75
 ---
 
 # Cassette.tsx
@@ -33,6 +33,6 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[runLoop()]] - `imports` [EXTRACTED]
 - [[strand()]] - `contains` [EXTRACTED]
-- [[styles_84]] - `contains` [EXTRACTED]
+- [[styles_91]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_75

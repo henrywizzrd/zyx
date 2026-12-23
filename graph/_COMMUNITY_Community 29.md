@@ -1,56 +1,57 @@
 ---
 type: community
-members: 43
+members: 44
 ---
 
 # Community 29
 
-**Members:** 43 nodes
+**Members:** 44 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
-- [[Ctx_4]] - code - src/components/glass/scrollContext.tsx
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_2]] - code - src/components/AlexFlat.tsx
-- [[circle()_1]] - code - src/screens/AlexScreen.tsx
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[pick()_3]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[rgbOf()]] - code - src/components/AlexFlat.tsx
-- [[run()]] - code - src/components/Alex.tsx
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[subs_9]] - code - src/data/alexEyes.ts
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[Label()_2]] - code - src/components/SoundSheet.tsx
+- [[STOPS]] - code - src/components/SoundSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
+- [[SleepTile()]] - code - src/components/SoundSheet.tsx
+- [[SleepTimer]] - code - src/player/sleepTimer.ts
+- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
+- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
+- [[Tile()_2]] - code - src/components/SoundSheet.tsx
+- [[audio()]] - code - src/music/lazy.ts
+- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[emit()_1]] - code - src/player/sleepTimer.ts
+- [[follow()]] - code - src/components/DetentSlider.tsx
+- [[fxLogText()]] - code - src/player/fxEngine.ts
+- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
+- [[nearest()]] - code - src/components/DetentSlider.tsx
+- [[onVolume()]] - code - src/screens/BeachPlayer.tsx
+- [[preview()_1]] - code - src/components/DetentSlider.tsx
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[setFade()]] - code - src/player/sleepTimer.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
+- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
+- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
+- [[sleepTick()]] - code - src/player/sleepTimer.ts
+- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
+- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
+- [[state_1]] - code - src/player/sleepTimer.ts
+- [[stopLabel()]] - code - src/components/SoundSheet.tsx
+- [[subs_6]] - code - src/player/sleepTimer.ts
+- [[toP()]] - code - src/components/DetentSlider.tsx
+- [[useFxMode()]] - code - src/player/fxEngine.ts
+- [[useFxPicker()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useFxSpeed()]] - code - src/player/fxEngine.ts
+- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
+- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[useSoundSheet()]] - code - src/components/SoundSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,43 +61,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 9]]
-- 9 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 78]]
+- 28 edges to [[_COMMUNITY_Community 5]]
+- 27 edges to [[_COMMUNITY_Community 3]]
+- 18 edges to [[_COMMUNITY_Community 19]]
+- 10 edges to [[_COMMUNITY_Community 31]]
+- 9 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 111]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[AlexScreen()]] - degree 21, connects to 11 communities
-- [[Alex.tsx]] - degree 34, connects to 10 communities
-- [[scrollContext.tsx]] - degree 13, connects to 9 communities
-- [[fxClock.ts]] - degree 10, connects to 7 communities
-- [[alexEyes.ts]] - degree 16, connects to 6 communities
+- [[SoundSheet.tsx]] - degree 41, connects to 15 communities
+- [[audio()]] - degree 28, connects to 10 communities
+- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
+- [[sleepTimer.ts]] - degree 22, connects to 5 communities
+- [[useFxMode()]] - degree 15, connects to 5 communities

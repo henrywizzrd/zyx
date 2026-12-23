@@ -1,23 +1,23 @@
 ---
 source_file: "scripts/ci/lab-prune.js"
 type: "code"
-community: "Community 136"
+community: "Community 135"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_136
+  - community/Community_135
 ---
 
 # lab-prune.js
 
 ## Connections
-- [[db_2]] - `contains` [EXTRACTED]
-- [[fs_6]] - `contains` [EXTRACTED]
+- [[db_1]] - `contains` [EXTRACTED]
+- [[fs_5]] - `contains` [EXTRACTED]
 - [[listAll()]] - `contains` [EXTRACTED]
 - [[manifest()]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_supabase_supabase_js]] - `imports_from` [EXTRACTED]
-- [[{ createClient }_1]] - `contains` [EXTRACTED]
+- [[{ createClient }]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_136
+#graphify/code #graphify/EXTRACTED #community/Community_135

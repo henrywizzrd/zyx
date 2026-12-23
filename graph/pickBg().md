@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 76"
+community: "Community 71"
 location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_71
 ---
 
 # pickBg()
@@ -18,4 +18,4 @@ tags:
 - [[ref_expo_document_picker]] - `imports_from` [EXTRACTED]
 - [[ref_expo_image_picker]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_71

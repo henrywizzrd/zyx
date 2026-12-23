@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
-- [[band()]] - code - src/components/CoverCropper.tsx
-- [[begin()]] - code - src/components/CoverCropper.tsx
-- [[clamp()]] - code - src/components/CoverCropper.tsx
-- [[done()]] - code - src/components/CoverCropper.tsx
-- [[draw()]] - code - src/components/CoverCropper.tsx
-- [[end()]] - code - src/components/CoverCropper.tsx
-- [[settle()_2]] - code - src/components/CoverCropper.tsx
+- [[Branch]] - code - src/theme/effects/snowflakes.ts
+- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
+- [[arm()]] - code - src/theme/effects/snowflakes.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[f()_3]] - code - src/theme/effects/snowflakes.ts
+- [[flake()]] - code - src/theme/effects/snowflakes.ts
+- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
+- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,16 +25,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[CoverCropper()]] - degree 17, connects to 9 communities
-- [[clamp()]] - degree 2, connects to 1 community
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[snowflakes.ts]] - degree 9, connects to 2 communities
+- [[FLAKE_SVGS]] - degree 3, connects to 2 communities

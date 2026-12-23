@@ -8,12 +8,12 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-face()]] - code - src/components/collection/Globe.tsx
-- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
-- [[dot-pop()]] - code - src/components/collection/Globe.tsx
-- [[dot-raise()]] - code - src/components/collection/Globe.tsx
-- [[dot-settle()]] - code - src/components/collection/Globe.tsx
-- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
+- [[applyOnLeave()]] - code - src/data/appIcons.ts
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[nativeIcon()]] - code - src/data/appIcons.ts
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[setAppIcon()]] - code - src/data/appIcons.ts
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 5 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 118]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[GlobeHandle]] - degree 7, connects to 2 communities
+- [[currentAppIcon()]] - degree 6, connects to 4 communities
+- [[setAppIcon()]] - degree 6, connects to 4 communities
+- [[parseWordIcon()]] - degree 5, connects to 4 communities
+- [[useIconNow()]] - degree 5, connects to 2 communities
+- [[applyOnLeave()]] - degree 3, connects to 2 communities

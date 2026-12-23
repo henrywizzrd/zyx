@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 51"
+community: "Community 18"
 location: "L300"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_18
 ---
 
 # cancelBatch()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[downloads.ts]] - `contains` [EXTRACTED]
-- [[emit()_1]] - `calls` [EXTRACTED]
+- [[emit()]] - `calls` [EXTRACTED]
 - [[onDownloadAll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_18

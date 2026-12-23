@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 106
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
-- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
-- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
-- [[cron.job]] - code
-- [[device_health]] - code
-- [[device_logs]] - code
-- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
-- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.device_logs]] - code
-- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
-- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
-- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
-- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
-- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
-- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[InputBody()]] - code - src/components/ActionSheet.tsx
+- [[PopGrab()]] - code - src/components/kit/Popup.tsx
+- [[WordsRow()]] - code - src/components/ActionSheet.tsx
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()]] - code - src/components/ActionSheet.tsx
+- [[renderBody()]] - code - src/components/ActionSheet.tsx
+- [[renderHead()]] - code - src/components/ActionSheet.tsx
+- [[songActions()]] - code - src/components/ActionSheet.tsx
+- [[submit()]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +31,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 12 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 5 edges to [[_COMMUNITY_Community 13]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 21]]
 
 ## Top bridge nodes
-- [[public.note_player_wanted()]] - degree 6, connects to 2 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 10 communities
+- [[renderBody()]] - degree 17, connects to 6 communities
+- [[InputBody()]] - degree 7, connects to 5 communities
+- [[songActions()]] - degree 8, connects to 4 communities
+- [[PopGrab()]] - degree 4, connects to 3 communities

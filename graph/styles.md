@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/components/SettingsLook.tsx"
 type: "code"
 community: "Community 0"
-location: "L512"
+location: "L239"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

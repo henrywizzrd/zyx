@@ -8,50 +8,50 @@ members: 44
 **Members:** 44 nodes
 
 ## Members
-- [[DockPreview()]] - code - src/components/SettingsLook.tsx
-- [[EnterFrom]] - code - src/components/rotateEnter.ts
-- [[IS_LAB]] - code - src/data/variant.ts
-- [[IconPreview()]] - code - src/components/SettingsLook.tsx
-- [[IconTile()_1]] - code - src/screens/SettingsScreen.tsx
-- [[LookTiles()]] - code - src/components/SettingsLook.tsx
-- [[Mini()]] - code - src/components/SettingsLook.tsx
-- [[PlayerPreview()]] - code - src/components/SettingsLook.tsx
-- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
-- [[ProfileHero()]] - code - src/components/SettingsLook.tsx
-- [[SettingsLook.tsx]] - code - src/components/SettingsLook.tsx
-- [[SettingsScreen()]] - code - src/screens/SettingsScreen.tsx
-- [[SettingsScreen.tsx]] - code - src/screens/SettingsScreen.tsx
-- [[SplitPane()]] - code - src/components/SplitPane.tsx
-- [[SplitPane.tsx]] - code - src/components/SplitPane.tsx
-- [[SupportCard()]] - code - src/components/SettingsLook.tsx
-- [[ThemePreview()]] - code - src/components/SettingsLook.tsx
-- [[ThemeT]] - code - src/components/SettingsLook.tsx
-- [[ToonBadge()]] - code - src/components/kit/ToonTile.tsx
-- [[appIconsAvailable()]] - code - src/data/appIcons.ts
-- [[apply()]] - code - src/player/crossfade.ts
-- [[audio()_1]] - code - src/player/crossfade.ts
-- [[cleanTag()]] - code - src/components/ProfileEditSheet.tsx
-- [[confirmReset()]] - code - src/screens/SettingsScreen.tsx
-- [[crossfade.ts]] - code - src/player/crossfade.ts
-- [[listeners_1]] - code - src/player/crossfade.ts
-- [[lookSkin()]] - code - src/components/SettingsLook.tsx
-- [[requestTab()]] - code - src/nav/homeEvents.ts
-- [[rotateEnter.ts]] - code - src/components/rotateEnter.ts
-- [[save()]] - code - src/components/ProfileEditSheet.tsx
-- [[setCrossfade()]] - code - src/player/crossfade.ts
-- [[solidShadow()]] - code - src/components/Glass.tsx
-- [[styles_39]] - code - src/components/SettingsLook.tsx
-- [[styles_40]] - code - src/screens/SettingsScreen.tsx
-- [[usd()]] - code - src/screens/SettingsScreen.tsx
-- [[useCrossfade()]] - code - src/player/crossfade.ts
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[useHaptics()]] - code - src/components/vibrate.ts
-- [[useHistoryPaused()]] - code - src/data/historyPause.ts
-- [[useIsAdmin()]] - code - src/screens/AdminScreen.tsx
-- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
-- [[useRotateEnter()]] - code - src/components/rotateEnter.ts
-- [[useSession()]] - code - src/data/auth.ts
-- [[variant.ts]] - code - src/data/variant.ts
+- [[BACK]] - code - src/screens/FireplacePlayer.tsx
+- [[BLOWN]] - code - src/screens/FireplacePlayer.tsx
+- [[CANDLES]] - code - src/screens/FireplacePlayer.tsx
+- [[COVER]] - code - src/screens/FireplacePlayer.tsx
+- [[CUT]] - code - src/screens/FireplacePlayer.tsx
+- [[CandleFlame()]] - code - src/screens/FireplacePlayer.tsx
+- [[Door()]] - code - src/screens/FireplacePlayer.tsx
+- [[FACE()]] - code - src/screens/FireplacePlayer.tsx
+- [[FB]] - code - src/screens/FireplacePlayer.tsx
+- [[FLAME]] - code - src/screens/FireplacePlayer.tsx
+- [[FRONT]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplaceNowPlaying()]] - code - src/screens/FireplacePlayer.tsx
+- [[FireplacePlayer.tsx]] - code - src/screens/FireplacePlayer.tsx
+- [[LOGS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOW]] - code - src/screens/FireplacePlayer.tsx
+- [[PILLOWS_AT]] - code - src/screens/FireplacePlayer.tsx
+- [[PillowButton()]] - code - src/screens/FireplacePlayer.tsx
+- [[SkFontT]] - code - src/screens/FireplacePlayer.tsx
+- [[TRACK_1]] - code - src/screens/FireplacePlayer.tsx
+- [[along()]] - code - src/screens/FireplacePlayer.tsx
+- [[at()]] - code - src/screens/FireplacePlayer.tsx
+- [[btn()_2]] - code - src/screens/FireplacePlayer.tsx
+- [[candle()]] - code - src/screens/FireplacePlayer.tsx
+- [[capL()]] - code - src/screens/FireplacePlayer.tsx
+- [[carved()]] - code - src/screens/FireplacePlayer.tsx
+- [[carvedPlain()]] - code - src/screens/FireplacePlayer.tsx
+- [[clock()]] - code - src/screens/FireplacePlayer.tsx
+- [[drop()_1]] - code - src/screens/FireplacePlayer.tsx
+- [[fitLine()]] - code - src/screens/FireplacePlayer.tsx
+- [[flames()]] - code - src/screens/FireplacePlayer.tsx
+- [[getLiveRate()]] - code - src/player/fxEngine.ts
+- [[lacks()]] - code - src/screens/FireplacePlayer.tsx
+- [[readTime()]] - code - src/components/LyricsView.tsx
+- [[ref_assets_cartoon_door_jpg]] - concept
+- [[ref_assets_cartoon_fp_btns_on_png]] - concept
+- [[ref_assets_cartoon_fp_btns_pause_png]] - concept
+- [[ref_assets_cartoon_fp_btns_play_png]] - concept
+- [[ref_assets_cartoon_fp_logs_png]] - concept
+- [[ref_assets_cartoon_fp_room_jpg]] - concept
+- [[ref_assets_fonts_zyxhand_ttf]] - concept
+- [[release()]] - code - src/screens/FireplacePlayer.tsx
+- [[styles_45]] - code - src/screens/FireplacePlayer.tsx
+- [[tear()]] - code - src/screens/FireplacePlayer.tsx
+- [[useNow()]] - code - src/screens/FireplacePlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -61,68 +61,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 33]]
-- 18 edges to [[_COMMUNITY_Community 12]]
-- 16 edges to [[_COMMUNITY_Community 3]]
-- 14 edges to [[_COMMUNITY_Community 19]]
-- 12 edges to [[_COMMUNITY_Community 5]]
-- 11 edges to [[_COMMUNITY_Community 43]]
-- 9 edges to [[_COMMUNITY_Community 74]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 82]]
-- 7 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 108]]
-- 4 edges to [[_COMMUNITY_Community 144]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 122]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 40]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 88]]
 - 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 1]]
 - 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 
 ## Top bridge nodes
-- [[SettingsScreen.tsx]] - degree 111, connects to 39 communities
-- [[SettingsLook.tsx]] - degree 47, connects to 17 communities
-- [[SettingsScreen()]] - degree 49, connects to 16 communities
-- [[useRenderProbe()]] - degree 17, connects to 9 communities
-- [[ProfileEditSheet()]] - degree 16, connects to 9 communities
+- [[FireplacePlayer.tsx]] - degree 72, connects to 20 communities
+- [[FireplaceNowPlaying()]] - degree 34, connects to 11 communities
+- [[getLiveRate()]] - degree 12, connects to 5 communities
+- [[ref_assets_fonts_zyxhand_ttf]] - degree 3, connects to 2 communities
+- [[btn()_2]] - degree 4, connects to 1 community

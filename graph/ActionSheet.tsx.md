@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_18
 ---
 
 # ActionSheet.tsx
@@ -23,7 +23,6 @@ tags:
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Ctx_1]] - `contains` [EXTRACTED]
 - [[CustomBody]] - `contains` [EXTRACTED]
-- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_SHEET]] - `imports` [EXTRACTED]
 - [[ExtraAction]] - `contains` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -65,7 +64,7 @@ tags:
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_3]] - `contains` [EXTRACTED]
+- [[SPRING_1]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SheetAction]] - `contains` [EXTRACTED]
@@ -115,7 +114,7 @@ tags:
 - [[removeFromPlaylist()]] - `imports` [EXTRACTED]
 - [[setToastImpl()]] - `imports` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_34]] - `contains` [EXTRACTED]
+- [[styles_29]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `contains` [EXTRACTED]
@@ -131,4 +130,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_18

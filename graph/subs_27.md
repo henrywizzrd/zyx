@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/alex.ts"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
 community: "Community 9"
-location: "L53"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[alex.ts]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_9

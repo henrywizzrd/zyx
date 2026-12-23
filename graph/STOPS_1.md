@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SoundSheet.tsx"
+source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 54"
-location: "L17"
+community: "Community 5"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_5
 ---
 
 # STOPS
 
 ## Connections
-- [[SoundSheet.tsx]] - `contains` [EXTRACTED]
+- [[DeckSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_5

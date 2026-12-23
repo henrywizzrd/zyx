@@ -1,41 +1,40 @@
 ---
 type: community
-members: 28
+members: 27
 ---
 
 # Community 68
 
-**Members:** 28 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[ArtistPage]] - code - src/nav/Nav.tsx
-- [[Card]] - code - src/music/ytmusic.ts
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
-- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
-- [[FREE]] - code - src/components/MomentsSection.tsx
-- [[GRADS]] - code - src/components/MomentsSection.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[MaskedView_10]] - code - src/components/kit/EdgeFade.tsx
-- [[MomentId]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
-- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[OFFICE]] - code - src/components/MomentsSection.tsx
-- [[STUDENT]] - code - src/components/MomentsSection.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[Slot]] - code - src/components/MomentsSection.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[UserPage]] - code - src/nav/Nav.tsx
-- [[dayFor()]] - code - src/components/MomentsSection.tsx
-- [[saved()]] - code - src/components/MomentsSection.tsx
-- [[slotNow()]] - code - src/components/MomentsSection.tsx
-- [[styles_81]] - code - src/components/MomentsSection.tsx
-- [[useNavStack()]] - code - src/nav/Nav.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DOCK_SPRING]] - code - src/components/dockCollapse.ts
+- [[LENS_1]] - code - src/components/AppleDock.tsx
+- [[MiniLine()]] - code - src/components/AppleDock.tsx
+- [[SNAP_2]] - code - src/components/AppleDock.tsx
+- [[SQUISH_3]] - code - src/components/AppleDock.tsx
+- [[Tab_3]] - code - src/components/AppleDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_1]] - code - src/components/AppleDock.tsx
+- [[beginMotionAny()]] - code - src/components/JankMonitor.tsx
+- [[choose()_1]] - code - src/components/AppleDock.tsx
+- [[dockCollapse]] - code - src/components/dockCollapse.ts
+- [[dockCollapse.ts]] - code - src/components/dockCollapse.ts
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_2]] - code - src/components/AppleDock.tsx
+- [[pick()_7]] - code - src/components/AppleDock.tsx
+- [[setDockCollapsed()]] - code - src/components/dockCollapse.ts
+- [[squish()_2]] - code - src/components/AppleDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[styles_86]] - code - src/components/AppleDock.tsx
+- [[target_2]] - code - src/components/dockCollapse.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,50 +44,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 12]]
-- 14 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 144]]
+- 16 edges to [[_COMMUNITY_Community 22]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[Nav.tsx]] - degree 56, connects to 28 communities
-- [[MomentsSection.tsx]] - degree 48, connects to 21 communities
-- [[MomentsSection()]] - degree 21, connects to 11 communities
-- [[Card]] - degree 8, connects to 6 communities
-- [[EdgeFade.tsx]] - degree 8, connects to 4 communities
+- [[AppleDock.tsx]] - degree 72, connects to 22 communities
+- [[AppleDock()]] - degree 34, connects to 12 communities
+- [[dockCollapse.ts]] - degree 18, connects to 9 communities
+- [[setDockCollapsed()]] - degree 9, connects to 4 communities
+- [[beginMotionAny()]] - degree 7, connects to 2 communities

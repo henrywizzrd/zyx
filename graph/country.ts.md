@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/country.ts"
 type: "code"
-community: "Community 63"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_39
 ---
 
 # country.ts
@@ -38,7 +38,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[regionLabel()]] - `contains` [EXTRACTED]
 - [[setCountry()]] - `contains` [EXTRACTED]
-- [[subs_24]] - `contains` [EXTRACTED]
+- [[subs_10]] - `contains` [EXTRACTED]
 - [[useCountry()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_39

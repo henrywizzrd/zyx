@@ -1,20 +1,19 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 142
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[dot-face()]] - code - src/components/collection/Globe.tsx
+- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
+- [[dot-pop()]] - code - src/components/collection/Globe.tsx
+- [[dot-raise()]] - code - src/components/collection/Globe.tsx
+- [[dot-settle()]] - code - src/components/collection/Globe.tsx
+- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +23,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[public.post_rows()]] - degree 7, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[GlobeHandle]] - degree 7, connects to 2 communities

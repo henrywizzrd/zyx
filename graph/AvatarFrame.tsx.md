@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 78"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_73
 ---
 
 # AvatarFrame.tsx
@@ -54,4 +54,4 @@ tags:
 - [[useFxClock()]] - `imports` [EXTRACTED]
 - [[usesLargeFrame()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_73

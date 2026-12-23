@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 5"
 location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_5
 ---
 
 # EqPage()
@@ -15,7 +15,7 @@ tags:
 - [[Bands()]] - `calls` [EXTRACTED]
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
-- [[Word()]] - `calls` [EXTRACTED]
+- [[Word()_1]] - `calls` [EXTRACTED]
 - [[eqGains()]] - `calls` [EXTRACTED]
 - [[hz()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useEq()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_5

@@ -1,60 +1,62 @@
 ---
 type: community
-members: 47
+members: 49
 ---
 
 # Community 25
 
-**Members:** 47 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
-- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[activeAt]] - code - src/data/applog.ts
-- [[applog.ts]] - code - src/data/applog.ts
-- [[blackBox()]] - code - src/data/applog.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[cacheDel()]] - code - src/data/db.ts
-- [[checkFrameLoop()]] - code - src/data/applog.ts
-- [[chunkKey()]] - code - src/data/applog.ts
-- [[clear()_1]] - code - src/screens/LogScreen.tsx
-- [[clearLog()]] - code - src/data/applog.ts
-- [[crumbs]] - code - src/data/applog.ts
-- [[crumbsWithin()]] - code - src/data/applog.ts
-- [[flushLog()]] - code - src/data/applog.ts
-- [[fmtTime()_1]] - code - src/data/applog.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[installAppLog()]] - code - src/data/applog.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[load()_3]] - code - src/data/applog.ts
-- [[loadDays()]] - code - src/data/applog.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[loop()]] - code - src/data/applog.ts
-- [[markCrash()]] - code - src/data/applog.ts
-- [[musicBusy()]] - code - src/components/AppUpdater.tsx
-- [[notify()]] - code - src/data/applog.ts
-- [[pad()]] - code - src/data/applog.ts
-- [[pending_1]] - code - src/data/applog.ts
-- [[previousSession]] - code - src/data/applog.ts
-- [[pruneDays()]] - code - src/data/applog.ts
-- [[rafAt]] - code - src/data/applog.ts
-- [[rafLoopOn()]] - code - src/data/applog.ts
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[safeJson()]] - code - src/data/applog.ts
-- [[send()_2]] - code - src/data/blackbox.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[startRaf()]] - code - src/data/applog.ts
-- [[stopMusic()]] - code - src/components/AppUpdater.tsx
-- [[subs_8]] - code - src/data/applog.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[wrap()]] - code - src/data/applog.ts
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[Origin]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()_3]] - code - src/screens/WrapScreen.tsx
+- [[setState()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[state]] - code - src/screens/WrapScreen.tsx
+- [[subs_5]] - code - src/screens/WrapScreen.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,66 +66,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 32]]
-- 20 edges to [[_COMMUNITY_Community 49]]
-- 18 edges to [[_COMMUNITY_Community 74]]
-- 16 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 37]]
+- 48 edges to [[_COMMUNITY_Community 66]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 86]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 - 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 105]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 2]]
 - 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[applog.ts]] - degree 114, connects to 51 communities
-- [[AppUpdater.tsx]] - degree 13, connects to 5 communities
-- [[flushLog()]] - degree 12, connects to 4 communities
-- [[blackbox.ts]] - degree 17, connects to 3 communities
-- [[getDayLines()]] - degree 13, connects to 3 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 17 communities
+- [[WrapHost()]] - degree 10, connects to 5 communities
+- [[Cabin()]] - degree 28, connects to 4 communities
+- [[FlyLetter()]] - degree 5, connects to 1 community
+- [[classOf()]] - degree 3, connects to 1 community

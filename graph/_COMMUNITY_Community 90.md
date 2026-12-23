@@ -1,32 +1,30 @@
 ---
 type: community
-members: 19
+members: 17
 ---
 
 # Community 90
 
-**Members:** 19 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
-- [[Hit]] - code - supabase/functions/trending-sync/index.ts
-- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
-- [[admin]] - code - supabase/functions/reset-password/index.ts
-- [[cors]] - code - supabase/functions/reset-password/index.ts
-- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
-- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
-- [[json()]] - code - supabase/functions/reset-password/index.ts
-- [[mask()]] - code - supabase/functions/reset-password/index.ts
-- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
-- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
-- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
-- [[ref_npm_supabase]] - concept
-- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
-- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
-- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
-- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
-- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
-- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
+- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
+- [[Style]] - code - src/components/ThemeShelf.tsx
+- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
+- [[ref_assets_themes_cartoon_dark_webp]] - concept
+- [[ref_assets_themes_cartoon_light_webp]] - concept
+- [[ref_assets_themes_dot_dark_webp]] - concept
+- [[ref_assets_themes_dot_light_webp]] - concept
+- [[ref_assets_themes_glass_dark_webp]] - concept
+- [[ref_assets_themes_glass_light_webp]] - concept
+- [[ref_assets_themes_haze_dark_webp]] - concept
+- [[ref_assets_themes_haze_light_webp]] - concept
+- [[ref_assets_themes_material_dark_webp]] - concept
+- [[ref_assets_themes_material_light_webp]] - concept
+- [[ref_assets_themes_minimal_dark_webp]] - concept
+- [[ref_assets_themes_minimal_light_webp]] - concept
+- [[ref_assets_themes_pop_dark_webp]] - concept
+- [[ref_assets_themes_pop_light_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +32,16 @@ members: 19
 TABLE source_file, type FROM #community/Community_90
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+
+## Top bridge nodes
+- [[ThemeShelf.tsx]] - degree 39, connects to 8 communities

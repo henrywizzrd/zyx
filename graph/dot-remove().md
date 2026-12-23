@@ -1,18 +1,17 @@
 ---
-source_file: "src/music/ytCache.ts"
+source_file: "scripts/ci/player-cache.mjs"
 type: "code"
-community: "Community 105"
-location: "L98"
+community: "Community 101"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_101
 ---
 
 # .remove()
 
 ## Connections
-- [[dot-file()]] - `calls` [EXTRACTED]
-- [[FileCache]] - `method` [EXTRACTED]
+- [[DirCache]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_101

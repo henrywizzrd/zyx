@@ -1,19 +1,19 @@
 ---
-source_file: "src/data/downloads.ts"
+source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 51"
-location: "L282"
+community: "Community 58"
+location: "L502"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_58
 ---
 
 # worker()
 
 ## Connections
-- [[download()]] - `calls` [EXTRACTED]
-- [[downloadAll()]] - `contains` [EXTRACTED]
-- [[emit()_1]] - `calls` [EXTRACTED]
+- [[frame()]] - `calls` [EXTRACTED]
+- [[matchAll()]] - `contains` [EXTRACTED]
+- [[report()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_58

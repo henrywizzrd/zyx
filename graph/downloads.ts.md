@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 51"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_18
 ---
 
 # downloads.ts
@@ -35,7 +35,7 @@ tags:
 - [[downloadProgress()]] - `contains` [EXTRACTED]
 - [[downloadState()]] - `contains` [EXTRACTED]
 - [[downloadedCount()]] - `contains` [EXTRACTED]
-- [[emit()_1]] - `contains` [EXTRACTED]
+- [[emit()]] - `contains` [EXTRACTED]
 - [[fs()_1]] - `contains` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getDownloads()]] - `imports` [EXTRACTED]
@@ -43,12 +43,12 @@ tags:
 - [[isDownloaded()]] - `contains` [EXTRACTED]
 - [[keptCollections.ts]] - `imports_from` [EXTRACTED]
 - [[keyOf]] - `contains` [EXTRACTED]
-- [[known()]] - `contains` [EXTRACTED]
+- [[known()_1]] - `contains` [EXTRACTED]
 - [[knownCovers()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
-- [[listeners_4]] - `contains` [EXTRACTED]
+- [[listeners_3]] - `contains` [EXTRACTED]
 - [[localCover()]] - `contains` [EXTRACTED]
 - [[localUri()]] - `contains` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
@@ -70,4 +70,4 @@ tags:
 - [[useOnlyDownloaded()]] - `contains` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_18

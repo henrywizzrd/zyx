@@ -1,17 +1,18 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_5
 ---
 
 # pages.tsx
 
 ## Connections
+- [[APath_1]] - `contains` [EXTRACTED]
 - [[Band]] - `contains` [EXTRACTED]
 - [[Bands()]] - `contains` [EXTRACTED]
 - [[Cassette()]] - `imports` [EXTRACTED]
@@ -24,29 +25,29 @@ tags:
 - [[EightPage()]] - `contains` [EXTRACTED]
 - [[EqPage()]] - `contains` [EXTRACTED]
 - [[FOOT_H]] - `contains` [EXTRACTED]
+- [[FadePage()]] - `contains` [EXTRACTED]
 - [[HALL_KEYS]] - `imports` [EXTRACTED]
 - [[HallPage()]] - `contains` [EXTRACTED]
 - [[Left()]] - `contains` [EXTRACTED]
 - [[LeftAt()]] - `contains` [EXTRACTED]
 - [[LeftSong()]] - `contains` [EXTRACTED]
 - [[PAGE_H]] - `contains` [EXTRACTED]
-- [[PRESETS]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[SleepKeyLabel()]] - `contains` [EXTRACTED]
 - [[SleepOff()]] - `contains` [EXTRACTED]
 - [[SleepPage()]] - `contains` [EXTRACTED]
 - [[SleepTimer]] - `imports` [EXTRACTED]
+- [[SleepValue()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
 - [[TapeTime()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[Translate]] - `imports` [EXTRACTED]
-- [[Word()]] - `contains` [EXTRACTED]
+- [[Word()_1]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
+- [[at()_3]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
-- [[clock()_2]] - `contains` [EXTRACTED]
+- [[clock()_1]] - `contains` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -54,6 +55,7 @@ tags:
 - [[hz()]] - `contains` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
+- [[ramp()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
@@ -65,14 +67,12 @@ tags:
 - [[setHallLevel()]] - `imports` [EXTRACTED]
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
-- [[sleepMinutes()]] - `imports` [EXTRACTED]
-- [[sleepNote()]] - `contains` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_30]] - `contains` [EXTRACTED]
+- [[styles_64]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_5

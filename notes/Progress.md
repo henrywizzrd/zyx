@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-23, evening)
 
-- `lab` is at `6a516ddd`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
+- `lab` is at `8d4be3e4`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
@@ -20,6 +20,12 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: crossfade length, sleep scale
+
+- `8d4be3e4`: Audio mode has four sound keys and two buttons below, Crossfade and Sleep (layout A of the owner's mocks, "ZYX sound sheet"). Their scale stands in for the speed ruler: `src/components/deck/Scale.tsx`, the needle stays in the middle and the scale is pulled.
+- Crossfade is 0 to 6 s in half seconds: `src/player/crossfade.ts` (key `zyx:crossfadeSec`; the old switch counts as 6 s) and `setCrossfadeSeconds` in `src/music/audioPlayer.ts`, which now times the start itself, so half a second works too. The switch in Settings is gone. It still runs only with the app open, the original sound and normal speed.
+- Checked: web build in all styles, small and sideways, both bundles, and the fade logic with a fake player at 0.5, 1, 3 and 6 s. Not heard on a phone yet.
 
 ### 2026-12-23: one frame for every popup
 

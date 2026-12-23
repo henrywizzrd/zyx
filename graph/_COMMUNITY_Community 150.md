@@ -1,16 +1,17 @@
 ---
 type: community
-members: 3
+members: 4
 ---
 
 # Community 150
 
-**Members:** 3 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[constructor()]] - code - src/music/polyfills.ts
-- [[g_2]] - code - src/music/polyfills.ts
-- [[polyfills.ts]] - code - src/music/polyfills.ts
+- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
+- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
+- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,7 +21,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[polyfills.ts]] - degree 3, connects to 1 community
+- [[UpdateNotice.tsx]] - degree 10, connects to 6 communities
+- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[installedNativeVersion()]] - degree 3, connects to 1 community

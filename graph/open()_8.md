@@ -1,18 +1,19 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 7"
-location: "L48"
+community: "Community 61"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_61
 ---
 
 # open()
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
-- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
+- [[WrapPill()]] - `contains` [EXTRACTED]
+- [[hapticSnap()]] - `calls` [EXTRACTED]
+- [[openWrap()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_61

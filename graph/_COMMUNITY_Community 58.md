@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[LensLook]] - code - src/components/glass/materials.ts
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[show()]] - code - src/components/glass/Lens.tsx
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_22]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[Cached]] - code - src/music/spotifyImport.ts
+- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
+- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
+- [[PfAnswer]] - code - src/music/spotifyImport.ts
+- [[PfData]] - code - src/music/spotifyImport.ts
+- [[PfItem]] - code - src/music/spotifyImport.ts
+- [[PfOp]] - code - src/music/spotifyImport.ts
+- [[SpotifyKind]] - code - src/music/spotifyImport.ts
+- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
+- [[cachedList()]] - code - src/music/spotifyImport.ts
+- [[core()]] - code - src/music/spotifyImport.ts
+- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
+- [[fetchRest()]] - code - src/music/spotifyImport.ts
+- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[fromEmbed()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[norm()_2]] - code - src/music/spotifyImport.ts
+- [[overlap()]] - code - src/music/spotifyImport.ts
+- [[parseRef()]] - code - src/music/spotifyImport.ts
+- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
+- [[queryRe()]] - code - src/music/spotifyImport.ts
+- [[report()_2]] - code - src/music/spotifyImport.ts
+- [[resolveLink()]] - code - src/music/spotifyImport.ts
+- [[score()_1]] - code - src/music/spotifyImport.ts
+- [[splitArtists()]] - code - src/music/spotifyImport.ts
+- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
+- [[versionOf()]] - code - src/music/spotifyImport.ts
+- [[walk()_1]] - code - src/music/spotifyImport.ts
+- [[words()]] - code - src/music/spotifyImport.ts
+- [[worker()_1]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,23 +48,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 37]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
-- [[Lens.tsx]] - degree 20, connects to 5 communities
-- [[engine.ts]] - degree 14, connects to 5 communities
-- [[useGlassEngine()]] - degree 7, connects to 1 community
-- [[Lens()]] - degree 6, connects to 1 community
+- [[spotifyImport.ts]] - degree 49, connects to 9 communities
+- [[fetchSpotifyList()]] - degree 10, connects to 4 communities
+- [[matchAll()]] - degree 6, connects to 2 communities
+- [[score()_1]] - degree 6, connects to 1 community
+- [[fetchEmbed()]] - degree 4, connects to 1 community

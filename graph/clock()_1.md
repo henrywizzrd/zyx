@@ -1,18 +1,20 @@
 ---
-source_file: "src/screens/FireplacePlayer.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 17"
-location: "L192"
+community: "Community 5"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_5
 ---
 
 # clock()
 
 ## Connections
-- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
-- [[FireplacePlayer.tsx]] - `contains` [EXTRACTED]
+- [[SleepPage()]] - `calls` [EXTRACTED]
+- [[SleepValue()]] - `calls` [EXTRACTED]
+- [[TapeTime()]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_5

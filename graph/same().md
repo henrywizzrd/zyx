@@ -12,7 +12,7 @@ tags:
 # same()
 
 ## Connections
-- [[band()_1]] - `indirect_call` [INFERRED]
+- [[band()]] - `indirect_call` [INFERRED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 - [[buildBeach()]] - `indirect_call` [INFERRED]
 

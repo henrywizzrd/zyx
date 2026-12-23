@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/homeData.ts"
 type: "code"
-community: "Community 41"
+community: "Community 4"
 location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_4
 ---
 
 # artistRefKey()
@@ -21,4 +21,4 @@ tags:
 - [[readCovers()]] - `calls` [EXTRACTED]
 - [[useArtistRefs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_4

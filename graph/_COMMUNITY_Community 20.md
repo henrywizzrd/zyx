@@ -1,62 +1,69 @@
 ---
 type: community
-members: 49
+members: 56
 ---
 
 # Community 20
 
-**Members:** 49 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[DOCK_THICKNESS]] - code - src/components/layout.ts
-- [[DockIcon()]] - code - src/components/FloatingDock.tsx
-- [[DropPreview()]] - code - src/components/DropPreview.tsx
-- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
-- [[Edge]] - code - src/theme/types.ts
-- [[FULL_LENGTH]] - code - src/components/layout.ts
-- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
-- [[FloatingDock.tsx]] - code - src/components/FloatingDock.tsx
-- [[ICONS]] - code - src/components/FloatingDock.tsx
-- [[LiveAnchor]] - code - src/components/useDraggable.ts
-- [[MP_ALBUM]] - code - src/components/layout.ts
-- [[MP_BUTTON]] - code - src/components/layout.ts
-- [[MP_GAP]] - code - src/components/layout.ts
-- [[MP_PADDING]] - code - src/components/layout.ts
-- [[MiniAnchor]] - code - src/theme/types.ts
-- [[MiniRect]] - code - src/components/layout.ts
-- [[Origin_1]] - code - src/components/FloatingDock.tsx
-- [[PlayerItem()]] - code - src/components/FloatingDock.tsx
-- [[Position]] - code - src/theme/types.ts
-- [[Rect]] - code - src/components/layout.ts
-- [[Rect_1]] - code - src/components/useDraggable.ts
-- [[STACK_GAP]] - code - src/components/layout.ts
-- [[Target]] - code - src/components/useDraggable.ts
-- [[clamp()_1]] - code - src/components/layout.ts
-- [[computeLayout()]] - code - src/components/layout.ts
-- [[detach()]] - code - src/components/FloatingDock.tsx
-- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
-- [[dockCell()]] - code - src/components/layout.ts
-- [[dockRect()]] - code - src/components/layout.ts
-- [[dockSize()]] - code - src/components/layout.ts
-- [[edgeVertical()]] - code - src/components/layout.ts
-- [[fit()]] - code - src/components/layout.ts
-- [[isVertical()]] - code - src/components/layout.ts
-- [[layout.ts]] - code - src/components/layout.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
-- [[miniSize()]] - code - src/components/layout.ts
-- [[open()_4]] - code - src/components/FloatingDock.tsx
-- [[out()]] - code - src/components/layout.ts
-- [[place()]] - code - src/components/layout.ts
-- [[ref_react_native_safe_area_context]] - concept
-- [[resolveMini()]] - code - src/components/layout.ts
-- [[styles_33]] - code - src/components/FloatingDock.tsx
-- [[targetAnchor()]] - code - src/components/layout.ts
-- [[useDrag()]] - code - src/player/PlayerProvider.tsx
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
-- [[withAlpha()_2]] - code - src/components/FloatingDock.tsx
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[HeardItem]] - code - src/data/db.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_3]] - code - src/data/mock.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[PlayContext]] - code - src/data/db.ts
+- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[RecentItem]] - code - src/data/db.ts
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TABS]] - code - src/components/search/SearchDiscover.tsx
+- [[TTL]] - code - src/data/homeData.ts
+- [[Tab]] - code - src/components/search/SearchDiscover.tsx
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getRecent()]] - code - src/data/db.ts
+- [[go()]] - code - src/components/search/SearchDiscover.tsx
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[loadTrending()]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[madeForYou]] - code - src/data/mock.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[open()_3]] - code - src/screens/openContext.ts
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[play()_1]] - code - src/components/AlexBubble.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()]] - code - src/data/homeData.ts
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_34]] - code - src/components/search/SearchDiscover.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,65 +73,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 98]]
-- 14 edges to [[_COMMUNITY_Community 23]]
-- 12 edges to [[_COMMUNITY_Community 3]]
-- 11 edges to [[_COMMUNITY_Community 69]]
-- 11 edges to [[_COMMUNITY_Community 112]]
-- 10 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 43]]
+- 56 edges to [[_COMMUNITY_Community 4]]
+- 32 edges to [[_COMMUNITY_Community 11]]
+- 29 edges to [[_COMMUNITY_Community 24]]
+- 21 edges to [[_COMMUNITY_Community 23]]
+- 16 edges to [[_COMMUNITY_Community 13]]
+- 14 edges to [[_COMMUNITY_Community 1]]
+- 13 edges to [[_COMMUNITY_Community 21]]
+- 11 edges to [[_COMMUNITY_Community 10]]
+- 10 edges to [[_COMMUNITY_Community 18]]
+- 9 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 65]]
+- 7 edges to [[_COMMUNITY_Community 69]]
+- 7 edges to [[_COMMUNITY_Community 58]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 48]]
 - 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[FloatingDock.tsx]] - degree 86, connects to 36 communities
-- [[ref_react_native_safe_area_context]] - degree 35, connects to 24 communities
-- [[layout.ts]] - degree 47, connects to 13 communities
-- [[useDraggable.ts]] - degree 36, connects to 12 communities
-- [[FloatingDock()]] - degree 17, connects to 8 communities
+- [[mock.ts]] - degree 44, connects to 23 communities
+- [[Track]] - degree 45, connects to 22 communities
+- [[lazy.ts]] - degree 40, connects to 21 communities
+- [[ytmusic()]] - degree 53, connects to 16 communities
+- [[SearchDiscover.tsx]] - degree 54, connects to 15 communities

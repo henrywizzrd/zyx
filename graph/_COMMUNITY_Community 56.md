@@ -1,45 +1,44 @@
 ---
 type: community
-members: 32
+members: 31
 ---
 
 # Community 56
 
-**Members:** 32 nodes
+**Members:** 31 nodes
 
 ## Members
-- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
-- [[Box()_1]] - code - src/components/drawer/visuals.tsx
-- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
-- [[GlassNow()]] - code - src/components/Glass.tsx
-- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
-- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Icon]] - code - src/components/AccountDrawer.tsx
-- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
-- [[Pic()_2]] - code - src/components/drawer/visuals.tsx
-- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
-- [[Sweep()_1]] - code - src/components/AccountDrawer.tsx
-- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
-- [[VisualLook]] - code - src/components/drawer/visuals.tsx
-- [[card()_2]] - code - src/components/AccountDrawer.tsx
-- [[close()_5]] - code - src/components/AccountDrawer.tsx
-- [[drawerDim]] - code - src/components/AccountDrawer.tsx
-- [[drawerShift]] - code - src/components/AccountDrawer.tsx
-- [[fade()]] - code - src/components/AccountDrawer.tsx
-- [[finish()_4]] - code - src/components/AccountDrawer.tsx
-- [[go()_1]] - code - src/components/AccountDrawer.tsx
-- [[hasAppleGlass]] - code - src/components/Glass.tsx
-- [[mini()_1]] - code - src/components/AccountDrawer.tsx
-- [[onDeactivate()_3]] - code - src/components/AccountDrawer.tsx
-- [[onUpdate()_3]] - code - src/components/AccountDrawer.tsx
-- [[pushSubs]] - code - src/components/AccountDrawer.tsx
-- [[row()_6]] - code - src/components/AccountDrawer.tsx
-- [[see()]] - code - src/components/AccountDrawer.tsx
-- [[styles_69]] - code - src/components/AccountDrawer.tsx
-- [[subs_21]] - code - src/components/AccountDrawer.tsx
-- [[tile()_2]] - code - src/components/AccountDrawer.tsx
-- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[JankMonitor()]] - code - src/components/JankMonitor.tsx
+- [[JankMonitor.tsx]] - code - src/components/JankMonitor.tsx
+- [[M_1]] - code - src/components/JankMonitor.tsx
+- [[P_1]] - code - src/components/JankMonitor.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[TIMER]] - code - src/components/jsTimers.ts
+- [[checkFrameLoop()]] - code - src/data/applog.ts
+- [[crumbsWithin()]] - code - src/data/applog.ts
+- [[getLogContext()]] - code - src/data/applog.ts
+- [[goLive()]] - code - src/screens/LiveTabScreen.tsx
+- [[heapMB()]] - code - src/components/JankMonitor.tsx
+- [[jsTimers.ts]] - code - src/components/jsTimers.ts
+- [[justResumed()]] - code - src/data/applog.ts
+- [[lastTick]] - code - src/components/jsTimers.ts
+- [[log()]] - code - src/data/applog.ts
+- [[loop()_1]] - code - src/data/applog.ts
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[marks]] - code - src/components/JankMonitor.tsx
+- [[notify()]] - code - src/data/applog.ts
+- [[open()_7]] - code - src/components/AlexBubble.tsx
+- [[perfFlush()]] - code - src/components/JankMonitor.tsx
+- [[rafLoopOn()]] - code - src/data/applog.ts
+- [[recent()_1]] - code - src/components/JankMonitor.tsx
+- [[report()]] - code - src/components/glass/GlassLayer.tsx
+- [[report()_1]] - code - src/components/JankMonitor.tsx
+- [[setLogContext()]] - code - src/data/applog.ts
+- [[setPerfInfo()]] - code - src/components/JankMonitor.tsx
+- [[timerTick()]] - code - src/components/jsTimers.ts
+- [[useRenderProbe()]] - code - src/components/JankMonitor.tsx
+- [[wakeTimers()]] - code - src/components/jsTimers.ts
+- [[winStart]] - code - src/components/JankMonitor.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,44 +48,74 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 103]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 83]]
+- 19 edges to [[_COMMUNITY_Community 60]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 37]]
+- 8 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 54]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 70]]
+- 5 edges to [[_COMMUNITY_Community 69]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 1]]
 - 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 124]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 79]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 123]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 150]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 121]]
 
 ## Top bridge nodes
-- [[AccountDrawer.tsx]] - degree 80, connects to 33 communities
-- [[AccountDrawer()]] - degree 39, connects to 16 communities
-- [[visuals.tsx]] - degree 14, connects to 4 communities
-- [[tile()_2]] - degree 7, connects to 3 communities
-- [[mini()_1]] - degree 6, connects to 3 communities
+- [[log()]] - degree 161, connects to 60 communities
+- [[JankMonitor.tsx]] - degree 45, connects to 13 communities
+- [[useRenderProbe()]] - degree 17, connects to 6 communities
+- [[getLogContext()]] - degree 9, connects to 3 communities
+- [[jsTimers.ts]] - degree 9, connects to 3 communities

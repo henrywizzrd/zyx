@@ -1,31 +1,29 @@
 ---
 type: community
-members: 18
+members: 16
 ---
 
 # Community 94
 
-**Members:** 18 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[Card_1]] - code - src/components/ThemeShelf.tsx
-- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
-- [[Style]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
-- [[ref_assets_themes_cartoon_dark_webp]] - concept
-- [[ref_assets_themes_cartoon_light_webp]] - concept
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_glass_dark_webp]] - concept
-- [[ref_assets_themes_glass_light_webp]] - concept
-- [[ref_assets_themes_haze_dark_webp]] - concept
-- [[ref_assets_themes_haze_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[ref_assets_themes_pop_dark_webp]] - concept
-- [[ref_assets_themes_pop_light_webp]] - concept
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_104]] - code - src/screens/onboarding/GenresStep.tsx
+- [[toggle()_4]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,21 +33,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 11 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[ThemeShelf.tsx]] - degree 39, connects to 14 communities
-- [[Card_1]] - degree 3, connects to 2 communities
+- [[GenresStep.tsx]] - degree 24, connects to 6 communities
+- [[GenresStep()]] - degree 15, connects to 3 communities
+- [[toggle()_4]] - degree 3, connects to 1 community
+- [[Pill()_1]] - degree 3, connects to 1 community

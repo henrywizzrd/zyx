@@ -1,58 +1,60 @@
 ---
 type: community
-members: 45
+members: 47
 ---
 
 # Community 26
 
-**Members:** 45 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
-- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
-- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
-- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
-- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
-- [[anon]] - code
-- [[host]] - code
-- [[m]] - code
-- [[me_1]] - code
-- [[pl]] - code
-- [[pos]] - code
-- [[prev]] - code
-- [[public.create_room()]] - code - supabase/015_music_rooms.sql
-- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.end_room()]] - code - supabase/015_music_rooms.sql
-- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
-- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()]] - code - supabase/015_music_rooms.sql
-- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
-- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
-- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
-- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
-- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
-- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
-- [[public.room_json()]] - code - supabase/015_music_rooms.sql
-- [[public.room_members]] - code - supabase/015_music_rooms.sql
-- [[public.room_messages]] - code - supabase/015_music_rooms.sql
-- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
-- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
-- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
-- [[public.rooms]] - code - supabase/015_music_rooms.sql
-- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
-- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
-- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
-- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
-- [[r]] - code
-- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
-- [[room_members_seen]] - code - supabase/015_music_rooms.sql
-- [[room_messages_room]] - code - supabase/015_music_rooms.sql
-- [[room_messages_user]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
-- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
-- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
-- [[row_3]] - code
+- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
+- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
+- [[Btn()_1]] - code - src/screens/VinylPlayer.tsx
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
+- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
+- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
+- [[Frost()]] - code - src/screens/VinylPlayer.tsx
+- [[Geo]] - code - src/screens/VinylPlayer.tsx
+- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
+- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
+- [[MOVE]] - code - src/screens/VinylPlayer.tsx
+- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
+- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
+- [[Shape()]] - code - src/components/PlayerIcons.tsx
+- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
+- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
+- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
+- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
+- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
+- [[bar()_1]] - code - src/components/PlayerIcons.tsx
+- [[build()_2]] - code - src/theme/effects/discImage.ts
+- [[discImage()]] - code - src/theme/effects/discImage.ts
+- [[discImage.ts]] - code - src/theme/effects/discImage.ts
+- [[discImageCached()]] - code - src/theme/effects/discImage.ts
+- [[discOpen]] - code - src/screens/VinylPlayer.tsx
+- [[discPad]] - code - src/theme/effects/discImage.ts
+- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
+- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
+- [[k()]] - code - src/screens/VinylPlayer.tsx
+- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
+- [[mem_3]] - code - src/theme/effects/discImage.ts
+- [[mix()]] - code - src/screens/VinylPlayer.tsx
+- [[pending_1]] - code - src/theme/effects/discImage.ts
+- [[ref_shopify_react_native_skia]] - concept
+- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
+- [[styles_44]] - code - src/screens/VinylPlayer.tsx
+- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
+- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
+- [[tri()]] - code - src/components/PlayerIcons.tsx
+- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
+- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,14 +64,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 118]]
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 114]]
+- 19 edges to [[_COMMUNITY_Community 19]]
+- 17 edges to [[_COMMUNITY_Community 2]]
+- 15 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 71]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 77]]
 
 ## Top bridge nodes
-- [[anon]] - degree 7, connects to 3 communities
-- [[public.rooms]] - degree 25, connects to 2 communities
-- [[015_music_rooms.sql]] - degree 27, connects to 1 community
-- [[public.room_members]] - degree 17, connects to 1 community
-- [[public.room_messages]] - degree 12, connects to 1 community
+- [[VinylPlayer.tsx]] - degree 74, connects to 18 communities
+- [[ref_shopify_react_native_skia]] - degree 28, connects to 16 communities
+- [[VinylPlayer]] - degree 23, connects to 6 communities
+- [[PlayerIcons.tsx]] - degree 21, connects to 6 communities
+- [[PlayPauseGlyph()]] - degree 16, connects to 4 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 57"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_57
 ---
 
 # SleepBody()
@@ -17,10 +17,10 @@ tags:
 - [[Ruler]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[clock()]] - `calls` [EXTRACTED]
+- [[clock()_2]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports` [EXTRACTED]
 - [[useSleepTimerSheet()]] - `indirect_call` [INFERRED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -35,7 +35,7 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[schedule()]] - `contains` [EXTRACTED]
-- [[set()_1]] - `contains` [EXTRACTED]
+- [[set()]] - `contains` [EXTRACTED]
 - [[useBackOnline()]] - `contains` [EXTRACTED]
 - [[useOffline()]] - `contains` [EXTRACTED]
 

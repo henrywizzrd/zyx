@@ -1,92 +1,95 @@
 ---
 type: community
-members: 79
+members: 82
 ---
 
 # Community 3
 
-**Members:** 79 nodes
+**Members:** 82 nodes
 
 ## Members
-- [[dot-onClose()_2]] - code - src/components/QueueSheet.tsx
-- [[dot-onPress()_4]] - code - src/components/PlaylistRows.tsx
-- [[AmbientEffect()]] - code - src/components/AmbientLayer.tsx
-- [[AmbientLayer.tsx]] - code - src/components/AmbientLayer.tsx
-- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
-- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
-- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[DOWN]] - code - src/components/Tap.tsx
-- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[Foot()]] - code - src/components/kit/ToonBlock.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[Lazy()]] - code - src/nav/lazyScreen.tsx
-- [[MaskedView_5]] - code - src/components/QueueSheet.tsx
-- [[Modal()]] - code - src/components/kit/Modal.tsx
-- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
-- [[OfflineBanner.tsx]] - code - src/components/OfflineBanner.tsx
-- [[PICK_W]] - code - src/components/kit/PickCard.tsx
-- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
-- [[PlaylistRowItem]] - code - src/components/PlaylistRows.tsx
-- [[PlaylistRows.tsx]] - code - src/components/PlaylistRows.tsx
-- [[PressScaleCtx]] - code - src/components/pressScale.ts
-- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
-- [[Props_4]] - code - src/components/kit/Blur.tsx
-- [[Props_5]] - code - src/components/Tap.tsx
-- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
-- [[RISE]] - code - src/components/Tap.tsx
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[SPRING_4]] - code - src/components/QueueSheet.tsx
-- [[SQUISH_2]] - code - src/components/Tap.tsx
-- [[SearchRail.tsx]] - code - src/components/search/SearchRail.tsx
-- [[Sheet()_1]] - code - src/components/QueueSheet.tsx
-- [[SheetProps]] - code - src/components/QueueSheet.tsx
-- [[TOON_SINK]] - code - src/components/pressScale.ts
-- [[Tap.tsx]] - code - src/components/Tap.tsx
-- [[TapHaptic]] - code - src/components/Tap.tsx
-- [[TapKind]] - code - src/components/Tap.tsx
-- [[ToonBlock.tsx]] - code - src/components/kit/ToonBlock.tsx
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[closed()]] - code - src/components/AudioModeSheet.tsx
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[dayOf()]] - code - src/components/QueueSheet.tsx
-- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
-- [[fresh()]] - code - src/player/PlayerProvider.tsx
-- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
-- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
-- [[onBegin()]] - code - src/components/QueueSheet.tsx
-- [[onDeactivate()_1]] - code - src/components/QueueSheet.tsx
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[onUpdate()_1]] - code - src/components/QueueSheet.tsx
-- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
-- [[openListeners]] - code - src/components/QueueSheet.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[pressScale.ts]] - code - src/components/pressScale.ts
-- [[ref_expo_blur]] - concept
-- [[ref_react]] - concept
-- [[ref_react_native]] - concept
-- [[row()_1]] - code - src/components/QueueSheet.tsx
-- [[seg()_1]] - code - src/components/QueueSheet.tsx
-- [[setShown()]] - code - src/components/AudioModeSheet.tsx
-- [[skinMode]] - code - src/theme/skin.ts
-- [[styles_41]] - code - src/components/AppGateLock.tsx
-- [[styles_42]] - code - src/components/kit/PickCard.tsx
-- [[styles_43]] - code - src/components/OfflineBanner.tsx
-- [[styles_44]] - code - src/components/PlaylistRows.tsx
-- [[styles_45]] - code - src/components/ProfileEditSheet.tsx
-- [[styles_46]] - code - src/components/QueueSheet.tsx
-- [[styles_47]] - code - src/components/search/SearchRail.tsx
-- [[subs_10]] - code - src/components/AudioModeSheet.tsx
-- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
-- [[useShown()]] - code - src/components/AudioModeSheet.tsx
-- [[windowUp()]] - code - src/components/touchWatch.ts
+- [[ACCENTS]] - code - src/theme/accents.ts
+- [[ACircle]] - code - src/screens/HaloPlayer.tsx
+- [[APath]] - code - src/screens/HaloPlayer.tsx
+- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
+- [[DARK]] - code - src/screens/MinimalPlayer.tsx
+- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
+- [[EASY]] - code - src/screens/FramePlayer.tsx
+- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
+- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
+- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
+- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
+- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
+- [[Hsl]] - code - src/screens/FramePlayer.tsx
+- [[LIGHT]] - code - src/screens/MinimalPlayer.tsx
+- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
+- [[MOVE_2]] - code - src/screens/HaloPlayer.tsx
+- [[MOVE_3]] - code - src/screens/MinimalPlayer.tsx
+- [[MaskedView_8]] - code - src/screens/HaloPlayer.tsx
+- [[MinimalNowPlaying()]] - code - src/screens/MinimalPlayer.tsx
+- [[MinimalPlayer.tsx]] - code - src/screens/MinimalPlayer.tsx
+- [[Pal_1]] - code - src/screens/HaloPlayer.tsx
+- [[Pal_2]] - code - src/screens/MinimalPlayer.tsx
+- [[Ring]] - code - src/screens/HaloPlayer.tsx
+- [[Scene]] - code - src/screens/FramePlayer.tsx
+- [[Slider()]] - code - src/components/Slider.tsx
+- [[Status_1]] - code - src/music/lyrics.ts
+- [[TimeText]] - code - src/screens/HaloPlayer.tsx
+- [[Timeline]] - code - src/screens/MinimalPlayer.tsx
+- [[Times]] - code - src/screens/FramePlayer.tsx
+- [[Volume]] - code - src/screens/HaloPlayer.tsx
+- [[Volume_1]] - code - src/screens/MinimalPlayer.tsx
+- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
+- [[at()_1]] - code - src/components/Slider.tsx
+- [[at()_2]] - code - src/screens/FramePlayer.tsx
+- [[cache_4]] - code - src/music/lyrics.ts
+- [[change()]] - code - src/components/Slider.tsx
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[commit()]] - code - src/components/Slider.tsx
+- [[corner()]] - code - src/screens/HaloPlayer.tsx
+- [[css()_1]] - code - src/screens/FramePlayer.tsx
+- [[dots()_1]] - code - src/components/Slider.tsx
+- [[f()_5]] - code - src/screens/FramePlayer.tsx
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fmt()_2]] - code - src/screens/FramePlayer.tsx
+- [[fmt()_3]] - code - src/screens/HaloPlayer.tsx
+- [[fmt()_4]] - code - src/screens/MinimalPlayer.tsx
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[gap()]] - code - src/screens/MinimalPlayer.tsx
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[hold()]] - code - src/components/Slider.tsx
+- [[icon()]] - code - src/screens/MinimalPlayer.tsx
+- [[inflight_1]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lineWidth()]] - code - src/screens/FramePlayer.tsx
+- [[lum()_3]] - code - src/screens/FramePlayer.tsx
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[onInk()]] - code - src/screens/HaloPlayer.tsx
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
+- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
+- [[round()]] - code - src/screens/HaloPlayer.tsx
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
+- [[set()_1]] - code - src/components/Slider.tsx
+- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[small()]] - code - src/screens/FramePlayer.tsx
+- [[step()]] - code - src/screens/FramePlayer.tsx
+- [[styles_46]] - code - src/screens/FramePlayer.tsx
+- [[styles_47]] - code - src/screens/HaloPlayer.tsx
+- [[styles_48]] - code - src/screens/MinimalPlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[tile()_3]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_2]] - code - src/screens/FramePlayer.tsx
+- [[toRgb()_1]] - code - src/screens/FramePlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[useLyrics()]] - code - src/music/lyrics.ts
+- [[usePal()]] - code - src/screens/HaloPlayer.tsx
+- [[usePlayerActive()]] - code - src/components/PlayerTransition.tsx
+- [[useProgress()]] - code - src/player/PlayerProvider.tsx
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -96,115 +99,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 52 edges to [[_COMMUNITY_Community 1]]
-- 45 edges to [[_COMMUNITY_Community 5]]
-- 37 edges to [[_COMMUNITY_Community 19]]
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 23 edges to [[_COMMUNITY_Community 33]]
-- 20 edges to [[_COMMUNITY_Community 8]]
-- 17 edges to [[_COMMUNITY_Community 11]]
-- 16 edges to [[_COMMUNITY_Community 28]]
-- 16 edges to [[_COMMUNITY_Community 39]]
-- 16 edges to [[_COMMUNITY_Community 6]]
-- 15 edges to [[_COMMUNITY_Community 110]]
-- 15 edges to [[_COMMUNITY_Community 12]]
-- 15 edges to [[_COMMUNITY_Community 15]]
-- 15 edges to [[_COMMUNITY_Community 16]]
-- 15 edges to [[_COMMUNITY_Community 65]]
-- 13 edges to [[_COMMUNITY_Community 30]]
-- 12 edges to [[_COMMUNITY_Community 92]]
-- 12 edges to [[_COMMUNITY_Community 10]]
-- 12 edges to [[_COMMUNITY_Community 83]]
-- 12 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 99]]
-- 11 edges to [[_COMMUNITY_Community 23]]
-- 11 edges to [[_COMMUNITY_Community 70]]
-- 10 edges to [[_COMMUNITY_Community 56]]
-- 10 edges to [[_COMMUNITY_Community 75]]
-- 10 edges to [[_COMMUNITY_Community 67]]
-- 10 edges to [[_COMMUNITY_Community 47]]
-- 9 edges to [[_COMMUNITY_Community 18]]
-- 9 edges to [[_COMMUNITY_Community 86]]
-- 9 edges to [[_COMMUNITY_Community 98]]
-- 9 edges to [[_COMMUNITY_Community 37]]
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 8 edges to [[_COMMUNITY_Community 21]]
-- 8 edges to [[_COMMUNITY_Community 87]]
-- 8 edges to [[_COMMUNITY_Community 44]]
-- 8 edges to [[_COMMUNITY_Community 95]]
-- 8 edges to [[_COMMUNITY_Community 80]]
-- 8 edges to [[_COMMUNITY_Community 59]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 54]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 85]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 7 edges to [[_COMMUNITY_Community 62]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 32]]
+- 36 edges to [[_COMMUNITY_Community 2]]
+- 27 edges to [[_COMMUNITY_Community 29]]
+- 21 edges to [[_COMMUNITY_Community 19]]
+- 19 edges to [[_COMMUNITY_Community 10]]
+- 19 edges to [[_COMMUNITY_Community 31]]
+- 15 edges to [[_COMMUNITY_Community 26]]
+- 11 edges to [[_COMMUNITY_Community 63]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 20]]
+- 8 edges to [[_COMMUNITY_Community 0]]
 - 6 edges to [[_COMMUNITY_Community 24]]
-- 6 edges to [[_COMMUNITY_Community 96]]
-- 6 edges to [[_COMMUNITY_Community 88]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 25]]
-- 5 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 97]]
-- 5 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 61]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 122]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 123]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 144]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 32]]
 - 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 94]]
-- 3 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[ref_react]] - degree 235, connects to 96 communities
-- [[ref_react_native]] - degree 211, connects to 94 communities
-- [[Tap.tsx]] - degree 119, connects to 56 communities
-- [[skinMode]] - degree 50, connects to 36 communities
-- [[QueueSheet.tsx]] - degree 62, connects to 27 communities
+- [[HaloPlayer.tsx]] - degree 82, connects to 28 communities
+- [[MinimalPlayer.tsx]] - degree 61, connects to 24 communities
+- [[FramePlayer.tsx]] - degree 71, connects to 19 communities
+- [[HaloNowPlaying()]] - degree 32, connects to 14 communities
+- [[MinimalNowPlaying()]] - degree 28, connects to 14 communities

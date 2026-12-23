@@ -1,18 +1,17 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 18"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_5
 ---
 
 # DeckSheet.tsx
 
 ## Connections
-- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[DeckKey()]] - `contains` [EXTRACTED]
 - [[DeckLook]] - `imports` [EXTRACTED]
@@ -22,7 +21,11 @@ tags:
 - [[EightPage()]] - `imports` [EXTRACTED]
 - [[EqKind]] - `imports` [EXTRACTED]
 - [[EqPage()]] - `imports` [EXTRACTED]
+- [[FADE]] - `contains` [EXTRACTED]
+- [[FADE_MAX]] - `imports` [EXTRACTED]
+- [[FADE_STEP]] - `imports` [EXTRACTED]
 - [[FOOT_H]] - `imports` [EXTRACTED]
+- [[FadePage()]] - `imports` [EXTRACTED]
 - [[FxSpeed]] - `imports` [EXTRACTED]
 - [[HallPage()]] - `imports` [EXTRACTED]
 - [[LabelStyle]] - `contains` [EXTRACTED]
@@ -30,12 +33,17 @@ tags:
 - [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
 - [[PAGE_H]] - `imports` [EXTRACTED]
 - [[Ruler()]] - `contains` [EXTRACTED]
-- [[STOPS]] - `contains` [EXTRACTED]
+- [[SLEEP]] - `contains` [EXTRACTED]
+- [[STOPS_1]] - `contains` [EXTRACTED]
+- [[Scale()]] - `imports` [EXTRACTED]
+- [[Scale.tsx]] - `imports_from` [EXTRACTED]
+- [[ScaleSpec]] - `imports` [EXTRACTED]
 - [[Sea]] - `imports` [EXTRACTED]
 - [[Sea.tsx]] - `imports_from` [EXTRACTED]
-- [[SleepKeyLabel()]] - `imports` [EXTRACTED]
+- [[SideButton()]] - `contains` [EXTRACTED]
 - [[SleepOff()]] - `imports` [EXTRACTED]
 - [[SleepPage()]] - `imports` [EXTRACTED]
+- [[SleepValue()]] - `imports` [EXTRACTED]
 - [[SnowCap]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
@@ -46,7 +54,9 @@ tags:
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
 - [[WATER_DEFAULT]] - `imports` [EXTRACTED]
-- [[Word()]] - `imports` [EXTRACTED]
+- [[Word()_1]] - `imports` [EXTRACTED]
+- [[cancelSleepTimer()]] - `imports` [EXTRACTED]
+- [[crossfade.ts]] - `imports_from` [EXTRACTED]
 - [[deckLook()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -65,16 +75,18 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[resetHall()]] - `imports` [EXTRACTED]
+- [[setCrossfade()]] - `imports` [EXTRACTED]
 - [[setDepth()]] - `imports` [EXTRACTED]
 - [[setEqKind()]] - `imports` [EXTRACTED]
 - [[setEqOn()]] - `imports` [EXTRACTED]
 - [[setFxMode()]] - `imports` [EXTRACTED]
 - [[setFxSpeed()]] - `imports` [EXTRACTED]
+- [[sleepLeftMinutes()]] - `imports` [EXTRACTED]
 - [[sleepMinutes()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_29]] - `contains` [EXTRACTED]
-- [[useActionSheet()]] - `imports` [EXTRACTED]
+- [[styles_63]] - `contains` [EXTRACTED]
+- [[useCrossfade()]] - `imports` [EXTRACTED]
 - [[useDepth()]] - `imports` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
@@ -83,4 +95,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_5

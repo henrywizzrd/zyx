@@ -1,46 +1,45 @@
 ---
 type: community
-members: 33
+members: 32
 ---
 
 # Community 54
 
-**Members:** 33 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[Label()_2]] - code - src/components/SoundSheet.tsx
-- [[STOPS_1]] - code - src/components/SoundSheet.tsx
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepTile()]] - code - src/components/SoundSheet.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[SoundSheet.tsx]] - code - src/components/SoundSheet.tsx
-- [[SoundSheetBody()]] - code - src/components/SoundSheet.tsx
-- [[Tile()_1]] - code - src/components/SoundSheet.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[emit()_2]] - code - src/player/sleepTimer.ts
-- [[fxLogText()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[scheduleCommit()]] - code - src/player/fxEngine.ts
-- [[segment()]] - code - src/components/SoundSheet.tsx
-- [[setEqOn()]] - code - src/player/fxEngine.ts
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setFxMode()]] - code - src/player/fxEngine.ts
-- [[setFxSpeed()]] - code - src/player/fxEngine.ts
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_2]] - code - src/player/sleepTimer.ts
-- [[stopLabel()]] - code - src/components/SoundSheet.tsx
-- [[subs_18]] - code - src/player/sleepTimer.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[BackContext]] - code - src/nav/SwipeBack.tsx
+- [[DUR]] - code - src/theme/motion.ts
+- [[EASE_SHEET]] - code - src/theme/motion.ts
+- [[EnteredContext]] - code - src/nav/SwipeBack.tsx
+- [[FadeLayer()]] - code - src/nav/SwipeBack.tsx
+- [[MotionCache()]] - code - src/nav/motion.tsx
+- [[SHEET_R]] - code - src/nav/SwipeBack.tsx
+- [[SLIDE]] - code - src/nav/SwipeBack.tsx
+- [[SPRING_FLICK]] - code - src/theme/motion.ts
+- [[SPRING_SETTLE]] - code - src/theme/motion.ts
+- [[SheetShade()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack()]] - code - src/nav/SwipeBack.tsx
+- [[SwipeBack.tsx]] - code - src/nav/SwipeBack.tsx
+- [[Who]] - code - src/nav/motion.tsx
+- [[finish()_5]] - code - src/nav/SwipeBack.tsx
+- [[leaveWorklet()]] - code - src/nav/SwipeBack.tsx
+- [[motion.ts]] - code - src/theme/motion.ts
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[onActivate()]] - code - src/nav/SwipeBack.tsx
+- [[onDeactivate()_3]] - code - src/nav/SwipeBack.tsx
+- [[onUpdate()_3]] - code - src/nav/SwipeBack.tsx
+- [[popIn()_1]] - code - src/theme/motion.ts
+- [[popOut()]] - code - src/theme/motion.ts
+- [[setSliding()]] - code - src/nav/motion.tsx
+- [[styles_72]] - code - src/nav/SwipeBack.tsx
+- [[subs_19]] - code - src/nav/motion.tsx
+- [[subscribe()_3]] - code - src/nav/motion.tsx
+- [[swipeLog()]] - code - src/nav/SwipeBack.tsx
+- [[timing]] - code - src/theme/motion.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[useSliding()]] - code - src/nav/motion.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,34 +49,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 18]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 21]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 134]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 16 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 104]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[SoundSheet.tsx]] - degree 41, connects to 15 communities
-- [[showToast()]] - degree 14, connects to 9 communities
-- [[sleepTimerSheet.ts]] - degree 20, connects to 8 communities
-- [[sleepTimer.ts]] - degree 22, connects to 5 communities
-- [[SoundSheetBody()]] - degree 15, connects to 4 communities
+- [[SwipeBack.tsx]] - degree 58, connects to 20 communities
+- [[motion.ts]] - degree 29, connects to 13 communities
+- [[motion.tsx]] - degree 23, connects to 6 communities
+- [[SwipeBack()]] - degree 15, connects to 6 communities
+- [[FadeLayer()]] - degree 7, connects to 3 communities

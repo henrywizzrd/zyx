@@ -1,61 +1,62 @@
 ---
 type: community
-members: 48
+members: 49
 ---
 
 # Community 23
 
-**Members:** 48 nodes
+**Members:** 49 nodes
 
 ## Members
-- [[dot-in()]] - code - src/components/ZyxDock.tsx
-- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
-- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
-- [[dot-out()]] - code - src/components/ZyxDock.tsx
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[Cell()_2]] - code - src/components/AppleDock.tsx
-- [[DockGlyph()]] - code - src/components/DockIcons.tsx
-- [[DockIcons.tsx]] - code - src/components/DockIcons.tsx
-- [[DockTab()]] - code - src/components/ZyxDock.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[FALLBACK]] - code - src/components/DockIcons.tsx
-- [[ICONS_1]] - code - src/components/DockIcons.tsx
-- [[Id]] - code - src/components/DockIcons.tsx
-- [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[LiveGlyph()]] - code - src/components/DockIcons.tsx
-- [[SNAP]] - code - src/components/AppleDockLand.tsx
-- [[SNAP_1]] - code - src/components/ZyxDock.tsx
-- [[SQUISH]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_1]] - code - src/components/ZyxDock.tsx
-- [[Tab]] - code - src/components/AppleDockLand.tsx
-- [[Tab_1]] - code - src/components/ZyxDock.tsx
-- [[TabIcon()]] - code - src/components/TabIcon.tsx
-- [[TabIcon.tsx]] - code - src/components/TabIcon.tsx
-- [[TabId]] - code - src/theme/types.ts
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[VinylIcon()]] - code - src/components/TabIcon.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[circle()]] - code - src/components/TabIcon.tsx
-- [[contentInsets()]] - code - src/components/FloatingDock.tsx
-- [[goSearch()]] - code - src/components/ZyxDock.tsx
-- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
-- [[openFromMini()]] - code - src/components/AppleDockLand.tsx
-- [[openFromMini()_1]] - code - src/components/ZyxDock.tsx
-- [[openPlayer()]] - code - src/components/ZyxDock.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[squish()]] - code - src/components/AppleDockLand.tsx
-- [[squish()_1]] - code - src/components/ZyxDock.tsx
-- [[styles_36]] - code - src/components/AppleDockLand.tsx
-- [[styles_37]] - code - src/components/ZyxDock.tsx
-- [[useActiveRoom()]] - code - src/data/rooms.ts
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
-- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
+- [[dot-subscribe()]] - code - src/player/PlayerProvider.tsx
+- [[DragContext]] - code - src/player/PlayerProvider.tsx
+- [[DragContextValue]] - code - src/player/PlayerProvider.tsx
+- [[DragState]] - code - src/player/PlayerProvider.tsx
+- [[GENRE_QUERY]] - code - src/music/recommend.ts
+- [[IDLE]] - code - src/player/PlayerProvider.tsx
+- [[PlayerContext]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider()]] - code - src/player/PlayerProvider.tsx
+- [[PlayerProvider.tsx]] - code - src/player/PlayerProvider.tsx
+- [[ProgressContext]] - code - src/player/PlayerProvider.tsx
+- [[Repeat]] - code - src/player/PlayerProvider.tsx
+- [[SavedSession]] - code - src/player/PlayerProvider.tsx
+- [[Song]] - code - src/music/ytmusic.ts
+- [[Store]] - code - src/player/PlayerProvider.tsx
+- [[StoreContext]] - code - src/player/PlayerProvider.tsx
+- [[SuggestReason]] - code - src/music/recommend.ts
+- [[Suggestion]] - code - src/music/recommend.ts
+- [[VERSION_GENRES]] - code - src/music/recommend.ts
+- [[artistKey()]] - code - src/music/recommend.ts
+- [[bigThumb()]] - code - src/components/Cover.tsx
+- [[cachedUrl()]] - code - src/player/PlayerProvider.tsx
+- [[enqueue()]] - code - src/player/PlayerProvider.tsx
+- [[genreCache]] - code - src/music/recommend.ts
+- [[genreQuery()]] - code - src/music/recommend.ts
+- [[genreSongs()]] - code - src/music/recommend.ts
+- [[isOnline()]] - code - src/data/net.ts
+- [[leaveSong()]] - code - src/player/PlayerProvider.tsx
+- [[localUri()]] - code - src/data/downloads.ts
+- [[makeStore()]] - code - src/player/PlayerProvider.tsx
+- [[makeT()]] - code - src/i18n/index.ts
+- [[noteListen()]] - code - src/music/recommend.ts
+- [[nowPlayingMeta()]] - code - src/player/PlayerProvider.tsx
+- [[popKnown()]] - code - src/player/PlayerProvider.tsx
+- [[radioCache]] - code - src/music/recommend.ts
+- [[recommend.ts]] - code - src/music/recommend.ts
+- [[recordPlay()]] - code - src/data/db.ts
+- [[resolveUrl()]] - code - src/player/PlayerProvider.tsx
+- [[saveTrack()]] - code - src/data/db.ts
+- [[sessionArtistSkips]] - code - src/music/recommend.ts
+- [[sessionPlayed]] - code - src/music/recommend.ts
+- [[setFxResolver()]] - code - src/player/fxEngine.ts
+- [[setLastPlaySecs()]] - code - src/data/db.ts
+- [[setLiked()]] - code - src/data/db.ts
+- [[single()]] - code - src/player/PlayerProvider.tsx
+- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
+- [[suggestNext()]] - code - src/music/recommend.ts
+- [[urlCache]] - code - src/player/PlayerProvider.tsx
+- [[urlPending]] - code - src/player/PlayerProvider.tsx
+- [[usePlayer()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,43 +66,61 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 57]]
-- 14 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 65]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 92]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 5 edges to [[_COMMUNITY_Community 98]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 79]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 24]]
+- 21 edges to [[_COMMUNITY_Community 20]]
+- 18 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 7 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 5 edges to [[_COMMUNITY_Community 111]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 21]]
 - 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[ZyxDock.tsx]] - degree 60, connects to 26 communities
-- [[AppleDockLand.tsx]] - degree 47, connects to 22 communities
-- [[ZyxDock()]] - degree 25, connects to 12 communities
-- [[DockIcons.tsx]] - degree 25, connects to 10 communities
-- [[AppleDockLand()]] - degree 16, connects to 10 communities
+- [[PlayerProvider.tsx]] - degree 120, connects to 45 communities
+- [[PlayerProvider()]] - degree 35, connects to 12 communities
+- [[recommend.ts]] - degree 26, connects to 6 communities
+- [[Song]] - degree 6, connects to 4 communities
+- [[suggestNext()]] - degree 8, connects to 3 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/screens/HomeScreen.tsx"
 type: "code"
 community: "Community 1"
-location: "L373"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,12 @@ tags:
 # tile()
 
 ## Connections
-- [[FrameNowPlaying()]] - `contains` [EXTRACTED]
+- [[GlassFill()]] - `calls` [EXTRACTED]
+- [[MyPlaylists()]] - `contains` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[ToonTile()]] - `calls` [EXTRACTED]
+- [[dotSunk()]] - `calls` [EXTRACTED]
+- [[glassShadow()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1

@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/android-release-tuning.js"
+source_file: "scripts/ci/lab-prune.js"
 type: "code"
-community: "Community 132"
+community: "Community 135"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_132
+  - community/Community_135
 ---
 
 # fs
 
 ## Connections
-- [[android-release-tuning.js]] - `contains` [EXTRACTED]
+- [[lab-prune.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_132
+#graphify/code #graphify/EXTRACTED #community/Community_135

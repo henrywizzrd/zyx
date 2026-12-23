@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
-- [[Letter()_1]] - `calls` [EXTRACTED]
+- [[Letter()]] - `calls` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_31

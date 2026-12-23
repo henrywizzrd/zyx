@@ -1,20 +1,20 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 52"
-location: "L318"
+community: "Community 47"
+location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_47
 ---
 
 # crossfadeTick()
 
 ## Connections
-- [[applyVolume()]] - `calls` [EXTRACTED]
 - [[audioPlayer.ts]] - `contains` [EXTRACTED]
 - [[endCrossfade()]] - `calls` [EXTRACTED]
+- [[startFade()]] - `calls` [EXTRACTED]
 - [[stepFade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_47

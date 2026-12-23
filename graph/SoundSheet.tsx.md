@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SoundSheet.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_29
 ---
 
 # SoundSheet.tsx
@@ -24,7 +24,7 @@ tags:
 - [[Label()_2]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[STOPS_1]] - `contains` [EXTRACTED]
+- [[STOPS]] - `contains` [EXTRACTED]
 - [[SheetColors]] - `imports` [EXTRACTED]
 - [[SleepTile()]] - `contains` [EXTRACTED]
 - [[SoundSheetBody()]] - `contains` [EXTRACTED]
@@ -32,7 +32,7 @@ tags:
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
-- [[Tile()_1]] - `contains` [EXTRACTED]
+- [[Tile()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[fxLogText()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
@@ -54,4 +54,4 @@ tags:
 - [[useSoundSheet()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_29

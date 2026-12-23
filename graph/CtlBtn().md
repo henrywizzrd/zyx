@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 19"
 location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_19
 ---
 
 # CtlBtn()
@@ -19,4 +19,4 @@ tags:
 - [[controlRow()]] - `calls` [EXTRACTED]
 - [[useBounce()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_19

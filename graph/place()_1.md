@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 67"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_67
 ---
 
 # place()
@@ -15,4 +15,4 @@ tags:
 - [[LibraryView.tsx]] - `contains` [EXTRACTED]
 - [[LibraryViewBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_67

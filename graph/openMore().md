@@ -1,18 +1,24 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 11"
-location: "L60"
+community: "Community 110"
+location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_110
 ---
 
 # openMore()
 
 ## Connections
-- [[ArtistScreen()]] - `contains` [EXTRACTED]
+- [[CollectionScreen()]] - `contains` [EXTRACTED]
+- [[currentAccount()]] - `calls` [EXTRACTED]
+- [[getPlaylist()]] - `calls` [EXTRACTED]
+- [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
 - [[openComposer()]] - `calls` [EXTRACTED]
+- [[setPlaylistPublic()]] - `calls` [EXTRACTED]
+- [[sharedLink()]] - `calls` [EXTRACTED]
+- [[ytLink()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_110

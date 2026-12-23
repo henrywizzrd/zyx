@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 86"
 location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_86
 ---
 
 # topOf()
 
 ## Connections
 - [[HomeMini.tsx]] - `contains` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
+- [[Row()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_86

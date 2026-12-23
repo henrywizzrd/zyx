@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 89"
+community: "Community 125"
 location: "L493"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_125
 ---
 
 # lastThumb()
 
 ## Connections
 - [[getArtist()]] - `calls` [EXTRACTED]
-- [[getCollection()_1]] - `calls` [EXTRACTED]
+- [[getCollection()]] - `calls` [EXTRACTED]
 - [[listCard()]] - `calls` [EXTRACTED]
 - [[ownerOf()]] - `calls` [EXTRACTED]
 - [[songsFrom()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[topCard()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_125

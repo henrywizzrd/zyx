@@ -1,62 +1,65 @@
 ---
 type: community
-members: 49
+members: 52
 ---
 
 # Community 21
 
-**Members:** 49 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[dot-body()]] - code - src/components/ActionSheet.tsx
-- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
-- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
-- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[Box]] - code - src/components/LibraryView.tsx
-- [[Cell()_1]] - code - src/components/LibraryView.tsx
-- [[Confirm]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[Input]] - code - src/components/ActionSheet.tsx
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
-- [[LibraryViewBody()]] - code - src/components/LibraryView.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[PopLook]] - code - src/components/kit/Popup.tsx
-- [[PopSwitch()]] - code - src/components/kit/Popup.tsx
-- [[PopWords()]] - code - src/components/kit/Popup.tsx
-- [[Quick()_1]] - code - src/components/ActionSheet.tsx
-- [[SPRING_3]] - code - src/components/ActionSheet.tsx
-- [[SheetColors]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[Sort_1]] - code - src/components/LibraryView.tsx
-- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
-- [[ViewItem]] - code - src/components/LibraryView.tsx
-- [[WordsRow()]] - code - src/components/ActionSheet.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()]] - code - src/components/ActionSheet.tsx
-- [[place()_1]] - code - src/components/LibraryView.tsx
-- [[playlistHas()]] - code - src/data/db.ts
-- [[quick()]] - code - src/components/ActionSheet.tsx
-- [[renderBody()]] - code - src/components/ActionSheet.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[songActions()]] - code - src/components/ActionSheet.tsx
-- [[styles_34]] - code - src/components/ActionSheet.tsx
-- [[styles_35]] - code - src/components/LibraryView.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
+- [[dot-onPress()]] - code - src/components/kit/HeroPager.tsx
+- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
+- [[ArtistPage]] - code - src/nav/Nav.tsx
+- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
+- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
+- [[Cover.tsx]] - code - src/components/Cover.tsx
+- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
+- [[Grey()]] - code - src/components/kit/Img.tsx
+- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
+- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
+- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
+- [[MaskedView_6]] - code - src/screens/ArtistScreen.tsx
+- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
+- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
+- [[PICK_W]] - code - src/components/kit/PickCard.tsx
+- [[PickCard()]] - code - src/components/kit/PickCard.tsx
+- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
+- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
+- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
+- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
+- [[SmartImage()]] - code - src/components/Cover.tsx
+- [[TRAY_PAD]] - code - src/components/kit/pill.ts
+- [[coverEdge()]] - code - src/components/kit/pill.ts
+- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
+- [[coverTray()]] - code - src/components/kit/pill.ts
+- [[coverWell()]] - code - src/components/kit/pill.ts
+- [[dotSunk()]] - code - src/components/kit/pill.ts
+- [[greyOn()]] - code - src/components/kit/Img.tsx
+- [[greyTile()]] - code - src/theme/skin.ts
+- [[isMinimal()]] - code - src/theme/skin.ts
+- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
+- [[openCard()_2]] - code - src/screens/ArtistScreen.tsx
+- [[openComposer()]] - code - src/components/PostComposer.tsx
+- [[openMore()_1]] - code - src/screens/ArtistScreen.tsx
+- [[pageCache]] - code - src/screens/ArtistScreen.tsx
+- [[pill.ts]] - code - src/components/kit/pill.ts
+- [[ref_expo_linear_gradient]] - concept
+- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
+- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
+- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
+- [[styles_35]] - code - src/components/kit/ArtistCard.tsx
+- [[styles_36]] - code - src/components/kit/HeroPager.tsx
+- [[styles_37]] - code - src/components/kit/MediaCard.tsx
+- [[styles_38]] - code - src/components/kit/PickCard.tsx
+- [[styles_39]] - code - src/components/kit/RecentCard.tsx
+- [[styles_40]] - code - src/screens/ArtistScreen.tsx
+- [[tap()_1]] - code - src/screens/LibraryScreen.tsx
+- [[toggleFollow()]] - code - src/screens/ArtistScreen.tsx
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,58 +69,69 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 16]]
-- 10 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 9 edges to [[_COMMUNITY_Community 92]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 9 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 54]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 48 edges to [[_COMMUNITY_Community 10]]
+- 42 edges to [[_COMMUNITY_Community 4]]
+- 38 edges to [[_COMMUNITY_Community 1]]
+- 27 edges to [[_COMMUNITY_Community 9]]
+- 23 edges to [[_COMMUNITY_Community 0]]
+- 23 edges to [[_COMMUNITY_Community 24]]
+- 22 edges to [[_COMMUNITY_Community 11]]
+- 20 edges to [[_COMMUNITY_Community 2]]
+- 18 edges to [[_COMMUNITY_Community 6]]
+- 17 edges to [[_COMMUNITY_Community 12]]
+- 13 edges to [[_COMMUNITY_Community 20]]
+- 12 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 109]]
+- 8 edges to [[_COMMUNITY_Community 67]]
+- 8 edges to [[_COMMUNITY_Community 7]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 72]]
+- 6 edges to [[_COMMUNITY_Community 18]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 79]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 86]]
+- 4 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 117]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 118, connects to 43 communities
-- [[LibraryView.tsx]] - degree 23, connects to 11 communities
-- [[toastBridge.ts]] - degree 14, connects to 10 communities
-- [[ActionSheetProvider()]] - degree 24, connects to 8 communities
-- [[renderBody()]] - degree 17, connects to 7 communities
+- [[Cover.tsx]] - degree 69, connects to 38 communities
+- [[SmartImage()]] - degree 110, connects to 35 communities
+- [[ref_expo_linear_gradient]] - degree 47, connects to 33 communities
+- [[ArtistScreen.tsx]] - degree 85, connects to 22 communities
+- [[ArtistScreen()]] - degree 37, connects to 14 communities

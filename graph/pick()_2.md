@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 18"
-location: "L254"
+community: "Community 14"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_14
 ---
 
 # pick()
 
 ## Connections
-- [[Ruler()]] - `contains` [EXTRACTED]
-- [[setFxSpeed()]] - `calls` [EXTRACTED]
+- [[isOver()]] - `calls` [EXTRACTED]
+- [[targetAnchor()]] - `calls` [EXTRACTED]
+- [[targetPosition()]] - `calls` [EXTRACTED]
+- [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_14

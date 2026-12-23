@@ -1,20 +1,19 @@
 ---
-source_file: "src/components/drawer/visuals.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 56"
-location: "L40"
+community: "Community 86"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_86
 ---
 
 # Pic()
 
 ## Connections
-- [[HistoryVisual()]] - `calls` [EXTRACTED]
-- [[ImportVisual()]] - `calls` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[Mini]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[visuals.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_86

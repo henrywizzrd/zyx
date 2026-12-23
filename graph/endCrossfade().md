@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/audioPlayer.ts"
 type: "code"
-community: "Community 52"
-location: "L284"
+community: "Community 47"
+location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_47
 ---
 
 # endCrossfade()
@@ -17,8 +17,9 @@ tags:
 - [[crossfadeTick()]] - `calls` [EXTRACTED]
 - [[releaseForReload()]] - `calls` [EXTRACTED]
 - [[releaseTail()]] - `calls` [EXTRACTED]
-- [[setCrossfadeEnabled()]] - `calls` [EXTRACTED]
+- [[setCrossfadeSeconds()]] - `calls` [EXTRACTED]
+- [[startFade()]] - `calls` [EXTRACTED]
 - [[startTrack()]] - `calls` [EXTRACTED]
 - [[stepFade()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_47

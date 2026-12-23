@@ -1,22 +1,19 @@
 ---
-source_file: "src/components/deck/look.ts"
+source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 97"
-location: "L44"
+community: "Community 77"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_77
 ---
 
 # hsl()
 
 ## Connections
-- [[dot-key()]] - `calls` [EXTRACTED]
-- [[dot-keyFace()]] - `calls` [EXTRACTED]
-- [[dot-keyInk()]] - `calls` [EXTRACTED]
-- [[deckLook()]] - `calls` [EXTRACTED]
+- [[dot-paintCard()]] - `calls` [EXTRACTED]
 - [[f()_7]] - `contains` [EXTRACTED]
-- [[look.ts]] - `contains` [EXTRACTED]
+- [[globeTexture.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_77

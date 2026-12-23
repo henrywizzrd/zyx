@@ -1,83 +1,90 @@
 ---
 type: community
-members: 70
+members: 77
 ---
 
 # Community 7
 
-**Members:** 70 nodes
+**Members:** 77 nodes
 
 ## Members
-- [[ContextKind]] - code - src/data/db.ts
-- [[DB]] - code - src/data/db.ts
-- [[Item]] - code - src/components/search/SearchDiscover.tsx
-- [[LibraryDump]] - code - src/data/db.ts
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[Listener]] - code - src/data/db.ts
-- [[LocalPlaylist]] - code - src/data/db.ts
-- [[MuseumContext]] - code - src/data/db.ts
-- [[MuseumDay]] - code - src/data/db.ts
-- [[PlayContext]] - code - src/data/db.ts
-- [[RecentItem]] - code - src/data/db.ts
-- [[SavedItem]] - code - src/data/db.ts
-- [[SavedKind]] - code - src/data/db.ts
-- [[TrackRow]] - code - src/data/db.ts
-- [[addToPlaylist()]] - code - src/data/db.ts
-- [[apply()_2]] - code - src/data/historyPause.ts
-- [[changed()_1]] - code - src/data/db.ts
-- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
-- [[create()]] - code - src/screens/HomeScreen.tsx
-- [[createPlaylist()]] - code - src/data/db.ts
-- [[db.ts]] - code - src/data/db.ts
-- [[dbVersion()]] - code - src/data/db.ts
-- [[deletePlaylist()]] - code - src/data/db.ts
-- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
-- [[getArtistListening()]] - code - src/data/db.ts
-- [[getDownloadedTracks()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getListenStats()]] - code - src/data/db.ts
-- [[getMuseumDay()]] - code - src/data/db.ts
-- [[getPlayHistory()]] - code - src/data/db.ts
-- [[getRecent()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[getWrapData()]] - code - src/data/db.ts
-- [[historyCount()]] - code - src/data/db.ts
-- [[historyPause.ts]] - code - src/data/historyPause.ts
-- [[historyPaused()]] - code - src/data/historyPause.ts
-- [[importYouTube()]] - code - src/screens/ImportScreen.tsx
-- [[isLibraryEmpty()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[listeners_5]] - code - src/data/db.ts
-- [[listeners_6]] - code - src/data/historyPause.ts
-- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
-- [[newId()]] - code - src/data/db.ts
-- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
-- [[open()_8]] - code - src/data/db.ts
-- [[parseYouTubeList()]] - code - src/screens/ImportScreen.tsx
-- [[recordPlay()]] - code - src/data/db.ts
-- [[ref_expo_sqlite]] - concept
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[removeFromPlaylist()]] - code - src/data/db.ts
-- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
-- [[renamePlaylist()]] - code - src/data/db.ts
-- [[reorderLiked()]] - code - src/data/db.ts
-- [[reorderPlaylist()]] - code - src/data/db.ts
-- [[rowToTrack()]] - code - src/data/db.ts
-- [[safe()]] - code - src/data/db.ts
-- [[saveTrack()]] - code - src/data/db.ts
-- [[setDownload()]] - code - src/data/db.ts
-- [[setHistoryPaused()]] - code - src/data/historyPause.ts
-- [[setLiked()]] - code - src/data/db.ts
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistDescription()]] - code - src/data/db.ts
-- [[start()_2]] - code - src/screens/ImportScreen.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
-- [[wrapReady()]] - code - src/data/db.ts
-- [[yearSpan()]] - code - src/data/db.ts
+- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
+- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
+- [[ActionBox()]] - code - src/components/TicketPost.tsx
+- [[AttachThumb()]] - code - src/components/PostCard.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
+- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
+- [[Comment]] - code - src/data/community.ts
+- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
+- [[FollowerPeek]] - code - src/data/community.ts
+- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
+- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
+- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
+- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
+- [[NeedAccount]] - code - src/data/community.ts
+- [[Patch]] - code - src/data/community.ts
+- [[Post]] - code - src/data/social.ts
+- [[PostCard()]] - code - src/components/PostCard.tsx
+- [[PostCard.tsx]] - code - src/components/PostCard.tsx
+- [[ProfileCard]] - code - src/data/community.ts
+- [[SharedPlaylist]] - code - src/data/community.ts
+- [[SquareBox()]] - code - src/components/TicketPost.tsx
+- [[ThreadComment]] - code - src/data/community.ts
+- [[UserRow]] - code - src/data/community.ts
+- [[addComment()]] - code - src/data/community.ts
+- [[addReply()]] - code - src/data/community.ts
+- [[cache_5]] - code - src/components/feed/InlineComments.tsx
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[community.ts]] - code - src/data/community.ts
+- [[coverCache]] - code - src/data/community.ts
+- [[deleteComment()]] - code - src/data/community.ts
+- [[emitPostPatch()]] - code - src/data/community.ts
+- [[fetchCommentTree()]] - code - src/data/community.ts
+- [[fetchComments()]] - code - src/data/community.ts
+- [[fetchSharedPlaylists()]] - code - src/data/community.ts
+- [[findByCode()]] - code - src/data/community.ts
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getMyFollowers()]] - code - src/data/community.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[getProfileCard()]] - code - src/data/community.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[like()_1]] - code - src/components/PostCard.tsx
+- [[listeners_6]] - code - src/data/community.ts
+- [[load()_2]] - code - src/components/CommentsPopup.tsx
+- [[load()_3]] - code - src/components/feed/InlineComments.tsx
+- [[load()_4]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[nameOf()_2]] - code - src/data/community.ts
+- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[openUser()]] - code - src/components/PostCard.tsx
+- [[pulse()_1]] - code - src/components/TicketPost.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[remove()]] - code - src/components/CommentsPopup.tsx
+- [[repost()]] - code - src/components/PostCard.tsx
+- [[requireAccount()]] - code - src/data/community.ts
+- [[sb()_9]] - code - src/data/community.ts
+- [[searchUsers()]] - code - src/data/community.ts
+- [[send()_3]] - code - src/components/CommentsPopup.tsx
+- [[send()_4]] - code - src/components/feed/InlineComments.tsx
+- [[setCommentLike()]] - code - src/data/community.ts
+- [[setLike()]] - code - src/data/community.ts
+- [[setRepost()]] - code - src/data/community.ts
+- [[sharedPlaylistCover()]] - code - src/data/community.ts
+- [[soon()]] - code - src/components/PostCard.tsx
+- [[styles_87]] - code - src/components/CommentsPopup.tsx
+- [[styles_88]] - code - src/components/feed/InlineComments.tsx
+- [[styles_89]] - code - src/components/feed/LoopPost.tsx
+- [[styles_90]] - code - src/components/PostCard.tsx
+- [[subs_21]] - code - src/data/readPosts.ts
+- [[timeAgo()]] - code - src/data/social.ts
+- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[withAlpha()_2]] - code - src/components/PostCard.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,68 +94,49 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 11]]
-- 22 edges to [[_COMMUNITY_Community 12]]
-- 18 edges to [[_COMMUNITY_Community 41]]
-- 14 edges to [[_COMMUNITY_Community 24]]
-- 14 edges to [[_COMMUNITY_Community 75]]
-- 13 edges to [[_COMMUNITY_Community 39]]
-- 13 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 21]]
-- 8 edges to [[_COMMUNITY_Community 109]]
-- 8 edges to [[_COMMUNITY_Community 51]]
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 33]]
-- 7 edges to [[_COMMUNITY_Community 44]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 68 edges to [[_COMMUNITY_Community 9]]
+- 26 edges to [[_COMMUNITY_Community 30]]
+- 20 edges to [[_COMMUNITY_Community 10]]
+- 17 edges to [[_COMMUNITY_Community 6]]
+- 15 edges to [[_COMMUNITY_Community 1]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 93]]
+- 12 edges to [[_COMMUNITY_Community 55]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 95]]
+- 6 edges to [[_COMMUNITY_Community 110]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 59]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 54]]
 - 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 95]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 
 ## Top bridge nodes
-- [[db.ts]] - degree 157, connects to 50 communities
-- [[safe()]] - degree 47, connects to 12 communities
-- [[library.ts]] - degree 16, connects to 6 communities
-- [[createPlaylist()]] - degree 14, connects to 5 communities
-- [[useLibrary()]] - degree 11, connects to 5 communities
+- [[LoopPost.tsx]] - degree 71, connects to 23 communities
+- [[PostCard.tsx]] - degree 68, connects to 22 communities
+- [[CommentsPopup.tsx]] - degree 47, connects to 18 communities
+- [[community.ts]] - degree 64, connects to 15 communities
+- [[InlineComments.tsx]] - degree 36, connects to 12 communities

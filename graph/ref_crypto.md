@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 102"
+community: "Community 91"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_91
 ---
 
 # ref_crypto
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[lab-publish.js]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_102
+#graphify/concept #graphify/EXTRACTED #community/Community_91
