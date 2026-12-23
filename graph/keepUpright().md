@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 11"
+community: "Community 106"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_106
 ---
 
 # keepUpright()
@@ -19,4 +19,4 @@ tags:
 - [[images.ts]] - `imports` [EXTRACTED]
 - [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_106

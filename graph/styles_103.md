@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HomeBento.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 90"
-location: "L144"
+community: "Community 83"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_83
 ---
 
 # styles
 
 ## Connections
-- [[HomeBento.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_83

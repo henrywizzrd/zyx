@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[Card_1]] - code - src/components/ThemeShelf.tsx
-- [[SHELF_1]] - code - src/components/ThemeShelf.tsx
-- [[Style]] - code - src/components/ThemeShelf.tsx
-- [[ThemeShelf.tsx]] - code - src/components/ThemeShelf.tsx
-- [[ref_assets_themes_cartoon_dark_webp]] - concept
-- [[ref_assets_themes_cartoon_light_webp]] - concept
-- [[ref_assets_themes_dot_dark_webp]] - concept
-- [[ref_assets_themes_dot_light_webp]] - concept
-- [[ref_assets_themes_glass_dark_webp]] - concept
-- [[ref_assets_themes_glass_light_webp]] - concept
-- [[ref_assets_themes_haze_dark_webp]] - concept
-- [[ref_assets_themes_haze_light_webp]] - concept
-- [[ref_assets_themes_material_dark_webp]] - concept
-- [[ref_assets_themes_material_light_webp]] - concept
-- [[ref_assets_themes_minimal_dark_webp]] - concept
-- [[ref_assets_themes_minimal_light_webp]] - concept
-- [[ref_assets_themes_pop_dark_webp]] - concept
-- [[ref_assets_themes_pop_light_webp]] - concept
+- [[POP_DARK]] - code - src/theme/pop.ts
+- [[POP_LINES]] - code - src/theme/pop.ts
+- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
+- [[POP_PATTERNS]] - code - src/theme/pop.ts
+- [[POP_SHADOWS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
+- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
+- [[POP_THEMES]] - code - src/theme/pop.ts
+- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
+- [[PopLine]] - code - src/theme/pop.ts
+- [[PopPattern]] - code - src/theme/pop.ts
+- [[PopShadow]] - code - src/theme/pop.ts
+- [[PopShadowColor]] - code - src/theme/pop.ts
+- [[PopThemeId]] - code - src/theme/pop.ts
+- [[dark()]] - code - src/theme/pop.ts
+- [[light()]] - code - src/theme/pop.ts
+- [[pop.ts]] - code - src/theme/pop.ts
+- [[shapeMode]] - code - src/theme/pop.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,18 +35,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 34]]
+- 9 edges to [[_COMMUNITY_Community 64]]
+- 9 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 125]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 53]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 - 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[ThemeShelf.tsx]] - degree 39, connects to 11 communities
-- [[Card_1]] - degree 3, connects to 2 communities
+- [[pop.ts]] - degree 86, connects to 38 communities
+- [[POP_THEME_ORDER]] - degree 4, connects to 3 communities
+- [[POP_THEMES]] - degree 4, connects to 3 communities
+- [[PopThemeId]] - degree 3, connects to 2 communities
+- [[POP_LINES]] - degree 3, connects to 2 communities

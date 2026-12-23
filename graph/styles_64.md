@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/screens/SupportScreen.tsx"
 type: "code"
-community: "Community 43"
-location: "L429"
+community: "Community 37"
+location: "L298"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_37
 ---
 
 # styles
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[SupportScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_37

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 19"
+community: "Community 22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_22
 ---
 
 # ref_assets_fonts_zyxhand_ttf
@@ -15,4 +15,4 @@ tags:
 - [[FireplaceNowPlaying()]] - `imports_from` [EXTRACTED]
 - [[loadFonts()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_19
+#graphify/concept #graphify/EXTRACTED #community/Community_22

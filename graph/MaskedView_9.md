@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/kit/EdgeFade.tsx"
+source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 5"
-location: "L10"
+community: "Community 48"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_48
 ---
 
 # MaskedView
 
 ## Connections
-- [[EdgeFade()]] - `calls` [EXTRACTED]
-- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
+- [[ArtSlab()]] - `calls` [EXTRACTED]
+- [[Glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_48

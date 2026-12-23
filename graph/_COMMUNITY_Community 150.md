@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 150
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[dot-face()]] - code - src/components/collection/Globe.tsx
-- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
-- [[dot-pop()]] - code - src/components/collection/Globe.tsx
-- [[dot-raise()]] - code - src/components/collection/Globe.tsx
-- [[dot-settle()]] - code - src/components/collection/Globe.tsx
-- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
+- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
+- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
+- [[NativeIcons]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,8 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 15]]
 
 ## Top bridge nodes
-- [[GlobeHandle]] - degree 7, connects to 2 communities
+- [[NativeIcons]] - degree 3, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 36"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_52
 ---
 
 # skin.ts
@@ -94,7 +94,7 @@ tags:
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
@@ -123,4 +123,4 @@ tags:
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_52

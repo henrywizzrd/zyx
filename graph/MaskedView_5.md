@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/kit/EdgeFade.tsx"
 type: "code"
-community: "Community 36"
-location: "L27"
+community: "Community 20"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_20
 ---
 
 # MaskedView
 
 ## Connections
-- [[ScrollEdge()]] - `calls` [EXTRACTED]
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[EdgeFade()]] - `calls` [EXTRACTED]
+- [[EdgeFade.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 10"
 location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_10
 ---
 
 # GlassFill()
@@ -22,8 +22,8 @@ tags:
 - [[ArtistScreen()]] - `calls` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
-- [[Btn()_4]] - `calls` [EXTRACTED]
-- [[Card()_2]] - `calls` [EXTRACTED]
+- [[Btn()]] - `calls` [EXTRACTED]
+- [[Card()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -52,7 +52,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[PillButton()]] - `calls` [EXTRACTED]
-- [[PopButton()_1]] - `calls` [EXTRACTED]
+- [[PopButton()]] - `calls` [EXTRACTED]
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[PopPressFill()]] - `calls` [EXTRACTED]
@@ -69,7 +69,7 @@ tags:
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -84,7 +84,7 @@ tags:
 - [[renderItems()]] - `calls` [EXTRACTED]
 - [[rimShadow()]] - `calls` [EXTRACTED]
 - [[roundGlass()]] - `calls` [EXTRACTED]
-- [[tile()_3]] - `calls` [EXTRACTED]
+- [[tile()_1]] - `calls` [EXTRACTED]
 - [[useGlass()]] - `calls` [EXTRACTED]
 - [[useGlassA11y()]] - `calls` [EXTRACTED]
 - [[useGlassBackdrop()]] - `calls` [EXTRACTED]
@@ -92,4 +92,4 @@ tags:
 - [[useLiquidEpochIf()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_10

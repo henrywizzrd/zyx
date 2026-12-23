@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 23"
-location: "L756"
+community: "Community 0"
+location: "L704"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_0
 ---
 
 # open()
 
 ## Connections
-- [[PlaylistPicks()]] - `contains` [EXTRACTED]
+- [[usePicksModel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_0

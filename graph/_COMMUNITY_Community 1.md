@@ -1,93 +1,103 @@
 ---
 type: community
-members: 80
+members: 90
 ---
 
 # Community 1
 
-**Members:** 80 nodes
+**Members:** 90 nodes
 
 ## Members
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACCENT_IDS]] - code - src/theme/accents.ts
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[HomeSection]] - code - src/theme/types.ts
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[LOOKS]] - code - src/theme/ThemeProvider.tsx
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PlayerLook]] - code - src/theme/types.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[Rgb]] - code - src/theme/smokeTones.ts
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[Shade]] - code - src/theme/accents.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[TABS]] - code - src/theme/ThemeProvider.tsx
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[ThemeProvider()]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[accents.ts]] - code - src/theme/accents.ts
-- [[autoLens.ts]] - code - src/components/glass/autoLens.ts
-- [[clampN()]] - code - src/theme/ThemeProvider.tsx
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[derive()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[hazeSeed()]] - code - src/theme/ThemeProvider.tsx
-- [[hex()]] - code - src/theme/smokeTones.ts
-- [[hits]] - code - src/components/glass/autoLens.ts
-- [[isAccentId()]] - code - src/theme/accents.ts
-- [[isLook()]] - code - src/theme/ThemeProvider.tsx
-- [[isPlainObject()]] - code - src/theme/ThemeProvider.tsx
-- [[merge()]] - code - src/theme/ThemeProvider.tsx
-- [[migrate()]] - code - src/theme/ThemeProvider.tsx
-- [[migrateMaterial()]] - code - src/components/glass/materials.ts
-- [[noteJank()]] - code - src/components/glass/autoLens.ts
-- [[noteOrientation()]] - code - src/components/rotateEnter.ts
-- [[orient()]] - code - src/theme/ThemeProvider.tsx
-- [[pick()]] - code - src/theme/ThemeProvider.tsx
-- [[playerFor()]] - code - src/theme/ThemeProvider.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[sanitize()]] - code - src/theme/ThemeProvider.tsx
-- [[sanitizePop()]] - code - src/theme/ThemeProvider.tsx
-- [[setAutoLensHandler()]] - code - src/components/glass/autoLens.ts
-- [[setAutoLensState()]] - code - src/components/glass/autoLens.ts
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[setSkinMode()]] - code - src/theme/skin.ts
-- [[smokePalette()]] - code - src/theme/smokeTones.ts
-- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[to255()]] - code - src/theme/smokeTones.ts
-- [[toonDark()]] - code - src/theme/skin.ts
-- [[toonSeed()]] - code - src/theme/skin.ts
-- [[types.ts]] - code - src/theme/types.ts
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[Avatar()]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[Field()]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[GREY_DARK]] - code - src/components/WrapPill.tsx
+- [[GREY_LIGHT]] - code - src/components/WrapPill.tsx
+- [[Gap()]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()]] - code - src/screens/WrapScreen.tsx
+- [[Star()]] - code - src/components/WrapPill.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapPill()]] - code - src/components/WrapPill.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[num()]] - code - src/screens/WrapScreen.tsx
+- [[open()_3]] - code - src/components/WrapPill.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()]] - code - src/screens/WrapScreen.tsx
+- [[setState()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state]] - code - src/screens/WrapScreen.tsx
+- [[styles_4]] - code - src/components/WrapPill.tsx
+- [[subs]] - code - src/screens/WrapScreen.tsx
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
+- [[useStill()]] - code - src/nav/motion.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -97,86 +107,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 30 edges to [[_COMMUNITY_Community 8]]
-- 24 edges to [[_COMMUNITY_Community 38]]
-- 17 edges to [[_COMMUNITY_Community 25]]
-- 12 edges to [[_COMMUNITY_Community 32]]
-- 11 edges to [[_COMMUNITY_Community 7]]
+- 12 edges to [[_COMMUNITY_Community 3]]
 - 10 edges to [[_COMMUNITY_Community 20]]
-- 9 edges to [[_COMMUNITY_Community 4]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 36]]
-- 8 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 102]]
-- 6 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 96]]
-- 4 edges to [[_COMMUNITY_Community 51]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 91]]
-- 4 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 3 edges to [[_COMMUNITY_Community 79]]
-- 3 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 108]]
 - 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 155]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 29]]
 - 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 - 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 208, connects to 71 communities
-- [[types.ts]] - degree 61, connects to 18 communities
-- [[ThemeProvider()]] - degree 29, connects to 11 communities
-- [[presets.ts]] - degree 18, connects to 8 communities
-- [[accents.ts]] - degree 15, connects to 6 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 17 communities
+- [[WrapPill.tsx]] - degree 31, connects to 10 communities
+- [[WrapPill()]] - degree 12, connects to 6 communities
+- [[useStill()]] - degree 12, connects to 6 communities
+- [[WrapHost()]] - degree 10, connects to 3 communities

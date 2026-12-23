@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 28"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_28
 ---
 
 # fade()
 
 ## Connections
 - [[AccountDrawer()]] - `contains` [EXTRACTED]
-- [[mini()_1]] - `calls` [EXTRACTED]
+- [[mini()]] - `calls` [EXTRACTED]
 - [[tile()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/LookStep.tsx"
+source_file: "src/components/kit/ArtistCard.tsx"
 type: "code"
-community: "Community 27"
-location: "L133"
+community: "Community 20"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_20
 ---
 
 # styles
 
 ## Connections
-- [[LookStep.tsx]] - `contains` [EXTRACTED]
+- [[ArtistCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_20

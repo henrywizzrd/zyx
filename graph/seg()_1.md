@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 28"
 location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_28
 ---
 
 # seg()
 
 ## Connections
-- [[Sheet()_1]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `contains` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_28

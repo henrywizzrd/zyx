@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 73"
-location: "L289"
+community: "Community 68"
+location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_68
 ---
 
 # styles
 
 ## Connections
-- [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
+- [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_68

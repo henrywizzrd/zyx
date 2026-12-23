@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 82"
+community: "Community 2"
 location: "L253"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_2
 ---
 
 # logToText()
@@ -21,4 +21,4 @@ tags:
 - [[renderItem()]] - `calls` [EXTRACTED]
 - [[send()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_2

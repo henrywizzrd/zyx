@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/screens/AdminScreen.tsx"
 type: "code"
-community: "Community 41"
-location: "L913"
+community: "Community 37"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_37
 ---
 
 # styles
 
 ## Connections
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[AdminScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_37

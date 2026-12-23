@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 18"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_18
 ---
 
 # HaloPlayer.tsx
@@ -25,8 +25,8 @@ tags:
 - [[HaloNowPlaying()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MOVE_2]] - `contains` [EXTRACTED]
-- [[MaskedView_6]] - `contains` [EXTRACTED]
+- [[MOVE_1]] - `contains` [EXTRACTED]
+- [[MaskedView_4]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Pal_1]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -42,14 +42,14 @@ tags:
 - [[SpaceLyrics()]] - `imports` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[TimeText]] - `contains` [EXTRACTED]
 - [[Volume]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[fmt()_2]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[setScrubSec()]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinPalette()]] - `imports` [EXTRACTED]
-- [[styles_60]] - `contains` [EXTRACTED]
+- [[styles_31]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -96,4 +96,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_18

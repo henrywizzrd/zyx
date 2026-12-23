@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 109
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[pickFor()]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[styles_11]] - code - src/screens/MuseumScreen.tsx
+- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
+- [[useAnimatedBack()]] - code - src/nav/SwipeBack.tsx
+- [[useDisplayFont()]] - code - src/theme/fonts.ts
+- [[useOpenArtist()]] - code - src/screens/HomeScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +32,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 23 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 24]]
+- 11 edges to [[_COMMUNITY_Community 14]]
+- 11 edges to [[_COMMUNITY_Community 16]]
+- 9 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 8 edges to [[_COMMUNITY_Community 20]]
+- 7 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[MuseumScreen.tsx]] - degree 58, connects to 26 communities
+- [[useActionSheet()]] - degree 55, connects to 24 communities
+- [[useAnimatedBack()]] - degree 35, connects to 18 communities
+- [[MuseumScreen()]] - degree 31, connects to 12 communities
+- [[useDisplayFont()]] - degree 15, connects to 7 communities

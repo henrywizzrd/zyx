@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 71"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_71
 ---
 
 # INNER_PETALS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_71

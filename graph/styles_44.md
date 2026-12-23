@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Img.tsx"
+source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 30"
-location: "L40"
+community: "Community 22"
+location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_22
 ---
 
 # styles
 
 ## Connections
-- [[Img.tsx]] - `contains` [EXTRACTED]
+- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_22

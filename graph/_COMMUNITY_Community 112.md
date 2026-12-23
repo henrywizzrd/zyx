@@ -1,28 +1,27 @@
 ---
 type: community
-members: 15
+members: 14
 ---
 
 # Community 112
 
-**Members:** 15 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[dot-get()_2]] - code - scripts/ci/player-cache.mjs
-- [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
-- [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
-- [[DirCache]] - code - scripts/ci/player-cache.mjs
-- [[cache]] - code - scripts/ci/player-cache.mjs
-- [[dir]] - code - scripts/ci/player-cache.mjs
-- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
-- [[ref_node_fs]] - concept
-- [[ref_node_module]] - concept
-- [[ref_node_path]] - concept
-- [[ref_youtubei_js]] - concept
-- [[require]] - code - scripts/ci/player-cache.mjs
-- [[t0]] - code - scripts/ci/player-cache.mjs
-- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
-- [[written]] - code - scripts/ci/player-cache.mjs
+- [[001_init.sql]] - code - supabase/001_init.sql
+- [[022_user_about.sql]] - code - supabase/022_user_about.sql
+- [[auth.users]] - code
+- [[on_auth_user_created]] - code - supabase/001_init.sql
+- [[posts_user_time]] - code - supabase/001_init.sql
+- [[public.handle_new_user()]] - code - supabase/001_init.sql
+- [[public.login_email()]] - code - supabase/001_init.sql
+- [[public.my_about()]] - code - supabase/022_user_about.sql
+- [[public.set_about()]] - code - supabase/022_user_about.sql
+- [[public.user_about]] - code - supabase/022_user_about.sql
+- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
+- [[public.username_exists()]] - code - supabase/001_init.sql
+- [[v_email]] - code
+- [[v_email, v_hash]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +31,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 61]]
+- 7 edges to [[_COMMUNITY_Community 50]]
+- 2 edges to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[ref_youtubei_js]] - degree 3, connects to 2 communities
+- [[public.login_email()]] - degree 6, connects to 2 communities
+- [[auth.users]] - degree 6, connects to 2 communities
+- [[001_init.sql]] - degree 7, connects to 1 community
+- [[public.handle_new_user()]] - degree 3, connects to 1 community
+- [[posts_user_time]] - degree 2, connects to 1 community

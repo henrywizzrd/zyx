@@ -1,5 +1,5 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/screens/FramePlayer.tsx"
 type: "code"
 community: "Community 18"
 location: "L46"
@@ -12,6 +12,6 @@ tags:
 # MOVE
 
 ## Connections
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

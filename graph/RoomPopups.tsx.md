@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_14
 ---
 
 # RoomPopups.tsx
@@ -16,14 +16,14 @@ tags:
 - [[Avatar()_1]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `contains` [EXTRACTED]
 - [[ChatPopup()]] - `contains` [EXTRACTED]
-- [[CoverBox()_1]] - `imports` [EXTRACTED]
+- [[CoverBox()]] - `imports` [EXTRACTED]
 - [[FloatPopup()]] - `imports` [EXTRACTED]
 - [[FrostFill()]] - `imports` [EXTRACTED]
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PeoplePopup()]] - `contains` [EXTRACTED]
 - [[PlaylistRow()]] - `contains` [EXTRACTED]
-- [[PopButton()_1]] - `imports` [EXTRACTED]
+- [[PopButton()]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopInput()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -38,7 +38,7 @@ tags:
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Track]] - `imports` [EXTRACTED]
-- [[alpha()_1]] - `imports` [EXTRACTED]
+- [[alpha()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_14

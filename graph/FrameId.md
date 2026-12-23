@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frames.ts"
 type: "code"
-community: "Community 59"
+community: "Community 57"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_57
 ---
 
 # FrameId
@@ -18,4 +18,4 @@ tags:
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_57

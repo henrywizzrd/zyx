@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appIcons.ts"
 type: "code"
-community: "Community 133"
+community: "Community 121"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_133
+  - community/Community_121
 ---
 
 # SEASONAL_ICONS
@@ -16,4 +16,4 @@ tags:
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_133
+#graphify/code #graphify/EXTRACTED #community/Community_121

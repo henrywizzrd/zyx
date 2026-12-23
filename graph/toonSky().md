@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 36"
+community: "Community 101"
 location: "L257"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_101
 ---
 
 # toonSky()
@@ -19,4 +19,4 @@ tags:
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_101

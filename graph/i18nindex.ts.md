@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 73"
+community: "Community 136"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_136
 ---
 
 # i18n/index.ts
@@ -42,6 +42,7 @@ tags:
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassWarning.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -115,4 +116,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_136

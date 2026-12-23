@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_26
 ---
 
 # SwipeBack.tsx
@@ -60,7 +60,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[setSliding()]] - `imports` [EXTRACTED]
-- [[styles_92]] - `contains` [EXTRACTED]
+- [[styles_49]] - `contains` [EXTRACTED]
 - [[swipeLog()]] - `contains` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useAnimatedBack()]] - `contains` [EXTRACTED]
@@ -71,4 +71,4 @@ tags:
 - [[wakeTimers()]] - `imports` [EXTRACTED]
 - [[whenHandsOff()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_26

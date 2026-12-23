@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 19"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_19
 ---
 
 # errText()
@@ -17,10 +17,10 @@ tags:
 - [[forgot()]] - `calls` [EXTRACTED]
 - [[google()]] - `calls` [EXTRACTED]
 - [[login()]] - `calls` [EXTRACTED]
-- [[pick()_1]] - `calls` [EXTRACTED]
+- [[pick()_3]] - `calls` [EXTRACTED]
 - [[quickSignIn()]] - `calls` [EXTRACTED]
 - [[resend()]] - `calls` [EXTRACTED]
 - [[resendReset()]] - `calls` [EXTRACTED]
 - [[verify()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 22"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_22
 ---
 
 # BeachNowPlaying()
@@ -17,14 +17,14 @@ tags:
 - [[LookBody]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()_1]] - `calls` [EXTRACTED]
 - [[Slider()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Star()_1]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
-- [[btn()_3]] - `contains` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
+- [[btn()_1]] - `contains` [EXTRACTED]
 - [[buildBeach()]] - `calls` [EXTRACTED]
 - [[getLiveRate()]] - `calls` [EXTRACTED]
 - [[line()]] - `contains` [EXTRACTED]
@@ -47,4 +47,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_22

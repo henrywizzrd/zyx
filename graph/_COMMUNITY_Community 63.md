@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 63
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-set()_3]] - code - src/components/deck/pages.tsx
-- [[APath_1]] - code - src/components/deck/pages.tsx
-- [[Band]] - code - src/components/deck/pages.tsx
-- [[Bands()]] - code - src/components/deck/pages.tsx
-- [[EqPage()]] - code - src/components/deck/pages.tsx
-- [[FadePage()]] - code - src/components/deck/pages.tsx
-- [[HallPage()]] - code - src/components/deck/pages.tsx
-- [[Left()]] - code - src/components/deck/pages.tsx
-- [[LeftAt()]] - code - src/components/deck/pages.tsx
-- [[LeftSong()]] - code - src/components/deck/pages.tsx
-- [[SleepOff()]] - code - src/components/deck/pages.tsx
-- [[Word()_1]] - code - src/components/deck/pages.tsx
-- [[Zone()]] - code - src/components/deck/pages.tsx
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[hz()]] - code - src/components/deck/pages.tsx
-- [[pages.tsx]] - code - src/components/deck/pages.tsx
-- [[put()_1]] - code - src/components/deck/pages.tsx
-- [[ramp()]] - code - src/components/deck/pages.tsx
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[setEqPreset()]] - code - src/player/fxEngine.ts
-- [[setHallLevel()]] - code - src/player/fxEngine.ts
-- [[signed()]] - code - src/components/deck/pages.tsx
-- [[styles_78]] - code - src/components/deck/pages.tsx
-- [[useEq()]] - code - src/player/fxEngine.ts
-- [[useHall()]] - code - src/player/fxEngine.ts
-- [[x()]] - code - src/components/deck/pages.tsx
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassEngine]] - code - src/components/glass/engine.ts
+- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
+- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
+- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
+- [[Lens()]] - code - src/components/glass/Lens.tsx
+- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
+- [[OFF]] - code - src/components/glass/engine.ts
+- [[PEAK]] - code - src/components/glass/Lens.tsx
+- [[engine.ts]] - code - src/components/glass/engine.ts
+- [[engineName()]] - code - src/components/glass/engine.ts
+- [[getEffect()]] - code - src/components/glass/Lens.tsx
+- [[getGlassEngine()]] - code - src/components/glass/engine.ts
+- [[getLensEffect]] - code - src/components/glass/Lens.tsx
+- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
+- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
+- [[setGlassEngine()]] - code - src/components/glass/engine.ts
+- [[show()_1]] - code - src/components/glass/Lens.tsx
+- [[sub()]] - code - src/components/glass/engine.ts
+- [[subs_23]] - code - src/components/glass/engine.ts
+- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
+- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,26 +46,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 39]]
-- 11 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 77]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 5 edges to [[_COMMUNITY_Community 86]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 92]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 130]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 
 ## Top bridge nodes
-- [[pages.tsx]] - degree 62, connects to 14 communities
-- [[Word()_1]] - degree 10, connects to 5 communities
-- [[FadePage()]] - degree 8, connects to 3 communities
-- [[setHallLevel()]] - degree 5, connects to 3 communities
-- [[EqPage()]] - degree 12, connects to 2 communities
+- [[GlassLayer.tsx]] - degree 22, connects to 8 communities
+- [[Lens.tsx]] - degree 20, connects to 6 communities
+- [[engine.ts]] - degree 14, connects to 5 communities
+- [[report()_2]] - degree 4, connects to 2 communities
+- [[useGlassEngine()]] - degree 7, connects to 1 community

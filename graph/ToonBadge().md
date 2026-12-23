@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonTile.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 67"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_67
 ---
 
 # ToonBadge()
@@ -18,4 +18,4 @@ tags:
 - [[ToonTile.tsx]] - `contains` [EXTRACTED]
 - [[wayTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_67

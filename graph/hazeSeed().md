@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 38"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_38
 ---
 
 # hazeSeed()
@@ -17,4 +17,4 @@ tags:
 - [[derive()]] - `calls` [EXTRACTED]
 - [[isAccentId()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_38

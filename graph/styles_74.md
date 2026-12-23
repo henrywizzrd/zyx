@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/GlassLab.tsx"
+source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 57"
-location: "L130"
+community: "Community 46"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_46
 ---
 
 # styles
 
 ## Connections
-- [[GlassLab.tsx]] - `contains` [EXTRACTED]
+- [[Cassette.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_46

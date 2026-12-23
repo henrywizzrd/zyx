@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/functions/trending-sync/index.ts"
 type: "code"
-community: "Community 93"
+community: "Community 87"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_87
 ---
 
 # readCountry()
@@ -17,4 +17,4 @@ tags:
 - [[searchPlaylists()_1]] - `calls` [EXTRACTED]
 - [[trending-syncindex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_87

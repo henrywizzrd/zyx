@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 96"
+community: "Community 60"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_60
 ---
 
 # ref_assets_themes_pop_light_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_96
+#graphify/concept #graphify/EXTRACTED #community/Community_60

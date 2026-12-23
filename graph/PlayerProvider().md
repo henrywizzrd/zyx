@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 55"
+community: "Community 29"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_29
 ---
 
 # PlayerProvider()
 
 ## Connections
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `calls` [EXTRACTED]
+- [[audio()]] - `calls` [EXTRACTED]
 - [[bigThumb()]] - `calls` [EXTRACTED]
 - [[blackbox.ts]] - `imports_from` [EXTRACTED]
 - [[cachedUrl()]] - `calls` [EXTRACTED]
@@ -48,4 +48,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[ytmusic()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_29

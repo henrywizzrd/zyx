@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 101"
+community: "Community 19"
 location: "L186"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_19
 ---
 
 # google()
@@ -16,4 +16,4 @@ tags:
 - [[errText()]] - `calls` [EXTRACTED]
 - [[signInWithGoogle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_19

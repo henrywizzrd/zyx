@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/kit.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 3"
 location: "L89"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_3
 ---
 
 # Hard()
@@ -19,8 +19,8 @@ tags:
 - [[LookStep.tsx]] - `imports` [EXTRACTED]
 - [[NeedleStep()]] - `calls` [EXTRACTED]
 - [[NeedleStep.tsx]] - `imports` [EXTRACTED]
-- [[PopButton()]] - `calls` [EXTRACTED]
+- [[PopButton()_1]] - `calls` [EXTRACTED]
 - [[Preview()]] - `calls` [EXTRACTED]
 - [[kit.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_3

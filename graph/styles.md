@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/ToonSnow.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 105"
-location: "L133"
+community: "Community 0"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_0
 ---
 
 # styles
 
 ## Connections
-- [[ToonSnow.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 18"
-location: "L50"
+community: "Community 12"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_12
 ---
 
 # fmt()
 
 ## Connections
-- [[VinylArc]] - `calls` [EXTRACTED]
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[ProgressBar]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_12

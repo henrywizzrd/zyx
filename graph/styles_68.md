@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AlexMessage.tsx"
+source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 5"
-location: "L207"
+community: "Community 4"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[Img.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 22"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_22
 ---
 
 # CloseZone()
@@ -28,4 +28,4 @@ tags:
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_22

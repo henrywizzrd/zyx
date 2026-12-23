@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 15"
+community: "Community 8"
 location: "L219"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_8
 ---
 
 # fetchSharedPlaylist()
@@ -16,6 +16,6 @@ tags:
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
-- [[sb()_5]] - `calls` [EXTRACTED]
+- [[sb()_11]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_8

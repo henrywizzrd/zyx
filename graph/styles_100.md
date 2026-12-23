@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppGateLock.tsx"
+source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 83"
-location: "L69"
+community: "Community 8"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_83
+  - community/Community_8
 ---
 
 # styles
 
 ## Connections
-- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
+- [[UserScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_83
+#graphify/code #graphify/EXTRACTED #community/Community_8

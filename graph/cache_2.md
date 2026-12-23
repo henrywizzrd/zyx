@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 15"
-location: "L21"
+community: "Community 12"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_12
 ---
 
 # cache
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_12

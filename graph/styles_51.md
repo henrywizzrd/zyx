@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CommentsPopup.tsx"
+source_file: "src/components/ProfileEditSheet.tsx"
 type: "code"
-community: "Community 33"
-location: "L239"
+community: "Community 28"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_28
 ---
 
 # styles
 
 ## Connections
-- [[CommentsPopup.tsx]] - `contains` [EXTRACTED]
+- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_28

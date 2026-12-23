@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/playerStage.ts"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 105"
-location: "L9"
+community: "Community 21"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_21
 ---
 
 # listeners
 
 ## Connections
-- [[playerStage.ts]] - `contains` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_21

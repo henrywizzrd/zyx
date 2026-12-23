@@ -1,24 +1,21 @@
 ---
 type: community
-members: 11
+members: 8
 ---
 
 # Community 135
 
-**Members:** 11 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[getBrowseSession()]] - code - src/music/ytmusic.ts
-- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
-- [[getChartShelves()]] - code - src/music/ytmusic.ts
-- [[getExploreShelves()]] - code - src/music/ytmusic.ts
-- [[getGenre()]] - code - src/music/ytmusic.ts
-- [[getHomeShelves()]] - code - src/music/ytmusic.ts
-- [[getYTLyrics()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[searchSongs()]] - code - src/music/ytmusic.ts
-- [[toCard()]] - code - src/music/ytmusic.ts
-- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[crashReports.ts]] - code - src/data/crashReports.ts
+- [[crashReportsOn()]] - code - src/data/crashReports.ts
+- [[initSentry()]] - code - src/sentry.ts
+- [[ref_sentry_react_native]] - concept
+- [[sentry.ts]] - code - src/sentry.ts
+- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[subs_7]] - code - src/data/crashReports.ts
+- [[useCrashReports()]] - code - src/data/crashReports.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,16 +25,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 138]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 8 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[getBrowseSession()]] - degree 14, connects to 4 communities
-- [[toShelves()]] - degree 7, connects to 2 communities
-- [[toCard()]] - degree 5, connects to 2 communities
-- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
+- [[crashReports.ts]] - degree 11, connects to 6 communities
+- [[ref_sentry_react_native]] - degree 6, connects to 2 communities
+- [[crashReportsOn()]] - degree 5, connects to 2 communities
+- [[setCrashReports()]] - degree 4, connects to 2 communities
+- [[useCrashReports()]] - degree 4, connects to 1 community

@@ -8,54 +8,54 @@ members: 48
 **Members:** 48 nodes
 
 ## Members
-- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
-- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
-- [[Chip()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
-- [[Dots()]] - code - src/screens/onboarding/kit.tsx
-- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Hard()]] - code - src/screens/onboarding/kit.tsx
-- [[Headline()]] - code - src/screens/onboarding/kit.tsx
-- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
-- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
-- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
-- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
-- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
-- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
-- [[Preview()]] - code - src/screens/onboarding/LookStep.tsx
-- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
-- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
-- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[finish()_2]] - code - src/screens/onboarding/Onboarding.tsx
-- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[lum()]] - code - src/screens/onboarding/LookStep.tsx
-- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[ref_expo_status_bar]] - concept
-- [[ref_matter_js]] - concept
-- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
-- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_33]] - code - src/screens/onboarding/AboutStep.tsx
-- [[styles_34]] - code - src/screens/onboarding/GenresStep.tsx
-- [[styles_35]] - code - src/screens/onboarding/LookStep.tsx
-- [[toggle()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[Stage]] - code - src/screens/AuthGate.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[finish()_2]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[picked]] - code - src/data/country.ts
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_3]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_50]] - code - src/screens/onboarding/Flow.tsx
+- [[subs_15]] - code - src/data/country.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,29 +65,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 57]]
-- 17 edges to [[_COMMUNITY_Community 20]]
-- 17 edges to [[_COMMUNITY_Community 74]]
-- 8 edges to [[_COMMUNITY_Community 34]]
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 34 edges to [[_COMMUNITY_Community 19]]
+- 16 edges to [[_COMMUNITY_Community 3]]
+- 12 edges to [[_COMMUNITY_Community 31]]
+- 9 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 40]]
+- 8 edges to [[_COMMUNITY_Community 38]]
+- 8 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 108]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[Onboarding.tsx]] - degree 31, connects to 12 communities
-- [[LookStep.tsx]] - degree 34, connects to 10 communities
-- [[AboutStep.tsx]] - degree 28, connects to 8 communities
-- [[GenresStep.tsx]] - degree 24, connects to 6 communities
-- [[LookStep()]] - degree 13, connects to 3 communities
+- [[Flow.tsx]] - degree 49, connects to 11 communities
+- [[country.ts]] - degree 28, connects to 10 communities
+- [[AuthGate.tsx]] - degree 29, connects to 9 communities
+- [[about.ts]] - degree 23, connects to 5 communities
+- [[AboutFlow()]] - degree 23, connects to 4 communities

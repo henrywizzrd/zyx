@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 68"
+community: "Community 40"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_40
 ---
 
 # QrCard()
@@ -19,16 +19,16 @@ tags:
 - [[QrSheet.tsx]] - `contains` [EXTRACTED]
 - [[QrSheetHost()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
-- [[add()_3]] - `contains` [EXTRACTED]
+- [[add()_2]] - `contains` [EXTRACTED]
 - [[back()_1]] - `contains` [EXTRACTED]
 - [[copy()]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[find()]] - `contains` [EXTRACTED]
-- [[share()]] - `contains` [EXTRACTED]
+- [[share()_1]] - `contains` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[usePopLook()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[userLink()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_40

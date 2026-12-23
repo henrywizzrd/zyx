@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/OutputChip.tsx"
 type: "code"
-community: "Community 107"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_20
 ---
 
 # OutputChip.tsx
@@ -18,7 +18,7 @@ tags:
 - [[OutputChip()]] - `contains` [EXTRACTED]
 - [[Route]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[airplay()]] - `contains` [EXTRACTED]
@@ -29,4 +29,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_20

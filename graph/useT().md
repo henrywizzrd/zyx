@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 23"
+community: "Community 34"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_34
 ---
 
 # useT()
@@ -46,7 +46,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()_1]] - `calls` [EXTRACTED]
+- [[Cell()_2]] - `calls` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
 - [[ChatPopup()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
@@ -94,6 +94,7 @@ tags:
 - [[GenreScreen()]] - `calls` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[GlassTile()]] - `calls` [EXTRACTED]
+- [[GlassWarning.tsx]] - `imports` [EXTRACTED]
 - [[HallPage()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
@@ -191,7 +192,7 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[Row()_1]] - `calls` [EXTRACTED]
+- [[Row()_5]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -205,6 +206,7 @@ tags:
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
 - [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[SleepBody()]] - `calls` [EXTRACTED]
 - [[SleepOff()]] - `calls` [EXTRACTED]
 - [[SleepPage()]] - `calls` [EXTRACTED]
@@ -252,4 +254,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_34

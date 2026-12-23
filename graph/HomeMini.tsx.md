@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 125"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_125
 ---
 
 # HomeMini.tsx
@@ -24,14 +24,14 @@ tags:
 - [[HomeResetButton()]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSection]] - `imports` [EXTRACTED]
-- [[Look]] - `contains` [EXTRACTED]
+- [[Look_1]] - `contains` [EXTRACTED]
 - [[Mini]] - `contains` [EXTRACTED]
-- [[Pic()_2]] - `contains` [EXTRACTED]
-- [[Row()_1]] - `contains` [EXTRACTED]
+- [[Pic()_1]] - `contains` [EXTRACTED]
+- [[Row()_5]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[Spots]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -63,11 +63,11 @@ tags:
 - [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_26]] - `contains` [EXTRACTED]
+- [[styles_22]] - `contains` [EXTRACTED]
 - [[topOf()]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useHomeReset()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_125

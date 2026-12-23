@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 110
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getCollection()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[CommunityEmpty()]] - code - src/screens/HomeScreen.tsx
+- [[CommunityInline()]] - code - src/screens/HomeScreen.tsx
+- [[FeedList.tsx]] - code - src/components/FeedList.tsx
+- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
+- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
+- [[FollowRow]] - code - src/components/feed/FollowRow.tsx
+- [[HomeList()]] - code - src/screens/HomeScreen.tsx
+- [[PersonPopup()]] - code - src/components/feed/FollowRow.tsx
+- [[applyPatch()]] - code - src/data/community.ts
+- [[feedKey()]] - code - src/components/FeedList.tsx
+- [[onPostPatch()]] - code - src/data/community.ts
+- [[rankPage()]] - code - src/components/FeedList.tsx
+- [[score()_1]] - code - src/components/FeedList.tsx
+- [[styles_15]] - code - src/screens/FeedScreen.tsx
+- [[useFeed()]] - code - src/components/FeedList.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,15 +32,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 61]]
-- 5 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 138]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 16 edges to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 34]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 20]]
+- 9 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[getCollection()]] - degree 8, connects to 2 communities
-- [[artistsOf()]] - degree 5, connects to 2 communities
-- [[getArtist()]] - degree 5, connects to 2 communities
+- [[FeedScreen.tsx]] - degree 29, connects to 16 communities
+- [[FollowRow]] - degree 23, connects to 12 communities
+- [[PersonPopup()]] - degree 12, connects to 8 communities
+- [[FeedScreen()]] - degree 11, connects to 7 communities
+- [[CommunityInline()]] - degree 11, connects to 6 communities

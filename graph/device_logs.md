@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 111"
+community: "Community 105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_105
 ---
 
 # device_logs
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[public.upload_problem_log()]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_105

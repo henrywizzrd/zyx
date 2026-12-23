@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 43"
-location: "L65"
+community: "Community 52"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_52
 ---
 
 # .onClose()
 
 ## Connections
-- [[SheetProps]] - `method` [EXTRACTED]
+- [[Props_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_52

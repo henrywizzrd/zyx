@@ -1,26 +1,24 @@
 ---
 type: community
-members: 13
+members: 11
 ---
 
 # Community 123
 
-**Members:** 13 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Ctx_5]] - code - src/components/glass/scrollContext.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[LensLook]] - code - src/components/glass/materials.ts
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[lensPeak()]] - code - src/components/glass/materials.ts
-- [[scrollContext.tsx]] - code - src/components/glass/scrollContext.tsx
-- [[show()]] - code - src/components/glass/Lens.tsx
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[set()_1]] - code - src/components/QrScanner.tsx
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[styles_20]] - code - src/components/QrScanner.tsx
+- [[subs_4]] - code - src/components/QrScanner.tsx
+- [[useOpen()]] - code - src/components/QrScanner.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,25 +28,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 104]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 64]]
 
 ## Top bridge nodes
-- [[scrollContext.tsx]] - degree 13, connects to 7 communities
-- [[Lens.tsx]] - degree 20, connects to 6 communities
-- [[useGlassLayer()]] - degree 4, connects to 2 communities
-- [[alexScroll]] - degree 4, connects to 2 communities
-- [[Lens()]] - degree 6, connects to 1 community
+- [[QrScanner.tsx]] - degree 39, connects to 18 communities
+- [[QrScannerHost()]] - degree 4, connects to 2 communities
+- [[cam()]] - degree 3, connects to 1 community
+- [[setQrScanner()]] - degree 2, connects to 1 community
+- [[ref_expo_modules_core]] - degree 2, connects to 1 community

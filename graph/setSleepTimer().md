@@ -1,23 +1,23 @@
 ---
 source_file: "src/player/sleepTimer.ts"
 type: "code"
-community: "Community 77"
+community: "Community 23"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_23
 ---
 
 # setSleepTimer()
 
 ## Connections
 - [[cancelSleepTimer()]] - `calls` [EXTRACTED]
-- [[emit()_2]] - `calls` [EXTRACTED]
+- [[emit()]] - `calls` [EXTRACTED]
 - [[setFade()]] - `calls` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `calls` [EXTRACTED]
 - [[sleepMinutes()]] - `calls` [EXTRACTED]
 - [[sleepTick()]] - `calls` [EXTRACTED]
 - [[sleepTimer.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ProfileEditSheet.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 28"
-location: "L141"
+community: "Community 20"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_20
 ---
 
 # styles
 
 ## Connections
-- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
+- [[HeroPager.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_20

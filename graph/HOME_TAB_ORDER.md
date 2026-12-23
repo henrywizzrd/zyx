@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeBento.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 62"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_62
 ---
 
 # HOME_TAB_ORDER
@@ -15,4 +15,4 @@ tags:
 - [[HomeBento.tsx]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_62

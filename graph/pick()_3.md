@@ -1,18 +1,19 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 124"
-location: "L73"
+community: "Community 19"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_19
 ---
 
 # pick()
 
 ## Connections
-- [[AlexScreen()]] - `contains` [EXTRACTED]
-- [[setAlexLook()]] - `calls` [EXTRACTED]
+- [[AuthScreen()]] - `contains` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[errText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_19

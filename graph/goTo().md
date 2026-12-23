@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 118"
+community: "Community 52"
 location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_52
 ---
 
 # goTo()
 
 ## Connections
 - [[Deck()]] - `contains` [EXTRACTED]
-- [[settle()]] - `calls` [EXTRACTED]
+- [[settle()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_52

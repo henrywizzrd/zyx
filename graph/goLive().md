@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 26"
+community: "Community 30"
 location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_26
+  - community/Community_30
 ---
 
 # goLive()
@@ -22,4 +22,4 @@ tags:
 - [[notificationAsync()]] - `calls` [EXTRACTED]
 - [[setRoomCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_26
+#graphify/code #graphify/EXTRACTED #community/Community_30

@@ -1,35 +1,37 @@
 ---
 type: community
-members: 22
+members: 24
 ---
 
 # Community 77
 
-**Members:** 22 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[SleepBadge()]] - code - src/screens/NowPlayingScreen.tsx
-- [[SleepPage()]] - code - src/components/deck/pages.tsx
-- [[SleepTimer]] - code - src/player/sleepTimer.ts
-- [[at()_3]] - code - src/components/deck/pages.tsx
-- [[cancelSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[clock()_2]] - code - src/components/deck/pages.tsx
-- [[emit()_2]] - code - src/player/sleepTimer.ts
-- [[getSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[liveSleepTimer()]] - code - src/components/sleepTimerSheet.ts
-- [[setFade()]] - code - src/player/sleepTimer.ts
-- [[setSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[sleepAtEndOfTrack()]] - code - src/player/sleepTimer.ts
-- [[sleepBlocksCrossfade()]] - code - src/player/sleepTimer.ts
-- [[sleepLeftMinutes()]] - code - src/components/sleepTimerSheet.ts
-- [[sleepMinutes()]] - code - src/player/sleepTimer.ts
-- [[sleepTick()]] - code - src/player/sleepTimer.ts
-- [[sleepTimer.ts]] - code - src/player/sleepTimer.ts
-- [[sleepTimerSheet.ts]] - code - src/components/sleepTimerSheet.ts
-- [[state_3]] - code - src/player/sleepTimer.ts
-- [[subs_24]] - code - src/player/sleepTimer.ts
-- [[useSleepTimer()]] - code - src/player/sleepTimer.ts
-- [[useSleepTimerSheet()]] - code - src/components/sleepTimerSheet.ts
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[Page]] - code - src/nav/Nav.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[openComposer()]] - code - src/components/PostComposer.tsx
+- [[openMore()]] - code - src/screens/ArtistScreen.tsx
+- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[sb()_10]] - code - src/data/sharedSync.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[shareMine()]] - code - src/screens/LibraryScreen.tsx
+- [[shareMine()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[shareProfile()]] - code - src/screens/UserScreen.tsx
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
+- [[userLink()]] - code - src/data/shareLink.ts
+- [[ytLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,24 +41,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 39]]
-- 9 edges to [[_COMMUNITY_Community 63]]
-- 9 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 34]]
+- 11 edges to [[_COMMUNITY_Community 31]]
+- 10 edges to [[_COMMUNITY_Community 6]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 74]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[sleepTimerSheet.ts]] - degree 19, connects to 8 communities
-- [[sleepTimer.ts]] - degree 21, connects to 7 communities
-- [[SleepPage()]] - degree 12, connects to 4 communities
-- [[useSleepTimerSheet()]] - degree 12, connects to 4 communities
-- [[SleepBadge()]] - degree 7, connects to 3 communities
+- [[shareLink.ts]] - degree 21, connects to 9 communities
+- [[openComposer()]] - degree 9, connects to 7 communities
+- [[sharedSync.ts]] - degree 16, connects to 6 communities
+- [[getPlaylist()]] - degree 12, connects to 6 communities
+- [[useOpenAttachment()]] - degree 10, connects to 5 communities

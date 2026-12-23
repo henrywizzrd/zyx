@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 18"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_18
 ---
 
 # FrameNowPlaying()
@@ -23,7 +23,7 @@ tags:
 - [[Ring]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Times]] - `calls` [EXTRACTED]
 - [[VolumeBar()]] - `calls` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[sceneOf()]] - `calls` [EXTRACTED]
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[small()]] - `contains` [EXTRACTED]
-- [[tile()_1]] - `contains` [EXTRACTED]
+- [[tile()]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_18

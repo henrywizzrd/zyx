@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 20"
+community: "Community 3"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_3
 ---
 
 # hapticTick()
@@ -35,7 +35,7 @@ tags:
 - [[LookStep.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[Room.tsx]] - `imports` [EXTRACTED]
-- [[Row()_1]] - `indirect_call` [INFERRED]
+- [[Row()_5]] - `indirect_call` [INFERRED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Scale.tsx]] - `imports` [EXTRACTED]
 - [[Sea]] - `indirect_call` [INFERRED]
@@ -49,7 +49,7 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[VolumeBar()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_5]] - `calls` [EXTRACTED]
+- [[add()]] - `calls` [EXTRACTED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
@@ -57,9 +57,9 @@ tags:
 - [[live()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
-- [[put()_1]] - `indirect_call` [INFERRED]
+- [[put()]] - `indirect_call` [INFERRED]
 - [[seg()_2]] - `calls` [EXTRACTED]
 - [[set()_3]] - `indirect_call` [INFERRED]
 - [[toggle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_3

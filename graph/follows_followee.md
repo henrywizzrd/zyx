@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/004_community.sql"
 type: "code"
-community: "Community 45"
+community: "Community 50"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_50
 ---
 
 # follows_followee
@@ -15,4 +15,4 @@ tags:
 - [[004_community.sql]] - `contains` [EXTRACTED]
 - [[public.follows]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_50

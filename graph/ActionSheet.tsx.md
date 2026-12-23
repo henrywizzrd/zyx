@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_42
 ---
 
 # ActionSheet.tsx
@@ -29,7 +29,7 @@ tags:
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Header]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[IconName]] - `contains` [EXTRACTED]
+- [[IconName_1]] - `contains` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[Input]] - `contains` [EXTRACTED]
 - [[InputBody()]] - `contains` [EXTRACTED]
@@ -53,18 +53,18 @@ tags:
 - [[PopGrab()]] - `imports` [EXTRACTED]
 - [[PopHero()]] - `imports` [EXTRACTED]
 - [[PopLook]] - `imports` [EXTRACTED]
-- [[PopRow()_1]] - `imports` [EXTRACTED]
+- [[PopRow()]] - `imports` [EXTRACTED]
 - [[PopSwitch()]] - `imports` [EXTRACTED]
 - [[PopTitle()]] - `imports` [EXTRACTED]
 - [[PopWords()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
-- [[Quick()_1]] - `contains` [EXTRACTED]
+- [[Quick()]] - `contains` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_1]] - `contains` [EXTRACTED]
+- [[SPRING_2]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SheetAction]] - `contains` [EXTRACTED]
@@ -73,7 +73,7 @@ tags:
 - [[SheetOpenContext]] - `contains` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -113,7 +113,7 @@ tags:
 - [[removeFromPlaylist()]] - `imports` [EXTRACTED]
 - [[setToastImpl()]] - `imports` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
-- [[styles_21]] - `contains` [EXTRACTED]
+- [[styles_73]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `contains` [EXTRACTED]
@@ -129,4 +129,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_42

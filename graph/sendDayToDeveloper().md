@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/logShare.ts"
 type: "code"
-community: "Community 100"
+community: "Community 2"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_2
 ---
 
 # sendDayToDeveloper()
@@ -20,4 +20,4 @@ tags:
 - [[openSend()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_2

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 28"
+community: "Community 53"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_53
 ---
 
 # useSession()
@@ -26,4 +26,4 @@ tags:
 - [[useDbVersion()]] - `calls` [EXTRACTED]
 - [[useIsAdmin()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_53

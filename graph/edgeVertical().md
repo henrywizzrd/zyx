@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 25"
+community: "Community 72"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_72
 ---
 
 # edgeVertical()
@@ -17,4 +17,4 @@ tags:
 - [[resolveMini()]] - `calls` [EXTRACTED]
 - [[targetAnchor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_72

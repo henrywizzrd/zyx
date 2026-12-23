@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 107"
+community: "Community 46"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_46
 ---
 
 # look.ts
@@ -21,10 +21,10 @@ tags:
 - [[Scale.tsx]] - `imports_from` [EXTRACTED]
 - [[Sea.tsx]] - `imports_from` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
-- [[bar()]] - `contains` [EXTRACTED]
+- [[bar()_2]] - `contains` [EXTRACTED]
 - [[deckLook()]] - `contains` [EXTRACTED]
-- [[hsl()]] - `contains` [EXTRACTED]
-- [[hueOf()]] - `contains` [EXTRACTED]
+- [[hsl()_2]] - `contains` [EXTRACTED]
+- [[hueOf()_1]] - `contains` [EXTRACTED]
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -34,4 +34,4 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_46

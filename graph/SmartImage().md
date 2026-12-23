@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 4"
 location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_4
 ---
 
 # SmartImage()
@@ -33,10 +33,10 @@ tags:
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[Cover()]] - `calls` [EXTRACTED]
 - [[Cover.tsx]] - `contains` [EXTRACTED]
-- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverBox()]] - `calls` [EXTRACTED]
+- [[CoverBox()_1]] - `calls` [EXTRACTED]
 - [[CoverRing()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
@@ -80,8 +80,8 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
-- [[Pic()_1]] - `calls` [EXTRACTED]
 - [[Pic()_2]] - `calls` [EXTRACTED]
+- [[Pic()_1]] - `calls` [EXTRACTED]
 - [[Pic()]] - `calls` [EXTRACTED]
 - [[PickCard()]] - `calls` [EXTRACTED]
 - [[PickCard.tsx]] - `imports` [EXTRACTED]
@@ -115,13 +115,13 @@ tags:
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock()]] - `calls` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[card()]] - `calls` [EXTRACTED]
+- [[card()_4]] - `calls` [EXTRACTED]
 - [[cell()]] - `calls` [EXTRACTED]
-- [[cover()]] - `calls` [EXTRACTED]
+- [[cover()_1]] - `calls` [EXTRACTED]
 - [[greyOn()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
 - [[picture()]] - `calls` [EXTRACTED]
 - [[thumbCandidates()]] - `calls` [EXTRACTED]
 - [[visuals.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_4

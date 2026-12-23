@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 151
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[roomImpulse()]] - code - src/player/fxEngine.ts
+- [[constructor()]] - code - src/music/polyfills.ts
+- [[g_2]] - code - src/music/polyfills.ts
+- [[polyfills.ts]] - code - src/music/polyfills.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,12 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 70]]
 
 ## Top bridge nodes
-- [[buildChain()]] - degree 7, connects to 3 communities
-- [[roomImpulse()]] - degree 3, connects to 2 communities
-- [[impulse()]] - degree 3, connects to 1 community
-- [[makeImpulse()]] - degree 2, connects to 1 community
+- [[polyfills.ts]] - degree 3, connects to 1 community

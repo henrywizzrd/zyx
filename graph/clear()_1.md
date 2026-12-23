@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 79"
-location: "L74"
+community: "Community 21"
+location: "L305"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_21
 ---
 
 # clear()
 
 ## Connections
-- [[PopCovers()]] - `calls` [EXTRACTED]
-- [[PopHero()]] - `calls` [EXTRACTED]
-- [[Popup.tsx]] - `contains` [EXTRACTED]
+- [[SearchScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_21

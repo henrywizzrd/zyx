@@ -1,37 +1,40 @@
 ---
 type: community
-members: 24
+members: 27
 ---
 
 # Community 70
 
-**Members:** 24 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[ArtistPage_1]] - code - src/nav/Nav.tsx
-- [[CollectionPage]] - code - src/nav/Nav.tsx
-- [[FeedScreen()]] - code - src/screens/FeedScreen.tsx
-- [[FeedScreen.tsx]] - code - src/screens/FeedScreen.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[Nav.tsx]] - code - src/nav/Nav.tsx
-- [[NavContext]] - code - src/nav/Nav.tsx
-- [[NavProvider()]] - code - src/nav/Nav.tsx
-- [[NavValue]] - code - src/nav/Nav.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[Range]] - code - src/screens/StatsScreen.tsx
-- [[SQUIRCLE]] - code - src/components/Glass.tsx
-- [[SectionKind]] - code - src/nav/Nav.tsx
-- [[SectionPage]] - code - src/nav/Nav.tsx
-- [[StackContext]] - code - src/nav/Nav.tsx
-- [[StatsScreen()]] - code - src/screens/StatsScreen.tsx
-- [[StatsScreen.tsx]] - code - src/screens/StatsScreen.tsx
-- [[barLabel()]] - code - src/screens/StatsScreen.tsx
-- [[card()_4]] - code - src/screens/StatsScreen.tsx
-- [[fmtNum()]] - code - src/screens/StatsScreen.tsx
-- [[rangeSpec()]] - code - src/screens/StatsScreen.tsx
-- [[squareRadius()]] - code - src/components/Glass.tsx
-- [[styles_86]] - code - src/screens/FeedScreen.tsx
-- [[styles_87]] - code - src/screens/StatsScreen.tsx
+- [[ArtistPage_1]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[GenreGroup]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SearchKind]] - code - src/music/ytmusic.ts
+- [[SearchResults]] - code - src/music/ytmusic.ts
+- [[SuggestItem]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[Suggestions]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[add()_5]] - code - src/music/ytmusic.ts
+- [[clean()_1]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[searchYouTube()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[timedFetch]] - code - src/music/ytmusic.ts
+- [[videoSong()]] - code - src/music/ytmusic.ts
+- [[youtubeId()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,51 +44,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 32]]
-- 14 edges to [[_COMMUNITY_Community 23]]
-- 14 edges to [[_COMMUNITY_Community 8]]
-- 10 edges to [[_COMMUNITY_Community 14]]
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 95]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 21 edges to [[_COMMUNITY_Community 86]]
+- 8 edges to [[_COMMUNITY_Community 131]]
+- 7 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 130]]
+- 7 edges to [[_COMMUNITY_Community 139]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 107]]
 
 ## Top bridge nodes
-- [[Nav.tsx]] - degree 56, connects to 27 communities
-- [[StatsScreen.tsx]] - degree 40, connects to 17 communities
-- [[FeedScreen.tsx]] - degree 29, connects to 16 communities
-- [[squareRadius()]] - degree 35, connects to 14 communities
-- [[StatsScreen()]] - degree 19, connects to 8 communities
+- [[ytmusic.ts]] - degree 88, connects to 19 communities
+- [[getUpNext()]] - degree 4, connects to 2 communities
+- [[searchYouTube()]] - degree 4, connects to 1 community
+- [[SuggestItem]] - degree 2, connects to 1 community
+- [[SearchResults]] - degree 2, connects to 1 community

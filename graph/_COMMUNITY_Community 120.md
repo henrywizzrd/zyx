@@ -1,26 +1,25 @@
 ---
 type: community
-members: 13
+members: 12
 ---
 
 # Community 120
 
-**Members:** 13 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[dot-changePreset()]] - code - src/theme/ThemeTransition.tsx
+- [[Ctx]] - code - src/theme/ThemeTransition.tsx
+- [[EFFECT_OF]] - code - src/theme/ThemeTransition.tsx
+- [[Point_1]] - code - src/theme/ThemeTransition.tsx
+- [[Shot]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeEffect]] - code - src/theme/effects/EffectOverlay.tsx
+- [[ThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[ThemeTransition.tsx]] - code - src/theme/ThemeTransition.tsx
+- [[TransitionContext]] - code - src/theme/ThemeTransition.tsx
+- [[loadSkiaImage()]] - code - src/theme/ThemeTransition.tsx
+- [[onShotShown()]] - code - src/theme/ThemeTransition.tsx
+- [[ref_react_native_view_shot]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +29,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 65]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[ThemeTransition.tsx]] - degree 20, connects to 9 communities
+- [[ThemeTransition()]] - degree 8, connects to 4 communities
+- [[loadSkiaImage()]] - degree 4, connects to 2 communities
+- [[ThemeEffect]] - degree 2, connects to 1 community

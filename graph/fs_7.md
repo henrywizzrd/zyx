@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/build-number.js"
+source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 153"
-location: "L5"
+community: "Community 97"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_97
 ---
 
 # fs
 
 ## Connections
-- [[build-number.js]] - `contains` [EXTRACTED]
+- [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_97

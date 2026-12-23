@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 103
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[MIME]] - code - scripts/ci/lab-publish.js
-- [[asset()]] - code - scripts/ci/lab-publish.js
-- [[b64url()]] - code - scripts/ci/lab-publish.js
-- [[crypto]] - code - scripts/ci/lab-publish.js
-- [[current()]] - code - scripts/ci/lab-publish.js
-- [[db_1]] - code - scripts/ci/lab-publish.js
-- [[expoClient]] - code - scripts/ci/lab-publish.js
-- [[fs]] - code - scripts/ci/lab-publish.js
-- [[keysOf()]] - code - scripts/ci/lab-publish.js
-- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
-- [[meta]] - code - scripts/ci/lab-publish.js
-- [[path_1]] - code - scripts/ci/lab-publish.js
-- [[publicUrl()]] - code - scripts/ci/lab-publish.js
-- [[put()]] - code - scripts/ci/lab-publish.js
-- [[ref_crypto]] - concept
-- [[unchanged()]] - code - scripts/ci/lab-publish.js
-- [[{ createClient }]] - code - scripts/ci/lab-publish.js
+- [[Point]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()]] - code - src/components/touchWatch.ts
+- [[down]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,9 +33,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 94]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 20]]
 
 ## Top bridge nodes
-- [[lab-publish.js]] - degree 19, connects to 3 communities
+- [[touchWatch.ts]] - degree 22, connects to 7 communities
+- [[afterWindow()]] - degree 4, connects to 2 communities
+- [[touchPressed()]] - degree 3, connects to 2 communities
+- [[whenHandsOff()]] - degree 5, connects to 1 community
+- [[look()_1]] - degree 3, connects to 1 community

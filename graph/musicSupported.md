@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lazy.ts"
 type: "code"
-community: "Community 29"
+community: "Community 49"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_49
 ---
 
 # musicSupported
@@ -36,4 +36,4 @@ tags:
 - [[lazy.ts]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_49

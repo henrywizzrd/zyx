@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 73"
 location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_73
 ---
 
 # Piece()
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
-- [[Cell()_2]] - `calls` [EXTRACTED]
+- [[Cell()_1]] - `calls` [EXTRACTED]
 - [[InputBody()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryView.tsx]] - `imports` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[renderBody()]] - `calls` [EXTRACTED]
 - [[side()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_73

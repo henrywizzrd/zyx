@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/genreCache.ts"
+source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 76"
-location: "L14"
+community: "Community 25"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_25
 ---
 
 # inflight
 
 ## Connections
-- [[genreCache.ts]] - `contains` [EXTRACTED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_25

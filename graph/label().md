@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 152"
-location: "L174"
+community: "Community 14"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_14
 ---
 
 # label()
 
 ## Connections
-- [[CreateRoomScreen()]] - `contains` [EXTRACTED]
+- [[CreateRoomPopup()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/Room.tsx"
+source_file: "src/components/AppGateLock.tsx"
 type: "code"
-community: "Community 86"
-location: "L199"
+community: "Community 80"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_80
 ---
 
 # styles
 
 ## Connections
-- [[Room.tsx]] - `contains` [EXTRACTED]
+- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_80

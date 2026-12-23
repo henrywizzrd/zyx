@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/kit.tsx"
+source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 74"
-location: "L180"
+community: "Community 73"
+location: "L297"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_73
 ---
 
 # styles
 
 ## Connections
-- [[kit.tsx]] - `contains` [EXTRACTED]
+- [[Popup.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_73

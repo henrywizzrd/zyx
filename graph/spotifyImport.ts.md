@@ -1,19 +1,19 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 9"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_45
 ---
 
 # spotifyImport.ts
 
 ## Connections
 - [[Cached]] - `contains` [EXTRACTED]
-- [[FALLBACK_2]] - `contains` [EXTRACTED]
+- [[FALLBACK_1]] - `contains` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MATCH_MIN]] - `contains` [EXTRACTED]
 - [[PfAnswer]] - `contains` [EXTRACTED]
@@ -51,7 +51,7 @@ tags:
 - [[pathfinderPage()]] - `contains` [EXTRACTED]
 - [[queryRe()]] - `contains` [EXTRACTED]
 - [[resolveLink()]] - `contains` [EXTRACTED]
-- [[score()_1]] - `contains` [EXTRACTED]
+- [[score()_2]] - `contains` [EXTRACTED]
 - [[soundcloudImport.ts]] - `imports_from` [EXTRACTED]
 - [[splitArtists()]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_45

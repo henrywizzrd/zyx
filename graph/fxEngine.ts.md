@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 10"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_7
 ---
 
 # fxEngine.ts
@@ -57,7 +57,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
-- [[audio()_1]] - `imports` [EXTRACTED]
+- [[audio()]] - `imports` [EXTRACTED]
 - [[bgStats]] - `imports` [EXTRACTED]
 - [[bufferSource()]] - `contains` [EXTRACTED]
 - [[buildChain()]] - `contains` [EXTRACTED]
@@ -102,7 +102,7 @@ tags:
 - [[hall]] - `contains` [EXTRACTED]
 - [[hallListeners]] - `contains` [EXTRACTED]
 - [[heard()]] - `contains` [EXTRACTED]
-- [[hold()]] - `contains` [EXTRACTED]
+- [[hold()_1]] - `contains` [EXTRACTED]
 - [[holding()]] - `contains` [EXTRACTED]
 - [[holeAt]] - `contains` [EXTRACTED]
 - [[impulse()]] - `contains` [EXTRACTED]
@@ -166,4 +166,4 @@ tags:
 - [[useReverb()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_7

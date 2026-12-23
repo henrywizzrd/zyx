@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 71"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_71
 ---
 
 # SwayLayer()
@@ -17,4 +17,4 @@ tags:
 - [[LayeredCardView()]] - `calls` [EXTRACTED]
 - [[LayeredFrameView()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_71

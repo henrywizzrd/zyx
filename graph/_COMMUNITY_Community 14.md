@@ -1,70 +1,74 @@
 ---
 type: community
-members: 57
+members: 61
 ---
 
 # Community 14
 
-**Members:** 57 nodes
+**Members:** 61 nodes
 
 ## Members
-- [[dot-onPress()]] - code - src/components/kit/HeroPager.tsx
-- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard()]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistScreen()]] - code - src/screens/ArtistScreen.tsx
-- [[ArtistScreen.tsx]] - code - src/screens/ArtistScreen.tsx
-- [[Cover.tsx]] - code - src/components/Cover.tsx
-- [[FanCard()]] - code - src/screens/ArtistScreen.tsx
-- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
-- [[GreyBox()]] - code - src/components/kit/Img.tsx
-- [[Hero()]] - code - src/screens/SectionScreen.tsx
-- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
-- [[HeroPager()]] - code - src/components/kit/HeroPager.tsx
-- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
-- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
-- [[MaskedView_1]] - code - src/screens/ArtistScreen.tsx
-- [[MediaCard()]] - code - src/components/kit/MediaCard.tsx
-- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
-- [[PICK_W]] - code - src/components/kit/PickCard.tsx
-- [[PickCard()]] - code - src/components/kit/PickCard.tsx
-- [[PickCard.tsx]] - code - src/components/kit/PickCard.tsx
-- [[PlainFill()]] - code - src/screens/ArtistScreen.tsx
-- [[RecentCard()]] - code - src/components/kit/RecentCard.tsx
-- [[RecentCard.tsx]] - code - src/components/kit/RecentCard.tsx
-- [[SmartImage()]] - code - src/components/Cover.tsx
-- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
-- [[StretchyBg()]] - code - src/components/Stretchy.tsx
-- [[TRAY_PAD]] - code - src/components/kit/pill.ts
-- [[VideoCard()]] - code - src/screens/ArtistScreen.tsx
-- [[coverEdge()]] - code - src/components/kit/pill.ts
-- [[coverEdgeSunk()]] - code - src/components/kit/pill.ts
-- [[coverTray()]] - code - src/components/kit/pill.ts
-- [[coverWell()]] - code - src/components/kit/pill.ts
-- [[dotSunk()]] - code - src/components/kit/pill.ts
-- [[lastDay()]] - code - src/screens/ArtistScreen.tsx
-- [[onImagePill()]] - code - src/components/kit/pill.ts
-- [[onImageText()]] - code - src/components/kit/pill.ts
-- [[openCard()]] - code - src/screens/ArtistScreen.tsx
-- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
-- [[openMore()]] - code - src/screens/ArtistScreen.tsx
-- [[pageCache]] - code - src/screens/ArtistScreen.tsx
-- [[picture()]] - code - src/screens/MinimalPlayer.tsx
-- [[pill.ts]] - code - src/components/kit/pill.ts
-- [[ref_expo_blur]] - concept
-- [[ref_expo_linear_gradient]] - concept
-- [[ref_expo_vector_icons]] - concept
-- [[shelfKind()]] - code - src/screens/ArtistScreen.tsx
-- [[shelvesEl()]] - code - src/screens/ArtistScreen.tsx
-- [[styles_12]] - code - src/components/kit/ArtistCard.tsx
-- [[styles_13]] - code - src/components/kit/HeroPager.tsx
-- [[styles_14]] - code - src/components/kit/MediaCard.tsx
-- [[styles_15]] - code - src/components/kit/PickCard.tsx
-- [[styles_16]] - code - src/components/kit/RecentCard.tsx
-- [[styles_17]] - code - src/components/Stretchy.tsx
-- [[styles_18]] - code - src/screens/ArtistScreen.tsx
-- [[toggleFollow()]] - code - src/screens/ArtistScreen.tsx
-- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[AText]] - code - src/components/T.tsx
+- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
+- [[Avatar()_1]] - code - src/components/PopKit.tsx
+- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
+- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
+- [[CloseIcon()]] - code - src/components/PopKit.tsx
+- [[CoverBox()]] - code - src/components/PopKit.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomScreen()]] - code - src/screens/CreateRoomScreen.tsx
+- [[CreateRoomScreen.tsx]] - code - src/screens/CreateRoomScreen.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[FloatPopup()]] - code - src/components/PopKit.tsx
+- [[HostChip()]] - code - src/components/RoomsPanel.tsx
+- [[LiveArt()]] - code - src/components/RoomsPanel.tsx
+- [[LiveBadge()]] - code - src/components/RoomsPanel.tsx
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[PopButton()]] - code - src/components/PopKit.tsx
+- [[PopCard()]] - code - src/components/PopKit.tsx
+- [[PopInput()]] - code - src/components/PopKit.tsx
+- [[PopKit.tsx]] - code - src/components/PopKit.tsx
+- [[PopupHeader()]] - code - src/components/PopKit.tsx
+- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomCard()]] - code - src/components/RoomsPanel.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomPlaylist]] - code - src/data/rooms.ts
+- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[RoomsPanel()]] - code - src/components/RoomsPanel.tsx
+- [[RoomsPanel.tsx]] - code - src/components/RoomsPanel.tsx
+- [[alpha()]] - code - src/components/PopKit.tsx
+- [[canCopy()]] - code - src/components/PopKit.tsx
+- [[close()]] - code - src/components/PopKit.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[copyCode()]] - code - src/screens/CreateRoomScreen.tsx
+- [[copyText()]] - code - src/components/PopKit.tsx
+- [[countIn()]] - code - src/screens/CreateRoomScreen.tsx
+- [[fmtCount()]] - code - src/components/RoomsPanel.tsx
+- [[fmtDur()]] - code - src/components/RoomPopups.tsx
+- [[followed()]] - code - src/components/RoomsPanel.tsx
+- [[hhmm()]] - code - src/components/RoomPopups.tsx
+- [[inner()]] - code - src/components/PopKit.tsx
+- [[label()]] - code - src/components/CreateRoomPopup.tsx
+- [[label()_1]] - code - src/screens/CreateRoomScreen.tsx
+- [[liveFor()]] - code - src/components/RoomsPanel.tsx
+- [[myPlaylists()]] - code - src/components/CreateRoomPopup.tsx
+- [[openRoom()]] - code - src/components/RoomsPanel.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[requestTab()]] - code - src/nav/homeEvents.ts
+- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[roomCover()]] - code - src/components/RoomsPanel.tsx
+- [[row()]] - code - src/components/RoomPopups.tsx
+- [[sameGroup()]] - code - src/components/RoomPopups.tsx
+- [[section()]] - code - src/components/RoomsPanel.tsx
+- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[styles_24]] - code - src/components/PopKit.tsx
+- [[styles_25]] - code - src/components/RoomsPanel.tsx
+- [[styles_26]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,87 +78,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 23]]
-- 33 edges to [[_COMMUNITY_Community 32]]
-- 30 edges to [[_COMMUNITY_Community 42]]
-- 25 edges to [[_COMMUNITY_Community 20]]
-- 24 edges to [[_COMMUNITY_Community 8]]
-- 20 edges to [[_COMMUNITY_Community 30]]
-- 18 edges to [[_COMMUNITY_Community 57]]
-- 17 edges to [[_COMMUNITY_Community 76]]
-- 17 edges to [[_COMMUNITY_Community 29]]
-- 17 edges to [[_COMMUNITY_Community 7]]
-- 16 edges to [[_COMMUNITY_Community 4]]
-- 15 edges to [[_COMMUNITY_Community 49]]
-- 14 edges to [[_COMMUNITY_Community 36]]
-- 13 edges to [[_COMMUNITY_Community 41]]
-- 12 edges to [[_COMMUNITY_Community 38]]
-- 12 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 70]]
-- 9 edges to [[_COMMUNITY_Community 52]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 79]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 65]]
-- 7 edges to [[_COMMUNITY_Community 28]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 33]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 118]]
-- 4 edges to [[_COMMUNITY_Community 129]]
-- 4 edges to [[_COMMUNITY_Community 44]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 43]]
+- 33 edges to [[_COMMUNITY_Community 34]]
+- 31 edges to [[_COMMUNITY_Community 20]]
+- 30 edges to [[_COMMUNITY_Community 4]]
+- 28 edges to [[_COMMUNITY_Community 30]]
+- 21 edges to [[_COMMUNITY_Community 28]]
+- 19 edges to [[_COMMUNITY_Community 24]]
+- 18 edges to [[_COMMUNITY_Community 44]]
+- 13 edges to [[_COMMUNITY_Community 8]]
+- 12 edges to [[_COMMUNITY_Community 10]]
+- 11 edges to [[_COMMUNITY_Community 109]]
+- 11 edges to [[_COMMUNITY_Community 31]]
+- 10 edges to [[_COMMUNITY_Community 68]]
+- 9 edges to [[_COMMUNITY_Community 116]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 75]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 136]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 5 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 13]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 133]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[ref_expo_vector_icons]] - degree 81, connects to 52 communities
-- [[Cover.tsx]] - degree 70, connects to 39 communities
-- [[SmartImage()]] - degree 111, connects to 38 communities
-- [[ref_expo_linear_gradient]] - degree 47, connects to 33 communities
-- [[ArtistScreen.tsx]] - degree 85, connects to 31 communities
+- [[CreateRoomScreen.tsx]] - degree 69, connects to 31 communities
+- [[RoomsPanel.tsx]] - degree 70, connects to 28 communities
+- [[PopKit.tsx]] - degree 58, connects to 25 communities
+- [[CreateRoomPopup.tsx]] - degree 48, connects to 22 communities
+- [[RoomPopups.tsx]] - degree 49, connects to 19 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LibraryView.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 79"
-location: "L96"
+community: "Community 76"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_76
 ---
 
 # styles
 
 ## Connections
-- [[LibraryView.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_76

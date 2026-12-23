@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 88"
+community: "Community 44"
 location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_44
 ---
 
 # notificationAsync()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[goLive()]] - `calls` [EXTRACTED]
 - [[join()_1]] - `calls` [EXTRACTED]
-- [[open()_12]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_44

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/beachFlat.ts"
 type: "code"
-community: "Community 35"
+community: "Community 78"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_78
 ---
 
 # buildBeach()
@@ -15,11 +15,11 @@ tags:
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
 - [[arcFront()]] - `contains` [EXTRACTED]
-- [[band()_1]] - `contains` [EXTRACTED]
+- [[band()]] - `contains` [EXTRACTED]
 - [[beachFlat.ts]] - `contains` [EXTRACTED]
 - [[foamShape()]] - `contains` [EXTRACTED]
 - [[lobes()]] - `calls` [EXTRACTED]
-- [[loop()]] - `contains` [EXTRACTED]
+- [[loop()_1]] - `contains` [EXTRACTED]
 - [[rng()_1]] - `calls` [EXTRACTED]
 - [[same()]] - `indirect_call` [INFERRED]
 - [[shoreOf()]] - `calls` [EXTRACTED]
@@ -27,4 +27,4 @@ tags:
 - [[turn()]] - `contains` [EXTRACTED]
 - [[waterShape()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_78

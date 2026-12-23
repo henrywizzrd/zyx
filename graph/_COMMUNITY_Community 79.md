@@ -1,35 +1,36 @@
 ---
 type: community
-members: 22
+members: 23
 ---
 
 # Community 79
 
-**Members:** 22 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-onPress()_6]] - code - src/components/kit/Popup.tsx
-- [[Box]] - code - src/components/LibraryView.tsx
-- [[Btn_1]] - code - src/components/kit/Popup.tsx
-- [[Cell()_2]] - code - src/components/LibraryView.tsx
-- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
-- [[LibraryViewBody()]] - code - src/components/LibraryView.tsx
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[Piece()_1]] - code - src/components/kit/Popup.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopLook]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[SPRING_6]] - code - src/components/kit/Popup.tsx
-- [[Sort_1]] - code - src/components/LibraryView.tsx
-- [[Tick()_1]] - code - src/components/kit/Popup.tsx
-- [[ViewItem]] - code - src/components/LibraryView.tsx
-- [[clear()_1]] - code - src/components/kit/Popup.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[place()_2]] - code - src/components/LibraryView.tsx
-- [[styles_94]] - code - src/components/kit/Popup.tsx
-- [[styles_95]] - code - src/components/LibraryView.tsx
+- [[AG_1]] - code - src/components/deck/Room.tsx
+- [[APath_2]] - code - src/components/deck/Room.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[Mic]] - code - src/components/deck/Room.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[PICKS_1]] - code - src/components/deck/Room.tsx
+- [[RIBS]] - code - src/components/deck/Room.tsx
+- [[Room.tsx]] - code - src/components/deck/Room.tsx
+- [[RoomPage()]] - code - src/components/deck/Room.tsx
+- [[Wall]] - code - src/components/deck/Room.tsx
+- [[back()_2]] - code - src/components/deck/Room.tsx
+- [[floor()]] - code - src/components/deck/Room.tsx
+- [[go()_4]] - code - src/components/deck/Room.tsx
+- [[hear()]] - code - src/components/deck/Room.tsx
+- [[isHex()]] - code - src/components/deck/Room.tsx
+- [[mix()_1]] - code - src/components/deck/Room.tsx
+- [[n1()]] - code - src/components/deck/Room.tsx
+- [[rgb()_2]] - code - src/components/deck/Room.tsx
+- [[roomName()]] - code - src/components/deck/Room.tsx
+- [[roomSeconds()]] - code - src/player/fxEngine.ts
+- [[setRoomSize()]] - code - src/player/fxEngine.ts
+- [[styles_96]] - code - src/components/deck/Room.tsx
+- [[wall()]] - code - src/components/deck/Room.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,36 +40,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 17]]
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 10 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 68]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 61, connects to 25 communities
-- [[LibraryView.tsx]] - degree 23, connects to 9 communities
-- [[PopRow()_1]] - degree 14, connects to 8 communities
-- [[Piece()_1]] - degree 14, connects to 7 communities
-- [[PopHero()]] - degree 10, connects to 5 communities
+- [[Room.tsx]] - degree 39, connects to 12 communities
+- [[RoomPage()]] - degree 18, connects to 4 communities
+- [[roomSeconds()]] - degree 7, connects to 2 communities
+- [[setRoomSize()]] - degree 7, connects to 2 communities
+- [[FOOT_H]] - degree 3, connects to 2 communities

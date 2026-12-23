@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 39"
-location: "L83"
+community: "Community 25"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_25
 ---
 
 # close()
 
 ## Connections
-- [[DeckSheet()]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
+- [[emit()_1]] - `calls` [EXTRACTED]
+- [[end()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_25

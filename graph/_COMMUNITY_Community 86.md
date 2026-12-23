@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 86
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AG_1]] - code - src/components/deck/Room.tsx
-- [[APath_2]] - code - src/components/deck/Room.tsx
-- [[FOOT_H]] - code - src/components/deck/pages.tsx
-- [[Mic]] - code - src/components/deck/Room.tsx
-- [[PAGE_H]] - code - src/components/deck/pages.tsx
-- [[PICKS]] - code - src/components/deck/Room.tsx
-- [[RIBS]] - code - src/components/deck/Room.tsx
-- [[Room.tsx]] - code - src/components/deck/Room.tsx
-- [[RoomPage()]] - code - src/components/deck/Room.tsx
-- [[Wall]] - code - src/components/deck/Room.tsx
-- [[back()_2]] - code - src/components/deck/Room.tsx
-- [[floor()]] - code - src/components/deck/Room.tsx
-- [[go()_3]] - code - src/components/deck/Room.tsx
-- [[hear()]] - code - src/components/deck/Room.tsx
-- [[isHex()]] - code - src/components/deck/Room.tsx
-- [[mix()_1]] - code - src/components/deck/Room.tsx
-- [[n1()]] - code - src/components/deck/Room.tsx
-- [[rgb()_2]] - code - src/components/deck/Room.tsx
-- [[setRoomSize()]] - code - src/player/fxEngine.ts
-- [[styles_101]] - code - src/components/deck/Room.tsx
-- [[wall()]] - code - src/components/deck/Room.tsx
+- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
+- [[artistsOf()]] - code - src/music/ytmusic.ts
+- [[getArtist()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getCollection()_1]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[lastThumb()]] - code - src/music/ytmusic.ts
+- [[listCard()]] - code - src/music/ytmusic.ts
+- [[ownerOf()]] - code - src/music/ytmusic.ts
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[songsFrom()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[toSong()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,21 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 21 edges to [[_COMMUNITY_Community 70]]
+- 3 edges to [[_COMMUNITY_Community 139]]
+- 2 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 108]]
 
 ## Top bridge nodes
-- [[Room.tsx]] - degree 39, connects to 10 communities
-- [[RoomPage()]] - degree 18, connects to 4 communities
-- [[setRoomSize()]] - degree 7, connects to 3 communities
-- [[FOOT_H]] - degree 3, connects to 2 communities
-- [[PAGE_H]] - degree 3, connects to 2 communities
+- [[searchPlaylists()]] - degree 7, connects to 4 communities
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[lastThumb()]] - degree 9, connects to 2 communities
+- [[getGenre()]] - degree 5, connects to 2 communities
+- [[listCard()]] - degree 5, connects to 2 communities

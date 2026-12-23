@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 100
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[sb()]] - code - src/data/deviceReport.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
+- [[ArtistRef]] - code - src/data/homeData.ts
+- [[RANGE_MATCH]] - code - src/data/homeData.ts
+- [[SummedRange]] - code - src/data/trending.ts
+- [[SummedTrending]] - code - src/data/trending.ts
+- [[TTL]] - code - src/data/homeData.ts
+- [[TrendingRange]] - code - src/theme/types.ts
+- [[TrendingRegion]] - code - src/theme/types.ts
+- [[charts()]] - code - src/data/homeData.ts
+- [[homeData.ts]] - code - src/data/homeData.ts
+- [[loadTrendingIn()]] - code - src/data/homeData.ts
+- [[loadTrendingSummed()]] - code - src/data/trending.ts
+- [[loadTrendingWeek()]] - code - src/data/trending.ts
+- [[parseTrendingId()]] - code - src/data/trending.ts
+- [[remote]] - code - src/data/homeData.ts
+- [[score()]] - code - src/data/homeData.ts
+- [[trending.ts]] - code - src/data/trending.ts
+- [[trendingId()]] - code - src/data/trending.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,25 +34,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 82]]
-- 10 edges to [[_COMMUNITY_Community 81]]
-- 6 edges to [[_COMMUNITY_Community 95]]
-- 4 edges to [[_COMMUNITY_Community 134]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 121]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 128]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 11]]
+- 22 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 125]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[logShare.ts]] - degree 22, connects to 9 communities
-- [[deviceReport.ts]] - degree 22, connects to 8 communities
-- [[reportDevice()]] - degree 14, connects to 6 communities
-- [[getDayLines()]] - degree 13, connects to 5 communities
-- [[listLogDays()]] - degree 7, connects to 4 communities
+- [[homeData.ts]] - degree 38, connects to 8 communities
+- [[trending.ts]] - degree 12, connects to 3 communities
+- [[TrendingRegion]] - degree 6, connects to 3 communities
+- [[TrendingRange]] - degree 5, connects to 3 communities
+- [[loadTrendingIn()]] - degree 8, connects to 2 communities

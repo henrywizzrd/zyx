@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/CoverCropper.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 144"
-location: "L89"
+community: "Community 11"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_11
 ---
 
 # begin()
 
 ## Connections
-- [[CoverCropper()]] - `contains` [EXTRACTED]
+- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[setDockCollapsed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_11

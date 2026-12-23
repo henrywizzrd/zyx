@@ -1,41 +1,28 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/GlassWarning.tsx"
 type: "code"
-community: "Community 43"
-location: "L68"
+community: "Community 40"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_40
 ---
 
 # Sheet()
 
 ## Connections
-- [[BlurView()]] - `calls` [EXTRACTED]
-- [[DarkGlass()]] - `calls` [EXTRACTED]
-- [[FrostFill()]] - `calls` [EXTRACTED]
-- [[MaskedView_8]] - `calls` [EXTRACTED]
-- [[Modal()]] - `calls` [EXTRACTED]
-- [[QueueSheet.tsx]] - `indirect_call` [INFERRED]
-- [[Reorderable()]] - `calls` [EXTRACTED]
-- [[ReorderableScrollView()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[GlassWarning.tsx]] - `contains` [EXTRACTED]
+- [[GlassWarningHost()]] - `calls` [EXTRACTED]
+- [[PopButtons()]] - `calls` [EXTRACTED]
+- [[PopTitle()]] - `calls` [EXTRACTED]
+- [[PopupSheet()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[dayOf()]] - `contains` [EXTRACTED]
-- [[enableScrollLater()]] - `contains` [EXTRACTED]
-- [[getPlayHistory()]] - `calls` [EXTRACTED]
-- [[onBegin()]] - `contains` [EXTRACTED]
-- [[onDeactivate()_2]] - `contains` [EXTRACTED]
-- [[onUpdate()_2]] - `contains` [EXTRACTED]
-- [[popupFill()]] - `calls` [EXTRACTED]
-- [[row()_6]] - `contains` [EXTRACTED]
-- [[seg()_1]] - `contains` [EXTRACTED]
-- [[timeAgo()]] - `calls` [EXTRACTED]
-- [[useDbVersion()]] - `calls` [EXTRACTED]
-- [[useHeavyReady()]] - `calls` [EXTRACTED]
-- [[usePlayerPickLater()]] - `calls` [EXTRACTED]
+- [[nameOf()]] - `contains` [EXTRACTED]
+- [[usePopLook()]] - `calls` [EXTRACTED]
+- [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_40

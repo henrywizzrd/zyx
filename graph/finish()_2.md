@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/onboarding/Onboarding.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
 community: "Community 27"
-location: "L49"
+location: "L225"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,7 @@ tags:
 # finish()
 
 ## Connections
-- [[Onboarding()]] - `contains` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
+- [[AboutFlow()]] - `contains` [EXTRACTED]
+- [[saveAbout()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

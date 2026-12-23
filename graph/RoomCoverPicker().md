@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 72"
+community: "Community 68"
 location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_68
 ---
 
 # RoomCoverPicker()
@@ -18,7 +18,7 @@ tags:
 - [[Modal()]] - `calls` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[albumItems()]] - `calls` [EXTRACTED]
@@ -26,11 +26,11 @@ tags:
 - [[fromFile()]] - `contains` [EXTRACTED]
 - [[fromPhone()]] - `contains` [EXTRACTED]
 - [[option()]] - `contains` [EXTRACTED]
-- [[pick()_6]] - `contains` [EXTRACTED]
+- [[pick()_9]] - `contains` [EXTRACTED]
 - [[playlistItems()]] - `calls` [EXTRACTED]
 - [[popupFill()]] - `calls` [EXTRACTED]
 - [[songItems()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_68

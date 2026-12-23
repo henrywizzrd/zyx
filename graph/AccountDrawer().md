@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 61"
 location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_61
 ---
 
 # AccountDrawer()
@@ -21,25 +21,25 @@ tags:
 - [[Modal()]] - `calls` [EXTRACTED]
 - [[PlacesVisual]] - `calls` [EXTRACTED]
 - [[RingAvatar()]] - `calls` [EXTRACTED]
-- [[Sweep()]] - `calls` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
+- [[Sweep()_1]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemeVisual()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
-- [[card()_1]] - `contains` [EXTRACTED]
-- [[close()]] - `contains` [EXTRACTED]
+- [[card()_2]] - `contains` [EXTRACTED]
+- [[close()_5]] - `contains` [EXTRACTED]
 - [[fade()]] - `contains` [EXTRACTED]
-- [[finish()]] - `contains` [EXTRACTED]
+- [[finish()_4]] - `contains` [EXTRACTED]
 - [[getPlayHistory()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
-- [[go()]] - `contains` [EXTRACTED]
+- [[go()_3]] - `contains` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
-- [[mini()_1]] - `contains` [EXTRACTED]
-- [[onDeactivate()]] - `contains` [EXTRACTED]
-- [[onUpdate()]] - `contains` [EXTRACTED]
+- [[mini()]] - `contains` [EXTRACTED]
+- [[onDeactivate()_3]] - `contains` [EXTRACTED]
+- [[onUpdate()_3]] - `contains` [EXTRACTED]
 - [[openMyQr()]] - `indirect_call` [INFERRED]
 - [[requestTab()]] - `calls` [EXTRACTED]
-- [[row()]] - `contains` [EXTRACTED]
+- [[row()_7]] - `contains` [EXTRACTED]
 - [[see()]] - `contains` [EXTRACTED]
 - [[tile()_2]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `calls` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useUnreadCount()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_61

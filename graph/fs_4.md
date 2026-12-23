@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/android-signing.js"
+source_file: "scripts/ci/android-release-tuning.js"
 type: "code"
-community: "Community 139"
-location: "L6"
+community: "Community 134"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_134
 ---
 
 # fs
 
 ## Connections
-- [[android-signing.js]] - `contains` [EXTRACTED]
+- [[android-release-tuning.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_134

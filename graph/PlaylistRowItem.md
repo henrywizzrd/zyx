@@ -12,7 +12,7 @@ tags:
 # PlaylistRowItem
 
 ## Connections
-- [[dot-onPress()_1]] - `method` [EXTRACTED]
+- [[dot-onPress()_4]] - `method` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

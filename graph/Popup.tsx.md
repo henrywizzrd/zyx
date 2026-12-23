@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 79"
+community: "Community 73"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_73
 ---
 
 # Popup.tsx
@@ -19,6 +19,7 @@ tags:
 - [[CountryPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_SHEET]] - `imports` [EXTRACTED]
+- [[GlassWarning.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryView.tsx]] - `imports_from` [EXTRACTED]
 - [[Modal()]] - `imports` [EXTRACTED]
@@ -32,7 +33,7 @@ tags:
 - [[PopGrab()]] - `contains` [EXTRACTED]
 - [[PopHero()]] - `contains` [EXTRACTED]
 - [[PopLook]] - `contains` [EXTRACTED]
-- [[PopRow()_1]] - `contains` [EXTRACTED]
+- [[PopRow()]] - `contains` [EXTRACTED]
 - [[PopSwitch()]] - `contains` [EXTRACTED]
 - [[PopTitle()]] - `contains` [EXTRACTED]
 - [[PopWords()]] - `contains` [EXTRACTED]
@@ -40,17 +41,17 @@ tags:
 - [[PostCard.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[SPRING_6]] - `contains` [EXTRACTED]
+- [[SPRING_5]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[Tick()_1]] - `contains` [EXTRACTED]
-- [[clear()_1]] - `contains` [EXTRACTED]
+- [[clear()_2]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[middle()]] - `contains` [EXTRACTED]
@@ -68,10 +69,10 @@ tags:
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_94]] - `contains` [EXTRACTED]
+- [[styles_90]] - `contains` [EXTRACTED]
 - [[usePopLook()]] - `contains` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_73

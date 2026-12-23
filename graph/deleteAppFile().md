@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/files.ts"
 type: "code"
-community: "Community 11"
+community: "Community 31"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_31
 ---
 
 # deleteAppFile()
@@ -17,4 +17,4 @@ tags:
 - [[pickBg()]] - `calls` [EXTRACTED]
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_31

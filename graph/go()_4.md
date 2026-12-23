@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/onboarding/Flow.tsx"
+source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 88"
-location: "L95"
+community: "Community 79"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_79
 ---
 
 # go()
 
 ## Connections
-- [[WelcomeStep()]] - `contains` [EXTRACTED]
-- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[RoomPage()]] - `contains` [EXTRACTED]
+- [[setRoomSize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_79

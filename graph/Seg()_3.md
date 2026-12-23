@@ -1,27 +1,18 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/screens/LogOverview.tsx"
 type: "code"
-community: "Community 8"
-location: "L113"
+community: "Community 34"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_34
 ---
 
 # Seg()
 
 ## Connections
-- [[DockSettingsScreen()]] - `calls` [EXTRACTED]
-- [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[PopPane()]] - `calls` [EXTRACTED]
-- [[SettingsScreen()]] - `calls` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
-- [[Tap()_1]] - `calls` [EXTRACTED]
-- [[Text()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
+- [[Tap()]] - `calls` [EXTRACTED]
+- [[ViewToggle()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_34

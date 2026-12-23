@@ -1,17 +1,19 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/screens/onboarding/Onboarding.tsx"
 type: "code"
-community: "Community 75"
-location: "L113"
+community: "Community 82"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_82
 ---
 
 # finish()
 
 ## Connections
-- [[leaveWorklet()]] - `contains` [EXTRACTED]
+- [[Onboarding()]] - `contains` [EXTRACTED]
+- [[kvSet()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_82

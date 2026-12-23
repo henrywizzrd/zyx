@@ -1,39 +1,41 @@
 ---
 type: community
-members: 26
+members: 28
 ---
 
 # Community 65
 
-**Members:** 26 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[ENDS]] - code - src/screens/RoomScreen.tsx
-- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
-- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
-- [[Pane]] - code - src/screens/RoomScreen.tsx
-- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
-- [[SPOTS_1]] - code - src/screens/RoomScreen.tsx
-- [[Skin_1]] - code - src/screens/RoomScreen.tsx
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()]] - code - src/screens/RoomScreen.tsx
-- [[hostControl()]] - code - src/data/rooms.ts
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[nearest()]] - code - src/screens/RoomScreen.tsx
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[song()]] - code - src/screens/RoomScreen.tsx
-- [[styles_80]] - code - src/screens/RoomScreen.tsx
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[Rgb_1]] - code - src/theme/smokeTones.ts
+- [[SMOKE_COLORS]] - code - src/theme/smokeTones.ts
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[hex()_2]] - code - src/theme/smokeTones.ts
+- [[hexToRgb01()]] - code - src/theme/smokeTones.ts
+- [[ref_shopify_react_native_skia]] - concept
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokePalette()]] - code - src/theme/smokeTones.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[smokeTones.ts]] - code - src/theme/smokeTones.ts
+- [[smokeUniformColors()]] - code - src/theme/smokeTones.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
+- [[to255()]] - code - src/theme/smokeTones.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,50 +45,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 26]]
-- 11 edges to [[_COMMUNITY_Community 52]]
-- 11 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 68]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 88]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 55]]
+- 12 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 5 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 141]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 92]]
 - 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 88]]
 
 ## Top bridge nodes
-- [[RoomScreen.tsx]] - degree 98, connects to 38 communities
-- [[RoomScreen()]] - degree 38, connects to 17 communities
-- [[playClock]] - degree 7, connects to 6 communities
-- [[ListenerPlaylist()]] - degree 7, connects to 4 communities
-- [[CoverRing()]] - degree 8, connects to 3 communities
+- [[ref_shopify_react_native_skia]] - degree 28, connects to 16 communities
+- [[backdrop.tsx]] - degree 25, connects to 8 communities
+- [[smokeTones.ts]] - degree 16, connects to 4 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 4 communities
+- [[SmokeSky()]] - degree 9, connects to 4 communities

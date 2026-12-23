@@ -1,39 +1,42 @@
 ---
 type: community
-members: 26
+members: 29
 ---
 
 # Community 64
 
-**Members:** 26 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[AttachPicker()]] - code - src/components/PostComposer.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[ComposerHost()]] - code - src/components/PostComposer.tsx
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[PostComposer()]] - code - src/components/PostComposer.tsx
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[add()_2]] - code - src/components/PostComposer.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[dbVersion()]] - code - src/data/db.ts
-- [[entryToAttach()]] - code - src/components/PostComposer.tsx
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[has()]] - code - src/components/PostComposer.tsx
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[myTracks()]] - code - src/components/PostComposer.tsx
-- [[row()_7]] - code - src/components/PostComposer.tsx
-- [[section()_1]] - code - src/components/PostComposer.tsx
-- [[styles_79]] - code - src/components/PostComposer.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[tabBtn()_2]] - code - src/components/PostComposer.tsx
-- [[trackToAttach()]] - code - src/components/PostComposer.tsx
-- [[useLibrary()]] - code - src/data/library.ts
+- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[CartoonPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[GlassTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[MediaTile()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[PopPane()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Seg()_4]] - code - src/components/SettingsUI.tsx
+- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeShelf()]] - code - src/components/ThemeShelf.tsx
+- [[ThemeStudioScreen()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
+- [[Toggle()_4]] - code - src/components/SettingsUI.tsx
+- [[ToneChip()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[box()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[isLightBg()]] - code - src/theme/accents.ts
+- [[nameOf()_1]] - code - src/components/ThemeShelf.tsx
+- [[pick()_7]] - code - src/screens/ThemeStudioScreen.tsx
+- [[plainBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[popSystemTheme()]] - code - src/theme/pop.ts
+- [[rgbHex()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[styles_86]] - code - src/screens/ThemeStudioScreen.tsx
+- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
+- [[tile()_3]] - code - src/screens/ThemeStudioScreen.tsx
+- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
+- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,42 +46,44 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 29]]
-- 10 edges to [[_COMMUNITY_Community 30]]
-- 8 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 25]]
+- 20 edges to [[_COMMUNITY_Community 37]]
+- 16 edges to [[_COMMUNITY_Community 24]]
+- 16 edges to [[_COMMUNITY_Community 34]]
+- 15 edges to [[_COMMUNITY_Community 51]]
+- 11 edges to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 10 edges to [[_COMMUNITY_Community 10]]
+- 9 edges to [[_COMMUNITY_Community 96]]
+- 6 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 53]]
+- 6 edges to [[_COMMUNITY_Community 84]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 60]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 120]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 136]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 94]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 59, connects to 26 communities
-- [[PostComposer()]] - degree 16, connects to 9 communities
-- [[library.ts]] - degree 16, connects to 6 communities
-- [[AttachmentCard()]] - degree 10, connects to 6 communities
-- [[AttachThumb()]] - degree 9, connects to 6 communities
+- [[ThemeStudioScreen.tsx]] - degree 115, connects to 32 communities
+- [[ThemeStudioScreen()]] - degree 31, connects to 13 communities
+- [[isLightBg()]] - degree 15, connects to 7 communities
+- [[ThemeShelf()]] - degree 13, connects to 6 communities
+- [[PopPane()]] - degree 13, connects to 5 communities

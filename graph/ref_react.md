@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 34"
+community: "Community 20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_20
 ---
 
 # ref_react
@@ -76,6 +76,7 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLab.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLayer.tsx]] - `imports_from` [EXTRACTED]
+- [[GlassWarning.tsx]] - `imports_from` [EXTRACTED]
 - [[Globe.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HazeFill.tsx]] - `imports_from` [EXTRACTED]
@@ -248,4 +249,4 @@ tags:
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_34
+#graphify/concept #graphify/EXTRACTED #community/Community_20

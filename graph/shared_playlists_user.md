@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/006_reposts_shared.sql"
 type: "code"
-community: "Community 149"
+community: "Community 142"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_142
 ---
 
 # shared_playlists_user
@@ -15,4 +15,4 @@ tags:
 - [[006_reposts_shared.sql]] - `contains` [EXTRACTED]
 - [[public.shared_playlists]] - `indexes` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_142

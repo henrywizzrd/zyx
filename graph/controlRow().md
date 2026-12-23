@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 12"
 location: "L1007"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_12
 ---
 
 # controlRow()
@@ -17,11 +17,11 @@ tags:
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[RepeatIcon()]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
-- [[controls()_1]] - `calls` [EXTRACTED]
+- [[controls()]] - `calls` [EXTRACTED]
 - [[matSide()]] - `calls` [EXTRACTED]
 - [[popPlay()]] - `calls` [EXTRACTED]
 - [[popPlayInk()]] - `calls` [EXTRACTED]
 - [[popSkip()]] - `calls` [EXTRACTED]
 - [[popToggle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_12

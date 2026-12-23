@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 105"
+community: "Community 39"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_39
 ---
 
 # ToonSnow.tsx
@@ -18,7 +18,7 @@ tags:
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FallingFlake]] - `contains` [EXTRACTED]
 - [[FallingSnow()]] - `contains` [EXTRACTED]
-- [[Flake()]] - `contains` [EXTRACTED]
+- [[Flake()_1]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[LAYERS]] - `contains` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[snowCapPath()]] - `contains` [EXTRACTED]
-- [[styles]] - `contains` [EXTRACTED]
+- [[styles_66]] - `contains` [EXTRACTED]
 - [[useAmbientOff()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_39

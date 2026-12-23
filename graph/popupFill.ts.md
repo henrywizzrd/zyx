@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/popupFill.ts"
 type: "code"
-community: "Community 72"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_28
 ---
 
 # popupFill.ts
@@ -19,4 +19,4 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 16"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_17
 ---
 
 # alex.ts
@@ -27,7 +27,7 @@ tags:
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexSolid]] - `contains` [EXTRACTED]
 - [[DEFAULT]] - `contains` [EXTRACTED]
-- [[EYES_1]] - `contains` [EXTRACTED]
+- [[EYES]] - `contains` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ORB]] - `contains` [EXTRACTED]
 - [[SOLID]] - `contains` [EXTRACTED]
@@ -89,4 +89,4 @@ tags:
 - [[subs_8]] - `contains` [EXTRACTED]
 - [[useAlexLook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 93"
 location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_93
 ---
 
 # live()
 
 ## Connections
 - [[Scale()]] - `contains` [EXTRACTED]
-- [[clean()]] - `calls` [EXTRACTED]
+- [[clean()_2]] - `calls` [EXTRACTED]
 - [[hapticTick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_93

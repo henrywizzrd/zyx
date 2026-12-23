@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 10"
 location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_10
 ---
 
 # useGlassArmed()
@@ -15,4 +15,4 @@ tags:
 - [[AppleGlass()]] - `calls` [EXTRACTED]
 - [[Glass.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_10

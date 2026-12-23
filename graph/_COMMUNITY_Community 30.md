@@ -1,59 +1,60 @@
 ---
 type: community
-members: 46
+members: 47
 ---
 
 # Community 30
 
-**Members:** 46 nodes
+**Members:** 47 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
-- [[AText]] - code - src/components/T.tsx
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[BoldIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[Counts]] - code - src/components/ProfileFeed.tsx
-- [[Cover()_1]] - code - src/components/Cover.tsx
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[FollowerStack()]] - code - src/components/FollowerStack.tsx
-- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
-- [[Grey()]] - code - src/components/kit/Img.tsx
-- [[Image()]] - code - src/components/kit/Img.tsx
-- [[Img.tsx]] - code - src/components/kit/Img.tsx
-- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LoopPost]] - code - src/components/feed/LoopPost.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView]] - code - src/components/feed/LoopPost.tsx
-- [[PlaylistRows()]] - code - src/components/PlaylistRows.tsx
-- [[ProfileFeed()]] - code - src/components/ProfileFeed.tsx
-- [[ProfileFeed.tsx]] - code - src/components/ProfileFeed.tsx
-- [[ProfileHeroCard()]] - code - src/components/kit/ProfileHeroCard.tsx
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[RepostIcon()]] - code - src/components/feed/LoopPost.tsx
-- [[Tab_1]] - code - src/components/ProfileFeed.tsx
-- [[empty()]] - code - src/components/ProfileFeed.tsx
-- [[greyOn()]] - code - src/components/kit/Img.tsx
-- [[like()]] - code - src/components/feed/InlineComments.tsx
-- [[load()_1]] - code - src/components/feed/InlineComments.tsx
-- [[mono()]] - code - src/theme/skin.ts
-- [[notchPath()]] - code - src/components/feed/LoopPost.tsx
-- [[patch()]] - code - src/components/feed/InlineComments.tsx
-- [[popInner()]] - code - src/theme/pop.ts
-- [[renderPost()]] - code - src/screens/FeedScreen.tsx
-- [[row()_2]] - code - src/components/feed/InlineComments.tsx
-- [[send()_3]] - code - src/components/feed/InlineComments.tsx
-- [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[styles_42]] - code - src/components/feed/LoopPost.tsx
-- [[styles_43]] - code - src/components/FollowerStack.tsx
-- [[styles_44]] - code - src/components/kit/Img.tsx
-- [[styles_45]] - code - src/components/ProfileFeed.tsx
-- [[tabBtn()]] - code - src/components/ProfileFeed.tsx
-- [[timeAgo()]] - code - src/data/social.ts
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useMyPosts()]] - code - src/data/social.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
+- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Status_1]] - code - src/data/rooms.ts
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[control()]] - code - src/screens/RoomScreen.tsx
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[hostControl()]] - code - src/data/rooms.ts
+- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notify()_1]] - code - src/data/rooms.ts
+- [[onReaction()]] - code - src/data/rooms.ts
+- [[open()_5]] - code - src/data/rooms.ts
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[release()_1]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_4]] - code - src/data/rooms.ts
+- [[send()_1]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[song()]] - code - src/screens/RoomScreen.tsx
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -63,60 +64,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 32]]
-- 30 edges to [[_COMMUNITY_Community 15]]
-- 23 edges to [[_COMMUNITY_Community 3]]
-- 22 edges to [[_COMMUNITY_Community 33]]
-- 20 edges to [[_COMMUNITY_Community 14]]
-- 17 edges to [[_COMMUNITY_Community 42]]
-- 15 edges to [[_COMMUNITY_Community 12]]
-- 15 edges to [[_COMMUNITY_Community 23]]
-- 13 edges to [[_COMMUNITY_Community 52]]
-- 13 edges to [[_COMMUNITY_Community 20]]
-- 12 edges to [[_COMMUNITY_Community 57]]
-- 12 edges to [[_COMMUNITY_Community 21]]
-- 11 edges to [[_COMMUNITY_Community 11]]
-- 10 edges to [[_COMMUNITY_Community 40]]
-- 10 edges to [[_COMMUNITY_Community 64]]
-- 9 edges to [[_COMMUNITY_Community 28]]
-- 9 edges to [[_COMMUNITY_Community 8]]
-- 9 edges to [[_COMMUNITY_Community 59]]
-- 8 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 36]]
-- 6 edges to [[_COMMUNITY_Community 41]]
-- 6 edges to [[_COMMUNITY_Community 73]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 48]]
+- 28 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 116]]
+- 10 edges to [[_COMMUNITY_Community 82]]
+- 10 edges to [[_COMMUNITY_Community 44]]
+- 7 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 5 edges to [[_COMMUNITY_Community 85]]
 - 5 edges to [[_COMMUNITY_Community 34]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 89]]
+- 4 edges to [[_COMMUNITY_Community 101]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 75]]
 - 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 132]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 152]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 144]]
+- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 29]]
+- 1 edge to [[_COMMUNITY_Community 138]]
 
 ## Top bridge nodes
-- [[LoopPost.tsx]] - degree 71, connects to 27 communities
-- [[ProfileFeed.tsx]] - degree 49, connects to 25 communities
-- [[mono()]] - degree 67, connects to 23 communities
-- [[Img.tsx]] - degree 36, connects to 21 communities
-- [[Image()]] - degree 63, connects to 18 communities
+- [[rooms.ts]] - degree 68, connects to 17 communities
+- [[RoomScreen()]] - degree 38, connects to 17 communities
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[joinRoomByCode()]] - degree 14, connects to 6 communities
+- [[goLive()]] - degree 9, connects to 6 communities

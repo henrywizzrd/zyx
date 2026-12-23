@@ -1,36 +1,39 @@
 ---
 type: community
-members: 23
+members: 26
 ---
 
 # Community 73
 
-**Members:** 23 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[FILTERS]] - code - src/screens/NotificationsScreen.tsx
-- [[Filter_1]] - code - src/screens/NotificationsScreen.tsx
-- [[LANGUAGES]] - code - src/i18n/strings.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[NotificationsScreen.tsx]] - code - src/screens/NotificationsScreen.tsx
-- [[StringKey]] - code - src/i18n/strings.ts
-- [[TABLES]] - code - src/i18n/index.ts
-- [[Translate]] - code - src/i18n/index.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[i18nindex.ts]] - code - src/i18n/index.ts
-- [[inFilter()]] - code - src/screens/NotificationsScreen.tsx
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_10]] - code - src/data/notifications.ts
-- [[set()_5]] - code - src/data/notifications.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[styles_89]] - code - src/screens/NotificationsScreen.tsx
-- [[subs_23]] - code - src/data/notifications.ts
-- [[vi]] - code - src/i18n/strings.ts
+- [[dot-onPress()_6]] - code - src/components/kit/Popup.tsx
+- [[Box]] - code - src/components/LibraryView.tsx
+- [[Btn_1]] - code - src/components/kit/Popup.tsx
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
+- [[PATCH_1]] - code - src/components/kit/Popup.tsx
+- [[PIECES]] - code - src/components/kit/SleepRuler.tsx
+- [[Piece()_1]] - code - src/components/kit/Popup.tsx
+- [[PopCovers()]] - code - src/components/kit/Popup.tsx
+- [[PopLook]] - code - src/components/kit/Popup.tsx
+- [[PopRow()]] - code - src/components/kit/Popup.tsx
+- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
+- [[Ruler]] - code - src/components/kit/SleepRuler.tsx
+- [[SPRING_5]] - code - src/components/kit/Popup.tsx
+- [[SleepBody()]] - code - src/components/kit/SleepRuler.tsx
+- [[SleepRuler.tsx]] - code - src/components/kit/SleepRuler.tsx
+- [[Sort_1]] - code - src/components/LibraryView.tsx
+- [[Tick()_1]] - code - src/components/kit/Popup.tsx
+- [[ViewItem]] - code - src/components/LibraryView.tsx
+- [[clear()_2]] - code - src/components/kit/Popup.tsx
+- [[clock()_2]] - code - src/components/kit/SleepRuler.tsx
+- [[menu()]] - code - src/components/PostCard.tsx
+- [[middle()]] - code - src/components/kit/Popup.tsx
+- [[place()_2]] - code - src/components/LibraryView.tsx
+- [[styles_90]] - code - src/components/kit/Popup.tsx
+- [[styles_91]] - code - src/components/LibraryView.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,81 +43,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 12]]
-- 10 edges to [[_COMMUNITY_Community 32]]
-- 8 edges to [[_COMMUNITY_Community 11]]
-- 7 edges to [[_COMMUNITY_Community 52]]
+- 19 edges to [[_COMMUNITY_Community 40]]
+- 15 edges to [[_COMMUNITY_Community 28]]
+- 15 edges to [[_COMMUNITY_Community 20]]
+- 10 edges to [[_COMMUNITY_Community 4]]
 - 7 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 13]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 3]]
 - 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 88]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 136]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 1 edge to [[_COMMUNITY_Community 74]]
 - 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[i18nindex.ts]] - degree 102, connects to 59 communities
-- [[NotificationsScreen.tsx]] - degree 66, connects to 27 communities
-- [[StringKey]] - degree 16, connects to 10 communities
-- [[notifications.ts]] - degree 20, connects to 7 communities
-- [[markAllRead()]] - degree 7, connects to 4 communities
+- [[Popup.tsx]] - degree 62, connects to 25 communities
+- [[SleepRuler.tsx]] - degree 19, connects to 8 communities
+- [[LibraryView.tsx]] - degree 23, connects to 7 communities
+- [[Piece()_1]] - degree 14, connects to 7 communities
+- [[PopRow()]] - degree 14, connects to 6 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/historyPause.ts"
+source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 156"
+community: "Community 39"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_156
+  - community/Community_39
 ---
 
 # listeners
 
 ## Connections
-- [[historyPause.ts]] - `contains` [EXTRACTED]
+- [[playerStage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_156
+#graphify/code #graphify/EXTRACTED #community/Community_39

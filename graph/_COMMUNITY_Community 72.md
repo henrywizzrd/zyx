@@ -1,36 +1,39 @@
 ---
 type: community
-members: 23
+members: 26
 ---
 
 # Community 72
 
-**Members:** 23 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
-- [[add()_4]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[getLikedTracks()]] - code - src/data/db.ts
-- [[getPlaylistTracks()]] - code - src/data/db.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[option()]] - code - src/components/RoomCoverPicker.tsx
-- [[pick()_6]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[popupFill()]] - code - src/components/kit/popupFill.ts
-- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
-- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
-- [[ref_expo_document_picker]] - concept
-- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[styles_88]] - code - src/components/RoomCoverPicker.tsx
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Position]] - code - src/theme/types.ts
+- [[Rect_2]] - code - src/components/layout.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[clamp()]] - code - src/components/layout.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[dockSize()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[place()_1]] - code - src/components/layout.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,38 +43,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 32]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 64]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 41]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 147]]
-- 2 edges to [[_COMMUNITY_Community 152]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 36]]
+- 15 edges to [[_COMMUNITY_Community 48]]
+- 9 edges to [[_COMMUNITY_Community 91]]
+- 6 edges to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 20]]
 - 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 21]]
 - 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 60]]
 
 ## Top bridge nodes
-- [[RoomCoverPicker.tsx]] - degree 39, connects to 17 communities
-- [[RoomCoverPicker()]] - degree 20, connects to 9 communities
-- [[getPlaylistTracks()]] - degree 20, connects to 9 communities
-- [[getLikedTracks()]] - degree 19, connects to 9 communities
-- [[readLocal()]] - degree 6, connects to 3 communities
+- [[layout.ts]] - degree 47, connects to 14 communities
+- [[DropPreview.tsx]] - degree 14, connects to 6 communities
+- [[Position]] - degree 7, connects to 4 communities
+- [[useDrag()]] - degree 5, connects to 2 communities
+- [[resolveMini()]] - degree 9, connects to 1 community

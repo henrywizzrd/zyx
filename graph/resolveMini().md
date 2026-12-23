@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/layout.ts"
 type: "code"
-community: "Community 25"
+community: "Community 72"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_72
 ---
 
 # resolveMini()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MiniPlayer()]] - `calls` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports` [EXTRACTED]
-- [[clamp()_1]] - `calls` [EXTRACTED]
+- [[clamp()]] - `calls` [EXTRACTED]
 - [[dockRect()]] - `calls` [EXTRACTED]
 - [[edgeVertical()]] - `calls` [EXTRACTED]
 - [[fit()]] - `contains` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[miniSize()]] - `calls` [EXTRACTED]
 - [[out()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 76"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_76
 ---
 
 # Reorderable()
@@ -20,7 +20,7 @@ tags:
 - [[QueueSheet.tsx]] - `imports` [EXTRACTED]
 - [[Reorderable.tsx]] - `contains` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[Sheet()]] - `calls` [EXTRACTED]
 - [[begin()_1]] - `contains` [EXTRACTED]
 - [[cell()_4]] - `contains` [EXTRACTED]
 - [[computeSlots()]] - `calls` [EXTRACTED]
@@ -31,4 +31,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_76

@@ -1,8 +1,8 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
 community: "Community 81"
-location: "L22"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[applog.ts]] - `contains` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_81

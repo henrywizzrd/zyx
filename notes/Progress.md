@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-23, evening)
 
-- `lab` is at `3fba2cfa`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
+- `lab` is at `067f49ed`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `436a3800` (run 51331582216, with the audio library patch). `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
@@ -20,6 +20,11 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23 (night, Lab `067f49ed`)
+- `436a3800`: build with the audio patch (APK and IPA). Not yet confirmed by ear on a phone.
+- `8713d199`: Minimal player sideways: pill at the right edge, smaller lyrics, left half centred.
+- `067f49ed`: `src/components/GlassWarning.tsx`, Android only, once per install: first start with Glass on, or the first tap on Use Glass. Weak = under 6.5 GB in `/proc/meminfo` (read with expo-file-system), or refraction turned itself off before. Reading the memory is not confirmed on a phone yet; the log line starts with `glass warning`.
 
 ### 2026-12-23 (evening, Lab `e640a34b`)
 - `dec04bfa`: v1.5.0 groundwork. `src/player/looks.ts` lists the player looks (stable: classic, vinyl, fireplace, frame, minimal) and which turn sideways; `src/nav/upright.ts` keeps the phone upright for the others; the look picker builds its cards one at a time; Alex hidden everywhere; halo is now "Minimal (dev)".
