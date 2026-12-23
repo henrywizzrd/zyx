@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 86"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_4
 ---
 
 # PostCard.tsx
@@ -20,6 +20,8 @@ tags:
 - [[CommentsPopup()]] - `imports` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[NeedAccount]] - `imports` [EXTRACTED]
@@ -45,9 +47,11 @@ tags:
 - [[emitPostPatch()]] - `imports` [EXTRACTED]
 - [[findSharedPlaylist()]] - `imports` [EXTRACTED]
 - [[getPlaylist()]] - `imports` [EXTRACTED]
+- [[greyTile()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[isPostRead()]] - `imports` [EXTRACTED]
 - [[markPostRead()]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popInner()]] - `imports` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -59,8 +63,9 @@ tags:
 - [[setLike()]] - `imports` [EXTRACTED]
 - [[setRepost()]] - `imports` [EXTRACTED]
 - [[sharedPlaylistCover()]] - `imports` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_98]] - `contains` [EXTRACTED]
+- [[styles_75]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[toggleLikePost()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -73,4 +78,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[withAlpha()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_4

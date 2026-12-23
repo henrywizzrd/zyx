@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 54"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_8
 ---
 
 # PopKit.tsx
@@ -28,6 +28,8 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Modal()]] - `imports` [EXTRACTED]
@@ -65,8 +67,8 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_69]] - `contains` [EXTRACTED]
+- [[styles_97]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_8

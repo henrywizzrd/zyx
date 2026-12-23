@@ -1,46 +1,47 @@
 ---
 type: community
-members: 33
+members: 34
 ---
 
 # Community 50
 
-**Members:** 33 nodes
+**Members:** 34 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[GREY]] - code - src/theme/grayCover.ts
-- [[ROW_4]] - code - src/theme/grayCover.ts
-- [[TOON_LIKED]] - code - src/theme/toonCover.ts
-- [[TOON_PLAIN]] - code - src/theme/toonCover.ts
-- [[ToonFace]] - code - src/theme/toonCover.ts
-- [[build()_1]] - code - src/theme/coverTint.ts
-- [[cache_6]] - code - src/theme/grayCover.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[draw()_1]] - code - src/theme/grayCover.ts
-- [[f()_5]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[grayCover.ts]] - code - src/theme/grayCover.ts
-- [[hex()_2]] - code - src/theme/coverTint.ts
-- [[hex()_3]] - code - src/theme/toonCover.ts
-- [[hsl()]] - code - src/theme/coverTint.ts
-- [[jobs_1]] - code - src/theme/toonCover.ts
-- [[known()_1]] - code - src/theme/toonCover.ts
-- [[line]] - code - src/theme/toonCover.ts
-- [[lum()_3]] - code - src/theme/toonCover.ts
-- [[mem_1]] - code - src/theme/toonCover.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_18]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()_2]] - code - src/theme/coverTint.ts
-- [[toRgb()_1]] - code - src/theme/toonCover.ts
-- [[toonCover.ts]] - code - src/theme/toonCover.ts
-- [[toonFace()]] - code - src/theme/toonCover.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
-- [[useGrayCover()]] - code - src/theme/grayCover.ts
-- [[useToonFace()]] - code - src/theme/toonCover.ts
+- [[ArtistPage_1]] - code - src/music/ytmusic.ts
+- [[AudioInfo]] - code - src/music/ytmusic.ts
+- [[CARD_KINDS]] - code - src/music/ytmusic.ts
+- [[CLIENTS]] - code - src/music/ytmusic.ts
+- [[CardKind]] - code - src/music/ytmusic.ts
+- [[Collection]] - code - src/music/ytmusic.ts
+- [[Genre]] - code - src/music/ytmusic.ts
+- [[GenreGroup]] - code - src/music/ytmusic.ts
+- [[Log]] - code - src/music/ytmusic.ts
+- [[SUGGEST_KINDS]] - code - src/music/ytmusic.ts
+- [[SearchKind]] - code - src/music/ytmusic.ts
+- [[SearchResults]] - code - src/music/ytmusic.ts
+- [[SuggestItem]] - code - src/music/ytmusic.ts
+- [[SuggestKind]] - code - src/music/ytmusic.ts
+- [[Suggestions]] - code - src/music/ytmusic.ts
+- [[YTLyrics]] - code - src/music/ytmusic.ts
+- [[clean()]] - code - src/music/ytmusic.ts
+- [[coreTitle()]] - code - src/music/ytmusic.ts
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getUpNext()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[hasSession()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[str()]] - code - src/music/ytmusic.ts
+- [[timedFetch]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
+- [[ytmusic.ts]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -50,30 +51,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 25]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 15 edges to [[_COMMUNITY_Community 104]]
+- 10 edges to [[_COMMUNITY_Community 92]]
+- 8 edges to [[_COMMUNITY_Community 10]]
+- 8 edges to [[_COMMUNITY_Community 105]]
+- 8 edges to [[_COMMUNITY_Community 108]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 11 communities
-- [[toonCover.ts]] - degree 24, connects to 6 communities
-- [[grayCover.ts]] - degree 12, connects to 5 communities
-- [[thumbCandidates()]] - degree 12, connects to 4 communities
-- [[useToonFace()]] - degree 7, connects to 3 communities
+- [[ytmusic.ts]] - degree 88, connects to 17 communities
+- [[getBrowseSession()]] - degree 14, connects to 3 communities
+- [[toShelves()]] - degree 7, connects to 1 community
+- [[toCard()]] - degree 5, connects to 1 community
+- [[getUpNext()]] - degree 4, connects to 1 community

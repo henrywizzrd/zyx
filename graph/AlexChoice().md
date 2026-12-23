@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 96"
+community: "Community 81"
 location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_81
 ---
 
 # AlexChoice()
@@ -20,4 +20,4 @@ tags:
 - [[effectiveLook()]] - `calls` [EXTRACTED]
 - [[useAlexLook()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_81

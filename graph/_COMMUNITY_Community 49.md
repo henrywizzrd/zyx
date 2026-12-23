@@ -8,40 +8,40 @@ members: 34
 **Members:** 34 nodes
 
 ## Members
-- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
-- [[LEAF_COLORS]] - code - src/theme/effects/leaves.ts
-- [[LEAF_SVGS]] - code - src/theme/effects/leaves.ts
-- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
-- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
-- [[almond()]] - code - src/theme/effects/leaves.ts
-- [[cache_5]] - code - src/theme/effects/shaders.ts
-- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[drawBubble()]] - code - src/theme/effects/ocean.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
-- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[f()_4]] - code - src/theme/effects/leaves.ts
-- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[leaves.ts]] - code - src/theme/effects/leaves.ts
-- [[make()]] - code - src/theme/effects/shaders.ts
-- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
-- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[midrib()]] - code - src/theme/effects/leaves.ts
-- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[rnd()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[serrated()]] - code - src/theme/effects/leaves.ts
-- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
-- [[shaders.ts]] - code - src/theme/effects/shaders.ts
-- [[sideVeins()]] - code - src/theme/effects/leaves.ts
-- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
-- [[width()]] - code - src/theme/effects/leaves.ts
+- [[BenchState]] - code - src/debug/bench.ts
+- [[DEFAULTS]] - code - src/debug/perfFlags.ts
+- [[Flags_1]] - code - src/debug/perfFlags.ts
+- [[FpsMeter()]] - code - src/debug/FpsMeter.tsx
+- [[FpsMeter.tsx]] - code - src/debug/FpsMeter.tsx
+- [[Meter()]] - code - src/debug/FpsMeter.tsx
+- [[PERF_FLAGS]] - code - src/debug/perfFlags.ts
+- [[PerfFlag]] - code - src/debug/perfFlags.ts
+- [[Target_1]] - code - src/debug/bench.ts
+- [[bench.ts]] - code - src/debug/bench.ts
+- [[clearBench()]] - code - src/debug/bench.ts
+- [[col()]] - code - src/debug/FpsMeter.tsx
+- [[dockShrinkOn]] - code - src/debug/perfFlags.ts
+- [[flags_3]] - code - src/debug/perfFlags.ts
+- [[getPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[lostFrames]] - code - src/debug/bench.ts
+- [[perfFlag()]] - code - src/debug/perfFlags.ts
+- [[perfFlags.ts]] - code - src/debug/perfFlags.ts
+- [[resetPerfFlags()]] - code - src/debug/perfFlags.ts
+- [[runBench()]] - code - src/debug/bench.ts
+- [[safeGet()_1]] - code - src/debug/perfFlags.ts
+- [[save()_2]] - code - src/debug/perfFlags.ts
+- [[set()_4]] - code - src/debug/bench.ts
+- [[setPerfFlag()]] - code - src/debug/perfFlags.ts
+- [[setPerfFlagsQuiet()]] - code - src/debug/perfFlags.ts
+- [[sleep()]] - code - src/debug/bench.ts
+- [[state_1]] - code - src/debug/bench.ts
+- [[styles_83]] - code - src/debug/FpsMeter.tsx
+- [[subs_16]] - code - src/debug/bench.ts
+- [[subs_17]] - code - src/debug/perfFlags.ts
+- [[sweep()_1]] - code - src/debug/bench.ts
+- [[targets]] - code - src/debug/bench.ts
+- [[useBench()]] - code - src/debug/bench.ts
+- [[usePerfFlags()]] - code - src/debug/perfFlags.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,17 +51,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 48]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 3 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 90]]
+- 10 edges to [[_COMMUNITY_Community 15]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 18]]
 - 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[EffectOverlay.tsx]] - degree 34, connects to 6 communities
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[drawLeaf()]] - degree 5, connects to 2 communities
-- [[makeLeafPaths()]] - degree 5, connects to 2 communities
-- [[drawBubble()]] - degree 5, connects to 2 communities
+- [[perfFlags.ts]] - degree 30, connects to 10 communities
+- [[bench.ts]] - degree 26, connects to 7 communities
+- [[FpsMeter.tsx]] - degree 16, connects to 5 communities
+- [[usePerfFlags()]] - degree 13, connects to 5 communities
+- [[runBench()]] - degree 8, connects to 2 communities

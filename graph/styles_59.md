@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/components/kit/MediaCard.tsx"
 type: "code"
-community: "Community 44"
-location: "L253"
+community: "Community 31"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_31
 ---
 
 # styles
 
 ## Connections
-- [[EditProfileScreen.tsx]] - `contains` [EXTRACTED]
+- [[MediaCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_31

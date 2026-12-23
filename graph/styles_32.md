@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 2"
-location: "L484"
+community: "Community 17"
+location: "L74"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_17
 ---
 
 # styles
 
 ## Connections
-- [[AppleDock.tsx]] - `contains` [EXTRACTED]
+- [[CenterMenu.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_17

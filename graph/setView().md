@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 10"
+community: "Community 15"
 location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_15
 ---
 
 # setView()
@@ -15,4 +15,4 @@ tags:
 - [[LogScreen()]] - `contains` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_15

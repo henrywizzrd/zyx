@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/ci/player-cache.mjs"
+source_file: "src/components/VectorIcon.tsx"
 type: "code"
-community: "Community 106"
-location: "L47"
+community: "Community 21"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_21
 ---
 
 # cache
 
 ## Connections
-- [[player-cache.mjs]] - `contains` [EXTRACTED]
+- [[VectorIcon.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_21

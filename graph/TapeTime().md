@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 24"
 location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_24
 ---
 
 # TapeTime()
@@ -15,9 +15,9 @@ tags:
 - [[DeckSheet()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[clock()_1]] - `calls` [EXTRACTED]
+- [[clock()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useProgress()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_24

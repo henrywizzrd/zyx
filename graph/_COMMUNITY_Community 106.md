@@ -1,28 +1,22 @@
 ---
 type: community
-members: 15
+members: 9
 ---
 
 # Community 106
 
-**Members:** 15 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[dot-get()_2]] - code - scripts/ci/player-cache.mjs
-- [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
-- [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
-- [[DirCache]] - code - scripts/ci/player-cache.mjs
-- [[cache]] - code - scripts/ci/player-cache.mjs
-- [[dir]] - code - scripts/ci/player-cache.mjs
-- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
-- [[ref_node_fs]] - concept
-- [[ref_node_module]] - concept
-- [[ref_node_path]] - concept
-- [[ref_youtubei_js]] - concept
-- [[require]] - code - scripts/ci/player-cache.mjs
-- [[t0]] - code - scripts/ci/player-cache.mjs
-- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
-- [[written]] - code - scripts/ci/player-cache.mjs
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app]] - code - scripts/ci/android-signing.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[fs_3]] - code - scripts/ci/android-signing.js
+- [[g]] - code - scripts/ci/android-signing.js
+- [[gradleFile]] - code - scripts/ci/android-signing.js
+- [[path_1]] - code - scripts/ci/android-signing.js
+- [[rel]] - code - scripts/ci/android-signing.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,8 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 110]]
 
 ## Top bridge nodes
-- [[ref_youtubei_js]] - degree 3, connects to 2 communities
+- [[android-signing.js]] - degree 10, connects to 2 communities

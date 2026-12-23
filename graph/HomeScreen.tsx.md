@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 12"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_2
 ---
 
 # HomeScreen.tsx
@@ -133,7 +133,7 @@ tags:
 - [[explore()]] - `imports` [EXTRACTED]
 - [[feedKey()]] - `imports` [EXTRACTED]
 - [[findArtist()]] - `imports` [EXTRACTED]
-- [[fold()]] - `contains` [EXTRACTED]
+- [[fold()_1]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getLikedIds()]] - `imports` [EXTRACTED]
@@ -142,10 +142,12 @@ tags:
 - [[getTopArtists()]] - `imports` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[greetingKey()]] - `contains` [EXTRACTED]
+- [[greyTile()]] - `imports` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
 - [[homeEvents.ts]] - `imports_from` [EXTRACTED]
 - [[homeFeed()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isMinimal()]] - `imports` [EXTRACTED]
 - [[isSaved()]] - `imports` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[loadTrending()]] - `imports` [EXTRACTED]
@@ -161,8 +163,8 @@ tags:
 - [[openLibraryPlaylists()]] - `imports` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()]] - `imports` [EXTRACTED]
-- [[popIn()]] - `contains` [EXTRACTED]
+- [[popEdge()_1]] - `imports` [EXTRACTED]
+- [[popIn()_1]] - `contains` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[popThumb()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
@@ -180,7 +182,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_26]] - `contains` [EXTRACTED]
+- [[styles_40]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -207,4 +209,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_2

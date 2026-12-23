@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_38
 ---
 
 # PostComposer.tsx
@@ -21,6 +21,8 @@ tags:
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ComposerHost()]] - `contains` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryEntry]] - `imports` [EXTRACTED]
 - [[Modal()]] - `imports` [EXTRACTED]
 - [[Modal.tsx]] - `imports_from` [EXTRACTED]
@@ -48,18 +50,20 @@ tags:
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[library.ts]] - `imports_from` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[myTracks()]] - `contains` [EXTRACTED]
 - [[openComposer()]] - `contains` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
-- [[popEdge()]] - `imports` [EXTRACTED]
+- [[popEdge()_1]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_56]] - `contains` [EXTRACTED]
+- [[styles_70]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[trackToAttach()]] - `contains` [EXTRACTED]
 - [[useLibrary()]] - `imports` [EXTRACTED]
@@ -68,4 +72,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_38

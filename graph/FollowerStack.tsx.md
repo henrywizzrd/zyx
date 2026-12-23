@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_1
 ---
 
 # FollowerStack.tsx
@@ -14,6 +14,8 @@ tags:
 ## Connections
 - [[FollowerPeek]] - `imports` [EXTRACTED]
 - [[FollowerStack()]] - `contains` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
@@ -25,11 +27,13 @@ tags:
 - [[community.ts]] - `imports_from` [EXTRACTED]
 - [[getMyFollowers()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_75]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[styles_9]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_1

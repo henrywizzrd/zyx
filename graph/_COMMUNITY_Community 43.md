@@ -1,49 +1,51 @@
 ---
 type: community
-members: 36
+members: 38
 ---
 
 # Community 43
 
-**Members:** 36 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[004_community.sql]] - code - supabase/004_community.sql
-- [[005_name_tag.sql]] - code - supabase/005_name_tag.sql
-- [[012_scale.sql]] - code - supabase/012_scale.sql
-- [[017_profile_presence.sql]] - code - supabase/017_profile_presence.sql
-- [[018_comment_threads.sql]] - code - supabase/018_comment_threads.sql
-- [[comment_likes_user]] - code - supabase/018_comment_threads.sql
-- [[follows_followee]] - code - supabase/004_community.sql
-- [[post_comments_parent]] - code - supabase/018_comment_threads.sql
-- [[post_comments_post]] - code - supabase/004_community.sql
-- [[post_comments_same_post]] - code - supabase/018_comment_threads.sql
-- [[post_comments_user]] - code - supabase/012_scale.sql
-- [[post_likes_user]] - code - supabase/004_community.sql
-- [[profiles_fill]] - code - supabase/005_name_tag.sql
-- [[profiles_name_tag]] - code - supabase/005_name_tag.sql
-- [[public.comment_likes]] - code - supabase/018_comment_threads.sql
-- [[public.comment_rows()]] - code - supabase/004_community.sql
-- [[public.comment_rows()_1]] - code - supabase/005_name_tag.sql
-- [[public.follows]] - code - supabase/004_community.sql
-- [[public.free_tag()]] - code - supabase/005_name_tag.sql
-- [[public.listening_now]] - code - supabase/017_profile_presence.sql
-- [[public.mutual_count()]] - code - supabase/017_profile_presence.sql
-- [[public.my_username()]] - code - supabase/005_name_tag.sql
-- [[public.name_tag_free()]] - code - supabase/005_name_tag.sql
-- [[public.post_comments]] - code - supabase/004_community.sql
-- [[public.post_comments_same_post()]] - code - supabase/018_comment_threads.sql
-- [[public.post_likes]] - code - supabase/004_community.sql
-- [[public.post_rows()_1]] - code - supabase/004_community.sql
-- [[public.post_rows()_2]] - code - supabase/005_name_tag.sql
-- [[public.posts]] - code - supabase/001_init.sql
-- [[public.profile_card()]] - code - supabase/004_community.sql
-- [[public.profile_card()_1]] - code - supabase/005_name_tag.sql
-- [[public.profiles]] - code - supabase/001_init.sql
-- [[public.profiles_fill()]] - code - supabase/005_name_tag.sql
-- [[public.room_me()]] - code - supabase/015_music_rooms.sql
-- [[public.search_users()]] - code - supabase/004_community.sql
-- [[public.search_users()_1]] - code - supabase/005_name_tag.sql
+- [[CardFrame]] - code - src/data/frames.ts
+- [[FRAMES_ON]] - code - src/data/frames.ts
+- [[FRAME_IDS]] - code - src/data/frames.ts
+- [[FREE_FRAMES]] - code - src/data/frames.ts
+- [[FrameFx]] - code - src/data/frames.ts
+- [[IMG]] - code - src/data/frames.ts
+- [[PREMIUM_FRAMES]] - code - src/data/frames.ts
+- [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
+- [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
+- [[current_1]] - code - src/data/frames.ts
+- [[frames.ts]] - code - src/data/frames.ts
+- [[ref_assets_frames_christmas_216_webp]] - concept
+- [[ref_assets_frames_christmas_486_webp]] - concept
+- [[ref_assets_frames_christmas_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell0_webp]] - concept
+- [[ref_assets_frames_christmas_card_bell1_webp]] - concept
+- [[ref_assets_frames_christmas_card_bottom_webp]] - concept
+- [[ref_assets_frames_christmas_card_mid_webp]] - concept
+- [[ref_assets_frames_christmas_card_sock_webp]] - concept
+- [[ref_assets_frames_christmas_card_top_webp]] - concept
+- [[ref_assets_frames_fx_butterfly_webp]] - concept
+- [[ref_assets_frames_fx_glow_png]] - concept
+- [[ref_assets_frames_fx_petal_png]] - concept
+- [[ref_assets_frames_fx_sleigh_webp]] - concept
+- [[ref_assets_frames_fx_star_png]] - concept
+- [[ref_assets_frames_golden_laurel_192_webp]] - concept
+- [[ref_assets_frames_golden_laurel_432_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_192_webp]] - concept
+- [[ref_assets_frames_midnight_butterfly_432_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_192_webp]] - concept
+- [[ref_assets_frames_rose_ribbon_432_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_192_webp]] - concept
+- [[ref_assets_frames_sakura_breeze_432_webp]] - concept
+- [[ref_assets_frames_white_rose_216_webp]] - concept
+- [[ref_assets_frames_white_rose_486_webp]] - concept
+- [[subs_13]] - code - src/data/frames.ts
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,15 +55,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 133]]
-- 7 edges to [[_COMMUNITY_Community 111]]
-- 6 edges to [[_COMMUNITY_Community 112]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 30]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[public.profiles]] - degree 37, connects to 5 communities
-- [[public.posts]] - degree 13, connects to 3 communities
-- [[public.post_comments]] - degree 15, connects to 2 communities
-- [[public.follows]] - degree 13, connects to 2 communities
-- [[public.free_tag()]] - degree 5, connects to 2 communities
+- [[frames.ts]] - degree 69, connects to 9 communities
+- [[wearFrame()]] - degree 4, connects to 2 communities
+- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
+- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community
+- [[current_1]] - degree 2, connects to 1 community

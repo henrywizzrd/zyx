@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 1"
-location: "L176"
+community: "Community 10"
+location: "L343"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_10
 ---
 
 # styles
 
 ## Connections
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_10

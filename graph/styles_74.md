@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/LoopPost.tsx"
 type: "code"
-community: "Community 59"
-location: "L359"
+community: "Community 4"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_4
 ---
 
 # styles
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[LoopPost.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_4

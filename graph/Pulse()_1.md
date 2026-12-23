@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Skeleton.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 33"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_33
 ---
 
 # Pulse()
@@ -20,4 +20,4 @@ tags:
 - [[Skeleton.tsx]] - `contains` [EXTRACTED]
 - [[useStill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_33

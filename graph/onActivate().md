@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/SwipeBack.tsx"
 type: "code"
-community: "Community 32"
+community: "Community 58"
 location: "L136"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_32
+  - community/Community_58
 ---
 
 # onActivate()
@@ -17,4 +17,4 @@ tags:
 - [[setSliding()]] - `indirect_call` [INFERRED]
 - [[swipeLog()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_32
+#graphify/code #graphify/INFERRED #community/Community_58

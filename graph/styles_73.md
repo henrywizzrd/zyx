@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/BordersScreen.tsx"
+source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 58"
-location: "L124"
+community: "Community 4"
+location: "L183"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[BordersScreen.tsx]] - `contains` [EXTRACTED]
+- [[InlineComments.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_4

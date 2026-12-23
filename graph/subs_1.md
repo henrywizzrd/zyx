@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/crashReports.ts"
+source_file: "src/components/AudioModeSheet.tsx"
 type: "code"
-community: "Community 10"
-location: "L7"
+community: "Community 111"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_111
 ---
 
 # subs
 
 ## Connections
-- [[crashReports.ts]] - `contains` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_111

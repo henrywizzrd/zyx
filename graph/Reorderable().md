@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 71"
 location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_71
 ---
 
 # Reorderable()
@@ -31,4 +31,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_71

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 102"
+community: "Community 0"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_0
 ---
 
 # touchPressed()
@@ -16,4 +16,4 @@ tags:
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[touchWatch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_0

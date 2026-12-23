@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/NeedleStep.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 23"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_23
 ---
 
 # NeedleStep.tsx
@@ -32,6 +32,6 @@ tags:
 - [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
-- [[styles_66]] - `contains` [EXTRACTED]
+- [[styles_46]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_23

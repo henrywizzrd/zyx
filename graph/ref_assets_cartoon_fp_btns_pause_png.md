@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 18"
+community: "Community 36"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_36
 ---
 
 # ref_assets_cartoon_fp_btns_pause_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_18
+#graphify/concept #graphify/EXTRACTED #community/Community_36

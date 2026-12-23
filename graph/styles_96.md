@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/GlassLab.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 8"
-location: "L130"
+community: "Community 72"
+location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_72
 ---
 
 # styles
 
 ## Connections
-- [[GlassLab.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_72

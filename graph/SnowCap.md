@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ToonSnow.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 24"
 location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_24
 ---
 
 # SnowCap
@@ -18,4 +18,4 @@ tags:
 - [[ToonSnow.tsx]] - `contains` [EXTRACTED]
 - [[snowCapPath()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_24

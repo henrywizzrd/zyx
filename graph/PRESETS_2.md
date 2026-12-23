@@ -1,8 +1,8 @@
 ---
-source_file: "src/theme/presets.ts"
+source_file: "src/components/sleepTimerSheet.ts"
 type: "code"
 community: "Community 51"
-location: "L28"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,10 +12,6 @@ tags:
 # PRESETS
 
 ## Connections
-- [[LookStep.tsx]] - `imports` [EXTRACTED]
-- [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[defaultTheme.ts]] - `imports` [EXTRACTED]
-- [[presets.ts]] - `contains` [EXTRACTED]
+- [[sleepTimerSheet.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

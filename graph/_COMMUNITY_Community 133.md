@@ -1,20 +1,16 @@
 ---
 type: community
-members: 7
+members: 3
 ---
 
 # Community 133
 
-**Members:** 7 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[dot-getAppIconName()]] - code - src/data/appIcons.ts
+- [[dot-setAlternateAppIcon()]] - code - src/data/appIcons.ts
+- [[NativeIcons]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 112]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[public.post_rows()]] - degree 7, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[NativeIcons]] - degree 3, connects to 1 community

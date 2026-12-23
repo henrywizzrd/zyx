@@ -1,68 +1,83 @@
 ---
 type: community
-members: 55
+members: 70
 ---
 
 # Community 17
 
-**Members:** 55 nodes
+**Members:** 70 nodes
 
 ## Members
-- [[dot-onPress()]] - code - src/screens/SectionScreen.tsx
-- [[dot-onPress()_1]] - code - src/screens/SectionScreen.tsx
-- [[dot-onPress()_2]] - code - src/screens/SectionScreen.tsx
-- [[dot-retry()]] - code - src/data/homeData.ts
-- [[dot-retry()_1]] - code - src/screens/SectionScreen.tsx
-- [[ArtistRef]] - code - src/data/homeData.ts
-- [[Btn]] - code - src/screens/SectionScreen.tsx
-- [[Item_1]] - code - src/screens/SectionScreen.tsx
-- [[Like]] - code - src/screens/SectionScreen.tsx
-- [[Model]] - code - src/screens/SectionScreen.tsx
-- [[RANGE_MATCH]] - code - src/data/homeData.ts
-- [[SectionScreen.tsx]] - code - src/screens/SectionScreen.tsx
-- [[TTL]] - code - src/data/homeData.ts
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[TrendingRange]] - code - src/theme/types.ts
-- [[artistRefKey()]] - code - src/data/homeData.ts
-- [[charts()]] - code - src/data/homeData.ts
-- [[explore()]] - code - src/data/homeData.ts
-- [[findArtist()]] - code - src/data/homeData.ts
-- [[getTopArtists()]] - code - src/data/db.ts
-- [[homeData.ts]] - code - src/data/homeData.ts
-- [[homeFeed()]] - code - src/data/homeData.ts
-- [[isSaved()]] - code - src/data/db.ts
-- [[lazy.ts]] - code - src/music/lazy.ts
-- [[lists()]] - code - src/screens/SectionScreen.tsx
-- [[loadTrending()]] - code - src/data/homeData.ts
-- [[loadTrendingIn()]] - code - src/data/homeData.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[musicSupported]] - code - src/music/lazy.ts
-- [[once()]] - code - src/data/homeData.ts
-- [[open()_4]] - code - src/screens/openContext.ts
-- [[open()_5]] - code - src/screens/SectionScreen.tsx
-- [[openCard()]] - code - src/screens/ArtistScreen.tsx
-- [[openContext.ts]] - code - src/screens/openContext.ts
-- [[playGenre()]] - code - src/screens/GenreScreen.tsx
-- [[remote]] - code - src/data/homeData.ts
-- [[score()_1]] - code - src/data/homeData.ts
-- [[setSaved()]] - code - src/data/db.ts
-- [[songItem()]] - code - src/screens/SectionScreen.tsx
-- [[startMix()]] - code - src/screens/openContext.ts
-- [[styles_30]] - code - src/screens/SectionScreen.tsx
-- [[toTrack()]] - code - src/music/lazy.ts
-- [[trendingId()]] - code - src/data/trending.ts
-- [[useArtistRefs()]] - code - src/screens/SectionScreen.tsx
-- [[useArtistsModel()]] - code - src/screens/SectionScreen.tsx
-- [[useDbVersion()]] - code - src/data/db.ts
-- [[useForYouModel()]] - code - src/screens/SectionScreen.tsx
-- [[useOpenContext()]] - code - src/screens/openContext.ts
-- [[usePicksModel()]] - code - src/screens/SectionScreen.tsx
-- [[useRemote()]] - code - src/data/homeData.ts
-- [[useSection()]] - code - src/screens/SectionScreen.tsx
-- [[useTrendingModel()]] - code - src/screens/SectionScreen.tsx
-- [[withRef()]] - code - src/screens/HomeScreen.tsx
-- [[withRef()_1]] - code - src/screens/SectionScreen.tsx
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[dot-run()_1]] - code - src/components/CenterMenu.tsx
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[AppGateLock()]] - code - src/components/AppGateLock.tsx
+- [[AppGateLock.tsx]] - code - src/components/AppGateLock.tsx
+- [[BlurView()]] - code - src/components/kit/Blur.tsx
+- [[Box()]] - code - src/components/drawer/visuals.tsx
+- [[CenterItem]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
+- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
+- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[CoverCropper()]] - code - src/components/CoverCropper.tsx
+- [[CoverCropper.tsx]] - code - src/components/CoverCropper.tsx
+- [[CropRect_1]] - code - src/components/CoverCropper.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[DrawerPush()]] - code - src/components/AccountDrawer.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Icon_1]] - code - src/components/AccountDrawer.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[LANGUAGES]] - code - src/i18n/strings.ts
+- [[Modal()]] - code - src/components/kit/Modal.tsx
+- [[Modal.tsx]] - code - src/components/kit/Modal.tsx
+- [[Pic()]] - code - src/components/drawer/visuals.tsx
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[ProfileEditSheet()]] - code - src/components/ProfileEditSheet.tsx
+- [[ProfileEditSheet.tsx]] - code - src/components/ProfileEditSheet.tsx
+- [[SPRING_4]] - code - src/components/CoverCropper.tsx
+- [[Sweep()]] - code - src/components/AccountDrawer.tsx
+- [[TABLES]] - code - src/i18n/index.ts
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[band()]] - code - src/components/CoverCropper.tsx
+- [[begin()_1]] - code - src/components/CoverCropper.tsx
+- [[card()_2]] - code - src/components/AccountDrawer.tsx
+- [[clamp()_1]] - code - src/components/CoverCropper.tsx
+- [[cleanTag()_1]] - code - src/components/ProfileEditSheet.tsx
+- [[close()]] - code - src/components/AccountDrawer.tsx
+- [[countryPicked()]] - code - src/data/country.ts
+- [[done()]] - code - src/components/CoverCropper.tsx
+- [[draw()]] - code - src/components/CoverCropper.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[end()]] - code - src/components/CoverCropper.tsx
+- [[fade()]] - code - src/components/AccountDrawer.tsx
+- [[finish()_1]] - code - src/components/AccountDrawer.tsx
+- [[fold()]] - code - src/components/CountryPicker.tsx
+- [[go()_1]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[i18nindex.ts]] - code - src/i18n/index.ts
+- [[mini()]] - code - src/components/AccountDrawer.tsx
+- [[onDeactivate()_1]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()_1]] - code - src/components/AccountDrawer.tsx
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[row()_2]] - code - src/components/AccountDrawer.tsx
+- [[save()_1]] - code - src/components/ProfileEditSheet.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[settle()]] - code - src/components/CoverCropper.tsx
+- [[styles_30]] - code - src/components/AccountDrawer.tsx
+- [[styles_31]] - code - src/components/AppGateLock.tsx
+- [[styles_32]] - code - src/components/CenterMenu.tsx
+- [[styles_33]] - code - src/components/CountryPicker.tsx
+- [[styles_34]] - code - src/components/CoverCropper.tsx
+- [[styles_35]] - code - src/components/ProfileEditSheet.tsx
+- [[subs_5]] - code - src/components/AccountDrawer.tsx
+- [[tile()_2]] - code - src/components/AccountDrawer.tsx
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[windowUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,63 +87,64 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 60 edges to [[_COMMUNITY_Community 12]]
-- 38 edges to [[_COMMUNITY_Community 9]]
-- 22 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 24]]
-- 18 edges to [[_COMMUNITY_Community 25]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 6]]
+- 50 edges to [[_COMMUNITY_Community 0]]
+- 38 edges to [[_COMMUNITY_Community 6]]
+- 35 edges to [[_COMMUNITY_Community 1]]
+- 32 edges to [[_COMMUNITY_Community 8]]
+- 31 edges to [[_COMMUNITY_Community 19]]
+- 22 edges to [[_COMMUNITY_Community 4]]
+- 18 edges to [[_COMMUNITY_Community 29]]
 - 14 edges to [[_COMMUNITY_Community 16]]
-- 13 edges to [[_COMMUNITY_Community 28]]
-- 12 edges to [[_COMMUNITY_Community 60]]
-- 10 edges to [[_COMMUNITY_Community 87]]
-- 8 edges to [[_COMMUNITY_Community 67]]
-- 8 edges to [[_COMMUNITY_Community 29]]
-- 8 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 7]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 71]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 62]]
+- 13 edges to [[_COMMUNITY_Community 12]]
+- 12 edges to [[_COMMUNITY_Community 37]]
+- 9 edges to [[_COMMUNITY_Community 33]]
+- 7 edges to [[_COMMUNITY_Community 67]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 48]]
+- 7 edges to [[_COMMUNITY_Community 40]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 13]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 5 edges to [[_COMMUNITY_Community 111]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 9]]
 - 2 edges to [[_COMMUNITY_Community 103]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 115]]
 - 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[SectionScreen.tsx]] - degree 101, connects to 29 communities
-- [[lazy.ts]] - degree 40, connects to 28 communities
-- [[ytmusic()]] - degree 53, connects to 18 communities
-- [[musicSupported]] - degree 23, connects to 18 communities
-- [[useDbVersion()]] - degree 39, connects to 17 communities
+- [[i18nindex.ts]] - degree 100, connects to 39 communities
+- [[AccountDrawer.tsx]] - degree 80, connects to 20 communities
+- [[Modal()]] - degree 50, connects to 14 communities
+- [[Modal.tsx]] - degree 28, connects to 14 communities
+- [[AppGateLock.tsx]] - degree 24, connects to 12 communities

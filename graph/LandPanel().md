@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 27"
+community: "Community 34"
 location: "L724"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_34
 ---
 
 # LandPanel()
 
 ## Connections
-- [[Btn()_1]] - `calls` [EXTRACTED]
+- [[Btn()_3]] - `calls` [EXTRACTED]
 - [[Frost()]] - `calls` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[VinylPlayer]] - `calls` [EXTRACTED]
 - [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_34

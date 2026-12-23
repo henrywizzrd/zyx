@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/variant.ts"
 type: "code"
-community: "Community 1"
+community: "Community 67"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_67
 ---
 
 # variant.ts
@@ -22,4 +22,4 @@ tags:
 - [[frames.ts]] - `re_exports` [EXTRACTED]
 - [[isLab()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_67

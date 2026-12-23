@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/InsideStep.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 5"
-location: "L185"
+community: "Community 32"
+location: "L344"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_32
 ---
 
 # styles
 
 ## Connections
-- [[InsideStep.tsx]] - `contains` [EXTRACTED]
+- [[Flow.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_32

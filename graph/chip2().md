@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 15"
-location: "L730"
+community: "Community 19"
+location: "L731"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_19
 ---
 
 # chip2()
@@ -15,6 +15,7 @@ tags:
 - [[GlassFill()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
+- [[isMinimal()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_19

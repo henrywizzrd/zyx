@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_6
 ---
 
 # SettingsScreen.tsx
@@ -25,7 +25,9 @@ tags:
 - [[GlassScroll()]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[IS_LAB]] - `imports` [EXTRACTED]
-- [[IconTile()]] - `contains` [EXTRACTED]
+- [[IconTile()_1]] - `contains` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LANGUAGES]] - `imports` [EXTRACTED]
 - [[LookTiles()]] - `imports` [EXTRACTED]
@@ -36,10 +38,10 @@ tags:
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()]] - `imports` [EXTRACTED]
+- [[Row()_7]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()]] - `imports` [EXTRACTED]
+- [[Seg()_3]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -52,7 +54,7 @@ tags:
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
-- [[Toggle()]] - `imports` [EXTRACTED]
+- [[Toggle()_3]] - `imports` [EXTRACTED]
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 - [[appIconsAvailable()]] - `imports` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
@@ -70,6 +72,7 @@ tags:
 - [[homeEvents.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[presence.ts]] - `imports_from` [EXTRACTED]
@@ -92,7 +95,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_21]] - `contains` [EXTRACTED]
+- [[styles_91]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -119,4 +122,4 @@ tags:
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_6

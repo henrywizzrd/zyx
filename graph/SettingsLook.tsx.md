@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_6
 ---
 
 # SettingsLook.tsx
@@ -21,7 +21,7 @@ tags:
 - [[IS_LAB]] - `imports` [EXTRACTED]
 - [[IconPreview()]] - `contains` [EXTRACTED]
 - [[LookTiles()]] - `contains` [EXTRACTED]
-- [[Mini()]] - `contains` [EXTRACTED]
+- [[Mini()_1]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[POP_THEME_NAMES]] - `imports` [EXTRACTED]
 - [[PlayerPreview()]] - `contains` [EXTRACTED]
@@ -45,17 +45,19 @@ tags:
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[lookSkin()]] - `contains` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[parseWordIcon()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[styles_17]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[styles_88]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_6

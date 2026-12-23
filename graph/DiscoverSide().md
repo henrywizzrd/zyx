@@ -1,17 +1,18 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 9"
-location: "L206"
+community: "Community 6"
+location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_6
 ---
 
 # DiscoverSide()
 
 ## Connections
+- [[Image()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `contains` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
@@ -20,4 +21,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_6

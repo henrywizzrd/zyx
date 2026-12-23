@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/Globe.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 16"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_16
 ---
 
 # GlobeHandle
@@ -20,4 +20,4 @@ tags:
 - [[Globe.tsx]] - `contains` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_16

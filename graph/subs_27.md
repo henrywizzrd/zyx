@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/engine.ts"
+source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 85"
-location: "L19"
+community: "Community 88"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_85
+  - community/Community_88
 ---
 
 # subs
 
 ## Connections
-- [[engine.ts]] - `contains` [EXTRACTED]
+- [[presence.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_85
+#graphify/code #graphify/EXTRACTED #community/Community_88

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/VinylPlayer.tsx"
+source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 27"
-location: "L1127"
+community: "Community 29"
+location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_29
 ---
 
 # styles
 
 ## Connections
-- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
+- [[QrScanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_29

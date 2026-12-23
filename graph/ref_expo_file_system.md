@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 100"
+community: "Community 9"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_9
 ---
 
 # ref_expo_file_system
 
 ## Connections
 - [[dot-file()]] - `imports_from` [EXTRACTED]
-- [[build()]] - `imports_from` [EXTRACTED]
+- [[build()_1]] - `imports_from` [EXTRACTED]
 - [[copyIntoApp()]] - `imports_from` [EXTRACTED]
 - [[coverUrl()]] - `imports_from` [EXTRACTED]
 - [[deleteAppFile()]] - `imports_from` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[setRoomCover()]] - `imports_from` [EXTRACTED]
 - [[uploadImage()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_100
+#graphify/concept #graphify/EXTRACTED #community/Community_9

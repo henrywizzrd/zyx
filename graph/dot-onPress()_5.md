@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlaylistRows.tsx"
+source_file: "src/components/kit/HeroPager.tsx"
 type: "code"
-community: "Community 6"
-location: "L9"
+community: "Community 31"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_31
 ---
 
 # .onPress()
 
 ## Connections
-- [[PlaylistRowItem]] - `method` [EXTRACTED]
+- [[HeroPage]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_31

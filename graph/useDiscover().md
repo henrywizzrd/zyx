@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 9"
-location: "L61"
+community: "Community 10"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_10
 ---
 
 # useDiscover()
@@ -17,7 +17,7 @@ tags:
 - [[SearchScreen()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[getRecent()]] - `calls` [EXTRACTED]
-- [[go()_2]] - `contains` [EXTRACTED]
+- [[go()]] - `contains` [EXTRACTED]
 - [[loadTaste()]] - `calls` [EXTRACTED]
 - [[loadTrending()]] - `calls` [EXTRACTED]
 - [[long()]] - `contains` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_10

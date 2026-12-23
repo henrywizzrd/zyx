@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 40"
+community: "Community 43"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_43
 ---
 
 # ref_assets_frames_christmas_card_bell1_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[frames.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_40
+#graphify/concept #graphify/EXTRACTED #community/Community_43

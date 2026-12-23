@@ -1,34 +1,28 @@
 ---
 type: community
-members: 21
+members: 15
 ---
 
 # Community 87
 
-**Members:** 21 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Entry]] - code - src/data/rooms.ts
-- [[HeardItem]] - code - src/data/db.ts
-- [[KeptCollection]] - code - src/data/keptCollections.ts
-- [[KeptKind]] - code - src/data/keptCollections.ts
-- [[ListenStats]] - code - src/data/db.ts
-- [[PlayerContextValue]] - code - src/player/PlayerProvider.tsx
-- [[Taste]] - code - src/data/db.ts
-- [[Track]] - code - src/data/mock.ts
-- [[WrapData]] - code - src/data/db.ts
-- [[fillKept()]] - code - src/data/keptCollections.ts
-- [[getKept()]] - code - src/data/keptCollections.ts
-- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
-- [[ids]] - code - src/data/keptCollections.ts
-- [[isDownloaded()]] - code - src/data/downloads.ts
-- [[keep()_1]] - code - src/data/keptCollections.ts
-- [[keptCollections.ts]] - code - src/data/keptCollections.ts
-- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
-- [[keyOf()]] - code - src/data/keptCollections.ts
-- [[mem_3]] - code - src/data/keptCollections.ts
-- [[onDisk]] - code - src/data/keptCollections.ts
-- [[remember()_1]] - code - src/data/keptCollections.ts
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[EYES_1]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()_3]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,40 +32,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 25]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 83]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 47]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 33]]
+- 9 edges to [[_COMMUNITY_Community 81]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 79]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 
 ## Top bridge nodes
-- [[Track]] - degree 45, connects to 24 communities
-- [[keptCollections.ts]] - degree 27, connects to 9 communities
-- [[isDownloaded()]] - degree 8, connects to 3 communities
-- [[getKept()]] - degree 8, connects to 3 communities
-- [[fillKept()]] - degree 7, connects to 3 communities
+- [[AlexFlat.tsx]] - degree 23, connects to 7 communities
+- [[fxClock.ts]] - degree 10, connects to 7 communities
+- [[AlexMood]] - degree 6, connects to 5 communities
+- [[tabFade.ts]] - degree 7, connects to 3 communities
+- [[TabFadeCtx]] - degree 5, connects to 2 communities

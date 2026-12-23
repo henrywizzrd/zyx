@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/TabHeader.tsx"
+source_file: "src/components/PlaylistRows.tsx"
 type: "code"
-community: "Community 2"
-location: "L93"
+community: "Community 19"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_19
 ---
 
 # styles
 
 ## Connections
-- [[TabHeader.tsx]] - `contains` [EXTRACTED]
+- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_19

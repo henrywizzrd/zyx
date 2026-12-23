@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 123
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_4]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_2]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[applyOnLeave()]] - code - src/data/appIcons.ts
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[nativeIcon()]] - code - src/data/appIcons.ts
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[setAppIcon()]] - code - src/data/appIcons.ts
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 4 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 114]]
+- 3 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[currentAppIcon()]] - degree 6, connects to 4 communities
+- [[setAppIcon()]] - degree 6, connects to 4 communities
+- [[parseWordIcon()]] - degree 5, connects to 4 communities
+- [[useIconNow()]] - degree 5, connects to 2 communities
+- [[applyOnLeave()]] - degree 3, connects to 2 communities

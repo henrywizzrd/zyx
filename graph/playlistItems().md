@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomCoverPicker.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 38"
 location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_38
 ---
 
 # playlistItems()
@@ -17,4 +17,4 @@ tags:
 - [[getLikedTracks()]] - `calls` [EXTRACTED]
 - [[getPlaylists()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_38

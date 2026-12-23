@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 78"
+community: "Community 67"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_67
 ---
 
 # check()
@@ -17,7 +17,7 @@ tags:
 - [[channelName()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
-- [[setState()_1]] - `calls` [EXTRACTED]
+- [[setState()]] - `calls` [EXTRACTED]
 - [[startAppGate()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_67

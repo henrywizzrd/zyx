@@ -1,37 +1,33 @@
 ---
 type: community
-members: 24
+members: 20
 ---
 
 # Community 72
 
-**Members:** 24 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[Funding]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[build()_2]] - code - src/data/donations.ts
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[plain()_1]] - code - src/screens/SupportScreen.tsx
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[sb()_10]] - code - src/data/donations.ts
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[styles_90]] - code - src/screens/SupportScreen.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[usd()_1]] - code - src/screens/SupportScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[HomeBento]] - code - src/components/HomeBento.tsx
+- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
+- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
+- [[HomeTabId]] - code - src/components/HomeBento.tsx
+- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
+- [[Icon()_1]] - code - src/components/HomeSwitcher.tsx
+- [[KEY]] - code - src/components/HomeSwitcher.tsx
+- [[ORDER]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TABS_2]] - code - src/components/HomeBento.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[TabTile()]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[line()_1]] - code - src/components/ZyxIcons.tsx
+- [[styles_95]] - code - src/components/HomeBento.tsx
+- [[styles_96]] - code - src/components/HomeSwitcher.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,23 +37,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 14 edges to [[_COMMUNITY_Community 8]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[SupportScreen.tsx]] - degree 44, connects to 10 communities
-- [[SupportScreen()]] - degree 19, connects to 4 communities
-- [[donations.ts]] - degree 15, connects to 3 communities
-- [[fetchFunding()]] - degree 10, connects to 2 communities
-- [[readFundingCache()]] - degree 6, connects to 2 communities
+- [[HomeSwitcher.tsx]] - degree 37, connects to 13 communities
+- [[HomeBento.tsx]] - degree 37, connects to 12 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 5 communities
+- [[TabTile()]] - degree 9, connects to 5 communities
+- [[HomeBento]] - degree 9, connects to 5 communities

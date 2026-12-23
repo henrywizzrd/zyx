@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 0"
-location: "L146"
+community: "Community 19"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_19
 ---
 
 # findFriends()
@@ -16,4 +16,4 @@ tags:
 - [[requestPeopleSearch()]] - `calls` [EXTRACTED]
 - [[requestTab()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_19

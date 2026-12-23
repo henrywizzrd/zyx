@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 116"
-location: "L182"
+community: "Community 14"
+location: "L501"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[AppleDock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_14

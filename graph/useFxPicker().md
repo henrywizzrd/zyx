@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 3"
 location: "L526"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_3
 ---
 
 # useFxPicker()
@@ -19,4 +19,4 @@ tags:
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_3

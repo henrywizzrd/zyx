@@ -1,23 +1,20 @@
 ---
 type: community
-members: 10
+members: 7
 ---
 
 # Community 118
 
-**Members:** 10 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[beta-variant.js]] - code - scripts/ci/beta-variant.js
-- [[fs]] - code - scripts/ci/beta-variant.js
-- [[fs_1]] - code - scripts/ci/lab-variant.js
-- [[fs_2]] - code - scripts/ci/set-channel.js
-- [[j]] - code - scripts/ci/beta-variant.js
-- [[j_1]] - code - scripts/ci/lab-variant.js
-- [[j_2]] - code - scripts/ci/set-channel.js
-- [[lab-variant.js]] - code - scripts/ci/lab-variant.js
-- [[ref_fs]] - concept
-- [[set-channel.js]] - code - scripts/ci/set-channel.js
+- [[dot-close()]] - code - src/player/fxEngine.ts
+- [[dot-ended()]] - code - src/player/fxEngine.ts
+- [[dot-pause()]] - code - src/player/fxEngine.ts
+- [[dot-play()]] - code - src/player/fxEngine.ts
+- [[dot-pos()]] - code - src/player/fxEngine.ts
+- [[dot-setRate()]] - code - src/player/fxEngine.ts
+- [[FxSource]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,11 +24,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 123]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[ref_fs]] - degree 8, connects to 5 communities
+- [[FxSource]] - degree 7, connects to 1 community

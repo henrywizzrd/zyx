@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 59"
-location: "L25"
+community: "Community 38"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_38
 ---
 
 # AttachThumb()
@@ -17,8 +17,9 @@ tags:
 - [[PostComposer.tsx]] - `imports` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[getPlaylist()]] - `calls` [EXTRACTED]
-- [[row()_5]] - `calls` [EXTRACTED]
+- [[greyTile()]] - `calls` [EXTRACTED]
+- [[row()_6]] - `calls` [EXTRACTED]
 - [[sharedPlaylistCover()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_38

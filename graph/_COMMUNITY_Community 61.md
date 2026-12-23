@@ -1,41 +1,36 @@
 ---
 type: community
-members: 28
+members: 23
 ---
 
 # Community 61
 
-**Members:** 28 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-change()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dot-commit()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[NEON_COLORS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[POP_ACCENTS]] - code - src/theme/pop.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[SHOWN_PRESETS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[TOON_SCENE_THUMBS]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ThemeStudioScreen.tsx]] - code - src/screens/ThemeStudioScreen.tsx
-- [[ToonMini()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[box()]] - code - src/screens/ThemeStudioScreen.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[popSystemTheme()]] - code - src/theme/pop.ts
-- [[styles_79]] - code - src/screens/ThemeStudioScreen.tsx
-- [[systemPreset()]] - code - src/theme/ThemeProvider.tsx
-- [[useThemeTransition()]] - code - src/theme/ThemeTransition.tsx
-- [[useThrottle()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[COVERS()]] - code - src/data/sharedSync.ts
+- [[HASHES()]] - code - src/data/sharedSync.ts
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[coverUrl()]] - code - src/data/sharedSync.ts
+- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
+- [[hashOf()]] - code - src/data/sharedSync.ts
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[isStudent()]] - code - src/data/alexBrain.ts
+- [[kvGet()]] - code - src/data/db.ts
+- [[kvSet()]] - code - src/data/db.ts
+- [[load()_4]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[noteJank()]] - code - src/components/glass/autoLens.ts
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[removeHistory()]] - code - src/screens/SearchScreen.tsx
+- [[sb()_7]] - code - src/data/sharedSync.ts
+- [[sharedSync.ts]] - code - src/data/sharedSync.ts
+- [[subs_21]] - code - src/data/readPosts.ts
+- [[syncSharedPlaylists()]] - code - src/data/sharedSync.ts
+- [[toAuth()]] - code - src/screens/AuthGate.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[usePostRead()]] - code - src/data/readPosts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,58 +40,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 35 edges to [[_COMMUNITY_Community 1]]
-- 20 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 51]]
-- 12 edges to [[_COMMUNITY_Community 34]]
-- 11 edges to [[_COMMUNITY_Community 8]]
-- 9 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 89]]
+- 21 edges to [[_COMMUNITY_Community 15]]
+- 14 edges to [[_COMMUNITY_Community 33]]
+- 13 edges to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 12 edges to [[_COMMUNITY_Community 48]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 11 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 66]]
+- 8 edges to [[_COMMUNITY_Community 18]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 29]]
+- 5 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 49]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 68]]
+- 4 edges to [[_COMMUNITY_Community 82]]
 - 4 edges to [[_COMMUNITY_Community 88]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 3 edges to [[_COMMUNITY_Community 132]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 93]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 80]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[pop.ts]] - degree 87, connects to 35 communities
-- [[ThemeStudioScreen.tsx]] - degree 115, connects to 24 communities
-- [[POP_ACCENTS]] - degree 22, connects to 14 communities
-- [[popSystemTheme()]] - degree 5, connects to 2 communities
-- [[POP_THEME_NAMES]] - degree 5, connects to 2 communities
+- [[kvSet()]] - degree 99, connects to 30 communities
+- [[kvGet()]] - degree 94, connects to 30 communities
+- [[sharedSync.ts]] - degree 16, connects to 7 communities
+- [[syncSharedPlaylists()]] - degree 12, connects to 4 communities
+- [[readPosts.ts]] - degree 10, connects to 3 communities

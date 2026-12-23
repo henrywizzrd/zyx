@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 65"
+community: "Community 115"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_115
 ---
 
 # motion.ts
@@ -35,9 +35,9 @@ tags:
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `re_exports` [EXTRACTED]
-- [[popIn()_1]] - `contains` [EXTRACTED]
+- [[popIn()]] - `contains` [EXTRACTED]
 - [[popOut()]] - `contains` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[timing]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_115

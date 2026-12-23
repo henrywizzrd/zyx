@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/ocean.ts"
 type: "code"
-community: "Community 82"
+community: "Community 65"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_65
 ---
 
 # Canvas
@@ -20,4 +20,4 @@ tags:
 - [[SvgScene()]] - `calls` [EXTRACTED]
 - [[ocean.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_65

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 10"
+community: "Community 15"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_15
 ---
 
 # listLogDays()
@@ -20,4 +20,4 @@ tags:
 - [[loadDays()]] - `calls` [EXTRACTED]
 - [[reportDevice()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_15

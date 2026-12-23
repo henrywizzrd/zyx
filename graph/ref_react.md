@@ -86,6 +86,7 @@ tags:
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
 - [[InsideStep.tsx]] - `imports_from` [EXTRACTED]

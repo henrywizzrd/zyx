@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/RoomScreen.tsx"
+source_file: "src/components/Reorderable.tsx"
 type: "code"
-community: "Community 77"
-location: "L711"
+community: "Community 71"
+location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_71
 ---
 
 # styles
 
 ## Connections
-- [[RoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[Reorderable.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_71

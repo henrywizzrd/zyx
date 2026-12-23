@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 72"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_72
 ---
 
 # line()
@@ -17,4 +17,4 @@ tags:
 - [[RoomIcon()]] - `calls` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_72

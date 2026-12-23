@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/LibraryScreen.tsx"
+source_file: "src/components/FloatingDock.tsx"
 type: "code"
 community: "Community 13"
-location: "L275"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # open()
 
 ## Connections
-- [[LibraryScreen()]] - `contains` [EXTRACTED]
+- [[PlayerItem()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_13

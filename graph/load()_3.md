@@ -1,19 +1,24 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 59"
-location: "L36"
+community: "Community 39"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_39
 ---
 
 # load()
 
 ## Connections
-- [[InlineComments()]] - `contains` [EXTRACTED]
-- [[fetchCommentTree()]] - `calls` [EXTRACTED]
-- [[send()_4]] - `calls` [EXTRACTED]
+- [[applog.ts]] - `contains` [EXTRACTED]
+- [[cacheGet()]] - `calls` [EXTRACTED]
+- [[chunkKey()]] - `calls` [EXTRACTED]
+- [[getLog()]] - `calls` [EXTRACTED]
+- [[installAppLog()]] - `calls` [EXTRACTED]
+- [[loadDays()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[useLog()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_39

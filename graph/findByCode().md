@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/community.ts"
 type: "code"
-community: "Community 57"
+community: "Community 27"
 location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_27
 ---
 
 # findByCode()
@@ -17,6 +17,6 @@ tags:
 - [[find()]] - `calls` [EXTRACTED]
 - [[getProfileCard()]] - `calls` [EXTRACTED]
 - [[requireAccount()]] - `calls` [EXTRACTED]
-- [[sb()_9]] - `calls` [EXTRACTED]
+- [[sb()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_27

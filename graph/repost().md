@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 86"
-location: "L159"
+community: "Community 27"
+location: "L161"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_27
 ---
 
 # repost()
@@ -17,4 +17,4 @@ tags:
 - [[setRepost()]] - `calls` [EXTRACTED]
 - [[soon()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_27

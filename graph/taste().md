@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 19"
+community: "Community 33"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_33
 ---
 
 # taste()
@@ -15,6 +15,6 @@ tags:
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
 - [[getTopArtists()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
+- [[pickFor()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_33

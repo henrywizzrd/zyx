@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 54"
-location: "L310"
+community: "Community 8"
+location: "L311"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_8
 ---
 
 # FloatPopup()
@@ -21,7 +21,7 @@ tags:
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[QueuePopup()]] - `calls` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
-- [[close()_4]] - `contains` [EXTRACTED]
+- [[close()_6]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_8

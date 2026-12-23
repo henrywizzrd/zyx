@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 87"
+community: "Community 38"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_87
+  - community/Community_38
 ---
 
 # isDownloaded()
@@ -19,6 +19,6 @@ tags:
 - [[hasDownloads()]] - `calls` [EXTRACTED]
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[keptHasDownloads()]] - `indirect_call` [INFERRED]
-- [[known()]] - `calls` [EXTRACTED]
+- [[known()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_87
+#graphify/code #graphify/EXTRACTED #community/Community_38

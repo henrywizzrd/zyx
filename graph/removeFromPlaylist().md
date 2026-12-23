@@ -1,21 +1,21 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 16"
+community: "Community 18"
 location: "L578"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_18
 ---
 
 # removeFromPlaylist()
 
 ## Connections
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[changed()_1]] - `calls` [EXTRACTED]
+- [[changed()]] - `calls` [EXTRACTED]
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[menuFor()]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_18

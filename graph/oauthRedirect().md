@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 78"
+community: "Community 67"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_78
+  - community/Community_67
 ---
 
 # oauthRedirect()
@@ -15,4 +15,4 @@ tags:
 - [[auth.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_application]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_78
+#graphify/code #graphify/EXTRACTED #community/Community_67

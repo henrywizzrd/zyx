@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L69"
+community: "Community 15"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_15
 ---
 
 # useVersionText()
@@ -18,4 +18,4 @@ tags:
 - [[ref_expo_constants]] - `imports_from` [EXTRACTED]
 - [[ref_expo_updates]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_15

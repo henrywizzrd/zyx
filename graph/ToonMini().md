@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 61"
-location: "L562"
+community: "Community 53"
+location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_53
 ---
 
 # ToonMini()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[CartoonPane()]] - `calls` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[box()]] - `contains` [EXTRACTED]
+- [[box()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_53

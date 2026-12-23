@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Cover.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_3
 ---
 
 # Cover.tsx
@@ -20,17 +20,19 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Cover()_1]] - `contains` [EXTRACTED]
+- [[Cover()_2]] - `contains` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
+- [[GreyBox()]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
@@ -65,15 +67,18 @@ tags:
 - [[genreCache.ts]] - `imports_from` [EXTRACTED]
 - [[globeTexture.ts]] - `imports_from` [EXTRACTED]
 - [[grayCover.ts]] - `imports_from` [EXTRACTED]
+- [[greyOn()]] - `imports` [EXTRACTED]
 - [[localCover()]] - `imports` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[prefetchThumbs()]] - `contains` [EXTRACTED]
 - [[ref_expo_image]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[saveCover()]] - `imports_from` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[thumbCandidates()]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_3

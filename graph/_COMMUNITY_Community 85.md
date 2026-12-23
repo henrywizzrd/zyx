@@ -1,34 +1,28 @@
 ---
 type: community
-members: 21
+members: 15
 ---
 
 # Community 85
 
-**Members:** 21 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[report()_2]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_27]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
+- [[AlexButton()]] - code - src/components/AlexMessage.tsx
+- [[HEADER_GAP]] - code - src/components/TabHeader.tsx
+- [[HEADER_H]] - code - src/components/TabHeader.tsx
+- [[HEADER_SIDE]] - code - src/components/TabHeader.tsx
+- [[MaskedView_11]] - code - src/components/TabHeader.tsx
+- [[ScrollEdge()]] - code - src/components/TabHeader.tsx
+- [[StatusVeil()]] - code - src/components/TabHeader.tsx
+- [[TabHeader()]] - code - src/components/TabHeader.tsx
+- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
+- [[circle]] - code - src/components/TabHeader.tsx
+- [[ref_assets_cartoon_zxal_noel_png]] - concept
+- [[ref_assets_zxal_mark_png]] - concept
+- [[styles_102]] - code - src/components/TabHeader.tsx
+- [[toonSky()]] - code - src/theme/skin.ts
+- [[useUnread()]] - code - src/components/AlexMessage.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,20 +32,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 9 edges to [[_COMMUNITY_Community 0]]
 - 7 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 6]]
 - 4 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 8 communities
-- [[engine.ts]] - degree 14, connects to 4 communities
-- [[useGlassEngine()]] - degree 7, connects to 1 community
-- [[getGlassEngine()]] - degree 4, connects to 1 community
-- [[report()_2]] - degree 4, connects to 1 community
+- [[TabHeader.tsx]] - degree 45, connects to 18 communities
+- [[TabHeader()]] - degree 13, connects to 8 communities
+- [[AlexButton()]] - degree 11, connects to 7 communities
+- [[ScrollEdge()]] - degree 9, connects to 5 communities
+- [[HEADER_GAP]] - degree 5, connects to 4 communities

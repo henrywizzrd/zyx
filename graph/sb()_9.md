@@ -1,37 +1,23 @@
 ---
-source_file: "src/data/community.ts"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 57"
-location: "L7"
+community: "Community 66"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_66
 ---
 
 # sb()
 
 ## Connections
-- [[addComment()]] - `calls` [EXTRACTED]
-- [[addReply()]] - `calls` [EXTRACTED]
-- [[community.ts]] - `contains` [EXTRACTED]
-- [[deleteComment()]] - `calls` [EXTRACTED]
-- [[fetchCommentTree()]] - `calls` [EXTRACTED]
-- [[fetchComments()]] - `calls` [EXTRACTED]
-- [[fetchPosts()]] - `calls` [EXTRACTED]
-- [[fetchSharedPlaylist()]] - `calls` [EXTRACTED]
-- [[fetchSharedPlaylists()]] - `calls` [EXTRACTED]
-- [[findByCode()]] - `calls` [EXTRACTED]
-- [[findSharedPlaylist()]] - `calls` [EXTRACTED]
-- [[getFollowingIds()]] - `calls` [EXTRACTED]
-- [[getMyFollowers()]] - `calls` [EXTRACTED]
-- [[getProfileCard()]] - `calls` [EXTRACTED]
-- [[searchUsers()]] - `calls` [EXTRACTED]
-- [[setCommentLike()]] - `calls` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
-- [[setLike()]] - `calls` [EXTRACTED]
-- [[setRepost()]] - `calls` [EXTRACTED]
-- [[sharedPlaylistCover()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[pushProfile()]] - `calls` [EXTRACTED]
+- [[removeRemote()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[syncProfile()]] - `calls` [EXTRACTED]
+- [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_66

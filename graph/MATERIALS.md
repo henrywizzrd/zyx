@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/GlassLab.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 102"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_102
 ---
 
 # MATERIALS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[GlassLab.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_102

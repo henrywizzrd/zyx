@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 2"
-location: "L137"
+community: "Community 25"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_25
 ---
 
 # pick()
 
 ## Connections
-- [[AppleDock()]] - `contains` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
+- [[selectionAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_25

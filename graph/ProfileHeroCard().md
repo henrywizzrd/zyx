@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 53"
-location: "L37"
+community: "Community 1"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_1
 ---
 
 # ProfileHeroCard()
@@ -16,9 +16,10 @@ tags:
 - [[CardFrameOverlay()]] - `calls` [EXTRACTED]
 - [[CookieAvatar()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[MaskView_1]] - `calls` [EXTRACTED]
+- [[MaskView]] - `calls` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
@@ -26,10 +27,11 @@ tags:
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[hasCardFrame()]] - `calls` [EXTRACTED]
 - [[isPremiumFrame()]] - `calls` [EXTRACTED]
-- [[notchPath()]] - `calls` [EXTRACTED]
+- [[mono()]] - `calls` [EXTRACTED]
+- [[notchPath()_1]] - `calls` [EXTRACTED]
 - [[onImagePill()]] - `calls` [EXTRACTED]
 - [[onImageText()]] - `calls` [EXTRACTED]
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_1

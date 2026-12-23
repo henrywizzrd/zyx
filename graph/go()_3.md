@@ -1,19 +1,18 @@
 ---
-source_file: "src/components/AccountDrawer.tsx"
+source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 95"
-location: "L201"
+community: "Community 76"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_76
 ---
 
 # go()
 
 ## Connections
-- [[AccountDrawer()]] - `contains` [EXTRACTED]
-- [[close()_6]] - `calls` [EXTRACTED]
-- [[tile()_2]] - `calls` [EXTRACTED]
+- [[WelcomeStep()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_76

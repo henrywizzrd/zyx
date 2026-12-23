@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeShelf.tsx"
 type: "code"
-community: "Community 89"
+community: "Community 69"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_69
 ---
 
 # ThemeShelf.tsx
@@ -39,6 +39,8 @@ tags:
 - [[ref_assets_themes_haze_light_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_material_dark_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_material_light_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_themes_minimal_dark_webp]] - `imports_from` [EXTRACTED]
+- [[ref_assets_themes_minimal_light_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_pop_dark_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_themes_pop_light_webp]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -50,4 +52,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_69

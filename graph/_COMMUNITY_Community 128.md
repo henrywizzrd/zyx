@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 128
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[allButOne()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[count()]] - code - src/music/ytmusic.ts
-- [[searchFiltered()]] - code - src/music/ytmusic.ts
-- [[searchMusic()]] - code - src/music/ytmusic.ts
-- [[searchOnce()]] - code - src/music/ytmusic.ts
-- [[topCard()]] - code - src/music/ytmusic.ts
+- [[frame()]] - code - src/music/spotifyImport.ts
+- [[matchAll()]] - code - src/music/spotifyImport.ts
+- [[report()]] - code - src/music/spotifyImport.ts
+- [[worker()]] - code - src/music/spotifyImport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,14 +21,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[searchMusic()]] - degree 7, connects to 3 communities
-- [[collect()]] - degree 5, connects to 2 communities
-- [[topCard()]] - degree 3, connects to 2 communities
-- [[searchOnce()]] - degree 7, connects to 1 community
-- [[searchFiltered()]] - degree 4, connects to 1 community
+- [[matchAll()]] - degree 6, connects to 3 communities

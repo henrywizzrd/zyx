@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 24"
-location: "L18"
+community: "Community 31"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_31
 ---
 
 # RecentCard()
@@ -21,7 +21,9 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[coverEdgeSunk()]] - `calls` [EXTRACTED]
 - [[coverTray()]] - `calls` [EXTRACTED]
+- [[greyTile()]] - `calls` [EXTRACTED]
+- [[isMinimal()]] - `calls` [EXTRACTED]
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_31

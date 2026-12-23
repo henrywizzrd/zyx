@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/EditProfileScreen.tsx"
 type: "code"
-community: "Community 44"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_1
 ---
 
 # EditProfileScreen.tsx
@@ -25,7 +25,9 @@ tags:
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
 - [[ImageSlot]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickedImage]] - `imports` [EXTRACTED]
 - [[RingAvatar()]] - `imports` [EXTRACTED]
@@ -42,7 +44,7 @@ tags:
 - [[auth.ts]] - `imports_from` [EXTRACTED]
 - [[changeUsername()]] - `imports` [EXTRACTED]
 - [[checkNameTag()]] - `imports` [EXTRACTED]
-- [[cleanTag()_1]] - `contains` [EXTRACTED]
+- [[cleanTag()]] - `contains` [EXTRACTED]
 - [[cleanUsername()]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `imports` [EXTRACTED]
 - [[frames.ts]] - `imports_from` [EXTRACTED]
@@ -51,6 +53,7 @@ tags:
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[images.ts]] - `imports_from` [EXTRACTED]
 - [[layout.ts]] - `imports_from` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[pickProfileImage()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
@@ -64,7 +67,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_59]] - `contains` [EXTRACTED]
+- [[styles_15]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -77,4 +80,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[wearBorder()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_1

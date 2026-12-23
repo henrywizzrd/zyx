@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 65"
-location: "L49"
+community: "Community 8"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_8
 ---
 
 # AText
 
 ## Connections
-- [[Count()_1]] - `calls` [EXTRACTED]
+- [[Count()]] - `calls` [EXTRACTED]
 - [[Count.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomPopup()]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_8

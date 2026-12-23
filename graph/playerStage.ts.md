@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 32"
+community: "Community 113"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_113
 ---
 
 # playerStage.ts
 
 ## Connections
-- [[Stage_1]] - `contains` [EXTRACTED]
+- [[Stage]] - `contains` [EXTRACTED]
 - [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
-- [[listeners_3]] - `contains` [EXTRACTED]
+- [[listeners]] - `contains` [EXTRACTED]
 - [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setPlayerStage()]] - `contains` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[useAmbientOff()]] - `contains` [EXTRACTED]
 - [[usePlayerUp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_113

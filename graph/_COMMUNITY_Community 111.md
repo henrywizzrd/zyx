@@ -1,27 +1,21 @@
 ---
 type: community
-members: 14
+members: 8
 ---
 
 # Community 111
 
-**Members:** 14 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[001_init.sql]] - code - supabase/001_init.sql
-- [[022_user_about.sql]] - code - supabase/022_user_about.sql
-- [[auth.users]] - code
-- [[on_auth_user_created]] - code - supabase/001_init.sql
-- [[posts_user_time]] - code - supabase/001_init.sql
-- [[public.handle_new_user()]] - code - supabase/001_init.sql
-- [[public.login_email()]] - code - supabase/001_init.sql
-- [[public.my_about()]] - code - supabase/022_user_about.sql
-- [[public.set_about()]] - code - supabase/022_user_about.sql
-- [[public.user_about]] - code - supabase/022_user_about.sql
-- [[public.user_id_by_email()]] - code - supabase/022_user_about.sql
-- [[public.username_exists()]] - code - supabase/001_init.sql
-- [[v_email]] - code
-- [[v_email, v_hash]] - code
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[closed()]] - code - src/components/AudioModeSheet.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[subs_1]] - code - src/components/AudioModeSheet.tsx
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,12 +25,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 114]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[public.login_email()]] - degree 6, connects to 2 communities
-- [[auth.users]] - degree 6, connects to 2 communities
-- [[001_init.sql]] - degree 7, connects to 1 community
-- [[public.handle_new_user()]] - degree 3, connects to 1 community
-- [[posts_user_time]] - degree 2, connects to 1 community
+- [[AudioModeSheet.tsx]] - degree 17, connects to 5 communities
+- [[DarkGlass()]] - degree 4, connects to 3 communities
+- [[AudioModeHost()]] - degree 4, connects to 2 communities
+- [[openAudioMode()]] - degree 4, connects to 2 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/components/OfflineBanner.tsx"
 type: "code"
 community: "Community 0"
-location: "L83"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
+- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

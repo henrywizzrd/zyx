@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 61"
-location: "L517"
+community: "Community 42"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_42
 ---
 
 # styles
 
 ## Connections
-- [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_42

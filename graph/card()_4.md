@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 81"
-location: "L126"
+community: "Community 8"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_8
 ---
 
 # card()
@@ -20,4 +20,4 @@ tags:
 - [[cover()_3]] - `calls` [EXTRACTED]
 - [[fmt()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_8

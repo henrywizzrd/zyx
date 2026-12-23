@@ -1,20 +1,22 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 20"
+community: "Community 3"
 location: "L1214"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_3
 ---
 
 # useProgress()
 
 ## Connections
+- [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[LeftSong()]] - `calls` [EXTRACTED]
+- [[MiniLine()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `contains` [EXTRACTED]
@@ -29,4 +31,4 @@ tags:
 - [[VinylPlayer.tsx]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_3

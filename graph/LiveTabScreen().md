@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LiveTabScreen.tsx"
 type: "code"
-community: "Community 81"
-location: "L43"
+community: "Community 76"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_76
 ---
 
 # LiveTabScreen()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[Bone()]] - `calls` [EXTRACTED]
 - [[ClosedSign()]] - `calls` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `contains` [EXTRACTED]
 - [[Pulse()_1]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
@@ -35,4 +36,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_76

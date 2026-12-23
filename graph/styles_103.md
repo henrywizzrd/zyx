@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 97"
-location: "L359"
+community: "Community 9"
+location: "L915"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_9
 ---
 
 # styles
 
 ## Connections
-- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
+- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_9

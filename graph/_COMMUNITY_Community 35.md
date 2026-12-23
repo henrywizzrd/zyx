@@ -1,53 +1,58 @@
 ---
 type: community
-members: 40
+members: 45
 ---
 
 # Community 35
 
-**Members:** 40 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
-- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
-- [[LibraryEntry]] - code - src/data/library.ts
-- [[LibraryKind]] - code - src/data/library.ts
-- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
-- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
-- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
-- [[Step_2]] - code - src/components/RoomCoverPicker.tsx
-- [[add()]] - code - src/components/PostComposer.tsx
-- [[add()_1]] - code - src/components/RoomCoverPicker.tsx
-- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[close()_2]] - code - src/components/RoomCoverPicker.tsx
-- [[composerListeners]] - code - src/components/PostComposer.tsx
-- [[create()_1]] - code - src/screens/HomeScreen.tsx
-- [[dbVersion()]] - code - src/data/db.ts
-- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
-- [[getDownloadedTracks()]] - code - src/data/db.ts
-- [[getLibrary()]] - code - src/data/library.ts
-- [[getLikedIds()]] - code - src/data/db.ts
-- [[getLikedTracks()]] - code - src/data/db.ts
-- [[getPlaylistTracks()]] - code - src/data/db.ts
-- [[getPlaylists()]] - code - src/data/db.ts
-- [[getSaved()]] - code - src/data/db.ts
-- [[library.ts]] - code - src/data/library.ts
-- [[librarySnapshot()]] - code - src/data/library.ts
-- [[myTracks()]] - code - src/components/PostComposer.tsx
-- [[pick()_9]] - code - src/components/RoomCoverPicker.tsx
-- [[pickFile()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickPhoto()]] - code - src/screens/CreateRoomScreen.tsx
-- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
-- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
-- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
-- [[ref_expo_document_picker]] - concept
-- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[styles_56]] - code - src/components/PostComposer.tsx
-- [[styles_57]] - code - src/components/RoomCoverPicker.tsx
-- [[subscribeDb()]] - code - src/data/db.ts
-- [[useLibrary()]] - code - src/data/library.ts
+- [[(r.id, pl-'id', n, coalesce((select jsonb_agg(e) from (select e from jsonb_array_elements(pl-'tracks') e limit 500) s), ''jsonb))]] - code
+- [[015_music_rooms.sql]] - code - supabase/015_music_rooms.sql
+- [[016_rooms_faster.sql]] - code - supabase/016_rooms_faster.sql
+- [[019_room_cover.sql]] - code - supabase/019_room_cover.sql
+- [[021_one_room_at_a_time.sql]] - code - supabase/021_one_room_at_a_time.sql
+- [[anon]] - code
+- [[host]] - code
+- [[m_1]] - code
+- [[me]] - code
+- [[pl]] - code
+- [[pos]] - code
+- [[prev]] - code
+- [[public.create_room()]] - code - supabase/015_music_rooms.sql
+- [[public.create_room()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.end_room()]] - code - supabase/015_music_rooms.sql
+- [[public.free_room_code()]] - code - supabase/015_music_rooms.sql
+- [[public.is_room_member()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()]] - code - supabase/015_music_rooms.sql
+- [[public.join_room()_1]] - code - supabase/021_one_room_at_a_time.sql
+- [[public.leave_room()]] - code - supabase/015_music_rooms.sql
+- [[public.rejoin_room()]] - code - supabase/015_music_rooms.sql
+- [[public.room_code_attempts]] - code - supabase/015_music_rooms.sql
+- [[public.room_epoch_ms()]] - code - supabase/015_music_rooms.sql
+- [[public.room_heartbeat()]] - code - supabase/015_music_rooms.sql
+- [[public.room_json()]] - code - supabase/015_music_rooms.sql
+- [[public.room_members]] - code - supabase/015_music_rooms.sql
+- [[public.room_messages]] - code - supabase/015_music_rooms.sql
+- [[public.room_recount()]] - code - supabase/015_music_rooms.sql
+- [[public.room_set_playing()]] - code - supabase/015_music_rooms.sql
+- [[public.room_tracks]] - code - supabase/015_music_rooms.sql
+- [[public.rooms]] - code - supabase/015_music_rooms.sql
+- [[public.rooms_cleanup()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()]] - code - supabase/015_music_rooms.sql
+- [[public.send_room_message()_1]] - code - supabase/016_rooms_faster.sql
+- [[public.set_room_cover()]] - code - supabase/019_room_cover.sql
+- [[public.set_room_tracks()]] - code - supabase/016_rooms_faster.sql
+- [[r]] - code
+- [[room_code_attempts_user]] - code - supabase/015_music_rooms.sql
+- [[room_members_seen]] - code - supabase/015_music_rooms.sql
+- [[room_messages_room]] - code - supabase/015_music_rooms.sql
+- [[room_messages_user]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_code]] - code - supabase/015_music_rooms.sql
+- [[rooms_live_host]] - code - supabase/015_music_rooms.sql
+- [[rooms_public_live]] - code - supabase/015_music_rooms.sql
+- [[row_3]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -57,44 +62,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 0]]
-- 22 edges to [[_COMMUNITY_Community 16]]
-- 15 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 7]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 13]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 65]]
-- 6 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 25]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 24]]
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 97]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 47]]
+- 6 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[PostComposer.tsx]] - degree 55, connects to 20 communities
-- [[RoomCoverPicker.tsx]] - degree 39, connects to 12 communities
-- [[getPlaylists()]] - degree 27, connects to 11 communities
-- [[RoomCoverPicker()]] - degree 20, connects to 8 communities
-- [[getLikedTracks()]] - degree 19, connects to 7 communities
+- [[anon]] - degree 7, connects to 3 communities
+- [[public.rooms]] - degree 25, connects to 2 communities
+- [[015_music_rooms.sql]] - degree 27, connects to 1 community
+- [[public.room_members]] - degree 17, connects to 1 community
+- [[public.room_messages]] - degree 12, connects to 1 community

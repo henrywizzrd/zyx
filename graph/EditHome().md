@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 6"
 location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_6
 ---
 
 # EditHome()
@@ -18,13 +18,13 @@ tags:
 - [[HomeMini.tsx]] - `contains` [EXTRACTED]
 - [[HomeResetButton()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[Row()_3]] - `calls` [EXTRACTED]
+- [[Row()_4]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[drop()]] - `contains` [EXTRACTED]
+- [[drop()_1]] - `contains` [EXTRACTED]
 - [[flip()]] - `contains` [EXTRACTED]
 - [[openHomeFilter()]] - `calls` [EXTRACTED]
 - [[readCovers()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_6

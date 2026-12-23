@@ -1,19 +1,26 @@
 ---
-source_file: "src/components/WrapPill.tsx"
+source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 3"
-location: "L74"
+community: "Community 30"
+location: "L198"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_30
 ---
 
 # open()
 
 ## Connections
-- [[WrapPill()]] - `contains` [EXTRACTED]
-- [[hapticSnap()]] - `calls` [EXTRACTED]
-- [[openWrap()]] - `calls` [EXTRACTED]
+- [[isReaction()]] - `calls` [EXTRACTED]
+- [[loadMembers()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[notify()]] - `calls` [EXTRACTED]
+- [[roomEnded()]] - `calls` [EXTRACTED]
+- [[rooms.ts]] - `contains` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
+- [[setActive()]] - `calls` [EXTRACTED]
+- [[toMessage()]] - `indirect_call` [INFERRED]
+- [[toRoom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_30

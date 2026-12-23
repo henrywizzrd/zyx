@@ -1,32 +1,26 @@
 ---
 type: community
-members: 19
+members: 13
 ---
 
 # Community 92
 
-**Members:** 19 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
-- [[Hit]] - code - supabase/functions/trending-sync/index.ts
-- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
-- [[admin]] - code - supabase/functions/reset-password/index.ts
-- [[cors]] - code - supabase/functions/reset-password/index.ts
-- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
-- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
-- [[json()]] - code - supabase/functions/reset-password/index.ts
-- [[mask()]] - code - supabase/functions/reset-password/index.ts
-- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
-- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
-- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
-- [[ref_npm_supabase]] - concept
-- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
-- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
-- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
-- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
-- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
-- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
+- [[apply()_2]] - code - src/data/historyPause.ts
+- [[browse()]] - code - src/music/ytmusic.ts
+- [[getAudio()]] - code - src/music/ytmusic.ts
+- [[getAudioOnce()]] - code - src/music/ytmusic.ts
+- [[getSuggestions()]] - code - src/music/ytmusic.ts
+- [[historyPause.ts]] - code - src/data/historyPause.ts
+- [[listeners_8]] - code - src/data/historyPause.ts
+- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
+- [[ref_react_native_async_storage_async_storage]] - concept
+- [[rememberClient()]] - code - src/music/ytmusic.ts
+- [[setHistoryPaused()]] - code - src/data/historyPause.ts
+- [[whyUnplayable()]] - code - src/music/ytmusic.ts
+- [[withTimeout()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,3 +28,25 @@ members: 19
 TABLE source_file, type FROM #community/Community_92
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 10 edges to [[_COMMUNITY_Community 50]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+
+## Top bridge nodes
+- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 7 communities
+- [[historyPause.ts]] - degree 9, connects to 3 communities
+- [[getAudioOnce()]] - degree 7, connects to 3 communities
+- [[browse()]] - degree 6, connects to 3 communities
+- [[getAudio()]] - degree 5, connects to 3 communities

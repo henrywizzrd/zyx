@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDock.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 14"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_14
 ---
 
 # AppleDock.tsx
@@ -25,7 +25,8 @@ tags:
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LABELS]] - `imports` [EXTRACTED]
-- [[LENS]] - `contains` [EXTRACTED]
+- [[LENS_1]] - `contains` [EXTRACTED]
+- [[MiniLine()]] - `contains` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -56,7 +57,9 @@ tags:
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
 - [[hasLiquidGlass]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[isMinimal()]] - `imports` [EXTRACTED]
 - [[lastRef]] - `contains` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[playerOrigin]] - `imports` [EXTRACTED]
 - [[playerProgress]] - `imports` [EXTRACTED]
 - [[prewarmPlayer()]] - `imports` [EXTRACTED]
@@ -73,12 +76,13 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
-- [[styles_32]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[toonSky()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
+- [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_14

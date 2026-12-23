@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 19"
+community: "Community 61"
 location: "L618"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_61
 ---
 
 # kvGet()
@@ -64,22 +64,22 @@ tags:
 - [[goLive()]] - `calls` [EXTRACTED]
 - [[isStudent()]] - `calls` [EXTRACTED]
 - [[keepList()]] - `calls` [EXTRACTED]
-- [[known()_1]] - `calls` [EXTRACTED]
-- [[load()_4]] - `calls` [EXTRACTED]
+- [[known()]] - `calls` [EXTRACTED]
 - [[load()_5]] - `calls` [EXTRACTED]
+- [[load()_4]] - `calls` [EXTRACTED]
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[logShare.ts]] - `imports` [EXTRACTED]
 - [[noteJank()]] - `calls` [EXTRACTED]
 - [[ownedFrames()]] - `calls` [EXTRACTED]
 - [[perfFlags.ts]] - `imports` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
 - [[pickFor()_1]] - `calls` [EXTRACTED]
+- [[pickFor()]] - `calls` [EXTRACTED]
 - [[pickMessage()]] - `calls` [EXTRACTED]
 - [[picked]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports` [EXTRACTED]
 - [[pushProfile()]] - `calls` [EXTRACTED]
-- [[read()_1]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
 - [[readPosts()]] - `calls` [EXTRACTED]
 - [[readPosts.ts]] - `imports` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
@@ -107,4 +107,4 @@ tags:
 - [[webInfo()]] - `calls` [EXTRACTED]
 - [[writeLocal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_61

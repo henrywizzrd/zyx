@@ -1,19 +1,19 @@
 ---
-source_file: "src/theme/a11y.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 8"
-location: "L25"
+community: "Community 68"
+location: "L64"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_8
+  - graphify/INFERRED
+  - community/Community_68
 ---
 
 # subscribe()
 
 ## Connections
-- [[a11y.ts]] - `contains` [EXTRACTED]
-- [[start()_2]] - `calls` [EXTRACTED]
-- [[useGlassA11y()]] - `indirect_call` [INFERRED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[useBlurLevel()]] - `indirect_call` [INFERRED]
+- [[useBlurPick()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/INFERRED #community/Community_68

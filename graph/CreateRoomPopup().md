@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 65"
-location: "L34"
+community: "Community 8"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_8
 ---
 
 # CreateRoomPopup()
@@ -15,6 +15,7 @@ tags:
 - [[AText]] - `calls` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `contains` [EXTRACTED]
 - [[FloatPopup()]] - `calls` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[PopButton()_1]] - `calls` [EXTRACTED]
@@ -27,16 +28,16 @@ tags:
 - [[canCopy()]] - `calls` [EXTRACTED]
 - [[copyText()]] - `calls` [EXTRACTED]
 - [[create()_2]] - `contains` [EXTRACTED]
-- [[label()_2]] - `contains` [EXTRACTED]
+- [[label()_1]] - `contains` [EXTRACTED]
 - [[myPlaylists()_1]] - `indirect_call` [INFERRED]
 - [[reserveRoomCode()]] - `calls` [EXTRACTED]
 - [[selectionAsync()]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
-- [[toggle()_3]] - `contains` [EXTRACTED]
+- [[toggle()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
 - [[useProfile()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_8

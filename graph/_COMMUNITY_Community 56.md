@@ -1,42 +1,39 @@
 ---
 type: community
-members: 29
+members: 26
 ---
 
 # Community 56
 
-**Members:** 29 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
-- [[DetentSlider.tsx]] - code - src/components/DetentSlider.tsx
-- [[H]] - code - src/components/haptics.ts
-- [[Row()_3]] - code - src/components/HomeMini.tsx
-- [[SPRING_4]] - code - src/components/DetentSlider.tsx
-- [[SPRING_5]] - code - src/components/Slider.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[follow()_1]] - code - src/components/DetentSlider.tsx
-- [[grab()]] - code - src/components/DetentSlider.tsx
-- [[h()]] - code - src/components/haptics.ts
-- [[haptic()]] - code - src/components/Tap.tsx
-- [[hapticPress()]] - code - src/components/haptics.ts
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
-- [[land()]] - code - src/components/DetentSlider.tsx
-- [[nearest()]] - code - src/components/DetentSlider.tsx
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onHold()]] - code - src/screens/MyCollectionScreen.tsx
-- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
-- [[preview()_1]] - code - src/components/DetentSlider.tsx
-- [[put()]] - code - src/components/deck/pages.tsx
-- [[ref_react_native_worklets]] - concept
-- [[release()_2]] - code - src/components/AppleDock.tsx
-- [[select()]] - code - src/components/DetentSlider.tsx
-- [[settle()_2]] - code - src/components/HomeMini.tsx
-- [[toP()]] - code - src/components/DetentSlider.tsx
-- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[GENRE_CARD]] - code - src/music/genreCache.ts
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
+- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
+- [[PROBES]] - code - src/data/net.ts
+- [[Shelf]] - code - src/music/ytmusic.ts
+- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
+- [[StretchyBg()]] - code - src/components/Stretchy.tsx
+- [[cachedGenre()]] - code - src/music/genreCache.ts
+- [[checkNetwork()]] - code - src/data/net.ts
+- [[genreCache.ts]] - code - src/music/genreCache.ts
+- [[getOffline()]] - code - src/data/net.ts
+- [[inflight_2]] - code - src/music/genreCache.ts
+- [[isOnline()]] - code - src/data/net.ts
+- [[key()]] - code - src/music/genreCache.ts
+- [[listeners_4]] - code - src/data/net.ts
+- [[loadGenre()]] - code - src/music/genreCache.ts
+- [[mem_3]] - code - src/music/genreCache.ts
+- [[net.ts]] - code - src/data/net.ts
+- [[schedule()]] - code - src/data/net.ts
+- [[set()_5]] - code - src/data/net.ts
+- [[styles_85]] - code - src/components/Stretchy.tsx
+- [[styles_86]] - code - src/screens/GenreScreen.tsx
+- [[useEntered()]] - code - src/nav/SwipeBack.tsx
+- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
+- [[warmGenres()]] - code - src/music/genreCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,46 +43,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 5]]
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 3]]
-- 9 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 18]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 5 edges to [[_COMMUNITY_Community 73]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 41]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 62]]
+- 20 edges to [[_COMMUNITY_Community 10]]
+- 12 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 31]]
+- 11 edges to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 8]]
 - 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 79]]
 - 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[ref_react_native_worklets]] - degree 35, connects to 27 communities
-- [[hapticTick()]] - degree 44, connects to 13 communities
-- [[haptics.ts]] - degree 28, connects to 11 communities
-- [[Slider.tsx]] - degree 17, connects to 9 communities
-- [[hapticSnap()]] - degree 23, connects to 7 communities
+- [[GenreScreen.tsx]] - degree 48, connects to 20 communities
+- [[net.ts]] - degree 26, connects to 11 communities
+- [[GenreScreen()]] - degree 21, connects to 8 communities
+- [[genreCache.ts]] - degree 19, connects to 8 communities
+- [[useEntered()]] - degree 13, connects to 6 communities

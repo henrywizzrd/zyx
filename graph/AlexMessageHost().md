@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 46"
+community: "Community 48"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_48
 ---
 
 # AlexMessageHost()
@@ -17,4 +17,4 @@ tags:
 - [[showAlexMessage()]] - `calls` [EXTRACTED]
 - [[useMsgState()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_48

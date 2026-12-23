@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 42"
+community: "Community 41"
 location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_41
 ---
 
 # log()
@@ -68,7 +68,7 @@ tags:
 - [[bench.ts]] - `imports` [EXTRACTED]
 - [[blackBox()]] - `calls` [EXTRACTED]
 - [[browse()]] - `calls` [EXTRACTED]
-- [[build()]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
 - [[bumpLiquid()]] - `calls` [EXTRACTED]
 - [[check()]] - `calls` [EXTRACTED]
 - [[checkFrameLoop()]] - `calls` [EXTRACTED]
@@ -93,7 +93,7 @@ tags:
 - [[fetchTracks()]] - `calls` [EXTRACTED]
 - [[fillKept()]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]
-- [[finish()_4]] - `calls` [EXTRACTED]
+- [[finish()_3]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[flushLog()]] - `calls` [EXTRACTED]
 - [[fonts.ts]] - `imports` [EXTRACTED]
@@ -110,24 +110,24 @@ tags:
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[leaveRoom()]] - `calls` [EXTRACTED]
 - [[liquidEpoch.ts]] - `imports` [EXTRACTED]
-- [[load()_1]] - `calls` [EXTRACTED]
+- [[load()_3]] - `calls` [EXTRACTED]
 - [[loadFonts()]] - `calls` [EXTRACTED]
-- [[look()_1]] - `calls` [EXTRACTED]
 - [[look()_2]] - `calls` [EXTRACTED]
-- [[loop()_1]] - `calls` [EXTRACTED]
+- [[look()]] - `calls` [EXTRACTED]
+- [[loop()]] - `calls` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
 - [[matchTrack()]] - `calls` [EXTRACTED]
 - [[matchUpload()]] - `calls` [EXTRACTED]
 - [[net.ts]] - `imports` [EXTRACTED]
 - [[notifications.ts]] - `imports` [EXTRACTED]
-- [[notify()]] - `calls` [EXTRACTED]
+- [[notify()_1]] - `calls` [EXTRACTED]
 - [[open()_9]] - `calls` [EXTRACTED]
-- [[open()_10]] - `calls` [EXTRACTED]
 - [[open()_8]] - `calls` [EXTRACTED]
+- [[open()_7]] - `calls` [EXTRACTED]
 - [[openMyQr()]] - `calls` [EXTRACTED]
 - [[perfFlags.ts]] - `imports` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
+- [[pickFor()_1]] - `calls` [EXTRACTED]
 - [[play()]] - `calls` [EXTRACTED]
 - [[publishNowPlaying()]] - `calls` [EXTRACTED]
 - [[recommend.ts]] - `imports` [EXTRACTED]
@@ -144,7 +144,7 @@ tags:
 - [[runBench()]] - `calls` [EXTRACTED]
 - [[searchMusic()]] - `calls` [EXTRACTED]
 - [[searchSongs()]] - `calls` [EXTRACTED]
-- [[set()_1]] - `calls` [EXTRACTED]
+- [[set()_5]] - `calls` [EXTRACTED]
 - [[setAppIcon()]] - `calls` [EXTRACTED]
 - [[setLogContext()]] - `calls` [EXTRACTED]
 - [[setPerfFlag()]] - `calls` [EXTRACTED]
@@ -172,4 +172,4 @@ tags:
 - [[zing.ts]] - `imports` [EXTRACTED]
 - [[zingLyrics()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_41

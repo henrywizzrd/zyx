@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 97"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_8
 ---
 
 # RoomsPanel.tsx
@@ -24,6 +24,8 @@ tags:
 - [[GlassFill()]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HostChip()]] - `contains` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[LIVE_RED]] - `contains` [EXTRACTED]
 - [[LiveArt()]] - `contains` [EXTRACTED]
 - [[LiveBadge()]] - `contains` [EXTRACTED]
@@ -60,6 +62,7 @@ tags:
 - [[joinRoomByCode()]] - `imports` [EXTRACTED]
 - [[listPublicRooms()]] - `imports` [EXTRACTED]
 - [[liveFor()]] - `contains` [EXTRACTED]
+- [[mono()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
@@ -71,7 +74,8 @@ tags:
 - [[roomCover()]] - `contains` [EXTRACTED]
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[setFollow()]] - `imports` [EXTRACTED]
-- [[styles_103]] - `contains` [EXTRACTED]
+- [[skin.ts]] - `imports_from` [EXTRACTED]
+- [[styles_98]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
@@ -79,4 +83,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_8

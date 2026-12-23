@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/rotateEnter.ts"
 type: "code"
-community: "Community 2"
+community: "Community 6"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_6
 ---
 
 # useRotateEnter()
@@ -22,4 +22,4 @@ tags:
 - [[SplitPane.tsx]] - `imports` [EXTRACTED]
 - [[rotateEnter.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_6

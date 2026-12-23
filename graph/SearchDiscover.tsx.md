@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/search/SearchDiscover.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 10"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_10
 ---
 
 # SearchDiscover.tsx
@@ -17,6 +17,8 @@ tags:
 - [[DiscoverGrid()]] - `contains` [EXTRACTED]
 - [[DiscoverSide()]] - `contains` [EXTRACTED]
 - [[HeroCard()]] - `contains` [EXTRACTED]
+- [[Image()]] - `imports` [EXTRACTED]
+- [[Img.tsx]] - `imports_from` [EXTRACTED]
 - [[Item]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[RAIL_W]] - `imports` [EXTRACTED]
@@ -27,8 +29,8 @@ tags:
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TABS_2]] - `contains` [EXTRACTED]
-- [[Tab_4]] - `contains` [EXTRACTED]
+- [[TABS]] - `contains` [EXTRACTED]
+- [[Tab]] - `contains` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
@@ -53,7 +55,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
-- [[styles_99]] - `contains` [EXTRACTED]
+- [[styles_18]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[useBackOnline()]] - `imports` [EXTRACTED]
 - [[useDiscover()]] - `contains` [EXTRACTED]
@@ -65,4 +67,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_10

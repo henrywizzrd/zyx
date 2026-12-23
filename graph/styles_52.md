@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
 community: "Community 29"
-location: "L500"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[ActionSheet.tsx]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

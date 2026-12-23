@@ -1,31 +1,24 @@
 ---
 type: community
-members: 18
+members: 11
 ---
 
 # Community 98
 
-**Members:** 18 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Data]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_3]] - code - src/components/SpaceLyrics.tsx
-- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
+- [[Rgb_1]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[cache_7]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()_1]] - code - src/theme/coverGradient.ts
+- [[f()_7]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[toHsl()_2]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 39]]
 
 ## Top bridge nodes
-- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
-- [[SpaceLyrics()]] - degree 13, connects to 2 communities
+- [[coverGradient.ts]] - degree 17, connects to 5 communities
+- [[coverGradient()]] - degree 5, connects to 3 communities

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 90"
+community: "Community 34"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_34
 ---
 
 # ref_shopify_react_native_skia
@@ -28,16 +28,16 @@ tags:
 - [[backdrop.tsx]] - `imports_from` [EXTRACTED]
 - [[backdropContext.ts]] - `imports_from` [EXTRACTED]
 - [[beachFlat.ts]] - `imports_from` [EXTRACTED]
-- [[build()]] - `imports_from` [EXTRACTED]
+- [[build()_1]] - `imports_from` [EXTRACTED]
 - [[coverGradient()]] - `imports_from` [EXTRACTED]
 - [[draw()_1]] - `imports_from` [EXTRACTED]
 - [[globeTexture.ts]] - `imports_from` [EXTRACTED]
 - [[loadSkiaImage()]] - `imports_from` [EXTRACTED]
 - [[measureCoverTone()]] - `imports_from` [EXTRACTED]
-- [[read()]] - `imports_from` [EXTRACTED]
+- [[read()_1]] - `imports_from` [EXTRACTED]
 - [[shaders.ts]] - `imports_from` [EXTRACTED]
 - [[smoke.ts]] - `imports_from` [EXTRACTED]
 - [[starry.ts]] - `imports_from` [EXTRACTED]
 - [[updateCoverTint()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_90
+#graphify/concept #graphify/EXTRACTED #community/Community_34

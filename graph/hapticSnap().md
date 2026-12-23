@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 56"
+community: "Community 12"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_12
 ---
 
 # hapticSnap()
@@ -21,19 +21,19 @@ tags:
 - [[PillowButton()]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `indirect_call` [INFERRED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
-- [[Row()_3]] - `indirect_call` [INFERRED]
+- [[Row()_4]] - `indirect_call` [INFERRED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
-- [[add()_5]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[afterLanding()]] - `calls` [EXTRACTED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onBubbleHold()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
-- [[open()_7]] - `calls` [EXTRACTED]
-- [[release()_2]] - `indirect_call` [INFERRED]
+- [[open()_10]] - `calls` [EXTRACTED]
+- [[release()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_12

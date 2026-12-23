@@ -1,65 +1,73 @@
 ---
 type: community
-members: 52
+members: 60
 ---
 
 # Community 21
 
-**Members:** 52 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[dot-stop()]] - code - src/player/fxEngine.ts
-- [[Api]] - code - src/player/fxEngine.ts
-- [[Buf]] - code - src/player/fxEngine.ts
-- [[Ctx_3]] - code - src/player/fxEngine.ts
-- [[EQ_Q]] - code - src/player/fxEngine.ts
-- [[EQ_READY]] - code - src/player/fxEngine.ts
-- [[EqNode]] - code - src/player/fxEngine.ts
-- [[EqPreset]] - code - src/player/fxEngine.ts
-- [[EqState]] - code - src/player/fxEngine.ts
-- [[FX_MODES]] - code - src/player/fxEngine.ts
-- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
-- [[FxMode]] - code - src/player/fxEngine.ts
-- [[HallKey]] - code - src/player/fxEngine.ts
-- [[HallState]] - code - src/player/fxEngine.ts
-- [[LOG_1]] - code - src/player/fxEngine.ts
-- [[Node]] - code - src/player/fxEngine.ts
-- [[QUICK]] - code - src/player/fxEngine.ts
-- [[SPEED_RATE]] - code - src/player/fxEngine.ts
-- [[Src]] - code - src/player/fxEngine.ts
-- [[buildChain()]] - code - src/player/fxEngine.ts
-- [[buildEq()]] - code - src/player/fxEngine.ts
-- [[bury()]] - code - src/player/fxEngine.ts
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[eq]] - code - src/player/fxEngine.ts
-- [[eqGains()]] - code - src/player/fxEngine.ts
-- [[eqNodes]] - code - src/player/fxEngine.ts
-- [[eqWanted()]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fileOrder]] - code - src/player/fxEngine.ts
-- [[filePending]] - code - src/player/fxEngine.ts
-- [[fs()]] - code - src/player/fxEngine.ts
-- [[fxEngine.ts]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[getDepth()]] - code - src/player/fxEngine.ts
-- [[getEq()]] - code - src/player/fxEngine.ts
-- [[getFxMode()]] - code - src/player/fxEngine.ts
-- [[getFxSpeed()]] - code - src/player/fxEngine.ts
-- [[getHall()]] - code - src/player/fxEngine.ts
-- [[graveyard]] - code - src/player/fxEngine.ts
-- [[hall]] - code - src/player/fxEngine.ts
-- [[hallListeners]] - code - src/player/fxEngine.ts
-- [[impulse()]] - code - src/player/fxEngine.ts
-- [[impulses]] - code - src/player/fxEngine.ts
-- [[keep()]] - code - src/player/fxEngine.ts
-- [[last]] - code - src/player/fxEngine.ts
-- [[makeImpulse()]] - code - src/player/fxEngine.ts
-- [[modeListeners]] - code - src/player/fxEngine.ts
-- [[prog]] - code - src/player/fxEngine.ts
-- [[reopenLog]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[setEqBand()]] - code - src/player/fxEngine.ts
-- [[stuck]] - code - src/player/fxEngine.ts
+- [[ClassicNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
+- [[CtlBtn()]] - code - src/screens/NowPlayingScreen.tsx
+- [[LOOK_NAME]] - code - src/screens/NowPlayingScreen.tsx
+- [[LYRICS_OPS]] - code - src/screens/NowPlayingScreen.tsx
+- [[LikePop()]] - code - src/screens/NowPlayingScreen.tsx
+- [[Look_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[LookCard]] - code - src/screens/NowPlayingScreen.tsx
+- [[LyricsIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[MaskedView_6]] - code - src/screens/NowPlayingScreen.tsx
+- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
+- [[NowPlayingScreen.tsx]] - code - src/screens/NowPlayingScreen.tsx
+- [[PICK_SPRING]] - code - src/screens/NowPlayingScreen.tsx
+- [[POP_INK_SHADOW]] - code - src/screens/NowPlayingScreen.tsx
+- [[Particle()]] - code - src/screens/NowPlayingScreen.tsx
+- [[PlayerLookScope()]] - code - src/theme/ThemeProvider.tsx
+- [[PlayerTheme]] - code - src/screens/NowPlayingScreen.tsx
+- [[ProgressBar]] - code - src/screens/NowPlayingScreen.tsx
+- [[QUEUE_OPS]] - code - src/screens/NowPlayingScreen.tsx
+- [[QueueIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[REPEAT_OPS]] - code - src/screens/NowPlayingScreen.tsx
+- [[RepeatIcon()]] - code - src/screens/NowPlayingScreen.tsx
+- [[TrackSwap()]] - code - src/screens/NowPlayingScreen.tsx
+- [[V_ICON]] - code - src/screens/NowPlayingScreen.tsx
+- [[VectorIcon()]] - code - src/components/VectorIcon.tsx
+- [[VectorIcon.tsx]] - code - src/components/VectorIcon.tsx
+- [[VectorOp]] - code - src/components/VectorIcon.tsx
+- [[VinylNowPlaying()]] - code - src/screens/NowPlayingScreen.tsx
+- [[cache]] - code - src/components/VectorIcon.tsx
+- [[choose()_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[controlRow()]] - code - src/screens/NowPlayingScreen.tsx
+- [[controls()]] - code - src/screens/NowPlayingScreen.tsx
+- [[crumb()]] - code - src/data/applog.ts
+- [[finish()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[fmt()]] - code - src/screens/NowPlayingScreen.tsx
+- [[get()]] - code - src/player/PlayerProvider.tsx
+- [[layoutMemo]] - code - src/screens/NowPlayingScreen.tsx
+- [[matSide()]] - code - src/screens/NowPlayingScreen.tsx
+- [[onColor()]] - code - src/screens/NowPlayingScreen.tsx
+- [[onPressIn()]] - code - src/components/PlayerIcons.tsx
+- [[onPressOut()]] - code - src/components/PlayerIcons.tsx
+- [[playerSkin()]] - code - src/screens/NowPlayingScreen.tsx
+- [[playerSkinDark()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popPlay()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popPlayInk()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popRound()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popSkip()]] - code - src/screens/NowPlayingScreen.tsx
+- [[popToggle()]] - code - src/screens/NowPlayingScreen.tsx
+- [[posMemo]] - code - src/screens/NowPlayingScreen.tsx
+- [[remember()]] - code - src/screens/NowPlayingScreen.tsx
+- [[render()]] - code - src/components/VectorIcon.tsx
+- [[setInk()]] - code - src/screens/NowPlayingScreen.tsx
+- [[setShowLyrics()]] - code - src/screens/NowPlayingScreen.tsx
+- [[settle()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[styles_42]] - code - src/screens/NowPlayingScreen.tsx
+- [[updatePos()]] - code - src/screens/NowPlayingScreen.tsx
+- [[useBounce()]] - code - src/components/PlayerIcons.tsx
+- [[useLyrics()]] - code - src/music/lyrics.ts
+- [[usePlayerPick()]] - code - src/player/PlayerProvider.tsx
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -69,33 +77,51 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 39 edges to [[_COMMUNITY_Community 45]]
-- 19 edges to [[_COMMUNITY_Community 20]]
-- 11 edges to [[_COMMUNITY_Community 41]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 1]]
+- 58 edges to [[_COMMUNITY_Community 3]]
+- 21 edges to [[_COMMUNITY_Community 34]]
+- 20 edges to [[_COMMUNITY_Community 12]]
+- 16 edges to [[_COMMUNITY_Community 19]]
+- 14 edges to [[_COMMUNITY_Community 42]]
+- 13 edges to [[_COMMUNITY_Community 14]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 10 edges to [[_COMMUNITY_Community 10]]
+- 10 edges to [[_COMMUNITY_Community 51]]
+- 9 edges to [[_COMMUNITY_Community 13]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 2]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[fxEngine.ts]] - degree 130, connects to 21 communities
-- [[fxPrefetch()]] - degree 6, connects to 3 communities
-- [[fileFor()]] - degree 8, connects to 2 communities
-- [[eqGains()]] - degree 6, connects to 2 communities
-- [[setEqBand()]] - degree 5, connects to 2 communities
+- [[NowPlayingScreen.tsx]] - degree 139, connects to 29 communities
+- [[usePlayerPick()]] - degree 87, connects to 25 communities
+- [[ClassicNowPlaying()]] - degree 43, connects to 10 communities
+- [[VinylNowPlaying()]] - degree 21, connects to 6 communities
+- [[NowPlayingScreen()]] - degree 15, connects to 6 communities

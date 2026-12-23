@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/SectionScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
 community: "Community 17"
-location: "L739"
+location: "L446"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

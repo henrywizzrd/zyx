@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/InlineComments.tsx"
 type: "code"
-community: "Community 59"
-location: "L25"
+community: "Community 4"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_4
 ---
 
 # InlineComments()
@@ -19,11 +19,11 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[like()]] - `contains` [EXTRACTED]
-- [[load()_3]] - `contains` [EXTRACTED]
-- [[row()_4]] - `contains` [EXTRACTED]
-- [[send()_4]] - `contains` [EXTRACTED]
+- [[load()_1]] - `contains` [EXTRACTED]
+- [[row()]] - `contains` [EXTRACTED]
+- [[send()_2]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_4

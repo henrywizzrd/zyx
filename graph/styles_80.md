@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MinimalPlayer.tsx"
+source_file: "src/components/deck/Cassette.tsx"
 type: "code"
-community: "Community 62"
-location: "L273"
+community: "Community 45"
+location: "L123"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_45
 ---
 
 # styles
 
 ## Connections
-- [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
+- [[Cassette.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_45

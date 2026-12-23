@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 103"
+community: "Community 80"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_80
 ---
 
 # writePosts()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[createPost()]] - `calls` [EXTRACTED]
 - [[deletePost()]] - `calls` [EXTRACTED]
-- [[key()]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[social.ts]] - `contains` [EXTRACTED]
 - [[syncPosts()]] - `calls` [EXTRACTED]
 - [[toggleLikePost()]] - `calls` [EXTRACTED]
 - [[uploadPost()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_80

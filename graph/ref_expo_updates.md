@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 10"
+community: "Community 15"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_15
 ---
 
 # ref_expo_updates
@@ -20,4 +20,4 @@ tags:
 - [[reportDevice()]] - `imports_from` [EXTRACTED]
 - [[useVersionText()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_10
+#graphify/concept #graphify/EXTRACTED #community/Community_15

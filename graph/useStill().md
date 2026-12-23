@@ -1,22 +1,22 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 81"
+community: "Community 33"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_33
 ---
 
 # useStill()
 
 ## Connections
 - [[Pulse()_1]] - `calls` [EXTRACTED]
-- [[Pulse()_2]] - `calls` [EXTRACTED]
+- [[Pulse()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[Skeleton.tsx]] - `imports` [EXTRACTED]
-- [[Star()]] - `calls` [EXTRACTED]
+- [[Star()_1]] - `calls` [EXTRACTED]
 - [[WrapPill()]] - `calls` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[fxClock.ts]] - `imports` [EXTRACTED]
@@ -25,4 +25,4 @@ tags:
 - [[useFxClock()]] - `calls` [EXTRACTED]
 - [[useSliding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_33

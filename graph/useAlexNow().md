@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 46"
+community: "Community 33"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_33
 ---
 
 # useAlexNow()
@@ -15,7 +15,7 @@ tags:
 - [[AlexButton()]] - `calls` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[start()]] - `calls` [EXTRACTED]
+- [[start()_2]] - `calls` [EXTRACTED]
 - [[useAlexSay()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_33

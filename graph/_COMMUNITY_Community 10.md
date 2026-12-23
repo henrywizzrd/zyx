@@ -1,77 +1,91 @@
 ---
 type: community
-members: 64
+members: 78
 ---
 
 # Community 10
 
-**Members:** 64 nodes
+**Members:** 78 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[Badges()]] - code - src/screens/LogOverview.tsx
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS_1]] - code - src/screens/LogScreen.tsx
-- [[Filter_1]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
-- [[LogDayList()]] - code - src/screens/LogOverview.tsx
-- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[Seg()_1]] - code - src/screens/LogOverview.tsx
-- [[SendResult]] - code - src/data/logShare.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayOf()]] - code - src/data/applog.ts
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()]] - code - src/screens/LogScreen.tsx
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[sb()_1]] - code - src/data/deviceReport.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[shift()]] - code - src/screens/LogOverview.tsx
-- [[styles_22]] - code - src/screens/LogOverview.tsx
-- [[styles_23]] - code - src/screens/LogScreen.tsx
-- [[subs_1]] - code - src/data/crashReports.ts
-- [[subs_2]] - code - src/debug/vinylFlags.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[dot-run()]] - code - src/components/useSongMenu.ts
+- [[Action]] - code - src/components/useSongMenu.ts
+- [[Discover]] - code - src/components/search/SearchDiscover.tsx
+- [[DiscoverGrid()]] - code - src/components/search/SearchDiscover.tsx
+- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
+- [[GenreTile()]] - code - src/screens/SearchScreen.tsx
+- [[Item_3]] - code - src/data/mock.ts
+- [[KINDS]] - code - src/screens/SearchScreen.tsx
+- [[MaskedView_3]] - code - src/screens/SearchScreen.tsx
+- [[Pulse()]] - code - src/screens/SearchScreen.tsx
+- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
+- [[SearchDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
+- [[SearchRail()]] - code - src/components/search/SearchRail.tsx
+- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
+- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
+- [[Stagger()]] - code - src/components/Stagger.tsx
+- [[Stagger.tsx]] - code - src/components/Stagger.tsx
+- [[TABS]] - code - src/components/search/SearchDiscover.tsx
+- [[Tab]] - code - src/components/search/SearchDiscover.tsx
+- [[addHistory()]] - code - src/screens/SearchScreen.tsx
+- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
+- [[cached()]] - code - src/screens/SearchScreen.tsx
+- [[clear()]] - code - src/screens/SearchScreen.tsx
+- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getRecent()]] - code - src/data/db.ts
+- [[getResults()]] - code - src/screens/SearchScreen.tsx
+- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
+- [[go()]] - code - src/components/search/SearchDiscover.tsx
+- [[iconFor()]] - code - src/screens/SearchScreen.tsx
+- [[isEmpty()]] - code - src/screens/SearchScreen.tsx
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
+- [[long()]] - code - src/components/search/SearchDiscover.tsx
+- [[madeForYou]] - code - src/data/mock.ts
+- [[matChip()]] - code - src/theme/skin.ts
+- [[matRow()]] - code - src/screens/SearchScreen.tsx
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[norm()]] - code - src/screens/SearchScreen.tsx
+- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
+- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
+- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
+- [[open()_1]] - code - src/screens/openContext.ts
+- [[openCard()]] - code - src/screens/GenreScreen.tsx
+- [[openCard()_1]] - code - src/screens/SearchScreen.tsx
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[openLib()]] - code - src/screens/SearchScreen.tsx
+- [[play()]] - code - src/components/AlexBubble.tsx
+- [[play()_1]] - code - src/screens/SearchScreen.tsx
+- [[playGenre()]] - code - src/screens/GenreScreen.tsx
+- [[profile_1]] - code - src/data/mock.ts
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[renderTop()]] - code - src/screens/SearchScreen.tsx
+- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
+- [[runSearch()]] - code - src/screens/SearchScreen.tsx
+- [[runUsers()]] - code - src/screens/SearchScreen.tsx
+- [[searchCache]] - code - src/screens/SearchScreen.tsx
+- [[startMix()]] - code - src/screens/openContext.ts
+- [[styles_18]] - code - src/components/search/SearchDiscover.tsx
+- [[styles_19]] - code - src/screens/SearchScreen.tsx
+- [[suggestCache]] - code - src/screens/SearchScreen.tsx
+- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[tracks]] - code - src/data/mock.ts
+- [[useBackOnline()]] - code - src/data/net.ts
+- [[useDiscover()]] - code - src/components/search/SearchDiscover.tsx
+- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
+- [[useFrame()_1]] - code - src/components/layout.ts
+- [[useGenres()]] - code - src/screens/SearchScreen.tsx
+- [[useOffline()]] - code - src/data/net.ts
+- [[useSongMenu()]] - code - src/components/useSongMenu.ts
+- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
+- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[ytmusic()]] - code - src/music/lazy.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,34 +95,57 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 33]]
-- 27 edges to [[_COMMUNITY_Community 1]]
-- 21 edges to [[_COMMUNITY_Community 19]]
-- 16 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 10 edges to [[_COMMUNITY_Community 52]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 42]]
-- 5 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 100]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 58 edges to [[_COMMUNITY_Community 2]]
+- 39 edges to [[_COMMUNITY_Community 0]]
+- 36 edges to [[_COMMUNITY_Community 6]]
+- 25 edges to [[_COMMUNITY_Community 9]]
+- 24 edges to [[_COMMUNITY_Community 1]]
+- 23 edges to [[_COMMUNITY_Community 19]]
+- 20 edges to [[_COMMUNITY_Community 56]]
+- 19 edges to [[_COMMUNITY_Community 26]]
+- 19 edges to [[_COMMUNITY_Community 3]]
+- 18 edges to [[_COMMUNITY_Community 38]]
+- 18 edges to [[_COMMUNITY_Community 18]]
+- 16 edges to [[_COMMUNITY_Community 31]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 10 edges to [[_COMMUNITY_Community 21]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 50]]
+- 8 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 41]]
+- 7 edges to [[_COMMUNITY_Community 13]]
+- 7 edges to [[_COMMUNITY_Community 61]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 37]]
+- 5 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 62]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 18 communities
-- [[LogScreen()]] - degree 37, connects to 11 communities
-- [[LogOverview.tsx]] - degree 25, connects to 9 communities
-- [[vinylFlags.ts]] - degree 19, connects to 7 communities
-- [[deviceReport.ts]] - degree 22, connects to 5 communities
+- [[SearchScreen.tsx]] - degree 132, connects to 30 communities
+- [[mock.ts]] - degree 44, connects to 20 communities
+- [[lazy.ts]] - degree 40, connects to 20 communities
+- [[SearchDiscover.tsx]] - degree 54, connects to 17 communities
+- [[ytmusic()]] - degree 53, connects to 14 communities

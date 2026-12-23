@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 11"
+community: "Community 22"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_22
 ---
 
 # ref_assets_app_icons_previews_zxal_clear_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_11
+#graphify/concept #graphify/EXTRACTED #community/Community_22

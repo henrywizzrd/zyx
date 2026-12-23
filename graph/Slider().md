@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Slider.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 3"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_3
 ---
 
 # Slider()
@@ -25,11 +25,11 @@ tags:
 - [[Volume]] - `calls` [EXTRACTED]
 - [[Volume_1]] - `calls` [EXTRACTED]
 - [[VolumeBar]] - `calls` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()]] - `contains` [EXTRACTED]
 - [[change()]] - `contains` [EXTRACTED]
 - [[commit()]] - `contains` [EXTRACTED]
 - [[dots()_1]] - `contains` [EXTRACTED]
 - [[hold()]] - `contains` [EXTRACTED]
-- [[set()_2]] - `contains` [EXTRACTED]
+- [[set()_3]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_3

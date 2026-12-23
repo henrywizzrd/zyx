@@ -1,20 +1,22 @@
 ---
-source_file: "src/data/readPosts.ts"
+source_file: "src/components/glass/blurLevel.ts"
 type: "code"
-community: "Community 86"
-location: "L11"
+community: "Community 68"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_68
 ---
 
 # load()
 
 ## Connections
-- [[isPostRead()]] - `calls` [EXTRACTED]
+- [[blurLevel.ts]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
-- [[markPostRead()]] - `calls` [EXTRACTED]
-- [[readPosts.ts]] - `contains` [EXTRACTED]
+- [[noteBlurMotion()]] - `calls` [EXTRACTED]
+- [[setBlurPick()]] - `calls` [EXTRACTED]
+- [[useBlurLevel()]] - `calls` [EXTRACTED]
+- [[useBlurPick()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_68

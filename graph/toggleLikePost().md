@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/social.ts"
 type: "code"
-community: "Community 103"
+community: "Community 80"
 location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_80
 ---
 
 # toggleLikePost()
@@ -18,4 +18,4 @@ tags:
 - [[social.ts]] - `contains` [EXTRACTED]
 - [[writePosts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_80

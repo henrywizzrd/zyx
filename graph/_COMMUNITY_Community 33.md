@@ -1,56 +1,61 @@
 ---
 type: community
-members: 43
+members: 48
 ---
 
 # Community 33
 
-**Members:** 43 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[AppUpdater()]] - code - src/components/AppUpdater.tsx
-- [[AppUpdater.tsx]] - code - src/components/AppUpdater.tsx
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[activeAt]] - code - src/data/applog.ts
-- [[applog.ts]] - code - src/data/applog.ts
-- [[blackBox()]] - code - src/data/applog.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[cacheDel()]] - code - src/data/db.ts
-- [[chunkKey()]] - code - src/data/applog.ts
-- [[clear()]] - code - src/screens/LogScreen.tsx
-- [[clearLog()]] - code - src/data/applog.ts
-- [[crumbs]] - code - src/data/applog.ts
-- [[flushLog()]] - code - src/data/applog.ts
-- [[fmtTime()]] - code - src/data/applog.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[installAppLog()]] - code - src/data/applog.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[load()_1]] - code - src/data/applog.ts
-- [[loadDays()]] - code - src/data/applog.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[markCrash()]] - code - src/data/applog.ts
-- [[musicBusy()]] - code - src/components/AppUpdater.tsx
-- [[notify()]] - code - src/data/applog.ts
-- [[p2()]] - code - src/data/applog.ts
-- [[pad()]] - code - src/data/applog.ts
-- [[pending_2]] - code - src/data/applog.ts
-- [[previousSession]] - code - src/data/applog.ts
-- [[pruneDays()]] - code - src/data/applog.ts
-- [[rafAt]] - code - src/data/applog.ts
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[safeJson()]] - code - src/data/applog.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_1]] - code - src/data/blackbox.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[startRaf()]] - code - src/data/applog.ts
-- [[stopMusic()]] - code - src/components/AppUpdater.tsx
-- [[subs_13]] - code - src/data/applog.ts
-- [[useLog()]] - code - src/data/applog.ts
-- [[wrap()]] - code - src/data/applog.ts
+- [[AlexPhase]] - code - src/data/alexBrain.ts
+- [[BASE_EN]] - code - src/data/alexBrain.ts
+- [[BASE_VI]] - code - src/data/alexBrain.ts
+- [[BY_CODE]] - code - src/data/country.ts
+- [[Bone()]] - code - src/components/Skeleton.tsx
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[EdgeFade()]] - code - src/components/kit/EdgeFade.tsx
+- [[EdgeFade.tsx]] - code - src/components/kit/EdgeFade.tsx
+- [[FREE]] - code - src/components/MomentsSection.tsx
+- [[GRADS]] - code - src/components/MomentsSection.tsx
+- [[MaskedView_9]] - code - src/components/kit/EdgeFade.tsx
+- [[MomentsSection()]] - code - src/components/MomentsSection.tsx
+- [[MomentsSection.tsx]] - code - src/components/MomentsSection.tsx
+- [[OFFICE]] - code - src/components/MomentsSection.tsx
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[Pulse()_1]] - code - src/components/Skeleton.tsx
+- [[RowBones()]] - code - src/components/Skeleton.tsx
+- [[STUDENT]] - code - src/components/MomentsSection.tsx
+- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
+- [[Slot]] - code - src/components/MomentsSection.tsx
+- [[alexBrain.ts]] - code - src/data/alexBrain.ts
+- [[baseFor()]] - code - src/data/alexBrain.ts
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[dayFor()]] - code - src/components/MomentsSection.tsx
+- [[getPlayCountSince()]] - code - src/data/db.ts
+- [[inflight]] - code - src/data/alexBrain.ts
+- [[moodAt()]] - code - src/data/alexBrain.ts
+- [[now]] - code - src/data/alexBrain.ts
+- [[open()_8]] - code - src/components/MomentsSection.tsx
+- [[phaseAt()]] - code - src/data/alexBrain.ts
+- [[pickFor()_1]] - code - src/data/alexBrain.ts
+- [[picked]] - code - src/data/country.ts
+- [[queryFor()]] - code - src/data/country.ts
+- [[saved()]] - code - src/components/MomentsSection.tsx
+- [[searchPlaylists()]] - code - src/music/ytmusic.ts
+- [[slotNow()]] - code - src/components/MomentsSection.tsx
+- [[start()_2]] - code - src/data/alexBrain.ts
+- [[styles_65]] - code - src/components/MomentsSection.tsx
+- [[subs_10]] - code - src/data/alexBrain.ts
+- [[subs_11]] - code - src/data/country.ts
+- [[taste()]] - code - src/data/alexBrain.ts
+- [[tick()]] - code - src/data/alexBrain.ts
+- [[useAlexNow()]] - code - src/data/alexBrain.ts
+- [[useAlexSay()]] - code - src/data/alexBrain.ts
+- [[useCountry()]] - code - src/data/country.ts
+- [[useStill()]] - code - src/nav/motion.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,61 +65,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 41 edges to [[_COMMUNITY_Community 10]]
-- 20 edges to [[_COMMUNITY_Community 42]]
-- 14 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 45]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 50]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 15 edges to [[_COMMUNITY_Community 2]]
+- 14 edges to [[_COMMUNITY_Community 61]]
+- 12 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 48]]
+- 9 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 6]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 18]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 39]]
 - 1 edge to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 110]]
 - 1 edge to [[_COMMUNITY_Community 113]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 46]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[applog.ts]] - degree 114, connects to 49 communities
-- [[AppUpdater.tsx]] - degree 13, connects to 5 communities
-- [[flushLog()]] - degree 12, connects to 5 communities
-- [[installAppLog()]] - degree 12, connects to 3 communities
-- [[AppUpdater()]] - degree 7, connects to 3 communities
+- [[MomentsSection.tsx]] - degree 48, connects to 18 communities
+- [[alexBrain.ts]] - degree 38, connects to 11 communities
+- [[MomentsSection()]] - degree 21, connects to 8 communities
+- [[country.ts]] - degree 28, connects to 7 communities
+- [[useStill()]] - degree 12, connects to 7 communities

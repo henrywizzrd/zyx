@@ -2,7 +2,7 @@
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
 community: "Community 6"
-location: "L1203"
+location: "L1206"
 tags:
   - graphify/code
   - graphify/EXTRACTED

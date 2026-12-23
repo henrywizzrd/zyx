@@ -1,20 +1,19 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 101"
-location: "L32"
+community: "Community 5"
+location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_5
 ---
 
 # run()
 
 ## Connections
-- [[impactAsync()]] - `calls` [EXTRACTED]
-- [[notificationAsync()]] - `calls` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[engineSetMode()]] - `calls` [EXTRACTED]
+- [[engineSetSpeed()]] - `calls` [EXTRACTED]
+- [[scheduleCommit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_5

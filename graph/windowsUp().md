@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 102"
+community: "Community 89"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_89
 ---
 
 # windowsUp()
 
 ## Connections
-- [[look()]] - `calls` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 - [[touchWatch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_89

@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 113
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[LiquidTabCtx]] - code - src/components/glass/liquidEpoch.ts
-- [[bumpLiquid()]] - code - src/components/glass/liquidEpoch.ts
-- [[getAll()]] - code - src/components/glass/liquidEpoch.ts
-- [[getScreen()]] - code - src/components/glass/liquidEpoch.ts
-- [[liquidEpoch.ts]] - code - src/components/glass/liquidEpoch.ts
-- [[noSub()]] - code - src/components/glass/liquidEpoch.ts
-- [[setLiquidTab()]] - code - src/components/glass/liquidEpoch.ts
-- [[subs_5]] - code - src/components/glass/liquidEpoch.ts
-- [[subscribe()]] - code - src/components/glass/liquidEpoch.ts
-- [[tabEpoch]] - code - src/components/glass/liquidEpoch.ts
-- [[timers]] - code - src/components/glass/liquidEpoch.ts
-- [[useLiquidEpoch()]] - code - src/components/glass/liquidEpoch.ts
-- [[zero()]] - code - src/components/glass/liquidEpoch.ts
+- [[Stage]] - code - src/components/playerStage.ts
+- [[listeners]] - code - src/components/playerStage.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[subscribe()_1]] - code - src/components/playerStage.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,11 +25,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 - 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[liquidEpoch.ts]] - degree 17, connects to 4 communities
-- [[bumpLiquid()]] - degree 2, connects to 1 community
+- [[useAmbientOff()]] - degree 6, connects to 4 communities
+- [[playerStage.ts]] - degree 10, connects to 3 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 10"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_15
 ---
 
 # deviceReport.ts
@@ -18,7 +18,7 @@ tags:
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[crashReports.ts]] - `imports_from` [EXTRACTED]
 - [[crashReportsOn()]] - `imports` [EXTRACTED]
-- [[dayOf()]] - `imports` [EXTRACTED]
+- [[dayOf()_1]] - `imports` [EXTRACTED]
 - [[dayText()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[deviceId()]] - `imports` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[sb()_1]] - `contains` [EXTRACTED]
 - [[summariseDay()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_15

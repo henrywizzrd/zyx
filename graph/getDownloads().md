@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 47"
+community: "Community 9"
 location: "L542"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_9
 ---
 
 # getDownloads()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[db.ts]] - `contains` [EXTRACTED]
 - [[downloads.ts]] - `imports` [EXTRACTED]
-- [[known()]] - `calls` [EXTRACTED]
+- [[known()_1]] - `calls` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_9

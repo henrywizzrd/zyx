@@ -1,26 +1,21 @@
 ---
 type: community
-members: 13
+members: 8
 ---
 
 # Community 112
 
-**Members:** 13 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[020_notifications.sql]] - code - supabase/020_notifications.sql
-- [[notifications_user_new]] - code - supabase/020_notifications.sql
-- [[notify_comment]] - code - supabase/020_notifications.sql
-- [[notify_follow]] - code - supabase/020_notifications.sql
-- [[notify_live]] - code - supabase/020_notifications.sql
-- [[notify_repost]] - code - supabase/020_notifications.sql
-- [[owner]] - code
-- [[public.notifications]] - code - supabase/020_notifications.sql
-- [[public.notify_comment()]] - code - supabase/020_notifications.sql
-- [[public.notify_follow()]] - code - supabase/020_notifications.sql
-- [[public.notify_live()]] - code - supabase/020_notifications.sql
-- [[public.notify_repost()]] - code - supabase/020_notifications.sql
-- [[public.read_notifications()]] - code - supabase/020_notifications.sql
+- [[DetentSlider()]] - code - src/components/DetentSlider.tsx
+- [[follow()]] - code - src/components/DetentSlider.tsx
+- [[grab()]] - code - src/components/DetentSlider.tsx
+- [[land()]] - code - src/components/DetentSlider.tsx
+- [[nearest()]] - code - src/components/DetentSlider.tsx
+- [[preview()]] - code - src/components/DetentSlider.tsx
+- [[select()]] - code - src/components/DetentSlider.tsx
+- [[toP()]] - code - src/components/DetentSlider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,13 +25,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 133]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[public.notifications]] - degree 8, connects to 1 community
-- [[public.notify_comment()]] - degree 5, connects to 1 community
-- [[public.notify_repost()]] - degree 5, connects to 1 community
-- [[public.notify_live()]] - degree 4, connects to 1 community
-- [[notify_comment]] - degree 3, connects to 1 community
+- [[DetentSlider()]] - degree 11, connects to 2 communities
+- [[follow()]] - degree 3, connects to 1 community

@@ -1,62 +1,69 @@
 ---
 type: community
-members: 49
+members: 56
 ---
 
 # Community 25
 
-**Members:** 49 nodes
+**Members:** 56 nodes
 
 ## Members
-- [[dot-run()_1]] - code - src/components/useSongMenu.ts
-- [[Action]] - code - src/components/useSongMenu.ts
-- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
-- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
-- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
-- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
-- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
-- [[Handlers]] - code - src/screens/CollectionScreen.tsx
-- [[Info]] - code - src/screens/CollectionScreen.tsx
-- [[Item_3]] - code - src/data/mock.ts
-- [[MaskedView_5]] - code - src/components/FadeBottom.tsx
-- [[Page]] - code - src/nav/Nav.tsx
-- [[Row]] - code - src/screens/CollectionScreen.tsx
-- [[SongRow]] - code - src/screens/CollectionScreen.tsx
-- [[SummedRange]] - code - src/data/trending.ts
-- [[SummedTrending]] - code - src/data/trending.ts
-- [[Translate]] - code - src/i18n/index.ts
-- [[batchOf()]] - code - src/data/downloads.ts
-- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
-- [[deleteAppFile()_1]] - code - src/data/images.ts
-- [[downloadProgress()]] - code - src/data/downloads.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
-- [[followers]] - code - src/data/mock.ts
-- [[genres]] - code - src/data/mock.ts
-- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[openMore()]] - code - src/screens/CollectionScreen.tsx
-- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
-- [[pageForLink()]] - code - src/data/shareLink.ts
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[popRow()]] - code - src/theme/pop.ts
-- [[profile_1]] - code - src/data/mock.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
-- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
-- [[setPlaylistCover()]] - code - src/data/db.ts
-- [[setPlaylistPublic()]] - code - src/data/db.ts
-- [[shareLink.ts]] - code - src/data/shareLink.ts
-- [[sharedLink()]] - code - src/data/shareLink.ts
-- [[styles_48]] - code - src/screens/CollectionScreen.tsx
-- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
-- [[tracks]] - code - src/data/mock.ts
-- [[trending.ts]] - code - src/data/trending.ts
-- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
-- [[ytLink()]] - code - src/data/shareLink.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[RequestableTab]] - code - src/nav/homeEvents.ts
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[close()_2]] - code - src/components/ReactButton.tsx
+- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
+- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[emitTabShown()]] - code - src/nav/homeEvents.ts
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
+- [[go()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
+- [[libSubs]] - code - src/nav/homeEvents.ts
+- [[nearest()_1]] - code - src/screens/RoomScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[onTabRequest()]] - code - src/nav/homeEvents.ts
+- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
+- [[pick()_5]] - code - src/components/HomeSwitcher.tsx
+- [[pick()_6]] - code - src/components/ReactButton.tsx
+- [[pointAt()]] - code - src/screens/RoomScreen.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[render()_1]] - code - src/screens/HomeScreen.tsx
+- [[ringOf()]] - code - src/screens/RoomScreen.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[shownSubs]] - code - src/nav/homeEvents.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[subs_7]] - code - src/nav/homeEvents.ts
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[tabSubs]] - code - src/nav/homeEvents.ts
+- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[toggle()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_2]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -66,64 +73,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 21 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 16]]
-- 18 edges to [[_COMMUNITY_Community 17]]
-- 14 edges to [[_COMMUNITY_Community 9]]
-- 14 edges to [[_COMMUNITY_Community 60]]
-- 13 edges to [[_COMMUNITY_Community 47]]
-- 12 edges to [[_COMMUNITY_Community 87]]
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 9 edges to [[_COMMUNITY_Community 13]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 9 edges to [[_COMMUNITY_Community 24]]
-- 8 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 12]]
-- 6 edges to [[_COMMUNITY_Community 59]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 35]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 78]]
-- 4 edges to [[_COMMUNITY_Community 32]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 54]]
+- 27 edges to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 17]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 66]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 96]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 45]]
 
 ## Top bridge nodes
-- [[CollectionScreen.tsx]] - degree 142, connects to 40 communities
-- [[CollectionScreen()]] - degree 68, connects to 26 communities
-- [[mock.ts]] - degree 44, connects to 24 communities
-- [[useSongMenu.ts]] - degree 21, connects to 11 communities
-- [[shareLink.ts]] - degree 21, connects to 10 communities
+- [[HomeScreen()]] - degree 40, connects to 17 communities
+- [[ReactButton.tsx]] - degree 29, connects to 12 communities
+- [[homeEvents.ts]] - degree 19, connects to 6 communities
+- [[HomeSwitcher()]] - degree 17, connects to 6 communities
+- [[selectionAsync()]] - degree 15, connects to 5 communities

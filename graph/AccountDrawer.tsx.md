@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_17
 ---
 
 # AccountDrawer.tsx
@@ -27,7 +27,7 @@ tags:
 - [[GlassNow()]] - `imports` [EXTRACTED]
 - [[HistoryVisual()]] - `imports` [EXTRACTED]
 - [[HomeVisual()]] - `imports` [EXTRACTED]
-- [[Icon]] - `contains` [EXTRACTED]
+- [[Icon_1]] - `contains` [EXTRACTED]
 - [[ImportVisual()]] - `imports` [EXTRACTED]
 - [[LANGUAGES]] - `imports` [EXTRACTED]
 - [[Modal()]] - `imports` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[RingAvatar()]] - `imports` [EXTRACTED]
 - [[SPRING_SETTLE]] - `imports` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
-- [[Sweep()_1]] - `contains` [EXTRACTED]
+- [[Sweep()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
@@ -80,8 +80,8 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles]] - `contains` [EXTRACTED]
-- [[subs]] - `contains` [EXTRACTED]
+- [[styles_30]] - `contains` [EXTRACTED]
+- [[subs_5]] - `contains` [EXTRACTED]
 - [[useCollection()]] - `imports` [EXTRACTED]
 - [[useCountry()]] - `imports` [EXTRACTED]
 - [[useFrame()]] - `imports` [EXTRACTED]
@@ -93,4 +93,4 @@ tags:
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_17

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 97"
-location: "L207"
+community: "Community 8"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_8
 ---
 
 # Avatar()
@@ -14,6 +14,7 @@ tags:
 ## Connections
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[HostChip()]] - `calls` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
 - [[LiveTabScreen.tsx]] - `imports` [EXTRACTED]
 - [[PeoplePopup()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
@@ -25,7 +26,7 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[card()_4]] - `calls` [EXTRACTED]
 - [[colorFor()]] - `calls` [EXTRACTED]
-- [[row()_2]] - `calls` [EXTRACTED]
+- [[row()_8]] - `calls` [EXTRACTED]
 - [[squareRadius()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_8

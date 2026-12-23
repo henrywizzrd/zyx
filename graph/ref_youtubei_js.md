@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 106"
+community: "Community 86"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_86
 ---
 
 # ref_youtubei_js
@@ -15,4 +15,4 @@ tags:
 - [[player-cache.mjs]] - `imports_from` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_106
+#graphify/concept #graphify/EXTRACTED #community/Community_86

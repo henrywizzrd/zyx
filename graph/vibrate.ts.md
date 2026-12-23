@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 101"
+community: "Community 8"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_8
 ---
 
 # vibrate.ts
@@ -35,14 +35,14 @@ tags:
 - [[apply()_1]] - `contains` [EXTRACTED]
 - [[h()]] - `imports_from` [EXTRACTED]
 - [[impactAsync()]] - `contains` [EXTRACTED]
-- [[listeners_1]] - `contains` [EXTRACTED]
+- [[listeners_6]] - `contains` [EXTRACTED]
 - [[notificationAsync()]] - `contains` [EXTRACTED]
 - [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_async_storage_async_storage]] - `imports_from` [EXTRACTED]
-- [[run()_1]] - `contains` [EXTRACTED]
+- [[run()_3]] - `contains` [EXTRACTED]
 - [[selectionAsync()]] - `contains` [EXTRACTED]
 - [[setHaptics()]] - `contains` [EXTRACTED]
 - [[useHaptics()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_101
+#graphify/code #graphify/EXTRACTED #community/Community_8

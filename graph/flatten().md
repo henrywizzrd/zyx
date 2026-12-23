@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/glass/backdrop.tsx"
 type: "code"
-community: "Community 90"
+community: "Community 64"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_90
+  - community/Community_64
 ---
 
 # flatten()
@@ -16,4 +16,4 @@ tags:
 - [[backdrop.tsx]] - `contains` [EXTRACTED]
 - [[draw()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_90
+#graphify/code #graphify/EXTRACTED #community/Community_64

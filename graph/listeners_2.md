@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/data/community.ts"
 type: "code"
-community: "Community 16"
-location: "L112"
+community: "Community 27"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_27
 ---
 
 # listeners
 
 ## Connections
-- [[db.ts]] - `contains` [EXTRACTED]
+- [[community.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_27

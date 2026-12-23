@@ -1,20 +1,20 @@
 ---
 source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 63"
+community: "Community 105"
 location: "L879"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_105
 ---
 
 # searchYouTube()
 
 ## Connections
-- [[add()_3]] - `contains` [EXTRACTED]
+- [[add()]] - `contains` [EXTRACTED]
 - [[searchOnce()]] - `calls` [EXTRACTED]
 - [[youtubeId()]] - `calls` [EXTRACTED]
 - [[ytmusic.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_105

@@ -1,30 +1,19 @@
 ---
-source_file: "src/data/streak.ts"
+source_file: "src/screens/MuseumScreen.tsx"
 type: "code"
-community: "Community 46"
-location: "L21"
+community: "Community 29"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_29
 ---
 
 # dayKey()
 
 ## Connections
-- [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[MomentsSection()]] - `calls` [EXTRACTED]
-- [[MomentsSection.tsx]] - `imports` [EXTRACTED]
-- [[addDays()]] - `calls` [EXTRACTED]
-- [[alexBrain.ts]] - `imports` [EXTRACTED]
-- [[compute()]] - `calls` [EXTRACTED]
-- [[pickFor()]] - `calls` [EXTRACTED]
-- [[pickMessage()]] - `calls` [EXTRACTED]
-- [[saved()]] - `calls` [EXTRACTED]
-- [[spendFreeze()]] - `calls` [EXTRACTED]
-- [[streak.ts]] - `contains` [EXTRACTED]
-- [[useAlexSay()]] - `calls` [EXTRACTED]
-- [[weekOf()]] - `calls` [EXTRACTED]
-- [[z()]] - `contains` [EXTRACTED]
+- [[MuseumScreen()]] - `calls` [EXTRACTED]
+- [[MuseumScreen.tsx]] - `contains` [EXTRACTED]
+- [[cell()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_29

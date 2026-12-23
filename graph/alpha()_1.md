@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 54"
-location: "L29"
+community: "Community 8"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_8
 ---
 
 # alpha()
@@ -17,6 +17,6 @@ tags:
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[inner()]] - `calls` [EXTRACTED]
-- [[row()_2]] - `calls` [EXTRACTED]
+- [[row()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_8

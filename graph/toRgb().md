@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 3"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_3
 ---
 
 # toRgb()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[FramePlayer.tsx]] - `contains` [EXTRACTED]
 - [[css()]] - `calls` [EXTRACTED]
-- [[f()_1]] - `contains` [EXTRACTED]
-- [[lum()_1]] - `calls` [EXTRACTED]
+- [[f()_3]] - `contains` [EXTRACTED]
+- [[lum()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_3

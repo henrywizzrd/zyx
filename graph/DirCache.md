@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/player-cache.mjs"
 type: "code"
-community: "Community 106"
+community: "Community 86"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_86
 ---
 
 # DirCache
@@ -17,4 +17,4 @@ tags:
 - [[dot-set()_2]] - `method` [EXTRACTED]
 - [[player-cache.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_86

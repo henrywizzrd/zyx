@@ -1,17 +1,22 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/screens/AppIconScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L660"
+community: "Community 114"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_114
 ---
 
 # pick()
 
 ## Connections
-- [[PopPane()]] - `contains` [EXTRACTED]
+- [[AppIconScreen()]] - `contains` [EXTRACTED]
+- [[iconTile()]] - `calls` [EXTRACTED]
+- [[pickColor()]] - `calls` [EXTRACTED]
+- [[pickShape()]] - `calls` [EXTRACTED]
+- [[setAppIcon()]] - `calls` [EXTRACTED]
+- [[showToast()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_114

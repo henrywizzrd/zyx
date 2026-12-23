@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
 community: "Community 24"
-location: "L447"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[DeckSheet.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_24

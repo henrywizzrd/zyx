@@ -1,18 +1,21 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 20"
-location: "L254"
+community: "Community 25"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_25
 ---
 
 # pick()
 
 ## Connections
-- [[Ruler()]] - `contains` [EXTRACTED]
-- [[setFxSpeed()]] - `calls` [EXTRACTED]
+- [[ReactButton()]] - `contains` [EXTRACTED]
+- [[cacheSet()]] - `calls` [EXTRACTED]
+- [[popIcon()]] - `calls` [EXTRACTED]
+- [[reactionEmoji()]] - `calls` [EXTRACTED]
+- [[sendReaction()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_25

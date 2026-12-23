@@ -1,17 +1,18 @@
 ---
-source_file: "src/data/homeData.ts"
+source_file: "src/components/FeedList.tsx"
 type: "code"
-community: "Community 17"
-location: "L108"
+community: "Community 4"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_4
 ---
 
 # score()
 
 ## Connections
-- [[loadTrendingIn()]] - `contains` [EXTRACTED]
+- [[FeedList.tsx]] - `contains` [EXTRACTED]
+- [[rankPage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/jsTimers.ts"
 type: "code"
-community: "Community 42"
+community: "Community 12"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_12
 ---
 
 # timerTick()
@@ -16,4 +16,4 @@ tags:
 - [[JankMonitor.tsx]] - `imports` [EXTRACTED]
 - [[jsTimers.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_12

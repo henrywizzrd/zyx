@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
 community: "Community 3"
-location: "L49"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,20 +12,11 @@ tags:
 # usePal()
 
 ## Connections
-- [[Avatar()]] - `calls` [EXTRACTED]
-- [[Bars()]] - `calls` [EXTRACTED]
-- [[Boarding()]] - `calls` [EXTRACTED]
-- [[Cabin()]] - `calls` [EXTRACTED]
-- [[D()]] - `calls` [EXTRACTED]
-- [[Destinations()]] - `calls` [EXTRACTED]
-- [[Field()_1]] - `calls` [EXTRACTED]
-- [[Lab()]] - `calls` [EXTRACTED]
-- [[Landed()]] - `calls` [EXTRACTED]
-- [[MostFlown()]] - `calls` [EXTRACTED]
-- [[Pic()_1]] - `calls` [EXTRACTED]
-- [[Route()]] - `calls` [EXTRACTED]
-- [[Story()]] - `calls` [EXTRACTED]
-- [[Well()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
+- [[DOT_RED()]] - `indirect_call` [INFERRED]
+- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
+- [[skinPalette()]] - `calls` [EXTRACTED]
+- [[useCoverTint()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_3

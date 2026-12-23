@@ -1,23 +1,31 @@
 ---
-source_file: "src/data/presence.ts"
+source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 108"
-location: "L12"
+community: "Community 28"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_28
 ---
 
 # sb()
 
 ## Connections
-- [[clearListening()]] - `calls` [EXTRACTED]
-- [[getListening()]] - `calls` [EXTRACTED]
-- [[getMutuals()]] - `calls` [EXTRACTED]
-- [[getMyFollowingCount()]] - `calls` [EXTRACTED]
-- [[presence.ts]] - `contains` [EXTRACTED]
-- [[reportListening()]] - `calls` [EXTRACTED]
+- [[auth.ts]] - `contains` [EXTRACTED]
+- [[callReset()]] - `calls` [EXTRACTED]
+- [[changeUsername()]] - `calls` [EXTRACTED]
+- [[chooseUsername()]] - `calls` [EXTRACTED]
+- [[finishOAuth()]] - `calls` [EXTRACTED]
+- [[resendCode()]] - `calls` [EXTRACTED]
+- [[signIn()]] - `calls` [EXTRACTED]
+- [[signInEmail()]] - `calls` [EXTRACTED]
+- [[signInWithGoogle()]] - `calls` [EXTRACTED]
+- [[signOut()]] - `calls` [EXTRACTED]
+- [[signUp()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[syncSession()]] - `calls` [EXTRACTED]
+- [[usernameExists()]] - `calls` [EXTRACTED]
+- [[verifyCode()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_28

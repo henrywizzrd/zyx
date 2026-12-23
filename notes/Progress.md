@@ -1,9 +1,9 @@
 # Progress
 
-## Where it stands (2026-12-23, 15:05)
+## Where it stands (2026-12-23, 15:35)
 
-- `lab` is at `f6704397`, everything is pushed (2026-12-23, 15:02). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
-- Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
+- `lab` is at `d6cc63e1`, everything is pushed (2026-12-23, 15:30). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
+- Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
 - ZYX iOS (native): build 141 (2026-12-18); one local commit waits for a build. A separate Android app is not started.
@@ -20,6 +20,12 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23 (15:30): Minimal theme
+
+- `d6cc63e1`: style `minimal` (palettes in `src/theme/skin.ts`), light or dark on its own switch, turns on the Minimal player and gives the old one back when left. No cards, shadows, blur or separators; dock, search and mini player grey; only the main button is solid ink; the ZX AL lettering takes the ink colour.
+- Pictures lose their colour through a grey layer with blend mode `saturation` (`src/components/kit/Img.tsx`: `Image`, `GreyBox`; `Cover.tsx` uses it). New screens should import `Image` from there. Android below 10 keeps the colours. Colours of people and covers go through `mono()`, coloured tiles through `greyTile()`.
+- Checked on the web build and with both bundles only. To check on phones: grey pictures, list smoothness. Not restyled: popups (next step), the other players, onboarding, Wrap, avatar frames.
 
 ### 2026-12-23 (15:00): freeze after a swipe, Minimal player
 

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 55"
-location: "L105"
+community: "Community 12"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_12
 ---
 
 # PlayerTransition()
@@ -16,6 +16,7 @@ tags:
 - [[BlurView()]] - `calls` [EXTRACTED]
 - [[Freeze()]] - `calls` [EXTRACTED]
 - [[GlassInside()]] - `calls` [EXTRACTED]
+- [[Image()]] - `calls` [EXTRACTED]
 - [[NoLens()]] - `calls` [EXTRACTED]
 - [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
@@ -26,9 +27,10 @@ tags:
 - [[fireByPull()]] - `calls` [EXTRACTED]
 - [[glassShadow()]] - `calls` [EXTRACTED]
 - [[hapticSnap()]] - `indirect_call` [INFERRED]
+- [[mono()]] - `calls` [EXTRACTED]
 - [[radiusAt()]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_12
