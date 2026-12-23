@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/feed/InlineComments.tsx"
+source_file: "src/theme/grayCover.ts"
 type: "code"
-community: "Community 7"
-location: "L21"
+community: "Community 52"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_52
 ---
 
 # cache
 
 ## Connections
-- [[InlineComments.tsx]] - `contains` [EXTRACTED]
+- [[grayCover.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_52

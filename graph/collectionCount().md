@@ -1,18 +1,18 @@
 ---
 source_file: "src/data/collection.ts"
 type: "code"
-community: "Community 77"
+community: "Community 32"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_32
 ---
 
 # collectionCount()
 
 ## Connections
 - [[collection.ts]] - `contains` [EXTRACTED]
-- [[read()_1]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_32

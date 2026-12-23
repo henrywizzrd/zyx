@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QueueSheet.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 48"
-location: "L427"
+community: "Community 3"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_3
 ---
 
 # styles
 
 ## Connections
-- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_3

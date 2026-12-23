@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 31"
+community: "Community 29"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_29
 ---
 
 # BeachPlayer.tsx
@@ -22,20 +22,20 @@ tags:
 - [[PlayerTransition.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet]] - `imports` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Row()_4]] - `contains` [EXTRACTED]
+- [[Row()_3]] - `contains` [EXTRACTED]
 - [[SURGE]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Slider()]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports_from` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Star()]] - `contains` [EXTRACTED]
+- [[Star()_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word()]] - `contains` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[beachFlat.ts]] - `imports_from` [EXTRACTED]
 - [[buildBeach()]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
@@ -57,7 +57,7 @@ tags:
 - [[sandTitle()]] - `imports` [EXTRACTED]
 - [[shoreOf()]] - `imports` [EXTRACTED]
 - [[starPath()]] - `imports` [EXTRACTED]
-- [[styles_53]] - `contains` [EXTRACTED]
+- [[styles_57]] - `contains` [EXTRACTED]
 - [[swellPhase()]] - `imports` [EXTRACTED]
 - [[tone()]] - `contains` [EXTRACTED]
 - [[useCoverTint()]] - `imports` [EXTRACTED]
@@ -68,8 +68,9 @@ tags:
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[usePlayerTransition()]] - `imports` [EXTRACTED]
 - [[usePoses()]] - `contains` [EXTRACTED]
+- [[useReverb()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_29

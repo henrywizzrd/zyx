@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/kit.tsx"
+source_file: "src/screens/ArtistScreen.tsx"
 type: "code"
-community: "Community 17"
-location: "L180"
+community: "Community 14"
+location: "L447"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[kit.tsx]] - `contains` [EXTRACTED]
+- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_14

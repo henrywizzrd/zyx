@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 92"
-location: "L27"
+community: "Community 9"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_9
 ---
 
 # set()
 
 ## Connections
-- [[QrSheet.tsx]] - `contains` [EXTRACTED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_9

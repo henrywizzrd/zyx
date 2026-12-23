@@ -1,18 +1,17 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 155"
-location: "L73"
+community: "Community 35"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_35
 ---
 
 # pick()
 
 ## Connections
-- [[AlexScreen()]] - `contains` [EXTRACTED]
-- [[setAlexLook()]] - `calls` [EXTRACTED]
+- [[sanitizePop()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_35

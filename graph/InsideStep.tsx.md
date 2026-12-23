@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 17"
+community: "Community 100"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_100
 ---
 
 # InsideStep.tsx
@@ -44,6 +44,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_25]] - `contains` [EXTRACTED]
+- [[styles_19]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_100

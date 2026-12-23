@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 135
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[db_1]] - code - scripts/ci/lab-prune.js
-- [[fs_5]] - code - scripts/ci/lab-prune.js
-- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
-- [[listAll()]] - code - scripts/ci/lab-prune.js
-- [[manifest()]] - code - scripts/ci/lab-prune.js
-- [[ref_supabase_supabase_js]] - concept
-- [[{ createClient }]] - code - scripts/ci/lab-prune.js
+- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
+- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
+- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,13 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 91]]
+- 1 edge to [[_COMMUNITY_Community 89]]
 
 ## Top bridge nodes
-- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
-- [[lab-prune.js]] - degree 7, connects to 1 community
-- [[manifest()]] - degree 2, connects to 1 community
+- [[LayerCtx]] - degree 4, connects to 1 community

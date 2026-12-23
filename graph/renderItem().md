@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 105"
+community: "Community 12"
 location: "L287"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_12
 ---
 
 # renderItem()
@@ -18,4 +18,4 @@ tags:
 - [[fmtTime()]] - `calls` [EXTRACTED]
 - [[logToText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_12

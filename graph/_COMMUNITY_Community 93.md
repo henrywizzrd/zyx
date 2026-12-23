@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 93
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[AttachKind]] - code - src/data/social.ts
-- [[Author]] - code - src/data/social.ts
-- [[POST_MAX]] - code - src/data/social.ts
-- [[createPost()]] - code - src/data/social.ts
-- [[deletePost()]] - code - src/data/social.ts
-- [[isServerId()]] - code - src/data/social.ts
-- [[key()_2]] - code - src/data/social.ts
-- [[post()]] - code - src/components/PostComposer.tsx
-- [[readPosts()]] - code - src/data/social.ts
-- [[sampleReposts()]] - code - src/data/social.ts
-- [[sb()_11]] - code - src/data/social.ts
-- [[social.ts]] - code - src/data/social.ts
-- [[syncPosts()]] - code - src/data/social.ts
-- [[toggleLikePost()]] - code - src/data/social.ts
-- [[uploadPost()]] - code - src/data/social.ts
-- [[useMyPosts()]] - code - src/data/social.ts
-- [[writePosts()]] - code - src/data/social.ts
+- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
+- [[dot-file()]] - code - src/music/ytCache.ts
+- [[dot-get()]] - code - src/music/ytCache.ts
+- [[dot-get()_1]] - code - src/music/ytCache.ts
+- [[dot-has()]] - code - src/music/ytCache.ts
+- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
+- [[dot-remove()]] - code - src/music/ytCache.ts
+- [[dot-remove()_1]] - code - src/music/ytCache.ts
+- [[dot-set()]] - code - src/music/ytCache.ts
+- [[dot-set()_1]] - code - src/music/ytCache.ts
+- [[FileCache]] - code - src/music/ytCache.ts
+- [[ICache]] - code - src/music/ytCache.ts
+- [[cacheLog()]] - code - src/music/ytCache.ts
+- [[getSession()]] - code - src/music/ytmusic.ts
+- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
+- [[ytCache.ts]] - code - src/music/ytCache.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,23 +33,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 7]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 
 ## Top bridge nodes
-- [[social.ts]] - degree 41, connects to 12 communities
-- [[syncPosts()]] - degree 9, connects to 2 communities
-- [[deletePost()]] - degree 8, connects to 2 communities
-- [[createPost()]] - degree 7, connects to 2 communities
-- [[useMyPosts()]] - degree 5, connects to 2 communities
+- [[getSession()]] - degree 6, connects to 3 communities
+- [[dot-file()]] - degree 7, connects to 1 community
+- [[dot-fetchRemote()]] - degree 6, connects to 1 community
+- [[cacheLog()]] - degree 5, connects to 1 community
+- [[warmSessionIfReady()]] - degree 3, connects to 1 community

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 2"
+community: "Community 27"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_27
 ---
 
 # ref_react_native_svg
@@ -17,7 +17,6 @@ tags:
 - [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Cookie.tsx]] - `imports_from` [EXTRACTED]
-- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[FramePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
@@ -26,6 +25,7 @@ tags:
 - [[PopPattern()]] - `imports_from` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
 - [[ReactIcons.tsx]] - `imports_from` [EXTRACTED]
+- [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomTicket.tsx]] - `imports_from` [EXTRACTED]
 - [[Scale.tsx]] - `imports_from` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_27

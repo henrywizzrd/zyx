@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 111"
-location: "L1387"
+community: "Community 4"
+location: "L1674"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_4
 ---
 
 # applyMode()
@@ -19,6 +19,7 @@ tags:
 - [[dropSource()]] - `calls` [EXTRACTED]
 - [[engineOn()]] - `calls` [EXTRACTED]
 - [[engineSetMode()]] - `calls` [EXTRACTED]
+- [[engineSetReverb()]] - `calls` [EXTRACTED]
 - [[engineSetSpeed()]] - `calls` [EXTRACTED]
 - [[eqChanged()]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
@@ -27,6 +28,6 @@ tags:
 - [[loadTrack()]] - `calls` [EXTRACTED]
 - [[reverbOn()]] - `calls` [EXTRACTED]
 - [[setMix()]] - `calls` [EXTRACTED]
-- [[sync()]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_4

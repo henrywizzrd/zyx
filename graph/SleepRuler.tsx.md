@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/SleepRuler.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 67"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_67
 ---
 
 # SleepRuler.tsx
@@ -32,4 +32,4 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_67

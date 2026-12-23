@@ -1,17 +1,21 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 3"
-location: "L87"
+community: "Community 4"
+location: "L1585"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_4
 ---
 
 # hold()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
+- [[endHold()]] - `calls` [EXTRACTED]
+- [[engineOn()]] - `calls` [EXTRACTED]
+- [[fxEngine.ts]] - `contains` [EXTRACTED]
+- [[fxTick()]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_4

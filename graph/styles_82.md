@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/LyricsView.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 63"
-location: "L29"
+community: "Community 55"
+location: "L453"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_63
+  - community/Community_55
 ---
 
 # styles
 
 ## Connections
-- [[LyricsView.tsx]] - `contains` [EXTRACTED]
+- [[AccountDrawer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_63
+#graphify/code #graphify/EXTRACTED #community/Community_55

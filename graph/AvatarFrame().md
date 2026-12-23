@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 52"
+community: "Community 70"
 location: "L223"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_70
 ---
 
 # AvatarFrame()
@@ -23,4 +23,4 @@ tags:
 - [[RingAvatar()]] - `calls` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_70

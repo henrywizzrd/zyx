@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/UserScreen.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 3"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_3
 ---
 
 # UserScreen()
@@ -21,19 +21,19 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `contains` [EXTRACTED]
 - [[applyPatch()]] - `calls` [EXTRACTED]
-- [[cover()_3]] - `contains` [EXTRACTED]
+- [[cover()_1]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[fetchPosts()]] - `calls` [EXTRACTED]
 - [[fetchSharedPlaylists()]] - `calls` [EXTRACTED]
 - [[getMutuals()]] - `calls` [EXTRACTED]
 - [[isMat()]] - `calls` [EXTRACTED]
 - [[listenTogether()]] - `contains` [EXTRACTED]
-- [[load()_5]] - `contains` [EXTRACTED]
+- [[load()_3]] - `contains` [EXTRACTED]
 - [[mono()]] - `calls` [EXTRACTED]
 - [[onPostPatch()]] - `calls` [EXTRACTED]
 - [[shareProfile()]] - `contains` [EXTRACTED]
-- [[tabBtn()_2]] - `contains` [EXTRACTED]
-- [[toggleFollow()_1]] - `contains` [EXTRACTED]
+- [[tabBtn()_1]] - `contains` [EXTRACTED]
+- [[toggleFollow()]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
 - [[useAnimatedBack()]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_3

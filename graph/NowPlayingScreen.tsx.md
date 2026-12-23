@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 15"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_15
 ---
 
 # NowPlayingScreen.tsx
@@ -18,7 +18,7 @@ tags:
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
-- [[Cover()_1]] - `imports` [EXTRACTED]
+- [[Cover()_2]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CtlBtn()]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `imports` [EXTRACTED]
@@ -40,7 +40,7 @@ tags:
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_5]] - `contains` [EXTRACTED]
+- [[MaskedView]] - `contains` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen()]] - `contains` [EXTRACTED]
@@ -83,7 +83,7 @@ tags:
 - [[VolumeBar]] - `contains` [EXTRACTED]
 - [[accents.ts]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[audio()]] - `imports` [EXTRACTED]
+- [[audio()_1]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
 - [[fmt()]] - `contains` [EXTRACTED]
@@ -138,6 +138,7 @@ tags:
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useQueueOpen()]] - `imports` [EXTRACTED]
 - [[useRenderProbe()]] - `imports` [EXTRACTED]
+- [[useReverb()]] - `imports` [EXTRACTED]
 - [[useScreenSize()]] - `imports` [EXTRACTED]
 - [[useSheetOpen()]] - `imports` [EXTRACTED]
 - [[useSleepTimer()]] - `imports` [EXTRACTED]
@@ -152,4 +153,4 @@ tags:
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_15

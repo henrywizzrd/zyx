@@ -1,40 +1,36 @@
 ---
 type: community
-members: 27
+members: 23
 ---
 
 # Community 69
 
-**Members:** 27 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[look()_2]] - code - src/music/soundcloudImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[plain()_1]] - code - src/music/soundcloudImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
+- [[DOCK_GAP]] - code - src/components/layout.ts
+- [[DOCK_PADDING]] - code - src/components/layout.ts
+- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
+- [[Edge]] - code - src/theme/types.ts
+- [[Rect_1]] - code - src/components/useDraggable.ts
+- [[Target_1]] - code - src/components/useDraggable.ts
+- [[afterMerge()]] - code - src/components/useDraggable.ts
+- [[anchorKey()]] - code - src/components/useDraggable.ts
+- [[arm()_1]] - code - src/components/useDraggable.ts
+- [[cancel()]] - code - src/components/useDraggable.ts
+- [[disarm()]] - code - src/components/useDraggable.ts
+- [[dockCell()]] - code - src/components/layout.ts
+- [[finish()_5]] - code - src/components/useDraggable.ts
+- [[isOver()]] - code - src/components/useDraggable.ts
+- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[onTarget()]] - code - src/components/useDraggable.ts
+- [[pick()_7]] - code - src/components/useDraggable.ts
+- [[reset()_1]] - code - src/components/useDraggable.ts
+- [[snapBack()]] - code - src/components/useDraggable.ts
+- [[targetKey()]] - code - src/components/useDraggable.ts
+- [[targetPosition()]] - code - src/components/layout.ts
+- [[useDraggable()]] - code - src/components/useDraggable.ts
+- [[useDraggable.ts]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,18 +40,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 8 edges to [[_COMMUNITY_Community 85]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[soundcloudImport.ts]] - degree 36, connects to 7 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
-- [[matchUpload()]] - degree 7, connects to 3 communities
-- [[isSoundCloudLink()]] - degree 4, connects to 2 communities
-- [[look()_2]] - degree 4, connects to 2 communities
+- [[useDraggable.ts]] - degree 36, connects to 16 communities
+- [[useDraggable()]] - degree 21, connects to 6 communities
+- [[dockCell()]] - degree 6, connects to 3 communities
+- [[Edge]] - degree 4, connects to 3 communities
+- [[DOCK_GAP]] - degree 3, connects to 2 communities

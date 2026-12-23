@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 30"
+community: "Community 0"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_0
 ---
 
 # i18n/index.ts
@@ -76,6 +76,7 @@ tags:
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -87,7 +88,6 @@ tags:
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports_from` [EXTRACTED]
-- [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports_from` [EXTRACTED]
 - [[StringKey]] - `re_exports` [EXTRACTED]
@@ -115,4 +115,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[vi]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_0

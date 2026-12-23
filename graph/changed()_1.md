@@ -1,33 +1,18 @@
 ---
-source_file: "src/data/db.ts"
+source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 13"
-location: "L114"
+community: "Community 97"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_97
 ---
 
 # changed()
 
 ## Connections
-- [[addToPlaylist()]] - `calls` [EXTRACTED]
-- [[createPlaylist()]] - `calls` [EXTRACTED]
-- [[db.ts]] - `contains` [EXTRACTED]
-- [[deletePlaylist()]] - `calls` [EXTRACTED]
-- [[importLibrary()]] - `calls` [EXTRACTED]
-- [[kvSet()]] - `calls` [EXTRACTED]
-- [[recordPlay()]] - `calls` [EXTRACTED]
-- [[removeFromPlaylist()]] - `calls` [EXTRACTED]
-- [[renamePlaylist()]] - `calls` [EXTRACTED]
-- [[reorderLiked()]] - `calls` [EXTRACTED]
-- [[reorderPlaylist()]] - `calls` [EXTRACTED]
-- [[setDownload()]] - `calls` [EXTRACTED]
-- [[setLiked()]] - `calls` [EXTRACTED]
-- [[setPlaylistCover()]] - `calls` [EXTRACTED]
-- [[setPlaylistDescription()]] - `calls` [EXTRACTED]
-- [[setPlaylistPublic()]] - `calls` [EXTRACTED]
-- [[setSaved()]] - `calls` [EXTRACTED]
+- [[lift()]] - `calls` [EXTRACTED]
+- [[touchWatch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_97

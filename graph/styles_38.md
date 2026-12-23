@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/PickCard.tsx"
+source_file: "src/screens/SectionScreen.tsx"
 type: "code"
-community: "Community 21"
-location: "L33"
+community: "Community 19"
+location: "L739"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # styles
 
 ## Connections
-- [[PickCard.tsx]] - `contains` [EXTRACTED]
+- [[SectionScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/CountryPicker.tsx"
+source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 57"
-location: "L58"
+community: "Community 41"
+location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_41
 ---
 
 # styles
 
 ## Connections
-- [[CountryPicker.tsx]] - `contains` [EXTRACTED]
+- [[AppleDockLand.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_41

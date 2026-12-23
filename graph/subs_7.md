@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/crashReports.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 33"
-location: "L7"
+community: "Community 24"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_24
 ---
 
 # subs
 
 ## Connections
-- [[crashReports.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_24

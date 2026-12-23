@@ -1,17 +1,17 @@
 ---
-source_file: "src/debug/perfFlags.ts"
+source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 70"
-location: "L23"
+community: "Community 72"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_72
 ---
 
 # subs
 
 ## Connections
-- [[perfFlags.ts]] - `contains` [EXTRACTED]
+- [[alexEyes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_72

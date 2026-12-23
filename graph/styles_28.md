@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/onboarding/NeedleStep.tsx"
+source_file: "src/screens/GenreScreen.tsx"
 type: "code"
-community: "Community 17"
-location: "L194"
+community: "Community 14"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_14
 ---
 
 # styles
 
 ## Connections
-- [[NeedleStep.tsx]] - `contains` [EXTRACTED]
+- [[GenreScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_14

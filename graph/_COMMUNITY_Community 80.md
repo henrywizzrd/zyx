@@ -1,33 +1,32 @@
 ---
 type: community
-members: 20
+members: 19
 ---
 
 # Community 80
 
-**Members:** 20 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[close()_7]] - code - src/components/ReactButton.tsx
-- [[pick()_10]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[strip()]] - code - src/components/ReactIcons.tsx
-- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Noti]] - code - src/data/notifications.ts
+- [[NotiKind]] - code - src/data/notifications.ts
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[fetchNotifications()]] - code - src/data/notifications.ts
+- [[markAllRead()]] - code - src/data/notifications.ts
+- [[notifications.ts]] - code - src/data/notifications.ts
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[readAll()]] - code - src/screens/NotificationsScreen.tsx
+- [[refreshUnread()]] - code - src/data/notifications.ts
+- [[sb()_10]] - code - src/data/notifications.ts
+- [[set()_5]] - code - src/data/notifications.ts
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_98]] - code - src/components/TopCluster.tsx
+- [[subs_24]] - code - src/data/notifications.ts
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useUnreadCount()]] - code - src/data/notifications.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,23 +36,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 6]]
-- 6 edges to [[_COMMUNITY_Community 62]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 17]]
+- 10 edges to [[_COMMUNITY_Community 9]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 49]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[ReactButton.tsx]] - degree 29, connects to 11 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 4 communities
-- [[ReactButton()]] - degree 11, connects to 4 communities
-- [[ReactMenu()]] - degree 7, connects to 3 communities
-- [[ReactionGlyph()]] - degree 6, connects to 2 communities
+- [[notifications.ts]] - degree 20, connects to 9 communities
+- [[TopCluster.tsx]] - degree 20, connects to 8 communities
+- [[markAllRead()]] - degree 7, connects to 3 communities
+- [[TopCluster()]] - degree 7, connects to 2 communities
+- [[useUnreadCount()]] - degree 7, connects to 2 communities

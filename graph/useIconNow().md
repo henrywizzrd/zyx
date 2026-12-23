@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 143"
+community: "Community 133"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_143
+  - community/Community_133
 ---
 
 # useIconNow()
@@ -18,4 +18,4 @@ tags:
 - [[parseWordIcon()]] - `calls` [EXTRACTED]
 - [[useNavStack()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_143
+#graphify/code #graphify/EXTRACTED #community/Community_133

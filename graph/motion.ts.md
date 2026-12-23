@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 54"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_27
 ---
 
 # motion.ts
@@ -29,6 +29,7 @@ tags:
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `re_exports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
+- [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[SPRING_FLICK]] - `contains` [EXTRACTED]
 - [[SPRING_SETTLE]] - `contains` [EXTRACTED]
 - [[Scale.tsx]] - `imports_from` [EXTRACTED]
@@ -37,9 +38,9 @@ tags:
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `re_exports` [EXTRACTED]
-- [[popIn()_1]] - `contains` [EXTRACTED]
+- [[popIn()]] - `contains` [EXTRACTED]
 - [[popOut()]] - `contains` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[timing]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_27

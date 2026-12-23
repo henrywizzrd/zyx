@@ -1,23 +1,23 @@
 ---
 source_file: "src/components/FloatingDock.tsx"
 type: "code"
-community: "Community 34"
+community: "Community 46"
 location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_46
 ---
 
 # PlayerItem()
 
 ## Connections
-- [[Cover()_1]] - `calls` [EXTRACTED]
+- [[Cover()_2]] - `calls` [EXTRACTED]
 - [[FloatingDock()]] - `calls` [EXTRACTED]
 - [[FloatingDock.tsx]] - `contains` [EXTRACTED]
 - [[detach()]] - `contains` [EXTRACTED]
-- [[open()_4]] - `contains` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_46

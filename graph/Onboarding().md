@@ -19,7 +19,7 @@ tags:
 - [[NeedleStep()]] - `calls` [EXTRACTED]
 - [[Onboarding.tsx]] - `contains` [EXTRACTED]
 - [[WelcomeFrame()]] - `calls` [EXTRACTED]
-- [[finish()_1]] - `contains` [EXTRACTED]
+- [[finish()_3]] - `contains` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 

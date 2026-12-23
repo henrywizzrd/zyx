@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 4"
+community: "Community 8"
 location: "L648"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_8
 ---
 
 # isSaved()
@@ -24,4 +24,4 @@ tags:
 - [[useArtistsModel()]] - `calls` [EXTRACTED]
 - [[usePicksModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_8

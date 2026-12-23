@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 124
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Sync()_1]] - code - src/components/RoomSync.tsx
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
+- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
+- [[Icon()]] - code - src/components/HomeSwitcher.tsx
+- [[P]] - code - src/components/ZyxIcons.tsx
+- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
+- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
+- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
+- [[line()]] - code - src/components/ZyxIcons.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,20 +25,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 64]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 6]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[RoomSync.tsx]] - degree 18, connects to 9 communities
-- [[roomPlaylistTracks()]] - degree 8, connects to 3 communities
-- [[Sync()_1]] - degree 10, connects to 2 communities
-- [[useRoom()]] - degree 7, connects to 2 communities
-- [[publishNowPlaying()]] - degree 6, connects to 2 communities
+- [[ZyxIcons.tsx]] - degree 12, connects to 6 communities
+- [[RoomIcon()]] - degree 10, connects to 3 communities
+- [[FeedIcon()]] - degree 8, connects to 3 communities
+- [[ForYouIcon()]] - degree 6, connects to 2 communities
+- [[Icon()]] - degree 5, connects to 2 communities

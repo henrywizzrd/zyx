@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 139
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()_1]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[007_trending.sql]] - code - supabase/007_trending.sql
+- [[public.trending_top()]] - code - supabase/007_trending.sql
+- [[public.trending_weekly]] - code - supabase/007_trending.sql
+- [[trending_weekly_region_week]] - code - supabase/007_trending.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -22,9 +19,3 @@ members: 7
 TABLE source_file, type FROM #community/Community_139
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 26]]
-
-## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community

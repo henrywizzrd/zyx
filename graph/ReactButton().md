@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 80"
+community: "Community 65"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_65
 ---
 
 # ReactButton()
@@ -20,8 +20,8 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[cacheGet()]] - `calls` [EXTRACTED]
 - [[longPress()]] - `contains` [EXTRACTED]
-- [[pick()_10]] - `contains` [EXTRACTED]
+- [[pick()_5]] - `contains` [EXTRACTED]
 - [[popIcon()]] - `contains` [EXTRACTED]
 - [[tap()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_65

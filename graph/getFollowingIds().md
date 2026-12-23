@@ -21,6 +21,6 @@ tags:
 - [[community.ts]] - `contains` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[fetchFollowing24h()]] - `calls` [EXTRACTED]
-- [[sb()_9]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

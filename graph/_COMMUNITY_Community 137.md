@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 137
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[cacheDir()]] - code - src/player/fxEngine.ts
-- [[fileFor()]] - code - src/player/fxEngine.ts
-- [[fs()]] - code - src/player/fxEngine.ts
-- [[fxPrefetch()]] - code - src/player/fxEngine.ts
-- [[fxSupported()]] - code - src/player/fxEngine.ts
-- [[safeName()]] - code - src/player/fxEngine.ts
-- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
+- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
+- [[face()_1]] - code - src/screens/ThemeStudioScreen.tsx
+- [[flake()_1]] - code - src/components/ThemeArt.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,19 +21,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 111]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 145]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 98]]
 
 ## Top bridge nodes
-- [[fxSupported()]] - degree 7, connects to 4 communities
-- [[setEqOn()]] - degree 6, connects to 4 communities
-- [[fileFor()]] - degree 8, connects to 3 communities
-- [[fxPrefetch()]] - degree 6, connects to 3 communities
-- [[fs()]] - degree 4, connects to 2 communities
+- [[ThemeArt.tsx]] - degree 7, connects to 5 communities
+- [[ThemeArt()]] - degree 4, connects to 1 community
+- [[face()_1]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 59"
+community: "Community 50"
 location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_50
 ---
 
 # changeUsername()
@@ -17,7 +17,7 @@ tags:
 - [[isNetwork()]] - `calls` [EXTRACTED]
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
-- [[save()_2]] - `calls` [EXTRACTED]
-- [[sb()_7]] - `calls` [EXTRACTED]
+- [[save()_1]] - `calls` [EXTRACTED]
+- [[sb()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_50

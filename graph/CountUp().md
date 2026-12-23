@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 7"
 location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_7
 ---
 
 # CountUp()
@@ -18,4 +18,4 @@ tags:
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 - [[num()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_7

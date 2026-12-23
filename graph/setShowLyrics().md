@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 19"
-location: "L685"
+community: "Community 15"
+location: "L686"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_15
 ---
 
 # setShowLyrics()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_15

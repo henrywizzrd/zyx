@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ActionSheet.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 3"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_3
 ---
 
 # useActionSheet()
@@ -58,7 +58,6 @@ tags:
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[SoundSheet.tsx]] - `imports` [EXTRACTED]
 - [[TopArtists()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -69,4 +68,4 @@ tags:
 - [[useSongMenu()]] - `calls` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_3

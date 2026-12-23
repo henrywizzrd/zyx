@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/NotificationsScreen.tsx"
+source_file: "src/screens/LogScreen.tsx"
 type: "code"
-community: "Community 1"
-location: "L39"
+community: "Community 12"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_12
 ---
 
 # Filter
 
 ## Connections
-- [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
+- [[LogScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_12

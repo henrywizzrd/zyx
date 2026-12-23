@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 114
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[apply()]] - code - src/data/historyPause.ts
-- [[browse()]] - code - src/music/ytmusic.ts
-- [[getAudio()]] - code - src/music/ytmusic.ts
-- [[getAudioOnce()]] - code - src/music/ytmusic.ts
-- [[getSuggestions()]] - code - src/music/ytmusic.ts
-- [[historyPause.ts]] - code - src/data/historyPause.ts
-- [[listeners_1]] - code - src/data/historyPause.ts
-- [[loadPreferredClient()]] - code - src/music/ytmusic.ts
-- [[ref_react_native_async_storage_async_storage]] - concept
-- [[rememberClient()]] - code - src/music/ytmusic.ts
-- [[setHistoryPaused()]] - code - src/data/historyPause.ts
-- [[whyUnplayable()]] - code - src/music/ytmusic.ts
-- [[withTimeout()]] - code - src/music/ytmusic.ts
+- [[LyricLine]] - code - src/music/lyrics.ts
+- [[call()]] - code - src/music/zing.ts
+- [[h256()]] - code - src/music/zing.ts
+- [[norm()]] - code - src/music/zing.ts
+- [[ref_noble_hashes]] - concept
+- [[sign()]] - code - src/music/zing.ts
+- [[timed()]] - code - src/music/zing.ts
+- [[warm()]] - code - src/music/zing.ts
+- [[zing.ts]] - code - src/music/zing.ts
+- [[zingLyrics()]] - code - src/music/zing.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,24 +27,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 150]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 82]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[ref_react_native_async_storage_async_storage]] - degree 10, connects to 7 communities
-- [[historyPause.ts]] - degree 9, connects to 3 communities
-- [[getAudioOnce()]] - degree 7, connects to 3 communities
-- [[browse()]] - degree 6, connects to 3 communities
-- [[getAudio()]] - degree 5, connects to 3 communities
+- [[zing.ts]] - degree 13, connects to 3 communities
+- [[zingLyrics()]] - degree 6, connects to 1 community
+- [[LyricLine]] - degree 2, connects to 1 community

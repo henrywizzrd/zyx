@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 80"
+community: "Community 65"
 location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_65
 ---
 
 # sendReaction()
@@ -15,8 +15,8 @@ tags:
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[isReaction()]] - `calls` [EXTRACTED]
-- [[pick()_10]] - `calls` [EXTRACTED]
+- [[pick()_5]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 - [[tap()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_65

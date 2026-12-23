@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/RecentCard.tsx"
 type: "code"
-community: "Community 21"
+community: "Community 19"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_19
 ---
 
 # RecentCard()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
-- [[Recent()]] - `calls` [EXTRACTED]
+- [[Recent()_1]] - `calls` [EXTRACTED]
 - [[RecentCard.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[Tap()]] - `calls` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[shelvesEl()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_19

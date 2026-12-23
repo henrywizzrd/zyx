@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/MomentsSection.tsx"
+source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 79"
-location: "L156"
+community: "Community 62"
+location: "L540"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_62
 ---
 
 # styles
 
 ## Connections
-- [[MomentsSection.tsx]] - `contains` [EXTRACTED]
+- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_62

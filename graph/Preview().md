@@ -17,6 +17,6 @@ tags:
 - [[LookStep.tsx]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[card()_2]] - `contains` [EXTRACTED]
-- [[lum()_2]] - `calls` [EXTRACTED]
+- [[lum()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

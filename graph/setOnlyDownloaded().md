@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 24"
+community: "Community 20"
 location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_20
 ---
 
 # setOnlyDownloaded()
@@ -19,4 +19,4 @@ tags:
 - [[downloads.ts]] - `contains` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_20

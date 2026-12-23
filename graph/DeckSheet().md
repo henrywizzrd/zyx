@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 5"
-location: "L43"
+community: "Community 33"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_33
 ---
 
 # DeckSheet()
@@ -22,7 +22,7 @@ tags:
 - [[FadePage()]] - `calls` [EXTRACTED]
 - [[HallPage()]] - `calls` [EXTRACTED]
 - [[OutputChip()]] - `calls` [EXTRACTED]
-- [[Ruler()]] - `calls` [EXTRACTED]
+- [[RoomPage()]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Sea]] - `calls` [EXTRACTED]
 - [[SideButton()]] - `calls` [EXTRACTED]
@@ -31,20 +31,22 @@ tags:
 - [[SleepValue()]] - `calls` [EXTRACTED]
 - [[SnowCap]] - `calls` [EXTRACTED]
 - [[TapePage()]] - `calls` [EXTRACTED]
-- [[TapeTime()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Word()_1]] - `calls` [EXTRACTED]
 - [[cancelSleepTimer()]] - `calls` [EXTRACTED]
-- [[close()_3]] - `contains` [EXTRACTED]
+- [[close()_2]] - `contains` [EXTRACTED]
 - [[deckLook()]] - `calls` [EXTRACTED]
 - [[liveSleepTimer()]] - `calls` [EXTRACTED]
 - [[press()]] - `contains` [EXTRACTED]
 - [[resetHall()]] - `calls` [EXTRACTED]
+- [[roomName()]] - `calls` [EXTRACTED]
+- [[roomSeconds()]] - `calls` [EXTRACTED]
 - [[setDepth()]] - `calls` [EXTRACTED]
 - [[setEqKind()]] - `calls` [EXTRACTED]
 - [[setEqOn()]] - `calls` [EXTRACTED]
 - [[setFxMode()]] - `calls` [EXTRACTED]
-- [[show()_1]] - `contains` [EXTRACTED]
+- [[setReverbOn()]] - `calls` [EXTRACTED]
+- [[show()]] - `contains` [EXTRACTED]
 - [[sleepLeftMinutes()]] - `calls` [EXTRACTED]
 - [[sleepMinutes()]] - `calls` [EXTRACTED]
 - [[solo()]] - `contains` [EXTRACTED]
@@ -52,8 +54,9 @@ tags:
 - [[useEq()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
+- [[useReverb()]] - `calls` [EXTRACTED]
 - [[useSleepTimer()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_33

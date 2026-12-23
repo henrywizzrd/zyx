@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/MyCollectionScreen.tsx"
+source_file: "src/components/PlayerTransition.tsx"
 type: "code"
-community: "Community 65"
-location: "L479"
+community: "Community 56"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_56
 ---
 
 # styles
 
 ## Connections
-- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[PlayerTransition.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_56

@@ -1,32 +1,31 @@
 ---
 type: community
-members: 19
+members: 18
 ---
 
 # Community 82
 
-**Members:** 19 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[GateState]] - code - src/data/appGate.ts
-- [[OPEN]] - code - src/data/appGate.ts
-- [[Saved_1]] - code - src/data/appGate.ts
-- [[appBuildNumber()]] - code - src/data/appGate.ts
-- [[appGate.ts]] - code - src/data/appGate.ts
-- [[channelName()]] - code - src/data/appGate.ts
-- [[check()]] - code - src/data/appGate.ts
-- [[getState()]] - code - src/data/appGate.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[listeners_8]] - code - src/data/appGate.ts
-- [[loadSavedGate()]] - code - src/data/appGate.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[ref_expo_application]] - concept
-- [[setState()_1]] - code - src/data/appGate.ts
-- [[startAppGate()]] - code - src/data/appGate.ts
-- [[subscribe()_5]] - code - src/data/appGate.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
-- [[useAppGate()]] - code - src/data/appGate.ts
+- [[dot-blurred()]] - code - src/components/glass/backdropContext.ts
+- [[Backdrop]] - code - src/components/glass/backdropContext.ts
+- [[BackdropContext]] - code - src/components/glass/backdropContext.ts
+- [[EMPTY_BACKDROP]] - code - src/components/glass/backdropContext.ts
+- [[GlassBackdropProvider()]] - code - src/components/glass/backdrop.tsx
+- [[SMOKE_SKSL]] - code - src/theme/effects/smoke.ts
+- [[STARRY_SKSL]] - code - src/theme/effects/starry.ts
+- [[backdrop.tsx]] - code - src/components/glass/backdrop.tsx
+- [[backdropContext.ts]] - code - src/components/glass/backdropContext.ts
+- [[draw()_2]] - code - src/components/glass/backdrop.tsx
+- [[flatten()]] - code - src/components/glass/backdrop.tsx
+- [[ref_shopify_react_native_skia]] - concept
+- [[smoke.ts]] - code - src/theme/effects/smoke.ts
+- [[smokeShader()]] - code - src/theme/effects/smoke.ts
+- [[starry.ts]] - code - src/theme/effects/starry.ts
+- [[starryBand()]] - code - src/theme/effects/starry.ts
+- [[starryShader()]] - code - src/theme/effects/starry.ts
+- [[surface()]] - code - src/components/glass/backdrop.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,31 +35,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 3 edges to [[_COMMUNITY_Community 2]]
+- 11 edges to [[_COMMUNITY_Community 38]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 52]]
+- 4 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 130]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 68]]
 - 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 93]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 114]]
-- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 90]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 21, connects to 17 communities
-- [[appGate.ts]] - degree 23, connects to 6 communities
-- [[check()]] - degree 7, connects to 2 communities
-- [[loadSavedGate()]] - degree 6, connects to 2 communities
-- [[startAppGate()]] - degree 5, connects to 1 community
+- [[ref_shopify_react_native_skia]] - degree 28, connects to 17 communities
+- [[backdrop.tsx]] - degree 25, connects to 10 communities
+- [[GlassBackdropProvider()]] - degree 11, connects to 5 communities
+- [[smokeShader()]] - degree 8, connects to 2 communities
+- [[backdropContext.ts]] - degree 8, connects to 2 communities

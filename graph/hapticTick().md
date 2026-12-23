@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 2"
+community: "Community 27"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_27
 ---
 
 # hapticTick()
@@ -23,8 +23,6 @@ tags:
 - [[Chip()_1]] - `calls` [EXTRACTED]
 - [[DeckKey()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
-- [[DetentSlider()]] - `indirect_call` [INFERRED]
-- [[DetentSlider.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `indirect_call` [INFERRED]
 - [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
 - [[FrameNowPlaying()]] - `indirect_call` [INFERRED]
@@ -36,8 +34,9 @@ tags:
 - [[LookStep()]] - `calls` [EXTRACTED]
 - [[LookStep.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[Row()_8]] - `indirect_call` [INFERRED]
-- [[Ruler()]] - `indirect_call` [INFERRED]
+- [[Room.tsx]] - `imports` [EXTRACTED]
+- [[Row()_2]] - `indirect_call` [INFERRED]
+- [[Scale()]] - `calls` [EXTRACTED]
 - [[Scale.tsx]] - `imports` [EXTRACTED]
 - [[Sea]] - `indirect_call` [INFERRED]
 - [[Sea.tsx]] - `imports` [EXTRACTED]
@@ -50,17 +49,17 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[VolumeBar()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_5]] - `calls` [EXTRACTED]
-- [[follow()]] - `indirect_call` [INFERRED]
+- [[add()_3]] - `calls` [EXTRACTED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
+- [[hear()]] - `calls` [EXTRACTED]
 - [[live()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 - [[put()]] - `indirect_call` [INFERRED]
-- [[seg()_2]] - `calls` [EXTRACTED]
-- [[set()_1]] - `indirect_call` [INFERRED]
-- [[toggle()_4]] - `calls` [EXTRACTED]
+- [[seg()_3]] - `calls` [EXTRACTED]
+- [[set()_2]] - `indirect_call` [INFERRED]
+- [[toggle()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_27

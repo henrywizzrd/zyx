@@ -1,29 +1,28 @@
 ---
 type: community
-members: 16
+members: 15
 ---
 
 # Community 97
 
-**Members:** 16 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-get()_2]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-remove()_2]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[dot-set()_2]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[Point_1]] - code - src/components/touchWatch.ts
+- [[Touch]] - code - src/components/touchWatch.ts
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[changed()_1]] - code - src/components/touchWatch.ts
+- [[down_1]] - code - src/components/touchWatch.ts
+- [[lift()]] - code - src/components/touchWatch.ts
+- [[look()_1]] - code - src/components/touchWatch.ts
+- [[look()_2]] - code - src/components/touchWatch.ts
+- [[onHomeBar()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[whenHandsOff()]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +32,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 114]]
-- 2 edges to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 101]]
-- 1 edge to [[_COMMUNITY_Community 71]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community
+- [[touchWatch.ts]] - degree 22, connects to 6 communities
+- [[whenHandsOff()]] - degree 5, connects to 2 communities
+- [[afterWindow()]] - degree 4, connects to 2 communities
+- [[look()_2]] - degree 3, connects to 1 community

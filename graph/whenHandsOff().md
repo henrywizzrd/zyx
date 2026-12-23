@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 104"
+community: "Community 97"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_97
 ---
 
 # whenHandsOff()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[SwipeBack()]] - `calls` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports` [EXTRACTED]
-- [[look()_1]] - `contains` [EXTRACTED]
+- [[look()_2]] - `contains` [EXTRACTED]
 - [[onHomeBar()]] - `calls` [EXTRACTED]
 - [[touchWatch.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_97

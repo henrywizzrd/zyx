@@ -1,48 +1,51 @@
 ---
 type: community
-members: 35
+members: 38
 ---
 
 # Community 42
 
-**Members:** 35 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
-- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
-- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
-- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
-- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
-- [[BlurPick]] - code - src/components/glass/blurLevel.ts
-- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[FRESH]] - code - src/components/glass/blurLevel.ts
-- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
-- [[HazeFill()]] - code - src/components/kit/HazeFill.tsx
-- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
-- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
-- [[MEASURED]] - code - src/components/glass/blurLevel.ts
-- [[Props_6]] - code - src/components/kit/Blur.tsx
-- [[Saved]] - code - src/components/glass/blurLevel.ts
-- [[a11y.ts]] - code - src/theme/a11y.ts
-- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
-- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
-- [[born]] - code - src/components/glass/blurLevel.ts
-- [[countLiveBlur()]] - code - src/components/glass/blurLevel.ts
-- [[levelOf()]] - code - src/components/glass/blurLevel.ts
-- [[load()]] - code - src/components/glass/blurLevel.ts
-- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
-- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
-- [[save()_1]] - code - src/components/glass/blurLevel.ts
-- [[set()_2]] - code - src/theme/a11y.ts
-- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[start()_1]] - code - src/theme/a11y.ts
-- [[state_2]] - code - src/theme/a11y.ts
-- [[subs_12]] - code - src/components/glass/blurLevel.ts
-- [[subs_13]] - code - src/theme/a11y.ts
-- [[subscribe()_1]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_2]] - code - src/theme/a11y.ts
-- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
-- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[Backdrop_1]] - code - src/screens/FramePlayer.tsx
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[EASY]] - code - src/screens/FramePlayer.tsx
+- [[FrameNowPlaying()]] - code - src/screens/FramePlayer.tsx
+- [[FramePlayer.tsx]] - code - src/screens/FramePlayer.tsx
+- [[Hsl]] - code - src/screens/FramePlayer.tsx
+- [[MOVE_1]] - code - src/screens/FramePlayer.tsx
+- [[Pal]] - code - src/screens/HaloPlayer.tsx
+- [[Rgb]] - code - src/theme/coverGradient.ts
+- [[Scene]] - code - src/screens/FramePlayer.tsx
+- [[Times]] - code - src/screens/FramePlayer.tsx
+- [[VolumeBar()]] - code - src/screens/FramePlayer.tsx
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[at()_1]] - code - src/screens/FramePlayer.tsx
+- [[cache_4]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/screens/FramePlayer.tsx
+- [[css()_1]] - code - src/theme/coverGradient.ts
+- [[f()_3]] - code - src/screens/FramePlayer.tsx
+- [[f()_4]] - code - src/theme/coverGradient.ts
+- [[fmt()_2]] - code - src/screens/FramePlayer.tsx
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[lum()_2]] - code - src/screens/FramePlayer.tsx
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[sceneOf()]] - code - src/screens/FramePlayer.tsx
+- [[setScrubSec()]] - code - src/screens/HaloPlayer.tsx
+- [[small()]] - code - src/screens/FramePlayer.tsx
+- [[step()]] - code - src/screens/FramePlayer.tsx
+- [[styles_75]] - code - src/screens/FramePlayer.tsx
+- [[tame()]] - code - src/screens/FramePlayer.tsx
+- [[tile()]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()]] - code - src/screens/FramePlayer.tsx
+- [[toHsl()_1]] - code - src/theme/coverGradient.ts
+- [[toRgb()]] - code - src/screens/FramePlayer.tsx
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
+- [[useScrubSec()]] - code - src/screens/HaloPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,28 +55,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 49]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 12 edges to [[_COMMUNITY_Community 62]]
+- 12 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 7 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 15]]
+- 5 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 22]]
 - 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 102]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 65]]
 
 ## Top bridge nodes
-- [[Blur.tsx]] - degree 23, connects to 13 communities
-- [[blurLevel.ts]] - degree 30, connects to 5 communities
-- [[HazeFill.tsx]] - degree 16, connects to 3 communities
-- [[noteBlurMotion()]] - degree 7, connects to 3 communities
-- [[a11y.ts]] - degree 12, connects to 2 communities
+- [[FramePlayer.tsx]] - degree 72, connects to 18 communities
+- [[FrameNowPlaying()]] - degree 32, connects to 11 communities
+- [[coverGradient.ts]] - degree 17, connects to 5 communities
+- [[Times]] - degree 6, connects to 2 communities
+- [[VolumeBar()]] - degree 5, connects to 2 communities

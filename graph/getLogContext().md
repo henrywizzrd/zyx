@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 56"
+community: "Community 36"
 location: "L450"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_36
 ---
 
 # getLogContext()
@@ -19,7 +19,7 @@ tags:
 - [[checkFrameLoop()]] - `calls` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
 - [[report()_1]] - `calls` [EXTRACTED]
-- [[report()]] - `calls` [EXTRACTED]
+- [[report()_2]] - `calls` [EXTRACTED]
 - [[touchWatch.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_36

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 2"
+community: "Community 0"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_0
 ---
 
 # ref_react
@@ -52,7 +52,6 @@ tags:
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[DetentSlider.tsx]] - `imports_from` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[DotMark.tsx]] - `imports_from` [EXTRACTED]
@@ -136,6 +135,7 @@ tags:
 - [[RecentCard.tsx]] - `imports_from` [EXTRACTED]
 - [[Reorderable.tsx]] - `imports_from` [EXTRACTED]
 - [[ReorderableScrollView.tsx]] - `imports_from` [EXTRACTED]
+- [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomCoverPicker.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomPopups.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -248,4 +248,4 @@ tags:
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 - [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_2
+#graphify/concept #graphify/EXTRACTED #community/Community_0

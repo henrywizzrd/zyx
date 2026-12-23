@@ -1,19 +1,18 @@
 ---
 source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 104"
-location: "L80"
+community: "Community 97"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_97
 ---
 
 # look()
 
 ## Connections
-- [[log()]] - `calls` [EXTRACTED]
-- [[onHomeBar()]] - `calls` [EXTRACTED]
-- [[whenHandsOff()]] - `contains` [EXTRACTED]
+- [[afterWindow()]] - `contains` [EXTRACTED]
+- [[windowsUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_97

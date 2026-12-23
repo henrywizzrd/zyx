@@ -1,41 +1,37 @@
 ---
 type: community
-members: 28
+members: 24
 ---
 
 # Community 65
 
-**Members:** 28 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[LibrarySheet()]] - code - src/screens/MyCollectionScreen.tsx
-- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
-- [[MyCollectionScreen.tsx]] - code - src/screens/MyCollectionScreen.tsx
-- [[Thumb()]] - code - src/screens/MyCollectionScreen.tsx
-- [[add()_3]] - code - src/components/PostComposer.tsx
-- [[add()_4]] - code - src/components/RoomCoverPicker.tsx
-- [[add()_5]] - code - src/screens/MyCollectionScreen.tsx
-- [[addToCollection()]] - code - src/data/collection.ts
-- [[canOpen()]] - code - src/screens/MyCollectionScreen.tsx
-- [[collectionHas()]] - code - src/data/collection.ts
-- [[getCollection()_1]] - code - src/data/collection.ts
-- [[getLikedTracks()]] - code - src/data/db.ts
-- [[getPlaylistTracks()]] - code - src/data/db.ts
-- [[listOf()]] - code - src/screens/MyCollectionScreen.tsx
-- [[myTracks()]] - code - src/components/PostComposer.tsx
-- [[play()_3]] - code - src/screens/MyCollectionScreen.tsx
-- [[read()_1]] - code - src/data/collection.ts
-- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
-- [[removeFromCollection()]] - code - src/data/collection.ts
-- [[showToast()]] - code - src/components/toastBridge.ts
-- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
-- [[songOf()]] - code - src/data/collection.ts
-- [[styles_83]] - code - src/screens/MyCollectionScreen.tsx
-- [[swapPlaces()]] - code - src/data/collection.ts
-- [[toonBtn]] - code - src/screens/MyCollectionScreen.tsx
-- [[tracksOfLocal()]] - code - src/data/rooms.ts
-- [[useCollection()]] - code - src/data/collection.ts
-- [[write()]] - code - src/data/collection.ts
+- [[Anchor]] - code - src/components/ReactButton.tsx
+- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
+- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
+- [[MenuCell()]] - code - src/components/ReactButton.tsx
+- [[REACTIONS]] - code - src/components/ReactIcons.tsx
+- [[ReactButton()]] - code - src/components/ReactButton.tsx
+- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
+- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
+- [[ReactMenu()]] - code - src/components/ReactButton.tsx
+- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
+- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
+- [[ReactionId]] - code - src/components/ReactIcons.tsx
+- [[close()_6]] - code - src/components/ReactButton.tsx
+- [[go()_3]] - code - src/screens/NowPlayingScreen.tsx
+- [[pick()_5]] - code - src/components/ReactButton.tsx
+- [[popIcon()]] - code - src/components/ReactButton.tsx
+- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
+- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
+- [[selectionAsync()]] - code - src/components/vibrate.ts
+- [[sendReaction()]] - code - src/data/rooms.ts
+- [[strip()]] - code - src/components/ReactIcons.tsx
+- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[toggle()_3]] - code - src/components/CreateRoomPopup.tsx
+- [[toggle()_4]] - code - src/screens/CreateRoomScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,55 +41,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 77]]
-- 14 edges to [[_COMMUNITY_Community 13]]
-- 14 edges to [[_COMMUNITY_Community 30]]
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 57]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 8 edges to [[_COMMUNITY_Community 20]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 5 edges to [[_COMMUNITY_Community 107]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 4 edges to [[_COMMUNITY_Community 64]]
-- 3 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 34]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 52]]
+- 13 edges to [[_COMMUNITY_Community 6]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 11]]
+- 6 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 49]]
 - 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 118]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[MyCollectionScreen.tsx]] - degree 83, connects to 29 communities
-- [[showToast()]] - degree 14, connects to 9 communities
-- [[getPlaylistTracks()]] - degree 20, connects to 8 communities
-- [[ListPopup()]] - degree 15, connects to 8 communities
-- [[LibrarySheet()]] - degree 18, connects to 7 communities
+- [[ReactButton.tsx]] - degree 29, connects to 13 communities
+- [[selectionAsync()]] - degree 15, connects to 7 communities
+- [[ReactButton()]] - degree 11, connects to 4 communities
+- [[ReactIcons.tsx]] - degree 15, connects to 3 communities
+- [[ReactMenu()]] - degree 7, connects to 2 communities

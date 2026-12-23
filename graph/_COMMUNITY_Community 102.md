@@ -1,28 +1,26 @@
 ---
 type: community
-members: 15
+members: 13
 ---
 
 # Community 102
 
-**Members:** 15 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[dot-onClose()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
-- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
-- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[Props_2]] - code - src/components/kit/CardDeck.tsx
-- [[SPRING]] - code - src/components/kit/CardDeck.tsx
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[isHaze()]] - code - src/theme/skin.ts
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[settle()]] - code - src/components/kit/CardDeck.tsx
-- [[styles_16]] - code - src/components/kit/CardDeck.tsx
+- [[020_notifications.sql]] - code - supabase/020_notifications.sql
+- [[notifications_user_new]] - code - supabase/020_notifications.sql
+- [[notify_comment]] - code - supabase/020_notifications.sql
+- [[notify_follow]] - code - supabase/020_notifications.sql
+- [[notify_live]] - code - supabase/020_notifications.sql
+- [[notify_repost]] - code - supabase/020_notifications.sql
+- [[owner]] - code
+- [[public.notifications]] - code - supabase/020_notifications.sql
+- [[public.notify_comment()]] - code - supabase/020_notifications.sql
+- [[public.notify_follow()]] - code - supabase/020_notifications.sql
+- [[public.notify_live()]] - code - supabase/020_notifications.sql
+- [[public.notify_repost()]] - code - supabase/020_notifications.sql
+- [[public.read_notifications()]] - code - supabase/020_notifications.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -32,23 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 109]]
-- 4 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 35]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[CardDeck.tsx]] - degree 33, connects to 13 communities
-- [[CardDeck()]] - degree 9, connects to 4 communities
-- [[Deck()]] - degree 10, connects to 3 communities
-- [[DeckCard()]] - degree 6, connects to 3 communities
-- [[DeckItem]] - degree 3, connects to 2 communities
+- [[public.notifications]] - degree 8, connects to 1 community
+- [[public.notify_comment()]] - degree 5, connects to 1 community
+- [[public.notify_repost()]] - degree 5, connects to 1 community
+- [[public.notify_live()]] - degree 4, connects to 1 community
+- [[notify_comment]] - degree 3, connects to 1 community

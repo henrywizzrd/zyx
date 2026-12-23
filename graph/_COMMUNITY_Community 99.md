@@ -1,29 +1,27 @@
 ---
 type: community
-members: 16
+members: 14
 ---
 
 # Community 99
 
-**Members:** 16 nodes
+**Members:** 14 nodes
 
 ## Members
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_3]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[LiveAnchor]] - code - src/components/useDraggable.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MaskedView_12]] - code - src/components/Glass.tsx
+- [[MiniAnchor]] - code - src/theme/types.ts
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
+- [[openPlayer()_1]] - code - src/components/MiniPlayer.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
+- [[ring()_1]] - code - src/components/Glass.tsx
+- [[styles_106]] - code - src/components/MiniPlayer.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +31,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 46]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 127]]
-- 1 edge to [[_COMMUNITY_Community 133]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 41]]
+- 5 edges to [[_COMMUNITY_Community 85]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[LeafCanvas()]] - degree 12, connects to 4 communities
-- [[SnowCanvas()]] - degree 11, connects to 3 communities
-- [[StarryDrift()]] - degree 9, connects to 3 communities
-- [[CoffeeBeans()]] - degree 10, connects to 2 communities
-- [[SakuraPetals()]] - degree 10, connects to 2 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 16 communities
+- [[MiniPlayer()]] - degree 12, connects to 7 communities
+- [[ArtSlab()]] - degree 10, connects to 5 communities
+- [[MiniAnchor]] - degree 8, connects to 5 communities
+- [[playerOrigin]] - degree 6, connects to 3 communities

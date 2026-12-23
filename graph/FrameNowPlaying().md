@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 42"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_42
 ---
 
 # FrameNowPlaying()
@@ -33,15 +33,16 @@ tags:
 - [[sceneOf()]] - `calls` [EXTRACTED]
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[small()]] - `contains` [EXTRACTED]
-- [[tile()_3]] - `contains` [EXTRACTED]
+- [[tile()]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
 - [[usePlayerActive()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useReverb()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_42

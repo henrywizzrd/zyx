@@ -1,60 +1,66 @@
 ---
 type: community
-members: 47
+members: 53
 ---
 
 # Community 26
 
-**Members:** 47 nodes
+**Members:** 53 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_1]] - code - src/screens/VinylPlayer.tsx
-- [[CoverGradient]] - code - src/theme/coverGradient.ts
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_1]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE]] - code - src/screens/VinylPlayer.tsx
-- [[PauseGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[PlayGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[PlayPauseGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[PlayerIcons.tsx]] - code - src/components/PlayerIcons.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[Shape()]] - code - src/components/PlayerIcons.tsx
-- [[SkipGlyph()]] - code - src/components/PlayerIcons.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[bar()_1]] - code - src/components/PlayerIcons.tsx
-- [[build()_2]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem_3]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ref_shopify_react_native_skia]] - concept
-- [[ring()_1]] - code - src/screens/VinylPlayer.tsx
-- [[styles_44]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[tri()]] - code - src/components/PlayerIcons.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
+- [[dot-body()]] - code - src/components/ActionSheet.tsx
+- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
+- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
+- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
+- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
+- [[dot-openConfirm()]] - code - src/components/ActionSheet.tsx
+- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
+- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
+- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
+- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
+- [[dot-toast()]] - code - src/components/ActionSheet.tsx
+- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
+- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
+- [[Box]] - code - src/components/LibraryView.tsx
+- [[Cell()_1]] - code - src/components/LibraryView.tsx
+- [[Confirm]] - code - src/components/ActionSheet.tsx
+- [[Content]] - code - src/components/ActionSheet.tsx
+- [[Ctx_1]] - code - src/components/ActionSheet.tsx
+- [[CustomBody]] - code - src/components/ActionSheet.tsx
+- [[ExtraAction]] - code - src/components/ActionSheet.tsx
+- [[Header]] - code - src/components/ActionSheet.tsx
+- [[IconName]] - code - src/components/ActionSheet.tsx
+- [[Input]] - code - src/components/ActionSheet.tsx
+- [[LibraryLayout]] - code - src/theme/types.ts
+- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
+- [[LibraryViewBody()]] - code - src/components/LibraryView.tsx
+- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
+- [[PopGrab()]] - code - src/components/kit/Popup.tsx
+- [[PopLook]] - code - src/components/kit/Popup.tsx
+- [[PopSwitch()]] - code - src/components/kit/Popup.tsx
+- [[PopWords()]] - code - src/components/kit/Popup.tsx
+- [[SPRING_3]] - code - src/components/ActionSheet.tsx
+- [[SheetAction]] - code - src/components/ActionSheet.tsx
+- [[SheetColors]] - code - src/components/ActionSheet.tsx
+- [[SheetContext]] - code - src/components/ActionSheet.tsx
+- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
+- [[Sort_1]] - code - src/components/LibraryView.tsx
+- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
+- [[ViewItem]] - code - src/components/LibraryView.tsx
+- [[WordsRow()]] - code - src/components/ActionSheet.tsx
+- [[getToastImpl()]] - code - src/components/toastBridge.ts
+- [[goArtist()]] - code - src/components/ActionSheet.tsx
+- [[headerOf()]] - code - src/components/ActionSheet.tsx
+- [[mainArtist()]] - code - src/components/ActionSheet.tsx
+- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
+- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
+- [[onUpdate()]] - code - src/components/ActionSheet.tsx
+- [[place()_1]] - code - src/components/LibraryView.tsx
+- [[setToastImpl()]] - code - src/components/toastBridge.ts
+- [[styles_52]] - code - src/components/ActionSheet.tsx
+- [[styles_53]] - code - src/components/LibraryView.tsx
+- [[toastBridge.ts]] - code - src/components/toastBridge.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -64,42 +70,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 19]]
-- 17 edges to [[_COMMUNITY_Community 2]]
-- 15 edges to [[_COMMUNITY_Community 3]]
-- 8 edges to [[_COMMUNITY_Community 56]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 7 edges to [[_COMMUNITY_Community 87]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 68]]
-- 4 edges to [[_COMMUNITY_Community 10]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 139]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 26 edges to [[_COMMUNITY_Community 0]]
+- 21 edges to [[_COMMUNITY_Community 24]]
+- 13 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 25]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 2]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 12]]
 - 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 18 communities
-- [[ref_shopify_react_native_skia]] - degree 28, connects to 16 communities
-- [[VinylPlayer]] - degree 23, connects to 6 communities
-- [[PlayerIcons.tsx]] - degree 21, connects to 6 communities
-- [[PlayPauseGlyph()]] - degree 16, connects to 4 communities
+- [[ActionSheet.tsx]] - degree 116, connects to 29 communities
+- [[ActionSheetProvider()]] - degree 24, connects to 10 communities
+- [[toastBridge.ts]] - degree 14, connects to 10 communities
+- [[LibraryView.tsx]] - degree 23, connects to 7 communities
+- [[PopLook]] - degree 5, connects to 3 communities

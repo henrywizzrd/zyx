@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 107"
+community: "Community 68"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_68
 ---
 
 # text()
@@ -15,4 +15,4 @@ tags:
 - [[dot-paintCard()]] - `calls` [EXTRACTED]
 - [[globeTexture.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_68

@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 53"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_53
 ---
 
 # pages.tsx
 
 ## Connections
-- [[APath_1]] - `contains` [EXTRACTED]
+- [[APath]] - `contains` [EXTRACTED]
 - [[Band]] - `contains` [EXTRACTED]
 - [[Bands()]] - `contains` [EXTRACTED]
 - [[Cassette()]] - `imports` [EXTRACTED]
@@ -33,6 +33,7 @@ tags:
 - [[LeftSong()]] - `contains` [EXTRACTED]
 - [[PAGE_H]] - `contains` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[Room.tsx]] - `imports_from` [EXTRACTED]
 - [[SleepOff()]] - `contains` [EXTRACTED]
 - [[SleepPage()]] - `contains` [EXTRACTED]
 - [[SleepTimer]] - `imports` [EXTRACTED]
@@ -41,11 +42,10 @@ tags:
 - [[Tap()]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
-- [[TapeTime()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word()_1]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
-- [[at()_3]] - `contains` [EXTRACTED]
+- [[at()_2]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
 - [[clock()_1]] - `contains` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
@@ -68,11 +68,11 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_64]] - `contains` [EXTRACTED]
+- [[styles_80]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_53

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 16"
+community: "Community 21"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_21
 ---
 
 # ref_assets_app_icons_previews_yellow_png
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[appIcons.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_16
+#graphify/concept #graphify/EXTRACTED #community/Community_21

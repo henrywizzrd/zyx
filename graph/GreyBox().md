@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 3"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_3
 ---
 
 # GreyBox()
@@ -17,4 +17,4 @@ tags:
 - [[Img.tsx]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_3

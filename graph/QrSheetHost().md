@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 92"
+community: "Community 24"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_24
 ---
 
 # QrSheetHost()
@@ -17,4 +17,4 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[useOpen()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_24

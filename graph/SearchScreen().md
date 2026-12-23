@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 18"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_18
 ---
 
 # SearchScreen()
@@ -18,7 +18,7 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GenreTile()]] - `calls` [EXTRACTED]
 - [[Image()]] - `calls` [EXTRACTED]
-- [[MaskedView_2]] - `calls` [EXTRACTED]
+- [[MaskedView_1]] - `calls` [EXTRACTED]
 - [[Pulse()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchFocus()]] - `calls` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_18

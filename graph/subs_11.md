@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/alexEyes.ts"
+source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 41"
-location: "L16"
+community: "Community 43"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_43
 ---
 
 # subs
 
 ## Connections
-- [[alexEyes.ts]] - `contains` [EXTRACTED]
+- [[AlexMessage.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_43

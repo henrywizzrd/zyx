@@ -1,50 +1,54 @@
 ---
 type: community
-members: 37
+members: 41
 ---
 
 # Community 38
 
-**Members:** 37 nodes
+**Members:** 41 nodes
 
 ## Members
-- [[AMBIENT_PRESETS]] - code - src/theme/presets.ts
-- [[AccentId]] - code - src/theme/accents.ts
-- [[AmbientPresetId]] - code - src/theme/presets.ts
-- [[BackgroundType]] - code - src/theme/types.ts
-- [[CartoonBg]] - code - src/theme/types.ts
-- [[DockMode]] - code - src/theme/types.ts
-- [[DockPosition]] - code - src/theme/types.ts
-- [[GlassMaterial]] - code - src/components/glass/materials.ts
-- [[HaloBg]] - code - src/theme/types.ts
-- [[Language]] - code - src/i18n/strings.ts
-- [[LensMaterial]] - code - src/components/glass/materials.ts
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LyricLook]] - code - src/theme/types.ts
-- [[PRESETS]] - code - src/theme/presets.ts
-- [[PRESET_ORDER]] - code - src/theme/presets.ts
-- [[Palette]] - code - src/theme/presets.ts
-- [[PlayerLook]] - code - src/theme/types.ts
-- [[PopSettings]] - code - src/theme/pop.ts
-- [[Position]] - code - src/theme/types.ts
-- [[Side]] - code - src/theme/types.ts
-- [[SmokeTone]] - code - src/theme/smokeTones.ts
-- [[Theme]] - code - src/theme/types.ts
-- [[ThemeArt()]] - code - src/components/ThemeArt.tsx
-- [[ThemeArt.tsx]] - code - src/components/ThemeArt.tsx
-- [[ThemeContextValue]] - code - src/theme/ThemeProvider.tsx
-- [[ThemePresetId]] - code - src/theme/presets.ts
-- [[UiStyle]] - code - src/theme/types.ts
-- [[_DockModeNote]] - code - src/theme/types.ts
-- [[defaultTheme]] - code - src/theme/defaultTheme.ts
-- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
-- [[en]] - code - src/i18n/strings.ts
-- [[face()_2]] - code - src/screens/ThemeStudioScreen.tsx
-- [[flake()_1]] - code - src/components/ThemeArt.tsx
-- [[presets.ts]] - code - src/theme/presets.ts
-- [[strings.ts]] - code - src/i18n/strings.ts
-- [[types.ts]] - code - src/theme/types.ts
-- [[vi]] - code - src/i18n/strings.ts
+- [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
+- [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
+- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
+- [[BEANS]] - code - src/theme/effects/beans.ts
+- [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
+- [[BEAN_SVG]] - code - src/theme/effects/beans.ts
+- [[Canvas]] - code - src/theme/effects/ocean.ts
+- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
+- [[Layer()]] - code - src/theme/effects/Ambient.tsx
+- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
+- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[PETAL_COLORS]] - code - src/theme/effects/Ambient.tsx
+- [[RunningContext]] - code - src/theme/effects/Ambient.tsx
+- [[SHOWER_LEVELS]] - code - src/theme/effects/Ambient.tsx
+- [[SMOOTH]] - code - src/theme/effects/Ambient.tsx
+- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
+- [[Sheet]] - code - src/theme/effects/Ambient.tsx
+- [[SmokeSky()]] - code - src/theme/effects/Ambient.tsx
+- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
+- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
+- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
+- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
+- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
+- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
+- [[beans.ts]] - code - src/theme/effects/beans.ts
+- [[clockBase]] - code - src/theme/effects/Ambient.tsx
+- [[getStarSprites()]] - code - src/theme/effects/Ambient.tsx
+- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
+- [[rnd()_1]] - code - src/theme/effects/Ambient.tsx
+- [[scaled()]] - code - src/theme/effects/Ambient.tsx
+- [[sharedClock]] - code - src/theme/effects/Ambient.tsx
+- [[sheetCache]] - code - src/theme/effects/Ambient.tsx
+- [[slowClock]] - code - src/theme/effects/Ambient.tsx
+- [[smokeAcc]] - code - src/theme/effects/Ambient.tsx
+- [[smokeTime]] - code - src/theme/effects/Ambient.tsx
+- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
+- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
+- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -54,36 +58,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 35]]
-- 12 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 17]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 134]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 4 edges to [[_COMMUNITY_Community 86]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 72]]
+- 12 edges to [[_COMMUNITY_Community 1]]
+- 11 edges to [[_COMMUNITY_Community 82]]
+- 9 edges to [[_COMMUNITY_Community 64]]
+- 8 edges to [[_COMMUNITY_Community 122]]
+- 5 edges to [[_COMMUNITY_Community 130]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 24]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 56]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 106]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 67]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 76]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 68]]
+- 2 edges to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 - 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[types.ts]] - degree 59, connects to 18 communities
-- [[presets.ts]] - degree 18, connects to 8 communities
-- [[Palette]] - degree 9, connects to 5 communities
-- [[strings.ts]] - degree 9, connects to 5 communities
-- [[Theme]] - degree 17, connects to 4 communities
+- [[useScreenSize()]] - degree 78, connects to 29 communities
+- [[Ambient.tsx]] - degree 76, connects to 16 communities
+- [[SmokeSky()]] - degree 9, connects to 4 communities
+- [[OceanCanvas()]] - degree 9, connects to 2 communities
+- [[Canvas]] - degree 7, connects to 2 communities

@@ -1,22 +1,19 @@
 ---
-source_file: "src/data/blackbox.ts"
+source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 105"
-location: "L50"
+community: "Community 11"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_105
+  - community/Community_11
 ---
 
 # send()
 
 ## Connections
-- [[blackBoxSnapshot()]] - `calls` [EXTRACTED]
-- [[blackbox.ts]] - `contains` [EXTRACTED]
-- [[logToText()]] - `calls` [EXTRACTED]
-- [[reportPreviousRun()]] - `calls` [EXTRACTED]
-- [[scrubLog()]] - `calls` [EXTRACTED]
-- [[skipReport()]] - `calls` [EXTRACTED]
+- [[ChatPanel()]] - `contains` [EXTRACTED]
+- [[impactAsync()]] - `calls` [EXTRACTED]
+- [[sendMessage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_105
+#graphify/code #graphify/EXTRACTED #community/Community_11

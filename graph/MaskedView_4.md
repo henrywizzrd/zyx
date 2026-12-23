@@ -1,18 +1,17 @@
 ---
-source_file: "src/components/Glass.tsx"
+source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 14"
-location: "L11"
+community: "Community 25"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_25
 ---
 
 # MaskedView
 
 ## Connections
-- [[ArtSlab()]] - `calls` [EXTRACTED]
-- [[Glass.tsx]] - `contains` [EXTRACTED]
+- [[LibraryScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_25

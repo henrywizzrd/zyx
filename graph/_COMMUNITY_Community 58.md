@@ -8,37 +8,37 @@ members: 31
 **Members:** 31 nodes
 
 ## Members
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_2]] - code - src/music/spotifyImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[norm()_2]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[report()_2]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_1]] - code - src/music/spotifyImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
-- [[worker()_1]] - code - src/music/spotifyImport.ts
+- [[dot-key()]] - code - src/components/deck/look.ts
+- [[dot-keyFace()]] - code - src/components/deck/look.ts
+- [[dot-keyInk()]] - code - src/components/deck/look.ts
+- [[dot-lamp()]] - code - src/components/deck/look.ts
+- [[Airplay]] - code - src/components/deck/OutputChip.tsx
+- [[CASS_H]] - code - src/components/deck/Cassette.tsx
+- [[CASS_W]] - code - src/components/deck/Cassette.tsx
+- [[Cassette()]] - code - src/components/deck/Cassette.tsx
+- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
+- [[DeckLook]] - code - src/components/deck/look.ts
+- [[HUBS]] - code - src/components/deck/Cassette.tsx
+- [[Hub]] - code - src/components/deck/Cassette.tsx
+- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
+- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
+- [[Reels]] - code - src/components/deck/Cassette.tsx
+- [[Route]] - code - src/components/deck/OutputChip.tsx
+- [[Screw()]] - code - src/components/deck/Cassette.tsx
+- [[Shell]] - code - src/components/deck/Cassette.tsx
+- [[TEETH]] - code - src/components/deck/Cassette.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[airplay()]] - code - src/components/deck/OutputChip.tsx
+- [[bar()_3]] - code - src/components/deck/look.ts
+- [[deckLook()]] - code - src/components/deck/look.ts
+- [[f()_6]] - code - src/components/deck/look.ts
+- [[hsl()_1]] - code - src/components/deck/look.ts
+- [[hueOf()]] - code - src/components/deck/look.ts
+- [[look.ts]] - code - src/components/deck/look.ts
+- [[phone()]] - code - src/components/deck/OutputChip.tsx
+- [[ref_react_airplay]] - concept
+- [[strand()]] - code - src/components/deck/Cassette.tsx
+- [[styles_85]] - code - src/components/deck/Cassette.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,19 +48,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 20]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 13 edges to [[_COMMUNITY_Community 0]]
+- 9 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 9 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 4 communities
-- [[matchAll()]] - degree 6, connects to 2 communities
-- [[score()_1]] - degree 6, connects to 1 community
-- [[fetchEmbed()]] - degree 4, connects to 1 community
+- [[look.ts]] - degree 21, connects to 10 communities
+- [[Cassette.tsx]] - degree 22, connects to 5 communities
+- [[DeckLook]] - degree 8, connects to 5 communities
+- [[OutputChip.tsx]] - degree 16, connects to 4 communities
+- [[TapePage()]] - degree 6, connects to 4 communities

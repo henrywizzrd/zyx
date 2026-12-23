@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/onboarding/Flow.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 44"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_44
 ---
 
 # WelcomeStep()
@@ -19,8 +19,8 @@ tags:
 - [[Text()]] - `calls` [EXTRACTED]
 - [[WelcomeFrame()]] - `calls` [EXTRACTED]
 - [[dotText()]] - `calls` [EXTRACTED]
-- [[go()_3]] - `contains` [EXTRACTED]
+- [[go()]] - `contains` [EXTRACTED]
 - [[useDot()]] - `calls` [EXTRACTED]
 - [[useWelcomeScale()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_44

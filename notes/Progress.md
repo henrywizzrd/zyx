@@ -2,7 +2,7 @@
 
 ## Where it stands (2026-12-23, evening)
 
-- `lab` is at `8d4be3e4`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
+- `lab` is at `3fba2cfa`, everything is pushed (2026-12-23). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Minimal, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame, Minimal.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
@@ -20,6 +20,13 @@
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23: Reverb, free speed, and the effects that stuck
+
+- `637e70f3`, all in `src/player/fxEngine.ts`, from the owner's logs. (1) A new pick while a dip or a hand-over was running left the volume at 30 %, the speed unapplied or the effects silent: `heard()` now decides if the song is live in the effects, not `engineOn()`, and `cancelDip()` also stops a dip that has just begun. (2) Crackle: react-native-audio-api turns every block of 128 samples over full scale down on its own; `limiter()` (a wave shaper before the output) rounds peaks off, and Underwater is quieter. (3) The next song started with 1 to 1.5 s of plain sound: `hold()` keeps the main player silent for up to 1.2 s.
+- `8f14b653`: speed is a number, 0.5x to 2x in steps of 0.05 (key `zyx:fxRate`, the old names are read once). `Scale.tsx` got `min`, `marks` and `locked`; `DetentSlider.tsx` and the old body of `SoundSheet.tsx` are gone. The main player takes the new speed half way through the glide, so the two stay together.
+- `3fba2cfa`: Reverb (`src/components/deck/Room.tsx`, state `zyx:reverb`, 0.5 to 4.5 s) took the place of 8D among the keys; 8D is a flat button next to Crossfade and Sleep. Its tail is made in slices (`roomImpulse`) and swapped with a fade. Silent while Hall or Underwater is on. Longer tails cost memory traffic and battery: 4.5 s is a choice, not a limit.
+- Checked: the real engine against a fake library (random taps, song changes), peaks on synthetic loud songs, web build in the styles. Not heard on a phone yet: Reverb at both ends, 0.5x and 2x, load on the S21 FE, Underwater with a bass-heavy song.
 
 ### 2026-12-23: crossfade length, sleep scale
 

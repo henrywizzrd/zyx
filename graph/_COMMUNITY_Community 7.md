@@ -1,90 +1,94 @@
 ---
 type: community
-members: 77
+members: 81
 ---
 
 # Community 7
 
-**Members:** 77 nodes
+**Members:** 81 nodes
 
 ## Members
-- [[dot-focus()]] - code - src/components/feed/InlineComments.tsx
-- [[dot-showAll()]] - code - src/components/feed/InlineComments.tsx
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[Attachment]] - code - src/data/social.ts
-- [[BURST_IN]] - code - src/components/feed/LoopPost.tsx
-- [[COUNT_IN]] - code - src/components/feed/LoopPost.tsx
-- [[Comment]] - code - src/data/community.ts
-- [[CommentsPopup.tsx]] - code - src/components/CommentsPopup.tsx
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[InlineComments.tsx]] - code - src/components/feed/InlineComments.tsx
-- [[InlineHandle]] - code - src/components/feed/InlineComments.tsx
-- [[LoopPost.tsx]] - code - src/components/feed/LoopPost.tsx
-- [[MaskView_2]] - code - src/components/feed/LoopPost.tsx
-- [[NeedAccount]] - code - src/data/community.ts
-- [[Patch]] - code - src/data/community.ts
-- [[Post]] - code - src/data/social.ts
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[ProfileCard]] - code - src/data/community.ts
-- [[SharedPlaylist]] - code - src/data/community.ts
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[ThreadComment]] - code - src/data/community.ts
-- [[UserRow]] - code - src/data/community.ts
-- [[addComment()]] - code - src/data/community.ts
-- [[addReply()]] - code - src/data/community.ts
-- [[cache_5]] - code - src/components/feed/InlineComments.tsx
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[community.ts]] - code - src/data/community.ts
-- [[coverCache]] - code - src/data/community.ts
-- [[deleteComment()]] - code - src/data/community.ts
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[fetchCommentTree()]] - code - src/data/community.ts
-- [[fetchComments()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[findByCode()]] - code - src/data/community.ts
-- [[findSharedPlaylist()]] - code - src/data/community.ts
-- [[getMyFollowers()]] - code - src/data/community.ts
-- [[getPlaylist()]] - code - src/data/db.ts
-- [[getProfileCard()]] - code - src/data/community.ts
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[like()_1]] - code - src/components/PostCard.tsx
-- [[listeners_6]] - code - src/data/community.ts
-- [[load()_2]] - code - src/components/CommentsPopup.tsx
-- [[load()_3]] - code - src/components/feed/InlineComments.tsx
-- [[load()_4]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[nameOf()_2]] - code - src/data/community.ts
-- [[notchPath()_1]] - code - src/components/feed/LoopPost.tsx
-- [[onCode()]] - code - src/components/QrScanner.tsx
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[pulse()_1]] - code - src/components/TicketPost.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[remove()]] - code - src/components/CommentsPopup.tsx
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[requireAccount()]] - code - src/data/community.ts
-- [[sb()_9]] - code - src/data/community.ts
-- [[searchUsers()]] - code - src/data/community.ts
-- [[send()_3]] - code - src/components/CommentsPopup.tsx
-- [[send()_4]] - code - src/components/feed/InlineComments.tsx
-- [[setCommentLike()]] - code - src/data/community.ts
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[sharedPlaylistCover()]] - code - src/data/community.ts
-- [[soon()]] - code - src/components/PostCard.tsx
-- [[styles_87]] - code - src/components/CommentsPopup.tsx
-- [[styles_88]] - code - src/components/feed/InlineComments.tsx
-- [[styles_89]] - code - src/components/feed/LoopPost.tsx
-- [[styles_90]] - code - src/components/PostCard.tsx
-- [[subs_21]] - code - src/data/readPosts.ts
-- [[timeAgo()]] - code - src/data/social.ts
-- [[useAttachCover()]] - code - src/components/feed/LoopPost.tsx
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
-- [[usePostRead()]] - code - src/data/readPosts.ts
-- [[withAlpha()_2]] - code - src/components/PostCard.tsx
+- [[Avatar()_1]] - code - src/screens/WrapScreen.tsx
+- [[Bars()]] - code - src/screens/WrapScreen.tsx
+- [[Boarding()]] - code - src/screens/WrapScreen.tsx
+- [[Cabin()]] - code - src/screens/WrapScreen.tsx
+- [[Cloud()]] - code - src/screens/WrapScreen.tsx
+- [[CloudLane()]] - code - src/screens/WrapScreen.tsx
+- [[CountUp()]] - code - src/screens/WrapScreen.tsx
+- [[D()]] - code - src/screens/WrapScreen.tsx
+- [[Destinations()]] - code - src/screens/WrapScreen.tsx
+- [[DotLine()]] - code - src/screens/WrapScreen.tsx
+- [[EASE]] - code - src/screens/WrapScreen.tsx
+- [[Field()_1]] - code - src/screens/WrapScreen.tsx
+- [[FlyLetter()]] - code - src/screens/WrapScreen.tsx
+- [[Flyover()]] - code - src/screens/WrapScreen.tsx
+- [[Gap()_1]] - code - src/screens/WrapScreen.tsx
+- [[In()]] - code - src/screens/WrapScreen.tsx
+- [[Lab()]] - code - src/screens/WrapScreen.tsx
+- [[LandCtx]] - code - src/screens/WrapScreen.tsx
+- [[Landed()]] - code - src/screens/WrapScreen.tsx
+- [[LandedWord()]] - code - src/screens/WrapScreen.tsx
+- [[MANUAL]] - code - src/screens/WrapScreen.tsx
+- [[MONTHS]] - code - src/screens/WrapScreen.tsx
+- [[MONTH_NAMES]] - code - src/screens/WrapScreen.tsx
+- [[MostFlown()]] - code - src/screens/WrapScreen.tsx
+- [[Origin_1]] - code - src/screens/WrapScreen.tsx
+- [[P_DOTS]] - code - src/screens/WrapScreen.tsx
+- [[P_GLASS]] - code - src/screens/WrapScreen.tsx
+- [[P_LOGO]] - code - src/screens/WrapScreen.tsx
+- [[P_TAIL_END]] - code - src/screens/WrapScreen.tsx
+- [[P_WINS]] - code - src/screens/WrapScreen.tsx
+- [[Pal_2]] - code - src/screens/WrapScreen.tsx
+- [[PalCtx]] - code - src/screens/WrapScreen.tsx
+- [[Pic()_2]] - code - src/screens/WrapScreen.tsx
+- [[PlaneArt]] - code - src/screens/WrapScreen.tsx
+- [[Puff()]] - code - src/screens/WrapScreen.tsx
+- [[Route()]] - code - src/screens/WrapScreen.tsx
+- [[ScreenC]] - code - src/screens/WrapScreen.tsx
+- [[Split()]] - code - src/screens/WrapScreen.tsx
+- [[Story()]] - code - src/screens/WrapScreen.tsx
+- [[TapHint()]] - code - src/screens/WrapScreen.tsx
+- [[TurnCtx]] - code - src/screens/WrapScreen.tsx
+- [[Turns]] - code - src/screens/WrapScreen.tsx
+- [[WEEKDAYS]] - code - src/screens/WrapScreen.tsx
+- [[Well()]] - code - src/screens/WrapScreen.tsx
+- [[Wind()]] - code - src/screens/WrapScreen.tsx
+- [[WindowSeat()]] - code - src/screens/WrapScreen.tsx
+- [[WrapData]] - code - src/data/db.ts
+- [[WrapHost()]] - code - src/screens/WrapScreen.tsx
+- [[WrapScreen.tsx]] - code - src/screens/WrapScreen.tsx
+- [[artistCode()]] - code - src/screens/WrapScreen.tsx
+- [[classOf()]] - code - src/screens/WrapScreen.tsx
+- [[clockRow()]] - code - src/screens/WrapScreen.tsx
+- [[closeWrap()]] - code - src/screens/WrapScreen.tsx
+- [[code()]] - code - src/screens/WrapScreen.tsx
+- [[cycle()]] - code - src/screens/WrapScreen.tsx
+- [[date()]] - code - src/screens/WrapScreen.tsx
+- [[dur()]] - code - src/screens/WrapScreen.tsx
+- [[durWords()]] - code - src/screens/WrapScreen.tsx
+- [[handle()]] - code - src/screens/WrapScreen.tsx
+- [[io3()]] - code - src/screens/WrapScreen.tsx
+- [[longDay()]] - code - src/screens/WrapScreen.tsx
+- [[makePal()]] - code - src/screens/WrapScreen.tsx
+- [[num()_1]] - code - src/screens/WrapScreen.tsx
+- [[open()_9]] - code - src/components/WrapPill.tsx
+- [[openWrap()]] - code - src/screens/WrapScreen.tsx
+- [[out3()]] - code - src/screens/WrapScreen.tsx
+- [[partOfDay()]] - code - src/screens/WrapScreen.tsx
+- [[peakOf()]] - code - src/screens/WrapScreen.tsx
+- [[rankColors()]] - code - src/screens/WrapScreen.tsx
+- [[seg()_4]] - code - src/screens/WrapScreen.tsx
+- [[setState()]] - code - src/screens/WrapScreen.tsx
+- [[shortDate()]] - code - src/screens/WrapScreen.tsx
+- [[spark()]] - code - src/screens/WrapScreen.tsx
+- [[stat()]] - code - src/screens/WrapScreen.tsx
+- [[state_2]] - code - src/screens/WrapScreen.tsx
+- [[subs_22]] - code - src/screens/WrapScreen.tsx
+- [[useLand()]] - code - src/screens/WrapScreen.tsx
+- [[usePal()_1]] - code - src/screens/WrapScreen.tsx
+- [[useRoomy()]] - code - src/screens/WrapScreen.tsx
+- [[useWrapState()]] - code - src/screens/WrapScreen.tsx
+- [[wrapYear()]] - code - src/screens/WrapScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -94,49 +98,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 68 edges to [[_COMMUNITY_Community 9]]
-- 26 edges to [[_COMMUNITY_Community 30]]
-- 20 edges to [[_COMMUNITY_Community 10]]
-- 17 edges to [[_COMMUNITY_Community 6]]
-- 15 edges to [[_COMMUNITY_Community 1]]
-- 15 edges to [[_COMMUNITY_Community 2]]
-- 14 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 93]]
-- 12 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 13]]
-- 8 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 95]]
-- 6 edges to [[_COMMUNITY_Community 110]]
-- 6 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 11]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 59]]
-- 4 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 57]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 10 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[LoopPost.tsx]] - degree 71, connects to 23 communities
-- [[PostCard.tsx]] - degree 68, connects to 22 communities
-- [[CommentsPopup.tsx]] - degree 47, connects to 18 communities
-- [[community.ts]] - degree 64, connects to 15 communities
-- [[InlineComments.tsx]] - degree 36, connects to 12 communities
+- [[WrapScreen.tsx]] - degree 102, connects to 16 communities
+- [[WrapHost()]] - degree 10, connects to 3 communities
+- [[Cabin()]] - degree 28, connects to 2 communities
+- [[wrapYear()]] - degree 4, connects to 2 communities
+- [[WrapData]] - degree 3, connects to 2 communities

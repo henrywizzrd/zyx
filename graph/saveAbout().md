@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/about.ts"
 type: "code"
-community: "Community 37"
+community: "Community 47"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_47
 ---
 
 # saveAbout()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[Flow.tsx]] - `imports` [EXTRACTED]
 - [[about.ts]] - `contains` [EXTRACTED]
-- [[finish()_3]] - `calls` [EXTRACTED]
+- [[finish()_2]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[pushAbout()]] - `calls` [EXTRACTED]
 - [[setCountry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_47

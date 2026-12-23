@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 34"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_34
 ---
 
 # FireplacePlayer.tsx
@@ -21,7 +21,7 @@ tags:
 - [[CloseZone()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[Door()]] - `contains` [EXTRACTED]
-- [[FACE()]] - `contains` [EXTRACTED]
+- [[FACE()_2]] - `contains` [EXTRACTED]
 - [[FB]] - `contains` [EXTRACTED]
 - [[FLAME]] - `contains` [EXTRACTED]
 - [[FRONT]] - `contains` [EXTRACTED]
@@ -75,7 +75,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
-- [[styles_45]] - `contains` [EXTRACTED]
+- [[styles_70]] - `contains` [EXTRACTED]
 - [[tear()]] - `contains` [EXTRACTED]
 - [[useLyrics()]] - `imports` [EXTRACTED]
 - [[useNow()]] - `contains` [EXTRACTED]
@@ -85,4 +85,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_34

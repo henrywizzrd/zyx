@@ -1,21 +1,19 @@
 ---
 type: community
-members: 8
+members: 6
 ---
 
 # Community 133
 
-**Members:** 8 nodes
+**Members:** 6 nodes
 
 ## Members
-- [[Branch]] - code - src/theme/effects/snowflakes.ts
-- [[FLAKE_SVGS]] - code - src/theme/effects/snowflakes.ts
-- [[arm()]] - code - src/theme/effects/snowflakes.ts
-- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
-- [[f()_3]] - code - src/theme/effects/snowflakes.ts
-- [[flake()]] - code - src/theme/effects/snowflakes.ts
-- [[hexagon()]] - code - src/theme/effects/snowflakes.ts
-- [[snowflakes.ts]] - code - src/theme/effects/snowflakes.ts
+- [[applyOnLeave()]] - code - src/data/appIcons.ts
+- [[currentAppIcon()]] - code - src/data/appIcons.ts
+- [[nativeIcon()]] - code - src/data/appIcons.ts
+- [[parseWordIcon()]] - code - src/data/appIcons.ts
+- [[setAppIcon()]] - code - src/data/appIcons.ts
+- [[useIconNow()]] - code - src/components/SettingsLook.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,11 +23,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 76]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 5 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[drawFlake()]] - degree 5, connects to 3 communities
-- [[snowflakes.ts]] - degree 9, connects to 2 communities
-- [[FLAKE_SVGS]] - degree 3, connects to 2 communities
+- [[currentAppIcon()]] - degree 6, connects to 4 communities
+- [[setAppIcon()]] - degree 6, connects to 4 communities
+- [[parseWordIcon()]] - degree 5, connects to 4 communities
+- [[useIconNow()]] - degree 5, connects to 2 communities
+- [[applyOnLeave()]] - degree 3, connects to 2 communities

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/HomeMini.tsx"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
 community: "Community 34"
-location: "L314"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # drop()
 
 ## Connections
-- [[EditHome()]] - `contains` [EXTRACTED]
+- [[candle()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_34

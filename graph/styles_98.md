@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Img.tsx"
+source_file: "src/components/TopCluster.tsx"
 type: "code"
-community: "Community 9"
-location: "L40"
+community: "Community 80"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_80
 ---
 
 # styles
 
 ## Connections
-- [[Img.tsx]] - `contains` [EXTRACTED]
+- [[TopCluster.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_80

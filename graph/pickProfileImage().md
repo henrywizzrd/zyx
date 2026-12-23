@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
-- [[pick()_8]] - `calls` [EXTRACTED]
+- [[pick()_9]] - `calls` [EXTRACTED]
 - [[profile.ts]] - `contains` [EXTRACTED]
 - [[ref_expo_image_picker]] - `imports_from` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]

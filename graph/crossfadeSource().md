@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 111"
-location: "L244"
+community: "Community 4"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_4
 ---
 
 # crossfadeSource()
@@ -19,6 +19,6 @@ tags:
 - [[glideTo()]] - `calls` [EXTRACTED]
 - [[reopen()]] - `calls` [EXTRACTED]
 - [[streamSource()]] - `calls` [EXTRACTED]
-- [[sync()]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_4

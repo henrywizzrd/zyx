@@ -1,42 +1,41 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 62
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[ENDS]] - code - src/screens/RoomScreen.tsx
-- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
-- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
-- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
-- [[Pane]] - code - src/screens/RoomScreen.tsx
-- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
-- [[Room]] - code - src/data/rooms.ts
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
-- [[SPOTS_1]] - code - src/screens/RoomScreen.tsx
-- [[Skin_1]] - code - src/screens/RoomScreen.tsx
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
-- [[hostControl()]] - code - src/data/rooms.ts
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[landDockStrip()]] - code - src/components/layout.ts
-- [[nearest()_1]] - code - src/screens/RoomScreen.tsx
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[playClock]] - code - src/player/PlayerProvider.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[song()]] - code - src/screens/RoomScreen.tsx
-- [[styles_81]] - code - src/screens/RoomScreen.tsx
+- [[ACCENTS]] - code - src/theme/accents.ts
+- [[ACircle]] - code - src/screens/HaloPlayer.tsx
+- [[APath_1]] - code - src/screens/HaloPlayer.tsx
+- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
+- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
+- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
+- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
+- [[MOVE_3]] - code - src/screens/HaloPlayer.tsx
+- [[MaskedView_8]] - code - src/screens/HaloPlayer.tsx
+- [[MiniLine()]] - code - src/components/AppleDock.tsx
+- [[Ring]] - code - src/screens/HaloPlayer.tsx
+- [[TimeText]] - code - src/screens/HaloPlayer.tsx
+- [[c()]] - code - src/theme/skin.ts
+- [[corner()]] - code - src/screens/HaloPlayer.tsx
+- [[fmt()_5]] - code - src/screens/HaloPlayer.tsx
+- [[material()]] - code - src/theme/skin.ts
+- [[onInk()]] - code - src/screens/HaloPlayer.tsx
+- [[rgb()_1]] - code - src/theme/skin.ts
+- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
+- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
+- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
+- [[round()]] - code - src/screens/HaloPlayer.tsx
+- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
+- [[skinPalette()]] - code - src/theme/skin.ts
+- [[styles_93]] - code - src/screens/HaloPlayer.tsx
+- [[usePal()]] - code - src/screens/HaloPlayer.tsx
+- [[useProgress()]] - code - src/player/PlayerProvider.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,46 +45,46 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 22 edges to [[_COMMUNITY_Community 6]]
-- 13 edges to [[_COMMUNITY_Community 64]]
-- 13 edges to [[_COMMUNITY_Community 10]]
-- 9 edges to [[_COMMUNITY_Community 2]]
+- 12 edges to [[_COMMUNITY_Community 42]]
+- 12 edges to [[_COMMUNITY_Community 29]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 15]]
+- 11 edges to [[_COMMUNITY_Community 2]]
 - 8 edges to [[_COMMUNITY_Community 57]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 21]]
-- 6 edges to [[_COMMUNITY_Community 80]]
-- 5 edges to [[_COMMUNITY_Community 124]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 4 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 2 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 55]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 6 edges to [[_COMMUNITY_Community 46]]
+- 4 edges to [[_COMMUNITY_Community 27]]
+- 3 edges to [[_COMMUNITY_Community 109]]
+- 3 edges to [[_COMMUNITY_Community 61]]
+- 3 edges to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 53]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 7]]
 - 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 58]]
+- 1 edge to [[_COMMUNITY_Community 83]]
 - 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 88]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 72]]
 
 ## Top bridge nodes
-- [[RoomScreen.tsx]] - degree 98, connects to 31 communities
-- [[RoomScreen()]] - degree 38, connects to 18 communities
-- [[landDockStrip()]] - degree 9, connects to 7 communities
-- [[playClock]] - degree 7, connects to 6 communities
-- [[HostQueue()]] - degree 9, connects to 5 communities
+- [[HaloPlayer.tsx]] - degree 83, connects to 26 communities
+- [[HaloNowPlaying()]] - degree 33, connects to 15 communities
+- [[useProgress()]] - degree 17, connects to 8 communities
+- [[skinPalette()]] - degree 13, connects to 5 communities
+- [[usePal()]] - degree 6, connects to 3 communities

@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 28"
+community: "Community 34"
 location: "L284"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_34
 ---
 
 # along()
 
 ## Connections
-- [[FACE()]] - `calls` [EXTRACTED]
+- [[FACE()_2]] - `calls` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_34

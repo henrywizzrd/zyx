@@ -1,26 +1,23 @@
 ---
 type: community
-members: 13
+members: 10
 ---
 
 # Community 116
 
-**Members:** 13 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
-- [[authenticated]] - code
-- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[RequestableTab]] - code - src/nav/homeEvents.ts
+- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[emitTabShown()]] - code - src/nav/homeEvents.ts
+- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
+- [[libSubs]] - code - src/nav/homeEvents.ts
+- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
+- [[onTabRequest()]] - code - src/nav/homeEvents.ts
+- [[shownSubs]] - code - src/nav/homeEvents.ts
+- [[subs_2]] - code - src/nav/homeEvents.ts
+- [[tabSubs]] - code - src/nav/homeEvents.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +27,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 112]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 6]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[public]] - degree 9, connects to 4 communities
-- [[authenticated]] - degree 4, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 2 communities
-- [[public.limit_library_backup()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
+- [[homeEvents.ts]] - degree 19, connects to 7 communities
+- [[onLibraryPlaylists()]] - degree 3, connects to 1 community

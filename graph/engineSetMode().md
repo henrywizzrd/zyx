@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 98"
-location: "L305"
+community: "Community 4"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_4
 ---
 
 # engineSetMode()
@@ -15,15 +15,16 @@ tags:
 - [[alone()]] - `calls` [EXTRACTED]
 - [[applyEq()]] - `calls` [EXTRACTED]
 - [[applyMode()]] - `calls` [EXTRACTED]
-- [[audio()]] - `calls` [EXTRACTED]
+- [[audio()_1]] - `calls` [EXTRACTED]
+- [[cancelDip()]] - `calls` [EXTRACTED]
 - [[engineOn()]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[glideTo()]] - `calls` [EXTRACTED]
-- [[rampDuck()]] - `calls` [EXTRACTED]
+- [[heard()]] - `calls` [EXTRACTED]
 - [[rate()]] - `calls` [EXTRACTED]
-- [[run()_4]] - `calls` [EXTRACTED]
+- [[run()_1]] - `calls` [EXTRACTED]
 - [[stopGlide()]] - `calls` [EXTRACTED]
 - [[transition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_4

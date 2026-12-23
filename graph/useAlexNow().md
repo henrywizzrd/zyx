@@ -15,7 +15,7 @@ tags:
 - [[AlexButton()]] - `calls` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
-- [[start()_2]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 - [[useAlexSay()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_81

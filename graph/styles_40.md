@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ArtistScreen.tsx"
+source_file: "src/components/kit/CardDeck.tsx"
 type: "code"
-community: "Community 21"
-location: "L447"
+community: "Community 2"
+location: "L265"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_2
 ---
 
 # styles
 
 ## Connections
-- [[ArtistScreen.tsx]] - `contains` [EXTRACTED]
+- [[CardDeck.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_2

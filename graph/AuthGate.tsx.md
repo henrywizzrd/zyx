@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthGate.tsx"
 type: "code"
-community: "Community 37"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_44
 ---
 
 # AuthGate.tsx
@@ -19,7 +19,7 @@ tags:
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
 - [[LanguageStep()]] - `imports` [EXTRACTED]
-- [[Stage]] - `contains` [EXTRACTED]
+- [[Stage_1]] - `contains` [EXTRACTED]
 - [[WelcomeStep()]] - `imports` [EXTRACTED]
 - [[about.ts]] - `imports_from` [EXTRACTED]
 - [[auth.ts]] - `imports_from` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useSession()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_44

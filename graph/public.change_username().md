@@ -1,12 +1,12 @@
 ---
 source_file: "supabase/023_friend_code.sql"
 type: "code"
-community: "Community 116"
+community: "Community 105"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_116
+  - community/Community_105
 ---
 
 # public.change_username()
@@ -17,4 +17,4 @@ tags:
 - [[public]] - `reads_from` [EXTRACTED]
 - [[public.profiles]] - `writes_to` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_116
+#graphify/code #graphify/EXTRACTED #community/Community_105

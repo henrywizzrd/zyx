@@ -1,20 +1,17 @@
 ---
-source_file: "src/components/vibrate.ts"
+source_file: "src/components/Alex.tsx"
 type: "code"
-community: "Community 74"
-location: "L32"
+community: "Community 72"
+location: "L236"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_72
 ---
 
 # run()
 
 ## Connections
-- [[impactAsync()]] - `calls` [EXTRACTED]
-- [[notificationAsync()]] - `calls` [EXTRACTED]
-- [[selectionAsync()]] - `calls` [EXTRACTED]
-- [[vibrate.ts]] - `contains` [EXTRACTED]
+- [[AlexLive()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_72

@@ -1,23 +1,21 @@
 ---
 type: community
-members: 10
+members: 8
 ---
 
 # Community 125
 
-**Members:** 10 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[albumPlaylistId()]] - code - src/music/ytmusic.ts
-- [[artistsOf()]] - code - src/music/ytmusic.ts
-- [[collect()]] - code - src/music/ytmusic.ts
-- [[getArtist()]] - code - src/music/ytmusic.ts
-- [[getCollection()]] - code - src/music/ytmusic.ts
-- [[lastThumb()]] - code - src/music/ytmusic.ts
-- [[listCard()]] - code - src/music/ytmusic.ts
-- [[ownerOf()]] - code - src/music/ytmusic.ts
-- [[songsFrom()]] - code - src/music/ytmusic.ts
-- [[toSong()]] - code - src/music/ytmusic.ts
+- [[comment()]] - code - src/components/PostCard.tsx
+- [[isPostRead()]] - code - src/data/readPosts.ts
+- [[load()]] - code - src/data/readPosts.ts
+- [[markPostRead()]] - code - src/data/readPosts.ts
+- [[openPost()]] - code - src/components/PostCard.tsx
+- [[readPosts.ts]] - code - src/data/readPosts.ts
+- [[subs_5]] - code - src/data/readPosts.ts
+- [[usePostRead()]] - code - src/data/readPosts.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,13 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 45]]
-- 3 edges to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[lastThumb()]] - degree 9, connects to 2 communities
-- [[collect()]] - degree 5, connects to 2 communities
-- [[listCard()]] - degree 5, connects to 2 communities
-- [[getCollection()]] - degree 8, connects to 1 community
-- [[artistsOf()]] - degree 5, connects to 1 community
+- [[readPosts.ts]] - degree 10, connects to 5 communities
+- [[markPostRead()]] - degree 6, connects to 2 communities
+- [[isPostRead()]] - degree 6, connects to 1 community
+- [[comment()]] - degree 4, connects to 1 community
+- [[load()]] - degree 4, connects to 1 community

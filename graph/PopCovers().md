@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 67"
+community: "Community 24"
 location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_24
 ---
 
 # PopCovers()
@@ -15,7 +15,7 @@ tags:
 - [[ActionSheet.tsx]] - `imports` [EXTRACTED]
 - [[Piece()]] - `calls` [EXTRACTED]
 - [[Popup.tsx]] - `contains` [EXTRACTED]
-- [[clear()_2]] - `calls` [EXTRACTED]
+- [[clear()_1]] - `calls` [EXTRACTED]
 - [[renderHead()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_24

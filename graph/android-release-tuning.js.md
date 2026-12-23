@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/android-release-tuning.js"
 type: "code"
-community: "Community 131"
+community: "Community 123"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_123
 ---
 
 # android-release-tuning.js
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[app_1]] - `contains` [EXTRACTED]
 - [[fs_4]] - `contains` [EXTRACTED]
-- [[g_1]] - `contains` [EXTRACTED]
+- [[g_2]] - `contains` [EXTRACTED]
 - [[gradleFile_1]] - `contains` [EXTRACTED]
 - [[path_2]] - `contains` [EXTRACTED]
 - [[ref_fs]] - `imports_from` [EXTRACTED]
 - [[ref_path]] - `imports_from` [EXTRACTED]
 - [[rulesFile]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_123

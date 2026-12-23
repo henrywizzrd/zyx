@@ -1,21 +1,18 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 108"
-location: "L78"
+community: "Community 111"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_111
 ---
 
 # build()
 
 ## Connections
-- [[coverTint.ts]] - `contains` [EXTRACTED]
-- [[hex()]] - `calls` [EXTRACTED]
-- [[hsl()]] - `calls` [EXTRACTED]
-- [[rgba()]] - `calls` [EXTRACTED]
-- [[updateCoverTint()]] - `calls` [EXTRACTED]
+- [[donations.ts]] - `contains` [EXTRACTED]
+- [[fetchFunding()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_111

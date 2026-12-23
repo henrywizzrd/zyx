@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 107"
+community: "Community 32"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_107
+  - community/Community_32
 ---
 
 # .paintCard()
@@ -17,8 +17,8 @@ tags:
 - [[GlobeTexture]] - `method` [EXTRACTED]
 - [[Place]] - `references` [EXTRACTED]
 - [[hsl()_2]] - `calls` [EXTRACTED]
-- [[hueOf()]] - `calls` [EXTRACTED]
+- [[hueOf()_1]] - `calls` [EXTRACTED]
 - [[itemKey()]] - `calls` [EXTRACTED]
 - [[text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_107
+#graphify/code #graphify/EXTRACTED #community/Community_32

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 7"
 location: "L1031"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_7
 ---
 
 # Cabin()
@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[CloudLane()]] - `calls` [EXTRACTED]
 - [[D()]] - `calls` [EXTRACTED]
-- [[Field()]] - `calls` [EXTRACTED]
+- [[Field()_1]] - `calls` [EXTRACTED]
 - [[Gap()_1]] - `calls` [EXTRACTED]
 - [[In()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
-- [[Pic()_1]] - `calls` [EXTRACTED]
+- [[Pic()_2]] - `calls` [EXTRACTED]
 - [[PlaneArt]] - `calls` [EXTRACTED]
 - [[Puff()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
@@ -35,10 +35,10 @@ tags:
 - [[num()_1]] - `calls` [EXTRACTED]
 - [[out3()]] - `calls` [EXTRACTED]
 - [[rankColors()]] - `calls` [EXTRACTED]
-- [[seg()_3]] - `calls` [EXTRACTED]
+- [[seg()_4]] - `calls` [EXTRACTED]
 - [[shortDate()]] - `calls` [EXTRACTED]
 - [[useLand()]] - `calls` [EXTRACTED]
 - [[usePal()_1]] - `calls` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_7

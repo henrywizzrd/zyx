@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/components/playerStage.ts"
 type: "code"
-community: "Community 42"
-location: "L64"
+community: "Community 31"
+location: "L18"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_42
+  - community/Community_31
 ---
 
 # subscribe()
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
-- [[useBlurLevel()]] - `indirect_call` [INFERRED]
-- [[useBlurPick()]] - `indirect_call` [INFERRED]
+- [[playerStage.ts]] - `contains` [EXTRACTED]
+- [[useAmbientOff()]] - `indirect_call` [INFERRED]
+- [[usePlayerUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_42
+#graphify/code #graphify/INFERRED #community/Community_31

@@ -1,19 +1,26 @@
 ---
-source_file: "src/theme/toonCover.ts"
+source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 117"
-location: "L72"
+community: "Community 39"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_39
 ---
 
 # known()
 
 ## Connections
-- [[kvGet()]] - `calls` [EXTRACTED]
-- [[toonFace()]] - `calls` [EXTRACTED]
-- [[useToonFace()]] - `contains` [EXTRACTED]
+- [[download()]] - `calls` [EXTRACTED]
+- [[downloadAll()]] - `calls` [EXTRACTED]
+- [[downloadState()]] - `calls` [EXTRACTED]
+- [[downloadedCount()]] - `calls` [EXTRACTED]
+- [[downloads.ts]] - `contains` [EXTRACTED]
+- [[getDownloads()]] - `calls` [EXTRACTED]
+- [[isDownloaded()]] - `calls` [EXTRACTED]
+- [[localUri()]] - `calls` [EXTRACTED]
+- [[removeAll()]] - `calls` [EXTRACTED]
+- [[removeDownload()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_39

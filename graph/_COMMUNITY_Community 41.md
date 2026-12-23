@@ -1,48 +1,51 @@
 ---
 type: community
-members: 35
+members: 38
 ---
 
 # Community 41
 
-**Members:** 35 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[EYES_1]] - code - src/components/AlexFlat.tsx
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[TabFadeCtx]] - code - src/components/tabFade.ts
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[alexScroll]] - code - src/data/alexEyes.ts
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()_2]] - code - src/components/AlexFlat.tsx
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[fxClock.ts]] - code - src/components/fxClock.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[rgbOf()_1]] - code - src/components/AlexFlat.tsx
-- [[run()]] - code - src/components/Alex.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[subs_11]] - code - src/data/alexEyes.ts
-- [[tabFade.ts]] - code - src/components/tabFade.ts
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[AM]] - code - src/components/AppleDock.tsx
+- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
+- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
+- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
+- [[Cell()_2]] - code - src/components/AppleDock.tsx
+- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
+- [[Fn]] - code - src/screens/searchFocus.ts
+- [[LABELS]] - code - src/components/FloatingDock.tsx
+- [[LAND_COL]] - code - src/components/layout.ts
+- [[LENS]] - code - src/components/AppleDock.tsx
+- [[SNAP]] - code - src/components/AppleDock.tsx
+- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
+- [[SNAP_2]] - code - src/components/ZyxDock.tsx
+- [[SQUISH_1]] - code - src/components/AppleDock.tsx
+- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
+- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
+- [[Tab_2]] - code - src/components/AppleDock.tsx
+- [[Tab_3]] - code - src/components/AppleDockLand.tsx
+- [[Tab_4]] - code - src/components/ZyxDock.tsx
+- [[ViewRef]] - code - src/player/PlayerProvider.tsx
+- [[ZX]] - code - src/components/ZyxDock.tsx
+- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
+- [[amBottom()]] - code - src/components/AppleDock.tsx
+- [[amEndPadding()]] - code - src/components/AppleDock.tsx
+- [[contentInsets()]] - code - src/components/FloatingDock.tsx
+- [[lastRef]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
+- [[playerProgress]] - code - src/components/PlayerTransition.tsx
+- [[pressIn()]] - code - src/components/MiniPlayer.tsx
+- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
+- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
+- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
+- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
+- [[styles_72]] - code - src/components/AppleDock.tsx
+- [[styles_73]] - code - src/components/AppleDockLand.tsx
+- [[styles_74]] - code - src/components/ZyxDock.tsx
+- [[zxBottom()]] - code - src/components/ZyxDock.tsx
+- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -52,31 +55,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 16 edges to [[_COMMUNITY_Community 1]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 2 edges to [[_COMMUNITY_Community 44]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 20 edges to [[_COMMUNITY_Community 0]]
+- 14 edges to [[_COMMUNITY_Community 14]]
+- 12 edges to [[_COMMUNITY_Community 103]]
+- 12 edges to [[_COMMUNITY_Community 9]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 27]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 83]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 6 edges to [[_COMMUNITY_Community 99]]
+- 6 edges to [[_COMMUNITY_Community 56]]
+- 6 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 66]]
+- 3 edges to [[_COMMUNITY_Community 119]]
+- 3 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 46]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 141]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 40]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 9 communities
-- [[alexEyes.ts]] - degree 16, connects to 6 communities
-- [[fxClock.ts]] - degree 10, connects to 5 communities
-- [[useAlexLook()]] - degree 8, connects to 4 communities
-- [[AlexMood]] - degree 6, connects to 4 communities
+- [[AppleDock.tsx]] - degree 72, connects to 22 communities
+- [[ZyxDock.tsx]] - degree 60, connects to 19 communities
+- [[AppleDockLand.tsx]] - degree 47, connects to 18 communities
+- [[AppleDockLand()]] - degree 16, connects to 10 communities
+- [[playerProgress]] - degree 8, connects to 5 communities

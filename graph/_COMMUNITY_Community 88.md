@@ -1,31 +1,30 @@
 ---
 type: community
-members: 18
+members: 17
 ---
 
 # Community 88
 
-**Members:** 18 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[Data]] - code - src/components/SpaceLyrics.tsx
-- [[FONT]] - code - src/components/SpaceLyrics.tsx
-- [[IDENT]] - code - src/components/SpaceLyrics.tsx
-- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
-- [[Sky()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
-- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
-- [[Word]] - code - src/components/SpaceLyrics.tsx
-- [[build()_3]] - code - src/components/SpaceLyrics.tsx
-- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
-- [[mul()]] - code - src/components/SpaceLyrics.tsx
-- [[rnd()_2]] - code - src/components/SpaceLyrics.tsx
-- [[rx()]] - code - src/components/SpaceLyrics.tsx
-- [[ry()]] - code - src/components/SpaceLyrics.tsx
-- [[rz()]] - code - src/components/SpaceLyrics.tsx
-- [[target()]] - code - src/components/SpaceLyrics.tsx
-- [[tr()]] - code - src/components/SpaceLyrics.tsx
+- [[MIME]] - code - scripts/ci/lab-publish.js
+- [[asset()]] - code - scripts/ci/lab-publish.js
+- [[b64url()]] - code - scripts/ci/lab-publish.js
+- [[crypto]] - code - scripts/ci/lab-publish.js
+- [[current()]] - code - scripts/ci/lab-publish.js
+- [[db_2]] - code - scripts/ci/lab-publish.js
+- [[expoClient]] - code - scripts/ci/lab-publish.js
+- [[fs_7]] - code - scripts/ci/lab-publish.js
+- [[keysOf()]] - code - scripts/ci/lab-publish.js
+- [[lab-publish.js]] - code - scripts/ci/lab-publish.js
+- [[meta]] - code - scripts/ci/lab-publish.js
+- [[path_3]] - code - scripts/ci/lab-publish.js
+- [[publicUrl()]] - code - scripts/ci/lab-publish.js
+- [[put()_1]] - code - scripts/ci/lab-publish.js
+- [[ref_crypto]] - concept
+- [[unchanged()]] - code - scripts/ci/lab-publish.js
+- [[{ createClient }_1]] - code - scripts/ci/lab-publish.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,17 +34,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 10]]
-- 1 edge to [[_COMMUNITY_Community 63]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 113]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[SpaceLyrics.tsx]] - degree 30, connects to 10 communities
-- [[SpaceLyrics()]] - degree 13, connects to 2 communities
+- [[lab-publish.js]] - degree 19, connects to 3 communities

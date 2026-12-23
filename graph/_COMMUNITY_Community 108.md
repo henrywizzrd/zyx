@@ -1,27 +1,25 @@
 ---
 type: community
-members: 14
+members: 12
 ---
 
 # Community 108
 
-**Members:** 14 nodes
+**Members:** 12 nodes
 
 ## Members
-- [[CoverTint]] - code - src/theme/coverTint.ts
-- [[build()]] - code - src/theme/coverTint.ts
-- [[coverTint.ts]] - code - src/theme/coverTint.ts
-- [[f()]] - code - src/theme/coverTint.ts
-- [[getCoverTint()]] - code - src/theme/coverTint.ts
-- [[hex()]] - code - src/theme/coverTint.ts
-- [[hsl()]] - code - src/theme/coverTint.ts
-- [[pickHue()]] - code - src/theme/coverTint.ts
-- [[read()]] - code - src/theme/toonCover.ts
-- [[rgba()]] - code - src/theme/coverTint.ts
-- [[subs_1]] - code - src/theme/coverTint.ts
-- [[thumbCandidates()]] - code - src/components/Cover.tsx
-- [[toHsl()]] - code - src/theme/coverTint.ts
-- [[updateCoverTint()]] - code - src/theme/coverTint.ts
+- [[DockIcon()]] - code - src/components/FloatingDock.tsx
+- [[DropPreview()]] - code - src/components/DropPreview.tsx
+- [[DropPreview.tsx]] - code - src/components/DropPreview.tsx
+- [[FloatingDock()]] - code - src/components/FloatingDock.tsx
+- [[Position]] - code - src/theme/types.ts
+- [[computeLayout()]] - code - src/components/layout.ts
+- [[detachPlayer()]] - code - src/components/FloatingDock.tsx
+- [[dockSize()]] - code - src/components/layout.ts
+- [[isVertical()]] - code - src/components/layout.ts
+- [[place()]] - code - src/components/layout.ts
+- [[useDrag()]] - code - src/player/PlayerProvider.tsx
+- [[withAlpha()]] - code - src/components/FloatingDock.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,30 +29,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 117]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 144]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 31]]
+- 7 edges to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 37]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[coverTint.ts]] - degree 26, connects to 12 communities
-- [[thumbCandidates()]] - degree 12, connects to 7 communities
-- [[read()]] - degree 7, connects to 4 communities
-- [[updateCoverTint()]] - degree 6, connects to 2 communities
-- [[pickHue()]] - degree 5, connects to 1 community
+- [[FloatingDock()]] - degree 17, connects to 9 communities
+- [[DropPreview.tsx]] - degree 14, connects to 8 communities
+- [[Position]] - degree 7, connects to 5 communities
+- [[computeLayout()]] - degree 6, connects to 2 communities
+- [[dockSize()]] - degree 6, connects to 2 communities

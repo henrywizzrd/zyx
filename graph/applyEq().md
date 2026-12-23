@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 98"
-location: "L519"
+community: "Community 4"
+location: "L628"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_4
 ---
 
 # applyEq()
@@ -20,4 +20,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[glide()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/downloads.ts"
+source_file: "src/player/crossfade.ts"
 type: "code"
-community: "Community 18"
-location: "L18"
+community: "Community 33"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_33
 ---
 
 # listeners
 
 ## Connections
-- [[downloads.ts]] - `contains` [EXTRACTED]
+- [[crossfade.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_33

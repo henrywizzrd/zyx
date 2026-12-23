@@ -1,20 +1,17 @@
 ---
-source_file: "src/data/rooms.ts"
+source_file: "src/screens/FireplacePlayer.tsx"
 type: "code"
-community: "Community 64"
-location: "L291"
+community: "Community 34"
+location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_34
 ---
 
 # release()
 
 ## Connections
-- [[leaveRoom()]] - `calls` [EXTRACTED]
-- [[rooms.ts]] - `contains` [EXTRACTED]
-- [[sb()_8]] - `calls` [EXTRACTED]
-- [[useRoom()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_34

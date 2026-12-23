@@ -1,8 +1,8 @@
 ---
-source_file: "src/nav/homeEvents.ts"
+source_file: "src/data/crashReports.ts"
 type: "code"
 community: "Community 12"
-location: "L2"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # subs
 
 ## Connections
-- [[homeEvents.ts]] - `contains` [EXTRACTED]
+- [[crashReports.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_12

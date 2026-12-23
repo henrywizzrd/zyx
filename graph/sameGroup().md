@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[ChatPanel()]] - `contains` [EXTRACTED]
-- [[row()_7]] - `calls` [EXTRACTED]
+- [[row()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

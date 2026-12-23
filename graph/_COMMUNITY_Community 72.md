@@ -1,38 +1,34 @@
 ---
 type: community
-members: 25
+members: 21
 ---
 
 # Community 72
 
-**Members:** 25 nodes
+**Members:** 21 nodes
 
 ## Members
-- [[DOT_DARK]] - code - src/theme/skin.ts
-- [[DOT_LIGHT]] - code - src/theme/skin.ts
-- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
-- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
-- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark()]] - code - src/components/kit/DotMark.tsx
-- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
-- [[MINIMAL_DARK]] - code - src/theme/skin.ts
-- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
-- [[SkinId]] - code - src/theme/skin.ts
-- [[SkinLook]] - code - src/theme/skin.ts
-- [[TOON_ACCENTS]] - code - src/theme/skin.ts
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[ToonAccent]] - code - src/theme/skin.ts
-- [[c()]] - code - src/theme/skin.ts
-- [[cache_6]] - code - src/theme/skin.ts
-- [[cartoon()]] - code - src/theme/skin.ts
-- [[haze()]] - code - src/theme/skin.ts
-- [[isToon()]] - code - src/theme/skin.ts
-- [[material()]] - code - src/theme/skin.ts
-- [[ref_material_material_color_utilities]] - concept
-- [[rgb()_1]] - code - src/theme/skin.ts
-- [[shadeHex()]] - code - src/theme/skin.ts
-- [[skin.ts]] - code - src/theme/skin.ts
-- [[skinPalette()]] - code - src/theme/skin.ts
+- [[dot-eyes()]] - code - src/data/alex.ts
+- [[Alex()]] - code - src/components/Alex.tsx
+- [[Alex.tsx]] - code - src/components/Alex.tsx
+- [[AlexChoice()]] - code - src/components/Alex.tsx
+- [[AlexLive()]] - code - src/components/Alex.tsx
+- [[AlexLook]] - code - src/data/alex.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[AlexReaction]] - code - src/data/alexEyes.ts
+- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
+- [[EYES_FX]] - code - src/components/Alex.tsx
+- [[HOLD]] - code - src/components/Alex.tsx
+- [[alexEyes.ts]] - code - src/data/alexEyes.ts
+- [[alexGlow()]] - code - src/data/alex.ts
+- [[alexLayers()]] - code - src/data/alex.ts
+- [[effectiveLook()]] - code - src/data/alex.ts
+- [[newEyes()]] - code - src/components/Alex.tsx
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[run()_3]] - code - src/components/Alex.tsx
+- [[subs_23]] - code - src/data/alexEyes.ts
+- [[useAlexLook()]] - code - src/data/alex.ts
+- [[useAlexReaction()]] - code - src/data/alexEyes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,50 +38,30 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 1]]
-- 8 edges to [[_COMMUNITY_Community 35]]
-- 7 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 21]]
-- 7 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 107]]
 - 7 edges to [[_COMMUNITY_Community 9]]
-- 5 edges to [[_COMMUNITY_Community 52]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 102]]
-- 2 edges to [[_COMMUNITY_Community 89]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 6]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 6 edges to [[_COMMUNITY_Community 16]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 82]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 
 ## Top bridge nodes
-- [[skin.ts]] - degree 108, connects to 40 communities
-- [[skinPalette()]] - degree 13, connects to 4 communities
-- [[DotMark.tsx]] - degree 8, connects to 4 communities
-- [[DOT_RED()]] - degree 5, connects to 2 communities
-- [[TOON_BANDS]] - degree 3, connects to 2 communities
+- [[Alex.tsx]] - degree 34, connects to 13 communities
+- [[alexEyes.ts]] - degree 16, connects to 8 communities
+- [[Alex()]] - degree 12, connects to 6 communities
+- [[useAlexLook()]] - degree 8, connects to 4 communities
+- [[alexGlow()]] - degree 6, connects to 3 communities

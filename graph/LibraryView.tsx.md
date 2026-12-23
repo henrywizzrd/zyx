@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/LibraryView.tsx"
 type: "code"
-community: "Community 67"
+community: "Community 26"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_26
 ---
 
 # LibraryView.tsx
 
 ## Connections
 - [[Box]] - `contains` [EXTRACTED]
-- [[Cell()_2]] - `contains` [EXTRACTED]
+- [[Cell()_1]] - `contains` [EXTRACTED]
 - [[LibraryLayout]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryViewBody()]] - `contains` [EXTRACTED]
@@ -32,8 +32,8 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_85]] - `contains` [EXTRACTED]
+- [[styles_53]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_26

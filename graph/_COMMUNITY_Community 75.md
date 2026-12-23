@@ -1,36 +1,33 @@
 ---
 type: community
-members: 23
+members: 20
 ---
 
 # Community 75
 
-**Members:** 23 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[bar()_3]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_6]] - code - src/components/deck/look.ts
-- [[hsl()_1]] - code - src/components/deck/look.ts
-- [[hueOf()_1]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_91]] - code - src/components/deck/Cassette.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[FX_SPRITES]] - code - src/data/frames.ts
+- [[Flake()_3]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_1]] - code - src/components/CardFrame.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[run()_4]] - code - src/components/fxClock.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,22 +37,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 9 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 38]]
+- 10 edges to [[_COMMUNITY_Community 70]]
+- 9 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 37]]
+- 4 edges to [[_COMMUNITY_Community 31]]
 - 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 27]]
 - 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[Cassette.tsx]] - degree 22, connects to 6 communities
-- [[look.ts]] - degree 20, connects to 6 communities
-- [[Cassette()]] - degree 8, connects to 3 communities
-- [[TapePage()]] - degree 6, connects to 3 communities
-- [[deckLook()]] - degree 10, connects to 1 community
+- [[CardFrame.tsx]] - degree 32, connects to 10 communities
+- [[useFxClock()]] - degree 10, connects to 3 communities
+- [[FrameSwings()]] - degree 5, connects to 2 communities
+- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[FX_SPRITES]] - degree 3, connects to 2 communities

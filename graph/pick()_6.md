@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/deck/DeckSheet.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 5"
-location: "L273"
+community: "Community 66"
+location: "L131"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_66
 ---
 
 # pick()
 
 ## Connections
-- [[Ruler()]] - `contains` [EXTRACTED]
-- [[setFxSpeed()]] - `calls` [EXTRACTED]
+- [[HomeSwitcher()]] - `contains` [EXTRACTED]
+- [[selectionAsync()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_66

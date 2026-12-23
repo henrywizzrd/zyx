@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[Covers]] - code - src/components/HomeMini.tsx
-- [[H_1]] - code - src/components/HomeMini.tsx
-- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
-- [[HomeSection]] - code - src/theme/types.ts
-- [[Look_1]] - code - src/components/HomeMini.tsx
-- [[Mini]] - code - src/components/HomeMini.tsx
-- [[Pic()_2]] - code - src/components/HomeMini.tsx
-- [[Row()_8]] - code - src/components/HomeMini.tsx
-- [[Spots]] - code - src/components/HomeMini.tsx
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[afterLanding()]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
-- [[onTap()]] - code - src/screens/MyCollectionScreen.tsx
-- [[release()_2]] - code - src/components/AppleDock.tsx
-- [[settle()_3]] - code - src/components/HomeMini.tsx
-- [[styles_95]] - code - src/components/HomeMini.tsx
-- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[Data]] - code - src/components/SpaceLyrics.tsx
+- [[FONT]] - code - src/components/SpaceLyrics.tsx
+- [[IDENT]] - code - src/components/SpaceLyrics.tsx
+- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
+- [[Sky()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
+- [[Word]] - code - src/components/SpaceLyrics.tsx
+- [[build()_3]] - code - src/components/SpaceLyrics.tsx
+- [[dot()_1]] - code - src/components/SpaceLyrics.tsx
+- [[mul()]] - code - src/components/SpaceLyrics.tsx
+- [[rnd()_3]] - code - src/components/SpaceLyrics.tsx
+- [[rx()]] - code - src/components/SpaceLyrics.tsx
+- [[ry()]] - code - src/components/SpaceLyrics.tsx
+- [[rz()]] - code - src/components/SpaceLyrics.tsx
+- [[target()]] - code - src/components/SpaceLyrics.tsx
+- [[tr()]] - code - src/components/SpaceLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,33 +35,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 6 edges to [[_COMMUNITY_Community 4]]
-- 5 edges to [[_COMMUNITY_Community 10]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 20]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 2 edges to [[_COMMUNITY_Community 109]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 2]]
 
 ## Top bridge nodes
-- [[HomeMini.tsx]] - degree 55, connects to 15 communities
-- [[hapticSnap()]] - degree 23, connects to 10 communities
-- [[Row()_8]] - degree 10, connects to 3 communities
-- [[HomeSection]] - degree 4, connects to 3 communities
-- [[onTap()]] - degree 4, connects to 3 communities
+- [[SpaceLyrics.tsx]] - degree 30, connects to 11 communities
+- [[SpaceLyrics()]] - degree 13, connects to 2 communities

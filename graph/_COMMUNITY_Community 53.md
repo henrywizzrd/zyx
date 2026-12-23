@@ -1,45 +1,46 @@
 ---
 type: community
-members: 32
+members: 33
 ---
 
 # Community 53
 
-**Members:** 32 nodes
+**Members:** 33 nodes
 
 ## Members
-- [[EASE_1]] - code - src/components/HomeSwitcher.tsx
-- [[FeedIcon()]] - code - src/components/ZyxIcons.tsx
-- [[ForYouIcon()]] - code - src/components/ZyxIcons.tsx
-- [[HomeBento]] - code - src/components/HomeBento.tsx
-- [[HomeBento.tsx]] - code - src/components/HomeBento.tsx
-- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
-- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
-- [[HomeSwitcher.tsx]] - code - src/components/HomeSwitcher.tsx
-- [[HomeTabId]] - code - src/components/HomeBento.tsx
-- [[HomeTabTiles()]] - code - src/components/HomeBento.tsx
-- [[Icon()_1]] - code - src/components/HomeSwitcher.tsx
-- [[KEY]] - code - src/components/HomeSwitcher.tsx
-- [[ORDER]] - code - src/components/HomeSwitcher.tsx
-- [[P]] - code - src/components/ZyxIcons.tsx
-- [[RoomIcon()]] - code - src/components/ZyxIcons.tsx
-- [[TABS_2]] - code - src/components/HomeBento.tsx
-- [[TabIcon()_1]] - code - src/components/HomeBento.tsx
-- [[TabTile()]] - code - src/components/HomeBento.tsx
-- [[ZyxIcons.tsx]] - code - src/components/ZyxIcons.tsx
-- [[blocks()]] - code - src/screens/HomeScreen.tsx
-- [[enter()]] - code - src/screens/HomeScreen.tsx
-- [[expand()]] - code - src/components/HomeSwitcher.tsx
-- [[header()]] - code - src/screens/HomeScreen.tsx
-- [[line()_1]] - code - src/components/ZyxIcons.tsx
-- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
-- [[render()_1]] - code - src/screens/HomeScreen.tsx
-- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
-- [[selW()]] - code - src/components/HomeSwitcher.tsx
-- [[setTab()]] - code - src/screens/HomeScreen.tsx
-- [[styles_70]] - code - src/components/HomeBento.tsx
-- [[styles_71]] - code - src/components/HomeSwitcher.tsx
-- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[dot-set()_3]] - code - src/components/deck/pages.tsx
+- [[APath]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FadePage()]] - code - src/components/deck/pages.tsx
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[at()_2]] - code - src/components/deck/pages.tsx
+- [[big()]] - code - src/components/deck/pages.tsx
+- [[clock()_1]] - code - src/components/deck/pages.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[ramp()]] - code - src/components/deck/pages.tsx
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[styles_80]] - code - src/components/deck/pages.tsx
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
+- [[x()]] - code - src/components/deck/pages.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -49,36 +50,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 1]]
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 6]]
-- 11 edges to [[_COMMUNITY_Community 4]]
-- 10 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 10]]
-- 7 edges to [[_COMMUNITY_Community 34]]
-- 5 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 74]]
-- 4 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 30]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 68]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 72]]
+- 21 edges to [[_COMMUNITY_Community 33]]
+- 17 edges to [[_COMMUNITY_Community 4]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 67]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 5 edges to [[_COMMUNITY_Community 58]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[HomeScreen()]] - degree 40, connects to 17 communities
-- [[HomeBento.tsx]] - degree 37, connects to 13 communities
-- [[HomeSwitcher.tsx]] - degree 37, connects to 12 communities
-- [[HomeSwitcher()]] - degree 17, connects to 7 communities
-- [[TabTile()]] - degree 9, connects to 5 communities
+- [[pages.tsx]] - degree 62, connects to 13 communities
+- [[SleepPage()]] - degree 12, connects to 3 communities
+- [[FadePage()]] - degree 8, connects to 3 communities
+- [[EqPage()]] - degree 12, connects to 2 communities
+- [[HallPage()]] - degree 7, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 11"
+community: "Community 77"
 location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_77
 ---
 
 # cacheSet()
@@ -25,13 +25,13 @@ tags:
 - [[genreCache.ts]] - `imports` [EXTRACTED]
 - [[homeData.ts]] - `imports` [EXTRACTED]
 - [[installAppLog()]] - `calls` [EXTRACTED]
-- [[keep()_1]] - `calls` [EXTRACTED]
+- [[keep()]] - `calls` [EXTRACTED]
 - [[keptCollections.ts]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[loadGenre()]] - `calls` [EXTRACTED]
 - [[markCrash()]] - `calls` [EXTRACTED]
 - [[persistPending()]] - `calls` [EXTRACTED]
-- [[pick()_10]] - `calls` [EXTRACTED]
+- [[pick()_5]] - `calls` [EXTRACTED]
 - [[pruneDays()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `imports` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
@@ -41,4 +41,4 @@ tags:
 - [[useGenres()]] - `calls` [EXTRACTED]
 - [[useRemote()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_77

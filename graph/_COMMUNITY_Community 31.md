@@ -1,56 +1,58 @@
 ---
 type: community
-members: 43
+members: 45
 ---
 
 # Community 31
 
-**Members:** 43 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[BeachNowPlaying()]] - code - src/screens/BeachPlayer.tsx
-- [[BeachPlayer.tsx]] - code - src/screens/BeachPlayer.tsx
-- [[BeachScene]] - code - src/screens/beachFlat.ts
-- [[CloseZone()]] - code - src/components/PlayerTransition.tsx
-- [[Letter()]] - code - src/screens/BeachPlayer.tsx
-- [[Map]] - code - src/screens/beachFlat.ts
-- [[POSES]] - code - src/screens/beachFlat.ts
-- [[Pt]] - code - src/screens/beachFlat.ts
-- [[QueueSheet]] - code - src/components/QueueSheet.tsx
-- [[Row()_4]] - code - src/screens/BeachPlayer.tsx
-- [[SURGE]] - code - src/screens/beachFlat.ts
-- [[SWELL_LENGTH]] - code - src/screens/beachFlat.ts
-- [[SWELL_POSES]] - code - src/screens/beachFlat.ts
-- [[SWELL_SPEED]] - code - src/screens/beachFlat.ts
-- [[Star()]] - code - src/screens/BeachPlayer.tsx
-- [[Word()]] - code - src/screens/BeachPlayer.tsx
-- [[arcFront()]] - code - src/screens/beachFlat.ts
-- [[band()]] - code - src/screens/beachFlat.ts
-- [[beachFlat.ts]] - code - src/screens/beachFlat.ts
-- [[btn()_3]] - code - src/screens/BeachPlayer.tsx
-- [[buildBeach()]] - code - src/screens/beachFlat.ts
-- [[foamShape()]] - code - src/screens/beachFlat.ts
-- [[lay()]] - code - src/screens/beachFlat.ts
-- [[line()]] - code - src/screens/BeachPlayer.tsx
-- [[lobes()]] - code - src/screens/beachFlat.ts
-- [[loop()]] - code - src/screens/beachFlat.ts
-- [[rgb()]] - code - src/screens/BeachPlayer.tsx
-- [[rng()]] - code - src/screens/beachFlat.ts
-- [[same()]] - code - src/screens/beachFlat.ts
-- [[sandTitle()]] - code - src/screens/beachFlat.ts
-- [[shoreOf()]] - code - src/screens/beachFlat.ts
-- [[starPath()]] - code - src/screens/beachFlat.ts
-- [[styles_53]] - code - src/screens/BeachPlayer.tsx
-- [[swellPhase()]] - code - src/screens/beachFlat.ts
-- [[swellShape()]] - code - src/screens/beachFlat.ts
-- [[tone()]] - code - src/screens/BeachPlayer.tsx
-- [[trace()]] - code - src/screens/beachFlat.ts
-- [[turn()]] - code - src/screens/beachFlat.ts
-- [[useCoverTint()]] - code - src/theme/coverTint.ts
-- [[useFontsReady()]] - code - src/theme/fonts.ts
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[usePoses()]] - code - src/screens/BeachPlayer.tsx
-- [[waterShape()]] - code - src/screens/beachFlat.ts
+- [[BUBBLES]] - code - src/components/deck/Sea.tsx
+- [[Bubble()]] - code - src/components/deck/Sea.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[FOIL]] - code - src/screens/WrapScreen.tsx
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[SWELLS]] - code - src/components/deck/Sea.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[Sea.tsx]] - code - src/components/deck/Sea.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[Stage]] - code - src/components/playerStage.ts
+- [[Swell]] - code - src/components/deck/Sea.tsx
+- [[Swelling]] - code - src/components/deck/Sea.tsx
+- [[TOON_STARS]] - code - src/components/WrapPill.tsx
+- [[TabFadeCtx]] - code - src/components/tabFade.ts
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[Who]] - code - src/nav/motion.tsx
+- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
+- [[crest()]] - code - src/components/deck/Sea.tsx
+- [[fxClock.ts]] - code - src/components/fxClock.ts
+- [[listeners_2]] - code - src/components/playerStage.ts
+- [[motion.tsx]] - code - src/nav/motion.tsx
+- [[on]] - code - src/nav/motion.tsx
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[ref_react_native_reanimated]] - concept
+- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
+- [[runLoop()]] - code - src/nav/motion.tsx
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[styles_66]] - code - src/components/kit/ToonSnow.tsx
+- [[styles_67]] - code - src/components/WrapPill.tsx
+- [[subs_8]] - code - src/nav/motion.tsx
+- [[subscribe()_1]] - code - src/components/playerStage.ts
+- [[subscribe()_2]] - code - src/nav/motion.tsx
+- [[tabFade.ts]] - code - src/components/tabFade.ts
+- [[toon]] - code - src/components/WrapPill.tsx
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[useDepth()]] - code - src/player/fxEngine.ts
+- [[usePageSliding()]] - code - src/nav/motion.tsx
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
+- [[useSliding()]] - code - src/nav/motion.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -60,35 +62,76 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_Community 3]]
-- 15 edges to [[_COMMUNITY_Community 19]]
-- 10 edges to [[_COMMUNITY_Community 29]]
-- 9 edges to [[_COMMUNITY_Community 28]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 10]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 121]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 108]]
+- 16 edges to [[_COMMUNITY_Community 0]]
+- 16 edges to [[_COMMUNITY_Community 27]]
+- 14 edges to [[_COMMUNITY_Community 14]]
+- 12 edges to [[_COMMUNITY_Community 33]]
+- 11 edges to [[_COMMUNITY_Community 18]]
+- 10 edges to [[_COMMUNITY_Community 2]]
+- 9 edges to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 6]]
+- 7 edges to [[_COMMUNITY_Community 66]]
+- 6 edges to [[_COMMUNITY_Community 58]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 75]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 107]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 2 edges to [[_COMMUNITY_Community 5]]
 - 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 100]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 29]]
 - 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 64]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[BeachPlayer.tsx]] - degree 59, connects to 21 communities
-- [[BeachNowPlaying()]] - degree 33, connects to 9 communities
-- [[useCoverTint()]] - degree 14, connects to 6 communities
-- [[CloseZone()]] - degree 15, connects to 5 communities
-- [[usePlayerTransition()]] - degree 13, connects to 5 communities
+- [[ref_react_native_reanimated]] - degree 120, connects to 64 communities
+- [[ToonSnow.tsx]] - degree 32, connects to 12 communities
+- [[WrapPill.tsx]] - degree 29, connects to 10 communities
+- [[Sea.tsx]] - degree 25, connects to 6 communities
+- [[motion.tsx]] - degree 23, connects to 6 communities

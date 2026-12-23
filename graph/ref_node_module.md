@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 101"
+community: "Community 95"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_101
+  - community/Community_95
 ---
 
 # ref_node_module
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[player-cache.mjs]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_101
+#graphify/concept #graphify/EXTRACTED #community/Community_95

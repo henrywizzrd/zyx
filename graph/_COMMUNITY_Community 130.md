@@ -1,22 +1,20 @@
 ---
 type: community
-members: 9
+members: 7
 ---
 
 # Community 130
 
-**Members:** 9 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()]] - code - src/music/ytmusic.ts
+- [[LOOSE_PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[PETAL_PATH]] - code - src/theme/effects/scenes.ts
+- [[auroraSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[f()_1]] - code - src/theme/effects/scenes.ts
+- [[meteorSkySvg()]] - code - src/theme/effects/scenes.ts
+- [[scenes.ts]] - code - src/theme/effects/scenes.ts
+- [[seeded()]] - code - src/theme/effects/scenes.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,11 +24,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 82]]
 
 ## Top bridge nodes
-- [[walk()]] - degree 6, connects to 1 community
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
-- [[getGenres()]] - degree 4, connects to 1 community
+- [[scenes.ts]] - degree 8, connects to 2 communities
+- [[auroraSkySvg()]] - degree 5, connects to 2 communities
+- [[meteorSkySvg()]] - degree 5, connects to 2 communities
+- [[LOOSE_PETAL_PATH]] - degree 2, connects to 1 community
+- [[PETAL_PATH]] - degree 2, connects to 1 community

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/keptCollections.ts"
+source_file: "src/theme/effects/discImage.ts"
 type: "code"
-community: "Community 24"
-location: "L22"
+community: "Community 40"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_40
 ---
 
 # mem
 
 ## Connections
-- [[keptCollections.ts]] - `contains` [EXTRACTED]
+- [[discImage.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_40

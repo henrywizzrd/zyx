@@ -1,19 +1,16 @@
 ---
 type: community
-members: 6
+members: 3
 ---
 
 # Community 144
 
-**Members:** 6 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[GREY]] - code - src/theme/grayCover.ts
-- [[ROW_3]] - code - src/theme/grayCover.ts
-- [[cache_2]] - code - src/theme/grayCover.ts
-- [[draw()]] - code - src/theme/grayCover.ts
-- [[grayCover.ts]] - code - src/theme/grayCover.ts
-- [[useGrayCover()]] - code - src/theme/grayCover.ts
+- [[Lazy()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen()]] - code - src/nav/lazyScreen.tsx
+- [[lazyScreen.tsx]] - code - src/nav/lazyScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -23,15 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 
 ## Top bridge nodes
-- [[grayCover.ts]] - degree 12, connects to 6 communities
-- [[useGrayCover()]] - degree 5, connects to 2 communities
-- [[draw()]] - degree 4, connects to 2 communities
+- [[lazyScreen.tsx]] - degree 2, connects to 1 community

@@ -1,18 +1,19 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 5"
+community: "Community 33"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_33
 ---
 
 # PAGE_H
 
 ## Connections
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
+- [[Room.tsx]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_33

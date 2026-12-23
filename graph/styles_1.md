@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
 community: "Community 0"
-location: "L176"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
+- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,78 +1,84 @@
 ---
 type: community
-members: 65
+members: 71
 ---
 
 # Community 11
 
-**Members:** 65 nodes
+**Members:** 71 nodes
 
 ## Members
-- [[Card]] - code - src/music/ytmusic.ts
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[GENRE_ICONS]] - code - src/screens/SearchScreen.tsx
-- [[GenrePage]] - code - src/nav/Nav.tsx
-- [[GenreScreen()]] - code - src/screens/GenreScreen.tsx
-- [[GenreScreen.tsx]] - code - src/screens/GenreScreen.tsx
-- [[KINDS]] - code - src/screens/SearchScreen.tsx
-- [[MaskedView_2]] - code - src/screens/SearchScreen.tsx
-- [[PROBES]] - code - src/data/net.ts
-- [[Pulse()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen()]] - code - src/screens/SearchScreen.tsx
-- [[SearchScreen.tsx]] - code - src/screens/SearchScreen.tsx
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[Stagger()]] - code - src/components/Stagger.tsx
-- [[Stagger.tsx]] - code - src/components/Stagger.tsx
-- [[Stretchy.tsx]] - code - src/components/Stretchy.tsx
-- [[StretchyBg()]] - code - src/components/Stretchy.tsx
-- [[addHistory()]] - code - src/screens/SearchScreen.tsx
-- [[blurSearch()]] - code - src/screens/SearchScreen.tsx
-- [[cacheSet()]] - code - src/data/db.ts
-- [[cached()]] - code - src/screens/SearchScreen.tsx
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[checkNetwork()]] - code - src/data/net.ts
-- [[clear()]] - code - src/screens/SearchScreen.tsx
-- [[fmtLong()]] - code - src/screens/SearchScreen.tsx
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[getOffline()]] - code - src/data/net.ts
-- [[getResults()]] - code - src/screens/SearchScreen.tsx
-- [[getSuggest()]] - code - src/screens/SearchScreen.tsx
-- [[iconFor()]] - code - src/screens/SearchScreen.tsx
-- [[inflight]] - code - src/music/genreCache.ts
-- [[isEmpty()]] - code - src/screens/SearchScreen.tsx
-- [[isMat()]] - code - src/theme/skin.ts
-- [[key()]] - code - src/music/genreCache.ts
-- [[listeners]] - code - src/data/net.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[matChip()]] - code - src/theme/skin.ts
-- [[matRow()]] - code - src/screens/SearchScreen.tsx
-- [[mem]] - code - src/music/genreCache.ts
-- [[net.ts]] - code - src/data/net.ts
-- [[norm()]] - code - src/screens/SearchScreen.tsx
-- [[onChangeText()]] - code - src/screens/SearchScreen.tsx
-- [[onSearchFocusRequest()]] - code - src/screens/searchFocus.ts
-- [[onSuggestItem()]] - code - src/screens/SearchScreen.tsx
-- [[openCard()_1]] - code - src/screens/GenreScreen.tsx
-- [[openLib()]] - code - src/screens/SearchScreen.tsx
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[rgbOf()]] - code - src/screens/SearchScreen.tsx
-- [[runSearch()]] - code - src/screens/SearchScreen.tsx
-- [[runUsers()]] - code - src/screens/SearchScreen.tsx
-- [[schedule()]] - code - src/data/net.ts
-- [[searchCache]] - code - src/screens/SearchScreen.tsx
-- [[set()]] - code - src/data/net.ts
-- [[styles_18]] - code - src/components/Stretchy.tsx
-- [[styles_19]] - code - src/screens/GenreScreen.tsx
-- [[styles_20]] - code - src/screens/SearchScreen.tsx
-- [[suggestCache]] - code - src/screens/SearchScreen.tsx
-- [[takePeopleRequest()]] - code - src/screens/searchFocus.ts
-- [[useBackOnline()]] - code - src/data/net.ts
-- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
-- [[useGenres()]] - code - src/screens/SearchScreen.tsx
-- [[useOffline()]] - code - src/data/net.ts
-- [[useStretchScroll()]] - code - src/components/Stretchy.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
-- [[warmUp()]] - code - src/screens/SearchScreen.tsx
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()]] - code - src/data/rooms.ts
+- [[dot-prev()]] - code - src/data/rooms.ts
+- [[dot-togglePlay()]] - code - src/data/rooms.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
+- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
+- [[Entry]] - code - src/data/rooms.ts
+- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Status_2]] - code - src/data/rooms.ts
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
+- [[control()]] - code - src/screens/RoomScreen.tsx
+- [[create()]] - code - src/components/CreateRoomPopup.tsx
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[go()]] - code - src/screens/onboarding/Flow.tsx
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
+- [[hostControl()]] - code - src/data/rooms.ts
+- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
+- [[impactAsync()]] - code - src/components/vibrate.ts
+- [[isReaction()]] - code - src/data/rooms.ts
+- [[join()]] - code - src/screens/LiveTabScreen.tsx
+- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[longPress()]] - code - src/components/ReactButton.tsx
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notificationAsync()]] - code - src/components/vibrate.ts
+- [[notify()]] - code - src/data/rooms.ts
+- [[onReaction()]] - code - src/data/rooms.ts
+- [[open()]] - code - src/components/RoomsPanel.tsx
+- [[open()_1]] - code - src/data/rooms.ts
+- [[open()_2]] - code - src/screens/LiveTabScreen.tsx
+- [[open()_3]] - code - src/screens/NotificationsScreen.tsx
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
+- [[release()]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[run()]] - code - src/components/vibrate.ts
+- [[sb()_1]] - code - src/data/rooms.ts
+- [[send()]] - code - src/components/RoomPopups.tsx
+- [[send()_1]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[song()]] - code - src/screens/RoomScreen.tsx
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -82,52 +88,42 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_Community 20]]
-- 26 edges to [[_COMMUNITY_Community 4]]
-- 26 edges to [[_COMMUNITY_Community 1]]
-- 22 edges to [[_COMMUNITY_Community 21]]
-- 22 edges to [[_COMMUNITY_Community 24]]
-- 17 edges to [[_COMMUNITY_Community 10]]
-- 17 edges to [[_COMMUNITY_Community 9]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 45]]
-- 10 edges to [[_COMMUNITY_Community 13]]
-- 10 edges to [[_COMMUNITY_Community 34]]
-- 9 edges to [[_COMMUNITY_Community 12]]
-- 8 edges to [[_COMMUNITY_Community 37]]
-- 8 edges to [[_COMMUNITY_Community 23]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 4 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 50]]
-- 3 edges to [[_COMMUNITY_Community 68]]
-- 3 edges to [[_COMMUNITY_Community 96]]
-- 3 edges to [[_COMMUNITY_Community 22]]
+- 43 edges to [[_COMMUNITY_Community 6]]
+- 18 edges to [[_COMMUNITY_Community 60]]
+- 14 edges to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 11 edges to [[_COMMUNITY_Community 36]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 22]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 103]]
+- 3 edges to [[_COMMUNITY_Community 8]]
 - 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 72]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 77]]
+- 2 edges to [[_COMMUNITY_Community 74]]
 - 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 121]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 24]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 127]]
 
 ## Top bridge nodes
-- [[SearchScreen.tsx]] - degree 132, connects to 30 communities
-- [[GenreScreen.tsx]] - degree 48, connects to 17 communities
-- [[SearchScreen()]] - degree 60, connects to 16 communities
-- [[net.ts]] - degree 26, connects to 13 communities
-- [[cacheSet()]] - degree 28, connects to 10 communities
+- [[rooms.ts]] - degree 68, connects to 15 communities
+- [[RoomScreen()]] - degree 38, connects to 14 communities
+- [[LiveTabScreen()]] - degree 23, connects to 8 communities
+- [[RoomSync.tsx]] - degree 18, connects to 7 communities
+- [[goLive()]] - degree 9, connects to 5 communities

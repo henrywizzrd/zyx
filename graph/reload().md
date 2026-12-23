@@ -1,19 +1,19 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 4"
+community: "Community 8"
 location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_8
 ---
 
 # reload()
 
 ## Connections
-- [[Recent()]] - `contains` [EXTRACTED]
+- [[Recent()_1]] - `contains` [EXTRACTED]
 - [[getRecent()]] - `calls` [EXTRACTED]
-- [[sig()]] - `calls` [EXTRACTED]
+- [[sig()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_8

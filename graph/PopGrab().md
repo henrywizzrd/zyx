@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 106"
+community: "Community 26"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_26
 ---
 
 # PopGrab()
@@ -17,4 +17,4 @@ tags:
 - [[Popup.tsx]] - `contains` [EXTRACTED]
 - [[PopupSheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/fxClock.ts"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 61"
-location: "L12"
+community: "Community 4"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_4
 ---
 
 # run()
 
 ## Connections
-- [[runLoop()]] - `calls` [EXTRACTED]
-- [[useFxClock()]] - `contains` [EXTRACTED]
+- [[engineSetMode()]] - `calls` [EXTRACTED]
+- [[engineSetReverb()]] - `calls` [EXTRACTED]
+- [[engineSetSpeed()]] - `calls` [EXTRACTED]
+- [[scheduleCommit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_4

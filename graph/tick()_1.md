@@ -15,6 +15,6 @@ tags:
 - [[alexBrain.ts]] - `contains` [EXTRACTED]
 - [[moodAt()]] - `calls` [EXTRACTED]
 - [[phaseAt()]] - `calls` [EXTRACTED]
-- [[start()_2]] - `calls` [EXTRACTED]
+- [[start()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_81

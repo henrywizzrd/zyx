@@ -20,7 +20,7 @@ tags:
 - [[Dots()]] - `imports` [EXTRACTED]
 - [[Hard()]] - `imports` [EXTRACTED]
 - [[Headline()]] - `imports` [EXTRACTED]
-- [[JOBS_1]] - `contains` [EXTRACTED]
+- [[JOBS]] - `contains` [EXTRACTED]
 - [[MOMENT_CHOICES]] - `contains` [EXTRACTED]
 - [[MomentId]] - `imports` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
@@ -39,6 +39,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
-- [[styles_24]] - `contains` [EXTRACTED]
+- [[styles_31]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

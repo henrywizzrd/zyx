@@ -1,17 +1,21 @@
 ---
-source_file: "src/theme/coverTint.ts"
+source_file: "src/theme/effects/leaves.ts"
 type: "code"
-community: "Community 108"
-location: "L31"
+community: "Community 121"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_108
+  - community/Community_121
 ---
 
 # f()
 
 ## Connections
-- [[hsl()]] - `contains` [EXTRACTED]
+- [[almond()]] - `calls` [EXTRACTED]
+- [[leaves.ts]] - `contains` [EXTRACTED]
+- [[midrib()]] - `calls` [EXTRACTED]
+- [[serrated()]] - `calls` [EXTRACTED]
+- [[sideVeins()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_108
+#graphify/code #graphify/EXTRACTED #community/Community_121

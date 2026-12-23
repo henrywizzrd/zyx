@@ -8,24 +8,24 @@ members: 18
 **Members:** 18 nodes
 
 ## Members
-- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
-- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
-- [[Noti]] - code - src/data/notifications.ts
-- [[NotiKind]] - code - src/data/notifications.ts
-- [[TopCluster()]] - code - src/components/TopCluster.tsx
-- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
-- [[fetchNotifications()]] - code - src/data/notifications.ts
-- [[markAllRead()]] - code - src/data/notifications.ts
-- [[notifications.ts]] - code - src/data/notifications.ts
-- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
-- [[refreshUnread()]] - code - src/data/notifications.ts
-- [[sb()_10]] - code - src/data/notifications.ts
-- [[set()_4]] - code - src/data/notifications.ts
-- [[startNotificationWatch()]] - code - src/data/notifications.ts
-- [[styles_94]] - code - src/components/TopCluster.tsx
-- [[subs_26]] - code - src/data/notifications.ts
-- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
-- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[DOCK_THICKNESS]] - code - src/components/layout.ts
+- [[FULL_LENGTH]] - code - src/components/layout.ts
+- [[MP_ALBUM]] - code - src/components/layout.ts
+- [[MP_BUTTON]] - code - src/components/layout.ts
+- [[MP_GAP]] - code - src/components/layout.ts
+- [[MP_PADDING]] - code - src/components/layout.ts
+- [[MiniRect]] - code - src/components/layout.ts
+- [[Rect_3]] - code - src/components/layout.ts
+- [[STACK_GAP]] - code - src/components/layout.ts
+- [[clamp()_1]] - code - src/components/layout.ts
+- [[dockRect()]] - code - src/components/layout.ts
+- [[edgeVertical()]] - code - src/components/layout.ts
+- [[fit()]] - code - src/components/layout.ts
+- [[layout.ts]] - code - src/components/layout.ts
+- [[miniSize()]] - code - src/components/layout.ts
+- [[out()]] - code - src/components/layout.ts
+- [[resolveMini()]] - code - src/components/layout.ts
+- [[targetAnchor()]] - code - src/components/layout.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -35,26 +35,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 52]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 74]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 59]]
-- 1 edge to [[_COMMUNITY_Community 60]]
+- 8 edges to [[_COMMUNITY_Community 69]]
+- 7 edges to [[_COMMUNITY_Community 108]]
+- 5 edges to [[_COMMUNITY_Community 99]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 18]]
+- 2 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 9]]
 
 ## Top bridge nodes
-- [[TopCluster.tsx]] - degree 20, connects to 10 communities
-- [[notifications.ts]] - degree 20, connects to 8 communities
-- [[markAllRead()]] - degree 7, connects to 5 communities
-- [[TopCluster()]] - degree 7, connects to 3 communities
-- [[fetchNotifications()]] - degree 5, connects to 3 communities
+- [[layout.ts]] - degree 47, connects to 15 communities
+- [[resolveMini()]] - degree 9, connects to 1 community
+- [[targetAnchor()]] - degree 5, connects to 1 community
+- [[dockRect()]] - degree 3, connects to 1 community
+- [[DOCK_THICKNESS]] - degree 2, connects to 1 community

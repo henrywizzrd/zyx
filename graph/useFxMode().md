@@ -2,7 +2,7 @@
 source_file: "src/player/fxEngine.ts"
 type: "code"
 community: "Community 29"
-location: "L342"
+location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -23,8 +23,6 @@ tags:
 - [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
-- [[SoundSheet.tsx]] - `imports` [EXTRACTED]
-- [[SoundSheetBody()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[useFxPicker()]] - `calls` [EXTRACTED]
 

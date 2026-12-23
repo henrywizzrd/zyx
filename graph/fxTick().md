@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 111"
-location: "L1629"
+community: "Community 4"
+location: "L1928"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_4
 ---
 
 # fxTick()
@@ -19,7 +19,8 @@ tags:
 - [[engineOn()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `calls` [EXTRACTED]
+- [[hold()]] - `calls` [EXTRACTED]
 - [[loadTrack()]] - `calls` [EXTRACTED]
-- [[sync()]] - `calls` [EXTRACTED]
+- [[sync()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_4
