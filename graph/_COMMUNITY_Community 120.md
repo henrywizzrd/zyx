@@ -1,24 +1,23 @@
 ---
 type: community
-members: 11
+members: 10
 ---
 
 # Community 120
 
-**Members:** 11 nodes
+**Members:** 10 nodes
 
 ## Members
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[getLog()]] - code - src/data/applog.ts
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()]] - code - src/data/blackbox.ts
-- [[skipReport()]] - code - src/data/blackbox.ts
+- [[Btn()]] - code - src/debug/GlassLab.tsx
+- [[Busy()]] - code - src/debug/GlassLab.tsx
+- [[Card()_1]] - code - src/debug/GlassLab.tsx
+- [[CroppedGlass()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab()]] - code - src/debug/GlassLab.tsx
+- [[GlassLab.tsx]] - code - src/debug/GlassLab.tsx
+- [[MATERIALS]] - code - src/debug/GlassLab.tsx
+- [[RimTest()]] - code - src/debug/GlassLab.tsx
+- [[liquidGlassModule]] - code - src/components/Glass.tsx
+- [[styles_15]] - code - src/debug/GlassLab.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,17 +27,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 5 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 67]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[blackbox.ts]] - degree 17, connects to 5 communities
-- [[logToText()]] - degree 8, connects to 4 communities
-- [[blackBoxSnapshot()]] - degree 5, connects to 2 communities
-- [[getLog()]] - degree 4, connects to 1 community
-- [[scrubLog()]] - degree 4, connects to 1 community
+- [[GlassLab.tsx]] - degree 19, connects to 8 communities
+- [[GlassLab()]] - degree 9, connects to 4 communities
+- [[Btn()]] - degree 4, connects to 2 communities
+- [[Card()_1]] - degree 4, connects to 2 communities
+- [[RimTest()]] - degree 5, connects to 1 community

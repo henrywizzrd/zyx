@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ZyxDock.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 2"
-location: "L249"
+community: "Community 27"
+location: "L228"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_27
 ---
 
 # styles
 
 ## Connections
-- [[ZyxDock.tsx]] - `contains` [EXTRACTED]
+- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_27

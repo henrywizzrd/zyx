@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 57"
-location: "L273"
+community: "Community 58"
+location: "L274"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_58
 ---
 
 # Digit()
@@ -16,4 +16,4 @@ tags:
 - [[PopKit.tsx]] - `contains` [EXTRACTED]
 - [[RollingNumber()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_58

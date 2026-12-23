@@ -1,22 +1,20 @@
 ---
-source_file: "src/screens/AppIconScreen.tsx"
+source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 3"
-location: "L68"
+community: "Community 24"
+location: "L244"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_24
 ---
 
 # pick()
 
 ## Connections
-- [[AppIconScreen()]] - `contains` [EXTRACTED]
-- [[iconTile()]] - `calls` [EXTRACTED]
-- [[pickColor()]] - `calls` [EXTRACTED]
-- [[pickShape()]] - `calls` [EXTRACTED]
-- [[setAppIcon()]] - `calls` [EXTRACTED]
-- [[showToast()]] - `calls` [EXTRACTED]
+- [[isOver()]] - `calls` [EXTRACTED]
+- [[targetAnchor()]] - `calls` [EXTRACTED]
+- [[targetPosition()]] - `calls` [EXTRACTED]
+- [[useDraggable()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_24

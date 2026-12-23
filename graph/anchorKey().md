@@ -1,20 +1,20 @@
 ---
 source_file: "src/components/useDraggable.ts"
 type: "code"
-community: "Community 6"
+community: "Community 24"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_24
 ---
 
 # anchorKey()
 
 ## Connections
-- [[finish()_4]] - `calls` [EXTRACTED]
+- [[finish()_3]] - `calls` [EXTRACTED]
 - [[targetKey()]] - `calls` [EXTRACTED]
 - [[useDraggable()]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_24

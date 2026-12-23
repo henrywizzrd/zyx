@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 69"
-location: "L239"
+community: "Community 58"
+location: "L240"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_58
 ---
 
 # CoverBox()
@@ -18,4 +18,4 @@ tags:
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_58

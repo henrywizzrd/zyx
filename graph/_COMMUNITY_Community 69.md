@@ -1,37 +1,38 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 69
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
-- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
-- [[CoverBox()_1]] - code - src/components/PopKit.tsx
-- [[FloatPopup()]] - code - src/components/PopKit.tsx
-- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
-- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
-- [[PopButton()]] - code - src/components/PopKit.tsx
-- [[PopCard()]] - code - src/components/PopKit.tsx
-- [[PopupHeader()]] - code - src/components/PopKit.tsx
-- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
-- [[alpha()_1]] - code - src/components/PopKit.tsx
-- [[close()_5]] - code - src/components/PopKit.tsx
-- [[fmtDur()]] - code - src/components/RoomPopups.tsx
-- [[hhmm()]] - code - src/components/RoomPopups.tsx
-- [[inner()]] - code - src/components/PopKit.tsx
-- [[real()]] - code - src/components/RoomPopups.tsx
-- [[row()_6]] - code - src/components/RoomPopups.tsx
-- [[sameGroup()]] - code - src/components/RoomPopups.tsx
-- [[send()_3]] - code - src/components/RoomPopups.tsx
-- [[sig()_1]] - code - src/components/RoomPopups.tsx
-- [[toggle()_4]] - code - src/components/RoomPopups.tsx
+- [[EFFECT_MS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[EffectOverlay.tsx]] - code - src/theme/effects/EffectOverlay.tsx
+- [[Props]] - code - src/theme/effects/EffectOverlay.tsx
+- [[SHADERS]] - code - src/theme/effects/EffectOverlay.tsx
+- [[cache_3]] - code - src/theme/effects/shaders.ts
+- [[coffeeRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[drawBubble()]] - code - src/theme/effects/ocean.ts
+- [[drawFlake()]] - code - src/theme/effects/snowflakes.ts
+- [[drawLeaf()]] - code - src/theme/effects/leaves.ts
+- [[effectReady()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[inkRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[leafRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[make()]] - code - src/theme/effects/shaders.ts
+- [[makeBubbles()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeFlakes()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeLeafPaths()]] - code - src/theme/effects/leaves.ts
+- [[makeLeaves()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[makeSplash()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[rippleRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[rnd()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaderOf()]] - code - src/theme/effects/EffectOverlay.tsx
+- [[shaders.ts]] - code - src/theme/effects/shaders.ts
+- [[snowRevealShader()]] - code - src/theme/effects/shaders.ts
+- [[sunRevealShader()]] - code - src/theme/effects/shaders.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,33 +42,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 27 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 57]]
-- 10 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 5 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 78]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 55]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 6 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 126]]
+- 4 edges to [[_COMMUNITY_Community 93]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 111]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[RoomPopups.tsx]] - degree 49, connects to 20 communities
-- [[PopButton()]] - degree 25, connects to 7 communities
-- [[PopCard()]] - degree 19, connects to 7 communities
-- [[PeoplePopup()]] - degree 15, connects to 5 communities
-- [[ChatPanel()]] - degree 14, connects to 4 communities
+- [[EffectOverlay.tsx]] - degree 34, connects to 7 communities
+- [[drawLeaf()]] - degree 5, connects to 3 communities
+- [[makeLeafPaths()]] - degree 5, connects to 3 communities
+- [[drawFlake()]] - degree 5, connects to 3 communities
+- [[drawBubble()]] - degree 5, connects to 2 communities

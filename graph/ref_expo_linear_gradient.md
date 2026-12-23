@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 12"
+community: "Community 8"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_8
 ---
 
 # ref_expo_linear_gradient
 
 ## Connections
-- [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[AppIconScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
@@ -19,6 +18,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[EdgeFade.tsx]] - `imports_from` [EXTRACTED]
 - [[FadeBottom.tsx]] - `imports_from` [EXTRACTED]
@@ -28,6 +28,7 @@ tags:
 - [[GlassLab.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LookStep.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
@@ -53,4 +54,4 @@ tags:
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_12
+#graphify/concept #graphify/EXTRACTED #community/Community_8

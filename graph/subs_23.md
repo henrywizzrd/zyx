@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/glass/blurLevel.ts"
+source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 76"
-location: "L42"
+community: "Community 73"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_73
 ---
 
 # subs
 
 ## Connections
-- [[blurLevel.ts]] - `contains` [EXTRACTED]
+- [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_73

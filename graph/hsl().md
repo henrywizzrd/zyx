@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/collection/globeTexture.ts"
 type: "code"
-community: "Community 104"
+community: "Community 101"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_101
 ---
 
 # hsl()
@@ -16,4 +16,4 @@ tags:
 - [[f()]] - `contains` [EXTRACTED]
 - [[globeTexture.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_101

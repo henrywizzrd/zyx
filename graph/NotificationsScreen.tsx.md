@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 64"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_64
 ---
 
 # NotificationsScreen.tsx
@@ -33,7 +33,7 @@ tags:
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -51,7 +51,6 @@ tags:
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
-- [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -65,7 +64,7 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_92]] - `contains` [EXTRACTED]
+- [[styles_82]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -75,5 +74,6 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[userLink()]] - `imports` [EXTRACTED]
+- [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_64

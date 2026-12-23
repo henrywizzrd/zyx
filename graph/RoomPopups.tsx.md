@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/RoomPopups.tsx"
 type: "code"
-community: "Community 69"
+community: "Community 58"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_58
 ---
 
 # RoomPopups.tsx
 
 ## Connections
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()_1]] - `imports` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `contains` [EXTRACTED]
 - [[ChatPopup()]] - `contains` [EXTRACTED]
 - [[CoverBox()_1]] - `imports` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PeoplePopup()]] - `contains` [EXTRACTED]
 - [[PlaylistRow()]] - `contains` [EXTRACTED]
-- [[PopButton()]] - `imports` [EXTRACTED]
+- [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
 - [[PopInput()]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -49,7 +49,6 @@ tags:
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
-- [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
@@ -61,5 +60,6 @@ tags:
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
+- [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_58

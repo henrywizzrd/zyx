@@ -1,55 +1,58 @@
 ---
 type: community
-members: 42
+members: 45
 ---
 
 # Community 30
 
-**Members:** 42 nodes
+**Members:** 45 nodes
 
 ## Members
-- [[AGE_GROUPS]] - code - src/data/about.ts
-- [[About]] - code - src/data/about.ts
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
-- [[AgeGroup]] - code - src/data/about.ts
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[OCCUPATIONS]] - code - src/data/about.ts
-- [[Occupation]] - code - src/data/about.ts
-- [[Stage]] - code - src/screens/AuthGate.tsx
-- [[TextInput()]] - code - src/components/T.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[about.ts]] - code - src/data/about.ts
-- [[countryName()]] - code - src/data/country.ts
-- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[field()]] - code - src/screens/AuthScreen.tsx
-- [[finish()_3]] - code - src/screens/onboarding/Flow.tsx
-- [[fold()_1]] - code - src/screens/onboarding/Flow.tsx
-- [[getAbout()]] - code - src/data/about.ts
-- [[go()_2]] - code - src/screens/onboarding/Flow.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[pullAbout()]] - code - src/data/about.ts
-- [[pushAbout()]] - code - src/data/about.ts
-- [[saveAbout()]] - code - src/data/about.ts
-- [[sb()_4]] - code - src/data/about.ts
-- [[styles_46]] - code - src/screens/onboarding/Flow.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Api]] - code - src/player/fxEngine.ts
+- [[Buf]] - code - src/player/fxEngine.ts
+- [[Ctx_3]] - code - src/player/fxEngine.ts
+- [[EQ_FREQS]] - code - src/player/fxEngine.ts
+- [[EQ_MAX]] - code - src/player/fxEngine.ts
+- [[EQ_PRESETS]] - code - src/player/fxEngine.ts
+- [[EQ_Q]] - code - src/player/fxEngine.ts
+- [[EQ_READY]] - code - src/player/fxEngine.ts
+- [[EqKind]] - code - src/player/fxEngine.ts
+- [[EqNode]] - code - src/player/fxEngine.ts
+- [[EqPreset]] - code - src/player/fxEngine.ts
+- [[EqState]] - code - src/player/fxEngine.ts
+- [[FX_MODES]] - code - src/player/fxEngine.ts
+- [[FX_SPEEDS]] - code - src/player/fxEngine.ts
+- [[FxMode]] - code - src/player/fxEngine.ts
+- [[HALL_KEYS]] - code - src/player/fxEngine.ts
+- [[HallKey]] - code - src/player/fxEngine.ts
+- [[HallState]] - code - src/player/fxEngine.ts
+- [[LOG_1]] - code - src/player/fxEngine.ts
+- [[Node]] - code - src/player/fxEngine.ts
+- [[QUICK]] - code - src/player/fxEngine.ts
+- [[SPEED_RATE]] - code - src/player/fxEngine.ts
+- [[Src]] - code - src/player/fxEngine.ts
+- [[WATER_DEFAULT]] - code - src/player/fxEngine.ts
+- [[bgStats]] - code - src/data/applog.ts
+- [[bury()]] - code - src/player/fxEngine.ts
+- [[eq]] - code - src/player/fxEngine.ts
+- [[eqNodes]] - code - src/player/fxEngine.ts
+- [[fileOrder]] - code - src/player/fxEngine.ts
+- [[filePending]] - code - src/player/fxEngine.ts
+- [[fxEngine.ts]] - code - src/player/fxEngine.ts
+- [[getDepth()]] - code - src/player/fxEngine.ts
+- [[getEq()]] - code - src/player/fxEngine.ts
+- [[getFxMode()]] - code - src/player/fxEngine.ts
+- [[getFxSpeed()]] - code - src/player/fxEngine.ts
+- [[getHall()]] - code - src/player/fxEngine.ts
+- [[graveyard]] - code - src/player/fxEngine.ts
+- [[hall]] - code - src/player/fxEngine.ts
+- [[hallListeners]] - code - src/player/fxEngine.ts
+- [[impulses]] - code - src/player/fxEngine.ts
+- [[last]] - code - src/player/fxEngine.ts
+- [[modeListeners]] - code - src/player/fxEngine.ts
+- [[prog]] - code - src/player/fxEngine.ts
+- [[reopenLog]] - code - src/player/fxEngine.ts
+- [[stuck]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,43 +62,34 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 16]]
-- 24 edges to [[_COMMUNITY_Community 0]]
-- 17 edges to [[_COMMUNITY_Community 33]]
-- 15 edges to [[_COMMUNITY_Community 7]]
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 66]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 3 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 13]]
+- 18 edges to [[_COMMUNITY_Community 26]]
+- 17 edges to [[_COMMUNITY_Community 96]]
+- 11 edges to [[_COMMUNITY_Community 116]]
+- 7 edges to [[_COMMUNITY_Community 117]]
+- 6 edges to [[_COMMUNITY_Community 48]]
+- 5 edges to [[_COMMUNITY_Community 139]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 147]]
 - 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 89]]
+- 1 edge to [[_COMMUNITY_Community 110]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 32]]
 
 ## Top bridge nodes
-- [[TextInput()]] - degree 46, connects to 21 communities
-- [[Flow.tsx]] - degree 49, connects to 11 communities
-- [[AuthGate.tsx]] - degree 29, connects to 10 communities
-- [[about.ts]] - degree 23, connects to 7 communities
-- [[AuthGate()]] - degree 15, connects to 5 communities
+- [[fxEngine.ts]] - degree 129, connects to 24 communities
+- [[bgStats]] - degree 3, connects to 2 communities
+- [[EqKind]] - degree 2, connects to 1 community
+- [[EQ_FREQS]] - degree 2, connects to 1 community
+- [[EQ_MAX]] - degree 2, connects to 1 community

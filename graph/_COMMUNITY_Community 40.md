@@ -1,49 +1,52 @@
 ---
 type: community
-members: 36
+members: 39
 ---
 
 # Community 40
 
-**Members:** 36 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[ActionBox()]] - code - src/components/TicketPost.tsx
-- [[AttachThumb()]] - code - src/components/PostCard.tsx
-- [[AttachmentCard()]] - code - src/components/PostCard.tsx
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[CommentsPopup()]] - code - src/components/CommentsPopup.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[InlineComments()]] - code - src/components/feed/InlineComments.tsx
-- [[Look_1]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[PostCard()]] - code - src/components/PostCard.tsx
-- [[PostCard.tsx]] - code - src/components/PostCard.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[SquareBox()]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[close()_4]] - code - src/components/CommentsPopup.tsx
-- [[like()_1]] - code - src/components/feed/InlineComments.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[openUser()]] - code - src/components/PostCard.tsx
-- [[patch()]] - code - src/components/feed/InlineComments.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[popInner()]] - code - src/theme/pop.ts
-- [[pulse()_1]] - code - src/components/TicketPost.tsx
-- [[row()_5]] - code - src/components/feed/InlineComments.tsx
-- [[styles_55]] - code - src/components/PostCard.tsx
-- [[styles_56]] - code - src/components/TicketPost.tsx
-- [[timeAgo()]] - code - src/data/social.ts
-- [[useActionSheet()]] - code - src/components/ActionSheet.tsx
-- [[useOpenAttachment()]] - code - src/components/PostCard.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[withAlpha()_1]] - code - src/components/PostCard.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[DIM]] - code - src/components/LyricsView.tsx
+- [[HeavyContext]] - code - src/components/lightOpen.ts
+- [[InkCtx]] - code - src/components/LyricsView.tsx
+- [[KText]] - code - src/components/T.tsx
+- [[LIGHT_OPEN]] - code - src/components/lightOpen.ts
+- [[LineState]] - code - src/components/LyricsView.tsx
+- [[LyricLine_1]] - code - src/components/LyricsView.tsx
+- [[LyricsProps]] - code - src/components/LyricsView.tsx
+- [[LyricsView()]] - code - src/components/LyricsView.tsx
+- [[LyricsView.tsx]] - code - src/components/LyricsView.tsx
+- [[LyricsViewInner()]] - code - src/components/LyricsView.tsx
+- [[MarkCtx]] - code - src/components/LyricsView.tsx
+- [[MaskedView_7]] - code - src/components/LyricsView.tsx
+- [[MusicNotes()]] - code - src/components/LyricsView.tsx
+- [[NowPlayingScreen()]] - code - src/screens/NowPlayingScreen.tsx
+- [[PopMarker()]] - code - src/components/LyricsView.tsx
+- [[Row_1]] - code - src/components/LyricsView.tsx
+- [[ScaleCtx]] - code - src/components/LyricsView.tsx
+- [[buildRows()]] - code - src/components/LyricsView.tsx
+- [[cancelBack()]] - code - src/components/LyricsView.tsx
+- [[choose()_1]] - code - src/screens/NowPlayingScreen.tsx
+- [[crumb()]] - code - src/data/applog.ts
+- [[currentIndex()]] - code - src/components/LyricsView.tsx
+- [[finish()_5]] - code - src/screens/NowPlayingScreen.tsx
+- [[inkA()]] - code - src/components/LyricsView.tsx
+- [[lightOpen.ts]] - code - src/components/lightOpen.ts
+- [[markRender()]] - code - src/components/JankMonitor.tsx
+- [[scheduleBack()]] - code - src/components/LyricsView.tsx
+- [[scrollToLine()]] - code - src/components/LyricsView.tsx
+- [[settle()_2]] - code - src/screens/NowPlayingScreen.tsx
+- [[singFor()]] - code - src/components/LyricsView.tsx
+- [[startBrowse()]] - code - src/components/LyricsView.tsx
+- [[stateFor()]] - code - src/components/LyricsView.tsx
+- [[stopBrowse()]] - code - src/components/LyricsView.tsx
+- [[styles_60]] - code - src/components/LyricsView.tsx
+- [[useHeavyReady()]] - code - src/components/lightOpen.ts
+- [[useInk()]] - code - src/components/LyricsView.tsx
+- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
+- [[useSheetOpen()]] - code - src/components/ActionSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,58 +56,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 44 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 66]]
-- 11 edges to [[_COMMUNITY_Community 94]]
-- 10 edges to [[_COMMUNITY_Community 12]]
-- 7 edges to [[_COMMUNITY_Community 132]]
-- 7 edges to [[_COMMUNITY_Community 134]]
-- 7 edges to [[_COMMUNITY_Community 55]]
-- 7 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 111]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 84]]
-- 5 edges to [[_COMMUNITY_Community 9]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 21]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 100]]
-- 2 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 13]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 87]]
+- 15 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 4]]
+- 6 edges to [[_COMMUNITY_Community 9]]
+- 5 edges to [[_COMMUNITY_Community 55]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 74]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 31]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 85]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[useActionSheet()]] - degree 56, connects to 26 communities
-- [[PostCard.tsx]] - degree 60, connects to 22 communities
-- [[TicketPost.tsx]] - degree 32, connects to 9 communities
-- [[CommentsPopup()]] - degree 18, connects to 8 communities
-- [[timeAgo()]] - degree 13, connects to 7 communities
+- [[LyricsView.tsx]] - degree 52, connects to 19 communities
+- [[NowPlayingScreen()]] - degree 15, connects to 6 communities
+- [[usePlayerTransition()]] - degree 13, connects to 5 communities
+- [[crumb()]] - degree 12, connects to 4 communities
+- [[lightOpen.ts]] - degree 9, connects to 4 communities

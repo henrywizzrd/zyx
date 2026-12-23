@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/ci/lab-publish.js"
 type: "code"
-community: "Community 96"
+community: "Community 91"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_91
 ---
 
 # expoClient
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[lab-publish.js]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_91

@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/spotifyImport.ts"
 type: "code"
-community: "Community 10"
+community: "Community 53"
 location: "L278"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_53
 ---
 
 # fetchByPathfinder()
@@ -21,4 +21,4 @@ tags:
 - [[spotifyImport.ts]] - `contains` [EXTRACTED]
 - [[webInfo()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_53

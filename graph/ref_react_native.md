@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 8"
+community: "Community 19"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_19
 ---
 
 # ref_react_native
@@ -40,6 +40,7 @@ tags:
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CardFrame.tsx]] - `imports_from` [EXTRACTED]
+- [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
@@ -49,6 +50,7 @@ tags:
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[DetentSlider.tsx]] - `imports_from` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[DockSettingsScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -57,7 +59,6 @@ tags:
 - [[EdgeFade.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `imports_from` [EXTRACTED]
-- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FadeBottom.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -74,12 +75,12 @@ tags:
 - [[GlassLab.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Globe.tsx]] - `imports_from` [EXTRACTED]
-- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HazeFill.tsx]] - `imports_from` [EXTRACTED]
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -97,6 +98,7 @@ tags:
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[MuseumScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -105,6 +107,7 @@ tags:
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
+- [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -129,6 +132,7 @@ tags:
 - [[RoomTicket.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
+- [[Sea.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchRail.tsx]] - `imports_from` [EXTRACTED]
@@ -199,14 +203,18 @@ tags:
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
 - [[lightOpen.ts]] - `imports_from` [EXTRACTED]
 - [[logShare.ts]] - `imports_from` [EXTRACTED]
+- [[look.ts]] - `imports_from` [EXTRACTED]
 - [[motion.tsx]] - `imports_from` [EXTRACTED]
 - [[net.ts]] - `imports_from` [EXTRACTED]
 - [[notifications.ts]] - `imports_from` [EXTRACTED]
+- [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
 - [[sharedSync.ts]] - `imports_from` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 - [[useSongMenu.ts]] - `imports_from` [EXTRACTED]
+- [[visuals.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_8
+#graphify/concept #graphify/EXTRACTED #community/Community_19

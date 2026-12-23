@@ -1,17 +1,16 @@
 ---
 type: community
-members: 4
+members: 3
 ---
 
 # Community 144
 
-**Members:** 4 nodes
+**Members:** 3 nodes
 
 ## Members
-- [[build-number.js]] - code - scripts/ci/build-number.js
-- [[fs_6]] - code - scripts/ci/build-number.js
-- [[j_3]] - code - scripts/ci/build-number.js
-- [[n]] - code - scripts/ci/build-number.js
+- [[dot-onPressIn()]] - code - src/components/AppleDockLand.tsx
+- [[dot-onPressOut()]] - code - src/components/AppleDockLand.tsx
+- [[squish()]] - code - src/components/AppleDockLand.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +20,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 1 edge to [[_COMMUNITY_Community 4]]
 
 ## Top bridge nodes
-- [[build-number.js]] - degree 4, connects to 1 community
+- [[squish()]] - degree 3, connects to 1 community

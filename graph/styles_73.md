@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CreateRoomScreen.tsx"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 57"
-location: "L385"
+community: "Community 55"
+location: "L427"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_55
 ---
 
 # styles
 
 ## Connections
-- [[CreateRoomScreen.tsx]] - `contains` [EXTRACTED]
+- [[QueueSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_55

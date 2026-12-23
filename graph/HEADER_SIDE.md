@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/TabHeader.tsx"
 type: "code"
-community: "Community 45"
+community: "Community 54"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_54
 ---
 
 # HEADER_SIDE
@@ -15,4 +15,4 @@ tags:
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_54

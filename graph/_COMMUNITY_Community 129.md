@@ -8,14 +8,14 @@ members: 8
 **Members:** 8 nodes
 
 ## Members
-- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
-- [[app_1]] - code - scripts/ci/android-release-tuning.js
-- [[fs_4]] - code - scripts/ci/android-release-tuning.js
-- [[g_1]] - code - scripts/ci/android-release-tuning.js
-- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
-- [[path_2]] - code - scripts/ci/android-release-tuning.js
-- [[ref_path]] - concept
-- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
+- [[afterWindow()]] - code - src/components/touchWatch.ts
+- [[look()]] - code - src/components/touchWatch.ts
+- [[rootTouch]] - code - src/components/touchWatch.ts
+- [[since]] - code - src/components/touchWatch.ts
+- [[touchPressed()]] - code - src/components/touchWatch.ts
+- [[touchWatch.ts]] - code - src/components/touchWatch.ts
+- [[up]] - code - src/components/touchWatch.ts
+- [[windowsUp()]] - code - src/components/touchWatch.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,10 +25,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 126]]
-- 1 edge to [[_COMMUNITY_Community 122]]
-- 1 edge to [[_COMMUNITY_Community 96]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[ref_path]] - degree 3, connects to 2 communities
-- [[android-release-tuning.js]] - degree 8, connects to 1 community
+- [[touchWatch.ts]] - degree 14, connects to 6 communities
+- [[touchPressed()]] - degree 3, connects to 2 communities
+- [[afterWindow()]] - degree 4, connects to 1 community

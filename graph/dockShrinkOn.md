@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/perfFlags.ts"
 type: "code"
-community: "Community 2"
+community: "Community 23"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_23
 ---
 
 # dockShrinkOn
@@ -15,4 +15,4 @@ tags:
 - [[dockCollapse.ts]] - `imports` [EXTRACTED]
 - [[perfFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_23

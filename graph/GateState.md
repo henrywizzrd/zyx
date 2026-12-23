@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/appGate.ts"
 type: "code"
-community: "Community 86"
+community: "Community 72"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_86
+  - community/Community_72
 ---
 
 # GateState
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[appGate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_86
+#graphify/code #graphify/EXTRACTED #community/Community_72

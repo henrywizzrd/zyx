@@ -1,43 +1,45 @@
 ---
 type: community
-members: 30
+members: 32
 ---
 
 # Community 55
 
-**Members:** 30 nodes
+**Members:** 32 nodes
 
 ## Members
-- [[FollowerPeek]] - code - src/data/community.ts
-- [[FollowerStack.tsx]] - code - src/components/FollowerStack.tsx
-- [[Patch]] - code - src/data/community.ts
-- [[addComment()]] - code - src/data/community.ts
-- [[addReply()]] - code - src/data/community.ts
-- [[alexReact()]] - code - src/data/alexEyes.ts
-- [[community.ts]] - code - src/data/community.ts
-- [[coverCache]] - code - src/data/community.ts
-- [[deleteComment()]] - code - src/data/community.ts
-- [[fetchCommentTree()]] - code - src/data/community.ts
-- [[fetchComments()]] - code - src/data/community.ts
-- [[fetchFollowing24h()]] - code - src/data/community.ts
-- [[fetchPosts()]] - code - src/data/community.ts
-- [[fetchSharedPlaylists()]] - code - src/data/community.ts
-- [[findByCode()]] - code - src/data/community.ts
-- [[getMyFollowers()]] - code - src/data/community.ts
-- [[getProfileCard()]] - code - src/data/community.ts
-- [[listeners_6]] - code - src/data/community.ts
-- [[load()_3]] - code - src/components/CommentsPopup.tsx
-- [[load()_4]] - code - src/screens/UserScreen.tsx
-- [[nameOf()_1]] - code - src/data/community.ts
-- [[remove()]] - code - src/components/CommentsPopup.tsx
-- [[requireAccount()]] - code - src/data/community.ts
-- [[sb()_6]] - code - src/data/community.ts
-- [[searchUsers()]] - code - src/data/community.ts
-- [[send()_2]] - code - src/components/CommentsPopup.tsx
-- [[setCommentLike()]] - code - src/data/community.ts
-- [[setLike()]] - code - src/data/community.ts
-- [[setRepost()]] - code - src/data/community.ts
-- [[styles_68]] - code - src/components/FollowerStack.tsx
+- [[dot-onClose()_1]] - code - src/components/QueueSheet.tsx
+- [[AudioModeHost()]] - code - src/components/AudioModeSheet.tsx
+- [[AudioModeSheet.tsx]] - code - src/components/AudioModeSheet.tsx
+- [[Cover()_2]] - code - src/components/Cover.tsx
+- [[DarkGlass()]] - code - src/components/AudioModeSheet.tsx
+- [[MaskedView_10]] - code - src/components/QueueSheet.tsx
+- [[QueueItem]] - code - src/player/PlayerProvider.tsx
+- [[QueueSheet.tsx]] - code - src/components/QueueSheet.tsx
+- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
+- [[SPRING_3]] - code - src/components/QueueSheet.tsx
+- [[Sheet()_1]] - code - src/components/QueueSheet.tsx
+- [[SheetProps]] - code - src/components/QueueSheet.tsx
+- [[closed()]] - code - src/components/AudioModeSheet.tsx
+- [[dayOf()_1]] - code - src/components/QueueSheet.tsx
+- [[enableScrollLater()]] - code - src/components/QueueSheet.tsx
+- [[fresh()]] - code - src/player/PlayerProvider.tsx
+- [[onBegin()]] - code - src/components/QueueSheet.tsx
+- [[onDeactivate()_2]] - code - src/components/QueueSheet.tsx
+- [[onUpdate()_2]] - code - src/components/QueueSheet.tsx
+- [[openAudioMode()]] - code - src/components/AudioModeSheet.tsx
+- [[openListeners]] - code - src/components/QueueSheet.tsx
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[row()_6]] - code - src/components/QueueSheet.tsx
+- [[setShown()]] - code - src/components/AudioModeSheet.tsx
+- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
+- [[styles_73]] - code - src/components/QueueSheet.tsx
+- [[subs_16]] - code - src/components/AudioModeSheet.tsx
+- [[subscribeOpen()]] - code - src/components/QueueSheet.tsx
+- [[usePlayerPickLater()]] - code - src/player/PlayerProvider.tsx
+- [[useQueueOpen()]] - code - src/components/QueueSheet.tsx
+- [[useShown()]] - code - src/components/AudioModeSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,40 +49,43 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 111]]
-- 12 edges to [[_COMMUNITY_Community 0]]
-- 12 edges to [[_COMMUNITY_Community 119]]
-- 11 edges to [[_COMMUNITY_Community 94]]
-- 8 edges to [[_COMMUNITY_Community 66]]
-- 7 edges to [[_COMMUNITY_Community 50]]
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 134]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 26]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 37]]
-- 3 edges to [[_COMMUNITY_Community 69]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 135]]
+- 12 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 27]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 6 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 40]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 10]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 48]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 12]]
 - 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 39]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[community.ts]] - degree 64, connects to 19 communities
-- [[FollowerStack.tsx]] - degree 19, connects to 10 communities
-- [[sb()_6]] - degree 21, connects to 6 communities
-- [[alexReact()]] - degree 12, connects to 6 communities
-- [[fetchPosts()]] - degree 12, connects to 4 communities
+- [[QueueSheet.tsx]] - degree 61, connects to 24 communities
+- [[Sheet()_1]] - degree 25, connects to 10 communities
+- [[AudioModeSheet.tsx]] - degree 17, connects to 6 communities
+- [[ReorderableScrollView()]] - degree 13, connects to 6 communities
+- [[registerBenchScroll()]] - degree 5, connects to 4 communities

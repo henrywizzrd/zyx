@@ -1,49 +1,52 @@
 ---
 type: community
-members: 36
+members: 39
 ---
 
 # Community 41
 
-**Members:** 36 nodes
+**Members:** 39 nodes
 
 ## Members
-- [[Bone()]] - code - src/components/Skeleton.tsx
-- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
-- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
-- [[Flake()_2]] - code - src/components/kit/ToonSnow.tsx
-- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
-- [[Pulse()_2]] - code - src/components/Skeleton.tsx
-- [[RowBones()]] - code - src/components/Skeleton.tsx
-- [[Skeleton.tsx]] - code - src/components/Skeleton.tsx
-- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
-- [[Stage_1]] - code - src/components/playerStage.ts
-- [[Star()_1]] - code - src/components/WrapPill.tsx
-- [[TOON_STARS]] - code - src/components/WrapPill.tsx
-- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
-- [[Who]] - code - src/nav/motion.tsx
-- [[WrapPill()]] - code - src/components/WrapPill.tsx
-- [[WrapPill.tsx]] - code - src/components/WrapPill.tsx
-- [[listeners_4]] - code - src/components/playerStage.ts
-- [[motion.tsx]] - code - src/nav/motion.tsx
-- [[on]] - code - src/nav/motion.tsx
-- [[playerStage.ts]] - code - src/components/playerStage.ts
-- [[rng()_1]] - code - src/components/kit/ToonSnow.tsx
-- [[runLoop()]] - code - src/nav/motion.tsx
-- [[setPlayerStage()]] - code - src/components/playerStage.ts
-- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
-- [[stage_2]] - code - src/components/playerStage.ts
-- [[styles_57]] - code - src/components/kit/ToonSnow.tsx
-- [[styles_58]] - code - src/components/WrapPill.tsx
-- [[subs_14]] - code - src/nav/motion.tsx
-- [[subscribe()_1]] - code - src/components/playerStage.ts
-- [[subscribe()_2]] - code - src/nav/motion.tsx
-- [[toon]] - code - src/components/WrapPill.tsx
-- [[useAmbientOff()]] - code - src/components/playerStage.ts
-- [[usePageSliding()]] - code - src/nav/motion.tsx
-- [[usePlayerUp()]] - code - src/components/playerStage.ts
-- [[useSliding()]] - code - src/nav/motion.tsx
-- [[useStill()]] - code - src/nav/motion.tsx
+- [[Attachment]] - code - src/data/social.ts
+- [[HeardItem]] - code - src/data/db.ts
+- [[Item]] - code - src/components/search/SearchDiscover.tsx
+- [[Item_3]] - code - src/data/mock.ts
+- [[KeptCollection]] - code - src/data/keptCollections.ts
+- [[KeptKind]] - code - src/data/keptCollections.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[PostComposer.tsx]] - code - src/components/PostComposer.tsx
+- [[RecentItem]] - code - src/data/db.ts
+- [[Taste]] - code - src/data/db.ts
+- [[Track]] - code - src/data/mock.ts
+- [[WrapData]] - code - src/data/db.ts
+- [[composerListeners]] - code - src/components/PostComposer.tsx
+- [[fetchSharedPlaylist()]] - code - src/data/community.ts
+- [[fillKept()]] - code - src/data/keptCollections.ts
+- [[followers]] - code - src/data/mock.ts
+- [[genres]] - code - src/data/mock.ts
+- [[getKept()]] - code - src/data/keptCollections.ts
+- [[ids]] - code - src/data/keptCollections.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keep()_1]] - code - src/data/keptCollections.ts
+- [[keptCollections.ts]] - code - src/data/keptCollections.ts
+- [[keptHasDownloads()]] - code - src/data/keptCollections.ts
+- [[keyOf()]] - code - src/data/keptCollections.ts
+- [[lazy.ts]] - code - src/music/lazy.ts
+- [[madeForYou]] - code - src/data/mock.ts
+- [[matchTrack()]] - code - src/music/spotifyImport.ts
+- [[mem_1]] - code - src/data/keptCollections.ts
+- [[mock.ts]] - code - src/data/mock.ts
+- [[musicSupported]] - code - src/music/lazy.ts
+- [[newReleases]] - code - src/data/mock.ts
+- [[onDisk]] - code - src/data/keptCollections.ts
+- [[openContext.ts]] - code - src/screens/openContext.ts
+- [[play()_1]] - code - src/components/AlexBubble.tsx
+- [[recentlyPlayed]] - code - src/data/mock.ts
+- [[remember()_1]] - code - src/data/keptCollections.ts
+- [[styles_61]] - code - src/components/PostComposer.tsx
+- [[toTrack()]] - code - src/music/lazy.ts
+- [[tracks]] - code - src/data/mock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,33 +56,56 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 15 edges to [[_COMMUNITY_Community 8]]
-- 14 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 6 edges to [[_COMMUNITY_Community 70]]
-- 5 edges to [[_COMMUNITY_Community 4]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 13]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 2]]
+- 37 edges to [[_COMMUNITY_Community 2]]
+- 23 edges to [[_COMMUNITY_Community 11]]
+- 22 edges to [[_COMMUNITY_Community 12]]
+- 17 edges to [[_COMMUNITY_Community 10]]
+- 16 edges to [[_COMMUNITY_Community 8]]
+- 14 edges to [[_COMMUNITY_Community 28]]
+- 11 edges to [[_COMMUNITY_Community 14]]
+- 11 edges to [[_COMMUNITY_Community 63]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 8 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 84]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 39]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 74]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 58]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 103]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 31]]
+- 2 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 2 edges to [[_COMMUNITY_Community 32]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 56]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[ToonSnow.tsx]] - degree 31, connects to 11 communities
-- [[WrapPill.tsx]] - degree 29, connects to 9 communities
-- [[WrapPill()]] - degree 12, connects to 7 communities
-- [[Skeleton.tsx]] - degree 13, connects to 6 communities
-- [[motion.tsx]] - degree 21, connects to 4 communities
+- [[PostComposer.tsx]] - degree 55, connects to 21 communities
+- [[lazy.ts]] - degree 39, connects to 21 communities
+- [[mock.ts]] - degree 44, connects to 20 communities
+- [[Track]] - degree 45, connects to 19 communities
+- [[musicSupported]] - degree 22, connects to 13 communities

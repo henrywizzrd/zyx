@@ -1,18 +1,18 @@
 ---
 source_file: "src/data/downloads.ts"
 type: "code"
-community: "Community 44"
+community: "Community 12"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_12
 ---
 
 # dir()
 
 ## Connections
 - [[downloads.ts]] - `contains` [EXTRACTED]
-- [[fs()_1]] - `calls` [EXTRACTED]
+- [[fs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_12

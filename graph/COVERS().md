@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/sharedSync.ts"
 type: "code"
-community: "Community 84"
+community: "Community 53"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_53
 ---
 
 # COVERS()
@@ -15,4 +15,4 @@ tags:
 - [[coverUrl()]] - `calls` [EXTRACTED]
 - [[sharedSync.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_53

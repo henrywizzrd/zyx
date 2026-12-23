@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ScreenSize.tsx"
 type: "code"
-community: "Community 146"
+community: "Community 27"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_146
+  - community/Community_27
 ---
 
 # ScreenSize.tsx
@@ -47,4 +47,4 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[useScreenSize()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_146
+#graphify/code #graphify/EXTRACTED #community/Community_27

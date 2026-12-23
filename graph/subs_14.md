@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/motion.tsx"
+source_file: "src/data/alexBrain.ts"
 type: "code"
-community: "Community 41"
-location: "L14"
+community: "Community 50"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_50
 ---
 
 # subs
 
 ## Connections
-- [[motion.tsx]] - `contains` [EXTRACTED]
+- [[alexBrain.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_50

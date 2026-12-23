@@ -1,21 +1,22 @@
 ---
 source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 71"
-location: "L271"
+community: "Community 63"
+location: "L272"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_63
 ---
 
 # LibrarySheet()
 
 ## Connections
 - [[BlurView()]] - `calls` [EXTRACTED]
+- [[Modal()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Thumb()_1]] - `calls` [EXTRACTED]
 - [[canOpen()]] - `contains` [EXTRACTED]
@@ -30,4 +31,4 @@ tags:
 - [[useLibrary()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_63

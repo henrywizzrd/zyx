@@ -8,20 +8,20 @@ members: 14
 **Members:** 14 nodes
 
 ## Members
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexMood]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexScreen.tsx]] - code - src/screens/AlexScreen.tsx
-- [[AlexSolid]] - code - src/data/alex.ts
-- [[LOCKED]] - code - src/screens/AlexScreen.tsx
-- [[MOODS]] - code - src/screens/AlexScreen.tsx
-- [[pick()]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
-- [[styles_8]] - code - src/screens/AlexScreen.tsx
+- [[Covers]] - code - src/components/HomeMini.tsx
+- [[H_1]] - code - src/components/HomeMini.tsx
+- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
+- [[HomeSection]] - code - src/theme/types.ts
+- [[Look]] - code - src/components/HomeMini.tsx
+- [[Mini]] - code - src/components/HomeMini.tsx
+- [[PRESETS]] - code - src/theme/presets.ts
+- [[Pic()]] - code - src/components/HomeMini.tsx
+- [[Spots]] - code - src/components/HomeMini.tsx
+- [[TrendingData]] - code - src/data/homeData.ts
+- [[defaultTheme]] - code - src/theme/defaultTheme.ts
+- [[defaultTheme.ts]] - code - src/theme/defaultTheme.ts
+- [[styles_9]] - code - src/components/HomeMini.tsx
+- [[topOf()]] - code - src/components/HomeMini.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,32 +31,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 14]]
-- 9 edges to [[_COMMUNITY_Community 97]]
-- 6 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 33]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 9 edges to [[_COMMUNITY_Community 2]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 5 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 67]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 115]]
+- 1 edge to [[_COMMUNITY_Community 3]]
 
 ## Top bridge nodes
-- [[AlexScreen.tsx]] - degree 49, connects to 19 communities
-- [[AlexMood]] - degree 6, connects to 5 communities
-- [[setAlexLook()]] - degree 5, connects to 2 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
+- [[HomeMini.tsx]] - degree 55, connects to 18 communities
+- [[defaultTheme.ts]] - degree 7, connects to 3 communities
+- [[PRESETS]] - degree 5, connects to 3 communities
+- [[HomeSection]] - degree 4, connects to 3 communities
+- [[Mini]] - degree 4, connects to 1 community

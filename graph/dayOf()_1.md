@@ -1,29 +1,17 @@
 ---
-source_file: "src/data/applog.ts"
+source_file: "src/components/QueueSheet.tsx"
 type: "code"
-community: "Community 49"
-location: "L37"
+community: "Community 55"
+location: "L277"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_55
 ---
 
 # dayOf()
 
 ## Connections
-- [[LogCalendar()]] - `calls` [EXTRACTED]
-- [[LogDayList()]] - `calls` [EXTRACTED]
-- [[LogOverview.tsx]] - `imports` [EXTRACTED]
-- [[LogScreen()]] - `calls` [EXTRACTED]
-- [[LogScreen.tsx]] - `imports` [EXTRACTED]
-- [[applog.ts]] - `contains` [EXTRACTED]
-- [[dayLabel()]] - `calls` [EXTRACTED]
-- [[deviceReport.ts]] - `imports` [EXTRACTED]
-- [[markCrash()]] - `calls` [EXTRACTED]
-- [[p2()]] - `calls` [EXTRACTED]
-- [[persistPending()]] - `calls` [EXTRACTED]
-- [[pruneDays()]] - `calls` [EXTRACTED]
-- [[reportDevice()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_55

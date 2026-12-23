@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/UpdateNotice.tsx"
 type: "code"
-community: "Community 130"
+community: "Community 36"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_130
+  - community/Community_36
 ---
 
 # UpdateNotice()
@@ -17,4 +17,4 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_36

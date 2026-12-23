@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/T.tsx"
 type: "code"
-community: "Community 19"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_5
 ---
 
 # T.tsx
@@ -25,11 +25,11 @@ tags:
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
+- [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
@@ -38,9 +38,9 @@ tags:
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -52,10 +52,10 @@ tags:
 - [[GenreScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[GenresStep.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassLab.tsx]] - `imports_from` [EXTRACTED]
-- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[ImportScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -78,6 +78,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
+- [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
 - [[PlaylistRows.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
@@ -119,15 +120,16 @@ tags:
 - [[VinylPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[face()]] - `contains` [EXTRACTED]
+- [[face()_2]] - `contains` [EXTRACTED]
 - [[fontEpoch]] - `imports` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[fontsLoaded()]] - `imports` [EXTRACTED]
 - [[kit.tsx]] - `imports_from` [EXTRACTED]
+- [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_5

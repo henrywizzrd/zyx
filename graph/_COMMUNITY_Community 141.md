@@ -1,20 +1,17 @@
 ---
 type: community
-members: 7
+members: 4
 ---
 
 # Community 141
 
-**Members:** 7 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
-- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
-- [[public.reposts]] - code - supabase/006_reposts_shared.sql
-- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
-- [[reposts_post]] - code - supabase/006_reposts_shared.sql
-- [[reposts_time]] - code - supabase/006_reposts_shared.sql
-- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
+- [[build-number.js]] - code - scripts/ci/build-number.js
+- [[fs_6]] - code - scripts/ci/build-number.js
+- [[j_3]] - code - scripts/ci/build-number.js
+- [[n]] - code - scripts/ci/build-number.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,10 +21,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 119]]
 
 ## Top bridge nodes
-- [[public.reposts]] - degree 7, connects to 2 communities
-- [[public.post_rows()]] - degree 7, connects to 1 community
-- [[public.shared_playlists]] - degree 3, connects to 1 community
+- [[build-number.js]] - degree 4, connects to 1 community

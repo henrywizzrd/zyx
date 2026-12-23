@@ -1,34 +1,33 @@
 ---
 type: community
-members: 21
+members: 20
 ---
 
 # Community 79
 
-**Members:** 21 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[AuroraRibbons()]] - code - src/theme/effects/Ambient.tsx
-- [[Canvas]] - code - src/theme/effects/ocean.ts
-- [[CoffeeBeans()]] - code - src/theme/effects/Ambient.tsx
-- [[Layer()]] - code - src/theme/effects/Ambient.tsx
-- [[LeafCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[MeteorShower()]] - code - src/theme/effects/Ambient.tsx
-- [[OceanCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[SakuraPetals()]] - code - src/theme/effects/Ambient.tsx
-- [[SnowCanvas()]] - code - src/theme/effects/Ambient.tsx
-- [[StarryDrift()]] - code - src/theme/effects/Ambient.tsx
-- [[StarrySky()]] - code - src/theme/effects/Ambient.tsx
-- [[SvgScene()]] - code - src/theme/effects/Ambient.tsx
-- [[ThemeScene()]] - code - src/theme/effects/Ambient.tsx
-- [[bakeSheet()]] - code - src/theme/effects/Ambient.tsx
-- [[pickEffect()]] - code - src/theme/effects/Ambient.tsx
-- [[rgb01()]] - code - src/theme/effects/Ambient.tsx
-- [[rnd()_1]] - code - src/theme/effects/Ambient.tsx
-- [[scaled()]] - code - src/theme/effects/Ambient.tsx
-- [[useAmbientClock()]] - code - src/theme/effects/Ambient.tsx
-- [[useScreenSize()]] - code - src/components/ScreenSize.tsx
-- [[whitePaint()]] - code - src/theme/effects/Ambient.tsx
+- [[Bulb()]] - code - src/components/CardFrame.tsx
+- [[CARD_FRAMES]] - code - src/data/frames.ts
+- [[CARD_PETALS]] - code - src/components/CardFrame.tsx
+- [[CardFrame.tsx]] - code - src/components/CardFrame.tsx
+- [[CardFrameOverlay()]] - code - src/components/CardFrame.tsx
+- [[CardPetal()]] - code - src/components/CardFrame.tsx
+- [[FLAKES]] - code - src/components/CardFrame.tsx
+- [[Flake()_3]] - code - src/components/CardFrame.tsx
+- [[FlyingSleigh()]] - code - src/components/CardFrame.tsx
+- [[Inside()]] - code - src/components/CardFrame.tsx
+- [[LAYERED_CARDS]] - code - src/data/frames.ts
+- [[LayeredCard]] - code - src/data/frameLayers.ts
+- [[LayeredCardView()]] - code - src/components/CardFrame.tsx
+- [[MaskView_2]] - code - src/components/CardFrame.tsx
+- [[Notch]] - code - src/components/kit/notch.ts
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[notch.ts]] - code - src/components/kit/notch.ts
+- [[notchPath()_1]] - code - src/components/kit/notch.ts
+- [[run()_3]] - code - src/components/fxClock.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,44 +37,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 61]]
-- 8 edges to [[_COMMUNITY_Community 75]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 23]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 70]]
-- 3 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 115]]
-- 2 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 37]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 59]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 104]]
-- 1 edge to [[_COMMUNITY_Community 131]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 111]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 146]]
+- 10 edges to [[_COMMUNITY_Community 0]]
+- 10 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 4 edges to [[_COMMUNITY_Community 44]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 115]]
 
 ## Top bridge nodes
-- [[useScreenSize()]] - degree 72, connects to 33 communities
-- [[Canvas]] - degree 7, connects to 3 communities
-- [[ThemeScene()]] - degree 5, connects to 3 communities
-- [[LeafCanvas()]] - degree 12, connects to 2 communities
-- [[pickEffect()]] - degree 11, connects to 2 communities
+- [[CardFrame.tsx]] - degree 32, connects to 8 communities
+- [[useFxClock()]] - degree 10, connects to 2 communities
+- [[LayeredCard]] - degree 3, connects to 2 communities
+- [[CARD_FRAMES]] - degree 3, connects to 2 communities
+- [[LAYERED_CARDS]] - degree 3, connects to 2 communities

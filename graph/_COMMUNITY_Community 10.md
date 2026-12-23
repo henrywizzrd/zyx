@@ -1,77 +1,81 @@
 ---
 type: community
-members: 64
+members: 68
 ---
 
 # Community 10
 
-**Members:** 64 nodes
+**Members:** 68 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK]] - code - src/music/spotifyImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[hex()]] - code - src/music/spotifyImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[look()]] - code - src/music/soundcloudImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[norm()]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[plain()]] - code - src/music/soundcloudImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_1]] - code - src/music/spotifyImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[ContextKind]] - code - src/data/db.ts
+- [[DB]] - code - src/data/db.ts
+- [[LibraryEntry]] - code - src/data/library.ts
+- [[LibraryKind]] - code - src/data/library.ts
+- [[Listener]] - code - src/data/db.ts
+- [[LocalPlaylist]] - code - src/data/db.ts
+- [[MuseumContext]] - code - src/data/db.ts
+- [[MuseumDay]] - code - src/data/db.ts
+- [[SavedItem]] - code - src/data/db.ts
+- [[SavedKind]] - code - src/data/db.ts
+- [[TrackRow]] - code - src/data/db.ts
+- [[addToPlaylist()]] - code - src/data/db.ts
+- [[alexReact()]] - code - src/data/alexEyes.ts
+- [[changed()]] - code - src/data/db.ts
+- [[create()]] - code - src/screens/HomeScreen.tsx
+- [[createPlaylist()]] - code - src/data/db.ts
+- [[db.ts]] - code - src/data/db.ts
+- [[dbVersion()]] - code - src/data/db.ts
+- [[deletePlaylist()]] - code - src/data/db.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[getArtistListening()]] - code - src/data/db.ts
+- [[getDownloadedTracks()]] - code - src/data/db.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[getLibrary()]] - code - src/data/library.ts
+- [[getLikedIds()]] - code - src/data/db.ts
+- [[getListenStats()]] - code - src/data/db.ts
+- [[getListeningStreak()]] - code - src/data/db.ts
+- [[getMuseumDay()]] - code - src/data/db.ts
+- [[getMuseumMonth()]] - code - src/data/db.ts
+- [[getPlayCountSince()]] - code - src/data/db.ts
+- [[getPlayHistory()]] - code - src/data/db.ts
+- [[getPlaylists()]] - code - src/data/db.ts
+- [[getSaved()]] - code - src/data/db.ts
+- [[getTaste()]] - code - src/data/db.ts
+- [[getWrapData()]] - code - src/data/db.ts
+- [[historyCount()]] - code - src/data/db.ts
+- [[historyPaused()]] - code - src/data/historyPause.ts
+- [[importLibrary()]] - code - src/data/db.ts
+- [[importYouTube()]] - code - src/screens/ImportScreen.tsx
+- [[isLibraryEmpty()]] - code - src/data/db.ts
+- [[library.ts]] - code - src/data/library.ts
+- [[librarySnapshot()]] - code - src/data/library.ts
+- [[listeners]] - code - src/data/db.ts
+- [[newId()]] - code - src/data/db.ts
+- [[newPlaylist()]] - code - src/screens/LibraryScreen.tsx
+- [[open()]] - code - src/data/db.ts
+- [[playlistHas()]] - code - src/data/db.ts
+- [[recordPlay()]] - code - src/data/db.ts
+- [[ref_expo_sqlite]] - concept
+- [[removeFromPlaylist()]] - code - src/data/db.ts
+- [[renamePlaylist()]] - code - src/data/db.ts
+- [[reorderLiked()]] - code - src/data/db.ts
+- [[reorderPlaylist()]] - code - src/data/db.ts
+- [[rowToTrack()]] - code - src/data/db.ts
+- [[safe()]] - code - src/data/db.ts
+- [[saveTrack()]] - code - src/data/db.ts
+- [[setDownload()]] - code - src/data/db.ts
+- [[setLastPlaySecs()]] - code - src/data/db.ts
+- [[setLiked()]] - code - src/data/db.ts
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[setPlaylistDescription()]] - code - src/data/db.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[start()_1]] - code - src/screens/ImportScreen.tsx
+- [[subscribeDb()]] - code - src/data/db.ts
+- [[useLibrary()]] - code - src/data/library.ts
+- [[wrapReady()]] - code - src/data/db.ts
+- [[yearSpan()]] - code - src/data/db.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,20 +85,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 27]]
-- 10 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 29]]
-- 7 edges to [[_COMMUNITY_Community 22]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 5 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 49]]
+- 26 edges to [[_COMMUNITY_Community 12]]
+- 25 edges to [[_COMMUNITY_Community 2]]
+- 17 edges to [[_COMMUNITY_Community 41]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 13 edges to [[_COMMUNITY_Community 63]]
+- 11 edges to [[_COMMUNITY_Community 16]]
+- 10 edges to [[_COMMUNITY_Community 11]]
+- 10 edges to [[_COMMUNITY_Community 90]]
+- 9 edges to [[_COMMUNITY_Community 57]]
+- 9 edges to [[_COMMUNITY_Community 45]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 3]]
+- 7 edges to [[_COMMUNITY_Community 53]]
+- 7 edges to [[_COMMUNITY_Community 49]]
+- 7 edges to [[_COMMUNITY_Community 78]]
+- 7 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 5 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 50]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 83]]
+- 2 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 107]]
+- 2 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 82]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 76]]
+- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 44]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 46]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 10 communities
-- [[soundcloudImport.ts]] - degree 36, connects to 7 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 3 communities
+- [[db.ts]] - degree 157, connects to 49 communities
+- [[getPlaylists()]] - degree 27, connects to 12 communities
+- [[safe()]] - degree 47, connects to 7 communities
+- [[library.ts]] - degree 16, connects to 5 communities
+- [[alexReact()]] - degree 12, connects to 5 communities

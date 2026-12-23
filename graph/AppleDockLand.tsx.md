@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppleDockLand.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 37"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_37
 ---
 
 # AppleDockLand.tsx
@@ -15,7 +15,7 @@ tags:
 - [[AM]] - `imports` [EXTRACTED]
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
 - [[AppleDockLand()]] - `contains` [EXTRACTED]
-- [[Cell()]] - `imports` [EXTRACTED]
+- [[Cell()_2]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[DockGlyph()]] - `imports` [EXTRACTED]
 - [[DockIcons.tsx]] - `imports_from` [EXTRACTED]
@@ -27,9 +27,9 @@ tags:
 - [[SNAP_1]] - `contains` [EXTRACTED]
 - [[SQUISH_2]] - `contains` [EXTRACTED]
 - [[SmartImage()]] - `imports` [EXTRACTED]
-- [[Tab_2]] - `contains` [EXTRACTED]
+- [[Tab_3]] - `contains` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[ViewRef]] - `imports` [EXTRACTED]
@@ -52,10 +52,10 @@ tags:
 - [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
 - [[requestSearchFocus()]] - `imports` [EXTRACTED]
 - [[searchFocus.ts]] - `imports_from` [EXTRACTED]
-- [[styles_33]] - `contains` [EXTRACTED]
+- [[styles_52]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_37

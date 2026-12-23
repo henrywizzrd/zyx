@@ -1,12 +1,12 @@
 ---
 source_file: "src/music/lyrics.ts"
 type: "code"
-community: "Community 72"
+community: "Community 74"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_72
+  - community/Community_74
 ---
 
 # lyrics.ts
@@ -31,11 +31,11 @@ tags:
 - [[fetchLyrics()]] - `contains` [EXTRACTED]
 - [[fromItem()]] - `contains` [EXTRACTED]
 - [[getJson()]] - `contains` [EXTRACTED]
-- [[inflight_2]] - `contains` [EXTRACTED]
+- [[inflight_1]] - `contains` [EXTRACTED]
 - [[mock.ts]] - `imports_from` [EXTRACTED]
 - [[parseLrc()]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[useLyrics()]] - `contains` [EXTRACTED]
 - [[zing.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_72
+#graphify/code #graphify/EXTRACTED #community/Community_74

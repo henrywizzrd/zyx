@@ -1,21 +1,20 @@
 ---
 type: community
-members: 8
+members: 7
 ---
 
 # Community 130
 
-**Members:** 8 nodes
+**Members:** 7 nodes
 
 ## Members
-- [[AFFECTED]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice()]] - code - src/components/UpdateNotice.tsx
-- [[UpdateNotice.tsx]] - code - src/components/UpdateNotice.tsx
-- [[initSentry()]] - code - src/sentry.ts
-- [[installedNativeVersion()]] - code - src/components/UpdateNotice.tsx
-- [[ref_sentry_react_native]] - concept
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
+- [[db_1]] - code - scripts/ci/lab-prune.js
+- [[fs_5]] - code - scripts/ci/lab-prune.js
+- [[lab-prune.js]] - code - scripts/ci/lab-prune.js
+- [[listAll()]] - code - scripts/ci/lab-prune.js
+- [[manifest()]] - code - scripts/ci/lab-prune.js
+- [[ref_supabase_supabase_js]] - concept
+- [[{ createClient }]] - code - scripts/ci/lab-prune.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,23 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 80]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 16]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 120]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 91]]
 
 ## Top bridge nodes
-- [[UpdateNotice.tsx]] - degree 10, connects to 7 communities
-- [[ref_sentry_react_native]] - degree 6, connects to 3 communities
-- [[setCrashReports()]] - degree 4, connects to 3 communities
-- [[initSentry()]] - degree 4, connects to 3 communities
-- [[UpdateNotice()]] - degree 4, connects to 2 communities
+- [[ref_supabase_supabase_js]] - degree 4, connects to 3 communities
+- [[lab-prune.js]] - degree 7, connects to 1 community
+- [[manifest()]] - degree 2, connects to 1 community

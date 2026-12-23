@@ -1,18 +1,20 @@
 ---
-source_file: "src/components/Slider.tsx"
+source_file: "src/data/net.ts"
 type: "code"
-community: "Community 53"
-location: "L70"
+community: "Community 8"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_8
 ---
 
 # set()
 
 ## Connections
-- [[Slider()]] - `contains` [EXTRACTED]
-- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[alexReact()]] - `calls` [EXTRACTED]
+- [[log()]] - `calls` [EXTRACTED]
+- [[net.ts]] - `contains` [EXTRACTED]
+- [[schedule()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_8

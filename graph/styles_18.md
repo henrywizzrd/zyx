@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/PickCard.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 12"
-location: "L33"
+community: "Community 16"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_16
 ---
 
 # styles
 
 ## Connections
-- [[PickCard.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_16

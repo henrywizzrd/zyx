@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ImportScreen.tsx"
+source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 29"
-location: "L32"
+community: "Community 22"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_22
 ---
 
 # Step
 
 ## Connections
-- [[ImportScreen.tsx]] - `contains` [EXTRACTED]
+- [[AuthScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_22

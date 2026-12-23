@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 84"
+community: "Community 78"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_78
 ---
 
 # readLocal()
@@ -19,4 +19,4 @@ tags:
 - [[getPlaylist()]] - `calls` [EXTRACTED]
 - [[getPlaylistTracks()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_78

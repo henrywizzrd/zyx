@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/feed/FollowRow.tsx"
 type: "code"
-community: "Community 111"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_3
 ---
 
 # FollowRow.tsx
@@ -21,13 +21,15 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost]] - `imports` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
+- [[Modal()]] - `imports` [EXTRACTED]
+- [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[Person]] - `contains` [EXTRACTED]
 - [[PersonPopup()]] - `contains` [EXTRACTED]
 - [[Post]] - `imports` [EXTRACTED]
 - [[PostComposer.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -55,10 +57,10 @@ tags:
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_11]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_3

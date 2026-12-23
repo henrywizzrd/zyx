@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/alex.ts"
+source_file: "src/nav/homeEvents.ts"
 type: "code"
-community: "Community 14"
-location: "L53"
+community: "Community 20"
+location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_20
 ---
 
 # subs
 
 ## Connections
-- [[alex.ts]] - `contains` [EXTRACTED]
+- [[homeEvents.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_20

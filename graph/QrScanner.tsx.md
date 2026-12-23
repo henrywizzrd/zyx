@@ -1,18 +1,20 @@
 ---
 source_file: "src/components/QrScanner.tsx"
 type: "code"
-community: "Community 50"
+community: "Community 60"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_60
 ---
 
 # QrScanner.tsx
 
 ## Connections
 - [[Cam]] - `contains` [EXTRACTED]
+- [[Modal()]] - `imports` [EXTRACTED]
+- [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[NeedAccount]] - `imports` [EXTRACTED]
 - [[ProfileCard]] - `imports` [EXTRACTED]
@@ -20,7 +22,7 @@ tags:
 - [[QrSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[Scanner()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -36,14 +38,14 @@ tags:
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
-- [[set()_3]] - `contains` [EXTRACTED]
+- [[set()_1]] - `contains` [EXTRACTED]
 - [[setFollow()]] - `imports` [EXTRACTED]
 - [[setQrScanner()]] - `imports` [EXTRACTED]
-- [[styles_64]] - `contains` [EXTRACTED]
+- [[styles_78]] - `contains` [EXTRACTED]
 - [[subs_18]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
 - [[useOpen()]] - `contains` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_60

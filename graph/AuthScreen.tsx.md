@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/AuthScreen.tsx"
 type: "code"
-community: "Community 16"
+community: "Community 22"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_22
 ---
 
 # AuthScreen.tsx
@@ -20,12 +20,14 @@ tags:
 - [[EMAIL_RE]] - `imports` [EXTRACTED]
 - [[Flow.tsx]] - `imports_from` [EXTRACTED]
 - [[FlowTop()]] - `imports` [EXTRACTED]
+- [[Modal()]] - `imports` [EXTRACTED]
+- [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[Onboarding.tsx]] - `imports_from` [EXTRACTED]
 - [[PASSWORD_MIN]] - `imports` [EXTRACTED]
 - [[ResetStart]] - `imports` [EXTRACTED]
-- [[Step]] - `contains` [EXTRACTED]
+- [[Step_1]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -49,11 +51,11 @@ tags:
 - [[signInEmail()]] - `imports` [EXTRACTED]
 - [[signInWithGoogle()]] - `imports` [EXTRACTED]
 - [[signUp()]] - `imports` [EXTRACTED]
-- [[styles_25]] - `contains` [EXTRACTED]
+- [[styles_30]] - `contains` [EXTRACTED]
 - [[useDot()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useWelcomeScale()]] - `imports` [EXTRACTED]
 - [[usernameExists()]] - `imports` [EXTRACTED]
 - [[verifyCode()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_22

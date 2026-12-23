@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 7"
+community: "Community 52"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_52
 ---
 
 # hapticTick()
@@ -19,6 +19,8 @@ tags:
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
 - [[Chip()_1]] - `calls` [EXTRACTED]
+- [[DeckKey()]] - `calls` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[DetentSlider()]] - `indirect_call` [INFERRED]
 - [[DetentSlider.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `indirect_call` [INFERRED]
@@ -26,11 +28,16 @@ tags:
 - [[FrameNowPlaying()]] - `indirect_call` [INFERRED]
 - [[FramePlayer.tsx]] - `imports` [EXTRACTED]
 - [[GenresStep.tsx]] - `imports` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports` [EXTRACTED]
 - [[InsideStep()]] - `calls` [EXTRACTED]
 - [[InsideStep.tsx]] - `imports` [EXTRACTED]
 - [[LookStep()]] - `calls` [EXTRACTED]
 - [[LookStep.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `indirect_call` [INFERRED]
+- [[Ruler()]] - `indirect_call` [INFERRED]
+- [[Sea]] - `indirect_call` [INFERRED]
+- [[Sea.tsx]] - `imports` [EXTRACTED]
 - [[Slider.tsx]] - `imports` [EXTRACTED]
 - [[Story()]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
@@ -44,8 +51,10 @@ tags:
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
-- [[seg()_5]] - `calls` [EXTRACTED]
-- [[set()_5]] - `indirect_call` [INFERRED]
-- [[toggle()_5]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `imports` [EXTRACTED]
+- [[put()]] - `indirect_call` [INFERRED]
+- [[seg()_3]] - `calls` [EXTRACTED]
+- [[set()_6]] - `indirect_call` [INFERRED]
+- [[toggle()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_52

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 138"
+community: "Community 31"
 location: "L182"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_31
 ---
 
 # .seekTo()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[VinylProps]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_31

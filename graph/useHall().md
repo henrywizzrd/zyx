@@ -1,19 +1,19 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 118"
-location: "L375"
+community: "Community 26"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_26
 ---
 
 # useHall()
 
 ## Connections
-- [[HallPanel()]] - `calls` [EXTRACTED]
-- [[HallPanel.tsx]] - `imports` [EXTRACTED]
+- [[HallPage()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
+- [[pages.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_26

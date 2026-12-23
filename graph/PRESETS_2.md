@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/sleepTimerSheet.ts"
 type: "code"
-community: "Community 21"
-location: "L36"
+community: "Community 48"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_48
 ---
 
 # PRESETS
 
 ## Connections
-- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
+- [[sleepTimerSheet.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_48

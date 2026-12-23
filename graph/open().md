@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/data/db.ts"
 type: "code"
-community: "Community 1"
-location: "L753"
+community: "Community 10"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_10
 ---
 
 # open()
 
 ## Connections
-- [[PlaylistPicks()]] - `contains` [EXTRACTED]
+- [[db.ts]] - `contains` [EXTRACTED]
+- [[ref_expo_sqlite]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_10

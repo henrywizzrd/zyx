@@ -1,17 +1,17 @@
 ---
-source_file: "src/nav/SwipeBack.tsx"
+source_file: "src/components/AppGateLock.tsx"
 type: "code"
-community: "Community 70"
-location: "L252"
+community: "Community 72"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_72
 ---
 
 # styles
 
 ## Connections
-- [[SwipeBack.tsx]] - `contains` [EXTRACTED]
+- [[AppGateLock.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_72

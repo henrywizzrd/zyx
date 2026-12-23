@@ -1,23 +1,24 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/deck/OutputChip.tsx"
 type: "code"
-community: "Community 0"
-location: "L595"
+community: "Community 4"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_4
 ---
 
 # OutputChip()
 
 ## Connections
-- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
-- [[Stack()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[DeckSheet()]] - `calls` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
+- [[OutputChip.tsx]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[airplay()]] - `calls` [EXTRACTED]
 - [[phone()]] - `contains` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_4

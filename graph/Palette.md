@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/presets.ts"
 type: "code"
-community: "Community 11"
+community: "Community 35"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_35
 ---
 
 # Palette
@@ -15,10 +15,11 @@ tags:
 - [[Theme]] - `references` [EXTRACTED]
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports` [EXTRACTED]
+- [[look.ts]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports` [EXTRACTED]
 - [[presets.ts]] - `contains` [EXTRACTED]
 - [[skin.ts]] - `imports` [EXTRACTED]
 - [[smokeTones.ts]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_35

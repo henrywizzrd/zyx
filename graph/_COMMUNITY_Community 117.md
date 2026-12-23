@@ -1,25 +1,24 @@
 ---
 type: community
-members: 12
+members: 11
 ---
 
 # Community 117
 
-**Members:** 12 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[Alex2D]] - code - src/components/AlexFlat.tsx
-- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[EYES]] - code - src/components/AlexFlat.tsx
-- [[Face]] - code - src/components/AlexFlat.tsx
-- [[arch()]] - code - src/components/AlexFlat.tsx
-- [[bar()]] - code - src/components/AlexFlat.tsx
-- [[faceOf()]] - code - src/components/AlexFlat.tsx
-- [[rgbOf()]] - code - src/components/AlexFlat.tsx
-- [[shade()]] - code - src/components/AlexFlat.tsx
-- [[tall()]] - code - src/components/AlexFlat.tsx
-- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
+- [[bufferSource()]] - code - src/player/fxEngine.ts
+- [[fxSupported()]] - code - src/player/fxEngine.ts
+- [[lib()]] - code - src/player/fxEngine.ts
+- [[pick()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[ref_react_native_audio_api]] - concept
+- [[run()]] - code - src/player/fxEngine.ts
+- [[scheduleCommit()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxSpeed()]] - code - src/player/fxEngine.ts
+- [[stopNode()]] - code - src/player/fxEngine.ts
+- [[streamSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 97]]
-- 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 30]]
+- 5 edges to [[_COMMUNITY_Community 96]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 139]]
 
 ## Top bridge nodes
-- [[AlexFlat.tsx]] - degree 23, connects to 8 communities
-- [[AlexPixel]] - degree 6, connects to 2 communities
-- [[Alex2D]] - degree 8, connects to 1 community
+- [[setFxSpeed()]] - degree 8, connects to 4 communities
+- [[fxSupported()]] - degree 7, connects to 4 communities
+- [[setEqOn()]] - degree 6, connects to 4 communities
+- [[lib()]] - degree 6, connects to 2 communities
+- [[bufferSource()]] - degree 4, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CreateRoomScreen.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 45"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_45
 ---
 
 # CreateRoomScreen.tsx
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AText]] - `imports` [EXTRACTED]
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
-- [[Avatar()_1]] - `imports` [EXTRACTED]
+- [[Avatar()]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen()]] - `contains` [EXTRACTED]
@@ -25,6 +25,8 @@ tags:
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LiveArt()]] - `imports` [EXTRACTED]
 - [[LiveBadge()]] - `imports` [EXTRACTED]
+- [[Modal()]] - `imports` [EXTRACTED]
+- [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `imports_from` [EXTRACTED]
 - [[RoomCoverPicker()]] - `imports` [EXTRACTED]
@@ -35,7 +37,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -46,21 +48,20 @@ tags:
 - [[countIn()]] - `contains` [EXTRACTED]
 - [[createRoom()]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
-- [[deleteAppFile()]] - `imports` [EXTRACTED]
+- [[deleteAppFile()_1]] - `imports` [EXTRACTED]
 - [[files.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
 - [[images.ts]] - `imports_from` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
 - [[log()]] - `imports` [EXTRACTED]
-- [[myPlaylists()]] - `imports` [EXTRACTED]
+- [[myPlaylists()_1]] - `imports` [EXTRACTED]
 - [[pickRoomFile()]] - `imports` [EXTRACTED]
 - [[pickRoomPhoto()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[popMode]] - `imports` [EXTRACTED]
 - [[profile.ts]] - `imports_from` [EXTRACTED]
 - [[rebaseAppFile()]] - `imports` [EXTRACTED]
-- [[ref_expo_haptics]] - `imports_from` [EXTRACTED]
 - [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
 - [[ref_expo_vector_icons]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
@@ -70,7 +71,7 @@ tags:
 - [[rooms.ts]] - `imports_from` [EXTRACTED]
 - [[saveToApp()]] - `imports` [EXTRACTED]
 - [[setRoomCover()]] - `imports` [EXTRACTED]
-- [[styles_73]] - `contains` [EXTRACTED]
+- [[styles_63]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useActiveRoom()]] - `imports` [EXTRACTED]
 - [[useAnimatedBack()]] - `imports` [EXTRACTED]
@@ -79,5 +80,6 @@ tags:
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
+- [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_45

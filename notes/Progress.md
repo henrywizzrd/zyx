@@ -1,8 +1,8 @@
 # Progress
 
-## Where it stands (2026-12-23, 06:15)
+## Where it stands (2026-12-23, 13:20)
 
-- `lab` is at `5be59c11`, everything is pushed (2026-12-23, 06:15). Lab build started from `d033692b` (same code). `graph/` is built from it.
+- `lab` is at `ee9c4a6b`, everything is pushed (2026-12-23, 13:20). It goes out as an in-app update; the last build is from `d033692b`. `graph/` is built from it.
 - Styles on Lab: Default (`haze`), In development (`glass`, the old Default), Pop, Dot, Material, Cartoon (also the Christmas theme). Player looks: Classic, Vinyl, Halo, Beach, Fireplace, Frame.
 - Live is shown as closed in every style while the owner reworks it. Default and Cartoon offer only light, dark, photo and video (Cartoon also ice, night snow and a colour palette).
 - Stable `main` at `82a7f4c` (v1.4.0); fixes on branch `v1.4.1` (`994f497`, not released). Owner's plan since 2026-12-23: bugs first, and everything may go out together as v1.5.0 on Thursday 2026-12-24. `lab` already holds the v1.4.1 fixes that touch the player and downloads.
@@ -12,13 +12,22 @@
 ## Next, in order
 
 1. Owner tests on his phones. iPhone: Library to Home about ten times with music on, then off, and send the log. S21 FE with the new build: the same, plus opening playlists; look for `auto blur:` and `đổi tab` lines. Still open from before: airplane mode, Library > Downloaded, search after the network is back.
-2. Sound sheet mock (cards against tiles, equalizer page) waits for the owner's choice. Playing effects inside the main player (one player instead of two) is explained to him, not decided; after v1.5.0.
+2. Owner listens to Underwater and checks on his phones: Audio mode, the Haptics switch, the account panel, Edit Home. Playing effects inside the main player (one player instead of two) is explained to him, not decided; after v1.5.0.
 2. v1.5.0, when the owner says so: version and `runtimeVersion` in `app.json` (still 1.4.0), release notes, a test build. The two Android crash fixes only exist in a new build, so try leaving and reopening the app on a real Android phone first.
 3. The announcement in four groups: bugs reported, bugs fixed and still watched, new features, bugs left (for example Supabase sometimes needs a restart; users should say so on Discord).
 4. After v1.5.0: one code base, but iOS and Android tuned apart through `.ios.tsx` / `.android.tsx` files. First the player opening, snow and moving backgrounds in a light Android version, then the dock and mini player.
 5. To check on a real phone: see [[Open items]].
 
 ## Log
+
+### 2026-12-23 (afternoon): tape deck, account panel, Edit Home
+
+- `4437a5fd`: Share in the player's song menu waits until the menu window is gone (it was called 7 ms after the tap, with the window still up, which can leave an invisible window taking every touch). `src/components/touchWatch.ts` logs touches and open windows; every Modal goes through `kit/Modal.tsx` with a name. Not proven to be the cause of every freeze after coming back to the app.
+- `2533c31f`: Haptics switch in Settings, Playback. All vibration goes through `src/components/vibrate.ts`.
+- `d61c24f7`: Audio mode is a tape deck, one layout in five skins (`src/components/deck/`: `look.ts` skins, `DeckSheet.tsx` sheet and keys, `pages.tsx` pages, `Cassette.tsx`, `Sea.tsx`). New sound Underwater (`water` in `fxEngine.ts`). Hall and Underwater are heard alone; 8D, EQ and Speed come back after. Underwater has not been listened to yet.
+- `ee9c4a6b`: account panel with real things in the tiles (`src/components/drawer/visuals.tsx`), Edit Home as Home in miniature with drag to reorder (`src/components/HomeMini.tsx`).
+- Checked on the web build and with both bundles only, not on a phone.
+- Discord, "I must restart the phone to hear songs again" (v1.4.0): probably the session request without a time limit and the stuck offline state, both fixed on Lab in `95a85199`; no log from those users yet.
 
 ### 2026-12-23: slides start at once, lighter Android, player after Cartoon
 

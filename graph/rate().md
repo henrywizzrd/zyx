@@ -1,17 +1,18 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 36"
-location: "L64"
+community: "Community 96"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_96
 ---
 
 # rate()
 
 ## Connections
+- [[alone()]] - `calls` [EXTRACTED]
 - [[catchUp()]] - `calls` [EXTRACTED]
 - [[engineSetMode()]] - `calls` [EXTRACTED]
 - [[engineSetSpeed()]] - `calls` [EXTRACTED]
@@ -21,4 +22,4 @@ tags:
 - [[settleRate()]] - `calls` [EXTRACTED]
 - [[waitForSource()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_96

@@ -1,17 +1,15 @@
 ---
 type: community
-members: 4
+members: 2
 ---
 
 # Community 147
 
-**Members:** 4 nodes
+**Members:** 2 nodes
 
 ## Members
-- [[dot-label()]] - code - src/screens/LogOverview.tsx
-- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
-- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
-- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[chainKey()]] - code - src/player/fxEngine.ts
+- [[reverbOn()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +19,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 116]]
 
 ## Top bridge nodes
-- [[Props_1]] - degree 4, connects to 1 community
+- [[reverbOn()]] - degree 4, connects to 3 communities
+- [[chainKey()]] - degree 3, connects to 2 communities

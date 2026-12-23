@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ThemeShelf.tsx"
 type: "code"
-community: "Community 92"
+community: "Community 52"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_52
 ---
 
 # ThemeShelf.tsx
@@ -17,7 +17,7 @@ tags:
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Style]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Theme]] - `imports` [EXTRACTED]
@@ -50,4 +50,4 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_52

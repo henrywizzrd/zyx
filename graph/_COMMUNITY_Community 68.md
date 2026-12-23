@@ -1,37 +1,38 @@
 ---
 type: community
-members: 24
+members: 25
 ---
 
 # Community 68
 
-**Members:** 24 nodes
+**Members:** 25 nodes
 
 ## Members
-- [[CHANNEL_KEY]] - code - src/screens/SupportScreen.tsx
-- [[Donation]] - code - src/data/donations.ts
-- [[Funding]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[SupportScreen()]] - code - src/screens/SupportScreen.tsx
-- [[SupportScreen.tsx]] - code - src/screens/SupportScreen.tsx
-- [[TopDonor]] - code - src/data/donations.ts
-- [[build()_2]] - code - src/data/donations.ts
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[note()]] - code - src/screens/SupportScreen.tsx
-- [[num()_1]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[plain()_1]] - code - src/screens/SupportScreen.tsx
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[ref_assets_support_vcb_qr_only_png]] - concept
-- [[sb()_8]] - code - src/data/donations.ts
-- [[skin()]] - code - src/screens/SupportScreen.tsx
-- [[statementHint()]] - code - src/screens/SupportScreen.tsx
-- [[styles_80]] - code - src/screens/SupportScreen.tsx
-- [[title()]] - code - src/screens/SupportScreen.tsx
-- [[usd()_1]] - code - src/screens/SupportScreen.tsx
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
-- [[wayTile()]] - code - src/screens/SupportScreen.tsx
+- [[dot-onClose()_2]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onFront()]] - code - src/components/kit/CardDeck.tsx
+- [[dot-onPick()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck()]] - code - src/components/kit/CardDeck.tsx
+- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
+- [[Deck()]] - code - src/components/kit/CardDeck.tsx
+- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
+- [[MuseumScreen()]] - code - src/screens/MuseumScreen.tsx
+- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
+- [[Pick]] - code - src/screens/MuseumScreen.tsx
+- [[Props_2]] - code - src/components/kit/CardDeck.tsx
+- [[SPRING_6]] - code - src/components/kit/CardDeck.tsx
+- [[capKey()]] - code - src/screens/MuseumScreen.tsx
+- [[cell()_3]] - code - src/screens/MuseumScreen.tsx
+- [[dayKey()_1]] - code - src/screens/MuseumScreen.tsx
+- [[fmtMin()]] - code - src/screens/MuseumScreen.tsx
+- [[glassBtn()]] - code - src/screens/MuseumScreen.tsx
+- [[goTo()]] - code - src/components/kit/CardDeck.tsx
+- [[isHaze()]] - code - src/theme/skin.ts
+- [[mod()]] - code - src/components/kit/CardDeck.tsx
+- [[pickFor()_1]] - code - src/screens/MuseumScreen.tsx
+- [[pickKey()]] - code - src/screens/MuseumScreen.tsx
+- [[settle()_3]] - code - src/components/kit/CardDeck.tsx
+- [[styles_84]] - code - src/components/kit/CardDeck.tsx
+- [[styles_85]] - code - src/screens/MuseumScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -41,25 +42,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 29]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 77]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 12 edges to [[_COMMUNITY_Community 2]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 0]]
+- 8 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 45]]
+- 5 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 5]]
 - 4 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 6]]
+- 3 edges to [[_COMMUNITY_Community 25]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 93]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 78]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
-- [[SupportScreen.tsx]] - degree 44, connects to 11 communities
-- [[SupportScreen()]] - degree 19, connects to 4 communities
-- [[donations.ts]] - degree 15, connects to 4 communities
-- [[fetchFunding()]] - degree 10, connects to 2 communities
-- [[readFundingCache()]] - degree 6, connects to 2 communities
+- [[MuseumScreen.tsx]] - degree 58, connects to 27 communities
+- [[CardDeck.tsx]] - degree 33, connects to 15 communities
+- [[MuseumScreen()]] - degree 31, connects to 12 communities
+- [[Deck()]] - degree 10, connects to 3 communities
+- [[CardDeck()]] - degree 9, connects to 3 communities

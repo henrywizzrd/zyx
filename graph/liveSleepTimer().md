@@ -1,24 +1,24 @@
 ---
 source_file: "src/components/sleepTimerSheet.ts"
 type: "code"
-community: "Community 21"
+community: "Community 48"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_48
 ---
 
 # liveSleepTimer()
 
 ## Connections
-- [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
+- [[DeckSheet()]] - `calls` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[SleepBadge()]] - `calls` [EXTRACTED]
 - [[SleepTile()]] - `calls` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports` [EXTRACTED]
-- [[Stack()]] - `calls` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `contains` [EXTRACTED]
 - [[useSleepTimerSheet()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_48

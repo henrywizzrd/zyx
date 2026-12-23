@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 11"
-location: "L517"
+community: "Community 107"
+location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_107
 ---
 
 # styles
 
 ## Connections
-- [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_107

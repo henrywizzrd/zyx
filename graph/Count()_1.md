@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Count.tsx"
 type: "code"
-community: "Community 56"
+community: "Community 34"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_34
 ---
 
 # Count()
@@ -21,4 +21,4 @@ tags:
 - [[StreakAvatar()]] - `calls` [EXTRACTED]
 - [[StreakAvatar.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_34

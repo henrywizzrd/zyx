@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 123
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[argb()]] - code - src/music/ytmusic.ts
-- [[flex()]] - code - src/music/ytmusic.ts
-- [[genreOf()]] - code - src/music/ytmusic.ts
-- [[getGenres()]] - code - src/music/ytmusic.ts
-- [[headerTitle()]] - code - src/music/ytmusic.ts
-- [[itemOf()]] - code - src/music/ytmusic.ts
-- [[rawCard()]] - code - src/music/ytmusic.ts
-- [[rawShelves()]] - code - src/music/ytmusic.ts
-- [[txt()]] - code - src/music/ytmusic.ts
-- [[walk()_1]] - code - src/music/ytmusic.ts
+- [[android-signing.js]] - code - scripts/ci/android-signing.js
+- [[app]] - code - scripts/ci/android-signing.js
+- [[bt]] - code - scripts/ci/android-signing.js
+- [[fs_3]] - code - scripts/ci/android-signing.js
+- [[g]] - code - scripts/ci/android-signing.js
+- [[gradleFile]] - code - scripts/ci/android-signing.js
+- [[path_1]] - code - scripts/ci/android-signing.js
+- [[rel]] - code - scripts/ci/android-signing.js
+- [[use]] - code - scripts/ci/android-signing.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,12 +26,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 64]]
-- 2 edges to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 128]]
 
 ## Top bridge nodes
-- [[getGenres()]] - degree 4, connects to 2 communities
-- [[rawShelves()]] - degree 3, connects to 2 communities
-- [[headerTitle()]] - degree 5, connects to 1 community
-- [[txt()]] - degree 5, connects to 1 community
-- [[genreOf()]] - degree 4, connects to 1 community
+- [[android-signing.js]] - degree 10, connects to 2 communities

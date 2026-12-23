@@ -1,20 +1,18 @@
 ---
-source_file: "src/music/soundcloudImport.ts"
+source_file: "src/components/touchWatch.ts"
 type: "code"
-community: "Community 10"
-location: "L208"
+community: "Community 129"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_129
 ---
 
 # look()
 
 ## Connections
-- [[best()]] - `calls` [EXTRACTED]
-- [[log()]] - `calls` [EXTRACTED]
-- [[matchUpload()]] - `contains` [EXTRACTED]
-- [[ytmusic()]] - `calls` [EXTRACTED]
+- [[afterWindow()]] - `contains` [EXTRACTED]
+- [[windowsUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_129

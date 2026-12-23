@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 36"
-location: "L498"
+community: "Community 116"
+location: "L547"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_116
 ---
 
 # eqChanged()
@@ -25,4 +25,4 @@ tags:
 - [[setEqPreset()]] - `calls` [EXTRACTED]
 - [[transition()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_116

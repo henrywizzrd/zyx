@@ -31,8 +31,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 113]]
+- 7 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 114]]
 
 ## Top bridge nodes
 - [[public.login_email()]] - degree 6, connects to 2 communities

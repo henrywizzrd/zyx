@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SearchScreen.tsx"
 type: "code"
-community: "Community 13"
+community: "Community 11"
 location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_11
 ---
 
 # SearchScreen()
@@ -17,7 +17,7 @@ tags:
 - [[DiscoverSide()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GenreTile()]] - `calls` [EXTRACTED]
-- [[MaskedView_4]] - `calls` [EXTRACTED]
+- [[MaskedView_1]] - `calls` [EXTRACTED]
 - [[Pulse()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchFocus()]] - `calls` [EXTRACTED]
@@ -26,7 +26,7 @@ tags:
 - [[SplitPane()]] - `calls` [EXTRACTED]
 - [[Stagger()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[blurSearch()]] - `contains` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[onChangeText()]] - `contains` [EXTRACTED]
 - [[onSearchFocusRequest()]] - `calls` [EXTRACTED]
 - [[onSuggestItem()]] - `contains` [EXTRACTED]
-- [[openCard()_2]] - `contains` [EXTRACTED]
+- [[openCard()]] - `contains` [EXTRACTED]
 - [[openLib()]] - `contains` [EXTRACTED]
 - [[popEdge()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `contains` [EXTRACTED]
@@ -70,4 +70,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[warmUp()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_11

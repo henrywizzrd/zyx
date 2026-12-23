@@ -1,17 +1,17 @@
 ---
-source_file: "src/player/sleepTimer.ts"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 100"
-location: "L14"
+community: "Community 0"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_0
 ---
 
 # subs
 
 ## Connections
-- [[sleepTimer.ts]] - `contains` [EXTRACTED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_0

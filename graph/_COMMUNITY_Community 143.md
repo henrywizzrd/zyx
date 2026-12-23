@@ -1,18 +1,17 @@
 ---
 type: community
-members: 5
+members: 4
 ---
 
 # Community 143
 
-**Members:** 5 nodes
+**Members:** 4 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()_1]] - code - src/data/rooms.ts
-- [[dot-prev()_1]] - code - src/data/rooms.ts
-- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
+- [[014_donations.sql]] - code - supabase/014_donations.sql
+- [[donations_received_on_idx]] - code - supabase/014_donations.sql
+- [[public.donation_milestones]] - code - supabase/014_donations.sql
+- [[public.donations]] - code - supabase/014_donations.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,9 +19,3 @@ members: 5
 TABLE source_file, type FROM #community/Community_143
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 27]]
-
-## Top bridge nodes
-- [[Bridge]] - degree 5, connects to 1 community

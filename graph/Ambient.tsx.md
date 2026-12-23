@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[AURORA_BANDS]] - `contains` [EXTRACTED]
-- [[AmbientEffect()]] - `contains` [EXTRACTED]
+- [[AmbientEffect()_1]] - `contains` [EXTRACTED]
 - [[AmbientLayer.tsx]] - `imports_from` [EXTRACTED]
 - [[AppBackground.tsx]] - `imports_from` [EXTRACTED]
 - [[AuroraRibbons()]] - `contains` [EXTRACTED]
@@ -67,7 +67,7 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[ref_shopify_react_native_skia]] - `imports_from` [EXTRACTED]
 - [[rgb01()]] - `contains` [EXTRACTED]
-- [[rnd()_1]] - `contains` [EXTRACTED]
+- [[rnd()_2]] - `contains` [EXTRACTED]
 - [[scaled()]] - `contains` [EXTRACTED]
 - [[scenes.ts]] - `imports_from` [EXTRACTED]
 - [[sharedClock]] - `contains` [EXTRACTED]

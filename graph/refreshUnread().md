@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/notifications.ts"
 type: "code"
-community: "Community 82"
+community: "Community 64"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_64
 ---
 
 # refreshUnread()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[notifications.ts]] - `contains` [EXTRACTED]
-- [[sb()_9]] - `calls` [EXTRACTED]
+- [[sb()_10]] - `calls` [EXTRACTED]
 - [[startNotificationWatch()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_64

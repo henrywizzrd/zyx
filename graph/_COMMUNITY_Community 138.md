@@ -1,20 +1,18 @@
 ---
 type: community
-members: 7
+members: 5
 ---
 
 # Community 138
 
-**Members:** 7 nodes
+**Members:** 5 nodes
 
 ## Members
-- [[dot-next()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-onClose()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-prev()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-seekTo()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-setLyricsOpen()]] - code - src/screens/VinylPlayer.tsx
-- [[dot-togglePlay()]] - code - src/screens/VinylPlayer.tsx
-- [[VinylProps]] - code - src/screens/VinylPlayer.tsx
+- [[dot-stop()]] - code - src/player/fxEngine.ts
+- [[buildChain()]] - code - src/player/fxEngine.ts
+- [[impulse()]] - code - src/player/fxEngine.ts
+- [[keep()]] - code - src/player/fxEngine.ts
+- [[makeImpulse()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,7 +22,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 32]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 96]]
 
 ## Top bridge nodes
-- [[VinylProps]] - degree 7, connects to 1 community
+- [[buildChain()]] - degree 5, connects to 2 communities
+- [[impulse()]] - degree 3, connects to 1 community
+- [[makeImpulse()]] - degree 2, connects to 1 community

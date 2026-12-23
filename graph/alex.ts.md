@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/alex.ts"
 type: "code"
-community: "Community 14"
+community: "Community 17"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_17
 ---
 
 # alex.ts
@@ -40,7 +40,7 @@ tags:
 - [[getAlexLook()]] - `contains` [EXTRACTED]
 - [[kvGet()]] - `imports` [EXTRACTED]
 - [[kvSet()]] - `imports` [EXTRACTED]
-- [[look_2]] - `contains` [EXTRACTED]
+- [[look_3]] - `contains` [EXTRACTED]
 - [[ref_assets_alex_eyes_asleep_126_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_alex_eyes_asleep_510_png]] - `imports_from` [EXTRACTED]
 - [[ref_assets_alex_eyes_blink_126_png]] - `imports_from` [EXTRACTED]
@@ -86,7 +86,7 @@ tags:
 - [[ref_assets_alex_phones_shadow_510_webp]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setAlexLook()]] - `contains` [EXTRACTED]
-- [[subs_6]] - `contains` [EXTRACTED]
+- [[subs_3]] - `contains` [EXTRACTED]
 - [[useAlexLook()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_17

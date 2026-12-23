@@ -1,19 +1,18 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 16"
-location: "L199"
+community: "Community 117"
+location: "L254"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_16
+  - community/Community_117
 ---
 
 # pick()
 
 ## Connections
-- [[AuthScreen()]] - `contains` [EXTRACTED]
-- [[chooseUsername()]] - `calls` [EXTRACTED]
-- [[errText()]] - `calls` [EXTRACTED]
+- [[Ruler()]] - `contains` [EXTRACTED]
+- [[setFxSpeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_16
+#graphify/code #graphify/EXTRACTED #community/Community_117

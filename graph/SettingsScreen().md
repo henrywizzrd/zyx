@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 38"
-location: "L106"
+community: "Community 1"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_1
 ---
 
 # SettingsScreen()
@@ -16,17 +16,17 @@ tags:
 - [[FrostFill()]] - `calls` [EXTRACTED]
 - [[GlassScroll()]] - `calls` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
-- [[IconTile()_1]] - `calls` [EXTRACTED]
+- [[IconTile()]] - `calls` [EXTRACTED]
 - [[LookTiles()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
 - [[ProfileEditSheet()]] - `calls` [EXTRACTED]
 - [[ProfileHero()]] - `calls` [EXTRACTED]
-- [[Row()_4]] - `calls` [EXTRACTED]
-- [[Seg()_3]] - `calls` [EXTRACTED]
+- [[Row()]] - `calls` [EXTRACTED]
+- [[Seg()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 - [[SplitPane()]] - `calls` [EXTRACTED]
 - [[SupportCard()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Toggle()]] - `calls` [EXTRACTED]
 - [[checkNameTag()]] - `calls` [EXTRACTED]
@@ -43,6 +43,7 @@ tags:
 - [[useDisplayFont()]] - `calls` [EXTRACTED]
 - [[useEntered()]] - `calls` [EXTRACTED]
 - [[useFunding()]] - `calls` [EXTRACTED]
+- [[useHaptics()]] - `calls` [EXTRACTED]
 - [[useHistoryPaused()]] - `calls` [EXTRACTED]
 - [[useIsAdmin()]] - `calls` [EXTRACTED]
 - [[useNav()]] - `calls` [EXTRACTED]
@@ -58,4 +59,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useVersionText()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_1

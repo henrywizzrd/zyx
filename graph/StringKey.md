@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/strings.ts"
 type: "code"
-community: "Community 62"
-location: "L1352"
+community: "Community 34"
+location: "L1363"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_34
 ---
 
 # StringKey
@@ -29,4 +29,4 @@ tags:
 - [[strings.ts]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_34

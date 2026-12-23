@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/StatsScreen.tsx"
+source_file: "src/screens/onboarding/LookStep.tsx"
 type: "code"
-community: "Community 77"
-location: "L65"
+community: "Community 5"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_5
 ---
 
 # card()
 
 ## Connections
-- [[FrostFill()]] - `calls` [EXTRACTED]
-- [[StatsScreen()]] - `contains` [EXTRACTED]
+- [[Preview()]] - `contains` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_5

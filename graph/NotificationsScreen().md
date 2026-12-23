@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NotificationsScreen.tsx"
 type: "code"
-community: "Community 82"
+community: "Community 64"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_64
 ---
 
 # NotificationsScreen()
@@ -17,7 +17,7 @@ tags:
 - [[NotificationsScreen.tsx]] - `contains` [EXTRACTED]
 - [[RowBones()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[fetchNotifications()]] - `calls` [EXTRACTED]
@@ -28,10 +28,10 @@ tags:
 - [[inFilter()]] - `calls` [EXTRACTED]
 - [[join()_1]] - `contains` [EXTRACTED]
 - [[markAllRead()]] - `calls` [EXTRACTED]
-- [[open()_12]] - `contains` [EXTRACTED]
-- [[pill()_1]] - `contains` [EXTRACTED]
+- [[open()_10]] - `contains` [EXTRACTED]
+- [[pill()]] - `contains` [EXTRACTED]
 - [[readAll()]] - `contains` [EXTRACTED]
-- [[row()_7]] - `contains` [EXTRACTED]
+- [[row()_8]] - `contains` [EXTRACTED]
 - [[sentence()]] - `contains` [EXTRACTED]
 - [[shareMine()_1]] - `contains` [EXTRACTED]
 - [[useActionSheet()]] - `calls` [EXTRACTED]
@@ -42,4 +42,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_64

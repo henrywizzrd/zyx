@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 19"
-location: "L29"
+community: "Community 0"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_19
+  - community/Community_0
 ---
 
 # parseColor()
 
 ## Connections
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Tap.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_19
+#graphify/code #graphify/EXTRACTED #community/Community_0

@@ -1,12 +1,12 @@
 ---
 source_file: "src/i18n/index.ts"
 type: "code"
-community: "Community 0"
+community: "Community 4"
 location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_4
 ---
 
 # useT()
@@ -38,7 +38,6 @@ tags:
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[AttachPicker()]] - `calls` [EXTRACTED]
 - [[AttachmentCard()]] - `calls` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[AuthScreen()]] - `calls` [EXTRACTED]
 - [[AuthScreen.tsx]] - `imports` [EXTRACTED]
 - [[Badges()]] - `calls` [EXTRACTED]
@@ -47,7 +46,7 @@ tags:
 - [[BordersScreen()]] - `calls` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports` [EXTRACTED]
 - [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[Cell()]] - `calls` [EXTRACTED]
+- [[Cell()_2]] - `calls` [EXTRACTED]
 - [[CenterMenu()]] - `calls` [EXTRACTED]
 - [[CenterMenu.tsx]] - `imports` [EXTRACTED]
 - [[ChatPanel()]] - `calls` [EXTRACTED]
@@ -67,6 +66,9 @@ tags:
 - [[CreateRoomPopup.tsx]] - `imports` [EXTRACTED]
 - [[CreateRoomScreen()]] - `calls` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[DeckSheet()]] - `calls` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
+- [[Depth()]] - `calls` [EXTRACTED]
 - [[DiscoverGrid()]] - `calls` [EXTRACTED]
 - [[DiscoverSide()]] - `calls` [EXTRACTED]
 - [[DockSettingsScreen()]] - `calls` [EXTRACTED]
@@ -75,8 +77,8 @@ tags:
 - [[EditHome()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen()]] - `calls` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
-- [[EqualizerPanel()]] - `calls` [EXTRACTED]
-- [[EqualizerPanel.tsx]] - `imports` [EXTRACTED]
+- [[EightPage()]] - `calls` [EXTRACTED]
+- [[EqPage()]] - `calls` [EXTRACTED]
 - [[Failed()]] - `calls` [EXTRACTED]
 - [[FeedScreen()]] - `calls` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports` [EXTRACTED]
@@ -93,8 +95,7 @@ tags:
 - [[GenreScreen()]] - `calls` [EXTRACTED]
 - [[GenreScreen.tsx]] - `imports` [EXTRACTED]
 - [[GlassTile()]] - `calls` [EXTRACTED]
-- [[HallPanel()]] - `calls` [EXTRACTED]
-- [[HallPanel.tsx]] - `imports` [EXTRACTED]
+- [[HallPage()]] - `calls` [EXTRACTED]
 - [[HaloNowPlaying()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[HeroCard()]] - `calls` [EXTRACTED]
@@ -102,6 +103,8 @@ tags:
 - [[HomeBento.tsx]] - `imports` [EXTRACTED]
 - [[HomeEditScreen()]] - `calls` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports` [EXTRACTED]
+- [[HomeResetButton()]] - `calls` [EXTRACTED]
 - [[HomeScreen()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher()]] - `calls` [EXTRACTED]
@@ -138,7 +141,7 @@ tags:
 - [[MuseumScreen.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen()]] - `calls` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[MyPlaylists()_1]] - `calls` [EXTRACTED]
+- [[MyPlaylists()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen()]] - `calls` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports` [EXTRACTED]
 - [[NowPlayingScreen()]] - `calls` [EXTRACTED]
@@ -146,6 +149,7 @@ tags:
 - [[OfflineBanner()]] - `calls` [EXTRACTED]
 - [[OfflineBanner.tsx]] - `imports` [EXTRACTED]
 - [[OutputChip()]] - `calls` [EXTRACTED]
+- [[OutputChip.tsx]] - `imports` [EXTRACTED]
 - [[PeoplePopup()]] - `calls` [EXTRACTED]
 - [[PersonPopup()]] - `calls` [EXTRACTED]
 - [[PlaylistPicks()]] - `calls` [EXTRACTED]
@@ -179,6 +183,8 @@ tags:
 - [[RoomScreen.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `calls` [EXTRACTED]
+- [[Ruler()]] - `calls` [EXTRACTED]
 - [[Scanner()]] - `calls` [EXTRACTED]
 - [[SearchDiscover()]] - `calls` [EXTRACTED]
 - [[SearchDiscover.tsx]] - `imports` [EXTRACTED]
@@ -191,12 +197,14 @@ tags:
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Sheet()]] - `calls` [EXTRACTED]
+- [[Sheet()_1]] - `calls` [EXTRACTED]
+- [[SleepKeyLabel()]] - `calls` [EXTRACTED]
+- [[SleepOff()]] - `calls` [EXTRACTED]
+- [[SleepPage()]] - `calls` [EXTRACTED]
 - [[SleepTile()]] - `calls` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports` [EXTRACTED]
 - [[SoundSheetBody()]] - `calls` [EXTRACTED]
-- [[Stack()]] - `calls` [EXTRACTED]
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[StreakAvatar()]] - `calls` [EXTRACTED]
@@ -225,6 +233,7 @@ tags:
 - [[i18nindex.ts]] - `contains` [EXTRACTED]
 - [[makeT()]] - `calls` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
+- [[pages.tsx]] - `imports` [EXTRACTED]
 - [[sleepTimerSheet.ts]] - `imports` [EXTRACTED]
 - [[useArtistsModel()]] - `calls` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
@@ -237,4 +246,4 @@ tags:
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_4

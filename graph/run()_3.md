@@ -1,17 +1,18 @@
 ---
-source_file: "src/components/Alex.tsx"
+source_file: "src/components/fxClock.ts"
 type: "code"
-community: "Community 97"
-location: "L236"
+community: "Community 79"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_97
+  - community/Community_79
 ---
 
 # run()
 
 ## Connections
-- [[AlexLive()]] - `contains` [EXTRACTED]
+- [[runLoop()]] - `calls` [EXTRACTED]
+- [[useFxClock()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_97
+#graphify/code #graphify/EXTRACTED #community/Community_79

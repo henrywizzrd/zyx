@@ -1,51 +1,56 @@
 ---
 type: community
-members: 38
+members: 43
 ---
 
 # Community 33
 
-**Members:** 38 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[AlexPhase]] - code - src/data/alexBrain.ts
-- [[BASE_EN]] - code - src/data/alexBrain.ts
-- [[BASE_VI]] - code - src/data/alexBrain.ts
-- [[BY_CODE]] - code - src/data/country.ts
-- [[COUNTRIES]] - code - src/data/country.ts
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[ENGLISH_HOME]] - code - src/data/country.ts
-- [[OLD_REGIONS]] - code - src/data/country.ts
-- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
-- [[alexBrain.ts]] - code - src/data/alexBrain.ts
-- [[baseFor()]] - code - src/data/alexBrain.ts
-- [[choose()_2]] - code - src/components/CountryPicker.tsx
-- [[country.ts]] - code - src/data/country.ts
-- [[countryPicked()]] - code - src/data/country.ts
-- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
-- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
-- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
-- [[fold()_2]] - code - src/components/CountryPicker.tsx
-- [[getCountry()]] - code - src/data/country.ts
-- [[inflight_1]] - code - src/data/alexBrain.ts
-- [[isStudent()]] - code - src/data/alexBrain.ts
-- [[moodAt()]] - code - src/data/alexBrain.ts
-- [[now]] - code - src/data/alexBrain.ts
-- [[phaseAt()]] - code - src/data/alexBrain.ts
-- [[pickFor()]] - code - src/data/alexBrain.ts
-- [[picked]] - code - src/data/country.ts
-- [[queryFor()]] - code - src/data/country.ts
-- [[setCountry()]] - code - src/data/country.ts
-- [[start()_1]] - code - src/data/alexBrain.ts
-- [[styles_49]] - code - src/components/CountryPicker.tsx
-- [[subs_10]] - code - src/data/alexBrain.ts
-- [[subs_11]] - code - src/data/country.ts
-- [[taste()]] - code - src/data/alexBrain.ts
-- [[tick()_1]] - code - src/data/alexBrain.ts
-- [[useAlexNow()]] - code - src/data/alexBrain.ts
-- [[useAlexSay()]] - code - src/data/alexBrain.ts
-- [[useCountry()]] - code - src/data/country.ts
+- [[dot-label()]] - code - src/screens/LogOverview.tsx
+- [[dot-onOpen()]] - code - src/screens/LogOverview.tsx
+- [[dot-onSend()]] - code - src/screens/LogOverview.tsx
+- [[Badges()]] - code - src/screens/LogOverview.tsx
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DayMeta]] - code - src/data/applog.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[LogCalendar()]] - code - src/screens/LogOverview.tsx
+- [[LogDayList()]] - code - src/screens/LogOverview.tsx
+- [[LogOverview.tsx]] - code - src/screens/LogOverview.tsx
+- [[LogScreen()]] - code - src/screens/LogScreen.tsx
+- [[Props_1]] - code - src/screens/LogOverview.tsx
+- [[Seg()_1]] - code - src/screens/LogOverview.tsx
+- [[SendResult]] - code - src/data/logShare.ts
+- [[ViewToggle()]] - code - src/screens/LogOverview.tsx
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[dayLabel()]] - code - src/screens/LogScreen.tsx
+- [[dayOf()]] - code - src/data/applog.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[fmtTime()]] - code - src/data/applog.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[label()]] - code - src/screens/LogScreen.tsx
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[logToText()]] - code - src/data/applog.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[p2()]] - code - src/data/applog.ts
+- [[pad()]] - code - src/data/applog.ts
+- [[renderItem()]] - code - src/screens/LogScreen.tsx
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[sb()_7]] - code - src/data/deviceReport.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[setDay()]] - code - src/screens/LogScreen.tsx
+- [[setView()]] - code - src/screens/LogScreen.tsx
+- [[share()]] - code - src/screens/LogScreen.tsx
+- [[shift()]] - code - src/screens/LogOverview.tsx
+- [[styles_45]] - code - src/screens/LogOverview.tsx
+- [[summariseDay()]] - code - src/data/deviceReport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,32 +60,32 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 30]]
-- 17 edges to [[_COMMUNITY_Community 22]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 16]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 116]]
-- 2 edges to [[_COMMUNITY_Community 110]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 64]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 24 edges to [[_COMMUNITY_Community 36]]
+- 20 edges to [[_COMMUNITY_Community 73]]
+- 18 edges to [[_COMMUNITY_Community 4]]
+- 11 edges to [[_COMMUNITY_Community 82]]
+- 11 edges to [[_COMMUNITY_Community 1]]
+- 10 edges to [[_COMMUNITY_Community 53]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 10]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 120]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 45]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 42]]
 
 ## Top bridge nodes
-- [[alexBrain.ts]] - degree 38, connects to 14 communities
-- [[country.ts]] - degree 28, connects to 9 communities
-- [[CountryPicker.tsx]] - degree 24, connects to 8 communities
-- [[CountryPicker()]] - degree 13, connects to 5 communities
-- [[useCountry()]] - degree 12, connects to 5 communities
+- [[LogScreen()]] - degree 37, connects to 14 communities
+- [[LogOverview.tsx]] - degree 25, connects to 11 communities
+- [[logShare.ts]] - degree 22, connects to 7 communities
+- [[deviceReport.ts]] - degree 22, connects to 5 communities
+- [[reportDevice()]] - degree 14, connects to 4 communities

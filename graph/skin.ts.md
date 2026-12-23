@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 45"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_70
 ---
 
 # skin.ts
@@ -20,7 +20,6 @@ tags:
 - [[AppleDock.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AvatarFrame.tsx]] - `imports_from` [EXTRACTED]
 - [[BackdropBlur.tsx]] - `imports_from` [EXTRACTED]
 - [[Blur.tsx]] - `imports_from` [EXTRACTED]
@@ -77,13 +76,14 @@ tags:
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_3]] - `contains` [EXTRACTED]
+- [[cache_4]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
 - [[isHaze()]] - `contains` [EXTRACTED]
 - [[isMat()]] - `contains` [EXTRACTED]
 - [[isSkin()]] - `contains` [EXTRACTED]
 - [[isToon()]] - `contains` [EXTRACTED]
+- [[look.ts]] - `imports_from` [EXTRACTED]
 - [[matChip()]] - `contains` [EXTRACTED]
 - [[material()]] - `contains` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
@@ -102,4 +102,4 @@ tags:
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_70

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 8"
+community: "Community 0"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_0
 ---
 
 # skinMode
@@ -18,7 +18,6 @@ tags:
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[AvatarFrame.tsx]] - `imports` [EXTRACTED]
 - [[Blur.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
@@ -57,9 +56,10 @@ tags:
 - [[ToonTile.tsx]] - `imports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
+- [[look.ts]] - `imports` [EXTRACTED]
 - [[pill.ts]] - `imports` [EXTRACTED]
 - [[popupFill.ts]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_0

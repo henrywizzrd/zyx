@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 11"
+community: "Community 67"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_67
 ---
 
 # types.ts
@@ -27,6 +27,7 @@ tags:
 - [[GlassMaterial]] - `imports` [EXTRACTED]
 - [[HaloBg]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSection]] - `contains` [EXTRACTED]
 - [[Language]] - `imports` [EXTRACTED]
@@ -61,6 +62,7 @@ tags:
 - [[deviceRegion.ts]] - `imports_from` [EXTRACTED]
 - [[homeData.ts]] - `imports_from` [EXTRACTED]
 - [[layout.ts]] - `imports_from` [EXTRACTED]
+- [[look.ts]] - `imports_from` [EXTRACTED]
 - [[materials.ts]] - `imports_from` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
 - [[presets.ts]] - `imports_from` [EXTRACTED]
@@ -69,4 +71,4 @@ tags:
 - [[trending.ts]] - `imports_from` [EXTRACTED]
 - [[useDraggable.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_67

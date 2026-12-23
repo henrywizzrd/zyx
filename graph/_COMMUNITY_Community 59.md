@@ -8,35 +8,35 @@ members: 29
 **Members:** 29 nodes
 
 ## Members
-- [[dot-reportCover()]] - code - src/components/PlayerTransition.tsx
-- [[dot-resolve()]] - code - src/components/Freeze.tsx
-- [[ActiveContext]] - code - src/components/PlayerTransition.tsx
-- [[ArtSlab()]] - code - src/components/Glass.tsx
-- [[CloseCfg]] - code - src/components/PlayerTransition.tsx
-- [[Ctx_2]] - code - src/components/PlayerTransition.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[Freeze()]] - code - src/components/Freeze.tsx
-- [[Freeze.tsx]] - code - src/components/Freeze.tsx
-- [[GlassInside()]] - code - src/components/Glass.tsx
-- [[MaskedView_12]] - code - src/components/Glass.tsx
-- [[NoLens()]] - code - src/components/Glass.tsx
-- [[Pending]] - code - src/components/Freeze.tsx
-- [[PlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[PlayerTransition.tsx]] - code - src/components/PlayerTransition.tsx
-- [[Rect_1]] - code - src/components/PlayerTransition.tsx
-- [[SPRING_5]] - code - src/components/PlayerTransition.tsx
-- [[Suspender()]] - code - src/components/Freeze.tsx
-- [[TransitionContext_1]] - code - src/components/PlayerTransition.tsx
-- [[artRadiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[artScaleAt()]] - code - src/components/PlayerTransition.tsx
-- [[fireByPull()]] - code - src/components/PlayerTransition.tsx
-- [[fireDoor]] - code - src/components/PlayerTransition.tsx
-- [[fireSolo]] - code - src/components/PlayerTransition.tsx
-- [[playerShotHide]] - code - src/components/PlayerTransition.tsx
-- [[radiusAt()]] - code - src/components/PlayerTransition.tsx
-- [[ring()_1]] - code - src/components/Glass.tsx
-- [[styles_74]] - code - src/components/PlayerTransition.tsx
-- [[vinylArt]] - code - src/components/PlayerTransition.tsx
+- [[dot-in()]] - code - src/components/ZyxDock.tsx
+- [[dot-onPressIn()_1]] - code - src/components/AppleDock.tsx
+- [[dot-onPressOut()_1]] - code - src/components/AppleDock.tsx
+- [[dot-out()]] - code - src/components/ZyxDock.tsx
+- [[AppleDock()]] - code - src/components/AppleDock.tsx
+- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
+- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
+- [[BaseCell()]] - code - src/components/AppleDock.tsx
+- [[DockTab()]] - code - src/components/ZyxDock.tsx
+- [[SnowLayer()]] - code - src/components/kit/ToonSnow.tsx
+- [[ToonFill()]] - code - src/components/kit/ToonTile.tsx
+- [[ZyxDock()]] - code - src/components/ZyxDock.tsx
+- [[armHold()]] - code - src/components/AppleDock.tsx
+- [[begin()_2]] - code - src/components/AppleDock.tsx
+- [[choose()_2]] - code - src/components/AppleDock.tsx
+- [[goSearch()]] - code - src/components/ZyxDock.tsx
+- [[onBubbleHold()]] - code - src/components/ZyxDock.tsx
+- [[onBubblePress()]] - code - src/components/ZyxDock.tsx
+- [[openFromMini()_1]] - code - src/components/AppleDock.tsx
+- [[openFromMini()_2]] - code - src/components/ZyxDock.tsx
+- [[openPlayer()_1]] - code - src/components/ZyxDock.tsx
+- [[pick()_9]] - code - src/components/AppleDock.tsx
+- [[skinShadow()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[solidChrome()]] - code - src/theme/skin.ts
+- [[squish()_1]] - code - src/components/AppleDock.tsx
+- [[squish()_2]] - code - src/components/ZyxDock.tsx
+- [[startLensUI()]] - code - src/components/AppleDock.tsx
+- [[tile()_3]] - code - src/screens/ThemeStudioScreen.tsx
+- [[toonEdge()]] - code - src/theme/skin.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,33 +46,37 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 8]]
-- 8 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 28]]
-- 5 edges to [[_COMMUNITY_Community 6]]
+- 14 edges to [[_COMMUNITY_Community 37]]
+- 10 edges to [[_COMMUNITY_Community 4]]
+- 9 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 1]]
+- 7 edges to [[_COMMUNITY_Community 54]]
+- 6 edges to [[_COMMUNITY_Community 15]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 19]]
+- 5 edges to [[_COMMUNITY_Community 46]]
 - 4 edges to [[_COMMUNITY_Community 12]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 23]]
 - 4 edges to [[_COMMUNITY_Community 70]]
-- 4 edges to [[_COMMUNITY_Community 71]]
-- 4 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 24]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 79]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 1 edge to [[_COMMUNITY_Community 115]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 17]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 2 edges to [[_COMMUNITY_Community 11]]
+- 2 edges to [[_COMMUNITY_Community 112]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 2 edges to [[_COMMUNITY_Community 63]]
 - 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 
 ## Top bridge nodes
-- [[PlayerTransition.tsx]] - degree 65, connects to 23 communities
-- [[PlayerTransition()]] - degree 18, connects to 7 communities
-- [[ArtSlab()]] - degree 9, connects to 4 communities
-- [[Freeze.tsx]] - degree 5, connects to 1 community
-- [[fireByPull()]] - degree 4, connects to 1 community
+- [[SnowLayer()]] - degree 25, connects to 12 communities
+- [[AppleDock()]] - degree 31, connects to 11 communities
+- [[ZyxDock()]] - degree 23, connects to 10 communities
+- [[toonEdge()]] - degree 16, connects to 8 communities
+- [[BackdropBlur.tsx]] - degree 11, connects to 8 communities

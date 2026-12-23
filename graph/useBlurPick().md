@@ -16,6 +16,6 @@ tags:
 - [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
 - [[blurLevel.ts]] - `contains` [EXTRACTED]
 - [[load()_5]] - `calls` [EXTRACTED]
-- [[subscribe()_3]] - `indirect_call` [INFERRED]
+- [[subscribe()_5]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_76

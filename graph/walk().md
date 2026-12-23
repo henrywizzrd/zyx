@@ -1,19 +1,21 @@
 ---
-source_file: "src/music/spotifyImport.ts"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 10"
-location: "L56"
+community: "Community 125"
+location: "L643"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_125
 ---
 
 # walk()
 
 ## Connections
-- [[fromEmbed()]] - `calls` [EXTRACTED]
-- [[spotifyImport.ts]] - `contains` [EXTRACTED]
+- [[headerTitle()]] - `calls` [EXTRACTED]
+- [[itemOf()]] - `contains` [EXTRACTED]
+- [[rawCard()]] - `calls` [EXTRACTED]
+- [[rawShelves()]] - `contains` [EXTRACTED]
 - [[walk()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_125

@@ -1,23 +1,22 @@
 ---
 type: community
-members: 10
+members: 9
 ---
 
 # Community 124
 
-**Members:** 10 nodes
+**Members:** 9 nodes
 
 ## Members
-- [[RequestableTab]] - code - src/nav/homeEvents.ts
-- [[emitHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[emitTabShown()]] - code - src/nav/homeEvents.ts
-- [[homeEvents.ts]] - code - src/nav/homeEvents.ts
-- [[libSubs]] - code - src/nav/homeEvents.ts
-- [[onLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[onTabRequest()]] - code - src/nav/homeEvents.ts
-- [[shownSubs]] - code - src/nav/homeEvents.ts
-- [[subs_3]] - code - src/nav/homeEvents.ts
-- [[tabSubs]] - code - src/nav/homeEvents.ts
+- [[AppIcon]] - code - src/data/appIcons.ts
+- [[AppIconScreen.tsx]] - code - src/screens/AppIconScreen.tsx
+- [[PARTNER_ICONS]] - code - src/data/appIcons.ts
+- [[WORD_COLORS]] - code - src/data/appIcons.ts
+- [[WORD_SHAPES]] - code - src/data/appIcons.ts
+- [[WordColor]] - code - src/data/appIcons.ts
+- [[WordShape]] - code - src/data/appIcons.ts
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[styles_16]] - code - src/screens/AppIconScreen.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,14 +26,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 26]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 62]]
+- 8 edges to [[_COMMUNITY_Community 13]]
+- 6 edges to [[_COMMUNITY_Community 1]]
+- 5 edges to [[_COMMUNITY_Community 118]]
+- 4 edges to [[_COMMUNITY_Community 94]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 0]]
+- 1 edge to [[_COMMUNITY_Community 58]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 92]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[homeEvents.ts]] - degree 19, connects to 7 communities
-- [[onLibraryPlaylists()]] - degree 3, connects to 1 community
+- [[AppIconScreen.tsx]] - degree 38, connects to 16 communities
+- [[appIconPending()]] - degree 3, connects to 2 communities
+- [[AppIcon]] - degree 2, connects to 1 community
+- [[WordColor]] - degree 2, connects to 1 community
+- [[WordShape]] - degree 2, connects to 1 community

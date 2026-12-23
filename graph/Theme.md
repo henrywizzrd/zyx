@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/types.ts"
 type: "code"
-community: "Community 11"
+community: "Community 67"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_67
 ---
 
 # Theme
@@ -27,6 +27,7 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[defaultTheme.ts]] - `imports` [EXTRACTED]
 - [[layout.ts]] - `imports` [EXTRACTED]
+- [[look.ts]] - `imports` [EXTRACTED]
 - [[types.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_67

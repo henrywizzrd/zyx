@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 92"
+community: "Community 52"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_52
 ---
 
 # ref_assets_themes_haze_dark_webp
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[ThemeShelf.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_92
+#graphify/concept #graphify/EXTRACTED #community/Community_52

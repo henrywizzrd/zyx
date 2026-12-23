@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 12"
+community: "Community 38"
 location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_38
 ---
 
 # popMode
@@ -18,7 +18,6 @@ tags:
 - [[AlexBubble.tsx]] - `imports` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
@@ -30,6 +29,7 @@ tags:
 - [[Glass.tsx]] - `imports` [EXTRACTED]
 - [[HeroPager.tsx]] - `imports` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports` [EXTRACTED]
@@ -61,7 +61,8 @@ tags:
 - [[TabHeader.tsx]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[TicketPost.tsx]] - `imports` [EXTRACTED]
+- [[look.ts]] - `imports` [EXTRACTED]
 - [[pill.ts]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_38

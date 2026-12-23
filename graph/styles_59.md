@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/RoomsPanel.tsx"
+source_file: "src/components/ProfileEditSheet.tsx"
 type: "code"
-community: "Community 43"
-location: "L359"
+community: "Community 4"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_4
 ---
 
 # styles
 
 ## Connections
-- [[RoomsPanel.tsx]] - `contains` [EXTRACTED]
+- [[ProfileEditSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_4

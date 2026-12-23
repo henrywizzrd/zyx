@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/donations.ts"
 type: "code"
-community: "Community 68"
+community: "Community 1"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_68
+  - community/Community_1
 ---
 
 # Funding
@@ -16,4 +16,4 @@ tags:
 - [[SupportScreen.tsx]] - `imports` [EXTRACTED]
 - [[donations.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_68
+#graphify/code #graphify/EXTRACTED #community/Community_1

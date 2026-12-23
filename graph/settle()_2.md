@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/kit/CardDeck.tsx"
+source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 89"
-location: "L91"
+community: "Community 40"
+location: "L438"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_40
 ---
 
 # settle()
 
 ## Connections
-- [[Deck()]] - `contains` [EXTRACTED]
-- [[goTo()]] - `calls` [EXTRACTED]
-- [[mod()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_40

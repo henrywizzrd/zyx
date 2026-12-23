@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_28
 ---
 
 # PlayerProvider.tsx
@@ -99,6 +99,7 @@ tags:
 - [[noteListen()]] - `imports` [EXTRACTED]
 - [[nowPlayingMeta()]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports_from` [EXTRACTED]
+- [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[playClock]] - `contains` [EXTRACTED]
 - [[recommend.ts]] - `imports_from` [EXTRACTED]
 - [[recordPlay()]] - `imports` [EXTRACTED]
@@ -131,4 +132,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[ytmusic()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_28

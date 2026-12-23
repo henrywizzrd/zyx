@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 7"
+community: "Community 5"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_5
 ---
 
 # EASE_OUT
@@ -14,10 +14,11 @@ tags:
 ## Connections
 - [[AlexBubble.tsx]] - `imports` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[Flow.tsx]] - `imports` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports` [EXTRACTED]
 - [[InsideStep.tsx]] - `imports` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports` [EXTRACTED]
@@ -25,9 +26,10 @@ tags:
 - [[OfflineBanner.tsx]] - `imports` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
+- [[Sea.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports` [EXTRACTED]
 - [[kit.tsx]] - `imports` [EXTRACTED]
 - [[motion.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_5

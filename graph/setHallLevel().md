@@ -1,21 +1,21 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 118"
-location: "L386"
+community: "Community 26"
+location: "L388"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_26
 ---
 
 # setHallLevel()
 
 ## Connections
-- [[HallPanel.tsx]] - `imports` [EXTRACTED]
-- [[Zone()]] - `calls` [EXTRACTED]
+- [[HallPage()]] - `calls` [EXTRACTED]
 - [[flog()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
-- [[set()]] - `indirect_call` [INFERRED]
+- [[pages.tsx]] - `imports` [EXTRACTED]
+- [[resetHall()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/rooms.ts"
 type: "code"
-community: "Community 27"
+community: "Community 39"
 location: "L384"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_39
 ---
 
 # useRoom()
@@ -17,7 +17,7 @@ tags:
 - [[RoomSync.tsx]] - `imports` [EXTRACTED]
 - [[Sync()]] - `calls` [EXTRACTED]
 - [[entry()]] - `calls` [EXTRACTED]
-- [[release()]] - `calls` [EXTRACTED]
+- [[release()_1]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_39

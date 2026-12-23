@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 1"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_1
 ---
 
 # SettingsScreen.tsx
@@ -25,7 +25,7 @@ tags:
 - [[GlassScroll()]] - `imports` [EXTRACTED]
 - [[Group()]] - `imports` [EXTRACTED]
 - [[IS_LAB]] - `imports` [EXTRACTED]
-- [[IconTile()_1]] - `contains` [EXTRACTED]
+- [[IconTile()]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LANGUAGES]] - `imports` [EXTRACTED]
 - [[LookTiles()]] - `imports` [EXTRACTED]
@@ -36,10 +36,10 @@ tags:
 - [[ProfileEditSheet()]] - `imports` [EXTRACTED]
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHero()]] - `imports` [EXTRACTED]
-- [[Row()_4]] - `imports` [EXTRACTED]
+- [[Row()]] - `imports` [EXTRACTED]
 - [[SESSION_EXPIRED]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
-- [[Seg()_3]] - `imports` [EXTRACTED]
+- [[Seg()]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen()]] - `contains` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
@@ -48,7 +48,7 @@ tags:
 - [[SupportCard()]] - `imports` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -84,6 +84,7 @@ tags:
 - [[scrollContext.tsx]] - `imports_from` [EXTRACTED]
 - [[setCrashReports()]] - `imports` [EXTRACTED]
 - [[setCrossfade()]] - `imports` [EXTRACTED]
+- [[setHaptics()]] - `imports` [EXTRACTED]
 - [[setHistoryPaused()]] - `imports` [EXTRACTED]
 - [[setShowListening()]] - `imports` [EXTRACTED]
 - [[signOut()]] - `imports` [EXTRACTED]
@@ -91,7 +92,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_53]] - `contains` [EXTRACTED]
+- [[styles_6]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `imports` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -100,6 +101,7 @@ tags:
 - [[useDisplayFont()]] - `imports` [EXTRACTED]
 - [[useEntered()]] - `imports` [EXTRACTED]
 - [[useFunding()]] - `contains` [EXTRACTED]
+- [[useHaptics()]] - `imports` [EXTRACTED]
 - [[useHistoryPaused()]] - `imports` [EXTRACTED]
 - [[useIsAdmin()]] - `imports` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
@@ -115,5 +117,6 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useVersionText()]] - `contains` [EXTRACTED]
 - [[variant.ts]] - `imports_from` [EXTRACTED]
+- [[vibrate.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_1

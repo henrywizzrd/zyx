@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/BeachPlayer.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 32"
 location: "L331"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_32
 ---
 
 # onVolume()
@@ -15,4 +15,4 @@ tags:
 - [[BeachNowPlaying()]] - `contains` [EXTRACTED]
 - [[audio()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_32

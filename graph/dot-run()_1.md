@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/ActionSheet.tsx"
+source_file: "src/components/CenterMenu.tsx"
 type: "code"
-community: "Community 31"
-location: "L52"
+community: "Community 20"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_20
 ---
 
 # .run()
 
 ## Connections
-- [[ExtraAction]] - `method` [EXTRACTED]
+- [[CenterItem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_20

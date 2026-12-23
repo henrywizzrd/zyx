@@ -1,21 +1,31 @@
 ---
-source_file: "src/screens/WrapScreen.tsx"
+source_file: "src/components/PopKit.tsx"
 type: "code"
-community: "Community 4"
-location: "L116"
+community: "Community 56"
+location: "L207"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_56
 ---
 
 # Avatar()
 
 ## Connections
-- [[Boarding()]] - `calls` [EXTRACTED]
-- [[Landed()]] - `calls` [EXTRACTED]
-- [[WrapScreen.tsx]] - `contains` [EXTRACTED]
-- [[usePal()]] - `calls` [EXTRACTED]
-- [[useProfile()]] - `calls` [EXTRACTED]
+- [[CreateRoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[HostChip()]] - `calls` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `imports` [EXTRACTED]
+- [[PeoplePopup()]] - `calls` [EXTRACTED]
+- [[PopKit.tsx]] - `contains` [EXTRACTED]
+- [[RoomPopups.tsx]] - `imports` [EXTRACTED]
+- [[RoomScreen()]] - `calls` [EXTRACTED]
+- [[RoomScreen.tsx]] - `imports` [EXTRACTED]
+- [[RoomsPanel()]] - `calls` [EXTRACTED]
+- [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
+- [[Text()]] - `calls` [EXTRACTED]
+- [[card()_4]] - `calls` [EXTRACTED]
+- [[colorFor()]] - `calls` [EXTRACTED]
+- [[row()_7]] - `calls` [EXTRACTED]
+- [[squareRadius()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_56

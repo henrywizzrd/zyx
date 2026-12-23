@@ -1,17 +1,18 @@
 ---
 source_file: "src/data/db.ts"
 type: "code"
-community: "Community 54"
+community: "Community 2"
 location: "L601"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_2
 ---
 
 # cacheGet()
 
 ## Connections
+- [[HomeMini.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[ReactButton()]] - `calls` [EXTRACTED]
 - [[ReactButton.tsx]] - `imports` [EXTRACTED]
@@ -38,6 +39,7 @@ tags:
 - [[persistPending()]] - `calls` [EXTRACTED]
 - [[publicSwitchNotice()]] - `calls` [EXTRACTED]
 - [[quietFor()]] - `calls` [EXTRACTED]
+- [[readCovers()]] - `calls` [EXTRACTED]
 - [[readFundingCache()]] - `calls` [EXTRACTED]
 - [[rooms.ts]] - `imports` [EXTRACTED]
 - [[safe()]] - `calls` [EXTRACTED]
@@ -47,4 +49,4 @@ tags:
 - [[useGenres()]] - `calls` [EXTRACTED]
 - [[useRemote()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_2

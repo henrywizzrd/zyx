@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/pop.ts"
 type: "code"
-community: "Community 9"
+community: "Community 35"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_35
 ---
 
 # pop.ts
@@ -18,7 +18,6 @@ tags:
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistCard.tsx]] - `imports_from` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[CardDeck.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
@@ -30,6 +29,7 @@ tags:
 - [[Glass.tsx]] - `re_exports` [EXTRACTED]
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[InlineComments.tsx]] - `imports_from` [EXTRACTED]
@@ -87,6 +87,7 @@ tags:
 - [[TicketPost.tsx]] - `imports_from` [EXTRACTED]
 - [[dark()]] - `contains` [EXTRACTED]
 - [[light()]] - `contains` [EXTRACTED]
+- [[look.ts]] - `imports_from` [EXTRACTED]
 - [[pill.ts]] - `imports_from` [EXTRACTED]
 - [[popEdge()]] - `contains` [EXTRACTED]
 - [[popInner()]] - `contains` [EXTRACTED]
@@ -99,4 +100,4 @@ tags:
 - [[shapeMode]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_35

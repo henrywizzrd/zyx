@@ -8,27 +8,27 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[Anchor]] - code - src/components/ReactButton.tsx
-- [[ChatsIcon()]] - code - src/components/ReactIcons.tsx
-- [[DEFAULT_REACTION]] - code - src/components/ReactIcons.tsx
-- [[MenuCell()]] - code - src/components/ReactButton.tsx
-- [[REACTIONS]] - code - src/components/ReactIcons.tsx
-- [[ReactButton()]] - code - src/components/ReactButton.tsx
-- [[ReactButton.tsx]] - code - src/components/ReactButton.tsx
-- [[ReactIcons.tsx]] - code - src/components/ReactIcons.tsx
-- [[ReactMenu()]] - code - src/components/ReactButton.tsx
-- [[ReactionGlyph()]] - code - src/components/ReactIcons.tsx
-- [[ReactionIcon()]] - code - src/components/ReactIcons.tsx
-- [[ReactionId]] - code - src/components/ReactIcons.tsx
-- [[close()_6]] - code - src/components/ReactButton.tsx
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[pick()_9]] - code - src/components/ReactButton.tsx
-- [[popIcon()]] - code - src/components/ReactButton.tsx
-- [[reactionEmoji()]] - code - src/components/ReactIcons.tsx
-- [[reactionFromEmoji()]] - code - src/components/ReactIcons.tsx
-- [[sendReaction()]] - code - src/data/rooms.ts
-- [[strip()]] - code - src/components/ReactIcons.tsx
-- [[tap()_2]] - code - src/components/ReactButton.tsx
+- [[ArtistPage_1]] - code - src/nav/Nav.tsx
+- [[CollectionPage]] - code - src/nav/Nav.tsx
+- [[GenrePage]] - code - src/nav/Nav.tsx
+- [[Nav.tsx]] - code - src/nav/Nav.tsx
+- [[NavContext]] - code - src/nav/Nav.tsx
+- [[NavProvider()]] - code - src/nav/Nav.tsx
+- [[NavValue]] - code - src/nav/Nav.tsx
+- [[Page]] - code - src/nav/Nav.tsx
+- [[SectionKind]] - code - src/nav/Nav.tsx
+- [[SectionPage]] - code - src/nav/Nav.tsx
+- [[StackContext]] - code - src/nav/Nav.tsx
+- [[UserPage]] - code - src/nav/Nav.tsx
+- [[findSharedPlaylist()]] - code - src/data/community.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[ytLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,26 +38,41 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 3 edges to [[_COMMUNITY_Community 27]]
+- 15 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 7 edges to [[_COMMUNITY_Community 10]]
+- 5 edges to [[_COMMUNITY_Community 2]]
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 63]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 84]]
+- 3 edges to [[_COMMUNITY_Community 16]]
+- 3 edges to [[_COMMUNITY_Community 60]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 94]]
 - 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 50]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 87]]
-- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 85]]
 
 ## Top bridge nodes
-- [[ReactButton.tsx]] - degree 27, connects to 13 communities
-- [[ReactIcons.tsx]] - degree 15, connects to 4 communities
-- [[ReactButton()]] - degree 11, connects to 3 communities
-- [[ReactionGlyph()]] - degree 6, connects to 2 communities
-- [[sendReaction()]] - degree 6, connects to 2 communities
+- [[Nav.tsx]] - degree 56, connects to 27 communities
+- [[shareLink.ts]] - degree 21, connects to 9 communities
+- [[getPlaylist()]] - degree 11, connects to 4 communities
+- [[linkForMyPlaylist()]] - degree 9, connects to 4 communities
+- [[openMore()_1]] - degree 7, connects to 4 communities

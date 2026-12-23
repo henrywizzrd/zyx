@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/deck/DeckSheet.tsx"
 type: "code"
-community: "Community 21"
-location: "L85"
+community: "Community 26"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_26
 ---
 
 # close()
 
 ## Connections
-- [[Stack()]] - `contains` [EXTRACTED]
-- [[pickSleep()]] - `calls` [EXTRACTED]
+- [[DeckSheet()]] - `contains` [EXTRACTED]
+- [[custom()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_26

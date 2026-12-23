@@ -1,30 +1,29 @@
 ---
 type: community
-members: 17
+members: 16
 ---
 
 # Community 97
 
-**Members:** 17 nodes
+**Members:** 16 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexScreen()]] - code - src/screens/AlexScreen.tsx
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[circle()_1]] - code - src/screens/AlexScreen.tsx
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[run()_3]] - code - src/components/Alex.tsx
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GENRES_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Pill()_1]] - code - src/screens/onboarding/GenresStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_102]] - code - src/screens/onboarding/GenresStep.tsx
+- [[toggle()_4]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,30 +33,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 107]]
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 117]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 4 edges to [[_COMMUNITY_Community 135]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 48]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 45]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 75]]
+- 13 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 19]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 12 communities
-- [[AlexScreen()]] - degree 21, connects to 9 communities
-- [[Alex()]] - degree 12, connects to 6 communities
-- [[useAlexLook()]] - degree 8, connects to 4 communities
-- [[alexGlow()]] - degree 6, connects to 2 communities
+- [[GenresStep.tsx]] - degree 24, connects to 5 communities
+- [[GenresStep()]] - degree 15, connects to 3 communities
+- [[toggle()_4]] - degree 3, connects to 1 community
+- [[Pill()_1]] - degree 3, connects to 1 community

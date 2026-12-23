@@ -1,58 +1,61 @@
 ---
 type: community
-members: 45
+members: 48
 ---
 
 # Community 26
 
-**Members:** 45 nodes
+**Members:** 48 nodes
 
 ## Members
-- [[DOWNLOADS_BG]] - code - src/screens/LibraryScreen.tsx
-- [[Entry_1]] - code - src/screens/LibraryScreen.tsx
-- [[FOLDER_COLORS]] - code - src/screens/LibraryScreen.tsx
-- [[Filter]] - code - src/screens/LibraryScreen.tsx
-- [[Item_2]] - code - src/screens/LibraryScreen.tsx
-- [[LAND_LEFT()]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[LAYOUT_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen()]] - code - src/screens/LibraryScreen.tsx
-- [[LibraryScreen.tsx]] - code - src/screens/LibraryScreen.tsx
-- [[MaskedView_7]] - code - src/screens/LibraryScreen.tsx
-- [[NEW_ITEM]] - code - src/screens/LibraryScreen.tsx
-- [[ProfileTab]] - code - src/components/ProfileFeed.tsx
-- [[Sort]] - code - src/screens/LibraryScreen.tsx
-- [[TOON_GAP]] - code - src/components/kit/ToonTile.tsx
-- [[VIEW_ICON]] - code - src/screens/LibraryScreen.tsx
-- [[VIEW_ORDER]] - code - src/screens/LibraryScreen.tsx
-- [[ViewMode]] - code - src/screens/LibraryScreen.tsx
-- [[cycleLayout()]] - code - src/screens/LibraryScreen.tsx
-- [[cycleView()]] - code - src/screens/LibraryScreen.tsx
-- [[dismissPublicSwitchNotice()]] - code - src/data/db.ts
-- [[editImage()]] - code - src/screens/LibraryScreen.tsx
-- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
-- [[folderColor()]] - code - src/screens/LibraryScreen.tsx
-- [[lum()]] - code - src/screens/LibraryScreen.tsx
-- [[matches()]] - code - src/screens/LibraryScreen.tsx
-- [[open()_5]] - code - src/screens/LibraryScreen.tsx
-- [[openAddMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openFilterMenu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLib2Menu()]] - code - src/screens/LibraryScreen.tsx
-- [[openLibMore()]] - code - src/screens/LibraryScreen.tsx
-- [[openMyQr()]] - code - src/components/QrSheet.tsx
-- [[renderItems()]] - code - src/screens/LibraryScreen.tsx
-- [[reorderSubset()]] - code - src/screens/LibraryScreen.tsx
-- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[sheet()_1]] - code - src/components/useSongMenu.ts
-- [[shortSubOf()]] - code - src/screens/LibraryScreen.tsx
-- [[showSection()]] - code - src/screens/LibraryScreen.tsx
-- [[styles_41]] - code - src/screens/LibraryScreen.tsx
-- [[subtitleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[tap()_1]] - code - src/screens/LibraryScreen.tsx
-- [[titleOf()]] - code - src/screens/LibraryScreen.tsx
-- [[toggleFilter()]] - code - src/screens/LibraryScreen.tsx
-- [[viewIcon()]] - code - src/screens/LibraryScreen.tsx
-- [[withAlpha()]] - code - src/screens/LibraryScreen.tsx
+- [[dot-set()_3]] - code - src/components/deck/pages.tsx
+- [[Band]] - code - src/components/deck/pages.tsx
+- [[Bands()]] - code - src/components/deck/pages.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[EqPage()]] - code - src/components/deck/pages.tsx
+- [[FOOT_H]] - code - src/components/deck/pages.tsx
+- [[HallPage()]] - code - src/components/deck/pages.tsx
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[Left()]] - code - src/components/deck/pages.tsx
+- [[LeftAt()]] - code - src/components/deck/pages.tsx
+- [[LeftSong()]] - code - src/components/deck/pages.tsx
+- [[PAGE_H]] - code - src/components/deck/pages.tsx
+- [[PRESETS_1]] - code - src/components/deck/pages.tsx
+- [[Ruler()]] - code - src/components/deck/DeckSheet.tsx
+- [[STOPS]] - code - src/components/deck/DeckSheet.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[SleepKeyLabel()]] - code - src/components/deck/pages.tsx
+- [[SleepOff()]] - code - src/components/deck/pages.tsx
+- [[SleepPage()]] - code - src/components/deck/pages.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[TapeTime()]] - code - src/components/deck/pages.tsx
+- [[Word()]] - code - src/components/deck/pages.tsx
+- [[Zone()]] - code - src/components/deck/pages.tsx
+- [[clock()_1]] - code - src/components/deck/pages.tsx
+- [[close()_1]] - code - src/components/deck/DeckSheet.tsx
+- [[custom()]] - code - src/components/deck/DeckSheet.tsx
+- [[eqGains()]] - code - src/player/fxEngine.ts
+- [[hz()]] - code - src/components/deck/pages.tsx
+- [[pages.tsx]] - code - src/components/deck/pages.tsx
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[setEqBand()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqPreset()]] - code - src/player/fxEngine.ts
+- [[setHallLevel()]] - code - src/player/fxEngine.ts
+- [[signed()]] - code - src/components/deck/pages.tsx
+- [[sleepNote()]] - code - src/components/deck/pages.tsx
+- [[styles_32]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_33]] - code - src/components/deck/pages.tsx
+- [[useDepth()]] - code - src/player/fxEngine.ts
+- [[useEq()]] - code - src/player/fxEngine.ts
+- [[useHall()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -62,64 +65,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 25 edges to [[_COMMUNITY_Community 0]]
-- 16 edges to [[_COMMUNITY_Community 8]]
-- 11 edges to [[_COMMUNITY_Community 12]]
-- 11 edges to [[_COMMUNITY_Community 38]]
-- 10 edges to [[_COMMUNITY_Community 56]]
-- 9 edges to [[_COMMUNITY_Community 19]]
-- 8 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 37]]
-- 7 edges to [[_COMMUNITY_Community 58]]
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 6 edges to [[_COMMUNITY_Community 114]]
-- 6 edges to [[_COMMUNITY_Community 23]]
-- 6 edges to [[_COMMUNITY_Community 50]]
-- 6 edges to [[_COMMUNITY_Community 44]]
-- 6 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 94]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 106]]
-- 5 edges to [[_COMMUNITY_Community 69]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 4 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 18]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 4 edges to [[_COMMUNITY_Community 55]]
-- 4 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 110]]
-- 3 edges to [[_COMMUNITY_Community 124]]
-- 3 edges to [[_COMMUNITY_Community 16]]
-- 3 edges to [[_COMMUNITY_Community 89]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 131]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 43]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 121]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 28 edges to [[_COMMUNITY_Community 4]]
+- 22 edges to [[_COMMUNITY_Community 48]]
+- 18 edges to [[_COMMUNITY_Community 30]]
+- 10 edges to [[_COMMUNITY_Community 62]]
+- 8 edges to [[_COMMUNITY_Community 115]]
+- 8 edges to [[_COMMUNITY_Community 19]]
+- 8 edges to [[_COMMUNITY_Community 52]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 116]]
+- 5 edges to [[_COMMUNITY_Community 27]]
+- 4 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 117]]
+- 4 edges to [[_COMMUNITY_Community 9]]
+- 3 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 45]]
+- 2 edges to [[_COMMUNITY_Community 96]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
-- [[LibraryScreen.tsx]] - degree 177, connects to 53 communities
-- [[LibraryScreen()]] - degree 87, connects to 36 communities
-- [[renderItems()]] - degree 15, connects to 6 communities
-- [[openMyQr()]] - degree 9, connects to 6 communities
-- [[setOnlyDownloaded()]] - degree 7, connects to 3 communities
+- [[DeckSheet.tsx]] - degree 70, connects to 18 communities
+- [[pages.tsx]] - degree 62, connects to 15 communities
+- [[DeckSheet()]] - degree 37, connects to 7 communities
+- [[Sea]] - degree 9, connects to 3 communities
+- [[Ruler()]] - degree 7, connects to 3 communities

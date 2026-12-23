@@ -8,13 +8,13 @@ members: 7
 **Members:** 7 nodes
 
 ## Members
-- [[emitPostPatch()]] - code - src/data/community.ts
-- [[like()]] - code - src/components/PostCard.tsx
-- [[load()_1]] - code - src/components/feed/InlineComments.tsx
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[repost()]] - code - src/components/PostCard.tsx
-- [[send()_1]] - code - src/components/feed/InlineComments.tsx
-- [[soon()]] - code - src/components/PostCard.tsx
+- [[006_reposts_shared.sql]] - code - supabase/006_reposts_shared.sql
+- [[public.post_rows()]] - code - supabase/006_reposts_shared.sql
+- [[public.reposts]] - code - supabase/006_reposts_shared.sql
+- [[public.shared_playlists]] - code - supabase/006_reposts_shared.sql
+- [[reposts_post]] - code - supabase/006_reposts_shared.sql
+- [[reposts_time]] - code - supabase/006_reposts_shared.sql
+- [[shared_playlists_user]] - code - supabase/006_reposts_shared.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -24,17 +24,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 40]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 2 edges to [[_COMMUNITY_Community 66]]
-- 2 edges to [[_COMMUNITY_Community 94]]
-- 1 edge to [[_COMMUNITY_Community 132]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 8 edges to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[emitPostPatch()]] - degree 11, connects to 5 communities
-- [[like()]] - degree 5, connects to 3 communities
-- [[send()_1]] - degree 4, connects to 2 communities
-- [[repost()]] - degree 4, connects to 2 communities
-- [[soon()]] - degree 4, connects to 2 communities
+- [[public.reposts]] - degree 7, connects to 2 communities
+- [[public.post_rows()]] - degree 7, connects to 1 community
+- [[public.shared_playlists]] - degree 3, connects to 1 community

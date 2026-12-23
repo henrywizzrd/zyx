@@ -2,7 +2,7 @@
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
 community: "Community 0"
-location: "L105"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,7 +17,8 @@ tags:
 - [[AlexMessageHost()]] - `calls` [EXTRACTED]
 - [[BlurView()]] - `calls` [EXTRACTED]
 - [[FrostFill()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Modal()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[dismiss()]] - `contains` [EXTRACTED]
 - [[getStreak()]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 28"
+community: "Community 18"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_18
 ---
 
 # ref_assets_cartoon_fp_room_jpg
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_28
+#graphify/concept #graphify/EXTRACTED #community/Community_18

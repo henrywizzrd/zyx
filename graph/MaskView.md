@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/CardFrame.tsx"
+source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 47"
-location: "L19"
+community: "Community 0"
+location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_0
 ---
 
 # MaskView
 
 ## Connections
-- [[CardFrame.tsx]] - `contains` [EXTRACTED]
-- [[Inside()]] - `calls` [EXTRACTED]
+- [[ProfileHeroCard()]] - `calls` [EXTRACTED]
+- [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_0

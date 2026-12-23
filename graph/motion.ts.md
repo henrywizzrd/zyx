@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/motion.ts"
 type: "code"
-community: "Community 128"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_128
+  - community/Community_5
 ---
 
 # motion.ts
@@ -16,19 +16,21 @@ tags:
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[DUR]] - `contains` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EASE_IN_OUT]] - `contains` [EXTRACTED]
 - [[EASE_OUT]] - `contains` [EXTRACTED]
 - [[EASE_SHEET]] - `contains` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[LibrarySwitch.tsx]] - `imports_from` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[OfflineBanner.tsx]] - `imports_from` [EXTRACTED]
 - [[PopKit.tsx]] - `re_exports` [EXTRACTED]
 - [[SPRING_FLICK]] - `contains` [EXTRACTED]
 - [[SPRING_SETTLE]] - `contains` [EXTRACTED]
+- [[Sea.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsUI.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
@@ -38,4 +40,4 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[timing]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_128
+#graphify/code #graphify/EXTRACTED #community/Community_5

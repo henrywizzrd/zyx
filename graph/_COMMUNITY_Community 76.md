@@ -25,8 +25,8 @@ members: 21
 - [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
 - [[save()_3]] - code - src/components/glass/blurLevel.ts
 - [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
-- [[subs_23]] - code - src/components/glass/blurLevel.ts
-- [[subscribe()_3]] - code - src/components/glass/blurLevel.ts
+- [[subs_24]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_5]] - code - src/components/glass/blurLevel.ts
 - [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
 - [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
 
@@ -38,21 +38,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 8]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 71]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 19]]
+- 7 edges to [[_COMMUNITY_Community 0]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 53]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 2 edges to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 63]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 
 ## Top bridge nodes
-- [[blurLevel.ts]] - degree 30, connects to 7 communities
-- [[noteBlurMotion()]] - degree 7, connects to 3 communities
+- [[blurLevel.ts]] - degree 30, connects to 6 communities
 - [[useBlurLevel()]] - degree 8, connects to 2 communities
+- [[noteBlurMotion()]] - degree 7, connects to 2 communities
 - [[useBlurPick()]] - degree 5, connects to 2 communities
 - [[load()_5]] - degree 6, connects to 1 community

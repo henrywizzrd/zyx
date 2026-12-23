@@ -1,21 +1,17 @@
 ---
-source_file: "src/theme/presets.ts"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 11"
+community: "Community 26"
 location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_11
+  - community/Community_26
 ---
 
 # PRESETS
 
 ## Connections
-- [[LookStep.tsx]] - `imports` [EXTRACTED]
-- [[ThemeProvider.tsx]] - `imports` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[defaultTheme.ts]] - `imports` [EXTRACTED]
-- [[presets.ts]] - `contains` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_11
+#graphify/code #graphify/EXTRACTED #community/Community_26

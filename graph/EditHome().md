@@ -1,26 +1,30 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 58"
-location: "L789"
+community: "Community 1"
+location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_1
 ---
 
 # EditHome()
 
 ## Connections
+- [[FrostFill()]] - `calls` [EXTRACTED]
 - [[HomeEditScreen()]] - `calls` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports` [EXTRACTED]
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[HomeResetButton()]] - `calls` [EXTRACTED]
+- [[HomeScreen.tsx]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[move()_1]] - `contains` [EXTRACTED]
+- [[drop()]] - `contains` [EXTRACTED]
+- [[flip()]] - `contains` [EXTRACTED]
 - [[openHomeFilter()]] - `calls` [EXTRACTED]
-- [[toggle()_3]] - `contains` [EXTRACTED]
+- [[readCovers()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_1

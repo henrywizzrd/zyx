@@ -1,42 +1,41 @@
 ---
 type: community
-members: 29
+members: 28
 ---
 
 # Community 60
 
-**Members:** 29 nodes
+**Members:** 28 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[Ctx_5]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassEngine]] - code - src/components/glass/engine.ts
-- [[GlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[GlassLayer.tsx]] - code - src/components/glass/GlassLayer.tsx
-- [[LAYER_SLOTS]] - code - src/components/glass/GlassLayer.tsx
-- [[LENS_PEAK]] - code - src/components/glass/Lens.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerSlot]] - code - src/components/glass/GlassLayer.tsx
-- [[Lens()]] - code - src/components/glass/Lens.tsx
-- [[Lens.tsx]] - code - src/components/glass/Lens.tsx
-- [[OFF]] - code - src/components/glass/engine.ts
-- [[PEAK]] - code - src/components/glass/Lens.tsx
-- [[engine.ts]] - code - src/components/glass/engine.ts
-- [[engineName()]] - code - src/components/glass/engine.ts
-- [[getEffect()]] - code - src/components/glass/Lens.tsx
-- [[getGlassEngine()]] - code - src/components/glass/engine.ts
-- [[getLensEffect]] - code - src/components/glass/Lens.tsx
-- [[lensAvailable()]] - code - src/components/glass/Lens.tsx
-- [[report()_1]] - code - src/components/glass/GlassLayer.tsx
-- [[setGlassEngine()]] - code - src/components/glass/engine.ts
-- [[show()]] - code - src/components/glass/Lens.tsx
-- [[sub()]] - code - src/components/glass/engine.ts
-- [[subs_20]] - code - src/components/glass/engine.ts
-- [[useGlassEngine()]] - code - src/components/glass/engine.ts
-- [[useGlassLayer()]] - code - src/components/glass/GlassLayer.tsx
-- [[useGlassScroll()]] - code - src/components/glass/scrollContext.tsx
+- [[Cam]] - code - src/components/QrScanner.tsx
+- [[QrScanner.tsx]] - code - src/components/QrScanner.tsx
+- [[QrScannerHost()]] - code - src/components/QrScanner.tsx
+- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
+- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
+- [[Scanner()]] - code - src/components/QrScanner.tsx
+- [[add()_1]] - code - src/components/QrScanner.tsx
+- [[add()_2]] - code - src/components/QrSheet.tsx
+- [[again()]] - code - src/components/QrScanner.tsx
+- [[btn()_4]] - code - src/components/QrScanner.tsx
+- [[cam()]] - code - src/components/QrScanner.tsx
+- [[onCode()]] - code - src/components/QrScanner.tsx
+- [[ref_expo_camera]] - concept
+- [[ref_expo_clipboard]] - concept
+- [[ref_expo_modules_core]] - concept
+- [[ref_react_native_qrcode_svg]] - concept
+- [[scanQr()]] - code - src/components/QrSheet.tsx
+- [[set()_1]] - code - src/components/QrScanner.tsx
+- [[set()_2]] - code - src/components/QrSheet.tsx
+- [[setFollow()]] - code - src/data/community.ts
+- [[setQrScanner()]] - code - src/components/QrSheet.tsx
+- [[styles_78]] - code - src/components/QrScanner.tsx
+- [[styles_79]] - code - src/components/QrSheet.tsx
+- [[subs_18]] - code - src/components/QrScanner.tsx
+- [[subs_19]] - code - src/components/QrSheet.tsx
+- [[toggleFollow()_1]] - code - src/screens/UserScreen.tsx
+- [[useOpen()]] - code - src/components/QrScanner.tsx
+- [[useOpen()_1]] - code - src/components/QrSheet.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,23 +45,35 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 11]]
-- 2 edges to [[_COMMUNITY_Community 16]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 135]]
+- 16 edges to [[_COMMUNITY_Community 3]]
+- 15 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 16]]
+- 4 edges to [[_COMMUNITY_Community 45]]
+- 4 edges to [[_COMMUNITY_Community 84]]
+- 4 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 35]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 78]]
 - 2 edges to [[_COMMUNITY_Community 75]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 10]]
 - 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 68]]
 
 ## Top bridge nodes
-- [[GlassLayer.tsx]] - degree 22, connects to 7 communities
-- [[Lens.tsx]] - degree 20, connects to 5 communities
-- [[engine.ts]] - degree 14, connects to 5 communities
-- [[report()_1]] - degree 4, connects to 2 communities
-- [[useGlassEngine()]] - degree 7, connects to 1 community
+- [[QrSheet.tsx]] - degree 45, connects to 20 communities
+- [[QrScanner.tsx]] - degree 35, connects to 15 communities
+- [[setFollow()]] - degree 16, connects to 6 communities
+- [[Scanner()]] - degree 13, connects to 4 communities
+- [[QrSheetHost()]] - degree 4, connects to 2 communities

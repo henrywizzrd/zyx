@@ -1,17 +1,18 @@
 ---
-source_file: "src/screens/onboarding/InsideStep.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 7"
-location: "L14"
+community: "Community 26"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_26
 ---
 
 # Band
 
 ## Connections
-- [[InsideStep.tsx]] - `contains` [EXTRACTED]
+- [[dot-set()_3]] - `method` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_26

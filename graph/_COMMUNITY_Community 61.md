@@ -10,7 +10,7 @@ members: 28
 ## Members
 - [[AURORA_BANDS]] - code - src/theme/effects/Ambient.tsx
 - [[Ambient.tsx]] - code - src/theme/effects/Ambient.tsx
-- [[AmbientEffect()]] - code - src/theme/effects/Ambient.tsx
+- [[AmbientEffect()_1]] - code - src/theme/effects/Ambient.tsx
 - [[BEANS]] - code - src/theme/effects/beans.ts
 - [[BEAN_COLORS]] - code - src/theme/effects/beans.ts
 - [[BEAN_SVG]] - code - src/theme/effects/beans.ts
@@ -45,24 +45,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 79]]
-- 9 edges to [[_COMMUNITY_Community 75]]
-- 6 edges to [[_COMMUNITY_Community 67]]
-- 5 edges to [[_COMMUNITY_Community 139]]
-- 3 edges to [[_COMMUNITY_Community 127]]
-- 2 edges to [[_COMMUNITY_Community 0]]
-- 2 edges to [[_COMMUNITY_Community 140]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 146]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 63]]
+- 20 edges to [[_COMMUNITY_Community 93]]
+- 6 edges to [[_COMMUNITY_Community 69]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 5 edges to [[_COMMUNITY_Community 140]]
+- 5 edges to [[_COMMUNITY_Community 132]]
+- 3 edges to [[_COMMUNITY_Community 126]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 2 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 127]]
+- 2 edges to [[_COMMUNITY_Community 133]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 86]]
+- 1 edge to [[_COMMUNITY_Community 5]]
 
 ## Top bridge nodes
-- [[Ambient.tsx]] - degree 76, connects to 14 communities
+- [[Ambient.tsx]] - degree 76, connects to 16 communities
 - [[ocean.ts]] - degree 12, connects to 2 communities
-- [[AmbientEffect()]] - degree 3, connects to 2 communities
+- [[AmbientEffect()_1]] - degree 3, connects to 2 communities
 - [[drawFish()]] - degree 3, connects to 1 community
 - [[getStarSprites()]] - degree 2, connects to 1 community

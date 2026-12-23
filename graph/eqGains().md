@@ -1,22 +1,22 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 93"
-location: "L430"
+community: "Community 26"
+location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_26
 ---
 
 # eqGains()
 
 ## Connections
-- [[EqualizerPanel()]] - `calls` [EXTRACTED]
-- [[EqualizerPanel.tsx]] - `imports` [EXTRACTED]
+- [[EqPage()]] - `calls` [EXTRACTED]
 - [[applyEq()]] - `calls` [EXTRACTED]
 - [[eqWanted()]] - `calls` [EXTRACTED]
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
+- [[pages.tsx]] - `imports` [EXTRACTED]
 - [[setEqBand()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_26

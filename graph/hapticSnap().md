@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 71"
+community: "Community 52"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_52
 ---
 
 # hapticSnap()
@@ -15,11 +15,13 @@ tags:
 - [[AppleDock.tsx]] - `imports` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[NeedleStep.tsx]] - `imports` [EXTRACTED]
 - [[PillowButton()]] - `calls` [EXTRACTED]
 - [[PlayerTransition()]] - `indirect_call` [INFERRED]
 - [[PlayerTransition.tsx]] - `imports` [EXTRACTED]
+- [[Row()_4]] - `indirect_call` [INFERRED]
 - [[Tap.tsx]] - `imports` [EXTRACTED]
 - [[WrapPill.tsx]] - `imports` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
@@ -31,7 +33,7 @@ tags:
 - [[haptics.ts]] - `contains` [EXTRACTED]
 - [[onBubbleHold()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
-- [[open()_11]] - `calls` [EXTRACTED]
+- [[open()_2]] - `calls` [EXTRACTED]
 - [[release()_2]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_52

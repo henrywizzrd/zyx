@@ -1,0 +1,86 @@
+---
+source_file: "src/components/deck/DeckSheet.tsx"
+type: "code"
+community: "Community 26"
+location: "L1"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_26
+---
+
+# DeckSheet.tsx
+
+## Connections
+- [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
+- [[DeckKey()]] - `contains` [EXTRACTED]
+- [[DeckLook]] - `imports` [EXTRACTED]
+- [[DeckSheet()]] - `contains` [EXTRACTED]
+- [[Depth()]] - `contains` [EXTRACTED]
+- [[EASE_OUT]] - `imports` [EXTRACTED]
+- [[EightPage()]] - `imports` [EXTRACTED]
+- [[EqKind]] - `imports` [EXTRACTED]
+- [[EqPage()]] - `imports` [EXTRACTED]
+- [[FOOT_H]] - `imports` [EXTRACTED]
+- [[FxSpeed]] - `imports` [EXTRACTED]
+- [[HallPage()]] - `imports` [EXTRACTED]
+- [[LabelStyle]] - `contains` [EXTRACTED]
+- [[OutputChip()]] - `imports` [EXTRACTED]
+- [[OutputChip.tsx]] - `imports_from` [EXTRACTED]
+- [[PAGE_H]] - `imports` [EXTRACTED]
+- [[Ruler()]] - `contains` [EXTRACTED]
+- [[STOPS]] - `contains` [EXTRACTED]
+- [[Sea]] - `imports` [EXTRACTED]
+- [[Sea.tsx]] - `imports_from` [EXTRACTED]
+- [[SleepKeyLabel()]] - `imports` [EXTRACTED]
+- [[SleepOff()]] - `imports` [EXTRACTED]
+- [[SleepPage()]] - `imports` [EXTRACTED]
+- [[SnowCap]] - `imports` [EXTRACTED]
+- [[T.tsx]] - `imports_from` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
+- [[Tap.tsx]] - `imports_from` [EXTRACTED]
+- [[TapePage()]] - `imports` [EXTRACTED]
+- [[TapeTime()]] - `imports` [EXTRACTED]
+- [[Text()]] - `imports` [EXTRACTED]
+- [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
+- [[ToonSnow.tsx]] - `imports_from` [EXTRACTED]
+- [[WATER_DEFAULT]] - `imports` [EXTRACTED]
+- [[Word()]] - `imports` [EXTRACTED]
+- [[deckLook()]] - `imports` [EXTRACTED]
+- [[fxEngine.ts]] - `imports_from` [EXTRACTED]
+- [[hapticTick()]] - `imports` [EXTRACTED]
+- [[haptics.ts]] - `imports_from` [EXTRACTED]
+- [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[liveSleepTimer()]] - `imports` [EXTRACTED]
+- [[look.ts]] - `imports_from` [EXTRACTED]
+- [[motion.ts]] - `imports_from` [EXTRACTED]
+- [[pages.tsx]] - `imports_from` [EXTRACTED]
+- [[ref_expo_linear_gradient]] - `imports_from` [EXTRACTED]
+- [[ref_react]] - `imports_from` [EXTRACTED]
+- [[ref_react_native]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_gesture_handler]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_safe_area_context]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_svg]] - `imports_from` [EXTRACTED]
+- [[ref_react_native_worklets]] - `imports_from` [EXTRACTED]
+- [[resetHall()]] - `imports` [EXTRACTED]
+- [[setDepth()]] - `imports` [EXTRACTED]
+- [[setEqKind()]] - `imports` [EXTRACTED]
+- [[setEqOn()]] - `imports` [EXTRACTED]
+- [[setFxMode()]] - `imports` [EXTRACTED]
+- [[setFxSpeed()]] - `imports` [EXTRACTED]
+- [[sleepMinutes()]] - `imports` [EXTRACTED]
+- [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
+- [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
+- [[styles_32]] - `contains` [EXTRACTED]
+- [[useActionSheet()]] - `imports` [EXTRACTED]
+- [[useDepth()]] - `imports` [EXTRACTED]
+- [[useEq()]] - `imports` [EXTRACTED]
+- [[useFxMode()]] - `imports` [EXTRACTED]
+- [[useFxSpeed()]] - `imports` [EXTRACTED]
+- [[useSleepTimer()]] - `imports` [EXTRACTED]
+- [[useT()]] - `imports` [EXTRACTED]
+- [[useTheme()]] - `imports` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_26

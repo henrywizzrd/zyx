@@ -1,17 +1,18 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 36"
-location: "L470"
+community: "Community 116"
+location: "L519"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_116
 ---
 
 # applyEq()
 
 ## Connections
+- [[alone()]] - `calls` [EXTRACTED]
 - [[context()]] - `calls` [EXTRACTED]
 - [[engineSetMode()]] - `calls` [EXTRACTED]
 - [[eqChanged()]] - `calls` [EXTRACTED]
@@ -19,4 +20,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[glide()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_116

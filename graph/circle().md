@@ -1,17 +1,19 @@
 ---
-source_file: "src/components/TabIcon.tsx"
+source_file: "src/screens/AlexScreen.tsx"
 type: "code"
-community: "Community 6"
-location: "L11"
+community: "Community 104"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_104
 ---
 
 # circle()
 
 ## Connections
-- [[TabIcon.tsx]] - `contains` [EXTRACTED]
+- [[AlexScreen()]] - `contains` [EXTRACTED]
+- [[FrostFill()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_104

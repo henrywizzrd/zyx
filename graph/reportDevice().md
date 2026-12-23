@@ -1,19 +1,19 @@
 ---
 source_file: "src/data/deviceReport.ts"
 type: "code"
-community: "Community 80"
+community: "Community 33"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_33
 ---
 
 # reportDevice()
 
 ## Connections
 - [[crashReportsOn()]] - `calls` [EXTRACTED]
-- [[dayOf()_1]] - `calls` [EXTRACTED]
+- [[dayOf()]] - `calls` [EXTRACTED]
 - [[dayText()]] - `calls` [EXTRACTED]
 - [[deviceId()]] - `calls` [EXTRACTED]
 - [[deviceInfo()]] - `calls` [EXTRACTED]
@@ -24,7 +24,7 @@ tags:
 - [[listLogDays()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 - [[ref_expo_updates]] - `imports_from` [EXTRACTED]
-- [[sb()_11]] - `calls` [EXTRACTED]
+- [[sb()_7]] - `calls` [EXTRACTED]
 - [[summariseDay()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_33

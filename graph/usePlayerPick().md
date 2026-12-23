@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 11"
 location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_11
 ---
 
 # usePlayerPick()
@@ -44,6 +44,7 @@ tags:
 - [[HaloPlayer.tsx]] - `imports` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports` [EXTRACTED]
 - [[HostQueue()]] - `calls` [EXTRACTED]
+- [[LeftSong()]] - `calls` [EXTRACTED]
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[ListPopup()]] - `calls` [EXTRACTED]
@@ -78,6 +79,8 @@ tags:
 - [[StatsScreen()]] - `calls` [EXTRACTED]
 - [[StatsScreen.tsx]] - `imports` [EXTRACTED]
 - [[Sync()]] - `calls` [EXTRACTED]
+- [[TapePage()]] - `calls` [EXTRACTED]
+- [[TapeTime()]] - `calls` [EXTRACTED]
 - [[Trending()]] - `calls` [EXTRACTED]
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
@@ -86,6 +89,7 @@ tags:
 - [[ZyxDock.tsx]] - `imports` [EXTRACTED]
 - [[get()]] - `contains` [EXTRACTED]
 - [[openContext.ts]] - `imports` [EXTRACTED]
+- [[pages.tsx]] - `imports` [EXTRACTED]
 - [[useDiscover()]] - `calls` [EXTRACTED]
 - [[useDraggable()]] - `calls` [EXTRACTED]
 - [[useDraggable.ts]] - `imports` [EXTRACTED]
@@ -93,4 +97,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,19 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/theme/a11y.ts"
 type: "code"
-community: "Community 118"
-location: "L85"
+community: "Community 0"
+location: "L9"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_118
+  - graphify/EXTRACTED
+  - community/Community_0
 ---
 
 # set()
 
 ## Connections
-- [[Zone()]] - `contains` [EXTRACTED]
-- [[setHallLevel()]] - `indirect_call` [INFERRED]
-- [[tick()]] - `indirect_call` [INFERRED]
+- [[a11y.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_0

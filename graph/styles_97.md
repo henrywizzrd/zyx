@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/EqualizerPanel.tsx"
+source_file: "src/components/HomeSwitcher.tsx"
 type: "code"
-community: "Community 93"
-location: "L186"
+community: "Community 88"
+location: "L247"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_88
 ---
 
 # styles
 
 ## Connections
-- [[EqualizerPanel.tsx]] - `contains` [EXTRACTED]
+- [[HomeSwitcher.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_88

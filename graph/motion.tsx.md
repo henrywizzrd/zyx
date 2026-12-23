@@ -1,18 +1,20 @@
 ---
 source_file: "src/nav/motion.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 19"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_19
 ---
 
 # motion.tsx
 
 ## Connections
+- [[Cassette.tsx]] - `imports_from` [EXTRACTED]
 - [[MotionCache()]] - `contains` [EXTRACTED]
+- [[Sea.tsx]] - `imports_from` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[Skeleton.tsx]] - `imports_from` [EXTRACTED]
 - [[SwipeBack.tsx]] - `imports_from` [EXTRACTED]
@@ -27,11 +29,11 @@ tags:
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
 - [[runLoop()]] - `contains` [EXTRACTED]
 - [[setSliding()]] - `contains` [EXTRACTED]
-- [[subs_14]] - `contains` [EXTRACTED]
-- [[subscribe()_2]] - `contains` [EXTRACTED]
+- [[subs_4]] - `contains` [EXTRACTED]
+- [[subscribe()_3]] - `contains` [EXTRACTED]
 - [[useAmbientOff()]] - `imports` [EXTRACTED]
 - [[usePageSliding()]] - `contains` [EXTRACTED]
 - [[useSliding()]] - `contains` [EXTRACTED]
 - [[useStill()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_19

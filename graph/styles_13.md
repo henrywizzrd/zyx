@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/HallPanel.tsx"
+source_file: "src/components/MiniPlayer.tsx"
 type: "code"
-community: "Community 118"
-location: "L122"
+community: "Community 112"
+location: "L220"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_118
+  - community/Community_112
 ---
 
 # styles
 
 ## Connections
-- [[HallPanel.tsx]] - `contains` [EXTRACTED]
+- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_118
+#graphify/code #graphify/EXTRACTED #community/Community_112

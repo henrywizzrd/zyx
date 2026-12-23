@@ -1,42 +1,43 @@
 ---
 type: community
-members: 29
+members: 30
 ---
 
 # Community 58
 
-**Members:** 29 nodes
+**Members:** 30 nodes
 
 ## Members
-- [[CoverBox()]] - code - src/screens/LibraryScreen.tsx
-- [[EditHome()]] - code - src/screens/HomeScreen.tsx
-- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
-- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
-- [[MyPlaylists()_1]] - code - src/screens/HomeScreen.tsx
-- [[Prof()]] - code - src/components/JankMonitor.tsx
-- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
-- [[TabHeader()]] - code - src/components/TabHeader.tsx
-- [[blocks()]] - code - src/screens/HomeScreen.tsx
-- [[cover()_3]] - code - src/screens/HomeScreen.tsx
-- [[enter()]] - code - src/screens/HomeScreen.tsx
-- [[expand()]] - code - src/components/HomeSwitcher.tsx
-- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
-- [[header()]] - code - src/screens/HomeScreen.tsx
-- [[iconCover()]] - code - src/screens/HomeScreen.tsx
-- [[move()_1]] - code - src/screens/HomeScreen.tsx
-- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
-- [[openHomeFilter()]] - code - src/screens/HomeScreen.tsx
-- [[openLibraryPlaylists()]] - code - src/nav/homeEvents.ts
-- [[pick()_7]] - code - src/components/HomeSwitcher.tsx
-- [[popThumb()]] - code - src/theme/pop.ts
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[render()_1]] - code - src/screens/HomeScreen.tsx
-- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
-- [[selW()]] - code - src/components/HomeSwitcher.tsx
-- [[setTab()]] - code - src/screens/HomeScreen.tsx
-- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
-- [[toggle()_3]] - code - src/screens/HomeScreen.tsx
-- [[useDockCollapse()]] - code - src/components/dockCollapse.ts
+- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
+- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
+- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
+- [[CloseIcon()]] - code - src/components/PopKit.tsx
+- [[CoverBox()_1]] - code - src/components/PopKit.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[FloatPopup()]] - code - src/components/PopKit.tsx
+- [[POP_ACCENTS]] - code - src/theme/pop.ts
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[PopButton()_1]] - code - src/components/PopKit.tsx
+- [[PopCard()]] - code - src/components/PopKit.tsx
+- [[PopKit.tsx]] - code - src/components/PopKit.tsx
+- [[PopupHeader()]] - code - src/components/PopKit.tsx
+- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomMember]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
+- [[alpha()_1]] - code - src/components/PopKit.tsx
+- [[close()_5]] - code - src/components/PopKit.tsx
+- [[fmtDur()]] - code - src/components/RoomPopups.tsx
+- [[hhmm()]] - code - src/components/RoomPopups.tsx
+- [[inner()]] - code - src/components/PopKit.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[row()_7]] - code - src/components/RoomPopups.tsx
+- [[sameGroup()]] - code - src/components/RoomPopups.tsx
+- [[send()_2]] - code - src/components/RoomPopups.tsx
+- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[styles_77]] - code - src/components/PopKit.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,38 +47,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 0]]
-- 18 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 13]]
-- 4 edges to [[_COMMUNITY_Community 37]]
-- 4 edges to [[_COMMUNITY_Community 8]]
+- 21 edges to [[_COMMUNITY_Community 45]]
+- 19 edges to [[_COMMUNITY_Community 4]]
+- 17 edges to [[_COMMUNITY_Community 1]]
+- 16 edges to [[_COMMUNITY_Community 56]]
+- 11 edges to [[_COMMUNITY_Community 0]]
+- 7 edges to [[_COMMUNITY_Community 39]]
+- 7 edges to [[_COMMUNITY_Community 16]]
+- 7 edges to [[_COMMUNITY_Community 80]]
+- 6 edges to [[_COMMUNITY_Community 85]]
+- 6 edges to [[_COMMUNITY_Community 5]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 75]]
+- 5 edges to [[_COMMUNITY_Community 38]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 4 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 19]]
 - 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 29]]
-- 3 edges to [[_COMMUNITY_Community 39]]
-- 3 edges to [[_COMMUNITY_Community 45]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 116]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 40]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 48]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 97]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 42]]
 - 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 13]]
 
 ## Top bridge nodes
-- [[HomeScreen()]] - degree 40, connects to 17 communities
-- [[TabHeader()]] - degree 13, connects to 7 communities
-- [[useDockCollapse()]] - degree 12, connects to 6 communities
-- [[HomeSwitcher()]] - degree 17, connects to 4 communities
-- [[popThumb()]] - degree 9, connects to 4 communities
+- [[PopKit.tsx]] - degree 56, connects to 22 communities
+- [[RoomPopups.tsx]] - degree 49, connects to 20 communities
+- [[POP_ACCENTS]] - degree 22, connects to 12 communities
+- [[PopButton()_1]] - degree 25, connects to 10 communities
+- [[PopCard()]] - degree 19, connects to 8 communities

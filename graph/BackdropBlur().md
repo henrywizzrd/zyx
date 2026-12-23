@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/BackdropBlur.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 59"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_59
 ---
 
 # BackdropBlur()
@@ -16,4 +16,4 @@ tags:
 - [[solidChrome()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_59

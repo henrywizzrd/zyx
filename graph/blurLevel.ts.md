@@ -38,8 +38,8 @@ tags:
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[save()_3]] - `contains` [EXTRACTED]
 - [[setBlurPick()]] - `contains` [EXTRACTED]
-- [[subs_23]] - `contains` [EXTRACTED]
-- [[subscribe()_3]] - `contains` [EXTRACTED]
+- [[subs_24]] - `contains` [EXTRACTED]
+- [[subscribe()_5]] - `contains` [EXTRACTED]
 - [[useBlurLevel()]] - `contains` [EXTRACTED]
 - [[useBlurPick()]] - `contains` [EXTRACTED]
 

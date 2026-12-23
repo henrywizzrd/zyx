@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_2
 ---
 
 # HomeScreen.tsx
@@ -29,7 +29,7 @@ tags:
 - [[Downloaded()]] - `contains` [EXTRACTED]
 - [[EdgeFade()]] - `imports` [EXTRACTED]
 - [[EdgeFade.tsx]] - `imports_from` [EXTRACTED]
-- [[EditHome()]] - `contains` [EXTRACTED]
+- [[EditHome()]] - `imports` [EXTRACTED]
 - [[Failed()]] - `contains` [EXTRACTED]
 - [[FeedList.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -49,8 +49,8 @@ tags:
 - [[HeroPager.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeBento]] - `imports` [EXTRACTED]
 - [[HomeBento.tsx]] - `imports_from` [EXTRACTED]
-- [[HomeEditScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeList()]] - `contains` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen()]] - `contains` [EXTRACTED]
 - [[HomeSection]] - `imports` [EXTRACTED]
 - [[HomeSwitcher()]] - `imports` [EXTRACTED]
@@ -62,9 +62,11 @@ tags:
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
 - [[MediaCard()]] - `imports` [EXTRACTED]
 - [[MediaCard.tsx]] - `imports_from` [EXTRACTED]
+- [[Modal()]] - `imports` [EXTRACTED]
+- [[Modal.tsx]] - `imports_from` [EXTRACTED]
 - [[MomentsSection()]] - `imports` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
-- [[MyPlaylists()_1]] - `contains` [EXTRACTED]
+- [[MyPlaylists()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PickCard()]] - `imports` [EXTRACTED]
 - [[PickCard.tsx]] - `imports_from` [EXTRACTED]
@@ -101,7 +103,7 @@ tags:
 - [[TUCKED]] - `contains` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -131,7 +133,7 @@ tags:
 - [[explore()]] - `imports` [EXTRACTED]
 - [[feedKey()]] - `imports` [EXTRACTED]
 - [[findArtist()]] - `imports` [EXTRACTED]
-- [[fold()]] - `contains` [EXTRACTED]
+- [[fold()_2]] - `contains` [EXTRACTED]
 - [[fonts.ts]] - `imports_from` [EXTRACTED]
 - [[getDownloadedTracks()]] - `imports` [EXTRACTED]
 - [[getLikedIds()]] - `imports` [EXTRACTED]
@@ -178,7 +180,7 @@ tags:
 - [[social.ts]] - `imports_from` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_6]] - `contains` [EXTRACTED]
+- [[styles_25]] - `contains` [EXTRACTED]
 - [[toTrack()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -205,4 +207,4 @@ tags:
 - [[ytmusic()]] - `imports` [EXTRACTED]
 - [[ytmusic.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_2

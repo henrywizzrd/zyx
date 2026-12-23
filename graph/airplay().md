@@ -1,19 +1,19 @@
 ---
-source_file: "src/components/AudioModeSheet.tsx"
+source_file: "src/components/deck/OutputChip.tsx"
 type: "code"
-community: "Community 21"
-location: "L586"
+community: "Community 62"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_62
 ---
 
 # airplay()
 
 ## Connections
-- [[AudioModeSheet.tsx]] - `contains` [EXTRACTED]
 - [[OutputChip()]] - `calls` [EXTRACTED]
+- [[OutputChip.tsx]] - `contains` [EXTRACTED]
 - [[ref_react_airplay]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_62

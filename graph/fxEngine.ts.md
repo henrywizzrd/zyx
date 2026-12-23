@@ -1,22 +1,22 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 20"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_30
 ---
 
 # fxEngine.ts
 
 ## Connections
 - [[Api]] - `contains` [EXTRACTED]
-- [[AudioModeSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[Buf]] - `contains` [EXTRACTED]
 - [[Ctx_3]] - `contains` [EXTRACTED]
+- [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EQ_FREQS]] - `contains` [EXTRACTED]
 - [[EQ_MAX]] - `contains` [EXTRACTED]
 - [[EQ_PRESETS]] - `contains` [EXTRACTED]
@@ -26,7 +26,6 @@ tags:
 - [[EqNode]] - `contains` [EXTRACTED]
 - [[EqPreset]] - `contains` [EXTRACTED]
 - [[EqState]] - `contains` [EXTRACTED]
-- [[EqualizerPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[FX_MODES]] - `contains` [EXTRACTED]
 - [[FX_SPEEDS]] - `contains` [EXTRACTED]
 - [[FireplacePlayer.tsx]] - `imports_from` [EXTRACTED]
@@ -36,7 +35,6 @@ tags:
 - [[FxSpeed]] - `contains` [EXTRACTED]
 - [[HALL_KEYS]] - `contains` [EXTRACTED]
 - [[HallKey]] - `contains` [EXTRACTED]
-- [[HallPanel.tsx]] - `imports_from` [EXTRACTED]
 - [[HallState]] - `contains` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[LOG_1]] - `contains` [EXTRACTED]
@@ -46,10 +44,13 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[QUICK]] - `contains` [EXTRACTED]
 - [[SPEED_RATE]] - `contains` [EXTRACTED]
+- [[Sea.tsx]] - `imports_from` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[SpaceLyrics.tsx]] - `imports_from` [EXTRACTED]
 - [[Src]] - `contains` [EXTRACTED]
+- [[WATER_DEFAULT]] - `contains` [EXTRACTED]
+- [[alone()]] - `contains` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
 - [[applyEq()]] - `contains` [EXTRACTED]
 - [[applyMode()]] - `contains` [EXTRACTED]
@@ -79,11 +80,12 @@ tags:
 - [[filePending]] - `contains` [EXTRACTED]
 - [[flog()]] - `contains` [EXTRACTED]
 - [[flushLog()]] - `imports` [EXTRACTED]
-- [[fs()]] - `contains` [EXTRACTED]
+- [[fs()_1]] - `contains` [EXTRACTED]
 - [[fxLogText()]] - `contains` [EXTRACTED]
 - [[fxPrefetch()]] - `contains` [EXTRACTED]
 - [[fxSupported()]] - `contains` [EXTRACTED]
 - [[fxTick()]] - `contains` [EXTRACTED]
+- [[getDepth()]] - `contains` [EXTRACTED]
 - [[getEq()]] - `contains` [EXTRACTED]
 - [[getFxMode()]] - `contains` [EXTRACTED]
 - [[getFxSpeed()]] - `contains` [EXTRACTED]
@@ -102,6 +104,7 @@ tags:
 - [[log()]] - `imports` [EXTRACTED]
 - [[makeImpulse()]] - `contains` [EXTRACTED]
 - [[modeListeners]] - `contains` [EXTRACTED]
+- [[pages.tsx]] - `imports_from` [EXTRACTED]
 - [[prog]] - `contains` [EXTRACTED]
 - [[rampDuck()]] - `contains` [EXTRACTED]
 - [[rate()]] - `contains` [EXTRACTED]
@@ -110,9 +113,11 @@ tags:
 - [[ref_react_native_async_storage_async_storage]] - `imports_from` [EXTRACTED]
 - [[reopen()]] - `contains` [EXTRACTED]
 - [[reopenLog]] - `contains` [EXTRACTED]
+- [[resetHall()]] - `contains` [EXTRACTED]
 - [[reverbOn()]] - `contains` [EXTRACTED]
 - [[safeName()]] - `contains` [EXTRACTED]
 - [[scheduleCommit()]] - `contains` [EXTRACTED]
+- [[setDepth()]] - `contains` [EXTRACTED]
 - [[setEqBand()]] - `contains` [EXTRACTED]
 - [[setEqKind()]] - `contains` [EXTRACTED]
 - [[setEqOn()]] - `contains` [EXTRACTED]
@@ -130,10 +135,11 @@ tags:
 - [[sync()_1]] - `contains` [EXTRACTED]
 - [[toastBridge.ts]] - `imports_from` [EXTRACTED]
 - [[transition()]] - `contains` [EXTRACTED]
+- [[useDepth()]] - `contains` [EXTRACTED]
 - [[useEq()]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `contains` [EXTRACTED]
 - [[useFxSpeed()]] - `contains` [EXTRACTED]
 - [[useHall()]] - `contains` [EXTRACTED]
 - [[waitForSource()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_30

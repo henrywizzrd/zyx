@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/HomeScreen.tsx"
+source_file: "src/screens/SettingsScreen.tsx"
 type: "code"
 community: "Community 1"
-location: "L1217"
+location: "L361"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[HomeScreen.tsx]] - `contains` [EXTRACTED]
+- [[SettingsScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1
