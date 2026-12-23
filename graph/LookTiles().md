@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 28"
 location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_28
 ---
 
 # LookTiles()
@@ -19,13 +19,14 @@ tags:
 - [[SettingsLook.tsx]] - `contains` [EXTRACTED]
 - [[SettingsScreen()]] - `calls` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[ThemePreview()]] - `calls` [EXTRACTED]
 - [[appIconsAvailable()]] - `calls` [EXTRACTED]
+- [[lookOf()]] - `calls` [EXTRACTED]
 - [[lookSkin()]] - `calls` [EXTRACTED]
 - [[useIconNow()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_28

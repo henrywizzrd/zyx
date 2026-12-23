@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AlexMessage.tsx"
 type: "code"
-community: "Community 43"
+community: "Community 5"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_43
+  - community/Community_5
 ---
 
 # AlexMessage.tsx
@@ -33,15 +33,14 @@ tags:
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[StringKey]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[alex.ts]] - `imports_from` [EXTRACTED]
 - [[alexBrain.ts]] - `imports_from` [EXTRACTED]
 - [[applog.ts]] - `imports_from` [EXTRACTED]
-- [[close()_3]] - `contains` [EXTRACTED]
+- [[close()_4]] - `contains` [EXTRACTED]
 - [[dayKey()_1]] - `imports` [EXTRACTED]
 - [[db.ts]] - `imports_from` [EXTRACTED]
 - [[emit()_1]] - `contains` [EXTRACTED]
@@ -61,8 +60,8 @@ tags:
 - [[showAlexMessage()]] - `contains` [EXTRACTED]
 - [[spendFreeze()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_76]] - `contains` [EXTRACTED]
-- [[subs_11]] - `contains` [EXTRACTED]
+- [[styles_68]] - `contains` [EXTRACTED]
+- [[subs_16]] - `contains` [EXTRACTED]
 - [[useAlexNow()]] - `imports` [EXTRACTED]
 - [[useMsgState()]] - `contains` [EXTRACTED]
 - [[useNav()]] - `imports` [EXTRACTED]
@@ -73,4 +72,4 @@ tags:
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[wearBorder()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_43
+#graphify/code #graphify/EXTRACTED #community/Community_5

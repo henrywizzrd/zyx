@@ -8,54 +8,54 @@ members: 48
 **Members:** 48 nodes
 
 ## Members
-- [[Covers]] - code - src/components/HomeMini.tsx
-- [[DUR]] - code - src/theme/motion.ts
-- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
-- [[EASE_IN_OUT]] - code - src/theme/motion.ts
-- [[EASE_OUT]] - code - src/theme/motion.ts
-- [[EASE_SHEET]] - code - src/theme/motion.ts
-- [[H]] - code - src/components/haptics.ts
-- [[H_1]] - code - src/components/HomeMini.tsx
-- [[HomeMini.tsx]] - code - src/components/HomeMini.tsx
-- [[Look_1]] - code - src/components/HomeMini.tsx
-- [[Marks]] - code - src/components/deck/Scale.tsx
-- [[Mini]] - code - src/components/HomeMini.tsx
-- [[NeedleStep.tsx]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[Pic()]] - code - src/components/HomeMini.tsx
-- [[Piece]] - code - src/components/deck/Scale.tsx
-- [[Row()_2]] - code - src/components/HomeMini.tsx
-- [[SPRING_4]] - code - src/components/Slider.tsx
-- [[SPRING_FLICK]] - code - src/theme/motion.ts
-- [[SPRING_SETTLE]] - code - src/theme/motion.ts
-- [[Scale()]] - code - src/components/deck/Scale.tsx
-- [[Scale.tsx]] - code - src/components/deck/Scale.tsx
-- [[Slider.tsx]] - code - src/components/Slider.tsx
-- [[Spots]] - code - src/components/HomeMini.tsx
-- [[TrendingData]] - code - src/data/homeData.ts
-- [[clean()_1]] - code - src/components/deck/Scale.tsx
-- [[drop()_1]] - code - src/components/deck/Scale.tsx
-- [[end()_1]] - code - src/components/deck/Scale.tsx
-- [[h()]] - code - src/components/haptics.ts
-- [[haptic()]] - code - src/components/Tap.tsx
-- [[hapticSnap()]] - code - src/components/haptics.ts
-- [[hapticTick()]] - code - src/components/haptics.ts
-- [[haptics.ts]] - code - src/components/haptics.ts
-- [[live()]] - code - src/components/deck/Scale.tsx
-- [[motion.ts]] - code - src/theme/motion.ts
-- [[nudge()]] - code - src/components/deck/Scale.tsx
-- [[popIn()]] - code - src/theme/motion.ts
-- [[popOut()]] - code - src/theme/motion.ts
-- [[put()]] - code - src/components/deck/pages.tsx
-- [[ref_react_native_gesture_handler]] - concept
-- [[ref_react_native_svg]] - concept
-- [[ref_react_native_worklets]] - concept
-- [[set()_2]] - code - src/components/Slider.tsx
-- [[settle()_3]] - code - src/components/HomeMini.tsx
-- [[styles_54]] - code - src/components/deck/Scale.tsx
-- [[styles_55]] - code - src/components/HomeMini.tsx
-- [[styles_56]] - code - src/screens/onboarding/NeedleStep.tsx
-- [[timing]] - code - src/theme/motion.ts
-- [[topOf()]] - code - src/components/HomeMini.tsx
+- [[dot-wake()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[AGES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AGE_IDS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[AboutStep.tsx]] - code - src/screens/onboarding/AboutStep.tsx
+- [[BackButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Chip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[DEFAULT_CHOICES]] - code - src/screens/onboarding/LookStep.tsx
+- [[Dots()]] - code - src/screens/onboarding/kit.tsx
+- [[FAV_GENRES_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[GENRES]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[GenresStep.tsx]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Hard()]] - code - src/screens/onboarding/kit.tsx
+- [[Headline()]] - code - src/screens/onboarding/kit.tsx
+- [[InsideStep()]] - code - src/screens/onboarding/InsideStep.tsx
+- [[JOBS]] - code - src/screens/onboarding/AboutStep.tsx
+- [[LookChoice]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep()]] - code - src/screens/onboarding/LookStep.tsx
+- [[LookStep.tsx]] - code - src/screens/onboarding/LookStep.tsx
+- [[MOMENT_CHOICES]] - code - src/screens/onboarding/AboutStep.tsx
+- [[NeedleStep()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[ONBOARDED_KEY]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Onboarding.tsx]] - code - src/screens/onboarding/Onboarding.tsx
+- [[Pill()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[PopButton()]] - code - src/screens/onboarding/kit.tsx
+- [[Preview()]] - code - src/screens/onboarding/LookStep.tsx
+- [[SZ]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Sim]] - code - src/screens/onboarding/GenresStep.tsx
+- [[Tagged]] - code - src/screens/onboarding/GenresStep.tsx
+- [[back()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[finish()_2]] - code - src/screens/onboarding/Onboarding.tsx
+- [[fly()]] - code - src/screens/onboarding/NeedleStep.tsx
+- [[hitAt()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[lum()]] - code - src/screens/onboarding/LookStep.tsx
+- [[next()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[onEnd()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onGrant()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[onMove()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[ref_expo_status_bar]] - concept
+- [[ref_matter_js]] - concept
+- [[rows()]] - code - src/screens/onboarding/GenresStep.tsx
+- [[skip()]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_33]] - code - src/screens/onboarding/AboutStep.tsx
+- [[styles_34]] - code - src/screens/onboarding/GenresStep.tsx
+- [[styles_35]] - code - src/screens/onboarding/LookStep.tsx
+- [[toggle()]] - code - src/screens/onboarding/GenresStep.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -65,71 +65,29 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 24 edges to [[_COMMUNITY_Community 0]]
-- 22 edges to [[_COMMUNITY_Community 17]]
-- 19 edges to [[_COMMUNITY_Community 2]]
-- 16 edges to [[_COMMUNITY_Community 31]]
-- 15 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 33]]
-- 10 edges to [[_COMMUNITY_Community 32]]
-- 10 edges to [[_COMMUNITY_Community 7]]
-- 10 edges to [[_COMMUNITY_Community 41]]
-- 8 edges to [[_COMMUNITY_Community 55]]
-- 8 edges to [[_COMMUNITY_Community 73]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 6]]
-- 7 edges to [[_COMMUNITY_Community 34]]
+- 22 edges to [[_COMMUNITY_Community 57]]
+- 17 edges to [[_COMMUNITY_Community 20]]
+- 17 edges to [[_COMMUNITY_Community 74]]
+- 8 edges to [[_COMMUNITY_Community 34]]
 - 7 edges to [[_COMMUNITY_Community 42]]
-- 7 edges to [[_COMMUNITY_Community 8]]
-- 6 edges to [[_COMMUNITY_Community 53]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 100]]
-- 4 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 24]]
+- 6 edges to [[_COMMUNITY_Community 24]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 38]]
 - 4 edges to [[_COMMUNITY_Community 26]]
-- 4 edges to [[_COMMUNITY_Community 62]]
-- 3 edges to [[_COMMUNITY_Community 58]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 87]]
-- 3 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 43]]
-- 3 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 83]]
 - 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 2 edges to [[_COMMUNITY_Community 65]]
-- 2 edges to [[_COMMUNITY_Community 46]]
-- 2 edges to [[_COMMUNITY_Community 68]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 76]]
-- 2 edges to [[_COMMUNITY_Community 84]]
-- 1 edge to [[_COMMUNITY_Community 119]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 29]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 54]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 86]]
-- 1 edge to [[_COMMUNITY_Community 89]]
-- 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[ref_react_native_worklets]] - degree 37, connects to 33 communities
-- [[ref_react_native_gesture_handler]] - degree 30, connects to 25 communities
-- [[ref_react_native_svg]] - degree 29, connects to 24 communities
-- [[hapticTick()]] - degree 49, connects to 17 communities
-- [[haptics.ts]] - degree 31, connects to 17 communities
+- [[Onboarding.tsx]] - degree 31, connects to 12 communities
+- [[LookStep.tsx]] - degree 34, connects to 10 communities
+- [[AboutStep.tsx]] - degree 28, connects to 8 communities
+- [[GenresStep.tsx]] - degree 24, connects to 6 communities
+- [[LookStep()]] - degree 13, connects to 3 communities

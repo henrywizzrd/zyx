@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/FrostFill.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 32"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_32
 ---
 
 # FrostFill()
@@ -55,7 +55,7 @@ tags:
 - [[RoomPopups.tsx]] - `imports` [EXTRACTED]
 - [[RoomsPanel()]] - `calls` [EXTRACTED]
 - [[RoomsPanel.tsx]] - `imports` [EXTRACTED]
-- [[RoundGlass()]] - `calls` [EXTRACTED]
+- [[RoundGlass()_1]] - `calls` [EXTRACTED]
 - [[SearchFocus()]] - `calls` [EXTRACTED]
 - [[SearchFocus.tsx]] - `imports` [EXTRACTED]
 - [[SearchScreen()]] - `calls` [EXTRACTED]
@@ -77,7 +77,7 @@ tags:
 - [[UserScreen()]] - `calls` [EXTRACTED]
 - [[UserScreen.tsx]] - `imports` [EXTRACTED]
 - [[actionsEl()]] - `calls` [EXTRACTED]
-- [[card()_1]] - `calls` [EXTRACTED]
+- [[card()_4]] - `calls` [EXTRACTED]
 - [[circle()]] - `calls` [EXTRACTED]
 - [[glassBtn()]] - `calls` [EXTRACTED]
 - [[glassCircle()]] - `calls` [EXTRACTED]
@@ -85,10 +85,10 @@ tags:
 - [[isLightBg()]] - `calls` [EXTRACTED]
 - [[renderTop()]] - `calls` [EXTRACTED]
 - [[rimShadow()]] - `calls` [EXTRACTED]
-- [[row()_8]] - `calls` [EXTRACTED]
+- [[row()_4]] - `calls` [EXTRACTED]
 - [[useGlassA11y()]] - `calls` [EXTRACTED]
 - [[usePerfFlags()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 - [[wayTile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_32

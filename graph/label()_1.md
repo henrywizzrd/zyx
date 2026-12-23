@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/CreateRoomPopup.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 40"
 location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_40
 ---
 
 # label()
@@ -15,4 +15,4 @@ tags:
 - [[CreateRoomPopup()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_40

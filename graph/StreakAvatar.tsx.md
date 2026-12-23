@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 12"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_12
 ---
 
 # StreakAvatar.tsx
@@ -30,7 +30,7 @@ tags:
 - [[RingAvatar()]] - `contains` [EXTRACTED]
 - [[StreakAvatar()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -49,7 +49,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[startNotificationWatch()]] - `imports` [EXTRACTED]
 - [[streak.ts]] - `imports_from` [EXTRACTED]
-- [[styles_102]] - `contains` [EXTRACTED]
+- [[styles_4]] - `contains` [EXTRACTED]
 - [[useFrame()_1]] - `imports` [EXTRACTED]
 - [[useProfile()]] - `imports` [EXTRACTED]
 - [[useStreak()]] - `imports` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useUnreadCount()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_12

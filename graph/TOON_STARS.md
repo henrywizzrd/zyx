@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/WrapPill.tsx"
 type: "code"
-community: "Community 31"
-location: "L158"
+community: "Community 34"
+location: "L163"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_31
+  - community/Community_34
 ---
 
 # TOON_STARS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[WrapPill.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_31
+#graphify/code #graphify/EXTRACTED #community/Community_34

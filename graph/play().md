@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/SearchScreen.tsx"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
-community: "Community 18"
-location: "L392"
+community: "Community 116"
+location: "L194"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_18
+  - community/Community_116
 ---
 
 # play()
 
 ## Connections
-- [[openCard()]] - `calls` [EXTRACTED]
-- [[renderTop()]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen()]] - `contains` [EXTRACTED]
+- [[trackOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_18
+#graphify/code #graphify/EXTRACTED #community/Community_116

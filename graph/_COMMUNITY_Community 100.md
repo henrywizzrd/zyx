@@ -1,27 +1,31 @@
 ---
 type: community
-members: 14
+members: 18
 ---
 
 # Community 100
 
-**Members:** 14 nodes
+**Members:** 18 nodes
 
 ## Members
-- [[BANDS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BARS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Band_1]] - code - src/screens/onboarding/InsideStep.tsx
-- [[BandView()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[Bar()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[CONDENSED_FONT]] - code - src/theme/fonts.ts
-- [[InsideStep.tsx]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LINES]] - code - src/screens/onboarding/InsideStep.tsx
-- [[LyricsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[PeopleDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[QueueDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[SONGS]] - code - src/screens/onboarding/InsideStep.tsx
-- [[StatsDemo()]] - code - src/screens/onboarding/InsideStep.tsx
-- [[styles_19]] - code - src/screens/onboarding/InsideStep.tsx
+- [[DayHealth]] - code - src/data/deviceReport.ts
+- [[DeviceInfo]] - code - src/data/logShare.ts
+- [[SendResult]] - code - src/data/logShare.ts
+- [[copyDay()]] - code - src/data/logShare.ts
+- [[dayText()]] - code - src/data/logShare.ts
+- [[deviceId()]] - code - src/data/logShare.ts
+- [[deviceInfo()]] - code - src/data/logShare.ts
+- [[deviceReport.ts]] - code - src/data/deviceReport.ts
+- [[getDayLines()]] - code - src/data/applog.ts
+- [[installDeviceReport()]] - code - src/data/deviceReport.ts
+- [[listLogDays()]] - code - src/data/applog.ts
+- [[logShare.ts]] - code - src/data/logShare.ts
+- [[openSend()]] - code - src/screens/LogScreen.tsx
+- [[reportDevice()]] - code - src/data/deviceReport.ts
+- [[sb()]] - code - src/data/deviceReport.ts
+- [[sendDayFile()]] - code - src/data/logShare.ts
+- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
+- [[summariseDay()]] - code - src/data/deviceReport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,16 +35,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 0]]
-- 10 edges to [[_COMMUNITY_Community 17]]
-- 5 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 11 edges to [[_COMMUNITY_Community 82]]
+- 10 edges to [[_COMMUNITY_Community 81]]
+- 6 edges to [[_COMMUNITY_Community 95]]
+- 4 edges to [[_COMMUNITY_Community 134]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 121]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 128]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 97]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 11]]
 
 ## Top bridge nodes
-- [[InsideStep.tsx]] - degree 33, connects to 6 communities
-- [[CONDENSED_FONT]] - degree 4, connects to 3 communities
-- [[BandView()]] - degree 8, connects to 2 communities
-- [[StatsDemo()]] - degree 4, connects to 1 community
-- [[LyricsDemo()]] - degree 3, connects to 1 community
+- [[logShare.ts]] - degree 22, connects to 9 communities
+- [[deviceReport.ts]] - degree 22, connects to 8 communities
+- [[reportDevice()]] - degree 14, connects to 6 communities
+- [[getDayLines()]] - degree 13, connects to 5 communities
+- [[listLogDays()]] - degree 7, connects to 4 communities

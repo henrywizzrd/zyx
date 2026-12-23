@@ -1,15 +1,21 @@
 ---
 type: community
-members: 2
+members: 8
 ---
 
 # Community 145
 
-**Members:** 2 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[010_app_gate.sql]] - code - supabase/010_app_gate.sql
-- [[public.app_gate]] - code - supabase/010_app_gate.sql
+- [[AppIconScreen()]] - code - src/screens/AppIconScreen.tsx
+- [[appIconPending()]] - code - src/data/appIcons.ts
+- [[iconTile()]] - code - src/screens/AppIconScreen.tsx
+- [[nameOf()]] - code - src/screens/AppIconScreen.tsx
+- [[pick()_4]] - code - src/screens/AppIconScreen.tsx
+- [[pickColor()]] - code - src/screens/AppIconScreen.tsx
+- [[pickShape()]] - code - src/screens/AppIconScreen.tsx
+- [[wordIconId()]] - code - src/data/appIcons.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -17,3 +23,21 @@ members: 2
 TABLE source_file, type FROM #community/Community_145
 SORT file.name ASC
 ```
+
+## Connections to other communities
+- 4 edges to [[_COMMUNITY_Community 8]]
+- 3 edges to [[_COMMUNITY_Community 133]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 13]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 23]]
+- 1 edge to [[_COMMUNITY_Community 159]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+
+## Top bridge nodes
+- [[AppIconScreen()]] - degree 17, connects to 6 communities
+- [[pick()_4]] - degree 6, connects to 2 communities
+- [[wordIconId()]] - degree 5, connects to 2 communities
+- [[iconTile()]] - degree 5, connects to 2 communities
+- [[appIconPending()]] - degree 3, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 8"
+community: "Community 41"
 location: "L261"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_41
 ---
 
 # toggleSaved()
@@ -15,4 +15,4 @@ tags:
 - [[CollectionScreen()]] - `contains` [EXTRACTED]
 - [[setSaved()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_41

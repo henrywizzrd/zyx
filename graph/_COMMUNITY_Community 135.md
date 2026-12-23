@@ -1,17 +1,24 @@
 ---
 type: community
-members: 4
+members: 11
 ---
 
 # Community 135
 
-**Members:** 4 nodes
+**Members:** 11 nodes
 
 ## Members
-- [[dot-give()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-setSlot()]] - code - src/components/glass/GlassLayer.tsx
-- [[dot-take()]] - code - src/components/glass/GlassLayer.tsx
-- [[LayerCtx]] - code - src/components/glass/GlassLayer.tsx
+- [[getBrowseSession()]] - code - src/music/ytmusic.ts
+- [[getBrowseSessionIn()]] - code - src/music/ytmusic.ts
+- [[getChartShelves()]] - code - src/music/ytmusic.ts
+- [[getExploreShelves()]] - code - src/music/ytmusic.ts
+- [[getGenre()]] - code - src/music/ytmusic.ts
+- [[getHomeShelves()]] - code - src/music/ytmusic.ts
+- [[getYTLyrics()]] - code - src/music/ytmusic.ts
+- [[rawShelves()]] - code - src/music/ytmusic.ts
+- [[searchSongs()]] - code - src/music/ytmusic.ts
+- [[toCard()]] - code - src/music/ytmusic.ts
+- [[toShelves()]] - code - src/music/ytmusic.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -21,7 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 89]]
+- 12 edges to [[_COMMUNITY_Community 61]]
+- 5 edges to [[_COMMUNITY_Community 110]]
+- 2 edges to [[_COMMUNITY_Community 138]]
+- 2 edges to [[_COMMUNITY_Community 140]]
+- 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 26]]
 
 ## Top bridge nodes
-- [[LayerCtx]] - degree 4, connects to 1 community
+- [[getBrowseSession()]] - degree 14, connects to 4 communities
+- [[toShelves()]] - degree 7, connects to 2 communities
+- [[toCard()]] - degree 5, connects to 2 communities
+- [[getBrowseSessionIn()]] - degree 3, connects to 2 communities
+- [[rawShelves()]] - degree 3, connects to 2 communities

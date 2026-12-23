@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 15"
-location: "L227"
+community: "Community 6"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_6
 ---
 
 # LikePop()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
-- [[Particle()]] - `calls` [EXTRACTED]
+- [[Particle()_1]] - `calls` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_6

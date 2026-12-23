@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 3"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_3
 ---
 
 # LibraryScreen.tsx
@@ -30,7 +30,7 @@ tags:
 - [[Entry_1]] - `contains` [EXTRACTED]
 - [[FOLDER_COLORS]] - `contains` [EXTRACTED]
 - [[FeedIcon()]] - `imports` [EXTRACTED]
-- [[Filter_1]] - `contains` [EXTRACTED]
+- [[Filter]] - `contains` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowerStack()]] - `imports` [EXTRACTED]
 - [[FollowerStack.tsx]] - `imports_from` [EXTRACTED]
@@ -46,7 +46,7 @@ tags:
 - [[Image()]] - `imports` [EXTRACTED]
 - [[ImageSlot]] - `imports` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
-- [[Item_4]] - `contains` [EXTRACTED]
+- [[Item_3]] - `contains` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LAND_LEFT()]] - `contains` [EXTRACTED]
 - [[LAYOUT_ICON]] - `contains` [EXTRACTED]
@@ -58,13 +58,13 @@ tags:
 - [[LibraryView.tsx]] - `imports_from` [EXTRACTED]
 - [[LibraryViewBody()]] - `imports` [EXTRACTED]
 - [[LoopPost.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView_4]] - `contains` [EXTRACTED]
+- [[MaskedView_3]] - `contains` [EXTRACTED]
 - [[NEW_ITEM]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[PLANE_D]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
 - [[PickedImage]] - `imports` [EXTRACTED]
-- [[Piece()]] - `imports` [EXTRACTED]
+- [[Piece()_1]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PopButton()_1]] - `imports` [EXTRACTED]
 - [[PopCard()]] - `imports` [EXTRACTED]
@@ -95,7 +95,7 @@ tags:
 - [[TOON_GAP]] - `imports` [EXTRACTED]
 - [[TabHeader()]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[TextInput()]] - `imports` [EXTRACTED]
@@ -175,7 +175,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_51]] - `contains` [EXTRACTED]
+- [[styles_41]] - `contains` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[updateProfile()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -201,4 +201,4 @@ tags:
 - [[userLink()]] - `imports` [EXTRACTED]
 - [[withAlpha()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_3

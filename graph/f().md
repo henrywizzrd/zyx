@@ -1,21 +1,17 @@
 ---
-source_file: "src/theme/effects/leaves.ts"
+source_file: "src/components/deck/look.ts"
 type: "code"
-community: "Community 121"
-location: "L5"
+community: "Community 107"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_107
 ---
 
 # f()
 
 ## Connections
-- [[almond()]] - `calls` [EXTRACTED]
-- [[leaves.ts]] - `contains` [EXTRACTED]
-- [[midrib()]] - `calls` [EXTRACTED]
-- [[serrated()]] - `calls` [EXTRACTED]
-- [[sideVeins()]] - `calls` [EXTRACTED]
+- [[hsl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_107

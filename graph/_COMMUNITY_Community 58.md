@@ -1,44 +1,42 @@
 ---
 type: community
-members: 31
+members: 29
 ---
 
 # Community 58
 
-**Members:** 31 nodes
+**Members:** 29 nodes
 
 ## Members
-- [[dot-key()]] - code - src/components/deck/look.ts
-- [[dot-keyFace()]] - code - src/components/deck/look.ts
-- [[dot-keyInk()]] - code - src/components/deck/look.ts
-- [[dot-lamp()]] - code - src/components/deck/look.ts
-- [[Airplay]] - code - src/components/deck/OutputChip.tsx
-- [[CASS_H]] - code - src/components/deck/Cassette.tsx
-- [[CASS_W]] - code - src/components/deck/Cassette.tsx
-- [[Cassette()]] - code - src/components/deck/Cassette.tsx
-- [[Cassette.tsx]] - code - src/components/deck/Cassette.tsx
-- [[DeckLook]] - code - src/components/deck/look.ts
-- [[HUBS]] - code - src/components/deck/Cassette.tsx
-- [[Hub]] - code - src/components/deck/Cassette.tsx
-- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
-- [[OutputChip.tsx]] - code - src/components/deck/OutputChip.tsx
-- [[Reels]] - code - src/components/deck/Cassette.tsx
-- [[Route]] - code - src/components/deck/OutputChip.tsx
-- [[Screw()]] - code - src/components/deck/Cassette.tsx
-- [[Shell]] - code - src/components/deck/Cassette.tsx
-- [[TEETH]] - code - src/components/deck/Cassette.tsx
-- [[TapePage()]] - code - src/components/deck/pages.tsx
-- [[airplay()]] - code - src/components/deck/OutputChip.tsx
-- [[bar()_3]] - code - src/components/deck/look.ts
-- [[deckLook()]] - code - src/components/deck/look.ts
-- [[f()_6]] - code - src/components/deck/look.ts
-- [[hsl()_1]] - code - src/components/deck/look.ts
-- [[hueOf()]] - code - src/components/deck/look.ts
-- [[look.ts]] - code - src/components/deck/look.ts
-- [[phone()]] - code - src/components/deck/OutputChip.tsx
-- [[ref_react_airplay]] - concept
-- [[strand()]] - code - src/components/deck/Cassette.tsx
-- [[styles_85]] - code - src/components/deck/Cassette.tsx
+- [[Data]] - code - src/components/SpaceLyrics.tsx
+- [[FONT]] - code - src/components/SpaceLyrics.tsx
+- [[IDENT]] - code - src/components/SpaceLyrics.tsx
+- [[Letter()_1]] - code - src/components/SpaceLyrics.tsx
+- [[Lyrics]] - code - src/music/lyrics.ts
+- [[Sky()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics()]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceLyrics.tsx]] - code - src/components/SpaceLyrics.tsx
+- [[SpaceWord()]] - code - src/components/SpaceLyrics.tsx
+- [[Status_1]] - code - src/music/lyrics.ts
+- [[Word]] - code - src/components/SpaceLyrics.tsx
+- [[build()_3]] - code - src/components/SpaceLyrics.tsx
+- [[cache_5]] - code - src/music/lyrics.ts
+- [[cleanTitle()]] - code - src/music/lyrics.ts
+- [[dot()]] - code - src/components/SpaceLyrics.tsx
+- [[fetchLyrics()]] - code - src/music/lyrics.ts
+- [[fromItem()]] - code - src/music/lyrics.ts
+- [[getJson()]] - code - src/music/lyrics.ts
+- [[inflight_1]] - code - src/music/lyrics.ts
+- [[keepPlain()]] - code - src/music/lyrics.ts
+- [[lyrics.ts]] - code - src/music/lyrics.ts
+- [[mul()]] - code - src/components/SpaceLyrics.tsx
+- [[parseLrc()]] - code - src/music/lyrics.ts
+- [[rnd()]] - code - src/components/SpaceLyrics.tsx
+- [[rx()]] - code - src/components/SpaceLyrics.tsx
+- [[ry()]] - code - src/components/SpaceLyrics.tsx
+- [[rz()]] - code - src/components/SpaceLyrics.tsx
+- [[target()]] - code - src/components/SpaceLyrics.tsx
+- [[tr()]] - code - src/components/SpaceLyrics.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,23 +46,25 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 0]]
-- 9 edges to [[_COMMUNITY_Community 33]]
-- 6 edges to [[_COMMUNITY_Community 31]]
-- 5 edges to [[_COMMUNITY_Community 53]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 73]]
-- 2 edges to [[_COMMUNITY_Community 98]]
-- 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 8 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 137]]
+- 3 edges to [[_COMMUNITY_Community 29]]
+- 3 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 19]]
+- 3 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 6]]
 
 ## Top bridge nodes
-- [[look.ts]] - degree 21, connects to 10 communities
-- [[Cassette.tsx]] - degree 22, connects to 5 communities
-- [[DeckLook]] - degree 8, connects to 5 communities
-- [[OutputChip.tsx]] - degree 16, connects to 4 communities
-- [[TapePage()]] - degree 6, connects to 4 communities
+- [[lyrics.ts]] - degree 26, connects to 10 communities
+- [[SpaceLyrics.tsx]] - degree 30, connects to 9 communities
+- [[fetchLyrics()]] - degree 9, connects to 3 communities
+- [[SpaceLyrics()]] - degree 13, connects to 2 communities
+- [[Lyrics]] - degree 3, connects to 1 community

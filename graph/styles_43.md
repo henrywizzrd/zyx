@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/MediaCard.tsx"
+source_file: "src/components/FollowerStack.tsx"
 type: "code"
-community: "Community 2"
-location: "L61"
+community: "Community 30"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_30
 ---
 
 # styles
 
 ## Connections
-- [[MediaCard.tsx]] - `contains` [EXTRACTED]
+- [[FollowerStack.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_30

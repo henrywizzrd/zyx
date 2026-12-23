@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 4"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_4
 ---
 
 # FramePlayer.tsx
@@ -25,7 +25,7 @@ tags:
 - [[MOVE_1]] - `contains` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[Pal]] - `imports` [EXTRACTED]
+- [[Pal_1]] - `imports` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -39,15 +39,15 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Times]] - `contains` [EXTRACTED]
 - [[VolumeBar()]] - `contains` [EXTRACTED]
 - [[audio()_1]] - `imports` [EXTRACTED]
 - [[coverGradient.ts]] - `imports_from` [EXTRACTED]
-- [[css()]] - `contains` [EXTRACTED]
-- [[fmt()_2]] - `contains` [EXTRACTED]
+- [[css()_1]] - `contains` [EXTRACTED]
+- [[fmt()_1]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
 - [[haptics.ts]] - `imports_from` [EXTRACTED]
@@ -68,9 +68,9 @@ tags:
 - [[ringFraction()]] - `imports` [EXTRACTED]
 - [[sceneOf()]] - `contains` [EXTRACTED]
 - [[setScrubSec()]] - `imports` [EXTRACTED]
-- [[styles_75]] - `contains` [EXTRACTED]
+- [[styles_59]] - `contains` [EXTRACTED]
 - [[tame()]] - `contains` [EXTRACTED]
-- [[toHsl()]] - `contains` [EXTRACTED]
+- [[toHsl()_1]] - `contains` [EXTRACTED]
 - [[toRgb()]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `imports` [EXTRACTED]
 - [[useFxMode()]] - `imports` [EXTRACTED]
@@ -85,4 +85,4 @@ tags:
 - [[useSoundSheet()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_4

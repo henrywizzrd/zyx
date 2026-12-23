@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 66"
+community: "Community 36"
 location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_36
 ---
 
 # shadeHex()
@@ -16,4 +16,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_36

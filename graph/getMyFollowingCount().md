@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 96"
+community: "Community 114"
 location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_114
 ---
 
 # getMyFollowingCount()
@@ -16,6 +16,6 @@ tags:
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[currentAccount()]] - `calls` [EXTRACTED]
 - [[presence.ts]] - `contains` [EXTRACTED]
-- [[sb()_12]] - `calls` [EXTRACTED]
+- [[sb()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_114

@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/PlaylistRows.tsx"
+source_file: "src/components/StreakAvatar.tsx"
 type: "code"
-community: "Community 0"
-location: "L37"
+community: "Community 12"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_12
 ---
 
 # styles
 
 ## Connections
-- [[PlaylistRows.tsx]] - `contains` [EXTRACTED]
+- [[StreakAvatar.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_12

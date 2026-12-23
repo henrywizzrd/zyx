@@ -86,7 +86,7 @@ tags:
 - [[ref_assets_alex_phones_shadow_510_webp]] - `imports_from` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[setAlexLook()]] - `contains` [EXTRACTED]
-- [[subs_6]] - `contains` [EXTRACTED]
+- [[subs_8]] - `contains` [EXTRACTED]
 - [[useAlexLook()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_16

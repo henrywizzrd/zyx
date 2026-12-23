@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 7"
 location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_7
 ---
 
 # glassShadow()
@@ -46,7 +46,7 @@ tags:
 - [[PopInput()]] - `calls` [EXTRACTED]
 - [[PopKit.tsx]] - `imports` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[SearchScreen.tsx]] - `imports` [EXTRACTED]
 - [[SettingsLook.tsx]] - `imports` [EXTRACTED]
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
@@ -62,4 +62,4 @@ tags:
 - [[solidShadow()]] - `calls` [EXTRACTED]
 - [[tile()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/CollectionScreen.tsx"
+source_file: "src/components/kit/LibrarySwitch.tsx"
 type: "code"
-community: "Community 20"
-location: "L913"
+community: "Community 32"
+location: "L168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_32
 ---
 
 # styles
 
 ## Connections
-- [[CollectionScreen.tsx]] - `contains` [EXTRACTED]
+- [[LibrarySwitch.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_32

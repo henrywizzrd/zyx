@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/applog.ts"
 type: "code"
-community: "Community 51"
+community: "Community 81"
 location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_81
 ---
 
 # loadDays()
@@ -19,9 +19,9 @@ tags:
 - [[flushLog()]] - `calls` [EXTRACTED]
 - [[getDayLines()]] - `calls` [EXTRACTED]
 - [[listLogDays()]] - `calls` [EXTRACTED]
-- [[load()_4]] - `calls` [EXTRACTED]
+- [[load()_5]] - `calls` [EXTRACTED]
 - [[markCrash()]] - `calls` [EXTRACTED]
 - [[persistPending()]] - `calls` [EXTRACTED]
 - [[pruneDays()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_81

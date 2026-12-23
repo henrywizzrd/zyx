@@ -1,12 +1,12 @@
 ---
 source_file: "src/debug/vinylFlags.ts"
 type: "code"
-community: "Community 12"
+community: "Community 95"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_95
 ---
 
 # setVinylFlag()
@@ -18,4 +18,4 @@ tags:
 - [[log()]] - `calls` [EXTRACTED]
 - [[vinylFlags.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_95

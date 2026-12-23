@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/auth.ts"
 type: "code"
-community: "Community 50"
+community: "Community 47"
 location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_47
 ---
 
 # signOut()
@@ -17,4 +17,4 @@ tags:
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[sb()_8]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_47

@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 2"
+community: "Community 36"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_36
 ---
 
 # skin.ts
@@ -41,6 +41,7 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
 - [[HazeFill.tsx]] - `imports_from` [EXTRACTED]
+- [[HomeMini.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[Img.tsx]] - `imports_from` [EXTRACTED]
@@ -52,6 +53,7 @@ tags:
 - [[MINIMAL_DARK]] - `contains` [EXTRACTED]
 - [[MINIMAL_LIGHT]] - `contains` [EXTRACTED]
 - [[MiniPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[MomentsSection.tsx]] - `imports_from` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NotificationsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -92,7 +94,7 @@ tags:
 - [[WrapPill.tsx]] - `imports_from` [EXTRACTED]
 - [[WrapScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[ZyxDock.tsx]] - `imports_from` [EXTRACTED]
-- [[cache_2]] - `contains` [EXTRACTED]
+- [[cache_3]] - `contains` [EXTRACTED]
 - [[cartoon()]] - `contains` [EXTRACTED]
 - [[greyTile()]] - `contains` [EXTRACTED]
 - [[haze()]] - `contains` [EXTRACTED]
@@ -121,4 +123,4 @@ tags:
 - [[toonSeed()]] - `contains` [EXTRACTED]
 - [[toonSky()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_36

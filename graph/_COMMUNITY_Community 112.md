@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 112
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[loadFonts()]] - code - src/theme/fonts.ts
-- [[ref_assets_fonts_zyxcondensed_ttf]] - concept
-- [[ref_assets_fonts_zyxdisplay_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxdot_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_bold_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_medium_ttf]] - concept
-- [[ref_assets_fonts_zyxmat_regular_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - concept
-- [[ref_assets_fonts_zyxtoon_bold_ttf]] - concept
+- [[dot-get()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-remove()_2]] - code - scripts/ci/player-cache.mjs
+- [[dot-set()_2]] - code - scripts/ci/player-cache.mjs
+- [[DirCache]] - code - scripts/ci/player-cache.mjs
+- [[cache]] - code - scripts/ci/player-cache.mjs
+- [[dir]] - code - scripts/ci/player-cache.mjs
+- [[player-cache.mjs]] - code - scripts/ci/player-cache.mjs
+- [[ref_node_fs]] - concept
+- [[ref_node_module]] - concept
+- [[ref_node_path]] - concept
+- [[ref_youtubei_js]] - concept
+- [[require]] - code - scripts/ci/player-cache.mjs
+- [[t0]] - code - scripts/ci/player-cache.mjs
+- [[wantedIds()]] - code - scripts/ci/player-cache.mjs
+- [[written]] - code - scripts/ci/player-cache.mjs
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,10 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 2]]
+- 1 edge to [[_COMMUNITY_Community 109]]
+- 1 edge to [[_COMMUNITY_Community 61]]
 
 ## Top bridge nodes
-- [[loadFonts()]] - degree 12, connects to 3 communities
-- [[ref_assets_fonts_zyxtoon_black_ttf]] - degree 2, connects to 1 community
+- [[ref_youtubei_js]] - degree 3, connects to 2 communities

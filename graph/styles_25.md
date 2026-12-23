@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AlexScreen.tsx"
+source_file: "src/components/deck/Scale.tsx"
 type: "code"
-community: "Community 14"
-location: "L194"
+community: "Community 20"
+location: "L174"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_20
 ---
 
 # styles
 
 ## Connections
-- [[AlexScreen.tsx]] - `contains` [EXTRACTED]
+- [[Scale.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_20

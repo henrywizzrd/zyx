@@ -1,23 +1,28 @@
 ---
 type: community
-members: 10
+members: 15
 ---
 
 # Community 115
 
-**Members:** 10 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[GENRE_CARD]] - code - src/music/genreCache.ts
-- [[Shelf]] - code - src/music/ytmusic.ts
-- [[cachedGenre()]] - code - src/music/genreCache.ts
-- [[genreCache.ts]] - code - src/music/genreCache.ts
-- [[inflight_1]] - code - src/music/genreCache.ts
-- [[key()]] - code - src/music/genreCache.ts
-- [[loadGenre()]] - code - src/music/genreCache.ts
-- [[mem]] - code - src/music/genreCache.ts
-- [[prefetchThumbs()]] - code - src/components/Cover.tsx
-- [[warmGenres()]] - code - src/music/genreCache.ts
+- [[GENRE_QUERY]] - code - src/music/recommend.ts
+- [[Song]] - code - src/music/ytmusic.ts
+- [[SuggestReason]] - code - src/music/recommend.ts
+- [[Suggestion]] - code - src/music/recommend.ts
+- [[VERSION_GENRES]] - code - src/music/recommend.ts
+- [[artistKey()]] - code - src/music/recommend.ts
+- [[genreCache]] - code - src/music/recommend.ts
+- [[genreQuery()]] - code - src/music/recommend.ts
+- [[genreSongs()]] - code - src/music/recommend.ts
+- [[noteListen()]] - code - src/music/recommend.ts
+- [[radioCache]] - code - src/music/recommend.ts
+- [[recommend.ts]] - code - src/music/recommend.ts
+- [[sessionArtistSkips]] - code - src/music/recommend.ts
+- [[sessionPlayed]] - code - src/music/recommend.ts
+- [[suggestNext()]] - code - src/music/recommend.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -27,19 +32,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 10 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 29]]
+- 6 edges to [[_COMMUNITY_Community 55]]
 - 3 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 9]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[genreCache.ts]] - degree 19, connects to 7 communities
-- [[Shelf]] - degree 5, connects to 4 communities
-- [[loadGenre()]] - degree 8, connects to 3 communities
-- [[cachedGenre()]] - degree 6, connects to 2 communities
-- [[prefetchThumbs()]] - degree 4, connects to 2 communities
+- [[recommend.ts]] - degree 26, connects to 7 communities
+- [[suggestNext()]] - degree 8, connects to 4 communities
+- [[Song]] - degree 6, connects to 3 communities
+- [[genreSongs()]] - degree 4, connects to 1 community
+- [[noteListen()]] - degree 4, connects to 1 community

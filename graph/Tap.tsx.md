@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/Tap.tsx"
 type: "code"
-community: "Community 2"
+community: "Community 42"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_42
 ---
 
 # Tap.tsx
@@ -34,7 +34,7 @@ tags:
 - [[CommentsPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CoverCropper.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[DOWN]] - `contains` [EXTRACTED]
+- [[DOWN_1]] - `contains` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -78,7 +78,7 @@ tags:
 - [[ProfileEditSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileFeed.tsx]] - `imports_from` [EXTRACTED]
 - [[ProfileHeroCard.tsx]] - `imports_from` [EXTRACTED]
-- [[Props_4]] - `contains` [EXTRACTED]
+- [[Props_5]] - `contains` [EXTRACTED]
 - [[QrScanner.tsx]] - `imports_from` [EXTRACTED]
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[RISE]] - `contains` [EXTRACTED]
@@ -100,7 +100,7 @@ tags:
 - [[SupportScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[TOON_SINK]] - `imports` [EXTRACTED]
 - [[TabHeader.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `contains` [EXTRACTED]
 - [[TapHaptic]] - `contains` [EXTRACTED]
 - [[TapKind]] - `contains` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -131,4 +131,4 @@ tags:
 - [[touchWatch.ts]] - `imports_from` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_42

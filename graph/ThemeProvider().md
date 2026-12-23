@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
-community: "Community 35"
+community: "Community 1"
 location: "L315"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_1
 ---
 
 # ThemeProvider()
@@ -42,4 +42,4 @@ tags:
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[withCover()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_1

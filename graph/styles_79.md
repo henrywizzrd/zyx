@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/AuthScreen.tsx"
+source_file: "src/components/PostComposer.tsx"
 type: "code"
-community: "Community 50"
-location: "L457"
+community: "Community 64"
+location: "L308"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_50
+  - community/Community_64
 ---
 
 # styles
 
 ## Connections
-- [[AuthScreen.tsx]] - `contains` [EXTRACTED]
+- [[PostComposer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_50
+#graphify/code #graphify/EXTRACTED #community/Community_64

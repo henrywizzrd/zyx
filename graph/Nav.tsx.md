@@ -1,12 +1,12 @@
 ---
 source_file: "src/nav/Nav.tsx"
 type: "code"
-community: "Community 14"
+community: "Community 70"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_70
 ---
 
 # Nav.tsx
@@ -18,7 +18,7 @@ tags:
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexMessage.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[ArtistPage]] - `contains` [EXTRACTED]
+- [[ArtistPage_1]] - `contains` [EXTRACTED]
 - [[ArtistScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[BordersScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[CollectionPage]] - `contains` [EXTRACTED]
@@ -69,4 +69,4 @@ tags:
 - [[useNav()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_70

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 30"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_30
 ---
 
 # Img.tsx
@@ -47,6 +47,6 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_62]] - `contains` [EXTRACTED]
+- [[styles_44]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_30

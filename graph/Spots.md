@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 27"
-location: "L145"
+community: "Community 20"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_20
 ---
 
 # Spots
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[HomeMini.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_20

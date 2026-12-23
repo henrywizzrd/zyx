@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/AppleDock.tsx"
+source_file: "src/components/LyricsView.tsx"
 type: "code"
-community: "Community 41"
-location: "L501"
+community: "Community 54"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_54
 ---
 
 # styles
 
 ## Connections
-- [[AppleDock.tsx]] - `contains` [EXTRACTED]
+- [[LyricsView.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_54

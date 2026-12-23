@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 14"
-location: "L274"
+community: "Community 8"
+location: "L275"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_8
 ---
 
 # HomeResetButton()
@@ -16,10 +16,10 @@ tags:
 - [[HomeEditScreen()]] - `calls` [EXTRACTED]
 - [[HomeEditScreen.tsx]] - `imports` [EXTRACTED]
 - [[HomeMini.tsx]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[useHomeReset()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_8

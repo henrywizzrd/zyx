@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/drawer/visuals.tsx"
 type: "code"
-community: "Community 55"
+community: "Community 12"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_12
 ---
 
 # HistoryVisual()
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[AccountDrawer()]] - `calls` [EXTRACTED]
 - [[AccountDrawer.tsx]] - `imports` [EXTRACTED]
-- [[Box()_1]] - `calls` [EXTRACTED]
+- [[Box()]] - `calls` [EXTRACTED]
 - [[Pic()_1]] - `calls` [EXTRACTED]
 - [[visuals.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_12

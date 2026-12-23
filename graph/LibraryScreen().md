@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/LibraryScreen.tsx"
 type: "code"
-community: "Community 25"
+community: "Community 3"
 location: "L152"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_3
 ---
 
 # LibraryScreen()
@@ -36,7 +36,7 @@ tags:
 - [[RepostIcon()]] - `calls` [EXTRACTED]
 - [[SegmentSwitch()]] - `calls` [EXTRACTED]
 - [[TabHeader()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TextInput()]] - `calls` [EXTRACTED]
 - [[ToonFill()]] - `calls` [EXTRACTED]
@@ -59,7 +59,7 @@ tags:
 - [[mono()]] - `calls` [EXTRACTED]
 - [[newPlaylist()]] - `contains` [EXTRACTED]
 - [[onLibraryPlaylists()]] - `calls` [EXTRACTED]
-- [[open()_5]] - `contains` [EXTRACTED]
+- [[open()_7]] - `contains` [EXTRACTED]
 - [[openAddMenu()]] - `contains` [EXTRACTED]
 - [[openFilterMenu()]] - `contains` [EXTRACTED]
 - [[openLib2Menu()]] - `contains` [EXTRACTED]
@@ -103,4 +103,4 @@ tags:
 - [[viewIcon()]] - `contains` [EXTRACTED]
 - [[withAlpha()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_3

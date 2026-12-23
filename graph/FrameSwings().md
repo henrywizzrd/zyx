@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AvatarFrame.tsx"
 type: "code"
-community: "Community 75"
+community: "Community 62"
 location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_62
 ---
 
 # FrameSwings()
@@ -18,4 +18,4 @@ tags:
 - [[frameScale()]] - `calls` [EXTRACTED]
 - [[useFxClock()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_62

@@ -1,8 +1,8 @@
 ---
-source_file: "src/components/MiniPlayer.tsx"
+source_file: "src/screens/MyCollectionScreen.tsx"
 type: "code"
 community: "Community 99"
-location: "L220"
+location: "L479"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # styles
 
 ## Connections
-- [[MiniPlayer.tsx]] - `contains` [EXTRACTED]
+- [[MyCollectionScreen.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_99

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/ProfileHeroCard.tsx"
 type: "code"
-community: "Community 84"
+community: "Community 59"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_59
 ---
 
 # ProfileStat
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[ProfileHeroCard.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_84
+#graphify/code #graphify/EXTRACTED #community/Community_59

@@ -1,0 +1,33 @@
+---
+source_file: "src/screens/NowPlayingScreen.tsx"
+type: "code"
+community: "Community 6"
+location: "L308"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_6
+---
+
+# LookBody
+
+## Connections
+- [[BeachNowPlaying()]] - `calls` [EXTRACTED]
+- [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
+- [[FireplaceNowPlaying()]] - `calls` [EXTRACTED]
+- [[FrameNowPlaying()]] - `calls` [EXTRACTED]
+- [[HaloNowPlaying()]] - `calls` [EXTRACTED]
+- [[LookCard]] - `calls` [EXTRACTED]
+- [[LyricsIcon()]] - `calls` [EXTRACTED]
+- [[MinimalNowPlaying()]] - `calls` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[PlayerLookScope()]] - `calls` [EXTRACTED]
+- [[QueueIcon()]] - `calls` [EXTRACTED]
+- [[RepeatIcon()]] - `calls` [EXTRACTED]
+- [[VinylNowPlaying()]] - `calls` [EXTRACTED]
+- [[setInk()]] - `calls` [EXTRACTED]
+- [[useCoverTint()]] - `calls` [EXTRACTED]
+- [[usePlayerPick()]] - `calls` [EXTRACTED]
+- [[useTheme()]] - `calls` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_6

@@ -1,17 +1,17 @@
 ---
-source_file: "src/music/lyrics.ts"
+source_file: "scripts/ci/player-cache.mjs"
 type: "code"
-community: "Community 109"
-location: "L12"
+community: "Community 112"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_112
 ---
 
 # cache
 
 ## Connections
-- [[lyrics.ts]] - `contains` [EXTRACTED]
+- [[player-cache.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_112

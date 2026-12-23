@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 15"
-location: "L68"
+community: "Community 6"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_6
 ---
 
 # onColor()
@@ -16,4 +16,4 @@ tags:
 - [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
 - [[VinylNowPlaying()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_6

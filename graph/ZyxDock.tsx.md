@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxDock.tsx"
 type: "code"
-community: "Community 41"
+community: "Community 7"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_7
 ---
 
 # ZyxDock.tsx
@@ -35,7 +35,7 @@ tags:
 - [[T.tsx]] - `imports_from` [EXTRACTED]
 - [[Tab_4]] - `contains` [EXTRACTED]
 - [[TabId]] - `imports` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -64,7 +64,7 @@ tags:
 - [[skinMode]] - `imports` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[solidShadow()]] - `imports` [EXTRACTED]
-- [[styles_74]] - `contains` [EXTRACTED]
+- [[styles_85]] - `contains` [EXTRACTED]
 - [[toonEdge()]] - `imports` [EXTRACTED]
 - [[types.ts]] - `imports_from` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
@@ -73,4 +73,4 @@ tags:
 - [[zxBottom()]] - `contains` [EXTRACTED]
 - [[zxEndPadding()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L125"
+community: "Community 23"
+location: "L124"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_23
 ---
 
 # SectionTitle()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Downloaded()]] - `calls` [EXTRACTED]
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
-- [[Recent()_1]] - `calls` [EXTRACTED]
+- [[Recent()]] - `calls` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TopArtists()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[useDisplayFont()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_23

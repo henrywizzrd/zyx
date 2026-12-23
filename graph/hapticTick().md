@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/haptics.ts"
 type: "code"
-community: "Community 27"
+community: "Community 20"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_20
 ---
 
 # hapticTick()
@@ -20,7 +20,7 @@ tags:
 - [[AppleDockLand()]] - `calls` [EXTRACTED]
 - [[AppleDockLand.tsx]] - `imports` [EXTRACTED]
 - [[Cabin()]] - `calls` [EXTRACTED]
-- [[Chip()_1]] - `calls` [EXTRACTED]
+- [[Chip()]] - `calls` [EXTRACTED]
 - [[DeckKey()]] - `calls` [EXTRACTED]
 - [[DeckSheet.tsx]] - `imports` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `indirect_call` [INFERRED]
@@ -35,7 +35,7 @@ tags:
 - [[LookStep.tsx]] - `imports` [EXTRACTED]
 - [[MyCollectionScreen.tsx]] - `imports` [EXTRACTED]
 - [[Room.tsx]] - `imports` [EXTRACTED]
-- [[Row()_2]] - `indirect_call` [INFERRED]
+- [[Row()_1]] - `indirect_call` [INFERRED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Scale.tsx]] - `imports` [EXTRACTED]
 - [[Sea]] - `indirect_call` [INFERRED]
@@ -49,7 +49,7 @@ tags:
 - [[ThemeShelf.tsx]] - `imports` [EXTRACTED]
 - [[VolumeBar()]] - `indirect_call` [INFERRED]
 - [[WrapScreen.tsx]] - `imports` [EXTRACTED]
-- [[add()_3]] - `calls` [EXTRACTED]
+- [[add()_5]] - `calls` [EXTRACTED]
 - [[h()]] - `calls` [EXTRACTED]
 - [[haptic()]] - `calls` [EXTRACTED]
 - [[haptics.ts]] - `contains` [EXTRACTED]
@@ -57,9 +57,9 @@ tags:
 - [[live()]] - `calls` [EXTRACTED]
 - [[onTap()]] - `calls` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
-- [[put()]] - `indirect_call` [INFERRED]
-- [[seg()_3]] - `calls` [EXTRACTED]
-- [[set()_2]] - `indirect_call` [INFERRED]
-- [[toggle()_1]] - `calls` [EXTRACTED]
+- [[put()_1]] - `indirect_call` [INFERRED]
+- [[seg()_2]] - `calls` [EXTRACTED]
+- [[set()_3]] - `indirect_call` [INFERRED]
+- [[toggle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_20

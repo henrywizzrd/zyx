@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/kit/Popup.tsx"
+source_file: "src/components/CoverCropper.tsx"
 type: "code"
-community: "Community 24"
-location: "L196"
+community: "Community 20"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_20
 ---
 
 # SPRING
 
 ## Connections
-- [[Popup.tsx]] - `contains` [EXTRACTED]
+- [[CoverCropper.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_20

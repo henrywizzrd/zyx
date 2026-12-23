@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/RoomsPanel.tsx"
 type: "code"
-community: "Community 6"
+community: "Community 52"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_52
 ---
 
 # openRoom()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[RoomsPanel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_52

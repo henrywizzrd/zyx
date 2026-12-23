@@ -1,20 +1,21 @@
 ---
-source_file: "src/screens/EditProfileScreen.tsx"
+source_file: "src/components/ReactButton.tsx"
 type: "code"
-community: "Community 71"
-location: "L96"
+community: "Community 87"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_87
 ---
 
 # pick()
 
 ## Connections
-- [[EditProfileScreen()]] - `contains` [EXTRACTED]
-- [[holdPortrait()]] - `calls` [EXTRACTED]
-- [[pickProfileImage()]] - `calls` [EXTRACTED]
-- [[releasePortrait()]] - `calls` [EXTRACTED]
+- [[ReactButton()]] - `contains` [EXTRACTED]
+- [[cacheSet()]] - `calls` [EXTRACTED]
+- [[popIcon()]] - `calls` [EXTRACTED]
+- [[reactionEmoji()]] - `calls` [EXTRACTED]
+- [[sendReaction()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_87

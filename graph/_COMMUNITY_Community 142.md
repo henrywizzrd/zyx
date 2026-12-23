@@ -1,16 +1,21 @@
 ---
 type: community
-members: 3
+members: 8
 ---
 
 # Community 142
 
-**Members:** 3 nodes
+**Members:** 8 nodes
 
 ## Members
-- [[pick()_2]] - code - src/screens/AlexScreen.tsx
-- [[rename()]] - code - src/screens/AlexScreen.tsx
-- [[setAlexLook()]] - code - src/data/alex.ts
+- [[android-release-tuning.js]] - code - scripts/ci/android-release-tuning.js
+- [[app_1]] - code - scripts/ci/android-release-tuning.js
+- [[fs_5]] - code - scripts/ci/android-release-tuning.js
+- [[g_1]] - code - scripts/ci/android-release-tuning.js
+- [[gradleFile_1]] - code - scripts/ci/android-release-tuning.js
+- [[path_3]] - code - scripts/ci/android-release-tuning.js
+- [[ref_path]] - concept
+- [[rulesFile]] - code - scripts/ci/android-release-tuning.js
 
 ## Live Query (requires Dataview plugin)
 
@@ -20,12 +25,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 103]]
+- 1 edge to [[_COMMUNITY_Community 139]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 
 ## Top bridge nodes
-- [[setAlexLook()]] - degree 5, connects to 3 communities
-- [[pick()_2]] - degree 2, connects to 1 community
-- [[rename()]] - degree 2, connects to 1 community
+- [[ref_path]] - degree 3, connects to 2 communities
+- [[android-release-tuning.js]] - degree 8, connects to 1 community

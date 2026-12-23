@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PostCard.tsx"
 type: "code"
-community: "Community 3"
+community: "Community 33"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_3
+  - community/Community_33
 ---
 
 # PostCard.tsx
@@ -26,7 +26,7 @@ tags:
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
 - [[NeedAccount]] - `imports` [EXTRACTED]
 - [[POP_ACCENTS]] - `imports` [EXTRACTED]
-- [[Piece()]] - `imports` [EXTRACTED]
+- [[Piece()_1]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PopFace()]] - `imports` [EXTRACTED]
 - [[Popup.tsx]] - `imports_from` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SquareBox()]] - `imports` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -68,7 +68,7 @@ tags:
 - [[sharedPlaylistCover()]] - `imports` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
 - [[social.ts]] - `imports_from` [EXTRACTED]
-- [[styles_63]] - `contains` [EXTRACTED]
+- [[styles_52]] - `contains` [EXTRACTED]
 - [[timeAgo()]] - `imports` [EXTRACTED]
 - [[toggleLikePost()]] - `imports` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
@@ -81,4 +81,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[withAlpha()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_3
+#graphify/code #graphify/EXTRACTED #community/Community_33

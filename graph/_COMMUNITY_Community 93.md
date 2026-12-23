@@ -1,29 +1,32 @@
 ---
 type: community
-members: 16
+members: 19
 ---
 
 # Community 93
 
-**Members:** 16 nodes
+**Members:** 19 nodes
 
 ## Members
-- [[dot-fetchRemote()]] - code - src/music/ytCache.ts
-- [[dot-file()]] - code - src/music/ytCache.ts
-- [[dot-get()]] - code - src/music/ytCache.ts
-- [[dot-get()_1]] - code - src/music/ytCache.ts
-- [[dot-has()]] - code - src/music/ytCache.ts
-- [[dot-isPlayerKey()]] - code - src/music/ytCache.ts
-- [[dot-remove()]] - code - src/music/ytCache.ts
-- [[dot-remove()_1]] - code - src/music/ytCache.ts
-- [[dot-set()]] - code - src/music/ytCache.ts
-- [[dot-set()_1]] - code - src/music/ytCache.ts
-- [[FileCache]] - code - src/music/ytCache.ts
-- [[ICache]] - code - src/music/ytCache.ts
-- [[cacheLog()]] - code - src/music/ytCache.ts
-- [[getSession()]] - code - src/music/ytmusic.ts
-- [[warmSessionIfReady()]] - code - src/music/ytmusic.ts
-- [[ytCache.ts]] - code - src/music/ytCache.ts
+- [[COUNTRIES_1]] - code - supabase/functions/trending-sync/index.ts
+- [[Hit]] - code - supabase/functions/trending-sync/index.ts
+- [[Row_2]] - code - supabase/functions/trending-sync/index.ts
+- [[admin]] - code - supabase/functions/reset-password/index.ts
+- [[cors]] - code - supabase/functions/reset-password/index.ts
+- [[findAccount()]] - code - supabase/functions/reset-password/index.ts
+- [[findAll()]] - code - supabase/functions/trending-sync/index.ts
+- [[json()]] - code - supabase/functions/reset-password/index.ts
+- [[mask()]] - code - supabase/functions/reset-password/index.ts
+- [[norm()_3]] - code - supabase/functions/trending-sync/index.ts
+- [[playlistSongs()]] - code - supabase/functions/trending-sync/index.ts
+- [[readCountry()]] - code - supabase/functions/trending-sync/index.ts
+- [[ref_npm_supabase]] - concept
+- [[reset-passwordindex.ts]] - code - supabase/functions/reset-password/index.ts
+- [[runsText()]] - code - supabase/functions/trending-sync/index.ts
+- [[searchPlaylists()_1]] - code - supabase/functions/trending-sync/index.ts
+- [[trending-syncindex.ts]] - code - supabase/functions/trending-sync/index.ts
+- [[weekStart()]] - code - supabase/functions/trending-sync/index.ts
+- [[ytm()]] - code - supabase/functions/trending-sync/index.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,18 +34,3 @@ members: 16
 TABLE source_file, type FROM #community/Community_93
 SORT file.name ASC
 ```
-
-## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 1 edge to [[_COMMUNITY_Community 36]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 95]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-
-## Top bridge nodes
-- [[getSession()]] - degree 6, connects to 3 communities
-- [[dot-file()]] - degree 7, connects to 1 community
-- [[dot-fetchRemote()]] - degree 6, connects to 1 community
-- [[cacheLog()]] - degree 5, connects to 1 community
-- [[warmSessionIfReady()]] - degree 3, connects to 1 community

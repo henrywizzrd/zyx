@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 33"
+community: "Community 86"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_86
 ---
 
 # FOOT_H
@@ -16,4 +16,4 @@ tags:
 - [[Room.tsx]] - `imports` [EXTRACTED]
 - [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_86

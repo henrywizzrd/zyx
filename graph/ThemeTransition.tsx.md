@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/ThemeTransition.tsx"
 type: "code"
-community: "Community 106"
+community: "Community 127"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_127
 ---
 
 # ThemeTransition.tsx
@@ -15,7 +15,7 @@ tags:
 - [[Ctx]] - `contains` [EXTRACTED]
 - [[EFFECT_OF]] - `contains` [EXTRACTED]
 - [[EffectOverlay.tsx]] - `imports_from` [EXTRACTED]
-- [[Point]] - `contains` [EXTRACTED]
+- [[Point_1]] - `contains` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[Shot]] - `contains` [EXTRACTED]
 - [[ThemeEffect]] - `imports` [EXTRACTED]
@@ -33,4 +33,4 @@ tags:
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useThemeTransition()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_127

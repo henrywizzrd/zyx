@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 49"
+community: "Community 11"
 location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_11
 ---
 
 # uploadImage()
@@ -21,8 +21,8 @@ tags:
 - [[ref_expo_file_system]] - `imports_from` [EXTRACTED]
 - [[removeRemote()]] - `calls` [EXTRACTED]
 - [[saveCroppedCover()]] - `calls` [EXTRACTED]
-- [[sb()_6]] - `calls` [EXTRACTED]
+- [[sb()_2]] - `calls` [EXTRACTED]
 - [[syncProfile()]] - `calls` [EXTRACTED]
 - [[updateProfile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_11

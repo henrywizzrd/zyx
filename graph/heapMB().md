@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 71"
 location: "L149"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_71
 ---
 
 # heapMB()
@@ -15,4 +15,4 @@ tags:
 - [[JankMonitor.tsx]] - `contains` [EXTRACTED]
 - [[perfFlush()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_71

@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/sharedSync.ts"
 type: "code"
-community: "Community 5"
+community: "Community 147"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_5
+  - community/Community_147
 ---
 
 # syncSharedPlaylists()
@@ -21,8 +21,8 @@ tags:
 - [[kvGet()]] - `calls` [EXTRACTED]
 - [[kvSet()]] - `calls` [EXTRACTED]
 - [[linkForMyPlaylist()]] - `calls` [EXTRACTED]
-- [[sb()_7]] - `calls` [EXTRACTED]
+- [[sb()_4]] - `calls` [EXTRACTED]
 - [[shareLink.ts]] - `imports` [EXTRACTED]
 - [[sharedSync.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_5
+#graphify/code #graphify/EXTRACTED #community/Community_147

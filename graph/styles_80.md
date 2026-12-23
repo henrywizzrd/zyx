@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/deck/pages.tsx"
+source_file: "src/screens/RoomScreen.tsx"
 type: "code"
-community: "Community 53"
-location: "L295"
+community: "Community 65"
+location: "L695"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_65
 ---
 
 # styles
 
 ## Connections
-- [[pages.tsx]] - `contains` [EXTRACTED]
+- [[RoomScreen.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_65

@@ -1,18 +1,18 @@
 ---
-source_file: "src/components/QrSheet.tsx"
+source_file: "src/music/ytmusic.ts"
 type: "code"
-community: "Community 24"
-location: "L107"
+community: "Community 61"
+location: "L882"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_61
 ---
 
 # add()
 
 ## Connections
-- [[QrCard()]] - `contains` [EXTRACTED]
-- [[setFollow()]] - `calls` [EXTRACTED]
+- [[searchYouTube()]] - `contains` [EXTRACTED]
+- [[videoSong()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_61

@@ -1,22 +1,23 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 66"
-location: "L600"
+community: "Community 56"
+location: "L252"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_56
 ---
 
 # tile()
 
 ## Connections
-- [[CartoonPane()]] - `contains` [EXTRACTED]
-- [[SnowLayer()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[skinShadow()]] - `calls` [EXTRACTED]
-- [[toonEdge()]] - `calls` [EXTRACTED]
+- [[ToonFill()]] - `calls` [EXTRACTED]
+- [[card()_1]] - `calls` [EXTRACTED]
+- [[fade()]] - `calls` [EXTRACTED]
+- [[go()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_56

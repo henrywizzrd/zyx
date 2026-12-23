@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L804"
+community: "Community 23"
+location: "L803"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_23
 ---
 
 # useBuildSteps()
@@ -15,4 +15,4 @@ tags:
 - [[HomeScreen.tsx]] - `contains` [EXTRACTED]
 - [[SongSections]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_23

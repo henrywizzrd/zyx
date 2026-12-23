@@ -1,23 +1,17 @@
 ---
-source_file: "src/data/keptCollections.ts"
+source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 20"
-location: "L43"
+community: "Community 151"
+location: "L967"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_151
 ---
 
 # keep()
 
 ## Connections
-- [[CollectionScreen()]] - `calls` [EXTRACTED]
-- [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
-- [[cacheSet()]] - `calls` [EXTRACTED]
-- [[fillKept()]] - `calls` [EXTRACTED]
-- [[keptCollections.ts]] - `contains` [EXTRACTED]
-- [[keyOf()]] - `calls` [EXTRACTED]
-- [[remember()_1]] - `calls` [EXTRACTED]
+- [[buildChain()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_151

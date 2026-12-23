@@ -1,32 +1,35 @@
 ---
 type: community
-members: 19
+members: 22
 ---
 
 # Community 78
 
-**Members:** 19 nodes
+**Members:** 22 nodes
 
 ## Members
-- [[GateState]] - code - src/data/appGate.ts
-- [[OPEN]] - code - src/data/appGate.ts
-- [[Saved_1]] - code - src/data/appGate.ts
-- [[appBuildNumber()]] - code - src/data/appGate.ts
-- [[appGate.ts]] - code - src/data/appGate.ts
-- [[channelName()]] - code - src/data/appGate.ts
-- [[check()]] - code - src/data/appGate.ts
-- [[getState()]] - code - src/data/appGate.ts
-- [[isLab()]] - code - src/data/variant.ts
-- [[listeners_8]] - code - src/data/appGate.ts
-- [[loadSavedGate()]] - code - src/data/appGate.ts
-- [[oauthRedirect()]] - code - src/data/auth.ts
-- [[ref_expo_application]] - concept
-- [[setState()_1]] - code - src/data/appGate.ts
-- [[startAppGate()]] - code - src/data/appGate.ts
-- [[subscribe()_4]] - code - src/data/appGate.ts
-- [[supabase]] - code - src/backend/supabase.ts
-- [[supabase.ts]] - code - src/backend/supabase.ts
-- [[useAppGate()]] - code - src/data/appGate.ts
+- [[CommunityEmpty()]] - code - src/screens/HomeScreen.tsx
+- [[CommunityInline()]] - code - src/screens/HomeScreen.tsx
+- [[HomeList()]] - code - src/screens/HomeScreen.tsx
+- [[HomeScreen()]] - code - src/screens/HomeScreen.tsx
+- [[HomeSwitcher()]] - code - src/components/HomeSwitcher.tsx
+- [[Prof()]] - code - src/components/JankMonitor.tsx
+- [[RoomsPanelMemo]] - code - src/screens/HomeScreen.tsx
+- [[blocks()]] - code - src/screens/HomeScreen.tsx
+- [[enter()]] - code - src/screens/HomeScreen.tsx
+- [[expand()]] - code - src/components/HomeSwitcher.tsx
+- [[feedKey()]] - code - src/components/FeedList.tsx
+- [[greetingKey()]] - code - src/screens/HomeScreen.tsx
+- [[header()]] - code - src/screens/HomeScreen.tsx
+- [[onHomeReselect()]] - code - src/nav/homeEvents.ts
+- [[pick()_7]] - code - src/components/HomeSwitcher.tsx
+- [[registerBenchScroll()]] - code - src/debug/bench.ts
+- [[render()_1]] - code - src/screens/HomeScreen.tsx
+- [[segStyle()]] - code - src/components/HomeSwitcher.tsx
+- [[selW()]] - code - src/components/HomeSwitcher.tsx
+- [[setTab()]] - code - src/screens/HomeScreen.tsx
+- [[switchEnter()]] - code - src/screens/HomeScreen.tsx
+- [[useFeed()]] - code - src/components/FeedList.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,30 +39,36 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 47]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 111]]
+- 20 edges to [[_COMMUNITY_Community 23]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 21]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 70]]
+- 2 edges to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 66]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 96]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[supabase.ts]] - degree 21, connects to 17 communities
-- [[appGate.ts]] - degree 23, connects to 7 communities
-- [[check()]] - degree 7, connects to 2 communities
-- [[loadSavedGate()]] - degree 6, connects to 2 communities
-- [[startAppGate()]] - degree 5, connects to 1 community
+- [[HomeScreen()]] - degree 39, connects to 14 communities
+- [[HomeSwitcher()]] - degree 17, connects to 7 communities
+- [[CommunityInline()]] - degree 11, connects to 6 communities
+- [[useFeed()]] - degree 11, connects to 4 communities
+- [[HomeList()]] - degree 9, connects to 4 communities

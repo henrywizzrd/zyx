@@ -8,45 +8,45 @@ members: 39
 **Members:** 39 nodes
 
 ## Members
-- [[Batch]] - code - src/data/downloads.ts
-- [[Quick()_1]] - code - src/components/ActionSheet.tsx
-- [[backfillCovers()]] - code - src/data/downloads.ts
-- [[batches]] - code - src/data/downloads.ts
-- [[busy]] - code - src/data/downloads.ts
-- [[cancelBatch()]] - code - src/data/downloads.ts
-- [[coverKey()]] - code - src/data/downloads.ts
-- [[dir()]] - code - src/data/downloads.ts
-- [[download()]] - code - src/data/downloads.ts
-- [[downloadAll()]] - code - src/data/downloads.ts
-- [[downloadState()]] - code - src/data/downloads.ts
-- [[downloadedCount()]] - code - src/data/downloads.ts
-- [[downloads.ts]] - code - src/data/downloads.ts
-- [[emit()]] - code - src/data/downloads.ts
-- [[fetchRange()]] - code - src/data/rangeDownload.ts
-- [[fs()]] - code - src/data/downloads.ts
-- [[fs()_1]] - code - src/data/rangeDownload.ts
-- [[getDownloads()]] - code - src/data/db.ts
-- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[keyOf]] - code - src/data/downloads.ts
-- [[known()]] - code - src/data/downloads.ts
-- [[knownCovers()]] - code - src/data/downloads.ts
-- [[listeners_4]] - code - src/data/downloads.ts
-- [[localCover()]] - code - src/data/downloads.ts
-- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
-- [[onlyListeners]] - code - src/data/downloads.ts
-- [[progress]] - code - src/data/downloads.ts
-- [[quick()]] - code - src/components/ActionSheet.tsx
-- [[rangeDownload()]] - code - src/data/rangeDownload.ts
-- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
-- [[removeAll()]] - code - src/data/downloads.ts
-- [[removeDownload()]] - code - src/data/downloads.ts
-- [[saveCover()]] - code - src/data/downloads.ts
-- [[setDownload()]] - code - src/data/db.ts
-- [[uriOf]] - code - src/data/downloads.ts
-- [[useDownloadVersion()]] - code - src/data/downloads.ts
-- [[useDownloads()]] - code - src/data/downloads.ts
-- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
-- [[worker()_1]] - code - src/data/downloads.ts
+- [[dot-say()]] - code - src/components/deck/Scale.tsx
+- [[DeckKey()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet()]] - code - src/components/deck/DeckSheet.tsx
+- [[DeckSheet.tsx]] - code - src/components/deck/DeckSheet.tsx
+- [[Depth()]] - code - src/components/deck/DeckSheet.tsx
+- [[EightPage()]] - code - src/components/deck/pages.tsx
+- [[FADE]] - code - src/components/deck/DeckSheet.tsx
+- [[FADE_MAX]] - code - src/player/crossfade.ts
+- [[FADE_STEP]] - code - src/player/crossfade.ts
+- [[LabelStyle]] - code - src/components/deck/DeckSheet.tsx
+- [[OutputChip()]] - code - src/components/deck/OutputChip.tsx
+- [[SLEEP]] - code - src/components/deck/DeckSheet.tsx
+- [[SPEED]] - code - src/components/deck/DeckSheet.tsx
+- [[ScaleSpec]] - code - src/components/deck/Scale.tsx
+- [[Sea]] - code - src/components/deck/Sea.tsx
+- [[SideButton()]] - code - src/components/deck/DeckSheet.tsx
+- [[SleepValue()]] - code - src/components/deck/pages.tsx
+- [[TapePage()]] - code - src/components/deck/pages.tsx
+- [[apply()_2]] - code - src/player/crossfade.ts
+- [[audio()]] - code - src/player/crossfade.ts
+- [[clean()_1]] - code - src/player/crossfade.ts
+- [[close()_2]] - code - src/components/deck/DeckSheet.tsx
+- [[crossfade.ts]] - code - src/player/crossfade.ts
+- [[listeners_4]] - code - src/player/crossfade.ts
+- [[phone()]] - code - src/components/deck/OutputChip.tsx
+- [[press()]] - code - src/components/deck/DeckSheet.tsx
+- [[resetHall()]] - code - src/player/fxEngine.ts
+- [[roomName()]] - code - src/components/deck/Room.tsx
+- [[roomSeconds()]] - code - src/player/fxEngine.ts
+- [[setCrossfade()]] - code - src/player/crossfade.ts
+- [[setDepth()]] - code - src/player/fxEngine.ts
+- [[setEqKind()]] - code - src/player/fxEngine.ts
+- [[setEqOn()]] - code - src/player/fxEngine.ts
+- [[setFxMode()]] - code - src/player/fxEngine.ts
+- [[show()_1]] - code - src/components/deck/DeckSheet.tsx
+- [[solo()]] - code - src/components/deck/DeckSheet.tsx
+- [[styles_58]] - code - src/components/deck/DeckSheet.tsx
+- [[useCrossfade()]] - code - src/player/crossfade.ts
+- [[useDepth()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,27 +56,39 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 20]]
-- 8 edges to [[_COMMUNITY_Community 5]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 26]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 0]]
-- 3 edges to [[_COMMUNITY_Community 57]]
+- 20 edges to [[_COMMUNITY_Community 10]]
+- 18 edges to [[_COMMUNITY_Community 63]]
+- 15 edges to [[_COMMUNITY_Community 77]]
+- 13 edges to [[_COMMUNITY_Community 20]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 10 edges to [[_COMMUNITY_Community 86]]
+- 7 edges to [[_COMMUNITY_Community 107]]
+- 7 edges to [[_COMMUNITY_Community 57]]
+- 7 edges to [[_COMMUNITY_Community 23]]
+- 7 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 3 edges to [[_COMMUNITY_Community 43]]
+- 3 edges to [[_COMMUNITY_Community 105]]
+- 2 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 151]]
+- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 73]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[downloads.ts]] - degree 57, connects to 14 communities
-- [[download()]] - degree 12, connects to 3 communities
-- [[backfillCovers()]] - degree 8, connects to 3 communities
-- [[localCover()]] - degree 8, connects to 3 communities
-- [[known()]] - degree 10, connects to 2 communities
+- [[DeckSheet.tsx]] - degree 88, connects to 19 communities
+- [[DeckSheet()]] - degree 46, connects to 12 communities
+- [[crossfade.ts]] - degree 15, connects to 6 communities
+- [[OutputChip()]] - degree 8, connects to 4 communities
+- [[SleepValue()]] - degree 7, connects to 4 communities

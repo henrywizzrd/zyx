@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 71"
+community: "Community 72"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_72
 ---
 
 # ref_expo_document_picker
@@ -14,4 +14,4 @@ tags:
 - [[pickBg()]] - `imports_from` [EXTRACTED]
 - [[pickRoomFile()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_71
+#graphify/concept #graphify/EXTRACTED #community/Community_72

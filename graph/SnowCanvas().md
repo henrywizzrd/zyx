@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/Ambient.tsx"
 type: "code"
-community: "Community 38"
+community: "Community 80"
 location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_80
 ---
 
 # SnowCanvas()
@@ -18,10 +18,10 @@ tags:
 - [[drawFlake()]] - `calls` [EXTRACTED]
 - [[pickEffect()]] - `calls` [EXTRACTED]
 - [[rgb01()]] - `calls` [EXTRACTED]
-- [[rnd()_1]] - `calls` [EXTRACTED]
+- [[rnd()_2]] - `calls` [EXTRACTED]
 - [[scaled()]] - `calls` [EXTRACTED]
 - [[useAmbientClock()]] - `calls` [EXTRACTED]
 - [[useScreenSize()]] - `calls` [EXTRACTED]
 - [[whitePaint()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_80

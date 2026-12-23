@@ -1,77 +1,70 @@
 ---
 type: community
-members: 64
+members: 57
 ---
 
 # Community 13
 
-**Members:** 64 nodes
+**Members:** 57 nodes
 
 ## Members
-- [[CUTS]] - code - src/music/soundcloudImport.ts
-- [[Cached]] - code - src/music/spotifyImport.ts
-- [[FALLBACK_1]] - code - src/music/spotifyImport.ts
-- [[FILLER]] - code - src/music/soundcloudImport.ts
-- [[MATCH_MIN]] - code - src/music/spotifyImport.ts
-- [[PfAnswer]] - code - src/music/spotifyImport.ts
-- [[PfData]] - code - src/music/spotifyImport.ts
-- [[PfItem]] - code - src/music/spotifyImport.ts
-- [[PfOp]] - code - src/music/spotifyImport.ts
-- [[REMIX_NOISE]] - code - src/music/soundcloudImport.ts
-- [[ScPage]] - code - src/music/soundcloudImport.ts
-- [[ScPlaylist]] - code - src/music/soundcloudImport.ts
-- [[ScTrack]] - code - src/music/soundcloudImport.ts
-- [[ScUser]] - code - src/music/soundcloudImport.ts
-- [[SpotifyKind]] - code - src/music/spotifyImport.ts
-- [[SpotifyList]] - code - src/music/spotifyImport.ts
-- [[SpotifyTrack]] - code - src/music/spotifyImport.ts
-- [[UPLOAD_MIN]] - code - src/music/soundcloudImport.ts
-- [[VERSION_WORDS]] - code - src/music/spotifyImport.ts
-- [[WebInfo]] - code - src/music/spotifyImport.ts
-- [[best()]] - code - src/music/soundcloudImport.ts
-- [[cachedList()]] - code - src/music/spotifyImport.ts
-- [[cleanLine()]] - code - src/music/soundcloudImport.ts
-- [[clientToken()]] - code - src/music/spotifyImport.ts
-- [[core()]] - code - src/music/spotifyImport.ts
-- [[fetchByPathfinder()]] - code - src/music/spotifyImport.ts
-- [[fetchEmbed()]] - code - src/music/spotifyImport.ts
-- [[fetchRest()]] - code - src/music/spotifyImport.ts
-- [[fetchSoundCloudList()]] - code - src/music/soundcloudImport.ts
-- [[fetchSpotifyList()]] - code - src/music/spotifyImport.ts
-- [[fetchTracks()]] - code - src/music/soundcloudImport.ts
-- [[frame()]] - code - src/music/spotifyImport.ts
-- [[fromEmbed()]] - code - src/music/spotifyImport.ts
-- [[headOf()]] - code - src/music/soundcloudImport.ts
-- [[hex()]] - code - src/music/spotifyImport.ts
-- [[isSoundCloudLink()]] - code - src/music/soundcloudImport.ts
-- [[keepList()]] - code - src/music/spotifyImport.ts
-- [[look()]] - code - src/music/soundcloudImport.ts
-- [[matchAll()]] - code - src/music/spotifyImport.ts
-- [[matchUpload()]] - code - src/music/soundcloudImport.ts
-- [[norm()_1]] - code - src/music/spotifyImport.ts
-- [[overlap()]] - code - src/music/spotifyImport.ts
-- [[pageUrl()]] - code - src/music/soundcloudImport.ts
-- [[parseRef()]] - code - src/music/spotifyImport.ts
-- [[parseSoundCloudPage()]] - code - src/music/soundcloudImport.ts
-- [[partsOf()]] - code - src/music/soundcloudImport.ts
-- [[pathfinderPage()]] - code - src/music/spotifyImport.ts
-- [[plain()_1]] - code - src/music/soundcloudImport.ts
-- [[queryRe()]] - code - src/music/spotifyImport.ts
-- [[remixerOf()]] - code - src/music/soundcloudImport.ts
-- [[report()]] - code - src/music/spotifyImport.ts
-- [[resolveLink()]] - code - src/music/spotifyImport.ts
-- [[score()_1]] - code - src/music/spotifyImport.ts
-- [[scoreUpload()]] - code - src/music/soundcloudImport.ts
-- [[soundcloudImport.ts]] - code - src/music/soundcloudImport.ts
-- [[splitArtists()]] - code - src/music/spotifyImport.ts
-- [[spotifyImport.ts]] - code - src/music/spotifyImport.ts
-- [[toWanted()]] - code - src/music/soundcloudImport.ts
-- [[versionOf()]] - code - src/music/spotifyImport.ts
-- [[walk()_1]] - code - src/music/spotifyImport.ts
-- [[webInfo()]] - code - src/music/spotifyImport.ts
-- [[words()]] - code - src/music/spotifyImport.ts
-- [[wordsOf()]] - code - src/music/soundcloudImport.ts
-- [[worker()]] - code - src/music/spotifyImport.ts
+- [[appIcons.ts]] - code - src/data/appIcons.ts
+- [[native]] - code - src/data/appIcons.ts
+- [[ref_assets_app_icons_previews_aurora_png]] - concept
+- [[ref_assets_app_icons_previews_autumn_png]] - concept
+- [[ref_assets_app_icons_previews_berry_png]] - concept
+- [[ref_assets_app_icons_previews_blue_png]] - concept
+- [[ref_assets_app_icons_previews_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_coral_png]] - concept
+- [[ref_assets_app_icons_previews_cyan_png]] - concept
+- [[ref_assets_app_icons_previews_default_png]] - concept
+- [[ref_assets_app_icons_previews_electric_png]] - concept
+- [[ref_assets_app_icons_previews_halloween_png]] - concept
+- [[ref_assets_app_icons_previews_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_lavender_png]] - concept
+- [[ref_assets_app_icons_previews_lime_png]] - concept
+- [[ref_assets_app_icons_previews_midnight_png]] - concept
+- [[ref_assets_app_icons_previews_mint_png]] - concept
+- [[ref_assets_app_icons_previews_ocean_png]] - concept
+- [[ref_assets_app_icons_previews_orange_png]] - concept
+- [[ref_assets_app_icons_previews_pink_png]] - concept
+- [[ref_assets_app_icons_previews_prism_png]] - concept
+- [[ref_assets_app_icons_previews_purple_png]] - concept
+- [[ref_assets_app_icons_previews_spring_png]] - concept
+- [[ref_assets_app_icons_previews_summer_png]] - concept
+- [[ref_assets_app_icons_previews_sunset_png]] - concept
+- [[ref_assets_app_icons_previews_teal_png]] - concept
+- [[ref_assets_app_icons_previews_violet_png]] - concept
+- [[ref_assets_app_icons_previews_winter_png]] - concept
+- [[ref_assets_app_icons_previews_yellow_png]] - concept
+- [[ref_assets_app_icons_previews_z4nex_rain_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_christmas_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zxal_violet_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_clear_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_ember_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_indigo_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_moss_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_rose_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_teal_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_dark_png]] - concept
+- [[ref_assets_app_icons_previews_zyx_violet_png]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -81,19 +74,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 36]]
-- 14 edges to [[_COMMUNITY_Community 22]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 47]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 10 edges to [[_COMMUNITY_Community 133]]
+- 5 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 73]]
+- 2 edges to [[_COMMUNITY_Community 145]]
+- 1 edge to [[_COMMUNITY_Community 160]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[spotifyImport.ts]] - degree 49, connects to 9 communities
-- [[soundcloudImport.ts]] - degree 36, connects to 6 communities
-- [[fetchSpotifyList()]] - degree 10, connects to 3 communities
-- [[fetchSoundCloudList()]] - degree 8, connects to 3 communities
-- [[fetchByPathfinder()]] - degree 8, connects to 3 communities
+- [[appIcons.ts]] - degree 83, connects to 10 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/PlayerProvider.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 23"
 location: "L1157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_23
 ---
 
 # usePlayerPick()
@@ -28,6 +28,7 @@ tags:
 - [[ArtistScreen.tsx]] - `imports` [EXTRACTED]
 - [[BeachNowPlaying()]] - `calls` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports` [EXTRACTED]
+- [[CardWait()]] - `calls` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `calls` [EXTRACTED]
 - [[CollectionScreen()]] - `calls` [EXTRACTED]
 - [[CollectionScreen.tsx]] - `imports` [EXTRACTED]
@@ -49,7 +50,7 @@ tags:
 - [[LibraryScreen()]] - `calls` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[ListPopup()]] - `calls` [EXTRACTED]
-- [[LookCard]] - `calls` [EXTRACTED]
+- [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports` [EXTRACTED]
 - [[LyricsViewInner()]] - `calls` [EXTRACTED]
 - [[MiniLine()]] - `calls` [EXTRACTED]
@@ -100,4 +101,4 @@ tags:
 - [[useOpenContext()]] - `calls` [EXTRACTED]
 - [[useTrendingModel()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_23

@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 53"
+community: "Community 63"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_63
 ---
 
 # pages.tsx
 
 ## Connections
-- [[APath]] - `contains` [EXTRACTED]
+- [[APath_1]] - `contains` [EXTRACTED]
 - [[Band]] - `contains` [EXTRACTED]
 - [[Bands()]] - `contains` [EXTRACTED]
 - [[Cassette()]] - `imports` [EXTRACTED]
@@ -39,15 +39,15 @@ tags:
 - [[SleepTimer]] - `imports` [EXTRACTED]
 - [[SleepValue()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[TapePage()]] - `contains` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[Word()_1]] - `contains` [EXTRACTED]
 - [[Zone()]] - `contains` [EXTRACTED]
-- [[at()_2]] - `contains` [EXTRACTED]
+- [[at()_3]] - `contains` [EXTRACTED]
 - [[cancelSleepTimer()]] - `imports` [EXTRACTED]
-- [[clock()_1]] - `contains` [EXTRACTED]
+- [[clock()_2]] - `contains` [EXTRACTED]
 - [[eqGains()]] - `imports` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[hapticTick()]] - `imports` [EXTRACTED]
@@ -68,11 +68,11 @@ tags:
 - [[signed()]] - `contains` [EXTRACTED]
 - [[sleepAtEndOfTrack()]] - `imports` [EXTRACTED]
 - [[sleepTimer.ts]] - `imports_from` [EXTRACTED]
-- [[styles_80]] - `contains` [EXTRACTED]
+- [[styles_78]] - `contains` [EXTRACTED]
 - [[useEq()]] - `imports` [EXTRACTED]
 - [[useHall()]] - `imports` [EXTRACTED]
 - [[usePlayerPick()]] - `imports` [EXTRACTED]
 - [[useProgress()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_63

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 57"
-location: "L42"
+community: "Community 4"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_4
 ---
 
 # fmt()
@@ -15,4 +15,4 @@ tags:
 - [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 - [[Timeline]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_4

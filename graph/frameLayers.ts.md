@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/frameLayers.ts"
 type: "code"
-community: "Community 10"
+community: "Community 2"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_10
+  - community/Community_2
 ---
 
 # frameLayers.ts
@@ -96,4 +96,4 @@ tags:
 - [[ref_assets_frames_white_rose_rose6_webp]] - `imports_from` [EXTRACTED]
 - [[ref_assets_frames_white_rose_vine_webp]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_10
+#graphify/code #graphify/EXTRACTED #community/Community_2

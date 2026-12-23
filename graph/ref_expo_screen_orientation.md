@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 71"
+community: "Community 11"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_11
 ---
 
 # ref_expo_screen_orientation
 
 ## Connections
-- [[holdPortrait()]] - `imports_from` [EXTRACTED]
-- [[releasePortrait()]] - `imports_from` [EXTRACTED]
+- [[apply()]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_71
+#graphify/concept #graphify/EXTRACTED #community/Community_11

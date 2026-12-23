@@ -1,41 +1,39 @@
 ---
 type: community
-members: 28
+members: 26
 ---
 
 # Community 62
 
-**Members:** 28 nodes
+**Members:** 26 nodes
 
 ## Members
-- [[ACCENTS]] - code - src/theme/accents.ts
-- [[ACircle]] - code - src/screens/HaloPlayer.tsx
-- [[APath_1]] - code - src/screens/HaloPlayer.tsx
-- [[DotGrid()]] - code - src/screens/HaloPlayer.tsx
-- [[HALO_BGS]] - code - src/screens/HaloPlayer.tsx
-- [[HaloNowPlaying()]] - code - src/screens/HaloPlayer.tsx
-- [[HaloPlayer.tsx]] - code - src/screens/HaloPlayer.tsx
-- [[MOVE_3]] - code - src/screens/HaloPlayer.tsx
-- [[MaskedView_8]] - code - src/screens/HaloPlayer.tsx
-- [[MiniLine()]] - code - src/components/AppleDock.tsx
-- [[Ring]] - code - src/screens/HaloPlayer.tsx
-- [[TimeText]] - code - src/screens/HaloPlayer.tsx
-- [[c()]] - code - src/theme/skin.ts
-- [[corner()]] - code - src/screens/HaloPlayer.tsx
-- [[fmt()_5]] - code - src/screens/HaloPlayer.tsx
-- [[material()]] - code - src/theme/skin.ts
-- [[onInk()]] - code - src/screens/HaloPlayer.tsx
-- [[rgb()_1]] - code - src/theme/skin.ts
-- [[ringFraction()]] - code - src/screens/HaloPlayer.tsx
-- [[ringLength()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPath()]] - code - src/screens/HaloPlayer.tsx
-- [[ringPoint()]] - code - src/screens/HaloPlayer.tsx
-- [[round()]] - code - src/screens/HaloPlayer.tsx
-- [[scrubSubs]] - code - src/screens/HaloPlayer.tsx
-- [[skinPalette()]] - code - src/theme/skin.ts
-- [[styles_93]] - code - src/screens/HaloPlayer.tsx
-- [[usePal()]] - code - src/screens/HaloPlayer.tsx
-- [[useProgress()]] - code - src/player/PlayerProvider.tsx
+- [[AvatarFrame.tsx]] - code - src/components/AvatarFrame.tsx
+- [[AvatarFrameDrawn()]] - code - src/components/AvatarFrame.tsx
+- [[Butterfly()]] - code - src/components/AvatarFrame.tsx
+- [[FRAME_FX]] - code - src/data/frames.ts
+- [[FRAME_SWINGS]] - code - src/data/frames.ts
+- [[FrameFx()]] - code - src/components/AvatarFrame.tsx
+- [[FrameLayer]] - code - src/data/frameLayers.ts
+- [[FrameSwings()]] - code - src/components/AvatarFrame.tsx
+- [[INNER_PETALS]] - code - src/components/AvatarFrame.tsx
+- [[InnerPetal()]] - code - src/components/AvatarFrame.tsx
+- [[LAYERED_FRAMES]] - code - src/data/frames.ts
+- [[LayeredFrame]] - code - src/data/frameLayers.ts
+- [[LayeredFrameView()]] - code - src/components/AvatarFrame.tsx
+- [[Petal()]] - code - src/components/AvatarFrame.tsx
+- [[Pulse()_3]] - code - src/components/AvatarFrame.tsx
+- [[Sleigh()]] - code - src/components/AvatarFrame.tsx
+- [[SwayLayer()]] - code - src/components/AvatarFrame.tsx
+- [[Swing]] - code - src/data/frames.ts
+- [[SwingPart()]] - code - src/components/AvatarFrame.tsx
+- [[Twinkle()]] - code - src/components/AvatarFrame.tsx
+- [[frameImage()]] - code - src/data/frames.ts
+- [[frameScale()]] - code - src/data/frames.ts
+- [[place()_1]] - code - src/components/AvatarFrame.tsx
+- [[run()_1]] - code - src/components/fxClock.ts
+- [[useFxClock()]] - code - src/components/fxClock.ts
+- [[usesLargeFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,46 +43,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 42]]
-- 12 edges to [[_COMMUNITY_Community 29]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 15]]
-- 11 edges to [[_COMMUNITY_Community 2]]
-- 8 edges to [[_COMMUNITY_Community 57]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 6 edges to [[_COMMUNITY_Community 46]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 109]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 86]]
-- 3 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 18]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 53]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 7]]
-- 2 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 58]]
-- 1 edge to [[_COMMUNITY_Community 83]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 11 edges to [[_COMMUNITY_Community 59]]
+- 9 edges to [[_COMMUNITY_Community 37]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 102]]
 
 ## Top bridge nodes
-- [[HaloPlayer.tsx]] - degree 83, connects to 26 communities
-- [[HaloNowPlaying()]] - degree 33, connects to 15 communities
-- [[useProgress()]] - degree 17, connects to 8 communities
-- [[skinPalette()]] - degree 13, connects to 5 communities
-- [[usePal()]] - degree 6, connects to 3 communities
+- [[AvatarFrame.tsx]] - degree 41, connects to 10 communities
+- [[useFxClock()]] - degree 10, connects to 2 communities
+- [[frameScale()]] - degree 5, connects to 2 communities
+- [[LayeredFrame]] - degree 3, connects to 2 communities
+- [[AvatarFrameDrawn()]] - degree 8, connects to 1 community

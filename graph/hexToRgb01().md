@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/smokeTones.ts"
 type: "code"
-community: "Community 98"
+community: "Community 84"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_84
 ---
 
 # hexToRgb01()
@@ -15,4 +15,4 @@ tags:
 - [[smokeTones.ts]] - `contains` [EXTRACTED]
 - [[smokeUniformColors()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_84

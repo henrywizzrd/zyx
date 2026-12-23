@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/NowPlayingScreen.tsx"
 type: "code"
-community: "Community 15"
+community: "Community 6"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_6
 ---
 
 # NowPlayingScreen.tsx
@@ -16,9 +16,10 @@ tags:
 - [[ActionSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[BeachNowPlaying()]] - `imports` [EXTRACTED]
 - [[BeachPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[CardWait()]] - `contains` [EXTRACTED]
 - [[ClassicNowPlaying()]] - `contains` [EXTRACTED]
 - [[CloseZone()]] - `imports` [EXTRACTED]
-- [[Cover()_2]] - `imports` [EXTRACTED]
+- [[Cover()_1]] - `imports` [EXTRACTED]
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CtlBtn()]] - `contains` [EXTRACTED]
 - [[FireplaceNowPlaying()]] - `imports` [EXTRACTED]
@@ -29,26 +30,29 @@ tags:
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[HaloNowPlaying()]] - `imports` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `imports_from` [EXTRACTED]
-- [[IS_LAB]] - `imports` [EXTRACTED]
 - [[JankMonitor.tsx]] - `imports_from` [EXTRACTED]
 - [[LIGHT_OPEN]] - `imports` [EXTRACTED]
-- [[LOOK_NAME]] - `contains` [EXTRACTED]
+- [[LOOK_NAME]] - `imports` [EXTRACTED]
 - [[LYRICS_OPS]] - `contains` [EXTRACTED]
 - [[LikePop()]] - `contains` [EXTRACTED]
-- [[Look]] - `contains` [EXTRACTED]
+- [[Look_2]] - `contains` [EXTRACTED]
+- [[LookBody]] - `contains` [EXTRACTED]
 - [[LookCard]] - `contains` [EXTRACTED]
 - [[LyricsIcon()]] - `contains` [EXTRACTED]
 - [[LyricsView()]] - `imports` [EXTRACTED]
 - [[LyricsView.tsx]] - `imports_from` [EXTRACTED]
-- [[MaskedView]] - `contains` [EXTRACTED]
+- [[MaskedView_11]] - `contains` [EXTRACTED]
 - [[MinimalNowPlaying()]] - `imports` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `imports_from` [EXTRACTED]
+- [[NONE]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen()]] - `contains` [EXTRACTED]
 - [[PICK_SPRING]] - `contains` [EXTRACTED]
+- [[PLAYER_LOOKS]] - `imports` [EXTRACTED]
 - [[POP_INK_SHADOW]] - `contains` [EXTRACTED]
-- [[Particle()]] - `contains` [EXTRACTED]
+- [[Particle()_1]] - `contains` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `imports` [EXTRACTED]
 - [[PlayerIcons.tsx]] - `imports_from` [EXTRACTED]
+- [[PlayerLook]] - `imports` [EXTRACTED]
 - [[PlayerLookScope()]] - `imports` [EXTRACTED]
 - [[PlayerProvider.tsx]] - `imports_from` [EXTRACTED]
 - [[PlayerTheme]] - `contains` [EXTRACTED]
@@ -60,6 +64,7 @@ tags:
 - [[QueueSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[REPEAT_OPS]] - `contains` [EXTRACTED]
 - [[RepeatIcon()]] - `contains` [EXTRACTED]
+- [[RestingPlayer()]] - `imports` [EXTRACTED]
 - [[ScreenSize.tsx]] - `imports_from` [EXTRACTED]
 - [[SkipGlyph()]] - `imports` [EXTRACTED]
 - [[SleepBadge()]] - `contains` [EXTRACTED]
@@ -68,7 +73,7 @@ tags:
 - [[SmartImage()]] - `imports` [EXTRACTED]
 - [[SoundSheet.tsx]] - `imports_from` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemeProvider.tsx]] - `imports_from` [EXTRACTED]
@@ -86,13 +91,18 @@ tags:
 - [[audio()_1]] - `imports` [EXTRACTED]
 - [[coverTint.ts]] - `imports_from` [EXTRACTED]
 - [[crumb()]] - `imports` [EXTRACTED]
-- [[fmt()]] - `contains` [EXTRACTED]
+- [[fmt()_5]] - `contains` [EXTRACTED]
 - [[fxEngine.ts]] - `imports_from` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[keepUpright()]] - `imports` [EXTRACTED]
 - [[layoutMemo]] - `contains` [EXTRACTED]
 - [[lazy.ts]] - `imports_from` [EXTRACTED]
+- [[letTurn()]] - `imports` [EXTRACTED]
 - [[lightOpen.ts]] - `imports_from` [EXTRACTED]
 - [[liveSleepTimer()]] - `imports` [EXTRACTED]
+- [[log()]] - `imports` [EXTRACTED]
+- [[lookOf()]] - `imports` [EXTRACTED]
+- [[looks.ts]] - `imports_from` [EXTRACTED]
 - [[lyrics.ts]] - `imports_from` [EXTRACTED]
 - [[musicSupported]] - `imports` [EXTRACTED]
 - [[onColor()]] - `contains` [EXTRACTED]
@@ -124,7 +134,10 @@ tags:
 - [[sleepTimerSheet.ts]] - `imports_from` [EXTRACTED]
 - [[solidChrome()]] - `imports` [EXTRACTED]
 - [[squareRadius()]] - `imports` [EXTRACTED]
-- [[styles_30]] - `contains` [EXTRACTED]
+- [[styles_77]] - `contains` [EXTRACTED]
+- [[turns()]] - `imports` [EXTRACTED]
+- [[types.ts]] - `imports_from` [EXTRACTED]
+- [[upright.ts]] - `imports_from` [EXTRACTED]
 - [[useActionSheet()]] - `imports` [EXTRACTED]
 - [[useBounce()]] - `imports` [EXTRACTED]
 - [[useContentInsets()]] - `imports` [EXTRACTED]
@@ -149,8 +162,7 @@ tags:
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 - [[useVinylFlags()]] - `imports` [EXTRACTED]
-- [[variant.ts]] - `imports_from` [EXTRACTED]
 - [[vibrate.ts]] - `imports_from` [EXTRACTED]
 - [[vinylFlags.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_6

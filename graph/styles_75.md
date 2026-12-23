@@ -1,17 +1,17 @@
 ---
-source_file: "src/screens/FramePlayer.tsx"
+source_file: "src/screens/onboarding/InsideStep.tsx"
 type: "code"
-community: "Community 42"
-location: "L513"
+community: "Community 57"
+location: "L185"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_57
 ---
 
 # styles
 
 ## Connections
-- [[FramePlayer.tsx]] - `contains` [EXTRACTED]
+- [[InsideStep.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_57

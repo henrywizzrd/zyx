@@ -1,12 +1,12 @@
 ---
 source_file: "src/player/fxEngine.ts"
 type: "code"
-community: "Community 53"
-location: "L707"
+community: "Community 63"
+location: "L710"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_63
 ---
 
 # setEqBand()
@@ -18,4 +18,4 @@ tags:
 - [[fxEngine.ts]] - `contains` [EXTRACTED]
 - [[pages.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_63

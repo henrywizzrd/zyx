@@ -1,34 +1,36 @@
 ---
 type: community
-members: 21
+members: 23
 ---
 
 # Community 72
 
-**Members:** 21 nodes
+**Members:** 23 nodes
 
 ## Members
-- [[dot-eyes()]] - code - src/data/alex.ts
-- [[Alex()]] - code - src/components/Alex.tsx
-- [[Alex.tsx]] - code - src/components/Alex.tsx
-- [[AlexChoice()]] - code - src/components/Alex.tsx
-- [[AlexLive()]] - code - src/components/Alex.tsx
-- [[AlexLook]] - code - src/data/alex.ts
-- [[AlexPixel]] - code - src/components/AlexFlat.tsx
-- [[AlexReaction]] - code - src/data/alexEyes.ts
-- [[AlexReactionEvent]] - code - src/data/alexEyes.ts
-- [[EYES_FX]] - code - src/components/Alex.tsx
-- [[HOLD]] - code - src/components/Alex.tsx
-- [[alexEyes.ts]] - code - src/data/alexEyes.ts
-- [[alexGlow()]] - code - src/data/alex.ts
-- [[alexLayers()]] - code - src/data/alex.ts
-- [[effectiveLook()]] - code - src/data/alex.ts
-- [[newEyes()]] - code - src/components/Alex.tsx
-- [[noteStreak()]] - code - src/data/alexEyes.ts
-- [[run()_3]] - code - src/components/Alex.tsx
-- [[subs_23]] - code - src/data/alexEyes.ts
-- [[useAlexLook()]] - code - src/data/alex.ts
-- [[useAlexReaction()]] - code - src/data/alexEyes.ts
+- [[CARD_IN]] - code - src/components/RoomCoverPicker.tsx
+- [[Item_4]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker()]] - code - src/components/RoomCoverPicker.tsx
+- [[RoomCoverPicker.tsx]] - code - src/components/RoomCoverPicker.tsx
+- [[Step_1]] - code - src/components/RoomCoverPicker.tsx
+- [[add()_4]] - code - src/components/RoomCoverPicker.tsx
+- [[albumItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[close()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[fromFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[fromPhone()]] - code - src/components/RoomCoverPicker.tsx
+- [[getLikedTracks()]] - code - src/data/db.ts
+- [[getPlaylistTracks()]] - code - src/data/db.ts
+- [[hasDownloads()]] - code - src/screens/LibraryScreen.tsx
+- [[option()]] - code - src/components/RoomCoverPicker.tsx
+- [[pick()_6]] - code - src/components/RoomCoverPicker.tsx
+- [[pickRoomFile()]] - code - src/components/RoomCoverPicker.tsx
+- [[playlistItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[popupFill()]] - code - src/components/kit/popupFill.ts
+- [[popupFill.ts]] - code - src/components/kit/popupFill.ts
+- [[readLocal()]] - code - src/screens/CollectionScreen.tsx
+- [[ref_expo_document_picker]] - concept
+- [[songItems()]] - code - src/components/RoomCoverPicker.tsx
+- [[styles_88]] - code - src/components/RoomCoverPicker.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,30 +40,38 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 107]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 16]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 4 edges to [[_COMMUNITY_Community 1]]
-- 4 edges to [[_COMMUNITY_Community 43]]
-- 4 edges to [[_COMMUNITY_Community 31]]
-- 3 edges to [[_COMMUNITY_Community 5]]
-- 3 edges to [[_COMMUNITY_Community 54]]
-- 3 edges to [[_COMMUNITY_Community 90]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 6 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 32]]
+- 6 edges to [[_COMMUNITY_Community 43]]
+- 6 edges to [[_COMMUNITY_Community 64]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 29]]
+- 4 edges to [[_COMMUNITY_Community 3]]
+- 4 edges to [[_COMMUNITY_Community 41]]
+- 4 edges to [[_COMMUNITY_Community 42]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 147]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 23]]
 - 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 34]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[Alex.tsx]] - degree 34, connects to 13 communities
-- [[alexEyes.ts]] - degree 16, connects to 8 communities
-- [[Alex()]] - degree 12, connects to 6 communities
-- [[useAlexLook()]] - degree 8, connects to 4 communities
-- [[alexGlow()]] - degree 6, connects to 3 communities
+- [[RoomCoverPicker.tsx]] - degree 39, connects to 17 communities
+- [[RoomCoverPicker()]] - degree 20, connects to 9 communities
+- [[getPlaylistTracks()]] - degree 20, connects to 9 communities
+- [[getLikedTracks()]] - degree 19, connects to 9 communities
+- [[readLocal()]] - degree 6, connects to 3 communities

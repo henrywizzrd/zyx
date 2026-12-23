@@ -1,52 +1,51 @@
 ---
 type: community
-members: 39
+members: 38
 ---
 
 # Community 40
 
-**Members:** 39 nodes
+**Members:** 38 nodes
 
 ## Members
-- [[AnimatedSvgCircle]] - code - src/screens/VinylPlayer.tsx
-- [[AnimatedSvgPath]] - code - src/screens/VinylPlayer.tsx
-- [[Btn()_4]] - code - src/screens/VinylPlayer.tsx
-- [[DiscOver_1]] - code - src/screens/VinylPlayer.tsx
-- [[DiscUnder]] - code - src/screens/VinylPlayer.tsx
-- [[FALLBACK_2]] - code - src/screens/VinylPlayer.tsx
-- [[Frost()]] - code - src/screens/VinylPlayer.tsx
-- [[Geo]] - code - src/screens/VinylPlayer.tsx
-- [[GhostArc]] - code - src/screens/VinylPlayer.tsx
-- [[LandPanel()]] - code - src/screens/VinylPlayer.tsx
-- [[MOVE]] - code - src/screens/VinylPlayer.tsx
-- [[SEEK_GLIDE]] - code - src/screens/VinylPlayer.tsx
-- [[VinylArc]] - code - src/screens/VinylPlayer.tsx
-- [[VinylBackdrop]] - code - src/screens/VinylPlayer.tsx
-- [[VinylLabel]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer]] - code - src/screens/VinylPlayer.tsx
-- [[VinylPlayer.tsx]] - code - src/screens/VinylPlayer.tsx
-- [[build()_1]] - code - src/theme/effects/discImage.ts
-- [[discImage()]] - code - src/theme/effects/discImage.ts
-- [[discImage.ts]] - code - src/theme/effects/discImage.ts
-- [[discImageCached()]] - code - src/theme/effects/discImage.ts
-- [[discOpen]] - code - src/screens/VinylPlayer.tsx
-- [[discPad]] - code - src/theme/effects/discImage.ts
-- [[fmt()_1]] - code - src/screens/VinylPlayer.tsx
-- [[fromColor()]] - code - src/screens/VinylPlayer.tsx
-- [[k()]] - code - src/screens/VinylPlayer.tsx
-- [[labelAt()]] - code - src/screens/VinylPlayer.tsx
-- [[mem_2]] - code - src/theme/effects/discImage.ts
-- [[mix()]] - code - src/screens/VinylPlayer.tsx
-- [[pending_1]] - code - src/theme/effects/discImage.ts
-- [[ring()]] - code - src/screens/VinylPlayer.tsx
-- [[styles_71]] - code - src/screens/VinylPlayer.tsx
-- [[svgArc()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDX()]] - code - src/screens/VinylPlayer.tsx
-- [[swapDY()]] - code - src/screens/VinylPlayer.tsx
-- [[useDiscStyle()]] - code - src/screens/VinylPlayer.tsx
-- [[useGeo()]] - code - src/screens/VinylPlayer.tsx
-- [[usePlayerTransition()]] - code - src/components/PlayerTransition.tsx
-- [[useVinylFlags()]] - code - src/debug/vinylFlags.ts
+- [[AVATAR_COLORS]] - code - src/components/PopKit.tsx
+- [[ChatPanel()]] - code - src/components/RoomPopups.tsx
+- [[ChatPopup()]] - code - src/components/RoomPopups.tsx
+- [[CloseIcon()]] - code - src/components/PopKit.tsx
+- [[CoverBox()_1]] - code - src/components/PopKit.tsx
+- [[CreateRoomPopup()]] - code - src/components/CreateRoomPopup.tsx
+- [[CreateRoomPopup.tsx]] - code - src/components/CreateRoomPopup.tsx
+- [[Digit()]] - code - src/components/PopKit.tsx
+- [[FloatPopup()]] - code - src/components/PopKit.tsx
+- [[PeoplePopup()]] - code - src/components/RoomPopups.tsx
+- [[PlaylistRow()]] - code - src/components/RoomPopups.tsx
+- [[PopButton()_1]] - code - src/components/PopKit.tsx
+- [[PopCard()]] - code - src/components/PopKit.tsx
+- [[PopInput()]] - code - src/components/PopKit.tsx
+- [[PopKit.tsx]] - code - src/components/PopKit.tsx
+- [[PopupHeader()]] - code - src/components/PopKit.tsx
+- [[QueuePopup()]] - code - src/components/RoomPopups.tsx
+- [[RollingNumber()]] - code - src/components/PopKit.tsx
+- [[RoomPopups.tsx]] - code - src/components/RoomPopups.tsx
+- [[RoomPrivacy]] - code - src/data/rooms.ts
+- [[TapHaptic]] - code - src/components/Tap.tsx
+- [[alpha()_1]] - code - src/components/PopKit.tsx
+- [[canCopy()]] - code - src/components/PopKit.tsx
+- [[close()_3]] - code - src/components/PopKit.tsx
+- [[colorFor()]] - code - src/components/PopKit.tsx
+- [[copyText()]] - code - src/components/PopKit.tsx
+- [[filterBtn()]] - code - src/screens/LibraryScreen.tsx
+- [[fmtDur()]] - code - src/components/RoomPopups.tsx
+- [[hhmm()]] - code - src/components/RoomPopups.tsx
+- [[inner()]] - code - src/components/PopKit.tsx
+- [[label()_1]] - code - src/components/CreateRoomPopup.tsx
+- [[real()]] - code - src/components/RoomPopups.tsx
+- [[ref_expo]] - concept
+- [[reserveRoomCode()]] - code - src/data/rooms.ts
+- [[row()_4]] - code - src/components/RoomPopups.tsx
+- [[sameGroup()]] - code - src/components/RoomPopups.tsx
+- [[sig()_1]] - code - src/components/RoomPopups.tsx
+- [[styles_62]] - code - src/components/PopKit.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -56,34 +55,47 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 13 edges to [[_COMMUNITY_Community 15]]
-- 9 edges to [[_COMMUNITY_Community 0]]
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 36]]
-- 5 edges to [[_COMMUNITY_Community 82]]
-- 4 edges to [[_COMMUNITY_Community 42]]
-- 4 edges to [[_COMMUNITY_Community 12]]
-- 4 edges to [[_COMMUNITY_Community 29]]
-- 4 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 19]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 49]]
+- 17 edges to [[_COMMUNITY_Community 52]]
+- 17 edges to [[_COMMUNITY_Community 8]]
+- 16 edges to [[_COMMUNITY_Community 32]]
+- 12 edges to [[_COMMUNITY_Community 57]]
+- 12 edges to [[_COMMUNITY_Community 3]]
+- 11 edges to [[_COMMUNITY_Community 26]]
+- 10 edges to [[_COMMUNITY_Community 23]]
+- 10 edges to [[_COMMUNITY_Community 30]]
+- 9 edges to [[_COMMUNITY_Community 42]]
+- 9 edges to [[_COMMUNITY_Community 88]]
+- 7 edges to [[_COMMUNITY_Community 65]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 70]]
+- 6 edges to [[_COMMUNITY_Community 87]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 38]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 17]]
+- 5 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 132]]
+- 4 edges to [[_COMMUNITY_Community 15]]
+- 4 edges to [[_COMMUNITY_Community 7]]
+- 4 edges to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 1]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 12]]
+- 2 edges to [[_COMMUNITY_Community 73]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 1 edge to [[_COMMUNITY_Community 72]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[VinylPlayer.tsx]] - degree 74, connects to 21 communities
-- [[VinylPlayer]] - degree 23, connects to 7 communities
-- [[usePlayerTransition()]] - degree 13, connects to 5 communities
-- [[VinylArc]] - degree 12, connects to 3 communities
-- [[discImage.ts]] - degree 10, connects to 3 communities
+- [[PopKit.tsx]] - degree 58, connects to 23 communities
+- [[CreateRoomPopup.tsx]] - degree 48, connects to 23 communities
+- [[RoomPopups.tsx]] - degree 49, connects to 19 communities
+- [[CreateRoomPopup()]] - degree 27, connects to 11 communities
+- [[PopButton()_1]] - degree 25, connects to 10 communities

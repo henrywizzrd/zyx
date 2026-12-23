@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchRail.tsx"
+source_file: "src/components/OfflineBanner.tsx"
 type: "code"
-community: "Community 0"
-location: "L40"
+community: "Community 132"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_132
 ---
 
 # styles
 
 ## Connections
-- [[SearchRail.tsx]] - `contains` [EXTRACTED]
+- [[OfflineBanner.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_132

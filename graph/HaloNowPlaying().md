@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HaloPlayer.tsx"
 type: "code"
-community: "Community 62"
+community: "Community 4"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_4
 ---
 
 # HaloNowPlaying()
@@ -15,15 +15,15 @@ tags:
 - [[CloseZone()]] - `calls` [EXTRACTED]
 - [[DotGrid()]] - `calls` [EXTRACTED]
 - [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
-- [[LookCard]] - `calls` [EXTRACTED]
+- [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
-- [[MaskedView_8]] - `calls` [EXTRACTED]
+- [[MaskedView_6]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
 - [[Ring]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
 - [[SpaceLyrics()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[TimeText]] - `calls` [EXTRACTED]
 - [[Volume]] - `calls` [EXTRACTED]
@@ -36,7 +36,7 @@ tags:
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useLyrics()]] - `calls` [EXTRACTED]
-- [[usePal()]] - `calls` [EXTRACTED]
+- [[usePal()_1]] - `calls` [EXTRACTED]
 - [[usePlayerActive()]] - `calls` [EXTRACTED]
 - [[usePlayerPick()]] - `calls` [EXTRACTED]
 - [[useReverb()]] - `calls` [EXTRACTED]
@@ -46,4 +46,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_4

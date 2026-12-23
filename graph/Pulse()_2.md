@@ -1,18 +1,23 @@
 ---
-source_file: "src/components/AvatarFrame.tsx"
+source_file: "src/components/Skeleton.tsx"
 type: "code"
-community: "Community 70"
-location: "L40"
+community: "Community 34"
+location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_70
+  - community/Community_34
 ---
 
 # Pulse()
 
 ## Connections
-- [[AvatarFrame.tsx]] - `contains` [EXTRACTED]
-- [[FrameFx()]] - `calls` [EXTRACTED]
+- [[LiveTabScreen()]] - `calls` [EXTRACTED]
+- [[LiveTabScreen.tsx]] - `imports` [EXTRACTED]
+- [[MomentsSection()]] - `calls` [EXTRACTED]
+- [[MomentsSection.tsx]] - `imports` [EXTRACTED]
+- [[RowBones()]] - `calls` [EXTRACTED]
+- [[Skeleton.tsx]] - `contains` [EXTRACTED]
+- [[useStill()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_70
+#graphify/code #graphify/EXTRACTED #community/Community_34

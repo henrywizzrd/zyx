@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 65"
+community: "Community 88"
 location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_88
 ---
 
 # selectionAsync()
@@ -19,13 +19,13 @@ tags:
 - [[QueuePopup()]] - `calls` [EXTRACTED]
 - [[ReactMenu()]] - `calls` [EXTRACTED]
 - [[TabTile()]] - `calls` [EXTRACTED]
-- [[go()_3]] - `calls` [EXTRACTED]
-- [[pick()_6]] - `calls` [EXTRACTED]
+- [[go()_2]] - `calls` [EXTRACTED]
+- [[pick()_7]] - `calls` [EXTRACTED]
 - [[readAll()]] - `calls` [EXTRACTED]
-- [[run()]] - `calls` [EXTRACTED]
+- [[run()_2]] - `calls` [EXTRACTED]
 - [[tap()_2]] - `calls` [EXTRACTED]
-- [[toggle()_3]] - `calls` [EXTRACTED]
+- [[toggle()_2]] - `calls` [EXTRACTED]
 - [[toggle()_4]] - `calls` [EXTRACTED]
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_88

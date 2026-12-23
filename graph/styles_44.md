@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/search/SearchFocus.tsx"
+source_file: "src/components/kit/Img.tsx"
 type: "code"
-community: "Community 2"
-location: "L103"
+community: "Community 30"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_2
+  - community/Community_30
 ---
 
 # styles
 
 ## Connections
-- [[SearchFocus.tsx]] - `contains` [EXTRACTED]
+- [[Img.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_2
+#graphify/code #graphify/EXTRACTED #community/Community_30

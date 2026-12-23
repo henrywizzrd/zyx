@@ -1,42 +1,40 @@
 ---
 type: community
-members: 29
+members: 27
 ---
 
 # Community 60
 
-**Members:** 29 nodes
+**Members:** 27 nodes
 
 ## Members
-- [[CoverRing()]] - code - src/screens/RoomScreen.tsx
-- [[ENDS]] - code - src/screens/RoomScreen.tsx
-- [[FloatingEmoji()]] - code - src/screens/RoomScreen.tsx
-- [[HostQueue()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerPlaylist()]] - code - src/screens/RoomScreen.tsx
-- [[ListenerQueue()]] - code - src/screens/RoomScreen.tsx
-- [[LiveDot()]] - code - src/screens/RoomScreen.tsx
-- [[Pane]] - code - src/screens/RoomScreen.tsx
-- [[Props_6]] - code - src/components/ReorderableScrollView.tsx
-- [[QueueThumb()]] - code - src/screens/RoomScreen.tsx
-- [[ReorderContext]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderContextValue]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView()]] - code - src/components/ReorderableScrollView.tsx
-- [[ReorderableScrollView.tsx]] - code - src/components/ReorderableScrollView.tsx
-- [[RoomMember]] - code - src/data/rooms.ts
-- [[RoomPlaylist]] - code - src/data/rooms.ts
-- [[RoomScreen.tsx]] - code - src/screens/RoomScreen.tsx
-- [[SPOTS_1]] - code - src/screens/RoomScreen.tsx
-- [[Skin]] - code - src/screens/RoomScreen.tsx
-- [[coverBlock()]] - code - src/screens/RoomScreen.tsx
-- [[fmtTime()_1]] - code - src/screens/RoomScreen.tsx
-- [[landDockStrip()]] - code - src/components/layout.ts
-- [[nearest()]] - code - src/screens/RoomScreen.tsx
-- [[pointAt()]] - code - src/screens/RoomScreen.tsx
-- [[registerBenchScroll()]] - code - src/debug/bench.ts
-- [[ringOf()]] - code - src/screens/RoomScreen.tsx
-- [[startFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[stopFling()]] - code - src/components/ReorderableScrollView.tsx
-- [[styles_91]] - code - src/screens/RoomScreen.tsx
+- [[BLUR_PICKS]] - code - src/components/glass/blurLevel.ts
+- [[BLUR_REDUCTION]] - code - src/components/glass/blurLevel.ts
+- [[Blur.tsx]] - code - src/components/kit/Blur.tsx
+- [[BlurAuto]] - code - src/components/glass/blurLevel.ts
+- [[BlurLevel]] - code - src/components/glass/blurLevel.ts
+- [[BlurPick]] - code - src/components/glass/blurLevel.ts
+- [[BlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[FRESH]] - code - src/components/glass/blurLevel.ts
+- [[HAS_LIVE_BLUR]] - code - src/components/glass/blurLevel.ts
+- [[HazeFill.tsx]] - code - src/components/kit/HazeFill.tsx
+- [[InsideBlurTargetCtx]] - code - src/components/glass/blurTarget.ts
+- [[MEASURED]] - code - src/components/glass/blurLevel.ts
+- [[Props_6]] - code - src/components/kit/Blur.tsx
+- [[Saved]] - code - src/components/glass/blurLevel.ts
+- [[blurLevel.ts]] - code - src/components/glass/blurLevel.ts
+- [[blurTarget.ts]] - code - src/components/glass/blurTarget.ts
+- [[born]] - code - src/components/glass/blurLevel.ts
+- [[levelOf()]] - code - src/components/glass/blurLevel.ts
+- [[load()_4]] - code - src/components/glass/blurLevel.ts
+- [[nextBlur()]] - code - src/components/glass/blurLevel.ts
+- [[noteBlurMotion()]] - code - src/components/glass/blurLevel.ts
+- [[save()_2]] - code - src/components/glass/blurLevel.ts
+- [[setBlurPick()]] - code - src/components/glass/blurLevel.ts
+- [[subs_20]] - code - src/components/glass/blurLevel.ts
+- [[subscribe()_4]] - code - src/components/glass/blurLevel.ts
+- [[useBlurLevel()]] - code - src/components/glass/blurLevel.ts
+- [[useBlurPick()]] - code - src/components/glass/blurLevel.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,42 +44,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 11]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 6]]
-- 8 edges to [[_COMMUNITY_Community 14]]
-- 7 edges to [[_COMMUNITY_Community 24]]
-- 7 edges to [[_COMMUNITY_Community 2]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 5 edges to [[_COMMUNITY_Community 19]]
-- 5 edges to [[_COMMUNITY_Community 76]]
-- 4 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 3]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 131]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 36]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 3 edges to [[_COMMUNITY_Community 5]]
 - 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 61]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 109]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 41]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 26]]
+- 2 edges to [[_COMMUNITY_Community 143]]
+- 2 edges to [[_COMMUNITY_Community 47]]
+- 2 edges to [[_COMMUNITY_Community 71]]
+- 2 edges to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 118]]
+- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 99]]
 
 ## Top bridge nodes
-- [[RoomScreen.tsx]] - degree 98, connects to 26 communities
-- [[ReorderableScrollView.tsx]] - degree 19, connects to 11 communities
-- [[landDockStrip()]] - degree 9, connects to 5 communities
-- [[ReorderableScrollView()]] - degree 13, connects to 4 communities
-- [[HostQueue()]] - degree 9, connects to 4 communities
+- [[Blur.tsx]] - degree 23, connects to 14 communities
+- [[blurLevel.ts]] - degree 30, connects to 8 communities
+- [[HazeFill.tsx]] - degree 16, connects to 6 communities
+- [[noteBlurMotion()]] - degree 7, connects to 3 communities
+- [[blurTarget.ts]] - degree 7, connects to 3 communities

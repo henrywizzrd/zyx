@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 40"
+community: "Community 18"
 location: "L1024"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_18
 ---
 
 # GhostArc
@@ -18,4 +18,4 @@ tags:
 - [[ring()]] - `calls` [EXTRACTED]
 - [[useDiscStyle()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/FramePlayer.tsx"
 type: "code"
-community: "Community 42"
+community: "Community 4"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_42
+  - community/Community_4
 ---
 
 # FrameNowPlaying()
@@ -15,7 +15,7 @@ tags:
 - [[Backdrop_1]] - `calls` [EXTRACTED]
 - [[CloseZone()]] - `calls` [EXTRACTED]
 - [[FramePlayer.tsx]] - `contains` [EXTRACTED]
-- [[LookCard]] - `calls` [EXTRACTED]
+- [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
 - [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
@@ -23,7 +23,7 @@ tags:
 - [[Ring]] - `calls` [EXTRACTED]
 - [[SkipGlyph()]] - `calls` [EXTRACTED]
 - [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Times]] - `calls` [EXTRACTED]
 - [[VolumeBar()]] - `calls` [EXTRACTED]
@@ -33,7 +33,7 @@ tags:
 - [[sceneOf()]] - `calls` [EXTRACTED]
 - [[setScrubSec()]] - `calls` [EXTRACTED]
 - [[small()]] - `contains` [EXTRACTED]
-- [[tile()]] - `contains` [EXTRACTED]
+- [[tile()_1]] - `contains` [EXTRACTED]
 - [[useCoverGradient()]] - `calls` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
@@ -45,4 +45,4 @@ tags:
 - [[useSoundSheet()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_42
+#graphify/code #graphify/EXTRACTED #community/Community_4

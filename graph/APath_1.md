@@ -1,18 +1,18 @@
 ---
-source_file: "src/screens/HaloPlayer.tsx"
+source_file: "src/components/deck/pages.tsx"
 type: "code"
-community: "Community 62"
-location: "L156"
+community: "Community 63"
+location: "L208"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_63
 ---
 
 # APath
 
 ## Connections
-- [[HaloPlayer.tsx]] - `contains` [EXTRACTED]
-- [[Ring]] - `calls` [EXTRACTED]
+- [[FadePage()]] - `calls` [EXTRACTED]
+- [[pages.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_63

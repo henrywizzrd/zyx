@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/EdgeFade.tsx"
 type: "code"
-community: "Community 74"
+community: "Community 5"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_5
 ---
 
 # EdgeFade()
@@ -19,4 +19,4 @@ tags:
 - [[MomentsSection()]] - `calls` [EXTRACTED]
 - [[MomentsSection.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_5

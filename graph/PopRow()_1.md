@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Popup.tsx"
 type: "code"
-community: "Community 24"
+community: "Community 79"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_24
+  - community/Community_79
 ---
 
 # PopRow()
@@ -22,9 +22,9 @@ tags:
 - [[Popup.tsx]] - `contains` [EXTRACTED]
 - [[SleepBody()]] - `calls` [EXTRACTED]
 - [[SleepRuler.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[Tick()]] - `calls` [EXTRACTED]
+- [[Tick()_1]] - `calls` [EXTRACTED]
 - [[renderBody()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_24
+#graphify/code #graphify/EXTRACTED #community/Community_79

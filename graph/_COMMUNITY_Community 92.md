@@ -1,29 +1,33 @@
 ---
 type: community
-members: 16
+members: 20
 ---
 
 # Community 92
 
-**Members:** 16 nodes
+**Members:** 20 nodes
 
 ## Members
-- [[Burst()]] - code - src/components/TicketPost.tsx
-- [[IconName_1]] - code - src/components/TicketPost.tsx
-- [[Look_2]] - code - src/components/TicketPost.tsx
-- [[PARTICLE_COLORS]] - code - src/components/TicketPost.tsx
-- [[Particle()_1]] - code - src/components/TicketPost.tsx
-- [[PieceSvg()]] - code - src/components/TicketPost.tsx
-- [[STUB_W]] - code - src/components/TicketPost.tsx
-- [[TicketPost.tsx]] - code - src/components/TicketPost.tsx
-- [[TicketShell()]] - code - src/components/TicketPost.tsx
-- [[onB()]] - code - src/components/TicketPost.tsx
-- [[onS()]] - code - src/components/TicketPost.tsx
-- [[piece()_1]] - code - src/components/TicketPost.tsx
-- [[styles_105]] - code - src/components/TicketPost.tsx
-- [[useTicketLook()]] - code - src/components/TicketPost.tsx
-- [[zig()]] - code - src/components/TicketPost.tsx
-- [[zigPoints()]] - code - src/components/TicketPost.tsx
+- [[alone()]] - code - src/player/fxEngine.ts
+- [[applyEq()]] - code - src/player/fxEngine.ts
+- [[cancelDip()]] - code - src/player/fxEngine.ts
+- [[catchUp()]] - code - src/player/fxEngine.ts
+- [[engineOn()]] - code - src/player/fxEngine.ts
+- [[engineSetMode()]] - code - src/player/fxEngine.ts
+- [[engineSetReverb()]] - code - src/player/fxEngine.ts
+- [[engineSetSpeed()]] - code - src/player/fxEngine.ts
+- [[eqChanged()]] - code - src/player/fxEngine.ts
+- [[eqWanted()]] - code - src/player/fxEngine.ts
+- [[glide()]] - code - src/player/fxEngine.ts
+- [[glideTo()]] - code - src/player/fxEngine.ts
+- [[heard()]] - code - src/player/fxEngine.ts
+- [[rampDuck()]] - code - src/player/fxEngine.ts
+- [[rate()]] - code - src/player/fxEngine.ts
+- [[run()_3]] - code - src/player/fxEngine.ts
+- [[settleRate()]] - code - src/player/fxEngine.ts
+- [[stopGlide()]] - code - src/player/fxEngine.ts
+- [[transition()]] - code - src/player/fxEngine.ts
+- [[waitForSource()]] - code - src/player/fxEngine.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,17 +37,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 3]]
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 5 edges to [[_COMMUNITY_Community 2]]
-- 3 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 25 edges to [[_COMMUNITY_Community 53]]
+- 20 edges to [[_COMMUNITY_Community 10]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 63]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[TicketPost.tsx]] - degree 32, connects to 8 communities
-- [[TicketShell()]] - degree 8, connects to 2 communities
-- [[Burst()]] - degree 3, connects to 1 community
-- [[useTicketLook()]] - degree 3, connects to 1 community
+- [[eqChanged()]] - degree 13, connects to 4 communities
+- [[engineOn()]] - degree 14, connects to 3 communities
+- [[engineSetMode()]] - degree 14, connects to 3 communities
+- [[glideTo()]] - degree 10, connects to 3 communities
+- [[settleRate()]] - degree 8, connects to 3 communities

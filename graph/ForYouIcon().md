@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/ZyxIcons.tsx"
 type: "code"
-community: "Community 124"
+community: "Community 90"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_124
+  - community/Community_90
 ---
 
 # ForYouIcon()
@@ -14,9 +14,9 @@ tags:
 ## Connections
 - [[HomeBento.tsx]] - `imports` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports` [EXTRACTED]
-- [[Icon()]] - `calls` [EXTRACTED]
+- [[Icon()_1]] - `calls` [EXTRACTED]
 - [[TabIcon()_1]] - `calls` [EXTRACTED]
 - [[ZyxIcons.tsx]] - `contains` [EXTRACTED]
-- [[line()]] - `calls` [EXTRACTED]
+- [[line()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_124
+#graphify/code #graphify/EXTRACTED #community/Community_90

@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/deck/Room.tsx"
 type: "code"
-community: "Community 73"
+community: "Community 86"
 location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_86
 ---
 
 # Wall
@@ -17,4 +17,4 @@ tags:
 - [[RoomPage()]] - `calls` [EXTRACTED]
 - [[wall()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_86

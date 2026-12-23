@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/HomeScreen.tsx"
 type: "code"
-community: "Community 8"
-location: "L707"
+community: "Community 49"
+location: "L706"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_8
+  - community/Community_49
 ---
 
 # withRef()
@@ -15,4 +15,4 @@ tags:
 - [[TopArtists()]] - `contains` [EXTRACTED]
 - [[findArtist()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_8
+#graphify/code #graphify/EXTRACTED #community/Community_49

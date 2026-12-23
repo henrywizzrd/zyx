@@ -1,30 +1,30 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 0"
 location: "L545"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_0
 ---
 
 # Destinations()
 
 ## Connections
 - [[D()]] - `calls` [EXTRACTED]
-- [[Gap()_1]] - `calls` [EXTRACTED]
+- [[Gap()]] - `calls` [EXTRACTED]
 - [[In()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
-- [[Pic()_2]] - `calls` [EXTRACTED]
+- [[Pic()]] - `calls` [EXTRACTED]
 - [[Split()]] - `calls` [EXTRACTED]
 - [[Story()]] - `indirect_call` [INFERRED]
 - [[Well()]] - `calls` [EXTRACTED]
 - [[WrapScreen.tsx]] - `contains` [EXTRACTED]
 - [[artistCode()]] - `calls` [EXTRACTED]
-- [[num()_1]] - `calls` [EXTRACTED]
+- [[num()]] - `calls` [EXTRACTED]
 - [[useLand()]] - `calls` [EXTRACTED]
-- [[usePal()_1]] - `calls` [EXTRACTED]
+- [[usePal()]] - `calls` [EXTRACTED]
 - [[useRoomy()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_0

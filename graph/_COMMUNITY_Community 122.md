@@ -1,22 +1,26 @@
 ---
 type: community
-members: 9
+members: 13
 ---
 
 # Community 122
 
-**Members:** 9 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[Color]] - code - src/theme/effects/ocean.ts
-- [[FISH_BODY]] - code - src/theme/effects/ocean.ts
-- [[FISH_COLORS]] - code - src/theme/effects/ocean.ts
-- [[FISH_FIN]] - code - src/theme/effects/ocean.ts
-- [[FISH_TAIL]] - code - src/theme/effects/ocean.ts
-- [[Paint]] - code - src/theme/effects/ocean.ts
-- [[Path]] - code - src/theme/effects/ocean.ts
-- [[drawFish()]] - code - src/theme/effects/ocean.ts
-- [[ocean.ts]] - code - src/theme/effects/ocean.ts
+- [[Alex2D]] - code - src/components/AlexFlat.tsx
+- [[AlexFlat.tsx]] - code - src/components/AlexFlat.tsx
+- [[AlexMood]] - code - src/data/alex.ts
+- [[AlexPixel]] - code - src/components/AlexFlat.tsx
+- [[EYES]] - code - src/components/AlexFlat.tsx
+- [[Face]] - code - src/components/AlexFlat.tsx
+- [[arch()]] - code - src/components/AlexFlat.tsx
+- [[bar()_1]] - code - src/components/AlexFlat.tsx
+- [[faceOf()]] - code - src/components/AlexFlat.tsx
+- [[rgbOf()]] - code - src/components/AlexFlat.tsx
+- [[shade()]] - code - src/components/AlexFlat.tsx
+- [[tall()]] - code - src/components/AlexFlat.tsx
+- [[useFlatGaze()]] - code - src/components/AlexFlat.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,12 +30,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 98]]
+- 4 edges to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 34]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 16]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 123]]
 
 ## Top bridge nodes
-- [[ocean.ts]] - degree 12, connects to 2 communities
-- [[drawFish()]] - degree 3, connects to 1 community
-- [[FISH_BODY]] - degree 2, connects to 1 community
-- [[FISH_COLORS]] - degree 2, connects to 1 community
-- [[FISH_FIN]] - degree 2, connects to 1 community
+- [[AlexFlat.tsx]] - degree 23, connects to 6 communities
+- [[AlexMood]] - degree 6, connects to 4 communities
+- [[AlexPixel]] - degree 6, connects to 3 communities
+- [[Alex2D]] - degree 8, connects to 2 communities

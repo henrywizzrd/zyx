@@ -1,36 +1,37 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # Community 68
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[dot-face()]] - code - src/components/collection/Globe.tsx
-- [[dot-nearest()]] - code - src/components/collection/Globe.tsx
-- [[dot-onHold()]] - code - src/components/collection/Globe.tsx
-- [[dot-onTap()]] - code - src/components/collection/Globe.tsx
-- [[dot-pop()]] - code - src/components/collection/Globe.tsx
-- [[dot-raise()]] - code - src/components/collection/Globe.tsx
-- [[dot-settle()]] - code - src/components/collection/Globe.tsx
-- [[Globe]] - code - src/components/collection/Globe.tsx
-- [[Globe.tsx]] - code - src/components/collection/Globe.tsx
-- [[GlobeHandle]] - code - src/components/collection/Globe.tsx
-- [[PLACES]] - code - src/data/collection.ts
-- [[PLACE_GAP]] - code - src/data/collection.ts
-- [[Props_3]] - code - src/components/collection/Globe.tsx
-- [[RECTS]] - code - src/components/collection/Globe.tsx
-- [[SURF_H]] - code - src/data/collection.ts
-- [[SURF_W]] - code - src/data/collection.ts
-- [[TEX_SCALE]] - code - src/components/collection/globeTexture.ts
-- [[f()_7]] - code - src/components/collection/globeTexture.ts
-- [[fx()]] - code - src/components/collection/Globe.tsx
-- [[globeTexture.ts]] - code - src/components/collection/globeTexture.ts
-- [[hsl()_2]] - code - src/components/collection/globeTexture.ts
-- [[hueOf()_1]] - code - src/components/collection/globeTexture.ts
-- [[text()_1]] - code - src/components/collection/globeTexture.ts
+- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
+- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
+- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
+- [[Picker()]] - code - src/components/CountryPicker.tsx
+- [[PopButtons()]] - code - src/components/kit/Popup.tsx
+- [[PopGrab()]] - code - src/components/kit/Popup.tsx
+- [[PopTitle()]] - code - src/components/kit/Popup.tsx
+- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
+- [[QrCard()]] - code - src/components/QrSheet.tsx
+- [[add()_3]] - code - src/components/QrSheet.tsx
+- [[back()_1]] - code - src/components/QrSheet.tsx
+- [[close()_5]] - code - src/components/kit/Popup.tsx
+- [[copy()]] - code - src/components/QrSheet.tsx
+- [[countryPicked()]] - code - src/data/country.ts
+- [[done()_1]] - code - src/components/kit/Popup.tsx
+- [[find()]] - code - src/components/QrSheet.tsx
+- [[fold()_2]] - code - src/components/CountryPicker.tsx
+- [[gone()]] - code - src/components/kit/Popup.tsx
+- [[leave()]] - code - src/components/kit/Popup.tsx
+- [[one()]] - code - src/components/kit/Popup.tsx
+- [[share()]] - code - src/components/QrSheet.tsx
+- [[styles_81]] - code - src/components/CountryPicker.tsx
+- [[swiped()]] - code - src/components/kit/Popup.tsx
+- [[usePopLook()]] - code - src/components/kit/Popup.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,19 +41,33 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 18 edges to [[_COMMUNITY_Community 32]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 82]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 52]]
-- 1 edge to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 0]]
+- 17 edges to [[_COMMUNITY_Community 3]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 17]]
+- 8 edges to [[_COMMUNITY_Community 79]]
+- 6 edges to [[_COMMUNITY_Community 12]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 57]]
+- 4 edges to [[_COMMUNITY_Community 116]]
+- 4 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 99]]
+- 3 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 101]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 42]]
+- 1 edge to [[_COMMUNITY_Community 43]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[Globe.tsx]] - degree 21, connects to 8 communities
-- [[globeTexture.ts]] - degree 19, connects to 4 communities
-- [[Globe]] - degree 5, connects to 2 communities
-- [[GlobeHandle]] - degree 7, connects to 1 community
-- [[hsl()_2]] - degree 3, connects to 1 community
+- [[CountryPicker.tsx]] - degree 26, connects to 11 communities
+- [[PopupSheet()]] - degree 22, connects to 10 communities
+- [[PopButtons()]] - degree 17, connects to 8 communities
+- [[usePopLook()]] - degree 15, connects to 7 communities
+- [[PopTitle()]] - degree 14, connects to 7 communities

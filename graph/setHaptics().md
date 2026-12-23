@@ -1,19 +1,19 @@
 ---
 source_file: "src/components/vibrate.ts"
 type: "code"
-community: "Community 6"
+community: "Community 88"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_88
 ---
 
 # setHaptics()
 
 ## Connections
 - [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[apply()_2]] - `calls` [EXTRACTED]
+- [[apply()_3]] - `calls` [EXTRACTED]
 - [[vibrate.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_88

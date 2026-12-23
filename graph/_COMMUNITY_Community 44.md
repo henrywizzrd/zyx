@@ -8,42 +8,42 @@ members: 36
 **Members:** 36 nodes
 
 ## Members
-- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
-- [[AuthGate()]] - code - src/screens/AuthGate.tsx
-- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
-- [[AuthScreen()]] - code - src/screens/AuthScreen.tsx
-- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
-- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
-- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
-- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
-- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
-- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[Stage_1]] - code - src/screens/AuthGate.tsx
-- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
-- [[changePassword()]] - code - src/screens/AuthScreen.tsx
-- [[checkUsername()]] - code - src/screens/AuthScreen.tsx
-- [[create()_1]] - code - src/screens/AuthScreen.tsx
-- [[dotText()]] - code - src/screens/onboarding/kit.tsx
-- [[errText()]] - code - src/screens/AuthScreen.tsx
-- [[field()]] - code - src/screens/AuthScreen.tsx
-- [[forgot()]] - code - src/screens/AuthScreen.tsx
-- [[goVerify()]] - code - src/screens/AuthScreen.tsx
-- [[google()]] - code - src/screens/AuthScreen.tsx
-- [[guest()]] - code - src/screens/AuthScreen.tsx
-- [[login()]] - code - src/screens/AuthScreen.tsx
-- [[mainButton()]] - code - src/screens/AuthScreen.tsx
-- [[move()]] - code - src/screens/onboarding/Flow.tsx
-- [[pick()_4]] - code - src/screens/AuthScreen.tsx
-- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
-- [[resend()]] - code - src/screens/AuthScreen.tsx
-- [[resendReset()]] - code - src/screens/AuthScreen.tsx
-- [[reset()]] - code - src/screens/AuthScreen.tsx
-- [[useAboutDone()]] - code - src/data/about.ts
-- [[useDot()]] - code - src/screens/onboarding/kit.tsx
-- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
-- [[verify()]] - code - src/screens/AuthScreen.tsx
+- [[Batch]] - code - src/data/downloads.ts
+- [[DownloadState]] - code - src/data/downloads.ts
+- [[backfillCovers()]] - code - src/data/downloads.ts
+- [[batches]] - code - src/data/downloads.ts
+- [[busy]] - code - src/data/downloads.ts
+- [[cancelBatch()]] - code - src/data/downloads.ts
+- [[coverKey()]] - code - src/data/downloads.ts
+- [[dir()]] - code - src/data/downloads.ts
+- [[download()]] - code - src/data/downloads.ts
+- [[downloadAll()]] - code - src/data/downloads.ts
+- [[downloadState()]] - code - src/data/downloads.ts
+- [[downloadedCount()]] - code - src/data/downloads.ts
+- [[downloads.ts]] - code - src/data/downloads.ts
+- [[emit()]] - code - src/data/downloads.ts
+- [[fetchRange()]] - code - src/data/rangeDownload.ts
+- [[fs()_1]] - code - src/data/downloads.ts
+- [[fs()_2]] - code - src/data/rangeDownload.ts
+- [[getDownloads()]] - code - src/data/db.ts
+- [[isDownloaded()]] - code - src/data/downloads.ts
+- [[keyOf]] - code - src/data/downloads.ts
+- [[known()]] - code - src/data/downloads.ts
+- [[knownCovers()]] - code - src/data/downloads.ts
+- [[listeners_5]] - code - src/data/downloads.ts
+- [[localCover()]] - code - src/data/downloads.ts
+- [[onDownloadAll()]] - code - src/screens/CollectionScreen.tsx
+- [[onlyListeners]] - code - src/data/downloads.ts
+- [[progress]] - code - src/data/downloads.ts
+- [[rangeDownload()]] - code - src/data/rangeDownload.ts
+- [[rangeDownload.ts]] - code - src/data/rangeDownload.ts
+- [[removeAll()]] - code - src/data/downloads.ts
+- [[removeDownload()]] - code - src/data/downloads.ts
+- [[saveCover()]] - code - src/data/downloads.ts
+- [[uriOf]] - code - src/data/downloads.ts
+- [[useDownloadVersion()]] - code - src/data/downloads.ts
+- [[useDownloads()]] - code - src/data/downloads.ts
+- [[worker()]] - code - src/data/downloads.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -53,25 +53,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 28 edges to [[_COMMUNITY_Community 47]]
-- 28 edges to [[_COMMUNITY_Community 50]]
-- 17 edges to [[_COMMUNITY_Community 0]]
-- 13 edges to [[_COMMUNITY_Community 17]]
-- 6 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 65]]
+- 17 edges to [[_COMMUNITY_Community 41]]
+- 8 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 22]]
+- 7 edges to [[_COMMUNITY_Community 17]]
+- 6 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 4 edges to [[_COMMUNITY_Community 14]]
+- 4 edges to [[_COMMUNITY_Community 55]]
+- 3 edges to [[_COMMUNITY_Community 4]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 76]]
 - 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 14]]
-- 1 edge to [[_COMMUNITY_Community 31]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 - 1 edge to [[_COMMUNITY_Community 5]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[AuthGate.tsx]] - degree 29, connects to 10 communities
-- [[AuthGate()]] - degree 15, connects to 5 communities
-- [[AboutFlow()]] - degree 23, connects to 4 communities
-- [[WelcomeStep()]] - degree 10, connects to 4 communities
-- [[DotTitle()]] - degree 9, connects to 4 communities
+- [[downloads.ts]] - degree 57, connects to 14 communities
+- [[download()]] - degree 12, connects to 4 communities
+- [[isDownloaded()]] - degree 8, connects to 4 communities
+- [[backfillCovers()]] - degree 8, connects to 3 communities
+- [[fs()_1]] - degree 8, connects to 2 communities

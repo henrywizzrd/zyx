@@ -1,19 +1,23 @@
 ---
-source_file: "src/data/donations.ts"
+source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 111"
-location: "L5"
+community: "Community 11"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_11
 ---
 
 # sb()
 
 ## Connections
-- [[donations.ts]] - `contains` [EXTRACTED]
-- [[fetchFunding()]] - `calls` [EXTRACTED]
+- [[checkNameTag()]] - `calls` [EXTRACTED]
+- [[profile.ts]] - `contains` [EXTRACTED]
+- [[pushProfile()]] - `calls` [EXTRACTED]
+- [[removeRemote()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
+- [[syncProfile()]] - `calls` [EXTRACTED]
+- [[uploadImage()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_11

@@ -1,36 +1,37 @@
 ---
 type: community
-members: 23
+members: 24
 ---
 
 # Community 69
 
-**Members:** 23 nodes
+**Members:** 24 nodes
 
 ## Members
-- [[DOCK_GAP]] - code - src/components/layout.ts
-- [[DOCK_PADDING]] - code - src/components/layout.ts
-- [[DOCK_RESIZE]] - code - src/components/useDraggable.ts
-- [[Edge]] - code - src/theme/types.ts
-- [[Rect_1]] - code - src/components/useDraggable.ts
-- [[Target_1]] - code - src/components/useDraggable.ts
+- [[ArtSlab()]] - code - src/components/Glass.tsx
+- [[GLIDE]] - code - src/components/useDraggable.ts
+- [[MP_THICKNESS]] - code - src/components/layout.ts
+- [[MaskedView_12]] - code - src/components/Glass.tsx
+- [[MiniPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[MiniPlayer.tsx]] - code - src/components/MiniPlayer.tsx
 - [[afterMerge()]] - code - src/components/useDraggable.ts
 - [[anchorKey()]] - code - src/components/useDraggable.ts
 - [[arm()_1]] - code - src/components/useDraggable.ts
 - [[cancel()]] - code - src/components/useDraggable.ts
+- [[clampV()]] - code - src/components/MiniPlayer.tsx
 - [[disarm()]] - code - src/components/useDraggable.ts
-- [[dockCell()]] - code - src/components/layout.ts
-- [[finish()_5]] - code - src/components/useDraggable.ts
-- [[isOver()]] - code - src/components/useDraggable.ts
-- [[mergeSlot()]] - code - src/components/useDraggable.ts
+- [[finish()_4]] - code - src/components/useDraggable.ts
 - [[onTarget()]] - code - src/components/useDraggable.ts
-- [[pick()_7]] - code - src/components/useDraggable.ts
+- [[openPlayer()]] - code - src/components/MiniPlayer.tsx
+- [[playerOrigin]] - code - src/components/PlayerTransition.tsx
+- [[pressOut()]] - code - src/components/MiniPlayer.tsx
 - [[reset()_1]] - code - src/components/useDraggable.ts
+- [[ring()_1]] - code - src/components/Glass.tsx
 - [[snapBack()]] - code - src/components/useDraggable.ts
+- [[solidShadow()]] - code - src/components/Glass.tsx
+- [[styles_82]] - code - src/components/MiniPlayer.tsx
 - [[targetKey()]] - code - src/components/useDraggable.ts
-- [[targetPosition()]] - code - src/components/layout.ts
 - [[useDraggable()]] - code - src/components/useDraggable.ts
-- [[useDraggable.ts]] - code - src/components/useDraggable.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,26 +41,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 85]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 2]]
-- 2 edges to [[_COMMUNITY_Community 63]]
+- 19 edges to [[_COMMUNITY_Community 25]]
+- 9 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 23]]
+- 4 edges to [[_COMMUNITY_Community 48]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 11]]
+- 3 edges to [[_COMMUNITY_Community 30]]
+- 3 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 3]]
 - 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 15]]
-- 2 edges to [[_COMMUNITY_Community 18]]
 - 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 46]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 55]]
 
 ## Top bridge nodes
-- [[useDraggable.ts]] - degree 36, connects to 16 communities
-- [[useDraggable()]] - degree 21, connects to 6 communities
-- [[dockCell()]] - degree 6, connects to 3 communities
-- [[Edge]] - degree 4, connects to 3 communities
-- [[DOCK_GAP]] - degree 3, connects to 2 communities
+- [[MiniPlayer.tsx]] - degree 30, connects to 12 communities
+- [[solidShadow()]] - degree 13, connects to 6 communities
+- [[MiniPlayer()]] - degree 12, connects to 5 communities
+- [[ArtSlab()]] - degree 10, connects to 5 communities
+- [[useDraggable()]] - degree 21, connects to 4 communities

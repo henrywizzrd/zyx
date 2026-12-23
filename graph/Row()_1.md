@@ -1,35 +1,26 @@
 ---
-source_file: "src/components/SettingsUI.tsx"
+source_file: "src/components/HomeMini.tsx"
 type: "code"
-community: "Community 1"
-location: "L49"
+community: "Community 20"
+location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_20
 ---
 
 # Row()
 
 ## Connections
-- [[AdminDeviceScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen()]] - `calls` [EXTRACTED]
-- [[AdminScreen.tsx]] - `imports` [EXTRACTED]
-- [[CartoonPane()]] - `calls` [EXTRACTED]
-- [[DockSettingsScreen()]] - `calls` [EXTRACTED]
-- [[DockSettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[ImportScreen()]] - `calls` [EXTRACTED]
-- [[ImportScreen.tsx]] - `imports` [EXTRACTED]
-- [[PopPane()]] - `calls` [EXTRACTED]
-- [[SettingsScreen()]] - `calls` [EXTRACTED]
-- [[SettingsScreen.tsx]] - `imports` [EXTRACTED]
-- [[SettingsUI.tsx]] - `contains` [EXTRACTED]
-- [[SupportScreen()]] - `calls` [EXTRACTED]
-- [[SupportScreen.tsx]] - `imports` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[EditHome()]] - `calls` [EXTRACTED]
+- [[HomeMini.tsx]] - `contains` [EXTRACTED]
+- [[Mini]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen()]] - `calls` [EXTRACTED]
-- [[ThemeStudioScreen.tsx]] - `imports` [EXTRACTED]
-- [[useTheme()]] - `calls` [EXTRACTED]
+- [[hapticSnap()]] - `indirect_call` [INFERRED]
+- [[hapticTick()]] - `indirect_call` [INFERRED]
+- [[settle()_2]] - `contains` [EXTRACTED]
+- [[topOf()]] - `calls` [EXTRACTED]
+- [[useT()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_20

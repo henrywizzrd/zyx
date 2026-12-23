@@ -1,21 +1,26 @@
 ---
 type: community
-members: 8
+members: 13
 ---
 
 # Community 125
 
-**Members:** 8 nodes
+**Members:** 13 nodes
 
 ## Members
-- [[comment()]] - code - src/components/PostCard.tsx
-- [[isPostRead()]] - code - src/data/readPosts.ts
-- [[load()]] - code - src/data/readPosts.ts
-- [[markPostRead()]] - code - src/data/readPosts.ts
-- [[openPost()]] - code - src/components/PostCard.tsx
-- [[readPosts.ts]] - code - src/data/readPosts.ts
-- [[subs_5]] - code - src/data/readPosts.ts
-- [[usePostRead()]] - code - src/data/readPosts.ts
+- [[CoverGradient]] - code - src/theme/coverGradient.ts
+- [[Rgb_1]] - code - src/theme/coverGradient.ts
+- [[accentOf()]] - code - src/theme/coverGradient.ts
+- [[cache_1]] - code - src/theme/coverGradient.ts
+- [[coverGradient()]] - code - src/theme/coverGradient.ts
+- [[coverGradient.ts]] - code - src/theme/coverGradient.ts
+- [[css()]] - code - src/theme/coverGradient.ts
+- [[f()_2]] - code - src/theme/coverGradient.ts
+- [[fromHsl()]] - code - src/theme/coverGradient.ts
+- [[gradientOf()]] - code - src/theme/coverGradient.ts
+- [[palette()]] - code - src/theme/coverGradient.ts
+- [[toHsl()]] - code - src/theme/coverGradient.ts
+- [[useCoverGradient()]] - code - src/theme/coverGradient.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -25,15 +30,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 81]]
 
 ## Top bridge nodes
-- [[readPosts.ts]] - degree 10, connects to 5 communities
-- [[markPostRead()]] - degree 6, connects to 2 communities
-- [[isPostRead()]] - degree 6, connects to 1 community
-- [[comment()]] - degree 4, connects to 1 community
-- [[load()]] - degree 4, connects to 1 community
+- [[coverGradient.ts]] - degree 17, connects to 6 communities
+- [[CoverGradient]] - degree 4, connects to 3 communities
+- [[useCoverGradient()]] - degree 6, connects to 2 communities
+- [[coverGradient()]] - degree 5, connects to 2 communities

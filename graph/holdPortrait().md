@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/images.ts"
 type: "code"
-community: "Community 71"
-location: "L7"
+community: "Community 11"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_71
+  - community/Community_11
 ---
 
 # holdPortrait()
@@ -15,9 +15,9 @@ tags:
 - [[EditProfileScreen.tsx]] - `imports` [EXTRACTED]
 - [[LibraryScreen.tsx]] - `imports` [EXTRACTED]
 - [[images.ts]] - `contains` [EXTRACTED]
-- [[pick()_9]] - `calls` [EXTRACTED]
+- [[keepUpright()]] - `calls` [EXTRACTED]
+- [[pick()_2]] - `calls` [EXTRACTED]
 - [[pickSquareImage()]] - `calls` [EXTRACTED]
-- [[ref_expo_screen_orientation]] - `imports_from` [EXTRACTED]
-- [[run()_2]] - `calls` [EXTRACTED]
+- [[run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_71
+#graphify/code #graphify/EXTRACTED #community/Community_11

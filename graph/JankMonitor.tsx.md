@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/JankMonitor.tsx"
 type: "code"
-community: "Community 36"
+community: "Community 71"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_71
 ---
 
 # JankMonitor.tsx
@@ -46,7 +46,7 @@ tags:
 - [[marks_1]] - `contains` [EXTRACTED]
 - [[noteBlurMotion()]] - `imports` [EXTRACTED]
 - [[perfFlush()]] - `contains` [EXTRACTED]
-- [[recent()]] - `contains` [EXTRACTED]
+- [[recent()_1]] - `contains` [EXTRACTED]
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[ref_react_native_reanimated]] - `imports_from` [EXTRACTED]
@@ -58,4 +58,4 @@ tags:
 - [[wakeTimers()]] - `imports` [EXTRACTED]
 - [[winStart]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_71

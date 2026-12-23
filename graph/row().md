@@ -1,20 +1,18 @@
 ---
-source_file: "src/components/PostComposer.tsx"
+source_file: "src/components/AccountDrawer.tsx"
 type: "code"
-community: "Community 0"
-location: "L232"
+community: "Community 12"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_12
 ---
 
 # row()
 
 ## Connections
-- [[AttachPicker()]] - `contains` [EXTRACTED]
-- [[AttachThumb()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[AccountDrawer()]] - `contains` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_12

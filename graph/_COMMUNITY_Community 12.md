@@ -1,83 +1,71 @@
 ---
 type: community
-members: 70
+members: 58
 ---
 
 # Community 12
 
-**Members:** 70 nodes
+**Members:** 58 nodes
 
 ## Members
-- [[ALL_ON]] - code - src/debug/vinylFlags.ts
-- [[DAILY]] - code - src/data/blackbox.ts
-- [[DayHealth]] - code - src/data/deviceReport.ts
-- [[DayMeta]] - code - src/data/applog.ts
-- [[DeviceInfo]] - code - src/data/logShare.ts
-- [[EMPTY]] - code - src/screens/LogScreen.tsx
-- [[FILTERS]] - code - src/screens/LogScreen.tsx
-- [[Filter]] - code - src/screens/LogScreen.tsx
-- [[Flags]] - code - src/debug/vinylFlags.ts
-- [[KEEP_DAYS]] - code - src/data/applog.ts
-- [[LogLine]] - code - src/data/applog.ts
-- [[LogScreen()]] - code - src/screens/LogScreen.tsx
-- [[LogScreen.tsx]] - code - src/screens/LogScreen.tsx
-- [[LogTag]] - code - src/data/applog.ts
-- [[SAMPLE_RATE]] - code - src/data/blackbox.ts
-- [[SendResult]] - code - src/data/logShare.ts
-- [[TAG_COLOR]] - code - src/screens/LogScreen.tsx
-- [[VINYL_FLAGS]] - code - src/debug/vinylFlags.ts
-- [[VinylFlag]] - code - src/debug/vinylFlags.ts
-- [[blackBoxSnapshot()]] - code - src/data/blackbox.ts
-- [[blackbox.ts]] - code - src/data/blackbox.ts
-- [[channel.ts]] - code - src/data/channel.ts
-- [[copyDay()]] - code - src/data/logShare.ts
-- [[crashReports.ts]] - code - src/data/crashReports.ts
-- [[crashReportsOn()]] - code - src/data/crashReports.ts
-- [[dayLabel()]] - code - src/screens/LogScreen.tsx
-- [[dayText()]] - code - src/data/logShare.ts
-- [[deviceId()]] - code - src/data/logShare.ts
-- [[deviceInfo()]] - code - src/data/logShare.ts
-- [[deviceReport.ts]] - code - src/data/deviceReport.ts
-- [[flags_2]] - code - src/debug/vinylFlags.ts
-- [[fmtTime()]] - code - src/data/applog.ts
-- [[getDayLines()]] - code - src/data/applog.ts
-- [[initSentry()]] - code - src/sentry.ts
-- [[installDeviceReport()]] - code - src/data/deviceReport.ts
-- [[isStableBuild()]] - code - src/data/channel.ts
-- [[label()]] - code - src/screens/LogScreen.tsx
-- [[lastSent]] - code - src/data/blackbox.ts
-- [[listLogDays()]] - code - src/data/applog.ts
-- [[logShare.ts]] - code - src/data/logShare.ts
-- [[logToText()]] - code - src/data/applog.ts
-- [[openSend()]] - code - src/screens/LogScreen.tsx
-- [[pad()]] - code - src/data/applog.ts
-- [[ref_expo_constants]] - concept
-- [[ref_expo_updates]] - concept
-- [[ref_sentry_react_native]] - concept
-- [[renderItem()]] - code - src/screens/LogScreen.tsx
-- [[reportDevice()]] - code - src/data/deviceReport.ts
-- [[reportPreviousRun()]] - code - src/data/blackbox.ts
-- [[resetVinylFlags()]] - code - src/debug/vinylFlags.ts
-- [[safeGet()]] - code - src/debug/vinylFlags.ts
-- [[sb()_3]] - code - src/data/deviceReport.ts
-- [[scrubLog()]] - code - src/data/blackbox.ts
-- [[send()_2]] - code - src/data/blackbox.ts
-- [[sendDayFile()]] - code - src/data/logShare.ts
-- [[sendDayToDeveloper()]] - code - src/data/logShare.ts
-- [[sentry.ts]] - code - src/sentry.ts
-- [[setCrashReports()]] - code - src/data/crashReports.ts
-- [[setDay()]] - code - src/screens/LogScreen.tsx
-- [[setView()]] - code - src/screens/LogScreen.tsx
-- [[setVinylFlag()]] - code - src/debug/vinylFlags.ts
-- [[share()]] - code - src/screens/LogScreen.tsx
-- [[skipReport()]] - code - src/data/blackbox.ts
-- [[styles_21]] - code - src/screens/LogScreen.tsx
-- [[subs_3]] - code - src/data/crashReports.ts
-- [[subs_4]] - code - src/debug/vinylFlags.ts
-- [[summariseDay()]] - code - src/data/deviceReport.ts
-- [[useCrashReports()]] - code - src/data/crashReports.ts
-- [[useVersionText()]] - code - src/screens/SettingsScreen.tsx
-- [[vinylFlags.ts]] - code - src/debug/vinylFlags.ts
+- [[AccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[AccountDrawer.tsx]] - code - src/components/AccountDrawer.tsx
+- [[AvatarFrame()]] - code - src/components/AvatarFrame.tsx
+- [[BORDER_COLORS]] - code - src/components/StreakAvatar.tsx
+- [[BordersScreen()]] - code - src/screens/BordersScreen.tsx
+- [[BordersScreen.tsx]] - code - src/screens/BordersScreen.tsx
+- [[Box()]] - code - src/components/drawer/visuals.tsx
+- [[CLUSTER_H]] - code - src/components/TopCluster.tsx
+- [[CLUSTER_W]] - code - src/components/TopCluster.tsx
+- [[Count()_1]] - code - src/components/Count.tsx
+- [[Count.tsx]] - code - src/components/Count.tsx
+- [[DOT_WELL_DARK]] - code - src/components/AccountDrawer.tsx
+- [[GlassNow()]] - code - src/components/Glass.tsx
+- [[HistoryVisual()]] - code - src/components/drawer/visuals.tsx
+- [[HomeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[Icon]] - code - src/components/AccountDrawer.tsx
+- [[ImportVisual()]] - code - src/components/drawer/visuals.tsx
+- [[LibraryCornerPill()]] - code - src/components/kit/LibrarySwitch.tsx
+- [[Pic()_1]] - code - src/components/drawer/visuals.tsx
+- [[PlacesVisual]] - code - src/components/drawer/visuals.tsx
+- [[RingAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar()]] - code - src/components/StreakAvatar.tsx
+- [[StreakAvatar.tsx]] - code - src/components/StreakAvatar.tsx
+- [[Sweep()]] - code - src/components/AccountDrawer.tsx
+- [[ThemeVisual()]] - code - src/components/drawer/visuals.tsx
+- [[TopCluster()]] - code - src/components/TopCluster.tsx
+- [[TopCluster.tsx]] - code - src/components/TopCluster.tsx
+- [[VisualLook]] - code - src/components/drawer/visuals.tsx
+- [[close()]] - code - src/components/AccountDrawer.tsx
+- [[drawerDim]] - code - src/components/AccountDrawer.tsx
+- [[drawerShift]] - code - src/components/AccountDrawer.tsx
+- [[finish()]] - code - src/components/AccountDrawer.tsx
+- [[go()]] - code - src/components/AccountDrawer.tsx
+- [[hasAppleGlass]] - code - src/components/Glass.tsx
+- [[isPremiumFrame()]] - code - src/data/frames.ts
+- [[noteStreak()]] - code - src/data/alexEyes.ts
+- [[onDeactivate()]] - code - src/components/AccountDrawer.tsx
+- [[onUpdate()]] - code - src/components/AccountDrawer.tsx
+- [[openAccountDrawer()]] - code - src/components/AccountDrawer.tsx
+- [[ownedFrames()]] - code - src/data/frames.ts
+- [[pushSubs]] - code - src/components/AccountDrawer.tsx
+- [[rise()]] - code - src/components/Count.tsx
+- [[row()]] - code - src/components/AccountDrawer.tsx
+- [[see()]] - code - src/components/AccountDrawer.tsx
+- [[startNotificationWatch()]] - code - src/data/notifications.ts
+- [[styles_3]] - code - src/components/AccountDrawer.tsx
+- [[styles_4]] - code - src/components/StreakAvatar.tsx
+- [[styles_5]] - code - src/components/TopCluster.tsx
+- [[styles_6]] - code - src/screens/BordersScreen.tsx
+- [[subs_4]] - code - src/components/AccountDrawer.tsx
+- [[useAccountMenu()]] - code - src/components/TopCluster.tsx
+- [[useCountry()]] - code - src/data/country.ts
+- [[useFrame()_1]] - code - src/data/frames.ts
+- [[useProfile()]] - code - src/data/profile.ts
+- [[useStreak()]] - code - src/data/streak.ts
+- [[useUnreadCount()]] - code - src/data/notifications.ts
+- [[visuals.tsx]] - code - src/components/drawer/visuals.tsx
+- [[wearFrame()]] - code - src/data/frames.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,28 +75,59 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 36 edges to [[_COMMUNITY_Community 51]]
-- 26 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 13 edges to [[_COMMUNITY_Community 1]]
-- 11 edges to [[_COMMUNITY_Community 49]]
-- 11 edges to [[_COMMUNITY_Community 47]]
-- 10 edges to [[_COMMUNITY_Community 54]]
-- 6 edges to [[_COMMUNITY_Community 5]]
+- 17 edges to [[_COMMUNITY_Community 5]]
+- 17 edges to [[_COMMUNITY_Community 11]]
+- 16 edges to [[_COMMUNITY_Community 23]]
+- 16 edges to [[_COMMUNITY_Community 20]]
+- 15 edges to [[_COMMUNITY_Community 3]]
+- 15 edges to [[_COMMUNITY_Community 30]]
+- 13 edges to [[_COMMUNITY_Community 73]]
+- 13 edges to [[_COMMUNITY_Community 42]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 10 edges to [[_COMMUNITY_Community 8]]
+- 9 edges to [[_COMMUNITY_Community 37]]
+- 8 edges to [[_COMMUNITY_Community 57]]
+- 8 edges to [[_COMMUNITY_Community 34]]
+- 7 edges to [[_COMMUNITY_Community 56]]
+- 7 edges to [[_COMMUNITY_Community 129]]
+- 6 edges to [[_COMMUNITY_Community 68]]
+- 6 edges to [[_COMMUNITY_Community 14]]
+- 6 edges to [[_COMMUNITY_Community 38]]
 - 6 edges to [[_COMMUNITY_Community 36]]
-- 4 edges to [[_COMMUNITY_Community 3]]
-- 4 edges to [[_COMMUNITY_Community 40]]
-- 3 edges to [[_COMMUNITY_Community 78]]
-- 3 edges to [[_COMMUNITY_Community 2]]
-- 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 5 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 62]]
+- 4 edges to [[_COMMUNITY_Community 33]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 41]]
+- 3 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 132]]
+- 2 edges to [[_COMMUNITY_Community 85]]
+- 2 edges to [[_COMMUNITY_Community 25]]
+- 2 edges to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 78]]
 - 1 edge to [[_COMMUNITY_Community 15]]
-- 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 9]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 49]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 124]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 75]]
 
 ## Top bridge nodes
-- [[LogScreen.tsx]] - degree 72, connects to 13 communities
-- [[LogScreen()]] - degree 37, connects to 8 communities
-- [[vinylFlags.ts]] - degree 19, connects to 8 communities
-- [[deviceReport.ts]] - degree 22, connects to 6 communities
-- [[logShare.ts]] - degree 22, connects to 6 communities
+- [[AccountDrawer.tsx]] - degree 80, connects to 30 communities
+- [[BordersScreen.tsx]] - degree 45, connects to 19 communities
+- [[StreakAvatar.tsx]] - degree 44, connects to 18 communities
+- [[useProfile()]] - degree 41, connects to 15 communities
+- [[AccountDrawer()]] - degree 39, connects to 13 communities

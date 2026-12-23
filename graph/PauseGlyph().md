@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/PlayerIcons.tsx"
 type: "code"
-community: "Community 57"
+community: "Community 18"
 location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_18
 ---
 
 # PauseGlyph()
@@ -17,4 +17,4 @@ tags:
 - [[Shape()]] - `calls` [EXTRACTED]
 - [[bar()_2]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_18

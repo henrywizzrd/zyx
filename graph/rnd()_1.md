@@ -1,24 +1,21 @@
 ---
-source_file: "src/theme/effects/Ambient.tsx"
+source_file: "src/theme/effects/EffectOverlay.tsx"
 type: "code"
-community: "Community 38"
-location: "L324"
+community: "Community 67"
+location: "L41"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_67
 ---
 
 # rnd()
 
 ## Connections
-- [[Ambient.tsx]] - `contains` [EXTRACTED]
-- [[CoffeeBeans()]] - `calls` [EXTRACTED]
-- [[LeafCanvas()]] - `calls` [EXTRACTED]
-- [[MeteorShower()]] - `calls` [EXTRACTED]
-- [[OceanCanvas()]] - `calls` [EXTRACTED]
-- [[SakuraPetals()]] - `calls` [EXTRACTED]
-- [[SnowCanvas()]] - `calls` [EXTRACTED]
-- [[StarryDrift()]] - `calls` [EXTRACTED]
+- [[EffectOverlay.tsx]] - `contains` [EXTRACTED]
+- [[makeBubbles()]] - `calls` [EXTRACTED]
+- [[makeFlakes()]] - `calls` [EXTRACTED]
+- [[makeLeaves()]] - `calls` [EXTRACTED]
+- [[makeSplash()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_67

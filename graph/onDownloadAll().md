@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/CollectionScreen.tsx"
 type: "code"
-community: "Community 39"
+community: "Community 44"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_44
 ---
 
 # onDownloadAll()
@@ -17,4 +17,4 @@ tags:
 - [[downloadAll()]] - `calls` [EXTRACTED]
 - [[removeAll()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_44

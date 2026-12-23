@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/leaves.ts"
 type: "code"
-community: "Community 121"
+community: "Community 141"
 location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_141
 ---
 
 # LEAF_COLORS
@@ -16,4 +16,4 @@ tags:
 - [[EffectOverlay.tsx]] - `imports` [EXTRACTED]
 - [[leaves.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_141

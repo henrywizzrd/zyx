@@ -1,20 +1,20 @@
 ---
-source_file: "src/player/crossfade.ts"
+source_file: "src/nav/upright.ts"
 type: "code"
-community: "Community 33"
-location: "L18"
+community: "Community 11"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_11
 ---
 
 # apply()
 
 ## Connections
-- [[audio()]] - `calls` [EXTRACTED]
-- [[clean()_2]] - `calls` [EXTRACTED]
-- [[crossfade.ts]] - `contains` [EXTRACTED]
-- [[setCrossfade()]] - `calls` [EXTRACTED]
+- [[keepUpright()]] - `calls` [EXTRACTED]
+- [[letTurn()]] - `calls` [EXTRACTED]
+- [[ref_expo_screen_orientation]] - `imports_from` [EXTRACTED]
+- [[upright.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_33
+#graphify/code #graphify/EXTRACTED #community/Community_11

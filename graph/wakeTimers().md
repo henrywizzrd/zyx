@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/jsTimers.ts"
 type: "code"
-community: "Community 36"
+community: "Community 71"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_71
 ---
 
 # wakeTimers()
@@ -19,4 +19,4 @@ tags:
 - [[jsTimers.ts]] - `contains` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_36
+#graphify/code #graphify/EXTRACTED #community/Community_71

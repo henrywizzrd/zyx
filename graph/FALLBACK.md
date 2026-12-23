@@ -1,17 +1,17 @@
 ---
-source_file: "src/components/DockIcons.tsx"
+source_file: "src/screens/VinylPlayer.tsx"
 type: "code"
-community: "Community 103"
-location: "L66"
+community: "Community 18"
+location: "L807"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_18
 ---
 
 # FALLBACK
 
 ## Connections
-- [[DockIcons.tsx]] - `contains` [EXTRACTED]
+- [[VinylPlayer.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/presence.ts"
+source_file: "src/data/alexEyes.ts"
 type: "code"
-community: "Community 96"
+community: "Community 98"
 location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_98
 ---
 
 # subs
 
 ## Connections
-- [[presence.ts]] - `contains` [EXTRACTED]
+- [[alexEyes.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_98

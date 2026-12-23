@@ -1,68 +1,65 @@
 ---
 type: community
-members: 55
+members: 52
 ---
 
 # Community 24
 
-**Members:** 55 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[dot-onPress()_5]] - code - src/components/kit/Popup.tsx
-- [[dot-run()_1]] - code - src/components/CenterMenu.tsx
-- [[Btn_1]] - code - src/components/kit/Popup.tsx
-- [[CenterItem]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu()]] - code - src/components/CenterMenu.tsx
-- [[CenterMenu.tsx]] - code - src/components/CenterMenu.tsx
-- [[CountryPicker()]] - code - src/components/CountryPicker.tsx
-- [[CountryPicker.tsx]] - code - src/components/CountryPicker.tsx
-- [[EndLivePopup()]] - code - src/screens/RoomScreen.tsx
-- [[InputBody()]] - code - src/components/ActionSheet.tsx
-- [[Me]] - code - src/components/CenterMenu.tsx
-- [[PATCH_1]] - code - src/components/kit/Popup.tsx
-- [[Picker()]] - code - src/components/CountryPicker.tsx
-- [[Piece()]] - code - src/components/kit/Popup.tsx
-- [[PopButtons()]] - code - src/components/kit/Popup.tsx
-- [[PopCovers()]] - code - src/components/kit/Popup.tsx
-- [[PopFace()]] - code - src/components/kit/Popup.tsx
-- [[PopHero()]] - code - src/components/kit/Popup.tsx
-- [[PopRow()_1]] - code - src/components/kit/Popup.tsx
-- [[PopTitle()]] - code - src/components/kit/Popup.tsx
-- [[Popup.tsx]] - code - src/components/kit/Popup.tsx
-- [[PopupSheet()]] - code - src/components/kit/Popup.tsx
-- [[QrCard()]] - code - src/components/QrSheet.tsx
-- [[QrSheet.tsx]] - code - src/components/QrSheet.tsx
-- [[QrSheetHost()]] - code - src/components/QrSheet.tsx
-- [[SPRING_2]] - code - src/components/kit/Popup.tsx
-- [[Tick()]] - code - src/components/kit/Popup.tsx
-- [[add()_1]] - code - src/components/QrSheet.tsx
-- [[back()_1]] - code - src/components/QrSheet.tsx
-- [[clear()_1]] - code - src/components/kit/Popup.tsx
-- [[close()]] - code - src/components/kit/Popup.tsx
-- [[copy()]] - code - src/components/QrSheet.tsx
-- [[countryPicked()]] - code - src/data/country.ts
-- [[done()_1]] - code - src/components/kit/Popup.tsx
-- [[find()]] - code - src/components/QrSheet.tsx
-- [[fold()]] - code - src/components/CountryPicker.tsx
-- [[gone()]] - code - src/components/kit/Popup.tsx
-- [[leave()]] - code - src/components/kit/Popup.tsx
-- [[menu()]] - code - src/components/PostCard.tsx
-- [[middle()]] - code - src/components/kit/Popup.tsx
-- [[ref_expo_clipboard]] - concept
-- [[ref_react_native_qrcode_svg]] - concept
-- [[renderHead()]] - code - src/components/ActionSheet.tsx
-- [[scanQr()]] - code - src/components/QrSheet.tsx
-- [[set()_1]] - code - src/components/QrSheet.tsx
-- [[setQrScanner()]] - code - src/components/QrSheet.tsx
-- [[share()_1]] - code - src/components/QrSheet.tsx
-- [[styles_49]] - code - src/components/CountryPicker.tsx
-- [[styles_50]] - code - src/components/kit/Popup.tsx
-- [[submit()]] - code - src/components/ActionSheet.tsx
-- [[subs_7]] - code - src/components/QrSheet.tsx
-- [[swiped()]] - code - src/components/kit/Popup.tsx
-- [[useCountry()]] - code - src/data/country.ts
-- [[useOpen()_1]] - code - src/components/QrSheet.tsx
-- [[usePopLook()]] - code - src/components/kit/Popup.tsx
+- [[AGE_GROUPS]] - code - src/data/about.ts
+- [[About]] - code - src/data/about.ts
+- [[AboutFlow()]] - code - src/screens/onboarding/Flow.tsx
+- [[AboutStep]] - code - src/screens/onboarding/Flow.tsx
+- [[AgeGroup]] - code - src/data/about.ts
+- [[AuthGate()]] - code - src/screens/AuthGate.tsx
+- [[AuthGate.tsx]] - code - src/screens/AuthGate.tsx
+- [[BY_CODE]] - code - src/data/country.ts
+- [[COUNTRIES]] - code - src/data/country.ts
+- [[Cta()]] - code - src/screens/onboarding/Flow.tsx
+- [[DotChoice()]] - code - src/screens/onboarding/kit.tsx
+- [[DotPill()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTitle()]] - code - src/screens/onboarding/kit.tsx
+- [[DotTray()]] - code - src/screens/onboarding/kit.tsx
+- [[ENGLISH_HOME]] - code - src/data/country.ts
+- [[Flow.tsx]] - code - src/screens/onboarding/Flow.tsx
+- [[FlowTop()]] - code - src/screens/onboarding/Flow.tsx
+- [[LanguageStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[OCCUPATIONS]] - code - src/data/about.ts
+- [[OLD_REGIONS]] - code - src/data/country.ts
+- [[Occupation]] - code - src/data/about.ts
+- [[SUPPORTED]] - code - src/theme/deviceRegion.ts
+- [[Stage_1]] - code - src/screens/AuthGate.tsx
+- [[TextInput()]] - code - src/components/T.tsx
+- [[WelcomeFrame()]] - code - src/screens/onboarding/Onboarding.tsx
+- [[WelcomeStep()]] - code - src/screens/onboarding/Flow.tsx
+- [[about.ts]] - code - src/data/about.ts
+- [[country.ts]] - code - src/data/country.ts
+- [[countryName()]] - code - src/data/country.ts
+- [[deviceCountry()]] - code - src/theme/deviceRegion.ts
+- [[deviceLanguage()]] - code - src/screens/onboarding/Flow.tsx
+- [[deviceRegion.ts]] - code - src/theme/deviceRegion.ts
+- [[deviceTrendingRegion()]] - code - src/theme/deviceRegion.ts
+- [[dotText()]] - code - src/screens/onboarding/kit.tsx
+- [[field()_1]] - code - src/screens/AuthScreen.tsx
+- [[finish()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[fold()_1]] - code - src/screens/onboarding/Flow.tsx
+- [[getAbout()]] - code - src/data/about.ts
+- [[getCountry()]] - code - src/data/country.ts
+- [[move()]] - code - src/screens/onboarding/Flow.tsx
+- [[picked]] - code - src/data/country.ts
+- [[previewWelcome()]] - code - src/screens/AuthGate.tsx
+- [[pullAbout()]] - code - src/data/about.ts
+- [[pushAbout()]] - code - src/data/about.ts
+- [[saveAbout()]] - code - src/data/about.ts
+- [[sb()_6]] - code - src/data/about.ts
+- [[setCountry()]] - code - src/data/country.ts
+- [[styles_31]] - code - src/screens/onboarding/Flow.tsx
+- [[subs_9]] - code - src/data/country.ts
+- [[useAboutDone()]] - code - src/data/about.ts
+- [[useDot()]] - code - src/screens/onboarding/kit.tsx
+- [[useWelcomeScale()]] - code - src/screens/onboarding/Onboarding.tsx
 
 ## Live Query (requires Dataview plugin)
 
@@ -72,42 +69,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 38 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 26]]
-- 19 edges to [[_COMMUNITY_Community 3]]
-- 13 edges to [[_COMMUNITY_Community 32]]
-- 12 edges to [[_COMMUNITY_Community 25]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 9]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 6 edges to [[_COMMUNITY_Community 14]]
-- 5 edges to [[_COMMUNITY_Community 1]]
-- 5 edges to [[_COMMUNITY_Community 67]]
-- 4 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 38]]
-- 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 50]]
+- 23 edges to [[_COMMUNITY_Community 47]]
+- 13 edges to [[_COMMUNITY_Community 101]]
+- 12 edges to [[_COMMUNITY_Community 5]]
+- 10 edges to [[_COMMUNITY_Community 57]]
+- 10 edges to [[_COMMUNITY_Community 74]]
+- 9 edges to [[_COMMUNITY_Community 1]]
+- 9 edges to [[_COMMUNITY_Community 8]]
+- 8 edges to [[_COMMUNITY_Community 11]]
+- 8 edges to [[_COMMUNITY_Community 68]]
+- 8 edges to [[_COMMUNITY_Community 23]]
+- 6 edges to [[_COMMUNITY_Community 27]]
+- 6 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 20]]
+- 4 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 106]]
+- 3 edges to [[_COMMUNITY_Community 12]]
 - 3 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 81]]
-- 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 11]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 91]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 51]]
+- 3 edges to [[_COMMUNITY_Community 88]]
+- 3 edges to [[_COMMUNITY_Community 122]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 40]]
+- 2 edges to [[_COMMUNITY_Community 72]]
+- 2 edges to [[_COMMUNITY_Community 52]]
+- 2 edges to [[_COMMUNITY_Community 41]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 152]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 15]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 132]]
+- 1 edge to [[_COMMUNITY_Community 14]]
 
 ## Top bridge nodes
-- [[Popup.tsx]] - degree 61, connects to 18 communities
-- [[QrSheet.tsx]] - degree 41, connects to 12 communities
-- [[CountryPicker.tsx]] - degree 26, connects to 7 communities
-- [[PopupSheet()]] - degree 22, connects to 7 communities
-- [[CenterMenu.tsx]] - degree 19, connects to 7 communities
+- [[TextInput()]] - degree 46, connects to 24 communities
+- [[Flow.tsx]] - degree 49, connects to 14 communities
+- [[AuthGate.tsx]] - degree 29, connects to 11 communities
+- [[country.ts]] - degree 28, connects to 9 communities
+- [[about.ts]] - degree 23, connects to 6 communities

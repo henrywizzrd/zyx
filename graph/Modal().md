@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/kit/Modal.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 43"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_43
 ---
 
 # Modal()
@@ -56,4 +56,4 @@ tags:
 - [[Sheet()_1]] - `calls` [EXTRACTED]
 - [[windowUp()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_43

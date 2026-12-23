@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/skin.ts"
 type: "code"
-community: "Community 9"
+community: "Community 36"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_36
 ---
 
 # skinMode
@@ -63,4 +63,4 @@ tags:
 - [[skin.ts]] - `contains` [EXTRACTED]
 - [[toonCover.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_36

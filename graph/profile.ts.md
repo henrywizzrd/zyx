@@ -1,12 +1,12 @@
 ---
 source_file: "src/data/profile.ts"
 type: "code"
-community: "Community 49"
+community: "Community 11"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_49
+  - community/Community_11
 ---
 
 # profile.ts
@@ -20,7 +20,7 @@ tags:
 - [[CoverTone]] - `contains` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[CropRect_1]] - `contains` [EXTRACTED]
+- [[CropRect]] - `contains` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FollowRow.tsx]] - `imports_from` [EXTRACTED]
 - [[ImageSlot]] - `contains` [EXTRACTED]
@@ -65,7 +65,7 @@ tags:
 - [[removeRemote()]] - `contains` [EXTRACTED]
 - [[saveCroppedCover()]] - `contains` [EXTRACTED]
 - [[saveImage()]] - `contains` [EXTRACTED]
-- [[sb()_6]] - `contains` [EXTRACTED]
+- [[sb()_2]] - `contains` [EXTRACTED]
 - [[syncProfile()]] - `contains` [EXTRACTED]
 - [[toRow()]] - `contains` [EXTRACTED]
 - [[updateProfile()]] - `contains` [EXTRACTED]
@@ -75,4 +75,4 @@ tags:
 - [[useProfileSyncError()]] - `contains` [EXTRACTED]
 - [[writeLocal()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_49
+#graphify/code #graphify/EXTRACTED #community/Community_11

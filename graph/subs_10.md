@@ -1,17 +1,17 @@
 ---
-source_file: "src/data/frames.ts"
+source_file: "src/components/QrSheet.tsx"
 type: "code"
-community: "Community 37"
-location: "L142"
+community: "Community 3"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_3
 ---
 
 # subs
 
 ## Connections
-- [[frames.ts]] - `contains` [EXTRACTED]
+- [[QrSheet.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_3

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 41
+members: 39
 ---
 
 # Community 37
 
-**Members:** 41 nodes
+**Members:** 39 nodes
 
 ## Members
 - [[CardFrame]] - code - src/data/frames.ts
@@ -14,14 +14,12 @@ members: 41
 - [[FREE_FRAMES]] - code - src/data/frames.ts
 - [[FrameFx]] - code - src/data/frames.ts
 - [[IMG]] - code - src/data/frames.ts
+- [[IS_LAB]] - code - src/data/variant.ts
 - [[PREMIUM_FRAMES]] - code - src/data/frames.ts
 - [[WHITE_ROSE_CARD]] - code - src/data/frameLayers.ts
 - [[WHITE_ROSE_LAYERS]] - code - src/data/frameLayers.ts
 - [[current_1]] - code - src/data/frames.ts
-- [[frameScale()]] - code - src/data/frames.ts
 - [[frames.ts]] - code - src/data/frames.ts
-- [[isPremiumFrame()]] - code - src/data/frames.ts
-- [[ownedFrames()]] - code - src/data/frames.ts
 - [[ref_assets_frames_christmas_216_webp]] - concept
 - [[ref_assets_frames_christmas_486_webp]] - concept
 - [[ref_assets_frames_christmas_bell0_webp]] - concept
@@ -47,8 +45,8 @@ members: 41
 - [[ref_assets_frames_sakura_breeze_432_webp]] - concept
 - [[ref_assets_frames_white_rose_216_webp]] - concept
 - [[ref_assets_frames_white_rose_486_webp]] - concept
-- [[subs_10]] - code - src/data/frames.ts
-- [[wearFrame()]] - code - src/data/frames.ts
+- [[subs_14]] - code - src/data/frames.ts
+- [[variant.ts]] - code - src/data/variant.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -58,22 +56,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 9]]
-- 10 edges to [[_COMMUNITY_Community 70]]
-- 7 edges to [[_COMMUNITY_Community 84]]
-- 4 edges to [[_COMMUNITY_Community 75]]
-- 3 edges to [[_COMMUNITY_Community 49]]
-- 3 edges to [[_COMMUNITY_Community 10]]
-- 2 edges to [[_COMMUNITY_Community 47]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 1 edge to [[_COMMUNITY_Community 25]]
-- 1 edge to [[_COMMUNITY_Community 55]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 9 edges to [[_COMMUNITY_Community 62]]
+- 9 edges to [[_COMMUNITY_Community 12]]
+- 8 edges to [[_COMMUNITY_Community 59]]
+- 3 edges to [[_COMMUNITY_Community 2]]
+- 2 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 3]]
+- 1 edge to [[_COMMUNITY_Community 34]]
 
 ## Top bridge nodes
-- [[frames.ts]] - degree 69, connects to 12 communities
-- [[isPremiumFrame()]] - degree 7, connects to 2 communities
-- [[frameScale()]] - degree 5, connects to 2 communities
-- [[ownedFrames()]] - degree 5, connects to 2 communities
-- [[wearFrame()]] - degree 4, connects to 2 communities
+- [[frames.ts]] - degree 69, connects to 10 communities
+- [[variant.ts]] - degree 6, connects to 4 communities
+- [[IS_LAB]] - degree 6, connects to 4 communities
+- [[WHITE_ROSE_CARD]] - degree 2, connects to 1 community
+- [[WHITE_ROSE_LAYERS]] - degree 2, connects to 1 community

@@ -1,17 +1,19 @@
 ---
-source_file: "src/screens/NowPlayingScreen.tsx"
+source_file: "src/player/looks.ts"
 type: "code"
-community: "Community 15"
-location: "L285"
+community: "Community 6"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_15
+  - community/Community_6
 ---
 
 # LOOK_NAME
 
 ## Connections
-- [[NowPlayingScreen.tsx]] - `contains` [EXTRACTED]
+- [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
+- [[SettingsLook.tsx]] - `imports` [EXTRACTED]
+- [[looks.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_15
+#graphify/code #graphify/EXTRACTED #community/Community_6

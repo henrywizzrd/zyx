@@ -12,7 +12,7 @@ tags:
 # afterMerge()
 
 ## Connections
-- [[finish()_5]] - `calls` [EXTRACTED]
+- [[finish()_4]] - `calls` [EXTRACTED]
 - [[useDraggable()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_69

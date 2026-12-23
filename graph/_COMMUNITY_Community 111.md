@@ -1,24 +1,28 @@
 ---
 type: community
-members: 11
+members: 15
 ---
 
 # Community 111
 
-**Members:** 11 nodes
+**Members:** 15 nodes
 
 ## Members
-- [[Donation]] - code - src/data/donations.ts
-- [[Milestone]] - code - src/data/donations.ts
-- [[TopDonor]] - code - src/data/donations.ts
-- [[build()]] - code - src/data/donations.ts
-- [[donations.ts]] - code - src/data/donations.ts
-- [[fetchFunding()]] - code - src/data/donations.ts
-- [[num()]] - code - src/data/donations.ts
-- [[opt()]] - code - src/data/donations.ts
-- [[readFundingCache()]] - code - src/data/donations.ts
-- [[sb()_2]] - code - src/data/donations.ts
-- [[useFunding()]] - code - src/screens/SettingsScreen.tsx
+- [[011_player_wanted.sql]] - code - supabase/011_player_wanted.sql
+- [[013_log_limits.sql]] - code - supabase/013_log_limits.sql
+- [[025_player_wanted_light.sql]] - code - supabase/025_player_wanted_light.sql
+- [[cron.job]] - code
+- [[device_health]] - code
+- [[device_logs]] - code
+- [[device_logs_player_wanted]] - code - supabase/025_player_wanted_light.sql
+- [[player_wanted_seen_last_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.device_logs]] - code
+- [[public.note_player_wanted()]] - code - supabase/025_player_wanted_light.sql
+- [[public.player_wanted]] - code - supabase/011_player_wanted.sql
+- [[public.player_wanted_seen]] - code - supabase/025_player_wanted_light.sql
+- [[public.refresh_player_wanted()]] - code - supabase/011_player_wanted.sql
+- [[public.refresh_player_wanted()_1]] - code - supabase/025_player_wanted_light.sql
+- [[public.upload_problem_log()]] - code - supabase/013_log_limits.sql
 
 ## Live Query (requires Dataview plugin)
 
@@ -28,15 +32,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 126]]
+- 1 edge to [[_COMMUNITY_Community 31]]
 
 ## Top bridge nodes
-- [[donations.ts]] - degree 15, connects to 4 communities
-- [[fetchFunding()]] - degree 10, connects to 2 communities
-- [[readFundingCache()]] - degree 6, connects to 2 communities
-- [[useFunding()]] - degree 4, connects to 1 community
-- [[sb()_2]] - degree 3, connects to 1 community
+- [[public.note_player_wanted()]] - degree 6, connects to 2 communities

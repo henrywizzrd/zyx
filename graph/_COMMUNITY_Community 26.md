@@ -1,66 +1,63 @@
 ---
 type: community
-members: 53
+members: 50
 ---
 
 # Community 26
 
-**Members:** 53 nodes
+**Members:** 50 nodes
 
 ## Members
-- [[dot-body()]] - code - src/components/ActionSheet.tsx
-- [[dot-onKeep()]] - code - src/components/ActionSheet.tsx
-- [[dot-onOk()]] - code - src/components/ActionSheet.tsx
-- [[dot-onSubmit()]] - code - src/components/ActionSheet.tsx
-- [[dot-openActions()]] - code - src/components/ActionSheet.tsx
-- [[dot-openConfirm()]] - code - src/components/ActionSheet.tsx
-- [[dot-openCustom()]] - code - src/components/ActionSheet.tsx
-- [[dot-openInput()]] - code - src/components/ActionSheet.tsx
-- [[dot-openSong()]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_2]] - code - src/components/ActionSheet.tsx
-- [[dot-run()_3]] - code - src/components/ActionSheet.tsx
-- [[dot-toast()]] - code - src/components/ActionSheet.tsx
-- [[ActionSheet.tsx]] - code - src/components/ActionSheet.tsx
-- [[ActionSheetProvider()]] - code - src/components/ActionSheet.tsx
-- [[Box]] - code - src/components/LibraryView.tsx
-- [[Cell()_1]] - code - src/components/LibraryView.tsx
-- [[Confirm]] - code - src/components/ActionSheet.tsx
-- [[Content]] - code - src/components/ActionSheet.tsx
-- [[Ctx_1]] - code - src/components/ActionSheet.tsx
-- [[CustomBody]] - code - src/components/ActionSheet.tsx
-- [[ExtraAction]] - code - src/components/ActionSheet.tsx
-- [[Header]] - code - src/components/ActionSheet.tsx
-- [[IconName]] - code - src/components/ActionSheet.tsx
-- [[Input]] - code - src/components/ActionSheet.tsx
-- [[LibraryLayout]] - code - src/theme/types.ts
-- [[LibraryView.tsx]] - code - src/components/LibraryView.tsx
-- [[LibraryViewBody()]] - code - src/components/LibraryView.tsx
-- [[ORIENTATIONS]] - code - src/components/ActionSheet.tsx
-- [[PopGrab()]] - code - src/components/kit/Popup.tsx
-- [[PopLook]] - code - src/components/kit/Popup.tsx
-- [[PopSwitch()]] - code - src/components/kit/Popup.tsx
-- [[PopWords()]] - code - src/components/kit/Popup.tsx
-- [[SPRING_3]] - code - src/components/ActionSheet.tsx
-- [[SheetAction]] - code - src/components/ActionSheet.tsx
-- [[SheetColors]] - code - src/components/ActionSheet.tsx
-- [[SheetContext]] - code - src/components/ActionSheet.tsx
-- [[SheetOpenContext]] - code - src/components/ActionSheet.tsx
-- [[Sort_1]] - code - src/components/LibraryView.tsx
-- [[ToggleRow()]] - code - src/components/ActionSheet.tsx
-- [[ViewItem]] - code - src/components/LibraryView.tsx
-- [[WordsRow()]] - code - src/components/ActionSheet.tsx
-- [[getToastImpl()]] - code - src/components/toastBridge.ts
-- [[goArtist()]] - code - src/components/ActionSheet.tsx
-- [[headerOf()]] - code - src/components/ActionSheet.tsx
-- [[mainArtist()]] - code - src/components/ActionSheet.tsx
-- [[onCardLayout()]] - code - src/components/ActionSheet.tsx
-- [[onDeactivate()]] - code - src/components/ActionSheet.tsx
-- [[onUpdate()]] - code - src/components/ActionSheet.tsx
-- [[place()_1]] - code - src/components/LibraryView.tsx
-- [[setToastImpl()]] - code - src/components/toastBridge.ts
-- [[styles_52]] - code - src/components/ActionSheet.tsx
-- [[styles_53]] - code - src/components/LibraryView.tsx
-- [[toastBridge.ts]] - code - src/components/toastBridge.ts
+- [[dot-isPlaying()]] - code - src/data/rooms.ts
+- [[dot-next()_1]] - code - src/data/rooms.ts
+- [[dot-prev()_1]] - code - src/data/rooms.ts
+- [[dot-togglePlay()_1]] - code - src/data/rooms.ts
+- [[Active]] - code - src/data/rooms.ts
+- [[Bridge]] - code - src/data/rooms.ts
+- [[Entry]] - code - src/data/rooms.ts
+- [[RoomMessage]] - code - src/data/rooms.ts
+- [[RoomSync()]] - code - src/components/RoomSync.tsx
+- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
+- [[Status]] - code - src/data/rooms.ts
+- [[Sync()]] - code - src/components/RoomSync.tsx
+- [[activeSubs]] - code - src/data/rooms.ts
+- [[createRoom()]] - code - src/data/rooms.ts
+- [[endLive()]] - code - src/data/rooms.ts
+- [[entries]] - code - src/data/rooms.ts
+- [[entry()]] - code - src/data/rooms.ts
+- [[getActiveRoom()]] - code - src/data/rooms.ts
+- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
+- [[joinRoomByCode()]] - code - src/data/rooms.ts
+- [[learnClock()]] - code - src/data/rooms.ts
+- [[leaveRoom()]] - code - src/data/rooms.ts
+- [[listPublicRooms()]] - code - src/data/rooms.ts
+- [[loadMembers()]] - code - src/data/rooms.ts
+- [[log()]] - code - src/data/applog.ts
+- [[markRoomStarted()]] - code - src/data/rooms.ts
+- [[myPosition()]] - code - src/components/RoomSync.tsx
+- [[notify()]] - code - src/data/rooms.ts
+- [[open()_4]] - code - src/components/AlexBubble.tsx
+- [[open()_5]] - code - src/data/rooms.ts
+- [[publishNowPlaying()]] - code - src/data/rooms.ts
+- [[release()_1]] - code - src/data/rooms.ts
+- [[roomEnded()]] - code - src/data/rooms.ts
+- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
+- [[rooms.ts]] - code - src/data/rooms.ts
+- [[sb()_7]] - code - src/data/rooms.ts
+- [[send()_1]] - code - src/components/RoomPopups.tsx
+- [[send()_2]] - code - src/screens/RoomScreen.tsx
+- [[sendMessage()]] - code - src/data/rooms.ts
+- [[setActive()]] - code - src/data/rooms.ts
+- [[setRoomCover()]] - code - src/data/rooms.ts
+- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
+- [[slimTrack()]] - code - src/data/rooms.ts
+- [[toMember()]] - code - src/data/rooms.ts
+- [[toMessage()]] - code - src/data/rooms.ts
+- [[toRoom()]] - code - src/data/rooms.ts
+- [[tracksOfLocal()]] - code - src/data/rooms.ts
+- [[uploadTracks()]] - code - src/data/rooms.ts
+- [[useActiveRoom()]] - code - src/data/rooms.ts
+- [[useRoom()]] - code - src/data/rooms.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -70,46 +67,82 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 26 edges to [[_COMMUNITY_Community 0]]
-- 21 edges to [[_COMMUNITY_Community 24]]
-- 13 edges to [[_COMMUNITY_Community 5]]
-- 8 edges to [[_COMMUNITY_Community 22]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 25]]
-- 7 edges to [[_COMMUNITY_Community 39]]
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 2]]
-- 5 edges to [[_COMMUNITY_Community 6]]
-- 4 edges to [[_COMMUNITY_Community 15]]
+- 17 edges to [[_COMMUNITY_Community 65]]
+- 16 edges to [[_COMMUNITY_Community 52]]
+- 14 edges to [[_COMMUNITY_Community 9]]
+- 11 edges to [[_COMMUNITY_Community 40]]
+- 9 edges to [[_COMMUNITY_Community 29]]
+- 8 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 71]]
+- 6 edges to [[_COMMUNITY_Community 121]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 5 edges to [[_COMMUNITY_Community 11]]
+- 5 edges to [[_COMMUNITY_Community 88]]
+- 5 edges to [[_COMMUNITY_Community 91]]
+- 5 edges to [[_COMMUNITY_Community 44]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 5 edges to [[_COMMUNITY_Community 32]]
+- 4 edges to [[_COMMUNITY_Community 18]]
+- 4 edges to [[_COMMUNITY_Community 83]]
+- 4 edges to [[_COMMUNITY_Community 47]]
+- 4 edges to [[_COMMUNITY_Community 76]]
+- 4 edges to [[_COMMUNITY_Community 73]]
+- 4 edges to [[_COMMUNITY_Community 51]]
 - 4 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 67]]
-- 3 edges to [[_COMMUNITY_Community 20]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 3 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 87]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 125]]
 - 3 edges to [[_COMMUNITY_Community 1]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 38]]
-- 2 edges to [[_COMMUNITY_Community 32]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 31]]
-- 2 edges to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 3 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 75]]
+- 3 edges to [[_COMMUNITY_Community 3]]
+- 3 edges to [[_COMMUNITY_Community 95]]
+- 3 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 0]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 104]]
+- 2 edges to [[_COMMUNITY_Community 108]]
+- 2 edges to [[_COMMUNITY_Community 115]]
+- 2 edges to [[_COMMUNITY_Community 117]]
+- 2 edges to [[_COMMUNITY_Community 128]]
+- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 137]]
+- 2 edges to [[_COMMUNITY_Community 152]]
+- 2 edges to [[_COMMUNITY_Community 159]]
+- 2 edges to [[_COMMUNITY_Community 17]]
+- 2 edges to [[_COMMUNITY_Community 42]]
+- 2 edges to [[_COMMUNITY_Community 78]]
+- 2 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 8]]
+- 2 edges to [[_COMMUNITY_Community 6]]
+- 2 edges to [[_COMMUNITY_Community 30]]
 - 2 edges to [[_COMMUNITY_Community 56]]
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 59]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 - 1 edge to [[_COMMUNITY_Community 110]]
-- 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 53]]
+- 1 edge to [[_COMMUNITY_Community 38]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 13]]
+- 1 edge to [[_COMMUNITY_Community 61]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 74]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 41]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 62]]
-- 1 edge to [[_COMMUNITY_Community 60]]
-- 1 edge to [[_COMMUNITY_Community 4]]
+- 1 edge to [[_COMMUNITY_Community 55]]
+- 1 edge to [[_COMMUNITY_Community 146]]
 
 ## Top bridge nodes
-- [[ActionSheet.tsx]] - degree 116, connects to 29 communities
-- [[ActionSheetProvider()]] - degree 24, connects to 10 communities
-- [[toastBridge.ts]] - degree 14, connects to 10 communities
-- [[LibraryView.tsx]] - degree 23, connects to 7 communities
-- [[PopLook]] - degree 5, connects to 3 communities
+- [[log()]] - degree 163, connects to 58 communities
+- [[rooms.ts]] - degree 68, connects to 17 communities
+- [[RoomSync.tsx]] - degree 18, connects to 6 communities
+- [[joinRoomByCode()]] - degree 14, connects to 5 communities
+- [[goLive()]] - degree 9, connects to 5 communities

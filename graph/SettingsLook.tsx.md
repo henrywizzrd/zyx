@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/SettingsLook.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 28"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_28
 ---
 
 # SettingsLook.tsx
@@ -18,8 +18,8 @@ tags:
 - [[FrostFill.tsx]] - `imports_from` [EXTRACTED]
 - [[Glass.tsx]] - `imports_from` [EXTRACTED]
 - [[GlassFill()]] - `imports` [EXTRACTED]
-- [[IS_LAB]] - `imports` [EXTRACTED]
 - [[IconPreview()]] - `contains` [EXTRACTED]
+- [[LOOK_NAME]] - `imports` [EXTRACTED]
 - [[LookTiles()]] - `contains` [EXTRACTED]
 - [[Mini()]] - `contains` [EXTRACTED]
 - [[Nav.tsx]] - `imports_from` [EXTRACTED]
@@ -30,7 +30,7 @@ tags:
 - [[SettingsScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[SupportCard()]] - `contains` [EXTRACTED]
 - [[T.tsx]] - `imports_from` [EXTRACTED]
-- [[Tap()]] - `imports` [EXTRACTED]
+- [[Tap()_1]] - `imports` [EXTRACTED]
 - [[Tap.tsx]] - `imports_from` [EXTRACTED]
 - [[Text()]] - `imports` [EXTRACTED]
 - [[ThemePreview()]] - `contains` [EXTRACTED]
@@ -44,7 +44,9 @@ tags:
 - [[currentAppIcon()]] - `imports` [EXTRACTED]
 - [[glassShadow()]] - `imports` [EXTRACTED]
 - [[i18nindex.ts]] - `imports_from` [EXTRACTED]
+- [[lookOf()]] - `imports` [EXTRACTED]
 - [[lookSkin()]] - `contains` [EXTRACTED]
+- [[looks.ts]] - `imports_from` [EXTRACTED]
 - [[mono()]] - `imports` [EXTRACTED]
 - [[parseWordIcon()]] - `imports` [EXTRACTED]
 - [[pop.ts]] - `imports_from` [EXTRACTED]
@@ -53,11 +55,10 @@ tags:
 - [[ref_react]] - `imports_from` [EXTRACTED]
 - [[ref_react_native]] - `imports_from` [EXTRACTED]
 - [[skin.ts]] - `imports_from` [EXTRACTED]
-- [[styles_13]] - `contains` [EXTRACTED]
+- [[styles_37]] - `contains` [EXTRACTED]
 - [[useIconNow()]] - `contains` [EXTRACTED]
 - [[useNavStack()]] - `imports` [EXTRACTED]
 - [[useT()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
-- [[variant.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_28

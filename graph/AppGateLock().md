@@ -1,12 +1,12 @@
 ---
 source_file: "src/components/AppGateLock.tsx"
 type: "code"
-community: "Community 0"
+community: "Community 83"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_0
+  - community/Community_83
 ---
 
 # AppGateLock()
@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[AppGateLock.tsx]] - `contains` [EXTRACTED]
 - [[Modal()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[loadSavedGate()]] - `calls` [EXTRACTED]
 - [[log()]] - `calls` [EXTRACTED]
@@ -24,4 +24,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_0
+#graphify/code #graphify/EXTRACTED #community/Community_83

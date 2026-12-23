@@ -21,6 +21,12 @@
 
 ## Log
 
+### 2026-12-23 (evening, Lab `e640a34b`)
+- `dec04bfa`: v1.5.0 groundwork. `src/player/looks.ts` lists the player looks (stable: classic, vinyl, fireplace, frame, minimal) and which turn sideways; `src/nav/upright.ts` keeps the phone upright for the others; the look picker builds its cards one at a time; Alex hidden everywhere; halo is now "Minimal (dev)".
+- `ce656254`: stutter report (log 18:25). Three causes: decoder queue of 0.17 s ran dry when the app came to the front; the library's speed change had a seam every 128 frames; its speed was rounded up, so the effects crept ahead and were pulled back 0.36 s. JS part (exact speed, `stutter:` log line) is in this update. The other two are in `patches/react-native-audio-api+1.0.0.patch` and need a new build.
+- `e640a34b`: Minimal player sideways (mock B: lyrics always open, four buttons in a standing pill). All pages checked sideways in Minimal; queue sheet opens in full sideways; leftover colours turned grey.
+- Open: new build for the audio patch, Live in v1.5.0, release date, phone tests.
+
 ### 2026-12-23: Reverb, free speed, and the effects that stuck
 
 - `637e70f3`, all in `src/player/fxEngine.ts`, from the owner's logs. (1) A new pick while a dip or a hand-over was running left the volume at 30 %, the speed unapplied or the effects silent: `heard()` now decides if the song is live in the effects, not `engineOn()`, and `cancelDip()` also stops a dip that has just begun. (2) Crackle: react-native-audio-api turns every block of 128 samples over full scale down on its own; `limiter()` (a wave shaper before the output) rounds peaks off, and Underwater is quieter. (3) The next song started with 1 to 1.5 s of plain sound: `hold()` keeps the main player silent for up to 1.2 s.

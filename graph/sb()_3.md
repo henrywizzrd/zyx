@@ -1,19 +1,23 @@
 ---
-source_file: "src/data/deviceReport.ts"
+source_file: "src/data/presence.ts"
 type: "code"
-community: "Community 12"
-location: "L11"
+community: "Community 114"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_114
 ---
 
 # sb()
 
 ## Connections
-- [[deviceReport.ts]] - `contains` [EXTRACTED]
-- [[reportDevice()]] - `calls` [EXTRACTED]
+- [[clearListening()]] - `calls` [EXTRACTED]
+- [[getListening()]] - `calls` [EXTRACTED]
+- [[getMutuals()]] - `calls` [EXTRACTED]
+- [[getMyFollowingCount()]] - `calls` [EXTRACTED]
+- [[presence.ts]] - `contains` [EXTRACTED]
+- [[reportListening()]] - `calls` [EXTRACTED]
 - [[supabase.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_114

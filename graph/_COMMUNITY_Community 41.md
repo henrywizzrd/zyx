@@ -8,44 +8,44 @@ members: 38
 **Members:** 38 nodes
 
 ## Members
-- [[AM]] - code - src/components/AppleDock.tsx
-- [[AppleDock.tsx]] - code - src/components/AppleDock.tsx
-- [[AppleDockLand()]] - code - src/components/AppleDockLand.tsx
-- [[AppleDockLand.tsx]] - code - src/components/AppleDockLand.tsx
-- [[Cell()_2]] - code - src/components/AppleDock.tsx
-- [[FADE_LAND]] - code - src/components/PlayerTransition.tsx
-- [[Fn]] - code - src/screens/searchFocus.ts
-- [[LABELS]] - code - src/components/FloatingDock.tsx
-- [[LAND_COL]] - code - src/components/layout.ts
-- [[LENS]] - code - src/components/AppleDock.tsx
-- [[SNAP]] - code - src/components/AppleDock.tsx
-- [[SNAP_1]] - code - src/components/AppleDockLand.tsx
-- [[SNAP_2]] - code - src/components/ZyxDock.tsx
-- [[SQUISH_1]] - code - src/components/AppleDock.tsx
-- [[SQUISH_2]] - code - src/components/AppleDockLand.tsx
-- [[SQUISH_3]] - code - src/components/ZyxDock.tsx
-- [[Tab_2]] - code - src/components/AppleDock.tsx
-- [[Tab_3]] - code - src/components/AppleDockLand.tsx
-- [[Tab_4]] - code - src/components/ZyxDock.tsx
-- [[ViewRef]] - code - src/player/PlayerProvider.tsx
-- [[ZX]] - code - src/components/ZyxDock.tsx
-- [[ZyxDock.tsx]] - code - src/components/ZyxDock.tsx
-- [[amBottom()]] - code - src/components/AppleDock.tsx
-- [[amEndPadding()]] - code - src/components/AppleDock.tsx
-- [[contentInsets()]] - code - src/components/FloatingDock.tsx
-- [[lastRef]] - code - src/components/AppleDock.tsx
-- [[openFromMini()_1]] - code - src/components/AppleDockLand.tsx
-- [[playerProgress]] - code - src/components/PlayerTransition.tsx
-- [[pressIn()]] - code - src/components/MiniPlayer.tsx
-- [[prewarmPlayer()]] - code - src/components/PlayerTransition.tsx
-- [[requestPeopleSearch()]] - code - src/screens/searchFocus.ts
-- [[requestSearchFocus()]] - code - src/screens/searchFocus.ts
-- [[searchFocus.ts]] - code - src/screens/searchFocus.ts
-- [[styles_72]] - code - src/components/AppleDock.tsx
-- [[styles_73]] - code - src/components/AppleDockLand.tsx
-- [[styles_74]] - code - src/components/ZyxDock.tsx
-- [[zxBottom()]] - code - src/components/ZyxDock.tsx
-- [[zxEndPadding()]] - code - src/components/ZyxDock.tsx
+- [[CollectionScreen()]] - code - src/screens/CollectionScreen.tsx
+- [[CollectionScreen.tsx]] - code - src/screens/CollectionScreen.tsx
+- [[DOT_RED()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark()]] - code - src/components/kit/DotMark.tsx
+- [[DotMark.tsx]] - code - src/components/kit/DotMark.tsx
+- [[DownloadMark()]] - code - src/screens/CollectionScreen.tsx
+- [[FadeBottom()]] - code - src/components/FadeBottom.tsx
+- [[FadeBottom.tsx]] - code - src/components/FadeBottom.tsx
+- [[Handlers]] - code - src/screens/CollectionScreen.tsx
+- [[Info]] - code - src/screens/CollectionScreen.tsx
+- [[MaskedView_7]] - code - src/components/FadeBottom.tsx
+- [[Row]] - code - src/screens/CollectionScreen.tsx
+- [[SongRow]] - code - src/screens/CollectionScreen.tsx
+- [[batchOf()]] - code - src/data/downloads.ts
+- [[changeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[chipSkin()]] - code - src/screens/CollectionScreen.tsx
+- [[deleteAppFile()_1]] - code - src/data/images.ts
+- [[downloadProgress()]] - code - src/data/downloads.ts
+- [[fmtTotal()]] - code - src/screens/CollectionScreen.tsx
+- [[getOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[getPlaylist()]] - code - src/data/db.ts
+- [[linkForMyPlaylist()]] - code - src/data/shareLink.ts
+- [[openMore()_1]] - code - src/screens/CollectionScreen.tsx
+- [[openOwner()]] - code - src/screens/CollectionScreen.tsx
+- [[pageForLink()]] - code - src/data/shareLink.ts
+- [[popRow()]] - code - src/theme/pop.ts
+- [[removeCover()]] - code - src/screens/CollectionScreen.tsx
+- [[roundGlass()]] - code - src/screens/CollectionScreen.tsx
+- [[setOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[setPlaylistCover()]] - code - src/data/db.ts
+- [[setPlaylistPublic()]] - code - src/data/db.ts
+- [[shareLink.ts]] - code - src/data/shareLink.ts
+- [[sharedLink()]] - code - src/data/shareLink.ts
+- [[styles_63]] - code - src/screens/CollectionScreen.tsx
+- [[toggleAz()]] - code - src/screens/CollectionScreen.tsx
+- [[toggleSaved()]] - code - src/screens/CollectionScreen.tsx
+- [[useOnlyDownloaded()]] - code - src/data/downloads.ts
+- [[ytLink()]] - code - src/data/shareLink.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -55,41 +55,62 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_Community 0]]
-- 14 edges to [[_COMMUNITY_Community 14]]
-- 12 edges to [[_COMMUNITY_Community 103]]
-- 12 edges to [[_COMMUNITY_Community 9]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 10 edges to [[_COMMUNITY_Community 27]]
-- 9 edges to [[_COMMUNITY_Community 1]]
-- 9 edges to [[_COMMUNITY_Community 83]]
-- 7 edges to [[_COMMUNITY_Community 3]]
+- 22 edges to [[_COMMUNITY_Community 22]]
+- 17 edges to [[_COMMUNITY_Community 44]]
+- 13 edges to [[_COMMUNITY_Community 29]]
+- 13 edges to [[_COMMUNITY_Community 14]]
+- 11 edges to [[_COMMUNITY_Community 32]]
+- 9 edges to [[_COMMUNITY_Community 11]]
+- 9 edges to [[_COMMUNITY_Community 23]]
+- 9 edges to [[_COMMUNITY_Community 3]]
+- 9 edges to [[_COMMUNITY_Community 36]]
+- 8 edges to [[_COMMUNITY_Community 21]]
+- 7 edges to [[_COMMUNITY_Community 70]]
+- 7 edges to [[_COMMUNITY_Community 42]]
 - 6 edges to [[_COMMUNITY_Community 15]]
-- 6 edges to [[_COMMUNITY_Community 19]]
-- 6 edges to [[_COMMUNITY_Community 99]]
-- 6 edges to [[_COMMUNITY_Community 56]]
-- 6 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 31]]
+- 6 edges to [[_COMMUNITY_Community 30]]
+- 6 edges to [[_COMMUNITY_Community 49]]
+- 6 edges to [[_COMMUNITY_Community 20]]
+- 5 edges to [[_COMMUNITY_Community 47]]
+- 5 edges to [[_COMMUNITY_Community 97]]
+- 5 edges to [[_COMMUNITY_Community 7]]
+- 5 edges to [[_COMMUNITY_Community 8]]
+- 5 edges to [[_COMMUNITY_Community 34]]
 - 4 edges to [[_COMMUNITY_Community 28]]
-- 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 119]]
-- 3 edges to [[_COMMUNITY_Community 18]]
-- 3 edges to [[_COMMUNITY_Community 46]]
-- 3 edges to [[_COMMUNITY_Community 63]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 141]]
-- 1 edge to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 4 edges to [[_COMMUNITY_Community 4]]
+- 4 edges to [[_COMMUNITY_Community 72]]
+- 4 edges to [[_COMMUNITY_Community 38]]
+- 3 edges to [[_COMMUNITY_Community 17]]
+- 3 edges to [[_COMMUNITY_Community 57]]
+- 3 edges to [[_COMMUNITY_Community 73]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 89]]
+- 2 edges to [[_COMMUNITY_Community 55]]
+- 2 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 64]]
+- 2 edges to [[_COMMUNITY_Community 56]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 43]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 152]]
 - 1 edge to [[_COMMUNITY_Community 26]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 33]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 105]]
+- 1 edge to [[_COMMUNITY_Community 123]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 54]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 48]]
+- 1 edge to [[_COMMUNITY_Community 94]]
 
 ## Top bridge nodes
-- [[AppleDock.tsx]] - degree 72, connects to 22 communities
-- [[ZyxDock.tsx]] - degree 60, connects to 19 communities
-- [[AppleDockLand.tsx]] - degree 47, connects to 18 communities
-- [[AppleDockLand()]] - degree 16, connects to 10 communities
-- [[playerProgress]] - degree 8, connects to 5 communities
+- [[CollectionScreen.tsx]] - degree 145, connects to 45 communities
+- [[CollectionScreen()]] - degree 70, connects to 27 communities
+- [[shareLink.ts]] - degree 21, connects to 9 communities
+- [[getPlaylist()]] - degree 12, connects to 7 communities
+- [[SongRow]] - degree 10, connects to 5 communities

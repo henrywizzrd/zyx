@@ -1,12 +1,12 @@
 ---
 source_file: "src/theme/effects/beans.ts"
 type: "code"
-community: "Community 38"
+community: "Community 46"
 location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_46
 ---
 
 # BEAN_SVG
@@ -15,4 +15,4 @@ tags:
 - [[Ambient.tsx]] - `imports` [EXTRACTED]
 - [[beans.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_46

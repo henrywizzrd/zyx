@@ -1,26 +1,30 @@
 ---
 type: community
-members: 13
+members: 17
 ---
 
 # Community 105
 
-**Members:** 13 nodes
+**Members:** 17 nodes
 
 ## Members
-- [[002_google_username.sql]] - code - supabase/002_google_username.sql
-- [[008_library_backup.sql]] - code - supabase/008_library_backup.sql
-- [[023_friend_code.sql]] - code - supabase/023_friend_code.sql
-- [[026_library_backup_limit.sql]] - code - supabase/026_library_backup_limit.sql
-- [[authenticated]] - code
-- [[limit_library_backup]] - code - supabase/026_library_backup_limit.sql
-- [[public]] - code
-- [[public.change_username()]] - code - supabase/023_friend_code.sql
-- [[public.handle_new_user()_1]] - code - supabase/002_google_username.sql
-- [[public.library_backups]] - code - supabase/008_library_backup.sql
-- [[public.limit_library_backup()]] - code - supabase/026_library_backup_limit.sql
-- [[public.set_username()]] - code - supabase/002_google_username.sql
-- [[public.user_by_username()]] - code - supabase/023_friend_code.sql
+- [[FallingFlake]] - code - src/components/kit/ToonSnow.tsx
+- [[FallingSnow()]] - code - src/components/kit/ToonSnow.tsx
+- [[Flake()]] - code - src/components/kit/ToonSnow.tsx
+- [[LAYERS]] - code - src/components/kit/ToonSnow.tsx
+- [[SnowCap]] - code - src/components/kit/ToonSnow.tsx
+- [[Stage]] - code - src/components/playerStage.ts
+- [[ToonSnow.tsx]] - code - src/components/kit/ToonSnow.tsx
+- [[listeners]] - code - src/components/playerStage.ts
+- [[playerStage.ts]] - code - src/components/playerStage.ts
+- [[rng()]] - code - src/components/kit/ToonSnow.tsx
+- [[setPlayerStage()]] - code - src/components/playerStage.ts
+- [[snowCapPath()]] - code - src/components/kit/ToonSnow.tsx
+- [[stage_2]] - code - src/components/playerStage.ts
+- [[styles]] - code - src/components/kit/ToonSnow.tsx
+- [[subscribe()]] - code - src/components/playerStage.ts
+- [[useAmbientOff()]] - code - src/components/playerStage.ts
+- [[usePlayerUp()]] - code - src/components/playerStage.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,14 +34,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 45]]
-- 6 edges to [[_COMMUNITY_Community 30]]
-- 2 edges to [[_COMMUNITY_Community 101]]
-- 2 edges to [[_COMMUNITY_Community 94]]
+- 10 edges to [[_COMMUNITY_Community 34]]
+- 5 edges to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 102]]
+- 3 edges to [[_COMMUNITY_Community 39]]
+- 2 edges to [[_COMMUNITY_Community 7]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 25]]
+- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 32]]
+- 1 edge to [[_COMMUNITY_Community 131]]
+- 1 edge to [[_COMMUNITY_Community 41]]
+- 1 edge to [[_COMMUNITY_Community 52]]
+- 1 edge to [[_COMMUNITY_Community 8]]
 
 ## Top bridge nodes
-- [[public]] - degree 9, connects to 4 communities
-- [[authenticated]] - degree 4, connects to 3 communities
-- [[public.change_username()]] - degree 4, connects to 2 communities
-- [[public.limit_library_backup()]] - degree 4, connects to 1 community
-- [[public.set_username()]] - degree 3, connects to 1 community
+- [[ToonSnow.tsx]] - degree 32, connects to 13 communities
+- [[SnowCap]] - degree 5, connects to 2 communities
+- [[playerStage.ts]] - degree 10, connects to 1 community
+- [[useAmbientOff()]] - degree 6, connects to 1 community
+- [[FallingSnow()]] - degree 5, connects to 1 community

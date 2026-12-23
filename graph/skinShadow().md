@@ -1,18 +1,18 @@
 ---
 source_file: "src/screens/ThemeStudioScreen.tsx"
 type: "code"
-community: "Community 66"
+community: "Community 36"
 location: "L654"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_36
 ---
 
 # skinShadow()
 
 ## Connections
 - [[ThemeStudioScreen.tsx]] - `contains` [EXTRACTED]
-- [[tile()_2]] - `calls` [EXTRACTED]
+- [[tile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_36

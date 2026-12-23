@@ -1,34 +1,32 @@
 ---
 source_file: "src/screens/MinimalPlayer.tsx"
 type: "code"
-community: "Community 57"
-location: "L95"
+community: "Community 4"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_4
 ---
 
 # MinimalNowPlaying()
 
 ## Connections
 - [[CloseZone()]] - `calls` [EXTRACTED]
-- [[LookCard]] - `calls` [EXTRACTED]
+- [[LookBody]] - `calls` [EXTRACTED]
 - [[LyricsView()]] - `calls` [EXTRACTED]
 - [[MinimalPlayer.tsx]] - `contains` [EXTRACTED]
 - [[NowPlayingScreen.tsx]] - `imports` [EXTRACTED]
-- [[PlayPauseGlyph()]] - `calls` [EXTRACTED]
 - [[QueueSheet]] - `calls` [EXTRACTED]
-- [[SkipGlyph()]] - `calls` [EXTRACTED]
-- [[SmartImage()]] - `calls` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
 - [[Text()]] - `calls` [EXTRACTED]
 - [[Timeline]] - `calls` [EXTRACTED]
 - [[Volume_1]] - `calls` [EXTRACTED]
-- [[gap()]] - `contains` [EXTRACTED]
-- [[icon()_1]] - `contains` [EXTRACTED]
+- [[controls()]] - `contains` [EXTRACTED]
+- [[gap()_1]] - `contains` [EXTRACTED]
+- [[icon()]] - `contains` [EXTRACTED]
 - [[lineWidth()]] - `calls` [EXTRACTED]
 - [[localCover()]] - `calls` [EXTRACTED]
+- [[picture()]] - `contains` [EXTRACTED]
 - [[useFxMode()]] - `calls` [EXTRACTED]
 - [[useFxSpeed()]] - `calls` [EXTRACTED]
 - [[useGrayCover()]] - `calls` [EXTRACTED]
@@ -42,4 +40,4 @@ tags:
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_4

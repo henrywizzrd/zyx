@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[FrameNowPlaying()]] - `contains` [EXTRACTED]
-- [[Tap()]] - `calls` [EXTRACTED]
+- [[Tap()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_42

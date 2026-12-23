@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/DockSettingsScreen.tsx"
 type: "code"
-community: "Community 1"
+community: "Community 8"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_1
+  - community/Community_8
 ---
 
 # DockSettingsScreen()
@@ -15,11 +15,11 @@ tags:
 - [[DockSettingsScreen.tsx]] - `contains` [EXTRACTED]
 - [[Group()]] - `calls` [EXTRACTED]
 - [[PageHeader()]] - `calls` [EXTRACTED]
-- [[Row()_1]] - `calls` [EXTRACTED]
-- [[Seg()_2]] - `calls` [EXTRACTED]
-- [[Toggle()]] - `calls` [EXTRACTED]
+- [[Row()_8]] - `calls` [EXTRACTED]
+- [[Seg()_3]] - `calls` [EXTRACTED]
+- [[Toggle()_1]] - `calls` [EXTRACTED]
 - [[useContentInsets()]] - `calls` [EXTRACTED]
 - [[useT()]] - `calls` [EXTRACTED]
 - [[useTheme()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_1
+#graphify/code #graphify/EXTRACTED #community/Community_8

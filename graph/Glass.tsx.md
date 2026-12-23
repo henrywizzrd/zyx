@@ -1,18 +1,18 @@
 ---
 source_file: "src/components/Glass.tsx"
 type: "code"
-community: "Community 9"
+community: "Community 38"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_38
 ---
 
 # Glass.tsx
 
 ## Connections
-- [[AG_1]] - `contains` [EXTRACTED]
+- [[AG]] - `contains` [EXTRACTED]
 - [[AccountDrawer.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexBubble.tsx]] - `imports_from` [EXTRACTED]
 - [[AlexScreen.tsx]] - `imports_from` [EXTRACTED]
@@ -27,7 +27,7 @@ tags:
 - [[Cover.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomPopup.tsx]] - `imports_from` [EXTRACTED]
 - [[CreateRoomScreen.tsx]] - `imports_from` [EXTRACTED]
-- [[EDGE_2]] - `contains` [EXTRACTED]
+- [[EDGE_1]] - `contains` [EXTRACTED]
 - [[EditProfileScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FeedScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[FloatingDock.tsx]] - `imports_from` [EXTRACTED]
@@ -44,7 +44,7 @@ tags:
 - [[HomeScreen.tsx]] - `imports_from` [EXTRACTED]
 - [[HomeSwitcher.tsx]] - `imports_from` [EXTRACTED]
 - [[InsideBlurTargetCtx]] - `imports` [EXTRACTED]
-- [[LENS_1]] - `imports` [EXTRACTED]
+- [[LENS]] - `imports` [EXTRACTED]
 - [[LG]] - `contains` [EXTRACTED]
 - [[LGModule]] - `contains` [EXTRACTED]
 - [[Lens.tsx]] - `imports_from` [EXTRACTED]
@@ -129,4 +129,4 @@ tags:
 - [[useLiquidEpochIf()]] - `imports` [EXTRACTED]
 - [[useTheme()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_9
+#graphify/code #graphify/EXTRACTED #community/Community_38

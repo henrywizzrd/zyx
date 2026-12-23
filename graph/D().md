@@ -1,12 +1,12 @@
 ---
 source_file: "src/screens/WrapScreen.tsx"
 type: "code"
-community: "Community 7"
+community: "Community 0"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_7
+  - community/Community_0
 ---
 
 # D()
@@ -16,12 +16,12 @@ tags:
 - [[Cabin()]] - `calls` [EXTRACTED]
 - [[CountUp()]] - `calls` [EXTRACTED]
 - [[Destinations()]] - `calls` [EXTRACTED]
-- [[Field()_1]] - `calls` [EXTRACTED]
+- [[Field()]] - `calls` [EXTRACTED]
 - [[FlyLetter()]] - `calls` [EXTRACTED]
 - [[Lab()]] - `calls` [EXTRACTED]
 - [[Landed()]] - `calls` [EXTRACTED]
 - [[MostFlown()]] - `calls` [EXTRACTED]
-- [[Pic()_2]] - `calls` [EXTRACTED]
+- [[Pic()]] - `calls` [EXTRACTED]
 - [[Route()]] - `calls` [EXTRACTED]
 - [[Story()]] - `calls` [EXTRACTED]
 - [[WrapHost()]] - `calls` [EXTRACTED]
@@ -29,6 +29,6 @@ tags:
 - [[clockRow()]] - `calls` [EXTRACTED]
 - [[fontsLoaded()]] - `calls` [EXTRACTED]
 - [[stat()]] - `calls` [EXTRACTED]
-- [[usePal()_1]] - `calls` [EXTRACTED]
+- [[usePal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_7
+#graphify/code #graphify/EXTRACTED #community/Community_0

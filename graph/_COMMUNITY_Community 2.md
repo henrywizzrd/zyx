@@ -1,126 +1,89 @@
 ---
 type: community
-members: 113
+members: 76
 ---
 
 # Community 2
 
-**Members:** 113 nodes
+**Members:** 76 nodes
 
 ## Members
-- [[dot-onPress()_4]] - code - src/components/kit/HeroPager.tsx
-- [[APressable]] - code - src/components/Tap.tsx
-- [[ARTIST_W]] - code - src/components/kit/ArtistCard.tsx
-- [[ArtistCard.tsx]] - code - src/components/kit/ArtistCard.tsx
-- [[BG_TYPES]] - code - src/theme/ThemeProvider.tsx
-- [[BackdropBlur()]] - code - src/components/BackdropBlur.tsx
-- [[BackdropBlur.tsx]] - code - src/components/BackdropBlur.tsx
-- [[CardDeck.tsx]] - code - src/components/kit/CardDeck.tsx
-- [[DOT_DARK]] - code - src/theme/skin.ts
-- [[DOT_LIGHT]] - code - src/theme/skin.ts
-- [[DOT_LOOK_DARK]] - code - src/theme/skin.ts
-- [[DOT_LOOK_LIGHT]] - code - src/theme/skin.ts
-- [[DOWN]] - code - src/components/Tap.tsx
-- [[Deck()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckCard()]] - code - src/components/kit/CardDeck.tsx
-- [[DeckItem]] - code - src/components/kit/CardDeck.tsx
-- [[EDGE_1]] - code - src/components/kit/FrostFill.tsx
-- [[EDGES]] - code - src/theme/ThemeProvider.tsx
-- [[FrostFill.tsx]] - code - src/components/kit/FrostFill.tsx
-- [[HeaderCircle()]] - code - src/components/TabHeader.tsx
-- [[HeroPage]] - code - src/components/kit/HeroPager.tsx
-- [[HeroPager.tsx]] - code - src/components/kit/HeroPager.tsx
-- [[LANGS]] - code - src/theme/ThemeProvider.tsx
-- [[LIBRARY_LAYOUTS]] - code - src/theme/ThemeProvider.tsx
-- [[LOOKS]] - code - src/theme/ThemeProvider.tsx
-- [[LibrarySwitch.tsx]] - code - src/components/kit/LibrarySwitch.tsx
-- [[MEDIA_W]] - code - src/components/kit/MediaCard.tsx
-- [[MINIMAL_DARK]] - code - src/theme/skin.ts
-- [[MINIMAL_LIGHT]] - code - src/theme/skin.ts
-- [[MediaCard.tsx]] - code - src/components/kit/MediaCard.tsx
-- [[MuseumScreen.tsx]] - code - src/screens/MuseumScreen.tsx
-- [[NO_FONT]] - code - src/theme/fonts.ts
-- [[POP_FONT]] - code - src/theme/fonts.ts
-- [[POP_LINES]] - code - src/theme/pop.ts
-- [[POP_LINE_WIDTH]] - code - src/theme/pop.ts
-- [[POP_PATTERNS]] - code - src/theme/pop.ts
-- [[POP_SHADOWS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_COLORS]] - code - src/theme/pop.ts
-- [[POP_SHADOW_OFFSET]] - code - src/theme/pop.ts
-- [[POP_THEMES]] - code - src/theme/pop.ts
-- [[POP_THEME_NAMES]] - code - src/theme/pop.ts
-- [[POP_THEME_ORDER]] - code - src/theme/pop.ts
-- [[POSITIONS]] - code - src/theme/ThemeProvider.tsx
-- [[Pick]] - code - src/screens/MuseumScreen.tsx
-- [[PopLine]] - code - src/theme/pop.ts
-- [[PopPattern]] - code - src/theme/pop.ts
-- [[PopShadow]] - code - src/theme/pop.ts
-- [[PopShadowColor]] - code - src/theme/pop.ts
-- [[PopThemeId]] - code - src/theme/pop.ts
-- [[Props_4]] - code - src/components/Tap.tsx
-- [[RANGES]] - code - src/theme/ThemeProvider.tsx
-- [[RISE]] - code - src/components/Tap.tsx
-- [[RoomTicket()]] - code - src/components/RoomTicket.tsx
-- [[RoomTicket.tsx]] - code - src/components/RoomTicket.tsx
-- [[SECTIONS]] - code - src/theme/ThemeProvider.tsx
-- [[SMOKE_TONES]] - code - src/theme/smokeTones.ts
-- [[SPRING_1]] - code - src/components/kit/CardDeck.tsx
-- [[SQUISH]] - code - src/components/Tap.tsx
-- [[SearchFocus.tsx]] - code - src/components/search/SearchFocus.tsx
-- [[SkinId]] - code - src/theme/skin.ts
-- [[SkinLook]] - code - src/theme/skin.ts
-- [[StatusVeil()]] - code - src/components/TabHeader.tsx
-- [[TABS]] - code - src/theme/ThemeProvider.tsx
-- [[TOON_ACCENTS]] - code - src/theme/skin.ts
-- [[TOON_BANDS]] - code - src/theme/skin.ts
-- [[TabHeader.tsx]] - code - src/components/TabHeader.tsx
-- [[Tap.tsx]] - code - src/components/Tap.tsx
-- [[TapKind]] - code - src/components/Tap.tsx
-- [[ThemeContext]] - code - src/theme/ThemeProvider.tsx
-- [[ThemeProvider.tsx]] - code - src/theme/ThemeProvider.tsx
-- [[ToonAccent]] - code - src/theme/skin.ts
-- [[cache_2]] - code - src/theme/skin.ts
-- [[circle]] - code - src/components/TabHeader.tsx
-- [[colourful()]] - code - src/components/Tap.tsx
-- [[dark()]] - code - src/theme/pop.ts
-- [[epochSubs]] - code - src/theme/fonts.ts
-- [[fontEpoch]] - code - src/theme/fonts.ts
-- [[fonts.ts]] - code - src/theme/fonts.ts
-- [[goTo()]] - code - src/components/kit/CardDeck.tsx
-- [[hasIosDockGlass]] - code - src/components/Glass.tsx
-- [[haze()]] - code - src/theme/skin.ts
-- [[hazeDark()]] - code - src/theme/ThemeProvider.tsx
-- [[isHaze()]] - code - src/theme/skin.ts
-- [[isToon()]] - code - src/theme/skin.ts
-- [[light()]] - code - src/theme/pop.ts
-- [[mod()]] - code - src/components/kit/CardDeck.tsx
-- [[onLayout()]] - code - src/components/RoomTicket.tsx
-- [[outline()]] - code - src/components/RoomTicket.tsx
-- [[parseColor()]] - code - src/components/Tap.tsx
-- [[pop.ts]] - code - src/theme/pop.ts
-- [[popMode]] - code - src/theme/pop.ts
-- [[ref_assets_cartoon_zxal_noel_png]] - concept
-- [[ref_assets_zxal_mark_png]] - concept
-- [[ref_expo_blur]] - concept
-- [[ref_expo_font]] - concept
-- [[ref_expo_linear_gradient]] - concept
-- [[ref_expo_vector_icons]] - concept
-- [[ref_material_material_color_utilities]] - concept
-- [[setPopMode()]] - code - src/theme/pop.ts
-- [[settle()_2]] - code - src/components/kit/CardDeck.tsx
-- [[skin.ts]] - code - src/theme/skin.ts
-- [[styles_39]] - code - src/components/kit/ArtistCard.tsx
-- [[styles_40]] - code - src/components/kit/CardDeck.tsx
-- [[styles_41]] - code - src/components/kit/HeroPager.tsx
-- [[styles_42]] - code - src/components/kit/LibrarySwitch.tsx
-- [[styles_43]] - code - src/components/kit/MediaCard.tsx
-- [[styles_44]] - code - src/components/search/SearchFocus.tsx
-- [[styles_45]] - code - src/components/TabHeader.tsx
-- [[styles_46]] - code - src/screens/MuseumScreen.tsx
-- [[themeUsesCover()]] - code - src/theme/ThemeProvider.tsx
-- [[touchPressed()]] - code - src/components/touchWatch.ts
-- [[waiting]] - code - src/theme/fonts.ts
-- [[withCover()]] - code - src/theme/ThemeProvider.tsx
+- [[frameLayers.ts]] - code - src/data/frameLayers.ts
+- [[ref_assets_frames_white_rose_card_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf14_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf15_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf16_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf17_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf18_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf19_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf20_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf21_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf22_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf23_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf24_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf25_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf26_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf27_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf28_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf29_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf30_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf31_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf32_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf33_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose10_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose11_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose7_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose8_webp]] - concept
+- [[ref_assets_frames_white_rose_card_rose9_webp]] - concept
+- [[ref_assets_frames_white_rose_card_vine_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf0_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf10_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf11_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf12_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf13_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf1_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf2_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf3_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf4_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf5_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf6_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf7_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf8_webp]] - concept
+- [[ref_assets_frames_white_rose_leaf9_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_blush_2_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_0_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_1_webp]] - concept
+- [[ref_assets_frames_white_rose_petal_white_2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose0_webp]] - concept
+- [[ref_assets_frames_white_rose_rose1_webp]] - concept
+- [[ref_assets_frames_white_rose_rose2_webp]] - concept
+- [[ref_assets_frames_white_rose_rose3_webp]] - concept
+- [[ref_assets_frames_white_rose_rose4_webp]] - concept
+- [[ref_assets_frames_white_rose_rose5_webp]] - concept
+- [[ref_assets_frames_white_rose_rose6_webp]] - concept
+- [[ref_assets_frames_white_rose_vine_webp]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -130,88 +93,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 110 edges to [[_COMMUNITY_Community 0]]
-- 108 edges to [[_COMMUNITY_Community 1]]
-- 63 edges to [[_COMMUNITY_Community 9]]
-- 58 edges to [[_COMMUNITY_Community 14]]
-- 57 edges to [[_COMMUNITY_Community 19]]
-- 53 edges to [[_COMMUNITY_Community 3]]
-- 41 edges to [[_COMMUNITY_Community 6]]
-- 34 edges to [[_COMMUNITY_Community 35]]
-- 20 edges to [[_COMMUNITY_Community 8]]
-- 19 edges to [[_COMMUNITY_Community 27]]
-- 14 edges to [[_COMMUNITY_Community 63]]
-- 13 edges to [[_COMMUNITY_Community 17]]
-- 13 edges to [[_COMMUNITY_Community 15]]
-- 13 edges to [[_COMMUNITY_Community 25]]
-- 13 edges to [[_COMMUNITY_Community 66]]
-- 12 edges to [[_COMMUNITY_Community 22]]
-- 12 edges to [[_COMMUNITY_Community 18]]
-- 12 edges to [[_COMMUNITY_Community 24]]
-- 12 edges to [[_COMMUNITY_Community 41]]
-- 11 edges to [[_COMMUNITY_Community 98]]
-- 11 edges to [[_COMMUNITY_Community 62]]
-- 10 edges to [[_COMMUNITY_Community 46]]
-- 10 edges to [[_COMMUNITY_Community 20]]
-- 10 edges to [[_COMMUNITY_Community 31]]
-- 8 edges to [[_COMMUNITY_Community 84]]
-- 7 edges to [[_COMMUNITY_Community 47]]
-- 7 edges to [[_COMMUNITY_Community 60]]
-- 6 edges to [[_COMMUNITY_Community 26]]
-- 6 edges to [[_COMMUNITY_Community 29]]
-- 6 edges to [[_COMMUNITY_Community 55]]
-- 5 edges to [[_COMMUNITY_Community 32]]
-- 5 edges to [[_COMMUNITY_Community 43]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 5 edges to [[_COMMUNITY_Community 59]]
-- 5 edges to [[_COMMUNITY_Community 58]]
-- 5 edges to [[_COMMUNITY_Community 74]]
-- 5 edges to [[_COMMUNITY_Community 92]]
-- 5 edges to [[_COMMUNITY_Community 7]]
-- 4 edges to [[_COMMUNITY_Community 103]]
-- 4 edges to [[_COMMUNITY_Community 54]]
-- 4 edges to [[_COMMUNITY_Community 110]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 52]]
-- 3 edges to [[_COMMUNITY_Community 83]]
-- 3 edges to [[_COMMUNITY_Community 38]]
-- 3 edges to [[_COMMUNITY_Community 77]]
-- 3 edges to [[_COMMUNITY_Community 100]]
-- 3 edges to [[_COMMUNITY_Community 12]]
-- 3 edges to [[_COMMUNITY_Community 28]]
-- 3 edges to [[_COMMUNITY_Community 33]]
-- 2 edges to [[_COMMUNITY_Community 108]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 97]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 71]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 5]]
-- 2 edges to [[_COMMUNITY_Community 87]]
-- 2 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 34]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 1 edge to [[_COMMUNITY_Community 136]]
-- 1 edge to [[_COMMUNITY_Community 112]]
-- 1 edge to [[_COMMUNITY_Community 106]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 53]]
-- 1 edge to [[_COMMUNITY_Community 65]]
-- 1 edge to [[_COMMUNITY_Community 72]]
-- 1 edge to [[_COMMUNITY_Community 70]]
-- 1 edge to [[_COMMUNITY_Community 82]]
-- 1 edge to [[_COMMUNITY_Community 76]]
-- 1 edge to [[_COMMUNITY_Community 117]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 67]]
-- 1 edge to [[_COMMUNITY_Community 86]]
+- 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 37]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 
 ## Top bridge nodes
-- [[ThemeProvider.tsx]] - degree 208, connects to 55 communities
-- [[Tap.tsx]] - degree 118, connects to 42 communities
-- [[ref_expo_vector_icons]] - degree 81, connects to 36 communities
-- [[skin.ts]] - degree 108, connects to 35 communities
-- [[ref_expo_linear_gradient]] - degree 47, connects to 31 communities
+- [[frameLayers.ts]] - degree 83, connects to 3 communities

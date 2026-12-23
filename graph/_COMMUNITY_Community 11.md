@@ -1,84 +1,73 @@
 ---
 type: community
-members: 71
+members: 60
 ---
 
 # Community 11
 
-**Members:** 71 nodes
+**Members:** 60 nodes
 
 ## Members
-- [[dot-isPlaying()]] - code - src/data/rooms.ts
-- [[dot-next()]] - code - src/data/rooms.ts
-- [[dot-prev()]] - code - src/data/rooms.ts
-- [[dot-togglePlay()]] - code - src/data/rooms.ts
-- [[Active]] - code - src/data/rooms.ts
-- [[Bridge]] - code - src/data/rooms.ts
-- [[ClosedSign()]] - code - src/screens/LiveTabScreen.tsx
-- [[Entry]] - code - src/data/rooms.ts
-- [[LiveTabScreen()]] - code - src/screens/LiveTabScreen.tsx
-- [[RoomMessage]] - code - src/data/rooms.ts
-- [[RoomScreen()]] - code - src/screens/RoomScreen.tsx
-- [[RoomSync()]] - code - src/components/RoomSync.tsx
-- [[RoomSync.tsx]] - code - src/components/RoomSync.tsx
-- [[Status_2]] - code - src/data/rooms.ts
-- [[Sync()]] - code - src/components/RoomSync.tsx
-- [[activeSubs]] - code - src/data/rooms.ts
-- [[askCode()]] - code - src/screens/LiveTabScreen.tsx
-- [[control()]] - code - src/screens/RoomScreen.tsx
-- [[create()]] - code - src/components/CreateRoomPopup.tsx
-- [[createRoom()]] - code - src/data/rooms.ts
-- [[endLive()]] - code - src/data/rooms.ts
-- [[entries]] - code - src/data/rooms.ts
-- [[entry()]] - code - src/data/rooms.ts
-- [[getActiveRoom()]] - code - src/data/rooms.ts
-- [[go()]] - code - src/screens/onboarding/Flow.tsx
-- [[goLive()]] - code - src/screens/CreateRoomScreen.tsx
-- [[goLive()_1]] - code - src/screens/LiveTabScreen.tsx
-- [[hostControl()]] - code - src/data/rooms.ts
-- [[hostTiles()]] - code - src/screens/RoomScreen.tsx
-- [[impactAsync()]] - code - src/components/vibrate.ts
-- [[isReaction()]] - code - src/data/rooms.ts
-- [[join()]] - code - src/screens/LiveTabScreen.tsx
-- [[join()_1]] - code - src/screens/NotificationsScreen.tsx
-- [[joinRoomByCode()]] - code - src/data/rooms.ts
-- [[learnClock()]] - code - src/data/rooms.ts
-- [[leaveRoom()]] - code - src/data/rooms.ts
-- [[listPublicRooms()]] - code - src/data/rooms.ts
-- [[loadMembers()]] - code - src/data/rooms.ts
-- [[longPress()]] - code - src/components/ReactButton.tsx
-- [[markRoomStarted()]] - code - src/data/rooms.ts
-- [[myPosition()]] - code - src/components/RoomSync.tsx
-- [[notificationAsync()]] - code - src/components/vibrate.ts
-- [[notify()]] - code - src/data/rooms.ts
-- [[onReaction()]] - code - src/data/rooms.ts
-- [[open()]] - code - src/components/RoomsPanel.tsx
-- [[open()_1]] - code - src/data/rooms.ts
-- [[open()_2]] - code - src/screens/LiveTabScreen.tsx
-- [[open()_3]] - code - src/screens/NotificationsScreen.tsx
-- [[publishNowPlaying()]] - code - src/data/rooms.ts
-- [[refresh()]] - code - src/screens/LiveTabScreen.tsx
-- [[release()]] - code - src/data/rooms.ts
-- [[roomEnded()]] - code - src/data/rooms.ts
-- [[roomPlaylistTracks()]] - code - src/data/rooms.ts
-- [[rooms.ts]] - code - src/data/rooms.ts
-- [[run()]] - code - src/components/vibrate.ts
-- [[sb()_1]] - code - src/data/rooms.ts
-- [[send()]] - code - src/components/RoomPopups.tsx
-- [[send()_1]] - code - src/screens/RoomScreen.tsx
-- [[sendMessage()]] - code - src/data/rooms.ts
-- [[setActive()]] - code - src/data/rooms.ts
-- [[setRoomCover()]] - code - src/data/rooms.ts
-- [[setRoomPlayerBridge()]] - code - src/data/rooms.ts
-- [[slimTrack()]] - code - src/data/rooms.ts
-- [[song()]] - code - src/screens/RoomScreen.tsx
-- [[toMember()]] - code - src/data/rooms.ts
-- [[toMessage()]] - code - src/data/rooms.ts
-- [[toRoom()]] - code - src/data/rooms.ts
-- [[tracksOfLocal()]] - code - src/data/rooms.ts
-- [[uploadTracks()]] - code - src/data/rooms.ts
-- [[useActiveRoom()]] - code - src/data/rooms.ts
-- [[useRoom()]] - code - src/data/rooms.ts
+- [[CoverTone]] - code - src/data/profile.ts
+- [[CropRect]] - code - src/data/profile.ts
+- [[EditProfileScreen()]] - code - src/screens/EditProfileScreen.tsx
+- [[EditProfileScreen.tsx]] - code - src/screens/EditProfileScreen.tsx
+- [[ImageSlot]] - code - src/data/profile.ts
+- [[PENDING()]] - code - src/data/profile.ts
+- [[PickResult]] - code - src/data/profile.ts
+- [[PickedImage]] - code - src/data/profile.ts
+- [[Profile]] - code - src/data/profile.ts
+- [[SESSION_EXPIRED]] - code - src/data/profile.ts
+- [[SYNC_ERR()]] - code - src/data/profile.ts
+- [[TEXT_REGION]] - code - src/data/profile.ts
+- [[apply()]] - code - src/nav/upright.ts
+- [[checkNameTag()]] - code - src/data/profile.ts
+- [[cleanTag()]] - code - src/screens/EditProfileScreen.tsx
+- [[copyIntoApp()]] - code - src/data/files.ts
+- [[currentAccount()]] - code - src/data/auth.ts
+- [[deleteAppFile()]] - code - src/data/files.ts
+- [[deleteFile()]] - code - src/data/profile.ts
+- [[ensureCoverTone()]] - code - src/data/profile.ts
+- [[files.ts]] - code - src/data/files.ts
+- [[getProfile()]] - code - src/data/profile.ts
+- [[held]] - code - src/nav/upright.ts
+- [[holdPortrait()]] - code - src/data/images.ts
+- [[images.ts]] - code - src/data/images.ts
+- [[keepUpright()]] - code - src/nav/upright.ts
+- [[key()_1]] - code - src/data/profile.ts
+- [[letTurn()]] - code - src/nav/upright.ts
+- [[measureCoverTone()]] - code - src/data/profile.ts
+- [[pick()_2]] - code - src/screens/EditProfileScreen.tsx
+- [[pickBg()]] - code - src/screens/ThemeStudioScreen.tsx
+- [[pickProfileImage()]] - code - src/data/profile.ts
+- [[pickRoomPhoto()]] - code - src/components/RoomCoverPicker.tsx
+- [[pickSquareImage()]] - code - src/data/images.ts
+- [[pickSquareImageInner()]] - code - src/data/images.ts
+- [[profile.ts]] - code - src/data/profile.ts
+- [[pushProfile()]] - code - src/data/profile.ts
+- [[rebaseAppFile()]] - code - src/data/files.ts
+- [[ref_expo_file_system]] - concept
+- [[ref_expo_image_manipulator]] - concept
+- [[ref_expo_image_picker]] - concept
+- [[ref_expo_screen_orientation]] - concept
+- [[releasePortrait()]] - code - src/data/images.ts
+- [[removeProfileImage()]] - code - src/data/profile.ts
+- [[removeRemote()]] - code - src/data/profile.ts
+- [[run()]] - code - src/screens/LibraryScreen.tsx
+- [[save()]] - code - src/screens/EditProfileScreen.tsx
+- [[saveCroppedCover()]] - code - src/data/profile.ts
+- [[saveImage()]] - code - src/data/profile.ts
+- [[saveToApp()]] - code - src/data/images.ts
+- [[sb()_2]] - code - src/data/profile.ts
+- [[styles_1]] - code - src/screens/EditProfileScreen.tsx
+- [[syncProfile()]] - code - src/data/profile.ts
+- [[toRow()]] - code - src/data/profile.ts
+- [[updateProfile()]] - code - src/data/profile.ts
+- [[uploadImage()]] - code - src/data/profile.ts
+- [[upright.ts]] - code - src/nav/upright.ts
+- [[useFrame()]] - code - src/components/layout.ts
+- [[useProfileSyncError()]] - code - src/data/profile.ts
+- [[writeLocal()]] - code - src/data/profile.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -88,42 +77,70 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 43 edges to [[_COMMUNITY_Community 6]]
-- 18 edges to [[_COMMUNITY_Community 60]]
-- 14 edges to [[_COMMUNITY_Community 3]]
-- 11 edges to [[_COMMUNITY_Community 0]]
-- 11 edges to [[_COMMUNITY_Community 36]]
-- 7 edges to [[_COMMUNITY_Community 49]]
-- 6 edges to [[_COMMUNITY_Community 65]]
-- 5 edges to [[_COMMUNITY_Community 22]]
-- 5 edges to [[_COMMUNITY_Community 5]]
-- 4 edges to [[_COMMUNITY_Community 15]]
-- 3 edges to [[_COMMUNITY_Community 103]]
-- 3 edges to [[_COMMUNITY_Community 8]]
-- 3 edges to [[_COMMUNITY_Community 14]]
-- 2 edges to [[_COMMUNITY_Community 1]]
-- 2 edges to [[_COMMUNITY_Community 77]]
-- 2 edges to [[_COMMUNITY_Community 74]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 51]]
+- 29 edges to [[_COMMUNITY_Community 3]]
+- 19 edges to [[_COMMUNITY_Community 32]]
+- 17 edges to [[_COMMUNITY_Community 12]]
+- 11 edges to [[_COMMUNITY_Community 30]]
+- 11 edges to [[_COMMUNITY_Community 5]]
+- 10 edges to [[_COMMUNITY_Community 47]]
+- 10 edges to [[_COMMUNITY_Community 28]]
+- 9 edges to [[_COMMUNITY_Community 41]]
+- 8 edges to [[_COMMUNITY_Community 24]]
+- 8 edges to [[_COMMUNITY_Community 73]]
+- 8 edges to [[_COMMUNITY_Community 15]]
+- 8 edges to [[_COMMUNITY_Community 8]]
+- 7 edges to [[_COMMUNITY_Community 20]]
+- 6 edges to [[_COMMUNITY_Community 106]]
+- 6 edges to [[_COMMUNITY_Community 33]]
+- 6 edges to [[_COMMUNITY_Community 42]]
+- 5 edges to [[_COMMUNITY_Community 26]]
+- 5 edges to [[_COMMUNITY_Community 6]]
+- 4 edges to [[_COMMUNITY_Community 1]]
+- 4 edges to [[_COMMUNITY_Community 25]]
+- 4 edges to [[_COMMUNITY_Community 114]]
+- 4 edges to [[_COMMUNITY_Community 23]]
+- 3 edges to [[_COMMUNITY_Community 0]]
+- 3 edges to [[_COMMUNITY_Community 69]]
+- 3 edges to [[_COMMUNITY_Community 152]]
+- 3 edges to [[_COMMUNITY_Community 72]]
+- 3 edges to [[_COMMUNITY_Community 64]]
+- 3 edges to [[_COMMUNITY_Community 40]]
+- 3 edges to [[_COMMUNITY_Community 52]]
+- 3 edges to [[_COMMUNITY_Community 147]]
+- 3 edges to [[_COMMUNITY_Community 44]]
+- 3 edges to [[_COMMUNITY_Community 38]]
+- 2 edges to [[_COMMUNITY_Community 57]]
+- 2 edges to [[_COMMUNITY_Community 101]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 65]]
+- 2 edges to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 49]]
+- 2 edges to [[_COMMUNITY_Community 144]]
+- 2 edges to [[_COMMUNITY_Community 29]]
+- 2 edges to [[_COMMUNITY_Community 34]]
+- 2 edges to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 10]]
+- 1 edge to [[_COMMUNITY_Community 100]]
 - 1 edge to [[_COMMUNITY_Community 109]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 78]]
-- 1 edge to [[_COMMUNITY_Community 20]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 66]]
-- 1 edge to [[_COMMUNITY_Community 18]]
-- 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 38]]
-- 1 edge to [[_COMMUNITY_Community 19]]
-- 1 edge to [[_COMMUNITY_Community 24]]
-- 1 edge to [[_COMMUNITY_Community 28]]
-- 1 edge to [[_COMMUNITY_Community 50]]
+- 1 edge to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 68]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 127]]
+- 1 edge to [[_COMMUNITY_Community 18]]
+- 1 edge to [[_COMMUNITY_Community 7]]
+- 1 edge to [[_COMMUNITY_Community 129]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 14]]
+- 1 edge to [[_COMMUNITY_Community 70]]
+- 1 edge to [[_COMMUNITY_Community 75]]
+- 1 edge to [[_COMMUNITY_Community 62]]
+- 1 edge to [[_COMMUNITY_Community 37]]
 
 ## Top bridge nodes
-- [[rooms.ts]] - degree 68, connects to 15 communities
-- [[RoomScreen()]] - degree 38, connects to 14 communities
-- [[LiveTabScreen()]] - degree 23, connects to 8 communities
-- [[RoomSync.tsx]] - degree 18, connects to 7 communities
-- [[goLive()]] - degree 9, connects to 5 communities
+- [[EditProfileScreen.tsx]] - degree 67, connects to 26 communities
+- [[currentAccount()]] - degree 81, connects to 22 communities
+- [[profile.ts]] - degree 62, connects to 19 communities
+- [[EditProfileScreen()]] - degree 30, connects to 12 communities
+- [[ref_expo_file_system]] - degree 18, connects to 9 communities

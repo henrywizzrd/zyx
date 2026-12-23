@@ -1,21 +1,15 @@
 ---
 type: community
-members: 60
+members: 54
 ---
 
 # Community 16
 
-**Members:** 60 nodes
+**Members:** 54 nodes
 
 ## Members
 - [[ACC]] - code - src/data/alex.ts
-- [[ALEX_ACCESSORIES]] - code - src/data/alex.ts
 - [[ALEX_GLOW]] - code - src/data/alex.ts
-- [[ALEX_PALETTES]] - code - src/data/alex.ts
-- [[ALEX_SOLIDS]] - code - src/data/alex.ts
-- [[AlexAccessory]] - code - src/data/alex.ts
-- [[AlexPalette]] - code - src/data/alex.ts
-- [[AlexSolid]] - code - src/data/alex.ts
 - [[DEFAULT]] - code - src/data/alex.ts
 - [[EYES_1]] - code - src/data/alex.ts
 - [[ORB]] - code - src/data/alex.ts
@@ -67,7 +61,7 @@ members: 60
 - [[ref_assets_alex_phones_ocean_510_webp]] - concept
 - [[ref_assets_alex_phones_shadow_126_webp]] - concept
 - [[ref_assets_alex_phones_shadow_510_webp]] - concept
-- [[subs_6]] - code - src/data/alex.ts
+- [[subs_8]] - code - src/data/alex.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -77,21 +71,14 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 14]]
-- 6 edges to [[_COMMUNITY_Community 72]]
-- 2 edges to [[_COMMUNITY_Community 107]]
-- 1 edge to [[_COMMUNITY_Community 142]]
+- 8 edges to [[_COMMUNITY_Community 124]]
+- 6 edges to [[_COMMUNITY_Community 98]]
+- 3 edges to [[_COMMUNITY_Community 5]]
+- 2 edges to [[_COMMUNITY_Community 122]]
 - 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 49]]
-- 1 edge to [[_COMMUNITY_Community 43]]
-- 1 edge to [[_COMMUNITY_Community 0]]
-- 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 81]]
-- 1 edge to [[_COMMUNITY_Community 8]]
+- 1 edge to [[_COMMUNITY_Community 34]]
+- 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 23]]
 
 ## Top bridge nodes
-- [[alex.ts]] - degree 76, connects to 11 communities
-- [[AlexAccessory]] - degree 2, connects to 1 community
-- [[AlexPalette]] - degree 2, connects to 1 community
-- [[AlexSolid]] - degree 2, connects to 1 community
-- [[ALEX_ACCESSORIES]] - degree 2, connects to 1 community
+- [[alex.ts]] - degree 76, connects to 8 communities

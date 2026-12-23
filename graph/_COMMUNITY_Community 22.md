@@ -1,70 +1,65 @@
 ---
 type: community
-members: 57
+members: 52
 ---
 
 # Community 22
 
-**Members:** 57 nodes
+**Members:** 52 nodes
 
 ## Members
-- [[dot-run()]] - code - src/components/useSongMenu.ts
-- [[Action]] - code - src/components/useSongMenu.ts
-- [[ArtistRef]] - code - src/data/homeData.ts
-- [[Discover]] - code - src/components/search/SearchDiscover.tsx
-- [[Item]] - code - src/components/search/SearchDiscover.tsx
-- [[Item_3]] - code - src/data/mock.ts
-- [[ListPopup()]] - code - src/screens/MyCollectionScreen.tsx
-- [[RAIL_W]] - code - src/components/search/SearchRail.tsx
-- [[RANGE_MATCH]] - code - src/data/homeData.ts
-- [[RecentItem]] - code - src/data/db.ts
-- [[SearchDiscover.tsx]] - code - src/components/search/SearchDiscover.tsx
-- [[SummedRange]] - code - src/data/trending.ts
-- [[SummedTrending]] - code - src/data/trending.ts
-- [[TABS_1]] - code - src/components/search/SearchDiscover.tsx
-- [[TTL]] - code - src/data/homeData.ts
-- [[Tab_1]] - code - src/components/search/SearchDiscover.tsx
-- [[Track]] - code - src/data/mock.ts
-- [[Translate]] - code - src/i18n/index.ts
-- [[TrendingRange]] - code - src/theme/types.ts
-- [[TrendingRegion]] - code - src/theme/types.ts
-- [[charts()]] - code - src/data/homeData.ts
-- [[fetchSharedPlaylist()]] - code - src/data/community.ts
-- [[followers]] - code - src/data/mock.ts
-- [[genres_1]] - code - src/data/mock.ts
-- [[homeData.ts]] - code - src/data/homeData.ts
-- [[lazy.ts]] - code - src/music/lazy.ts
-- [[loadTaste()]] - code - src/components/search/SearchDiscover.tsx
-- [[loadTrending()]] - code - src/data/homeData.ts
-- [[loadTrendingIn()]] - code - src/data/homeData.ts
-- [[loadTrendingSummed()]] - code - src/data/trending.ts
-- [[loadTrendingWeek()]] - code - src/data/trending.ts
-- [[madeForYou]] - code - src/data/mock.ts
-- [[matchTrack()]] - code - src/music/spotifyImport.ts
-- [[mock.ts]] - code - src/data/mock.ts
-- [[musicSupported]] - code - src/music/lazy.ts
-- [[newReleases]] - code - src/data/mock.ts
-- [[open()_4]] - code - src/screens/openContext.ts
-- [[openCard()_2]] - code - src/screens/GenreScreen.tsx
-- [[openContext.ts]] - code - src/screens/openContext.ts
-- [[parseTrendingId()]] - code - src/data/trending.ts
-- [[play()_1]] - code - src/components/AlexBubble.tsx
-- [[play()_2]] - code - src/screens/MyCollectionScreen.tsx
-- [[playGenre()]] - code - src/screens/GenreScreen.tsx
-- [[profile_1]] - code - src/data/mock.ts
-- [[recentlyPlayed]] - code - src/data/mock.ts
-- [[remote]] - code - src/data/homeData.ts
-- [[score()_2]] - code - src/data/homeData.ts
-- [[songItem()]] - code - src/screens/SectionScreen.tsx
-- [[startMix()]] - code - src/screens/openContext.ts
-- [[styles_48]] - code - src/components/search/SearchDiscover.tsx
-- [[toTrack()]] - code - src/music/lazy.ts
-- [[tracks]] - code - src/data/mock.ts
-- [[trending.ts]] - code - src/data/trending.ts
-- [[trendingId()]] - code - src/data/trending.ts
-- [[useSongMenu.ts]] - code - src/components/useSongMenu.ts
-- [[useTrendingModel()]] - code - src/screens/SectionScreen.tsx
-- [[ytmusic()]] - code - src/music/lazy.ts
+- [[ContextKind]] - code - src/data/db.ts
+- [[DB]] - code - src/data/db.ts
+- [[ListenStats]] - code - src/data/db.ts
+- [[Listener]] - code - src/data/db.ts
+- [[LocalPlaylist]] - code - src/data/db.ts
+- [[MuseumContext]] - code - src/data/db.ts
+- [[MuseumDay]] - code - src/data/db.ts
+- [[SavedItem]] - code - src/data/db.ts
+- [[SavedKind]] - code - src/data/db.ts
+- [[Taste]] - code - src/data/db.ts
+- [[TrackRow]] - code - src/data/db.ts
+- [[addToPlaylist()]] - code - src/data/db.ts
+- [[changed()_1]] - code - src/data/db.ts
+- [[confirmDelete()]] - code - src/screens/CollectionScreen.tsx
+- [[db.ts]] - code - src/data/db.ts
+- [[deletePlaylist()]] - code - src/data/db.ts
+- [[editDescription()]] - code - src/screens/CollectionScreen.tsx
+- [[getArtistListening()]] - code - src/data/db.ts
+- [[getDownloadedTracks()]] - code - src/data/db.ts
+- [[getHoursThisMonth()]] - code - src/data/db.ts
+- [[getListenStats()]] - code - src/data/db.ts
+- [[getMuseumDay()]] - code - src/data/db.ts
+- [[getPlayCountSince()]] - code - src/data/db.ts
+- [[getPlayDays()]] - code - src/data/db.ts
+- [[getPlayHistory()]] - code - src/data/db.ts
+- [[getTaste()]] - code - src/data/db.ts
+- [[getWrapData()]] - code - src/data/db.ts
+- [[historyCount()]] - code - src/data/db.ts
+- [[historyPaused()]] - code - src/data/historyPause.ts
+- [[importYouTube()]] - code - src/screens/ImportScreen.tsx
+- [[isLibraryEmpty()]] - code - src/data/db.ts
+- [[listeners_3]] - code - src/data/db.ts
+- [[menuFor()]] - code - src/screens/CollectionScreen.tsx
+- [[open()_1]] - code - src/data/db.ts
+- [[parseYouTubeList()]] - code - src/screens/ImportScreen.tsx
+- [[recordPlay()]] - code - src/data/db.ts
+- [[ref_expo_sqlite]] - concept
+- [[removeFromPlaylist()]] - code - src/data/db.ts
+- [[rename()_1]] - code - src/screens/CollectionScreen.tsx
+- [[renamePlaylist()]] - code - src/data/db.ts
+- [[reorderLiked()]] - code - src/data/db.ts
+- [[reorderPlaylist()]] - code - src/data/db.ts
+- [[rowToTrack()]] - code - src/data/db.ts
+- [[safe()]] - code - src/data/db.ts
+- [[saveTrack()]] - code - src/data/db.ts
+- [[setDownload()]] - code - src/data/db.ts
+- [[setLastPlaySecs()]] - code - src/data/db.ts
+- [[setLiked()]] - code - src/data/db.ts
+- [[setPlaylistDescription()]] - code - src/data/db.ts
+- [[start()_1]] - code - src/screens/ImportScreen.tsx
+- [[wrapReady()]] - code - src/data/db.ts
+- [[yearSpan()]] - code - src/data/db.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -74,55 +69,67 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 42 edges to [[_COMMUNITY_Community 8]]
-- 29 edges to [[_COMMUNITY_Community 0]]
-- 29 edges to [[_COMMUNITY_Community 20]]
-- 29 edges to [[_COMMUNITY_Community 18]]
-- 21 edges to [[_COMMUNITY_Community 28]]
-- 18 edges to [[_COMMUNITY_Community 14]]
-- 15 edges to [[_COMMUNITY_Community 19]]
-- 14 edges to [[_COMMUNITY_Community 13]]
-- 13 edges to [[_COMMUNITY_Community 5]]
-- 12 edges to [[_COMMUNITY_Community 2]]
-- 11 edges to [[_COMMUNITY_Community 32]]
-- 8 edges to [[_COMMUNITY_Community 26]]
-- 8 edges to [[_COMMUNITY_Community 3]]
-- 7 edges to [[_COMMUNITY_Community 9]]
-- 7 edges to [[_COMMUNITY_Community 1]]
-- 7 edges to [[_COMMUNITY_Community 15]]
-- 5 edges to [[_COMMUNITY_Community 11]]
-- 5 edges to [[_COMMUNITY_Community 39]]
-- 4 edges to [[_COMMUNITY_Community 63]]
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 6]]
-- 3 edges to [[_COMMUNITY_Community 27]]
-- 3 edges to [[_COMMUNITY_Community 109]]
+- 22 edges to [[_COMMUNITY_Community 41]]
+- 15 edges to [[_COMMUNITY_Community 17]]
+- 12 edges to [[_COMMUNITY_Community 49]]
+- 10 edges to [[_COMMUNITY_Community 29]]
+- 9 edges to [[_COMMUNITY_Community 91]]
+- 9 edges to [[_COMMUNITY_Community 32]]
+- 9 edges to [[_COMMUNITY_Community 5]]
+- 8 edges to [[_COMMUNITY_Community 55]]
+- 8 edges to [[_COMMUNITY_Community 44]]
+- 8 edges to [[_COMMUNITY_Community 72]]
+- 8 edges to [[_COMMUNITY_Community 64]]
+- 6 edges to [[_COMMUNITY_Community 8]]
+- 6 edges to [[_COMMUNITY_Community 23]]
+- 5 edges to [[_COMMUNITY_Community 3]]
+- 5 edges to [[_COMMUNITY_Community 9]]
+- 4 edges to [[_COMMUNITY_Community 43]]
+- 4 edges to [[_COMMUNITY_Community 0]]
+- 4 edges to [[_COMMUNITY_Community 70]]
+- 4 edges to [[_COMMUNITY_Community 34]]
 - 3 edges to [[_COMMUNITY_Community 115]]
-- 3 edges to [[_COMMUNITY_Community 62]]
-- 2 edges to [[_COMMUNITY_Community 96]]
-- 2 edges to [[_COMMUNITY_Community 91]]
-- 2 edges to [[_COMMUNITY_Community 60]]
-- 2 edges to [[_COMMUNITY_Community 40]]
-- 2 edges to [[_COMMUNITY_Community 36]]
-- 2 edges to [[_COMMUNITY_Community 78]]
-- 2 edges to [[_COMMUNITY_Community 23]]
-- 2 edges to [[_COMMUNITY_Community 25]]
-- 2 edges to [[_COMMUNITY_Community 49]]
-- 2 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 61]]
-- 2 edges to [[_COMMUNITY_Community 29]]
-- 2 edges to [[_COMMUNITY_Community 42]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 47]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 77]]
-- 1 edge to [[_COMMUNITY_Community 31]]
-- 1 edge to [[_COMMUNITY_Community 4]]
-- 1 edge to [[_COMMUNITY_Community 67]]
+- 3 edges to [[_COMMUNITY_Community 12]]
+- 3 edges to [[_COMMUNITY_Community 14]]
+- 3 edges to [[_COMMUNITY_Community 15]]
+- 3 edges to [[_COMMUNITY_Community 47]]
+- 3 edges to [[_COMMUNITY_Community 81]]
+- 3 edges to [[_COMMUNITY_Community 76]]
+- 3 edges to [[_COMMUNITY_Community 26]]
+- 3 edges to [[_COMMUNITY_Community 24]]
+- 2 edges to [[_COMMUNITY_Community 156]]
+- 2 edges to [[_COMMUNITY_Community 100]]
+- 2 edges to [[_COMMUNITY_Community 20]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 30]]
+- 2 edges to [[_COMMUNITY_Community 33]]
+- 2 edges to [[_COMMUNITY_Community 95]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 1 edge to [[_COMMUNITY_Community 134]]
+- 1 edge to [[_COMMUNITY_Community 1]]
+- 1 edge to [[_COMMUNITY_Community 104]]
+- 1 edge to [[_COMMUNITY_Community 106]]
+- 1 edge to [[_COMMUNITY_Community 11]]
+- 1 edge to [[_COMMUNITY_Community 114]]
+- 1 edge to [[_COMMUNITY_Community 128]]
+- 1 edge to [[_COMMUNITY_Community 147]]
+- 1 edge to [[_COMMUNITY_Community 16]]
+- 1 edge to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 87]]
+- 1 edge to [[_COMMUNITY_Community 83]]
+- 1 edge to [[_COMMUNITY_Community 85]]
+- 1 edge to [[_COMMUNITY_Community 98]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 37]]
+- 1 edge to [[_COMMUNITY_Community 97]]
+- 1 edge to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 
 ## Top bridge nodes
-- [[lazy.ts]] - degree 40, connects to 25 communities
-- [[Track]] - degree 45, connects to 23 communities
-- [[mock.ts]] - degree 44, connects to 23 communities
-- [[musicSupported]] - degree 23, connects to 17 communities
-- [[ytmusic()]] - degree 53, connects to 16 communities
+- [[db.ts]] - degree 157, connects to 57 communities
+- [[safe()]] - degree 47, connects to 11 communities
+- [[changed()_1]] - degree 17, connects to 5 communities
+- [[start()_1]] - degree 11, connects to 4 communities
+- [[getDownloadedTracks()]] - degree 9, connects to 4 communities

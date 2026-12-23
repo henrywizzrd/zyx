@@ -1,8 +1,8 @@
 ---
-source_file: "src/screens/ThemeStudioScreen.tsx"
+source_file: "src/theme/ThemeProvider.tsx"
 type: "code"
 community: "Community 1"
-location: "L665"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # pick()
 
 ## Connections
-- [[PopPane()]] - `contains` [EXTRACTED]
+- [[sanitizePop()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_1
